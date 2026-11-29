@@ -1,0 +1,179 @@
+"""Aenigmata (29 November 2026): the riddles of Symphosius. The data, the metre that proves its macrons,
+the text against the base witness, and the builder's checks and links."""
+import copy
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import re
+import shutil
+import tempfile
+import unicodedata
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def load(name, path):
+    spec = importlib.util.spec_from_file_location(name, ROOT / path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+builder = load('build', 'scripts/build.py')
+hexameter = load('check_hexameter', 'scripts/check_hexameter.py')
+DATA = json.loads((ROOT / 'data/aenigmata.json').read_text(encoding='utf-8'))
+RIDDLES = DATA['riddles']
+
+
+def plain(line):
+    """A line as the base witness's hashes were made: no macrons or punctuation, lower case, v as u, j as i."""
+    text = ''.join(c for c in unicodedata.normalize('NFD', line) if not unicodedata.combining(c))
+    return ' '.join(w.lower().replace('v', 'u').replace('j', 'i') for w in re.findall(r'[A-Za-z]+', text))
+
+
+class AenigmataDataTest(unittest.TestCase):
+    def test_every_line_scans_or_declares_a_licence_it_needs(self):
+        for riddle in RIDDLES:
+            for i, line in enumerate(riddle['lines'], 1):
+                licences = [item for item in riddle.get('licence', []) if item['line'] == i]
+                with self.subTest(riddle=riddle['n'], line=i):
+                    ok, message = hexameter.check(line, licences)
+                    self.assertTrue(ok, f'{line}: {message}')
+                # A licence that the line does not need would hide a slip: each must be needed.
+                for item in licences:
+                    with self.subTest(riddle=riddle['n'], line=i, licence=item['word']):
+                        rest = [other for other in licences if other is not item]
+                        self.assertFalse(hexameter.check(line, rest)[0], f'the licence on {item["word"]} is not needed')
+                        self.assertTrue(item['why'])
+            if riddle.get('licence') and any(item.get('syllable') for item in riddle['licence']):
+                self.assertIn('licence', riddle.get('note', ''), f'riddle {riddle["n"]}: a licence inside a word is explained in the note')
+
+    def test_the_checker_finds_slips(self):
+        # Vergil scans; a macron taken off or added where it does not belong breaks the line.
+        self.assertTrue(hexameter.check('Arma virumque canō, Trōjae quī prīmus ab ōrīs')[0])
+        self.assertTrue(hexameter.check('conticuēre omnēs intentīque ōra tenēbant')[0])
+        self.assertFalse(hexameter.check('Arma virumque cano, Trojae qui primus ab oris')[0])
+        self.assertFalse(hexameter.check('Arma vīrumque canō, Trōjae quī prīmus ab ōrīs')[0])
+        ok, message = hexameter.check('Pandō domōs clausās, iterum sed claudō patentēs;')
+        self.assertFalse(ok)
+        self.assertIn('domōs', message)
+        self.assertTrue(hexameter.check('Pandō domōs clausās, iterum sed claudō patentēs;',
+                                        [{'word': 'Pandō', 'kind': 'shortening'}, {'word': 'claudō', 'kind': 'shortening'}])[0])
+
+    def test_every_riddle_is_whole_and_in_order(self):
+        numbers = [riddle['n'] for riddle in RIDDLES]
+        self.assertEqual(numbers, sorted(set(numbers)))
+        self.assertGreaterEqual(len(RIDDLES), 40)
+        for riddle in RIDDLES:
+            with self.subTest(riddle=riddle['n']):
+                self.assertEqual(len(riddle['lines']), 3)
+                for field in ('title', 'answer', 'english', 'translation'):
+                    self.assertTrue(riddle[field].strip())
+                self.assertIsInstance(riddle['accept'], list)
+                self.assertNotRegex(riddle['translation'], r'\s{2,}')
+                self.assertRegex(riddle['translation'], r'[.!?]$')
+
+    def test_no_line_holds_a_character_outside_latin_letters_macrons_and_punctuation(self):
+        allowed = re.compile(r"[A-Za-zĀāĒēĪīŌōŪūȲȳËëÏï ,.;:!?’'“”‘()…—–-]+")
+        for riddle in RIDDLES:
+            for line in riddle['lines']:
+                with self.subTest(line=line):
+                    self.assertRegex(line, allowed)
+                    self.assertTrue(allowed.fullmatch(line))
+                    self.assertEqual(unicodedata.normalize('NFC', line), line)
+            for word in re.findall(r'[^\W\d_]+', ' '.join(riddle['lines'])):
+                # consonantal i is j, consonantal u is v: no word begins with i or u before a vowel
+                # (the riddles have no iō, no form of eō there, and no Iūlus)
+                with self.subTest(word=word):
+                    self.assertNotRegex(word.lower(), r'^[iu][aeouāēōū]')
+
+    def test_the_text_is_the_base_witness_word_for_word(self):
+        # The base text, the text of Musisque Deoque as the LatinISE corpus gives it, has no licence, so
+        # only a hash of each of its lines is kept (tests/fixtures/aenigmata-mqdq-lines.json).
+        hashes = json.loads((ROOT / 'tests/fixtures/aenigmata-mqdq-lines.json').read_text(encoding='utf-8'))['lines']
+        self.assertEqual(len(hashes), 100)
+        for riddle in RIDDLES:
+            for i, line in enumerate(riddle['lines']):
+                with self.subTest(riddle=riddle['n'], line=i + 1):
+                    self.assertEqual(hashlib.sha256(plain(line).encode()).hexdigest(), hashes[str(riddle['n'])][i], plain(line))
+
+    def test_every_record_exists_and_is_of_the_answer(self):
+        for riddle in RIDDLES:
+            if not riddle.get('record'):
+                continue
+            with self.subTest(riddle=riddle['n']):
+                path = ROOT / 'data/concepts' / (riddle['record'] + '.json')
+                self.assertTrue(path.is_file())
+                record = json.loads(path.read_text(encoding='utf-8'))
+                heads = {builder.term_head(term['latin']) for term in record['terms']}
+                wanted = {builder.term_head(riddle['answer'])} | {builder.term_head(a) for a in riddle['accept']}
+                self.assertTrue(heads & wanted, f'{riddle["record"]} has {heads}, not {wanted}')
+
+
+class AenigmataBuildTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.site = builder.load_site(ROOT)
+        script = builder.aenigmata_data(ROOT, cls.site)
+        cls.payload = json.loads(script[script.index('=') + 1:].strip().rstrip(';'))
+
+    def test_the_data_script_has_every_riddle_with_its_words_linked_by_the_builders_rules(self):
+        self.assertEqual([r['n'] for r in self.payload['riddles']], [r['n'] for r in RIDDLES])
+        linked = 0
+        for riddle, source in zip(self.payload['riddles'], RIDDLES):
+            for pieces, line in zip(riddle['lines'], source['lines']):
+                # the pieces put back together are the line
+                self.assertEqual(''.join(p if isinstance(p, str) else p[0] for p in pieces), line)
+                for piece in pieces:
+                    if isinstance(piece, list):
+                        linked += 1
+                        word, slug = piece
+                        head, state = self.site['forms'].resolve(word)
+                        self.assertEqual(state, 'linked')
+                        self.assertEqual(self.site['words'][head]['slug'], slug)
+        self.assertGreater(linked, 100)
+        self.assertEqual(len(self.payload['sources']), 2)
+
+    def test_the_builder_refuses_a_malformed_riddle(self):
+        cases = [
+            ('two lines', lambda r: r.update(lines=r['lines'][:2]), 'three lines'),
+            ('no title', lambda r: r.pop('title'), 'missing title'),
+            ('a stray character', lambda r: r['lines'].__setitem__(0, r['lines'][0] + ' 7'), 'something other than'),
+            ('a bad licence', lambda r: r.setdefault('licence', []).append({'line': 1, 'word': 'nusquam', 'kind': 'shortening', 'why': 'x'}), 'not in line 1'),
+            ('an unknown field', lambda r: r.update(colour='red'), 'unknown field'),
+        ]
+        for name, change, message in cases:
+            with self.subTest(case=name), tempfile.TemporaryDirectory() as tmp:
+                data = copy.deepcopy(DATA)
+                change(data['riddles'][0])
+                (Path(tmp) / 'data').mkdir()
+                (Path(tmp) / 'data/aenigmata.json').write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
+                with self.assertRaises(ValueError) as raised:
+                    builder.aenigmata_riddles(Path(tmp))
+                self.assertIn(message, str(raised.exception))
+        # numbers out of order
+        with tempfile.TemporaryDirectory() as tmp:
+            data = copy.deepcopy(DATA)
+            data['riddles'][1]['n'] = data['riddles'][0]['n']
+            (Path(tmp) / 'data').mkdir()
+            (Path(tmp) / 'data/aenigmata.json').write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
+            with self.assertRaises(ValueError):
+                builder.aenigmata_riddles(Path(tmp))
+
+    def test_the_builder_refuses_a_record_of_another_word(self):
+        site = dict(self.site)
+        with tempfile.TemporaryDirectory() as tmp:
+            for record, message in (('no-such-record', 'no record'), ('wolf', 'is not of the word')):
+                data = copy.deepcopy(DATA)
+                data['riddles'][0]['record'] = record
+                (Path(tmp) / 'data').mkdir(exist_ok=True)
+                (Path(tmp) / 'data/aenigmata.json').write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
+                with self.subTest(record=record), self.assertRaises(ValueError) as raised:
+                    builder.aenigmata_data(Path(tmp), site)
+                self.assertIn(message, str(raised.exception))
+
+
+if __name__ == '__main__':
+    unittest.main()

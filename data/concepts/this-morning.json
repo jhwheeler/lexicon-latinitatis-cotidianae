@@ -2,10 +2,11 @@
   "id": "this-morning",
   "english": "this morning",
   "pos": "phrase",
+  "also": [],
+  "domain": "sermo",
   "also_under": [
     "tempus"
   ],
-  "domain": "sermo",
   "terms": [
     {
       "latin": "hodiē māne",
@@ -18,6 +19,13 @@
       "comment": "These are the fixed phrases in which <span lang=\"la\">māne</span> takes a qualifier."
     }
   ],
+  "phrases": [
+    {
+      "latin": "Commodum discesserās heri cum Trebātius vēnit … hodiē māne Dolabella.",
+      "english": "You had only just left yesterday when Trebatius came … this morning, Dolabella.",
+      "source": "Cic. Att. 13.9.1"
+    }
+  ],
   "related": [
     "tomorrow-morning",
     "yesterday-morning",
@@ -26,11 +34,12 @@
   "sources": [
     "<a href=\"https://logeion.org/mane\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: mane</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 88–89.",
-    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. day: morning."
+    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. day: morning.",
+    "Cicero, <em>Epistulae ad Atticum</em> 13.9.1."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-11-29",
     "by": "Claude"
   }
 }

@@ -2,10 +2,11 @@
   "id": "next-week",
   "english": "next week",
   "pos": "phrase",
+  "also": [],
+  "domain": "sermo",
   "also_under": [
     "tempus"
   ],
-  "domain": "sermo",
   "terms": [
     {
       "latin": "īnsequente hebdomade",
@@ -25,6 +26,13 @@
       "comment": "Can mean either last week or next week."
     }
   ],
+  "phrases": [
+    {
+      "latin": "Quandō avia nōs vīset? — Īnsequente hebdomade.",
+      "english": "When will grandmother visit us? — Next week.",
+      "source": "composed"
+    }
+  ],
   "related": [
     "last-week",
     "week"
@@ -35,7 +43,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-11-29",
     "by": "Claude"
   }
 }

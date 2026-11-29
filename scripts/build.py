@@ -3550,12 +3550,13 @@ def verbum_gaps(latin, record, term, site):
     links it to the answer's head and to nothing else. Kept only when exactly one token is the
     answer, or several tokens of the identical spelling; any token that may be a form of the answer
     but is linked elsewhere, or left unlinked, makes the example doubtful, and it is left out. So is a
-    token that a homograph under the same head (volō, velle and volō, volāre) could also give. An
+    token that a homograph under the same head (volō, velle and volō, volāre: terms with no stem in
+    common) could also give. An
     enclitic (-que, -ne, -ve) after the form stays printed after the gap."""
     forms, index, head = _verbum_forms(term), site['forms'], term_head(term['latin'])
     mine = {tuple(stem) for stem in search_stems(term)}
     others = [_forms(search_stems(other)) for _, other in site['words'].get(head, {'uses': []})['uses']
-              if {tuple(stem) for stem in search_stems(other)} != mine]
+              if not mine & {tuple(stem) for stem in search_stems(other)}]   # another word, not the same with fewer parts
     found = []
     for match in LATIN_TOKEN.finditer(latin):
         word = match.group(0).rstrip("'’")

@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "pretest": "python3 scripts/build.py",
-    "test": "node --test tests/search.browser.test.mjs tests/editor.browser.test.mjs"
+    "test": "node --test tests/search.browser.test.mjs tests/editor.browser.test.mjs tests/verbum-deest.browser.test.mjs tests/aenigmata.browser.test.mjs tests/praelectio.browser.test.mjs"
   },
   "devDependencies": {
     "playwright": "1.62.1"

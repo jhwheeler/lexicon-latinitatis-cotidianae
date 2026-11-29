@@ -2625,9 +2625,12 @@ test('the practice lobby links to How the practice works, in Latin and in Englis
   await forgetPractice();
 });
 
+// The three games of 29 November 2026 (PAGE_GAMES in scripts/build.py), each an item of the front page's
+// list before «Lacūnae» and a link in the practice page's line of other games.
+const PAGE_GAMES = ['verbum-deest.html', 'aenigmata.html', 'praelectio.html'];
 test('practice is reached from the front page and from every footer, never from the header', async () => {
   const links = page.locator('.plist a');
-  assert.deepEqual(await links.evaluateAll(nodes => nodes.map(n => n.getAttribute('href'))), ['practice.html', 'hora.html', 'chartae.html', ...GAP_GAMES.map(game => game.file)]);
+  assert.deepEqual(await links.evaluateAll(nodes => nodes.map(n => n.getAttribute('href'))), ['practice.html', 'hora.html', 'chartae.html', ...PAGE_GAMES, ...GAP_GAMES.map(game => game.file)]);
   // The gap games are one item, «Lacūnae», with the games' names as links (the coordinating session's choice).
   assert.equal(await page.locator('.plist-group .toc-la').textContent(), 'Lacūnae');
   assert.deepEqual(await page.locator('.plist-games a').allTextContents(), GAP_GAMES.map(game => game.name));
@@ -2636,7 +2639,7 @@ test('practice is reached from the front page and from every footer, never from 
   await links.first().click();
   await page.waitForURL(/practice\.html$/);
   assert.equal(await page.locator('h1').textContent(), 'Exercitātiō');
-  assert.deepEqual(await page.locator('.p-more a').evaluateAll(nodes => nodes.map(n => n.getAttribute('href'))), ['hora.html', 'chartae.html', ...GAP_GAMES.map(game => game.file)]);
+  assert.deepEqual(await page.locator('.p-more a').evaluateAll(nodes => nodes.map(n => n.getAttribute('href'))), ['hora.html', 'chartae.html', ...PAGE_GAMES, ...GAP_GAMES.map(game => game.file)]);
   assert.equal(await page.locator('.p-gaps [data-t="gaps"]').textContent(), 'Lacūnae:');
   await page.locator('.p-more a[href="hora.html"]').click();
   await page.waitForURL(/hora\.html$/);
@@ -4273,13 +4276,13 @@ test('Quis pulsat? takes i for j and gives the house spelling, takes alternative
   assert.deepEqual(keys, { 'qp-strict': 'false', 'uet-done': '{"ubi":true}', 'uet-hints': 'true' });
   // The foot links lead to the other practice pages, the sibling game among them.
   assert.deepEqual(await game.locator('.links a').evaluateAll(nodes => nodes.map(n => n.getAttribute('href'))),
-    ['index.html', 'practice.html', 'hora.html', 'chartae.html', ...GAP_GAMES.map(g => g.file).filter(file => file !== 'quis-pulsat.html')]);
+    ['index.html', 'practice.html', 'hora.html', 'chartae.html', ...GAP_GAMES.map(g => g.file).filter(file => file !== 'quis-pulsat.html'), ...PAGE_GAMES]);
   await game.locator('.links a[href="theodorus.html"]').click();
   await game.waitForURL(/theodorus\.html$/);
   assert.equal(await game.locator('#opt-hints').isChecked(), true);
   assert.equal(await game.locator('.tab[data-id="ubi"] .done').count(), 1);
   assert.deepEqual(await game.locator('.links a').evaluateAll(nodes => nodes.map(n => n.getAttribute('href'))),
-    ['index.html', 'practice.html', 'hora.html', 'chartae.html', ...GAP_GAMES.map(g => g.file).filter(file => file !== 'theodorus.html')]);
+    ['index.html', 'practice.html', 'hora.html', 'chartae.html', ...GAP_GAMES.map(g => g.file).filter(file => file !== 'theodorus.html'), ...PAGE_GAMES]);
   await game.evaluate(() => { for (const key of Object.keys(localStorage)) if (/^(qp|uet)-/.test(key)) localStorage.removeItem(key); });
   await context.close();
 });

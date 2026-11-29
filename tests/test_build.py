@@ -568,6 +568,11 @@ class BuildTests(unittest.TestCase):
         self.assertIn('<li data-kind="word"><a href="l/', latin)
         record['terms'][0]['latin'] = 'Fortasse ita est.'
         self.save_record(record)
+        # A passage of Praelēctiō that glosses a word by this record would rightly be refused once the
+        # record no longer has the word (29 November 2026): the test's copy goes without such passages.
+        for passage in (self.root / 'data/praelectio').glob('*.json'):
+            if '"record": "perhaps"' in passage.read_text(encoding='utf-8'):
+                passage.unlink()
         latin = builder.build_site(self.root)['latin.html']
         self.assertIn('<li data-kind="phrase"><a href="c/perhaps.html"><span class="w-la" lang="la">Fortasse ita est.</span>', latin)
 
@@ -804,6 +809,7 @@ class BuildTests(unittest.TestCase):
                      'practice.html', 'hora.html', 'assets/practice.js', 'assets/practice-data.js',
                      'chartae.html', 'assets/chartae.js', 'assets/chartae-data.js',
                      *[game['file'] for game in builder.gap_games(self.root)],
+                     *[path for game in builder.PAGE_GAMES for path in (f'{game["id"]}.html', f'assets/{game["id"]}.js', f'assets/{game["id"]}-data.js')],
                      'review.html', 'assets/review.js'):
             self.assertIn(path, files)
         self.assertTrue(all(path in outputs for path in files))
@@ -1387,7 +1393,14 @@ class BuildTests(unittest.TestCase):
         self.assertIn('<a href="chartae.html"><span class="toc-la" lang="la">Chartae pictae</span>', outputs['index.html'])
         gap_games = [game['file'] for game in builder.gap_games(self.root)]
         self.assertEqual(gap_games[:2], ['theodorus.html', 'quis-pulsat.html'])
-        for path in ('practice.html', 'hora.html', 'chartae.html', *gap_games):
+        # The games with a page, a script, and a data script of their own (29 November 2026): each is an
+        # item of the front page's list and a link of the practice page, and is held to the standalone rules.
+        page_games = [game['id'] + '.html' for game in builder.PAGE_GAMES]
+        self.assertEqual(page_games, ['verbum-deest.html', 'aenigmata.html', 'praelectio.html'])
+        for game in builder.PAGE_GAMES:
+            self.assertIn(f'<a href="{game["id"]}.html"><span class="toc-la" lang="la">{game["name"]}</span>', outputs['index.html'])
+            self.assertIn(f'<a href="{game["id"]}.html" lang="la">{game["name"]}</a>', outputs['practice.html'])
+        for path in ('practice.html', 'hora.html', 'chartae.html', *gap_games, *page_games):
             self.assertIn(f'cotidianae/{path}</loc>', outputs['sitemap.xml'])
             self.assertIn('<link rel="manifest" href="manifest.webmanifest">', outputs[path])
         # The games that stand by themselves (the clock, and the gap games: Ubi est Theodōrus? and Quis
@@ -1398,7 +1411,7 @@ class BuildTests(unittest.TestCase):
         def palette(text, selector):
             block = text[text.index(selector):]
             return dict(re.findall(r'--([a-z-]+):(#[0-9a-f]{6})', block[:block.index('}')]))
-        for game in ('hora.html', *gap_games):
+        for game in ('hora.html', *gap_games, *page_games):
             with self.subTest(game=game):
                 hora = outputs[game]
                 # The game asks nothing of other sites: its only address is its own.
@@ -1467,7 +1480,7 @@ class BuildTests(unittest.TestCase):
                 # The foot links lead to the other practice pages, the other gap games among them.
                 links = page[page.index('<nav class="links"'):]
                 links = links[:links.index('</nav>')]
-                for other in ['index.html', 'practice.html', 'hora.html', 'chartae.html'] + [g['file'] for g in games if g is not game]:
+                for other in ['index.html', 'practice.html', 'hora.html', 'chartae.html'] + [g['file'] for g in games if g is not game] + [g['id'] + '.html' for g in builder.PAGE_GAMES]:
                     self.assertIn(f'href="{other}"', links)
                 self.assertNotIn(f'href="{game["file"]}"', links)
                 # The tables of forms behind "Mōnstrā fōrmās" (Jack, 20 November 2026) are in the page.

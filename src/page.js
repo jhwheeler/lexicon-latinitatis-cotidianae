@@ -49,6 +49,34 @@
     } catch {}
   }
 
+  // Back to a game (29 November 2026). The three games of that day (Verbum deest, Aenigmata,
+  // Praelēctiō) open entries and word pages from an answer, a riddle's words, or a gloss. In a
+  // browser the Back button returns; opened from the home screen of an iPhone the lexicon has no
+  // Back button (the reason for the link back to the round, above), so a page opened from one of
+  // these games has the same quiet link above it, back to the game. The game says so in the
+  // link's address (?ex=aenigmata&ad=16: the game, and where in it), which is read here and
+  // changes nothing else; each game keeps its own place and takes it up again. The link, and its
+  // wording ("Redī ad lūdum", after "Redī ad cursum"), are the coordinating session's, for Jack
+  // to judge; an independent checker raised the missing way back the day the games were built.
+  const GAMES = ['verbum-deest', 'aenigmata', 'praelectio'];
+  const opened = document.querySelector('article.concept, article.word');
+  if (opened && !document.querySelector('.round-back')) {
+    try {
+      const query = new URLSearchParams(location.search);
+      const game = query.get('ex'), at = query.get('ad') || '';
+      if (GAMES.includes(game)) {
+        const latin = localStorage.getItem('lexicon-practice-lang') !== 'en';
+        const line = document.createElement('p'), link = document.createElement('a');
+        line.className = 'round-back';
+        link.href = '../' + game + '.html' + (/^[a-z0-9-]+$/.test(at) ? '#' + at : '');
+        link.lang = latin ? 'la' : 'en';
+        link.textContent = latin ? '← Redī ad lūdum' : '← Back to the game';
+        line.append(link);
+        opened.before(line);
+      }
+    } catch {}
+  }
+
   // Theme (light is the default; the choice is kept where storage allows), chosen in the settings.
   const root = document.documentElement;
   const color = document.querySelector('meta[name="theme-color"]');

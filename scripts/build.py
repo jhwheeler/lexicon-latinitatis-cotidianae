@@ -357,10 +357,56 @@ def gap_game_page(root, game, games):
     data = {'rounds': [{'id': r['id'], 'tab': r['tab'], 'q': r['q'], 'text': ''.join(r['text'])} for r in game['rounds']],
             'eyebrow': game['eyebrow'], 'hints': game['hints'], 'prefix': game['prefix'], 'tabulae': game['tabulae']}
     siblings = ''.join(f'    <a href="{other["file"]}" lang="la">{escape(other["name"])}</a>\n' for other in games if other is not game)
+    siblings += ''.join(f'    <a href="{other["id"]}.html" lang="la">{escape(other["name"])}</a>\n' for other in PAGE_GAMES)
     return fill(root / 'src/lacunae.html', {
         'title': escape(f'{game["name"]} · {APP_NAME}'), 'description': escape(game['description']),
         'canonical': SITE_URL + game['file'], 'name': escape(game['name']), 'links': siblings.rstrip('\n'),
         'game': json.dumps(data, ensure_ascii=False).replace('</', '<\\/'), 'theme': THEME_INIT, 'app': app_head('')})
+
+
+# The games that are a page, a script, and a data script of their own (29 November 2026; Jack chose the
+# three from six that were proposed, to learn words in other ways than the flash cards: "The flash card
+# game is useful. It is however dull after a little while"). Each is src/<id>.html and src/<id>.js, with
+# its data made by the function named here and written to assets/<id>-data.js; the builder writes the
+# page <id>.html, the service worker saves the three files, and the front page, the practice page, the
+# gap games' foot links, and the sitemap list the page. The Latin names and the English lines are the
+# coordinating session's wording, for Jack to judge.
+PAGE_GAMES = (
+    {'id': 'verbum-deest', 'name': 'Verbum deest', 'data': 'verbum_deest_data',
+     'line': 'A word is missing from a line of Plautus, Cicero, or Vergil, and you supply it: the lexicon’s words in the sentences they come from'},
+    {'id': 'aenigmata', 'name': 'Aenigmata', 'data': 'aenigmata_data',
+     'line': 'The riddles of Symphosius, three hexameters each, on everyday things: guess the word'},
+    {'id': 'praelectio', 'name': 'Praelēctiō', 'data': 'praelectio_data',
+     'line': 'First the words of a short classical passage, then the passage itself, to read'},
+)
+
+
+def page_game_links(sep=''):
+    return sep.join(f'<a href="{game["id"]}.html" lang="la">{escape(game["name"])}</a>' for game in PAGE_GAMES)
+
+
+def page_games_items():
+    """The front page's items for these games, one each: the Latin name and its line."""
+    return ''.join(f'<li><a href="{game["id"]}.html"><span class="toc-la" lang="la">{escape(game["name"])}</span>'
+                   f'<span class="toc-en">{escape(game["line"])}</span></a></li>' for game in PAGE_GAMES)
+
+
+def page_game_outputs(root, site):
+    """Each game's page, script, and data script: {path: text}. A page may use the tokens theme, app,
+    header, footer, name, title, canonical, and links (its foot links to the other games of the list
+    and to every gap game, as a gap game's page has them); it need not use them all."""
+    outputs = {}
+    others = [(f'{game["id"]}.html', game['name']) for game in PAGE_GAMES] + [(game['file'], game['name']) for game in gap_games(root)]
+    for game in PAGE_GAMES:
+        key = game['id']
+        links = '\n'.join(f'    <a href="{file}" lang="la">{escape(name)}</a>' for file, name in others if file != key + '.html')
+        tokens = {'theme': THEME_INIT, 'app': app_head(''), 'header': site_header(''), 'footer': site_footer(''), 'links': links,
+                  'name': escape(game['name']), 'title': escape(f'{game["name"]} · {APP_NAME}'), 'canonical': SITE_URL + key + '.html'}
+        page = (root / f'src/{key}.html').read_text(encoding='utf-8')
+        outputs[f'{key}.html'] = fill(root / f'src/{key}.html', {name: value for name, value in tokens.items() if '{{' + name + '}}' in page})
+        outputs[f'assets/{key}.js'] = (root / f'src/{key}.js').read_text(encoding='utf-8')
+        outputs[f'assets/{key}-data.js'] = globals()[game['data']](root, site)
+    return outputs
 
 
 def service_worker(root, outputs):
@@ -371,7 +417,7 @@ def service_worker(root, outputs):
     fetch them all afresh. The entry and word pages are saved as they are read."""
     files = sorted(path for path in outputs
                    if path in ('index.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest')
-                   or path in {game['file'] for game in gap_games(root)}
+                   or path in {game['file'] for game in gap_games(root)} or path in {game['id'] + '.html' for game in PAGE_GAMES}
                    or path.startswith('k/') or (path.startswith('assets/') and not path.endswith(('.txt', 'legacy.js'))))
     digest = hashlib.sha256()
     for path in files:
@@ -3480,6 +3526,195 @@ def practice_data(site):
     return 'window.lexiconPractice = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n'
 
 
+# ---- Verbum deest (29 November 2026): a word missing from a cited sentence. Everything of this game
+# in the builder stands between this line and render_index. ----
+# The game shows a sentence cited from an author with the record's own word taken out, and the
+# reader types the form the sentence needs. Nothing is composed for it: every sentence is an example
+# already in the records. The rules below decide which examples can carry a gap; they are Claude's
+# (29 November 2026), for Jack to judge, and lean towards leaving an example out: a gap in the wrong
+# word is worse than no card. The checks of a sample are in notes/verbum-deest-2026-11-29.md.
+VERBUM_WORDS = (4, 32)          # the fewest and the most words in a sentence: too short is unanswerable, too long fills a phone
+VERBUM_CHARS = 200              # the most characters in a sentence
+VERBUM_SOURCE_MIN = 15          # an author is offered in the deck with so many words or more
+# Only ancient authors (the coordinating session's choice, 29 November 2026, for Jack to judge, after his
+# words "reading non classical, especially composed, texts is not great"): an example from an author
+# after about AD 600 is left out, and so is one with no author the table knows (Schottenius, Pontanus,
+# and the like are not in PRACTICE_SOURCES, so they give no tag). The Vulgate, Tertullian, Augustine,
+# and Prudentius stay; they can be chosen or not by author.
+VERBUM_LATE = ('erasmus', 'vives', 'corderius', 'comenius')
+VERBUM_AUTHORS = {key for key, *_ in PRACTICE_SOURCES} - set(PRACTICE_HANDBOOKS) - set(VERBUM_LATE)
+# Examples read by someone and left out because their English does not give the word: (record id,
+# citation). Keep it to cases that were read.
+VERBUM_LEFT_OUT = {
+    ('continue', 'Mart. 14.163.1'),        # pergis: "Are you still playing?" does not ask for "continue"
+    ('comfortable-at-ease', 'Cic. Att. 12.52.2'),   # sēcūrī: "don't worry" does not give the adjective
+    ('male', 'Liv. 22.1.13'),              # marem: gallum fits the gap as well ("a hen had turned into a cock")
+    ('if', 'Cic. Fam. 9.20.3'),            # sī mē amās: "please" does not give sī
+    ('whose', 'Verg. E. 3.1'),             # cujum: the reader will type cujus
+    ('then-next', 'Catull. 5.7–9'),        # the sentence prints dein twice and asks deinde
+}
+# Two spellings of one word, either right in a gap (Claude's list, 29 November 2026): a reader who types
+# ab where the author wrote ā has the word. Only pairs that are the same word; nī for nisi is not here.
+VERBUM_VARIANTS = (('ā', 'ab', 'abs'), ('ē', 'ex'), ('deinde', 'dein'), ('nihil', 'nīl'), ('atque', 'ac'),
+                   ('neque', 'nec'), ('sīve', 'seu'))
+
+
+def verbum_citation(source):
+    """The citation a card shows: the reference alone, nothing after a colon and no "s.v. …", with the
+    mark "(Lewis & Short)" where the source has it (the mark belongs on the quotation). The full source
+    could give the answer away ("Cic. Imp. Pomp. 8: victōriam reportāre (Lewis & Short s.v. victōria)")."""
+    label = citation_label(source)
+    return label + (' (Lewis & Short)' if re.search(r'Lewis (?:&|and) Short', plain(source)) else '')
+
+
+def verbum_variants(form):
+    """The other spellings of a form that are right in its gap (VERBUM_VARIANTS)."""
+    lower = form.lower()
+    for group in VERBUM_VARIANTS:
+        if lower in group:
+            return [other for other in group if other != lower]
+    return []
+
+
+def verbum_key(record_id, latin):
+    """A short key that names a sentence of a record whatever its place among the examples."""
+    return hashlib.blake2b(f'{record_id}\0{latin}'.encode(), digest_size=3).hexdigest()
+
+
+def _verbum_forms(term):
+    """The folded forms of a one-word term, as answer_test reads them: its head and every form its
+    stems make."""
+    head = term_head(term['latin'])
+    return {_folded(head)} | _forms(search_stems(term))
+
+
+def verbum_gaps(latin, record, term, site):
+    """Where the answer stands in an example: (pieces, form) with the example split around the gap,
+    or None when the example cannot carry a gap safely. A token is the answer when its folded form is
+    one of the answer's forms (the stems answer_test uses) and the linker, which reads the macrons,
+    links it to the answer's head and to nothing else. Kept only when exactly one token is the
+    answer, or several tokens of the identical spelling; any token that may be a form of the answer
+    but is linked elsewhere, or left unlinked, makes the example doubtful, and it is left out. So is a
+    token that a homograph under the same head (volō, velle and volō, volāre: terms with no stem in
+    common) could also give. An
+    enclitic (-que, -ne, -ve) after the form stays printed after the gap."""
+    forms, index, head = _verbum_forms(term), site['forms'], term_head(term['latin'])
+    mine = {tuple(stem) for stem in search_stems(term)}
+    others = [_forms(search_stems(other)) for _, other in site['words'].get(head, {'uses': []})['uses']
+              if not mine & {tuple(stem) for stem in search_stems(other)}]   # another word, not the same with fewer parts
+    found = []
+    for match in LATIN_TOKEN.finditer(latin):
+        word = match.group(0).rstrip("'’")
+        folded, enclitic = _folded(word), ''
+        if folded not in forms:
+            enclitic = next((e for e in ('que', 'ne', 'ue') if folded.endswith(e) and folded[:-len(e)] in forms
+                             and len(folded) > len(e) + 1), '')
+            if not enclitic:
+                continue
+            if index.candidates(word):   # the whole word is a word of its own (bene, itaque, quoque)
+                return None
+            word = word[:-len(enclitic)]
+            folded = folded[:-len(enclitic)]
+        linked, state = index.resolve(word)
+        if state != 'linked' or linked != head or any(folded in other for other in others):
+            return None
+        found.append((match.start(), match.start() + len(word), word))
+    if not found or len({word for _, _, word in found}) > 1 or (len(found) > 1 and not mine):
+        return None   # a word that is not inflected (ut, cum, in) may stand twice in two senses
+    pieces, at = [], 0
+    for start, end, _ in found:
+        pieces.append(latin[at:start])
+        at = end
+    pieces.append(latin[at:])
+    return pieces, found[0][2]
+
+
+def verbum_deest_items(site):
+    """The words of the game and their sentences, with the counts of what was left out:
+    (words, counts). Each word is (record, [(phrase, pieces, form, authors)])."""
+    counts = dict.fromkeys(('records', 'single', 'several', 'with_sentences', 'examples', 'cited', 'with_answer',
+                            'late', 'left_out', 'no_english', 'length', 'doubtful', 'kept'), 0)
+    words = []
+    for record in sorted(site['records'].values(), key=lambda r: (fold(record_english(r)), r['id'])):
+        counts['records'] += 1
+        term = ordered_terms(record)[0]
+        if len(_LETTERS.findall(term_head(term['latin']))) != 1 or is_saying(term['latin']):
+            counts['several'] += 1
+            continue
+        counts['single'] += 1
+        has_answer = answer_test(term, site['answer_forms'])
+        kept = []
+        for phrase in record.get('phrases', []):
+            counts['examples'] += 1
+            tags = [] if composed(phrase) else source_tags(phrase['source'])
+            if set(tags) & set(VERBUM_LATE):
+                counts['late'] += 1
+                continue
+            authors = [tag for tag in tags if tag in VERBUM_AUTHORS]
+            if not authors:
+                continue
+            counts['cited'] += 1
+            if not has_answer(example_words(phrase['latin'])):
+                continue
+            counts['with_answer'] += 1
+            if not phrase.get('english', '').strip():
+                counts['no_english'] += 1
+                continue
+            latin = phrase['latin']
+            if not (VERBUM_WORDS[0] <= len(LATIN_TOKEN.findall(latin)) <= VERBUM_WORDS[1]) or len(latin) > VERBUM_CHARS:
+                counts['length'] += 1
+                continue
+            if (record['id'], citation_label(phrase['source'])) in VERBUM_LEFT_OUT:
+                counts['left_out'] += 1
+                continue
+            gaps = verbum_gaps(latin, record, term, site)
+            if not gaps:
+                counts['doubtful'] += 1
+                continue
+            counts['kept'] += 1
+            kept.append((phrase, *gaps, list(dict.fromkeys(authors))))
+        if kept:
+            counts['with_sentences'] += 1
+            words.append((record, kept))
+    return words, counts
+
+
+def verbum_deest_data(root, site):
+    """assets/verbum-deest-data.js: window.lexiconVerbumDeest = {categories, authors, words}.
+    categories: [id, Latin name, English name], from the catalog's filters. authors: {id, name, n},
+    in the order of PRACTICE_SOURCES, those with VERBUM_SOURCE_MIN words or more (n is the number of
+    words with a sentence of the author). words, one per record that has a sentence: i (record id),
+    l (the answer's dictionary form, the record's first recommended term), e (the English headword,
+    with its sense in brackets), k (category, a number into categories), and s (its sentences, each
+    [pieces, form, English, citation, authors, key] and, where the form has other right spellings,
+    those spellings last: the Latin cut at the gap, so that the pieces joined with the form give the
+    example back exactly, more than two pieces where the same form stands several times; the form
+    taken out, as the sentence spells it; the English of the sentence; the citation, the reference
+    alone (verbum_citation); the authors, as numbers into authors, those not offered left out; the
+    sentence's key (verbum_key), by which a kept round names it; and the variants (VERBUM_VARIANTS))."""
+    words, _ = verbum_deest_items(site)
+    count = {}
+    for _, kept in words:
+        for author in {a for *_, authors in kept for a in authors}:
+            count[author] = count.get(author, 0) + 1
+    authors = [{'id': key, 'name': name, 'n': count[key]} for key, name, *_ in PRACTICE_SOURCES
+               if count.get(key, 0) >= VERBUM_SOURCE_MIN]
+    number = {author['id']: n for n, author in enumerate(authors)}
+    filters = [key for key in site['catalog']['filters'] if key != 'all']
+    categories = [[key, site['categories'][key]['latin'], site['categories'][key]['english']] for key in filters]
+    category = {key: n for n, key in enumerate(filters)}
+    out = []
+    for record, kept in words:
+        english = record['english'] + (f' ({record["sense"]})' if 'sense' in record else '')
+        out.append({'i': record['id'], 'l': ordered_terms(record)[0]['latin'], 'e': english, 'k': category[record['domain']],
+                    's': [[pieces, form, phrase['english'], verbum_citation(phrase['source']), sorted(number[a] for a in authors if a in number),
+                           verbum_key(record['id'], phrase['latin'])] + ([verbum_variants(form)] if verbum_variants(form) else [])
+                          for phrase, pieces, form, authors in kept]})
+    data = {'categories': categories, 'authors': authors, 'words': out}
+    return ('// Generated by scripts/build.py. Do not edit.\nwindow.lexiconVerbumDeest = '
+            + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
+
+
 def render_index(root, site):
     filters = site['catalog']['filters']
     require(isinstance(filters, list) and all(isinstance(f, str) for f in filters), 'Invalid filters')
@@ -3496,7 +3731,7 @@ def render_index(root, site):
     total = len(site['records']) + len(site['legacy'])
     replacements = {'theme': THEME_INIT, 'app': app_head(''), 'legacy': redirect, 'settings': SETTINGS, 'footer_links': footer_links('', '#about', False),
                     'search': search_block('', None, total), 'contents': contents, 'total': f'{total:,}',
-                    'gap_games': gap_games_item(gap_games(root)),
+                    'gap_games': page_games_items() + gap_games_item(gap_games(root)),
                     'record_count': f'{len(site["records"]):,}',
                     'reviewed_count': f'{sum(reviewed(record) for record in site["records"].values()):,}'}
     return resolve_anchors(fill(root / 'src/page.html', replacements), site, '', 'index.html')
@@ -3737,6 +3972,107 @@ def picture_description(data):
             f'({english_series(f"{count} of {name}" for name, count in named)})')
 
 
+# ---- Aenigmata (29 November 2026): the riddles of Symphosius. Everything of this game in the builder
+# stands between this line and fill. ----
+AENIGMATA_FIELDS = {'n', 'pl', 'title', 'answer', 'accept', 'english', 'lines', 'translation', 'record', 'note', 'scansion', 'licence'}
+AENIGMATA_REQUIRED = ('n', 'title', 'answer', 'accept', 'english', 'lines', 'translation')
+# A licence is only what no spelling shows: a syllable lengthened in arsis at the caesura, and hiatus. A vowel
+# the metre has short where the dictionary has it long is written short, and declared under scansion.
+AENIGMATA_LICENCES = ('lengthening', 'hiatus')
+# Latin letters with macrons (and the diaeresis of āëra), and ordinary punctuation: nothing else in a line.
+AENIGMATA_LINE = re.compile(r"[A-Za-zĀāĒēĪīŌōŪūȲȳËëÏï ,.;:!?’'“”‘()…—–-]+")
+
+
+def aenigmata_riddles(root):
+    """The riddles of data/aenigmata.json, checked: every field present and of its kind, the numbers
+    unique and in order, three lines of letters and punctuation only, licences well formed. Fails with
+    the riddle's number and what is wrong."""
+    data = json.loads((root / 'data/aenigmata.json').read_text(encoding='utf-8'))
+    require(isinstance(data.get('sources'), list) and len(data['sources']) >= 2
+            and all(isinstance(s, dict) and s.get('cite') for s in data['sources']), 'data/aenigmata.json: sources must cite both texts')
+    riddles = data.get('riddles')
+    require(isinstance(riddles, list) and riddles, 'data/aenigmata.json: no riddles')
+    last = 0
+    for riddle in riddles:
+        where = f'data/aenigmata.json: riddle {riddle.get("n", "?")}'
+        require(isinstance(riddle, dict), f'{where} is not an object')
+        require(set(riddle) <= AENIGMATA_FIELDS, f'{where}: unknown field {sorted(set(riddle) - AENIGMATA_FIELDS)}')
+        for field in AENIGMATA_REQUIRED:
+            require(field in riddle, f'{where}: missing {field}')
+        require(isinstance(riddle['n'], int) and 1 <= riddle['n'] <= 100, f'{where}: n must be a number from 1 to 100')
+        require(riddle['n'] > last, f'{where}: the numbers must be unique and in order')
+        last = riddle['n']
+        for field in ('title', 'answer', 'english', 'translation'):
+            require(isinstance(riddle[field], str) and riddle[field].strip() == riddle[field] and riddle[field], f'{where}: {field} must be text')
+        require(unicodedata.normalize('NFC', riddle['title']) == riddle['title'], f'{where}: the title is not in NFC')
+        require(isinstance(riddle['accept'], list) and all(isinstance(a, str) and a.strip() for a in riddle['accept']), f'{where}: accept must be a list of answers')
+        lines = riddle['lines']
+        require(isinstance(lines, list) and len(lines) == 3, f'{where}: a riddle has three lines')
+        for line in lines:
+            require(isinstance(line, str) and AENIGMATA_LINE.fullmatch(line) and line == line.strip(), f'{where}: a line holds something other than Latin letters and punctuation: {line!r}')
+            require(unicodedata.normalize('NFC', line) == line, f'{where}: a line is not in NFC: {line!r}')
+        for item in riddle.get('licence', []):
+            require(isinstance(item, dict) and item.get('kind') in AENIGMATA_LICENCES and item.get('line') in (1, 2, 3)
+                    and isinstance(item.get('why'), str) and item['why'],
+                    f'{where}: a licence needs line, word, kind ({", ".join(AENIGMATA_LICENCES)}), and why')
+            require(item.get('word') in re.findall(r"[^\W\d_]+", lines[item['line'] - 1]), f'{where}: the licence\'s word {item.get("word")!r} is not in line {item["line"]}')
+        for item in riddle.get('scansion', []):
+            require(isinstance(item, dict) and set(item) == {'line', 'word', 'dictionary', 'why'} and item['line'] in (1, 2, 3)
+                    and isinstance(item['why'], str) and item['why'],
+                    f'{where}: a departure from the dictionary needs line, word, dictionary, and why')
+            require(item['word'] in re.findall(r"[^\W\d_]+", lines[item['line'] - 1]), f'{where}: the word {item["word"]!r} is not in line {item["line"]}')
+            require(item['word'] != item['dictionary'] and bare_key(item['word']) == bare_key(item['dictionary']),
+                    f'{where}: {item["word"]!r} and {item["dictionary"]!r} must differ only in their macrons')
+        require(not riddle.get('scansion') or riddle.get('note'), f'{where}: a departure from the dictionary is said in the note')
+        require('note' not in riddle or (isinstance(riddle['note'], str) and riddle['note']), f'{where}: an empty note')
+    return data
+
+
+def aenigmata_pieces(line, departures, site):
+    """A line as pieces, each linked word as [word, slug]. A word written as the metre has it (pando for
+    pandō) is linked by its dictionary spelling, which the linker reads, and printed as the line has it."""
+    for item in departures:
+        line_dictionary = re.sub(r'(?<![^\W\d_])' + re.escape(item['word']) + r'(?![^\W\d_])', item['dictionary'], line, count=1)
+        line = line_dictionary
+    pending = [(item['dictionary'], item['word']) for item in departures]
+    pieces = []
+    for piece, state, head in latin_words(line, site['forms']):
+        shown = piece
+        for k, (dictionary, written) in enumerate(pending):
+            if piece == dictionary:
+                shown = written
+                del pending[k]
+                break
+        pieces.append([shown, site['words'][head]['slug']] if state == 'linked' else shown)
+    require(not pending, f'data/aenigmata.json: {pending} not found when linking')
+    return pieces
+
+
+def aenigmata_data(root, site):
+    """assets/aenigmata-data.js, from data/aenigmata.json: each riddle with its lines as pieces, every
+    word that the builder's own rules link (latin_words, FormIndex.choose) given with the slug of its word
+    page, and the entry of its answer where the lexicon has one whose Latin is the answer's word. The
+    builder refuses a record that does not exist or whose Latin is another word."""
+    data = aenigmata_riddles(root)
+    out = []
+    for riddle in data['riddles']:
+        where = f'data/aenigmata.json: riddle {riddle["n"]}'
+        item = {key: riddle[key] for key in ('n', 'pl', 'title', 'answer', 'accept', 'english', 'translation', 'note') if key in riddle}
+        if riddle.get('record'):
+            record = site['records'].get(riddle['record'])
+            require(record is not None, f'{where}: no record {riddle["record"]!r}')
+            heads = {term_head(term['latin']) for term in record['terms']}
+            wanted = [term_head(riddle['answer'])] + [term_head(a) for a in riddle['accept']]
+            require(any(head in heads for head in wanted), f'{where}: the record {riddle["record"]!r} is not of the word {wanted[0]!r} (it has {sorted(heads)})')
+            item['record'] = riddle['record']
+        item['lines'] = [aenigmata_pieces(line, [d for d in riddle.get('scansion', []) if d['line'] == i], site)
+                         for i, line in enumerate(riddle['lines'], 1)]
+        out.append(item)
+    payload = {'sources': [source['cite'] for source in data['sources']], 'riddles': out}
+    return ('// Generated by scripts/build.py from data/aenigmata.json. Do not edit.\n'
+            'window.lexiconAenigmata = ' + json.dumps(payload, ensure_ascii=False, separators=(',', ':')) + ';\n')
+
+
 def fill(path, replacements):
     page = path.read_text(encoding='utf-8')
     for name, value in replacements.items():
@@ -3749,11 +4085,189 @@ def fill(path, replacements):
 
 def render_sitemap(site, root=ROOT):
     pages = (['', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'words.html', 'latin.html', 'practice.html', 'hora.html', 'chartae.html']
-             + [game['file'] for game in gap_games(root)] + ['review.html']
+             + [game['file'] for game in gap_games(root)] + [game['id'] + '.html' for game in PAGE_GAMES] + ['review.html']
              + [f'k/{key}.html' for key in site['categories']] + [f'c/{key}.html' for key in sorted(site['records'])]
              + [f'l/{slug}.html' for slug in sorted(w['slug'] for w in site['words'].values())])
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + ''.join(f'<url><loc>{SITE_URL}{page}</loc></url>\n' for page in pages) + '</urlset>\n')
+
+
+# ---- Praelēctiō (29 November 2026): the words of a short classical passage, then the passage.
+# Everything of this game in the builder stands between this line and build_site. ----
+PRAELECTIO_COMMON = 300
+"""A word of a passage needs no card when it is a form of one of the first PRAELECTIO_COMMON lemmas of
+refs/latin-frequency.tsv (Claude's choice, for Jack to judge: the 300 commonest words of the LASLA corpus,
+sum, et, quī, … amō, īra, tamquam, are what any reader of a classical passage knows)."""
+PRAELECTIO_STOPS = re.compile(r'[,;:.!?()«»—–]')
+_PRAELECTIO_FIELDS = ('id', 'order', 'title', 'author', 'work', 'citation', 'kind', 'text', 'english', 'words', 'names', 'checked')
+
+
+def praelectio_common_lemmas(root):
+    """{lemma as the frequency list spells it (u for v, i for j): rank} for the commonest lemmas, or
+    None where there is no frequency list at all: a copy of the sources and the scripts without refs/
+    (tests/test_convert_cards.py builds one; GitHub's check of 29 November 2026 failed on it). A
+    passage's words cannot then be held against the list, and praelectio_passage leaves out the two
+    checks that need it. The repository itself always has the list (a unit test says so), so the
+    site is never built without them."""
+    found = {}
+    path = Path(root) / 'refs/latin-frequency.tsv'
+    if not path.exists():
+        path = ROOT / 'refs/latin-frequency.tsv'      # a copy of the sources without refs/ (the unit tests' copies)
+    if not path.exists():
+        return None
+    for line in path.read_text(encoding='utf-8').splitlines():
+        cells = line.split('\t')
+        if len(cells) >= 4 and cells[0].isdigit() and int(cells[0]) <= PRAELECTIO_COMMON:
+            found.setdefault(cells[1], int(cells[0]))
+    return found
+
+
+def praelectio_lemma(word):
+    """A word folded as the frequency list spells its lemmas: no macrons, i for j, u for v, small letters."""
+    return uv_fold(bare_key(word.strip('.!?')))
+
+
+def praelectio_homograph(forms, head):
+    """Whether another headword differs from this one only in its macrons (malus, mālus; malum, mālum):
+    the frequency list has no macrons, so it cannot say which of them is the common one, and such a
+    word is not taken as common unless the passage lists it in `common`."""
+    word = head.strip('.!?')
+    return len({form_key(other.strip('.!?')) for _, other in forms.exact.get(bare_key(word), ())} | {form_key(word)}) > 1
+
+
+def praelectio_tokens(item):
+    """The pieces of one line or sentence: (text, is a word). A word is a run of letters, with a
+    following full stop where the word is an abbreviation (s., d., K., Oct.), which the caller decides."""
+    at = 0
+    for match in LATIN_TOKEN.finditer(item):
+        if match.start() > at:
+            yield item[at:match.start()], False
+        yield match.group(0).rstrip("'’"), True
+        at = match.start() + len(match.group(0).rstrip("'’"))
+    if at < len(item):
+        yield item[at:], False
+
+
+def praelectio_passage(passage, site, common_lemmas, where):
+    """Validate one passage and return it as the page needs it. Every word of the text must be accounted
+    for: a form listed in `words` (glossed by that entry), a name in `names`, or a form of one of the
+    commonest words, either reached safely by the builder's own linking (FormIndex) or listed by the
+    passage in `common` ({form: the word's headword, with its macrons}), whose headword, folded as the
+    frequency list spells it, is among the commonest. A word reached by linking is not taken as common
+    where another headword differs from its own only in macrons (praelectio_homograph)."""
+    fields(passage, _PRAELECTIO_FIELDS, ('note', 'common'))
+    key = string(passage['id'])
+    require(re.fullmatch(r'[a-z][a-z0-9-]*', key) and where == key, f'{where}: the id must be the file\'s name')
+    require(isinstance(passage['order'], int), f'{key}: order must be a number')
+    for name in ('title', 'author', 'work', 'citation'):
+        require(string(passage[name]).strip(), f'{key}: empty {name}')
+    require(passage['kind'] in ('verse', 'prose'), f'{key}: kind must be verse or prose')
+    text, english = strings(passage['text'], f'{key}: text'), strings(passage['english'], f'{key}: english')
+    require(text and all(t.strip() for t in text), f'{key}: the text is empty or has an empty item')
+    require(len(text) == len(english), f'{key}: text has {len(text)} items and english {len(english)}; they must be the same number')
+    require(all(e.strip() for e in english), f'{key}: an item of english is empty')
+    require(isinstance(passage['checked'], dict) and passage['checked'].get('library'), f'{key}: checked must name the Latin Library file')
+    words, names, common = passage['words'], passage['names'], passage.get('common', {})
+    require(isinstance(words, list) and isinstance(names, list) and isinstance(common, dict), f'{key}: words and names must be lists, common a table')
+    glossed, named = {}, {}
+    for i, word in enumerate(words):
+        fields(word, ('forms', 'latin', 'english'), ('record',))
+        forms = strings(word['forms'], f'{key}: forms of {word.get("latin")}')
+        require(forms, f'{key}: {word["latin"]} has no forms')
+        require(string(word['latin']).strip() and string(word['english']).strip(), f'{key}: an entry of words lacks its Latin or English')
+        for form in forms:
+            require(form not in glossed, f'{key}: the form {form} is listed twice in words')
+            glossed[form] = i
+        if 'record' in word:
+            record = site['records'].get(word['record'])
+            require(record, f'{key}: {word["latin"]}: there is no record {word["record"]}')
+            head = form_key(term_head(word['latin']))
+            require(any(form_key(term_head(term['latin'])) == head for term in record['terms']),
+                    f'{key}: {word["latin"]}: the record {word["record"]} has no term {term_head(word["latin"])}')
+    for i, name in enumerate(names):
+        fields(name, ('form', 'english'))
+        require(name['form'] not in named and name['form'] not in glossed, f'{key}: the name {name["form"]} is listed twice')
+        named[string(name['form'])] = i
+    for form, lemma in common.items():
+        require(common_lemmas is None or praelectio_lemma(lemma) in common_lemmas,
+                f'{key}: common lists {form} as a form of {lemma}, which is not among the {PRAELECTIO_COMMON} commonest lemmas')
+        require(form not in glossed and form not in named, f'{key}: {form} is listed in common and in words or names')
+    used, unaccounted, lines = set(), [], []
+    forms = site['forms']
+    for item in text:
+        pieces = []
+        tokens = list(praelectio_tokens(item))
+        for n, (piece, is_word) in enumerate(tokens):
+            if not is_word:
+                if pieces and isinstance(pieces[-1], str):
+                    pieces[-1] += piece
+                else:
+                    pieces.append(piece)
+                continue
+            dotted = n + 1 < len(tokens) and tokens[n + 1][1] is False and tokens[n + 1][0].startswith('.')
+            tries = ([piece + '.'] if dotted else []) + [piece] + [piece[:-len(e)] for e in ('que', 'ne', 've')
+                                                                  if bare_key(piece).endswith(e) and len(piece) > len(e) + 1]
+            gloss = next((t for t in tries if t in glossed), None)
+            name = next((t for t in tries if t in named), None)
+            if gloss is not None:
+                used.add(gloss)
+                pieces.append([piece, glossed[gloss]])
+                continue
+            if name is not None:
+                used.add(name)
+                pieces.append([piece, None, named[name]])
+                continue
+            head, state = forms.resolve(piece)
+            listed = next((t for t in tries if t in common), None)
+            if listed is not None:
+                used.add(listed)
+                # Linked only where the builder's own choice is that very headword, macrons and all
+                # (dīcitur is dīcō's, not dicō's; ōre is ōs's, not os's).
+                safe = state == 'linked' and form_key(head.strip('.!?')) == form_key(common[listed])
+                pieces.append([piece, site['words'][head]['slug']] if safe else [piece])
+            elif state == 'linked' and common_lemmas is not None and praelectio_lemma(head) in common_lemmas and not praelectio_homograph(forms, head):
+                pieces.append([piece, site['words'][head]['slug']])
+            else:
+                unaccounted.append(piece)
+                pieces.append([piece])
+        lines.append(pieces)
+    require(common_lemmas is None or not unaccounted, f'{key}: words of the text not accounted for (in words, names, or common): {", ".join(dict.fromkeys(unaccounted))}')
+    unused = [f for f in list(glossed) + list(named) + list(common) if f not in used]
+    require(not unused, f'{key}: listed but not in the text: {", ".join(unused)}')
+    out = {'id': key, 'title': passage['title'], 'author': passage['author'], 'work': passage['work'],
+           'citation': passage['citation'], 'kind': passage['kind'], 'lines': lines, 'english': english,
+           'words': [[w['latin'], w['english'], w.get('record', '')] for w in words],
+           'names': [[n['form'], n['english']] for n in names]}
+    return out
+
+
+def praelectio_passages(root, site):
+    """Every passage of data/praelectio/, validated, in order."""
+    common_lemmas = praelectio_common_lemmas(root)
+    if not site['forms'].frequency:
+        # A copy of the sources without refs/ (the unit tests' copies): the words are read with the
+        # repository's frequency list, so that a passage is judged as the full build judges it.
+        site = dict(site, forms=FormIndex(site['records'], site['words'], ROOT))
+    passages = []
+    for path in sorted((Path(root) / 'data/praelectio').glob('*.json')):
+        passage = json.loads(path.read_text(encoding='utf-8'))
+        passages.append((passage.get('order'), praelectio_passage(passage, site, common_lemmas, path.stem)))
+    require(passages, 'Praelēctiō: no passages in data/praelectio/')
+    orders = [order for order, _ in passages]
+    require(len(set(orders)) == len(orders), 'Praelēctiō: two passages have the same order')
+    return [p for _, p in sorted(passages, key=lambda pair: pair[0])]
+
+
+def praelectio_data(root, site):
+    """assets/praelectio-data.js, from data/praelectio/: window.lexiconPraelectio = {passages: [...]}.
+    Each passage: id, title, author, work, citation, kind; lines, one per item of the text, each a list
+    of pieces: a string (what stands between words), [word] (a common word with no safe link), [word,
+    n] (glossed by words[n]), [word, slug] (a common word, linked to l/<slug>.html), or [word, null, n]
+    (the name names[n]); english, one per line; words, each [dictionary form, English in this passage,
+    record id or '']; names, each [form, English]."""
+    data = {'passages': praelectio_passages(root, site)}
+    return ('// Generated by scripts/build.py. Do not edit.\nwindow.lexiconPraelectio = '
+            + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
 
 def build_site(root=ROOT):
@@ -3783,7 +4297,7 @@ def build_site(root=ROOT):
         outputs[f'l/{info["slug"]}.html'] = render_word_page(head, info, site)
     outputs['practice.html'] = fill(root / 'src/practice.html', {
         'theme': THEME_INIT, 'app': app_head(''), 'header': site_header(''), 'footer': site_footer(''),
-        'gap_games': gap_game_links(gap_games(root), ' · ')})
+        'gap_games': gap_game_links(gap_games(root), ' · '), 'page_games': page_game_links(' · ')})
     outputs['hora.html'] = fill(root / 'src/hora.html', {'theme': THEME_INIT, 'app': app_head('')})
     # The gap games (Ubi est Theodōrus?, Quis pulsat?; 20 November 2026): pages that stand by themselves as the clock does.
     games = gap_games(root)
@@ -3799,6 +4313,7 @@ def build_site(root=ROOT):
     outputs['assets/chartae-data.js'] = chartae
     outputs.update(pictures)
     outputs['assets/practice-data.js'] = practice_data(site)
+    outputs.update(page_game_outputs(root, site))
     outputs['review.html'] = render_review_page(root, site)
     outputs['assets/review.js'] = (root / 'src/review.js').read_text(encoding='utf-8')
     outputs['sitemap.xml'] = render_sitemap(site, root)

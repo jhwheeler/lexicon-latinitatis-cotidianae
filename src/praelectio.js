@@ -49,6 +49,7 @@
       sortAsk: 'Quae verba nescīs? Tange.', marked: n => `${n} nōta ut ignōta`,
       sortGo: n => `Verba disce (${n})`, readNow: 'Statim lege', sorted: 'verba nōndum didicistī',
       setDone: (i, n) => `Pars ${i} ex ${n} perfecta.`, nextSet: 'Pars proxima', setOf: (i, n) => `pars ${i} ex ${n}`,
+      resume: (i, n) => `Perge: pars ${i} ex ${n}`, sortAgain: 'Verba dēnuō dīgere',
       words: n => `${n} ${n === 1 ? 'verbum' : 'verba'}`,
       left: n => `${n} omissa, quia jam tenēs aut nōvistī`,
       fresh: 'novus', learned: 'verba didicistī', read: 'lēctus',
@@ -69,6 +70,7 @@
       sortAsk: 'Which words don’t you know? Tap them.', marked: n => `${n} marked as unknown`,
       sortGo: n => `Learn the words (${n})`, readNow: 'Read it now', sorted: 'words not yet learned',
       setDone: (i, n) => `Set ${i} of ${n} done.`, nextSet: 'Next set', setOf: (i, n) => `set ${i} of ${n}`,
+      resume: (i, n) => `Go on: set ${i} of ${n}`, sortAgain: 'Sort the words again',
       words: n => `${n} ${n === 1 ? 'word' : 'words'}`,
       left: n => `${n} left out because you hold or know them`,
       fresh: 'new', learned: 'words learned', read: 'read',
@@ -108,7 +110,11 @@
   const state = id => {
     const s = own.p[id] && typeof own.p[id] === 'object' ? own.p[id] : {};
     const ints = v => (Array.isArray(v) ? v.filter(Number.isInteger) : []);
-    return own.p[id] = { sorted: !!s.sorted, unknown: ints(s.unknown), learned: !!s.learned, read: !!s.read, missed: ints(s.missed), line: Number.isInteger(s.line) ? s.line : 0 };
+    const words = (byId.get(id) || { words: [] }).words;
+    const fine = list => Array.isArray(list) && list.length && list.every(i => Number.isInteger(i) && words[i]);
+    const p = s.progress;
+    const progress = p && Array.isArray(p.sets) && p.sets.every(fine) && Number.isInteger(p.set) && p.sets[p.set] ? { sets: p.sets, set: p.set, missed: ints(p.missed) } : null;
+    return own.p[id] = { sorted: !!s.sorted, unknown: ints(s.unknown), learned: !!s.learned, read: !!s.read, missed: ints(s.missed), line: Number.isInteger(s.line) ? s.line : 0, progress };
   };
   const save = () => write(KEY.own, own);
   const byId = new Map(DATA.map(p => [p.id, p]));
@@ -166,13 +172,22 @@
       meta.append(' · ', st);
       item.append(meta);
       const acts = el('div', 'pacts');
-      const learn = el('button', 'ubtn' + (s.learned ? '' : ' main'), t(s.learned ? 'learnAgain' : 'learn'));
-      learn.type = 'button'; learn.dataset.act = 'learn';
-      learn.addEventListener('click', () => startSorting(passage.id));
+      const resuming = s.progress && !s.learned;
+      const learn = el('button', 'ubtn' + (s.learned ? '' : ' main'),
+        resuming ? t('resume', s.progress.set + 1, s.progress.sets.length) : t(s.learned ? 'learnAgain' : 'learn'));
+      learn.type = 'button'; learn.dataset.act = resuming ? 'resume' : 'learn';
+      learn.addEventListener('click', () => (resuming ? resumeRound(passage.id) : startSorting(passage.id)));
+      if (resuming) {
+        const again = el('button', 'ubtn', t('sortAgain'));
+        again.type = 'button'; again.dataset.act = 'learn';
+        again.addEventListener('click', () => startSorting(passage.id));
+        acts.append(again);
+      }
       const go = el('button', 'ubtn' + (s.learned ? ' main' : ''), t('toRead'));
       go.type = 'button'; go.dataset.act = 'read';
       go.addEventListener('click', () => openPassage(passage.id));
-      acts.append(learn, go);
+      acts.prepend(learn);
+      acts.append(go);
       item.append(acts);
       list.append(item);
     });
@@ -197,7 +212,13 @@
     if (!dialog.open) { try { dialog.showModal(); } catch (e) { dialog.setAttribute('open', ''); } }
     draw();
   }
+  // Cards stopped partway (closed, or straight to the passage): the sets and the set in hand are kept with
+  // the passage, so that the cards go on from that set; the sets finished stay finished.
   function closeRound(keep) {
+    if (!keep && round && (round.phase === 'cards' || round.phase === 'between')) {
+      state(round.id).progress = { sets: round.sets, set: round.set, missed: round.missed.slice() };
+      save();
+    }
     if (dialog.open) { try { dialog.close(); } catch (e) { dialog.removeAttribute('open'); } }
     document.documentElement.classList.remove('pgame-open');
     if (!keep) { round = null; keepRound(); }
@@ -221,10 +242,12 @@
     else if (round.phase === 'between') drawBetween();
     else drawCard();
   }
-  // The words to sort: one button for each word, a word that stands twice in the passage in two senses
-  // (mēnsa in Ovid, varius in Vergil) listed once and marked for both.
-  const sortList = passage => { const seen = new Set(); return asked(passage).filter(i => { const k = wordKey(passage.words[i]); return !seen.has(k) && seen.add(k); }); };
-  const sameWord = (passage, i) => asked(passage).filter(j => wordKey(passage.words[j]) === wordKey(passage.words[i]));
+  // The words to sort: one button for each headword, a word that stands twice in the passage in two
+  // senses (mēnsa in Ovid, varius in Vergil) listed once and marked for both.
+  // The headword alone, the first word of the dictionary form (the card's front keeps the whole form).
+  const headword = latin => latin.split(/[\s,(]/)[0];
+  const sortList = passage => { const seen = new Set(); return asked(passage).filter(i => { const k = headword(passage.words[i][0]); return !seen.has(k) && seen.add(k); }); };
+  const sameWord = (passage, i) => asked(passage).filter(j => headword(passage.words[j][0]) === headword(passage.words[i][0]));
   const sortCount = passage => `${t('words', sortList(passage).length)} · ${t('marked', sortList(passage).filter(i => round.marked.includes(i)).length)}`
     + (leftOut(passage) ? ` · ${t('left', leftOut(passage))}` : '');
   function drawSorting(passage) {
@@ -232,7 +255,7 @@
     const marked = new Set(round.marked);
     const words = sortList(passage);
     list.replaceChildren(...words.map(i => {
-      const b = el('button', 'sw', passage.words[i][0], 'la');
+      const b = el('button', 'sw', headword(passage.words[i][0]), 'la');
       b.type = 'button';
       b.dataset.word = i;
       b.setAttribute('aria-pressed', String(marked.has(i)));
@@ -263,6 +286,7 @@
     const marked = new Set(round.marked);
     asked(passage).forEach(i => { if (!marked.has(i)) own.known[wordKey(passage.words[i])] = 1; });
     s.sorted = true;
+    s.progress = null;
     s.unknown = round.marked.slice();
     s.learned = !marked.size;
     s.missed = [];
@@ -351,9 +375,17 @@
     keepRound();
     draw();
   }
+  function resumeRound(id) {
+    const p = state(id).progress;
+    if (!p) { startSorting(id); return; }
+    round = { id, phase: 'cards', marked: [], sets: p.sets, set: p.set, queue: p.sets[p.set].slice(), shown: false, held: [], missed: p.missed.slice(), undo: null };
+    keepRound();
+    openRound();
+  }
   function finishRound(id, missed) {
     const s = state(id);
     s.learned = true;
+    s.progress = null;
     s.missed = missed.slice();
     save();
     openPassage(id, true);
@@ -403,7 +435,7 @@
     const passage = current, s = state(passage.id), missed = new Set(s.missed);
     q('r-title').textContent = passage.title;
     q('r-by').textContent = `${passage.author}, ${passage.work}`;
-    q('r-cards').textContent = t(s.learned ? 'learnAgain' : 'learn');
+    q('r-cards').textContent = s.progress && !s.learned ? t('resume', s.progress.set + 1, s.progress.sets.length) : t(s.learned ? 'learnAgain' : 'learn');
     q('r-en').textContent = t(showEnglish ? 'enHide' : 'enShow');
     q('r-en').setAttribute('aria-pressed', String(showEnglish));
     const text = q('r-text');
@@ -455,7 +487,11 @@
     if (!s.missed.length) list.append(el('li', 'note', t('noMissed'), lang));
     q('r-list').hidden = !listable(passage).length || !listsSafe();
   }
-  q('r-cards').addEventListener('click', () => current && startSorting(current.id));
+  q('r-cards').addEventListener('click', () => {
+    if (!current) return;
+    const s = state(current.id);
+    if (s.progress && !s.learned) resumeRound(current.id); else startSorting(current.id);
+  });
   q('r-en').addEventListener('click', () => {
     showEnglish = !showEnglish;
     document.querySelectorAll('#r-text .en').forEach(p => { p.hidden = !showEnglish; });

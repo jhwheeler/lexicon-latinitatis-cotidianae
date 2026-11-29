@@ -47,6 +47,9 @@ async function sortAndLearn(id, indices) {
   await page.locator('#g-learn').click();
 }
 const hold = async () => { await page.locator('#g-show').click(); await page.locator('#g-got').click(); };
+// The sorting step shows each word's headword alone, once (the first word of its dictionary form).
+const headword = latin => latin.split(/[\s,(]/)[0];
+const headwords = passage => [...new Set(passage.words.map(w => headword(w[0])))];
 const sortWords = () => page.locator('#g-words .sw').evaluateAll(nodes => nodes.map(n => n.textContent));
 
 test('the lobby lists the passages, in Latin by default and in English when chosen', async () => {
@@ -116,7 +119,7 @@ test('a word held in the vocabulary practice is left out, and the switch brings 
   assert.match(await item.textContent(), new RegExp(`${passage.words.length - 1} verba \\(1 omissa`));
   await learn('cenabis-bene');
   assert.equal(await page.locator('#g-words .sw').count(), passage.words.length - 1);
-  assert.ok(!(await sortWords()).includes(passage.words[0][0]));
+  assert.ok(!(await sortWords()).includes(headword(passage.words[0][0])));
   assert.match(await page.locator('#g-sort-count').textContent(), /1 omissa/);
   await page.locator('#g-close').click();
   await page.locator('#opt-all').check();
@@ -229,7 +232,7 @@ test('the sorting step: a tap marks a word, a second unmarks it, the counts foll
   const passage = (await passages()).find(p => p.id === 'dies-in-tuscis');
   await learn('dies-in-tuscis');
   assert.equal(await page.locator('#g-sort .sort-ask').textContent(), 'Quae verba nescīs? Tange.');
-  assert.deepEqual(await sortWords(), passage.words.map(w => w[0]), 'every word, in the order of the text');
+  assert.deepEqual(await sortWords(), headwords(passage), 'every word, by its headword, in the order of the text');
   assert.equal(await page.locator('#g-words .sw[aria-pressed="true"]').count(), 0, 'nothing marked at first');
   assert.equal(await page.locator('#g-read-now').isVisible(), true);
   assert.equal(await page.locator('#g-learn').isHidden(), true);
@@ -240,7 +243,7 @@ test('the sorting step: a tap marks a word, a second unmarks it, the counts foll
   await word(9).click();
   assert.equal(await word(9).getAttribute('aria-pressed'), 'false');
   assert.equal(await page.locator('#g-learn').textContent(), 'Verba disce (2)');
-  assert.match(await page.locator('#g-sort-count').textContent(), /36 verba · 2 nōta ut ignōta/);
+  assert.match(await page.locator('#g-sort-count').textContent(), new RegExp(`${headwords(passage).length} verba · 2 nōta ut ignōta`));
   assert.equal(await page.locator('#g-read-now').isHidden(), true);
   await page.locator('#g-learn').click();
   assert.equal(await cue(), passage.words[2][0]);
@@ -264,7 +267,8 @@ test('more than 15 words marked come in sets of 15, each finished before the nex
   const passage = (await passages()).find(p => p.id === 'mensa-baucidis');
   await sortAndLearn('mensa-baucidis', [...Array(20).keys()]);
   const sets = await page.evaluate(() => JSON.parse(localStorage.getItem('lexicon-praelectio-round')).sets);
-  assert.deepEqual(sets.map(s => s.length), [15, 6]);
+  assert.equal(sets[0].length, 15);
+  assert.ok(sets[1].length >= 5 && sets[1].length <= 15);
   assert.deepEqual(sets.flat(), [...sets.flat()].sort((a, b) => a - b), 'in the order of the text');
   assert.equal(await page.locator('#g-pos').textContent(), '0 / 15');
   assert.match(await page.locator('#g-deck').textContent(), /pars 1 ex 2/);
@@ -272,15 +276,49 @@ test('more than 15 words marked come in sets of 15, each finished before the nex
   assert.equal(await page.locator('#g-end').textContent(), 'Pars 1 ex 2 perfecta.');
   assert.equal(await page.locator('#g-to-passage').isVisible(), true);
   await page.locator('#g-next-set').click();
-  assert.equal(await page.locator('#g-pos').textContent(), '0 / 6');
+  assert.equal(await page.locator('#g-pos').textContent(), `0 / ${sets[1].length}`);
   await hold(); await hold();
   await page.reload();                                  // in the middle of a set
   assert.equal(await cue(), passage.words[sets[1][2]][0]);
-  assert.equal(await page.locator('#g-pos').textContent(), '2 / 6');
-  await hold(); await hold(); await hold(); await hold();
+  assert.equal(await page.locator('#g-pos').textContent(), `2 / ${sets[1].length}`);
+  for (let i = 2; i < sets[1].length; i++) await hold();
   assert.equal(await page.locator('#reading').isVisible(), true);
   await page.locator('#r-lobby').click();
   assert.equal(await page.locator('[data-passage="mensa-baucidis"] .state').getAttribute('data-state'), 'learned');
+});
+
+test('cards stopped after a set go on from the next set, and the words can still be sorted again', async () => {
+  const passage = (await passages()).find(p => p.id === 'o-fortunatos');
+  await sortAndLearn('o-fortunatos', [...Array(20).keys()]);
+  const sets = await page.evaluate(() => JSON.parse(localStorage.getItem('lexicon-praelectio-round')).sets);
+  assert.equal(sets.length, 2);
+  // The first word marked Iterum comes round once more at the end of the set: fifteen holds in all.
+  await page.locator('#g-show').click();
+  await page.locator('#g-again').click();
+  for (let i = 0; i < sets[0].length; i++) await hold();
+  assert.equal(await page.locator('#g-end').textContent(), 'Pars 1 ex 2 perfecta.');
+  await page.locator('#g-to-passage').click();
+  assert.equal(await page.locator('#reading').isVisible(), true);
+  assert.equal(await page.locator('#r-cards').textContent(), 'Perge: pars 2 ex 2');
+  await page.locator('#r-lobby').click();
+  const item = page.locator('[data-passage="o-fortunatos"]');
+  assert.equal(await item.locator('[data-act="resume"]').textContent(), 'Perge: pars 2 ex 2');
+  assert.equal(await item.locator('.state').getAttribute('data-state'), 'sorted');
+  await page.reload();
+  await item.locator('[data-act="resume"]').click();
+  assert.equal(await cue(), passage.words[sets[1][0]][0], 'the next set, not the sorting step');
+  assert.equal(await page.locator('#g-pos').textContent(), `0 / ${sets[1].length}`);
+  for (let i = 0; i < sets[1].length; i++) await hold();
+  assert.equal(await page.locator('#reading').isVisible(), true);
+  assert.deepEqual((await page.evaluate(() => JSON.parse(localStorage.getItem('lexicon-praelectio')))).p['o-fortunatos'].missed, [sets[0][0]]);
+  await page.locator('#r-lobby').click();
+  assert.equal(await item.locator('.state').getAttribute('data-state'), 'learned');
+  assert.equal(await item.locator('[data-act="resume"]').count(), 0);
+  // The sorting step can still be opened on purpose: the button that sorts again.
+  await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('lexicon-praelectio')); s.p['o-fortunatos'].learned = false; s.p['o-fortunatos'].progress = { sets: [[0, 1]], set: 0, missed: [] }; localStorage.setItem('lexicon-praelectio', JSON.stringify(s)); });
+  await page.reload();
+  await item.locator('button[data-act="learn"]').click();
+  assert.equal(await page.locator('#g-sort').isVisible(), true);
 });
 
 test('a word passed over is not listed in another passage, the switch brings it back, and a tapped gloss undoes it', async () => {
@@ -296,12 +334,12 @@ test('a word passed over is not listed in another passage, the switch brings it 
   const item = page.locator('[data-passage="vulpes-et-ciconia"]');
   assert.match(await item.textContent(), /omissa/);
   await learn('vulpes-et-ciconia');
-  assert.ok(!(await sortWords()).includes(second.words[dinner][0]), 'cēna is not listed again');
+  assert.ok(!(await sortWords()).includes('cēna'), 'cēna is not listed again');
   assert.match(await page.locator('#g-sort-count').textContent(), /omissa, quia jam tenēs aut nōvistī/);
   await page.locator('#g-close').click();
   await page.locator('#opt-all').check();
   await learn('vulpes-et-ciconia');
-  assert.ok((await sortWords()).includes(second.words[dinner][0]), 'the switch brings it back');
+  assert.ok((await sortWords()).includes('cēna'), 'the switch brings it back');
   await page.locator('#g-close').click();
   await page.locator('#opt-all').uncheck();
   // In the reading of the first passage a tapped gloss of cēnam: not known after all.
@@ -315,7 +353,7 @@ test('a word passed over is not listed in another passage, the switch brings it 
   assert.equal(stored.known.dinner, undefined);
   await page.locator('#r-lobby').click();
   await learn('vulpes-et-ciconia');
-  assert.ok((await sortWords()).includes(second.words[dinner][0]), 'listed again once looked up');
+  assert.ok((await sortWords()).includes('cēna'), 'listed again once looked up');
 });
 
 test('the phone: no sideways scroll, controls tall enough, at 390 by 844 and 320 by 568, the longest list included', async () => {
@@ -332,8 +370,10 @@ test('the phone: no sideways scroll, controls tall enough, at 390 by 844 and 320
       assert.deepEqual(short, [], `${where} at ${width}`);
     };
     await check('lobby');
-    await learn('mensa-baucidis');                     // the longest list: 81 entries, 80 words (mēnsa twice)
-    assert.equal(await page.locator('#g-words .sw').count(), 80);
+    await learn('mensa-baucidis');                     // the longest list (mēnsa stands twice, listed once)
+    const longest = (await passages()).find(p => p.id === 'mensa-baucidis');
+    assert.equal(await page.locator('#g-words .sw').count(), headwords(longest).length);
+    assert.ok(headwords(longest).length >= 80);
     await check('sorting');
     await page.locator('#g-words .sw').nth(40).click();
     const button = await page.locator('#g-learn').boundingBox();

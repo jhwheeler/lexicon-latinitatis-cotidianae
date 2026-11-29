@@ -23,16 +23,21 @@ passage (*Lege*, or *Ad locum ipsum* from the cards) and take the cards again la
 - **The sorting step** (added the same day; the coordinating session's design, for Jack to judge: a
   first round of 19 to 81 cards was the dullness Jack asked these games to end, and most of a
   passage's words a classicist knows at sight). Choosing *Verba* opens the passage's words on one
-  screen, in the round's layer: each word's dictionary form as a button (44px or more, wrapping in
+  screen, in the round's layer: each word's headword alone as a button (the first word of its
+  dictionary form; the card's front keeps the whole form; since the second review the same day) (44px or more, wrapping in
   rows), nothing marked at first; a tap marks it unknown (bold, framed in red, on the pale red tint,
   with a question mark), a second tap unmarks it; the line under the question counts the words, the
   marked ones, and those left out. At the foot, *Verba disce (N)* / "Learn the words (N)" when any is
-  marked, *Statim lege* / "Read it now" when none is. A word standing twice in a passage in two senses
-  (*mēnsa* in Ovid) is one button, and marking it makes both senses cards.
+  marked, *Statim lege* / "Read it now" when none is. A headword standing twice in a passage in two
+  senses (*mēnsa* in Ovid, *varius* in Vergil) is one button, and marking it makes both senses cards.
 - **Sets**: only the marked words become cards, in the order of the text, in sets of at most `SET` =
   15 (my number), each finished before the next; between sets *Pars 1 ex 2 perfecta.* with *Pars
   proxima* / "Next set" and *Ad locum ipsum* / "Straight to the passage". *Iterum* and *Redī* work
-  within a set as before.
+  within a set as before. Cards stopped partway (closed, or straight to the passage) are kept with the
+  passage (`progress`: the sets, the set in hand, the words marked *Iterum*); the lobby and the reading
+  then offer *Perge: pars 2 ex 3* / "Go on: set 2 of 3", which starts the unfinished set from its
+  beginning, the sets finished staying finished, and *Verba dēnuō dīgere* / "Sort the words again" opens
+  the sorting step on purpose.
 - **Known words, remembered across passages** (`known` in `lexicon-praelectio`, keyed by the record
   id, or by `la:` and the dictionary form where there is no record). A word not marked when the
   sorting is done is known at once. A word marked unknown becomes known when the passage is marked
@@ -59,7 +64,7 @@ passage (*Lege*, or *Ad locum ipsum* from the cards) and take the cards again la
   6. *Diēs in Tuscīs*, Plin. Ep. 9.36.1–2 (waking, the shutters closed, thinking, dictating: daily routine).
   7. *Ō rūs, quandō ego tē adspiciam*, Hor. S. 2.6.60–76 (the country supper of beans and greens and
      the talk after it).
-  8. *Mēnsa Baucidis*, Ov. M. 8.660–678 (the old woman laying the table: the kitchen, the garden,
+  8. *Mēnsa Baucidis*, Ov. Met. 8.660–678 (the old woman laying the table: the kitchen, the garden,
      the orchard; the passage richest in the words of the house).
   9. *Ō fortūnātōs nimium*, Verg. G. 2.458–474 (the farmers' life; Vergil of the quality Jack wants).
   No war narrative. Seneca's baths, Cato 143, and Pliny 1.6 were left for a later set; Pliny 1.6 (the
@@ -79,7 +84,7 @@ passage (*Lege*, or *Ad locum ipsum* from the cards) and take the cards again la
   so it cannot say which is common; `praelectio_homograph`). Otherwise the passage lists the form in
   `common` with its headword as the lexicon writes it (`"dīcitur": "dīcō"`); the builder checks that
   the headword is among the 300, and links the word only if the builder's own choice for it is that
-  very headword, macrons and all. 40 forms are so listed across the nine passages, each written and
+  very headword, macrons and all. 39 forms are so listed (40 before *tenērī* got an entry) across the nine passages, each written and
   checked by me (*mī*, *tuī*, *dabo*, *quod*, *quem*, *quam*, *quibus*, *haec*, *huic*, *hunc*, *ab*,
   *sine*, *ōre*, *ō*, *deum*, *eōdem*, …). The rule was not loosened anywhere: when the homograph
   guard came in, *māla* (apples) stopped counting as *malus* and got an entry.
@@ -102,7 +107,7 @@ passage (*Lege*, or *Ad locum ipsum* from the cards) and take the cards again la
 - **The place in a passage** is the first line at the top of the screen, kept as the reader scrolls;
   the address names the passage (`#mensa-baucidis`), so a reload or a link opens it at that line.
 - **Storage keys**: `lexicon-praelectio` `{all, known, p: {id: {sorted, unknown, learned, read,
-  missed, line}}}` and `lexicon-praelectio-round` (the sorting or the set in progress, with its time;
+  missed, line, progress}}}` and `lexicon-praelectio-round` (the sorting or the set in progress, with its time;
   taken up for 12 hours, as the practice's round is, and opened again by itself on reload).
 - **The interface's Latin** is mine and awaits Jack's review, apart from the practice's *Iterum*,
   *Teneō*, *Redī*, *Respōnsum ostende*, *Exī*, his approved *In lexicō aperī*, and the clock's
@@ -111,7 +116,7 @@ passage (*Lege*, or *Ad locum ipsum* from the cards) and take the cards again la
   *novus*, *verba didicistī*, *lēctus*; *Verba*, *Verba iterum*, *Lege*; *Ad locum ipsum*; *Verbum N
   ex M*; *Quae verba nescīs? Tange.*; *N nōta ut ignōta*; *Verba disce (N)*; *Statim lege*; *verba
   nōndum didicistī*; *Pars N ex M perfecta.*; *Pars proxima*; *pars N ex M*; *Etiam verba quae jam teneō
-  aut nōvī rogā*; *N omissa, quia jam tenēs aut nōvistī*; *Anglicē ostende / cēlā*; *Lēctum notā*, *Lēctum*; *Verba repetenda*; *Nūllum verbum iterum
+  aut nōvī rogā*; *N omissa, quia jam tenēs aut nōvistī*; *Perge: pars N ex M*; *Verba dēnuō dīgere*; *Anglicē ostende / cēlā*; *Lēctum notā*, *Lēctum*; *Verba repetenda*; *Nūllum verbum iterum
   rogātum est*; *Haec verba indicibus meīs adde*; *Additum indicibus tuīs*; *Indicēs servārī nōn
   potuērunt*; *Ad omnēs locōs*; *Nūllum verbum rogandum*.
 - **The translations** are mine, made from the Latin, plain, with the serial comma.
@@ -119,7 +124,7 @@ passage (*Lege*, or *Ad locum ipsum* from the cards) and take the cards again la
 ## Sources, and how the Latin was checked
 
 - Verse: `/home/claude/latinitas/src/carmina.md` (Catull. 13, Mart. 10.47) and `carmina-excerpta.md`
-  (Hor. S. 2.6.60–76 from *Hoc erat in vōtīs*; Ov. M. 8.660–678 from *Baucis et Philēmōn*; Verg. G.
+  (Hor. S. 2.6.60–76 from *Hoc erat in vōtīs*; Ov. Met. 8.660–678 from *Baucis et Philēmōn*; Verg. G.
   2.458–474), copied by a script from their code blocks, macrons and all. Phaedrus: only the lines
   marked `~` after "Phaedrus fābulam sīc narrat" in `fabulae-aesopiae.txt` (Müller's Teubner text,
   Leipzig 1876, as on Perseus, which that file follows); the father's retelling above them was not
@@ -154,30 +159,70 @@ passage (*Lege*, or *Ad locum ipsum* from the cards) and take the cards again la
   record writes *lārdum* (bacon, with a note against Traupman's *lardum*), and Lewis & Short has
   *lārĭdum*, "and sync. *lardum*", so the a is long. I wrote *lārdō*. The metre cannot decide (the
   syllable is heavy by position). **For Jack**: the collection may want the same correction.
-- Counts: 9 passages (7 verse, 2 prose), 768 words of Latin, 398 word entries (338 with a record),
-  15 names, 40 common forms listed.
+- Counts: 9 passages (7 verse, 2 prose), 768 words of Latin, 403 word entries (323 with a record),
+  15 names, 39 common forms listed.
 
 | Passage | Words | Entries | With a record |
 | --- | --- | --- | --- |
-| Catull. 13 | 76 | 24 | 22 |
-| Mart. 10.47 | 67 | 33 | 31 |
-| Phaedr. 1.26 | 68 | 34 | 31 |
-| Phaedr. 1.13.1–12 | 72 | 36 | 33 |
+| Catull. 13 | 76 | 25 | 23 |
+| Mart. 10.47 | 67 | 33 | 26 |
+| Phaedr. 1.26 | 68 | 35 | 29 |
+| Phaedr. 1.13.1–12 | 72 | 36 | 29 |
 | Cic. Fam. 14.20 | 53 | 19 | 18 |
-| Plin. Ep. 9.36.1–2 | 88 | 36 | 33 |
-| Hor. S. 2.6.60–76 | 116 | 61 | 48 |
-| Ov. M. 8.660–678 | 122 | 81 | 59 |
+| Plin. Ep. 9.36.1–2 | 88 | 38 | 35 |
+| Hor. S. 2.6.60–76 | 116 | 61 | 45 |
+| Ov. Met. 8.660–678 | 122 | 82 | 55 |
 | Verg. G. 2.458–474 | 106 | 74 | 63 |
+
+## The independent check, and what was changed after it (29 November 2026)
+
+An independent checker read all nine passages (768 words against the Latin Library, 104 lines
+scanned, all the entries, all 112 items of English). It found the macrons sound and confirmed *lārdō*
+(Lewis & Short *lārĭdum*, de Vaan "lāridum … lārdum"). Changed after its findings, as vetted by the
+coordinating session:
+
+- **Pliny's English** was reversed: *nōn oculōs animō sed animum oculīs sequor* is "I do not follow my
+  eyes with my mind but my mind with my eyes".
+- **Phaedr. 1.26.4** now reads *līquidam*: *prior invītāsse et illī in patinā liquidam* does not scan
+  as a senarius with a short first i, and Lewis & Short s.v. *liquidus* gives the first syllable "long
+  in Lucr. 1, 349; 3, 427". The entry's English says so. **For Jack**: his collection
+  (`fabulae-aesopiae.txt`) prints *liquidam* and wants the same change.
+- **English lines**: in verse each item of English now renders its own line as nearly as English
+  allows. Moved: Phaedr. 1.13.3–4 (*celsā residēns arbore* is line 4), Phaedr. 1.26.3–4, 7–8, and 10
+  (the one licking the flagon is the fox, *quae*), Catull. 13.11–12, Hor. S. 2.6.68–69 and 72–73, Ov.
+  Met. 8.660–661, Verg. G. 2.458–459.
+- **Records taken off** because their English headword would mislead about this passage's sense:
+  *ingrātus* (grateful), *relicta* (abandon), *prior* in the raven fable (former of two), *Summum*
+  (extreme), *torquet* (twist), *pertinet* (extend, reach), *super* in Ovid (over), *leviter*
+  (slightly); and, on my second reading by the same test, *parta* (produce, yield), *raptum* (rob),
+  *ēmīsit* (throw), *paenitentiā* (I'm sorry), *prout* (depend), *rāra* (few), *aequō* (fair, just),
+  *sincērae* (sincere), *fabricāta* (assemble), *oritur* (rise, of a river). A unit test keeps them off
+  (`MISLEADING`, by passage and form, with the crater, money, and "far, much" taken off before).
+- **Entries for common words in an uncommon sense**, each sense read in Lewis & Short: *contrā* "in
+  return" (Catull. 13; L&S "of reciprocal actions, = vicissim, in turn, in return"), *diē* "daylight"
+  (Plin.; L&S *dies* "light of day, daylight"), *tenērī* "be held in the mind" (Plin.; L&S *teneo* "of
+  memory"; no longer among the common forms), and *pōnō* "serve" (*posuisse*, *posuit* in Phaedr. 1.26;
+  *pōnit*, *pōnitur* in Ovid; L&S "to serve up, set before one at table").
+- *plūrēs* now has the dictionary form *plūs, plūris n. (pl. plūrēs, plūra)*; Ovid is cited *Ov. Met.*,
+  as the lexicon cites him; the unsourced note on Martial's *faciant* is gone.
+- The entries of every passage are now in the order of the text (the new ones had gone to the end), and
+  a unit test holds them there, since the sorting step and the cards follow that order.
+- New unit tests for what slipped through: the entries in the order of the text with their forms
+  standing in it, macrons and all; a verse passage's line count equal to its citation's span; no entry
+  with a record known to mislead in its passage.
 
 ## Doubtful or unverified, plainly
 
-- The `record` of an entry is the lexicon's record of that word in this sense or its nearest; some
-  nearest senses are loose and want Jack's eye: *ingrātus* under "grateful", *convīctus* under
-  "society", *pariō* under "produce, yield" (here "gain"), *relinquō* under "abandon" (here
-  "bequeath"), *rapiō* under "rob" (here "snatch"), *ēmittō* under "throw" (here "let fall"),
-  *torqueō* under "twist" (here "torment"), *paenitentia* under "I'm sorry", *pertineō* under "extend,
-  reach" (here "concern"), *lībō* under "pour a libation", *prout* under "depend", *testūdō* under
-  "tortoise" (here tortoiseshell), *varius* under "colourful" (here "inlaid"), *vīctus* under "life".
+- **The Phaedrus text** was copied from Jack's `fabulae-aesopiae.txt` in the latinitas repository,
+  which says it follows Lucian Müller's Teubner (Leipzig 1876) as on Perseus. Neither the checker nor I
+  could see Müller or Perseus: the six readings of 1.13 and the one of 1.26 recorded against the Latin
+  Library all scan and look like readings, but no second source confirmed them, and whether Müller
+  prints *vulpis* or *vulpēs* in the verses is unchecked.
+
+- The `record` of an entry is the lexicon's record of that word in this sense or its nearest. The
+  loose ones that remain, judged not to mislead: *convīctus* under "society", *lībō* under "pour a
+  libation", *testūdō* under "tortoise" (here tortoiseshell), *varius* under "colourful" (here
+  "inlaid"), *vīctus* under "life", *solūtus* under "loose" (here "set free").
   Where no record was near enough I gave none (*crātēr*, the record being the volcano's; *argentum*,
   the record being money; *palma*, *massa*, *testa*, *canistrum*, *voluntās*, *libīdō*, and others).
 - *ūvēscō*: Lewis & Short leaves the e unmarked; I wrote *ūvēscō* by the rule for inchoatives, as the
@@ -214,6 +259,10 @@ the passage's own entries and names take precedence, so none of them shows here:
 - **Venerēs → venus.** *Venerēs* (Catull. 13.12, the Venuses) resolves to *venus* in the record
   "sex (intercourse)", since the lexicon has no record of the goddess's name. A capitalised *Venus* in
   any example will go there.
+- **dī, deōs, deum, deī → the record `god`.** The checker found that the linker gives these forms of
+  the pagan gods (Catull. 13.2 and 13, Ov. Met. 8.660, Hor. S. 2.6.65, Verg. G. 2.473) to the record
+  `god`, whose term is the Christian *Deus*. Here *dī* and *deōs* are common words and link to that
+  page; a record for the gods of the poets, or a word page that holds both, would put it right.
 I did not search the lexicon's own pages for each instance; the resolutions above are the builder's
 for these forms, and the same forms in the records' examples resolve the same way.
 
@@ -224,7 +273,8 @@ for these forms, and the same forms in the records' examples resolve the same wa
   then passage game"): the words of a short classical passage as cards (Latin to English), then the
   passage, every word glossed at a tap. A sorting step comes first (the coordinating session's design):
   the passage's words on one screen, the reader tapping those he does not know; only those become
-  cards, in sets of at most 15 (`SET`); a word not tapped is remembered as known (`known`, by record id
+  cards, in sets of at most 15 (`SET`), and cards stopped partway go on from the unfinished set
+  (`progress`); the sorting step shows headwords, the cards whole dictionary forms; a word not tapped is remembered as known (`known`, by record id
   or dictionary form) and not listed in another passage, and a word looked up in the reading is
   taken out of it again. **Classical texts only, nothing composed or adapted** (Jack:
   "reading non classical, especially composed, texts is not great"). Each passage's text is copied
@@ -252,7 +302,7 @@ for these forms, and the same forms in the records' examples resolve the same wa
 Martial 10.47, two fables of Phaedrus, Cicero's letter to Terentia about the bath at Tusculum, Pliny's
 morning in Tuscany, Horace's country supper, Baucis laying the table, and Vergil's fortunate farmers).
 Pick one, and first its words that are not among the 300 commonest of Latin are listed on one
-screen: tap those you do not know. Only those come as cards, in sets of at most 15; the words you
+screen, by their headwords: tap those you do not know. Only those come as cards, in sets of at most 15 (stop after a set and the cards go on from the next one later); the words you
 pass over count as known and are not listed again in another passage (unless you look one up in a
 reading, or ask for every word with the switch). A card has the dictionary form on the front; on the back what it means in this passage, the line or clause it stands
 in, and its entry; *Iterum* brings a word round again in the same sitting, *Teneō* puts it away,

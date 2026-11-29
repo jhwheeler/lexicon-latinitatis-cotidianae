@@ -3,15 +3,236 @@
 <html lang="la" data-theme="light">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
 <title>{{title}}</title>
+<meta name="description" content="The riddles of Symphosius, three hexameters each, on everyday things: read the riddle and guess the word.">
 <link rel="canonical" href="{{canonical}}">
+<meta name="theme-color" content="#f2f0eb">
 {{theme}}
+<script>
+/* The game's theme is the lexicon's, set above as on every page: light unless the reader chose dark
+   there, whatever the system prefers. The browser's bar takes the colour of the ground, as in the clock. */
+if (document.documentElement.dataset.theme === 'dark') document.querySelector('meta[name="theme-color"]').content = '#141311';
+</script>
 {{app}}
+<style>
+/* Aenigmata (29 November 2026): the riddles of Symphosius, one on the screen, to be guessed and typed.
+   The page stands by itself and is dressed as the gap games are (src/lacunae.html), which are dressed
+   as the clock: the Minium colours of src/styles.css under the same names, copied here, the page on
+   --ground and the cards on --card; ink for the text and the main button, red for the rubrics, the
+   control in use, and a wrong answer (--rubric for words, --accent for marks), lapis for a right answer.
+   No other colour. Right, wrong, macrons missing, and shown differ in more than colour: a tick, a
+   cross, or a macron in the message, and a solid, dashed, double, or dotted rule under the field, the
+   shown answer in italic; in the list a solved riddle has a tick and its answer, a shown one a dotted
+   rule and a dash. The faces are the lexicon's: Alegreya Sans for controls and counters, Lexicon Serif
+   for the verse and the answer, its small capitals for the rubrics. A long line wraps with a hanging
+   indent, as verse is printed, and never scrolls sideways. Which element takes which face, and the
+   whole layout, are Claude's choices, for Jack to judge. The page asks nothing of other sites. */
+@font-face{font-family:"Lexicon Serif";src:url(assets/fonts/lexicon-serif-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Lexicon Serif";src:url(assets/fonts/lexicon-serif-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Lexicon Serif";src:url(assets/fonts/lexicon-serif-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(assets/fonts/alegreya-sans-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(assets/fonts/alegreya-sans-500.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+:root{
+  color-scheme:light;
+  --paper:#ffffff; --ink:#141414; --soft:#3d3d3d; --muted:#666666; --hair:#dadada; --rule:#141414;
+  --rubric:#b0171f; --accent:#b0171f; --mark:#fbe1dd; --ground:#f2f0eb; --card:#ffffff;
+  --lapis:#24457a; --lapis-soft:#e1e8f3;
+  --serif:"Lexicon Serif","Gentium Book Plus",Gentium,"Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:"Alegreya Sans","Gill Sans","Segoe UI",system-ui,sans-serif;
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#1c1b19; --ink:#e4dfd6; --soft:#c7c1b6; --muted:#9e988d; --hair:#3a3733; --rule:#615c54;
+  --rubric:#d8d1c4; --accent:#d4968a; --mark:#59482a; --ground:#141311; --card:#24221f;
+  --lapis:#9db4d6; --lapis-soft:#2a3345;
+}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--ground);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.4;
+  font-feature-settings:"locl" 0;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ground)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ground);border-bottom:1px solid var(--hair)}
+.top-in{max-width:600px;margin:0 auto;height:52px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px;
+  padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.icon-btn{width:44px;height:44px;display:grid;place-items:center;border:0;background:none;border-radius:8px;color:var(--ink)}
+.icon-btn:hover{background:var(--card)}
+.top h1{margin:0;font-size:1.25rem;font-weight:500;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tally{margin:0;font:400 1rem/1.2 var(--sans);color:var(--muted);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+
+main{max-width:600px;margin:0 auto;padding-block:16px 40px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-bottom:max(40px,env(safe-area-inset-bottom,0px));
+  display:flex;flex-direction:column;gap:14px}
+
+.card{background:var(--card);border:1px solid var(--hair);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.eyebrow{margin:0;font:400 1.1rem/1.2 var(--serif);font-variant-caps:all-small-caps;letter-spacing:.07em;color:var(--rubric)}
+.task{margin:0;font-size:1rem;color:var(--muted);font-style:italic}
+
+/* the verse: each line its own paragraph; a line too long for the screen wraps under a hanging indent */
+.verse{margin:0;display:flex;flex-direction:column;gap:2px}
+.verse p{margin:0;font-size:1.22rem;line-height:1.45;padding-left:1.3em;text-indent:-1.3em;overflow-wrap:break-word}
+.verse a{color:inherit;text-decoration:underline;text-decoration-color:var(--hair);text-decoration-thickness:1px;text-underline-offset:.18em}
+.verse a:hover{text-decoration-color:var(--accent)}
+
+.answer-row{display:flex;flex-direction:column;gap:6px}
+.answer-row label{font:400 1rem/1.2 var(--sans);color:var(--muted)}
+#answer{width:100%;height:52px;padding:0 .4em;border:0;border-bottom:2px solid var(--muted);border-radius:6px 6px 0 0;
+  background:var(--ground);color:var(--ink);font:400 1.2rem/1.2 var(--serif)}
+#answer[readonly]{cursor:default}
+#answer.right{color:var(--lapis);font-weight:700;background:var(--lapis-soft);border-bottom:2px solid var(--lapis)}
+#answer.wrong{color:var(--rubric);border-bottom:2px dashed var(--accent)}
+#answer.apex{color:var(--rubric);border-bottom:4px double var(--accent)}
+#answer.shown{color:var(--soft);font-style:italic;background:transparent;border-bottom:2px dotted var(--muted)}
+@keyframes nudge{0%,100%{transform:translateX(0)}30%{transform:translateX(-3px)}70%{transform:translateX(3px)}}
+@media (prefers-reduced-motion:no-preference){#answer.fresh{animation:nudge .25s ease-in-out}}
+.pattern{margin:0;font-size:1.15rem;letter-spacing:.12em;color:var(--soft);min-height:1.4em;overflow-wrap:anywhere}
+.was{margin:0;font-size:1rem;color:var(--rubric);text-decoration:line-through;text-decoration-color:var(--accent)}
+
+.message{margin:0;min-height:1.5em;font-size:1.05rem}
+.message .v svg{display:inline-block;width:.85em;height:.85em;margin-right:.3em;vertical-align:-.06em}
+.message.good{color:var(--lapis);font-weight:600}
+.message.bad,.message.apex{color:var(--rubric)}
+.message.bad svg,.message.apex svg{color:var(--accent)}
+
+.controls{display:flex;flex-wrap:wrap;gap:8px}
+.ubtn{min-height:52px;padding:0 16px;border:1px solid var(--rule);background:none;border-radius:8px;color:var(--ink);font:400 1.0625rem/1.2 var(--sans)}
+.ubtn.main{background:var(--ink);border-color:var(--ink);color:var(--paper);font-weight:500}
+.keys{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.keys-label{font:400 1rem/1.2 var(--sans);color:var(--muted);margin-right:4px}
+.keys button{width:44px;height:44px;border:1px solid var(--hair);background:var(--ground);border-radius:8px;font-size:1.2rem}
+
+/* the solution, once the riddle is answered or shown */
+.solution{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--hair);padding-top:12px}
+.solution p{margin:0}
+.sol-head{font-size:1.35rem;line-height:1.3}
+.sol-title{font-weight:700}
+.sol-form{color:var(--soft)}
+.label{font:400 .95rem/1.2 var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--rubric);margin-right:.35em}
+.sol-tr{font-size:1.05rem}
+.sol-note{font-size:1rem;color:var(--soft)}
+.entry{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font:400 1.0625rem/1.2 var(--sans);text-decoration-color:var(--accent);text-underline-offset:.2em;align-self:flex-start}
+
+/* the list of every riddle: a solved one with a tick and its answer, a shown one with a dash under a dotted rule */
+.ref{background:var(--card);border:1px solid var(--hair);border-radius:12px;padding:0 16px}
+.ref summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:400 1.0625rem/1.2 var(--sans)}
+.list{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(8.5em,1fr));gap:6px}
+.list button{width:100%;min-height:44px;padding:4px 8px;border:1px solid var(--hair);background:var(--ground);border-radius:8px;
+  display:flex;align-items:center;gap:6px;text-align:left;font:400 1rem/1.15 var(--serif);color:var(--soft)}
+.list button[aria-current="true"]{border-color:var(--accent);color:var(--ink)}
+.list .num{font-variant-caps:all-small-caps;letter-spacing:.05em;color:var(--rubric);min-width:2.6em}
+.list .what{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1}
+.list .mark{display:inline-flex;width:.9em;flex:none}
+.list .mark svg{width:.9em;height:.9em;display:block}
+.list .solved .mark{color:var(--lapis)}
+.list .solved .what{color:var(--ink)}
+.list .shown{border-bottom:2px dotted var(--muted)}
+.list .shown .mark{color:var(--muted)}
+
+.grp{display:flex;flex-direction:column;gap:4px;padding:0 2px}
+.grp h2{margin:0 0 3px;font:400 1.1rem/1.1 var(--serif);font-variant-caps:small-caps;letter-spacing:.05em;color:var(--rubric)}
+.opt{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center;min-height:44px;padding:6px 0;cursor:pointer;font:400 1.0625rem/1.35 var(--sans)}
+.opt input{margin:0;width:18px;height:18px;accent-color:var(--accent)}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--hair);border-radius:8px;overflow:hidden;max-width:320px}
+.seg button{border:0;background:var(--ground);color:var(--soft);min-height:44px;padding:8px;font:400 1.0625rem/1.2 var(--sans)}
+.seg button[aria-pressed="true"]{background:var(--card);color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.4em}
+.plain{align-self:flex-start;min-height:44px;padding:0 14px;border:1px solid var(--hair);background:none;border-radius:8px;font:400 1.0625rem/1.2 var(--sans);color:var(--soft)}
+.sources{margin:0;padding:0 2px;font-size:.95rem;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;column-gap:22px;padding:0 2px}
+.links a{display:inline-flex;align-items:center;min-height:44px;color:var(--soft);text-decoration-color:var(--accent);text-underline-offset:.2em}
+.links a:hover{color:var(--ink)}
+
+@media (min-width:560px){
+  .card{padding:22px}
+  .verse p{font-size:1.32rem}
+}
+</style>
 </head>
 <body>
-<h1 lang="la">{{name}}</h1>
-<p>Placeholder: to be built.</p>
+<header class="top">
+  <div class="top-in">
+    <a class="icon-btn" id="back" href="practice.html">
+      <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M13.5 4.5L7 11l6.5 6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+    </a>
+    <h1 lang="la">{{name}}</h1>
+    <p class="tally" id="tally" aria-live="polite"></p>
+  </div>
+</header>
+
+<main>
+  <section class="card" aria-labelledby="eyebrow">
+    <p class="eyebrow" id="eyebrow" lang="la"></p>
+    <div class="verse" id="verse" lang="la"></div>
+    <p class="task" data-i18n="task"></p>
+    <div class="answer-row">
+      <label for="answer" data-i18n="answerLabel"></label>
+      <input id="answer" type="text" lang="" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+      <p class="pattern" id="pattern" lang="la" aria-live="polite"></p>
+      <p class="was" id="was" lang="" hidden></p>
+    </div>
+    <p class="message" id="message" role="status"></p>
+    <div class="controls" id="controls">
+      <button class="ubtn main" id="check" type="button" data-i18n="check"></button>
+      <button class="ubtn" id="hint" type="button" data-i18n="hint"></button>
+      <button class="ubtn" id="reveal" type="button" data-i18n="reveal"></button>
+      <button class="ubtn main" id="next" type="button" data-i18n="next" hidden></button>
+      <button class="ubtn" id="again" type="button" data-i18n="again" hidden></button>
+    </div>
+    <div class="keys" id="keys">
+      <span class="keys-label" data-i18n="keys"></span>
+      <button type="button" data-ch="ā">ā</button><button type="button" data-ch="ē">ē</button><button type="button" data-ch="ī">ī</button><button type="button" data-ch="ō">ō</button><button type="button" data-ch="ū">ū</button>
+    </div>
+    <div class="solution" id="solution" hidden>
+      <p class="sol-head"><span class="sol-title" id="sol-title" lang="la"></span> · <span class="sol-form" id="sol-form" lang="la"></span></p>
+      <p class="sol-en"><span class="label" data-i18n="english"></span><span id="sol-en" lang="en"></span></p>
+      <p class="sol-tr"><span class="label" data-i18n="translation"></span><span id="sol-tr" lang="en"></span></p>
+      <p class="sol-note" id="sol-note-p"><span class="label" data-i18n="note"></span><span id="sol-note" lang="en"></span></p>
+      <a class="entry" id="entry" href="#" data-i18n="entry"></a>
+    </div>
+  </section>
+
+  <details class="ref" id="all">
+    <summary data-i18n="listH"></summary>
+    <ol class="list" id="list" lang="la"></ol>
+  </details>
+
+  <div class="grp">
+    <h2 data-i18n="optH"></h2>
+    <label class="opt" for="opt-strict"><input type="checkbox" id="opt-strict"><span data-i18n="strict"></span></label>
+    <button class="plain" id="restart" type="button" data-i18n="restart"></button>
+  </div>
+
+  <div class="grp">
+    <h2 data-i18n="langH"></h2>
+    <div class="seg" id="lang"><button type="button" data-lang="la" lang="la" aria-pressed="true">Latīnē</button><button type="button" data-lang="en" lang="en" aria-pressed="false">English</button></div>
+  </div>
+
+  <p class="sources" id="sources"><span class="label" data-i18n="sources"></span><span id="sources-text" lang="en"></span></p>
+
+  <nav class="links" id="links">
+    <a href="index.html" lang="la">Lexicon Latīnitātis Cotīdiānae</a>
+    <a href="practice.html" data-i18n="practice"></a>
+    <a href="hora.html" lang="la">Hōra cum ūnciā</a>
+    <a href="chartae.html" lang="la">Chartae pictae</a>
+    <a href="verbum-deest.html" lang="la">Verbum deest</a>
+    <a href="praelectio.html" lang="la">Praelēctiō</a>
+  </nav>
+</main>
+
 <script src="assets/aenigmata-data.js"></script>
 <script src="assets/aenigmata.js"></script>
+<script>
+/* The lexicon's service worker keeps this page on the device with the rest, so the game works offline. */
+if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){
+  addEventListener('load',()=>{ navigator.serviceWorker.register('sw.js').catch(()=>{}); });
+}
+</script>
 </body>
 </html>

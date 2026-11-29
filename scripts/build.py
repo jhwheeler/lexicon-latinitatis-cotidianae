@@ -3525,9 +3525,139 @@ def practice_data(site):
 
 # ---- Verbum deest (29 November 2026): a word missing from a cited sentence. Everything of this game
 # in the builder stands between this line and render_index. ----
+# The game shows a sentence cited from an author with the record's own word taken out, and the
+# reader types the form the sentence needs. Nothing is composed for it: every sentence is an example
+# already in the records. The rules below decide which examples can carry a gap; they are Claude's
+# (29 November 2026), for Jack to judge, and lean towards leaving an example out: a gap in the wrong
+# word is worse than no card. The checks of a sample are in notes/verbum-deest-2026-11-29.md.
+VERBUM_WORDS = (4, 32)          # the fewest and the most words in a sentence: too short is unanswerable, too long fills a phone
+VERBUM_CHARS = 200              # the most characters in a sentence
+VERBUM_SOURCE_MIN = 15          # an author is offered in the deck with so many words or more
+VERBUM_AUTHORS = {key for key, *_ in PRACTICE_SOURCES} - set(PRACTICE_HANDBOOKS)
+
+
+def _verbum_forms(term):
+    """The folded forms of a one-word term, as answer_test reads them: its head and every form its
+    stems make."""
+    head = term_head(term['latin'])
+    return {_folded(head)} | _forms(search_stems(term))
+
+
+def verbum_gaps(latin, record, term, site):
+    """Where the answer stands in an example: (pieces, form) with the example split around the gap,
+    or None when the example cannot carry a gap safely. A token is the answer when its folded form is
+    one of the answer's forms (the stems answer_test uses) and the linker, which reads the macrons,
+    links it to the answer's head and to nothing else. Kept only when exactly one token is the
+    answer, or several tokens of the identical spelling; any token that may be a form of the answer
+    but is linked elsewhere, or left unlinked, makes the example doubtful, and it is left out. So is a
+    token that a homograph under the same head (volō, velle and volō, volāre) could also give. An
+    enclitic (-que, -ne, -ve) after the form stays printed after the gap."""
+    forms, index, head = _verbum_forms(term), site['forms'], term_head(term['latin'])
+    mine = {tuple(stem) for stem in search_stems(term)}
+    others = [_forms(search_stems(other)) for _, other in site['words'].get(head, {'uses': []})['uses']
+              if {tuple(stem) for stem in search_stems(other)} != mine]
+    found = []
+    for match in LATIN_TOKEN.finditer(latin):
+        word = match.group(0).rstrip("'’")
+        folded, enclitic = _folded(word), ''
+        if folded not in forms:
+            enclitic = next((e for e in ('que', 'ne', 'ue') if folded.endswith(e) and folded[:-len(e)] in forms
+                             and len(folded) > len(e) + 1), '')
+            if not enclitic:
+                continue
+            if index.candidates(word):   # the whole word is a word of its own (bene, itaque, quoque)
+                return None
+            word = word[:-len(enclitic)]
+            folded = folded[:-len(enclitic)]
+        linked, state = index.resolve(word)
+        if state != 'linked' or linked != head or any(folded in other for other in others):
+            return None
+        found.append((match.start(), match.start() + len(word), word))
+    if not found or len({word for _, _, word in found}) > 1 or (len(found) > 1 and not mine):
+        return None   # a word that is not inflected (ut, cum, in) may stand twice in two senses
+    pieces, at = [], 0
+    for start, end, _ in found:
+        pieces.append(latin[at:start])
+        at = end
+    pieces.append(latin[at:])
+    return pieces, found[0][2]
+
+
+def verbum_deest_items(site):
+    """The words of the game and their sentences, with the counts of what was left out:
+    (words, counts). Each word is (record, [(phrase, pieces, form, authors)])."""
+    counts = dict.fromkeys(('records', 'single', 'several', 'with_sentences', 'examples', 'cited', 'with_answer',
+                            'no_english', 'length', 'doubtful', 'kept'), 0)
+    words = []
+    for record in sorted(site['records'].values(), key=lambda r: (fold(record_english(r)), r['id'])):
+        counts['records'] += 1
+        term = ordered_terms(record)[0]
+        if len(_LETTERS.findall(term_head(term['latin']))) != 1 or is_saying(term['latin']):
+            counts['several'] += 1
+            continue
+        counts['single'] += 1
+        has_answer = answer_test(term, site['answer_forms'])
+        kept = []
+        for phrase in record.get('phrases', []):
+            counts['examples'] += 1
+            authors = [tag for tag in source_tags(phrase['source']) if tag in VERBUM_AUTHORS]
+            if composed(phrase) or not authors:
+                continue
+            counts['cited'] += 1
+            if not has_answer(example_words(phrase['latin'])):
+                continue
+            counts['with_answer'] += 1
+            if not phrase.get('english', '').strip():
+                counts['no_english'] += 1
+                continue
+            latin = phrase['latin']
+            if not (VERBUM_WORDS[0] <= len(LATIN_TOKEN.findall(latin)) <= VERBUM_WORDS[1]) or len(latin) > VERBUM_CHARS:
+                counts['length'] += 1
+                continue
+            gaps = verbum_gaps(latin, record, term, site)
+            if not gaps:
+                counts['doubtful'] += 1
+                continue
+            counts['kept'] += 1
+            kept.append((phrase, *gaps, list(dict.fromkeys(authors))))
+        if kept:
+            counts['with_sentences'] += 1
+            words.append((record, kept))
+    return words, counts
+
+
 def verbum_deest_data(root, site):
-    """assets/verbum-deest-data.js."""
-    return '// Generated by scripts/build.py. Do not edit.\nwindow.lexiconVerbumDeest = {};\n'
+    """assets/verbum-deest-data.js: window.lexiconVerbumDeest = {categories, authors, words}.
+    categories: [id, Latin name, English name], from the catalog's filters. authors: {id, name, n},
+    in the order of PRACTICE_SOURCES, those with VERBUM_SOURCE_MIN words or more (n is the number of
+    words with a sentence of the author). words, one per record that has a sentence: i (record id),
+    l (the answer's dictionary form, the record's first recommended term), e (the English headword,
+    with its sense in brackets), k (category, a number into categories), and s (its sentences, each
+    [pieces, form, English, citation, authors]: the Latin cut at the gap, so that the pieces joined
+    with the form give the example back exactly, more than two pieces where the same form stands
+    several times; the form taken out, as the sentence spells it; the English of the sentence; the
+    citation as the lexicon shows it, plain(source); and the authors, as numbers into authors, those
+    not offered left out)."""
+    words, _ = verbum_deest_items(site)
+    count = {}
+    for _, kept in words:
+        for author in {a for *_, authors in kept for a in authors}:
+            count[author] = count.get(author, 0) + 1
+    authors = [{'id': key, 'name': name, 'n': count[key]} for key, name, *_ in PRACTICE_SOURCES
+               if count.get(key, 0) >= VERBUM_SOURCE_MIN]
+    number = {author['id']: n for n, author in enumerate(authors)}
+    filters = [key for key in site['catalog']['filters'] if key != 'all']
+    categories = [[key, site['categories'][key]['latin'], site['categories'][key]['english']] for key in filters]
+    category = {key: n for n, key in enumerate(filters)}
+    out = []
+    for record, kept in words:
+        english = record['english'] + (f' ({record["sense"]})' if 'sense' in record else '')
+        out.append({'i': record['id'], 'l': ordered_terms(record)[0]['latin'], 'e': english, 'k': category[record['domain']],
+                    's': [[pieces, form, phrase['english'], plain(phrase['source']), sorted(number[a] for a in authors if a in number)]
+                          for phrase, pieces, form, authors in kept]})
+    data = {'categories': categories, 'authors': authors, 'words': out}
+    return ('// Generated by scripts/build.py. Do not edit.\nwindow.lexiconVerbumDeest = '
+            + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
 
 def render_index(root, site):

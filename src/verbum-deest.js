@@ -48,26 +48,27 @@
 
   // The words of the interface. Claude's wording (29 November 2026), for Jack's review, except what is
   // reused: Fasciculus, Mea, Rērum genera, Incipe, Perge, Novus cursus, Repete tamen nunc, Exī,
-  // In lexicō īnspice, nova / repetenda / ēlāpsa, and the line on progress (src/practice.js); Probā,
+  // In lexicō īnspice, and the line on progress (src/practice.js); the practice's nova / repetenda /
+  // ēlāpsa, said of a charta, are neuter here, said of a verbum (novum, repetendum, ēlāpsum); Probā,
   // Ostende, Apicēs exigere, Optiōnēs, Lingua, Vocābulōrum exercitātiō, and the message on missing
   // macrons (src/lacunae.html); Anglicē (src/chartae.js).
   const number = n => n.toLocaleString('en');
   const T = {
     la: {
-      eyebrow: 'Ex auctōribus', sub: 'Verbum ē sententiā auctōris deest: scrībe id eā fōrmā quam sententia postulat.',
+      eyebrow: 'Ex auctōribus', sub: 'Sententiae auctōris verbum deest: scrībe id eā fōrmā quam sententia postulat.',
       deck: 'Fasciculus', mine: 'Mea', authors: 'Auctōrēs', cats: 'Rērum genera', myWords: 'Verba mea',
       mineHelp: n => `Verba quae in exercitātiōne vocābulōrum jam tractās (${number(n)} cum sententiīs).`,
-      mineNone: 'Verba quae in exercitātiōne vocābulōrum tractāveris hīc legentur.',
+      mineNone: 'Verba quae in exercitātiōne vocābulōrum tractāveris hīc appārēbunt.',
       deckHelp: 'Quae in eōdem ōrdine ēligis, adduntur; ōrdō ōrdinem coartat; ōrdō in quō nihil ēlēgistī nihil coartat.',
       clear: 'Ēlēcta tolle',
-      count: (w, s, d, f) => `${number(w)} ${w === 1 ? 'verbum' : 'verba'}, ${number(s)} ${s === 1 ? 'sententia' : 'sententiae'} · ${number(d)} nunc repetenda · ${number(f)} nova`,
+      count: (w, s, d, f) => `${number(w)} ${w === 1 ? 'verbum' : 'verba'}, ${number(s)} ${s === 1 ? 'sententia' : 'sententiae'} · ${number(d)} nunc ${d === 1 ? 'repetendum' : 'repetenda'} · ${number(f)} ${f === 1 ? 'novum' : 'nova'}`,
       start: 'Incipe', resume: 'Perge', early: 'Repete tamen nunc',
       nothing: when => `Nihil hīc repetendum. Proximum verbum redībit ${when}.`, none: 'Nūlla hīc verba.',
       wait: (hours, days) => (hours < 1 ? 'intrā hōram' : hours < 24 ? (hours === 1 ? 'post hōram' : `post ${hours} hōrās`) : days === 1 ? 'post diem' : `post ${days} diēs`),
-      status: { new: 'nova', due: 'repetenda', lapsed: 'ēlāpsa' },
+      status: { new: 'novum', due: 'repetendum', lapsed: 'ēlāpsum' },
       check: 'Probā', show: 'Ostende', hintBtn: 'Indicium', next: 'Perge', close: 'Exī', back: 'Ad exercitātiōnem',
       gap: 'Verbum quod deest', right: 'Rēctē.', wrong: 'Nōn rēctē.', shown: 'Ecce verbum.', apex: 'Fōrma rēcta est, apicēs dēsunt.',
-      hintHead: 'Anglicē', hintLetter: 'Prīma littera', entry: 'In lexicō īnspice',
+      hintHead: 'Anglicē', hintLetter: 'Prīma littera', entry: 'In lexicō īnspice', wrote: ['Auctor scrīpsit «', '».'],
       endH: 'Cursus cōnfectus', tally: (n, m) => `Rēctē ${number(n)} ex ${number(m)}.`, missed: 'Quae nōn tenuistī:',
       another: 'Novus cursus', toLobby: 'Ad fasciculum',
       optH: 'Optiōnēs', strict: 'Apicēs exigere', langH: 'Lingua', keys: 'Vōcālēs apice notātae',
@@ -88,7 +89,7 @@
       status: { new: 'new', due: 'due', lapsed: 'lapsed' },
       check: 'Check', show: 'Show', hintBtn: 'Hint', next: 'Next', close: 'Close', back: 'Back to practice',
       gap: 'The missing word', right: 'Right.', wrong: 'Not right.', shown: 'Here is the word.', apex: 'The form is right; the macrons are missing.',
-      hintHead: 'English', hintLetter: 'First letter', entry: 'Open the entry',
+      hintHead: 'English', hintLetter: 'First letter', entry: 'Open the entry', wrote: ['The author wrote ', '.'],
       endH: 'Round done', tally: (n, m) => `${number(n)} of ${number(m)} right.`, missed: 'Words missed:',
       another: 'Another round', toLobby: 'Back to the deck',
       optH: 'Options', strict: 'Require macrons', langH: 'Language', keys: 'Letters with macrons',
@@ -135,12 +136,17 @@
   // them, unless macrons are required; what the reader typed is never silently replaced.
   const norm = s => String(s).normalize('NFC').toLowerCase().replace(/\s+/g, '').replace(/j/g, 'i').replace(/v/g, 'u');
   const strip = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
-  function judge(form, value, strict) {
+  // A gap may have other right spellings of the same word (ab for ā, nīl for nihil: the builder's
+  // VERBUM_VARIANTS); the first form is the author's. Returns {state, other}: other is true when the
+  // reader wrote one of the other spellings.
+  function judge(forms, value, strict) {
     const v = norm(value);
-    if (!v) return 'empty';
-    if (norm(form) === v) return 'right';
-    if (strip(norm(form)) === strip(v)) return strict ? 'apex' : 'right';
-    return 'wrong';
+    if (!v) return { state: 'empty' };
+    const exact = forms.findIndex(f => norm(f) === v);
+    if (exact >= 0) return { state: 'right', other: exact > 0 };
+    const loose = forms.findIndex(f => strip(norm(f)) === strip(v));
+    if (loose >= 0) return strict ? { state: 'apex' } : { state: 'right', other: loose > 0 };
+    return { state: 'wrong' };
   }
 
   // The words ---------------------------------------------------------------------------------------
@@ -278,32 +284,61 @@
   // early round, with nothing due and nothing new, takes the words due soonest. Each word brings the
   // sentence that comes next for it (its record's n), among those the deck allows. The round is kept
   // (lexicon-verbum-round) with the time it was kept, and taken up again after a reload for 12 hours.
-  let round = null;   // {items: [{i, s}], at: position, results: [{state, typed}], step: {state, typed, hints}}
+  // A round holds one record per Latin head, as the practice's does (ut has four records, ratiō eight),
+  // and no sentence twice, compared by its text (155 sentences serve several records): otherwise one
+  // card would show, filled in, the word the next asks for. Each item names its sentence by the key
+  // the builder gives it, not by its place, so a rebuild that reorders or removes examples never
+  // points a kept round at another sentence: an item whose key is gone is dropped.
+  let round = null;   // {items: [{i, k}], at: position, results: [{state, typed}], step: {state, typed, hints, other}}
+  const headOf = latin => /^(.+?)(?=\s*(?:,|\(|$))/.exec(latin)[1];
+  const textOf = s => s[1] && s[0].join(s[1]);
+  // The sentence an item names: {word, n (its place now), s}, or null when the key is no longer there.
+  function sentenceOf(item) {
+    const word = byId.get(item.i), n = word ? word.s.findIndex(s => s[5] === item.k) : -1;
+    return n < 0 ? null : { word, n, s: word.s[n] };
+  }
   function shuffled(list) {
     for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
     return list;
   }
-  function sentenceFor(word) {
+  // The sentences a word may bring, the one that comes next for it first (its record's n, taken modulo
+  // the count), among those the deck allows.
+  function sentencesFor(word) {
     const record = rec(word.i), ok = allowed(word);
     const from = record ? record.n % word.s.length : Math.floor(Math.random() * word.s.length);
-    for (let k = 0; k < word.s.length; k++) { const n = (from + k) % word.s.length; if (ok.includes(n)) return n; }
-    return ok[0] || 0;
+    const order = [];
+    for (let k = 0; k < word.s.length; k++) { const n = (from + k) % word.s.length; if (ok.includes(n)) order.push(n); }
+    return order;
   }
   function newRound(early) {
-    const now = Date.now();
+    const now = Date.now(), heads = new Set(), texts = new Set();
+    // Up to so many words of a list, in its order, none with a head the round has, each with a sentence it has not.
+    const take = (list, most) => {
+      const taken = [];
+      for (const word of list) {
+        if (taken.length >= most) break;
+        const head = headOf(word.l);
+        if (heads.has(head)) continue;
+        const n = sentencesFor(word).find(n => !texts.has(textOf(word.s[n])));
+        if (n === undefined) continue;
+        heads.add(head); texts.add(textOf(word.s[n]));
+        taken.push({ i: word.i, k: word.s[n][5] });
+      }
+      return taken;
+    };
     let queue;
-    if (early) queue = pool.filter(w => rec(w.i)).sort((a, b) => rec(a.i).due - rec(b.i).due).slice(0, SIZE);
+    if (early) queue = take(pool.filter(w => rec(w.i)).sort((a, b) => rec(a.i).due - rec(b.i).due), SIZE);
     else {
       const fresh = shuffled(pool.filter(w => !rec(w.i)));
       const order = new Map();
       pool.forEach(w => { const r = rec(w.i); if (r && r.due <= now) order.set(w, [r.b === 0 ? 0 : 1, dayStart(r.due, 0)]); });
       const due = shuffled([...order.keys()]).sort((a, b) => order.get(a)[0] - order.get(b)[0] || order.get(a)[1] - order.get(b)[1]);
       const most = share((ROUND_DUE_MORE.find(([waiting]) => due.length > waiting) || [0, ROUND_DUE])[1]);
-      const again = due.slice(0, fresh.length ? most : SIZE), novel = fresh.slice(0, SIZE - again.length);
-      queue = shuffled(again.concat(novel, due.slice(again.length, again.length + SIZE - again.length - novel.length)));
+      const again = take(due, fresh.length ? most : SIZE), novel = take(fresh, SIZE - again.length);
+      queue = shuffled(again.concat(novel, take(due, SIZE - again.length - novel.length)));
     }
     if (!queue.length) return false;
-    round = { items: queue.map(w => ({ i: w.i, s: sentenceFor(w) })), at: 0, results: [], step: fresh() };
+    round = { items: queue, at: 0, results: [], step: fresh() };
     keep();
     return true;
   }
@@ -317,36 +352,55 @@
     if (!kept || typeof kept !== 'object' || !Array.isArray(kept.items) || !Array.isArray(kept.results)) return;
     const age = Date.now() - kept.kept;
     if (!(age >= 0 && age <= ROUND_KEPT)) { forget(KEY.round); return; }
-    const items = kept.items.filter(item => item && byId.has(item.i) && Number.isInteger(item.s) && byId.get(item.i).s[item.s]);
-    if (items.length !== kept.items.length || !items.length) { forget(KEY.round); return; }
-    const step = kept.step && typeof kept.step === 'object' ? kept.step : fresh();
-    round = { items, at: Math.max(0, Math.min(items.length, Number(kept.at) || 0)),
-      results: kept.results.filter(r => r && typeof r === 'object').map(r => ({ state: String(r.state), typed: String(r.typed || '') })),
-      step: { state: ['open', 'right', 'wrong', 'shown'].includes(step.state) ? step.state : 'open', typed: String(step.typed || ''), hints: Math.min(2, Number(step.hints) || 0) } };
+    const at = Math.max(0, Math.min(kept.items.length, Number(kept.at) || 0));
+    const here = kept.items.map(item => !!(item && typeof item.k === 'string' && sentenceOf(item)));
+    const items = kept.items.filter((_, n) => here[n]).map(item => ({ i: item.i, k: item.k }));
+    if (!items.length) { forget(KEY.round); return; }
+    const results = kept.results.slice(0, at).filter((_, n) => here[n])
+      .map(r => (r && typeof r === 'object' ? { state: String(r.state), typed: String(r.typed || '') } : { state: 'shown', typed: '' }));
+    const step = here[at] && kept.step && typeof kept.step === 'object' ? kept.step : fresh();
+    round = { items, at: here.slice(0, at).filter(Boolean).length, results,
+      step: { state: ['open', 'right', 'wrong', 'shown'].includes(step.state) ? step.state : 'open', typed: String(step.typed || ''),
+        hints: Math.min(2, Number(step.hints) || 0), other: !!step.other } };
   }
 
   // Marks the word of the current sentence: right is "Got it", wrong or shown "Again". The next
   // sentence of the word is the one after this.
   function score(got) {
-    const item = round.items[round.at], word = byId.get(item.i), now = Date.now(), record = rec(item.i);
+    const item = round.items[round.at], { word, n } = sentenceOf(item), now = Date.now(), record = rec(item.i);
     const b = boxAfter(record, got);
-    progress.cards[item.i] = { b, due: dueFrom(now, b), t: now, n: (item.s + 1) % word.s.length };
+    progress.cards[item.i] = { b, due: dueFrom(now, b), t: now, n: (n + 1) % word.s.length };
     save();
   }
 
   // The round's card -----------------------------------------------------------------------------------
   let input = null, lastPos = 0;
-  const show = section => ['lobby', 'deck', 'round', 'end'].forEach(id => { q(id).hidden = !section.includes(id); });
+  const show = section => {
+    ['lobby', 'deck', 'round', 'end'].forEach(id => { q(id).hidden = !section.includes(id); });
+    document.body.classList.toggle('playing', section.includes('round'));
+  };
   function inputWidth(form) {
     // Wide enough for the answer, not its exact length: steps of four letters, at least six.
     return Math.max(6, Math.ceil((form.length + 2) / 4) * 4) * 0.62 + 'em';
+  }
+  // When the field takes the focus, the sentence goes to the top of the screen, under the bar, so that
+  // the field and Probā stay above a phone's keyboard; on a small screen with a long sentence, no lower
+  // than will bring Probā within the top LOW pixels, as long as the field stays in view.
+  const LOW = 296;
+  function lift() {
+    if (!input) return;
+    const bar = q('top').getBoundingClientRect().bottom, gap = 4;
+    let y = scrollY + q('latin').getBoundingClientRect().top - bar - gap;
+    const check = scrollY + q('check').getBoundingClientRect().bottom, field = scrollY + input.getBoundingClientRect().top - bar - gap;
+    if (check - y > LOW) y = Math.min(check - LOW, field);
+    window.scrollTo({ top: Math.max(0, y) });
   }
   function drawRound() {
     if (!round) return;
     if (round.at >= round.items.length) { drawEnd(); return; }
     show(['round']);
     q('close').hidden = false;
-    const item = round.items[round.at], word = byId.get(item.i), [pieces, form, english, cite] = word.s[item.s], step = round.step;
+    const item = round.items[round.at], { word, s } = sentenceOf(item), [pieces, form, english, cite] = s, step = round.step;
     const record = rec(item.i);
     q('pos').textContent = `${round.at + 1} / ${round.items.length}`;
     q('bar').style.width = (100 * round.at / round.items.length) + '%';
@@ -369,6 +423,7 @@
             input.value = step.typed;
             input.addEventListener('input', () => { round.step.typed = input.value; keep(); input.classList.remove('apex'); });
             input.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
+            input.addEventListener('focus', () => setTimeout(lift, 0));
             input.addEventListener('blur', () => { lastPos = input.selectionStart ?? input.value.length; });
             latin.append(el('span', 'gap-in', input));
           } else latin.append(el('span', 'echo', '…'));
@@ -398,6 +453,10 @@
     else if (step.state === 'wrong') say('bad', 'wrong');
     else if (step.state === 'shown') message.append(t('shown'));
     else if (step.apex) say('apex', 'apex');
+    // Another spelling of the word was typed (ab for ā): right, and the author's form is named.
+    const wrote = q('wrote');
+    wrote.replaceChildren(...(step.state === 'right' && step.other ? [t('wrote')[0], el('span', '', form, 'la'), t('wrote')[1]] : []));
+    wrote.hidden = !(step.state === 'right' && step.other);
     const answered = step.state !== 'open';
     q('answer').hidden = !answered;
     if (answered) {
@@ -408,9 +467,11 @@
     }
     q('asking').hidden = answered; q('keys').hidden = answered; q('going').hidden = !answered;
   }
-  function settle(state) {
+  const formsOf = s => [s[1]].concat(s[6] || []);
+  function settle(state, other) {
     round.step.state = state;
     round.step.apex = false;
+    round.step.other = !!other;
     round.results[round.at] = { state, typed: round.step.typed };
     score(state === 'right');
     keep();
@@ -419,22 +480,22 @@
   }
   function check() {
     if (!round || round.step.state !== 'open' || !input) return;
-    const item = round.items[round.at], form = byId.get(item.i).s[item.s][1];
-    const verdict = judge(form, input.value, q('opt-strict').checked);
+    const verdict = judge(formsOf(sentenceOf(round.items[round.at]).s), input.value, q('opt-strict').checked);
     round.step.typed = input.value;
-    if (verdict === 'empty') { input.focus(); return; }
-    if (verdict === 'apex') { round.step.apex = true; keep(); drawRound(); input.classList.add('apex'); input.focus(); return; }
-    settle(verdict);
+    if (verdict.state === 'empty') { input.focus(); return; }
+    if (verdict.state === 'apex') { round.step.apex = true; keep(); drawRound(); input.classList.add('apex'); input.focus(); return; }
+    settle(verdict.state, verdict.other);
   }
   q('check').addEventListener('click', check);
   // "Ostende" judges what was typed first: a right form stays the reader's own; anything else counts as
   // wrong, what was typed kept struck through beside the form.
   q('show').addEventListener('click', () => {
     if (!round || round.step.state !== 'open') return;
-    const item = round.items[round.at], typed = input ? input.value : '';
+    const typed = input ? input.value : '';
     round.step.typed = typed;
     if (!typed.trim()) { settle('shown'); return; }
-    settle(judge(byId.get(item.i).s[item.s][1], typed, q('opt-strict').checked) === 'right' ? 'right' : 'wrong');
+    const verdict = judge(formsOf(sentenceOf(round.items[round.at]).s), typed, q('opt-strict').checked);
+    settle(verdict.state === 'right' ? 'right' : 'wrong', verdict.other);
   });
   q('hint-btn').addEventListener('click', () => {
     if (!round || round.step.state !== 'open') return;

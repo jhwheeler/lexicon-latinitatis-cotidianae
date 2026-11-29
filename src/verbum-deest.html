@@ -25,7 +25,8 @@ if (document.documentElement.dataset.theme === 'dark') document.querySelector('m
    (--rubric for words, --accent for marks), lapis for a right answer. No other colour. Right, wrong,
    and shown differ in more than colour: a right word is bold on a lapis tint over a solid rule with a
    tick; a wrong one keeps what was typed struck through, with a cross, and the right form after it,
-   over a dashed rule; a shown one is italic over a dotted rule. The faces are the lexicon's: Alegreya
+   over a dashed rule; a shown one is italic over a dotted rule. The field's own buttons stand directly
+   under the sentence, above its English, so that they stay above a phone's keyboard. The faces are the lexicon's: Alegreya
    Sans for controls and counters, Lexicon Serif for the Latin and its English, the serif's small
    capitals for rubrics. Which element takes which face, and the layout, are Claude's choices. */
 @font-face{font-family:"Lexicon Serif";src:url(assets/fonts/lexicon-serif-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
@@ -120,6 +121,7 @@ main{max-width:600px;margin:0 auto;padding-block:16px 40px;
 .message svg{display:inline-block;width:.85em;height:.85em;margin-right:.3em;vertical-align:-.06em}
 .message.good{color:var(--lapis);font-weight:600}
 .message.bad,.message.apex{color:var(--rubric)}
+.wrote{margin:0;font-size:1rem;color:var(--lapis)}
 .hint{margin:0;font-size:1rem;color:var(--soft)}
 .hint b{font:400 .95rem/1.2 var(--serif);font-variant-caps:all-small-caps;letter-spacing:.06em;color:var(--rubric);margin-right:.35em}
 .answer{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--hair);padding-top:10px}
@@ -145,11 +147,18 @@ main{max-width:600px;margin:0 auto;padding-block:16px 40px;
 .links a{display:inline-flex;align-items:center;min-height:44px;color:var(--soft)}
 .links a:hover{color:var(--ink)}
 
+/* While a round is played, room below the card, so that the sentence can always be scrolled to the top
+   of the screen above a phone's keyboard; on a narrow screen the sentence is a little smaller. */
+body.playing main{padding-bottom:max(70vh,env(safe-area-inset-bottom,0px))}
+@media (max-width:400px){
+  main{padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}
+  .card{gap:8px;padding:12px} .latin{font-size:1.04rem;line-height:1.65}
+}
 @media (min-width:560px){ .card{padding:22px} .latin{font-size:1.4rem} }
 </style>
 </head>
 <body>
-<header class="top">
+<header class="top" id="top">
   <div class="top-in">
     <a class="icon-btn" id="back" href="practice.html">
       <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M13.5 4.5L7 11l6.5 6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
@@ -185,19 +194,20 @@ main{max-width:600px;margin:0 auto;padding-block:16px 40px;
     <div class="round-top"><p class="pos" id="pos"></p><span class="status" id="status"></span></div>
     <div class="bar"><span id="bar"></span></div>
     <p class="latin" id="latin" lang="la"></p>
-    <p class="english" id="english" lang="en"></p>
-    <p class="cite" id="cite" lang="en"></p>
-    <p class="hint" id="hint" hidden></p>
-    <p class="message" id="message" role="status"></p>
-    <div class="answer" id="answer" hidden>
-      <p class="dict" id="dict" lang="la"></p>
-      <p class="head" id="head" lang="en"></p>
-      <a id="entry" href="#"></a>
-    </div>
     <div class="controls" id="asking">
       <button class="ubtn main big" id="check" type="button" data-t="check"></button>
       <button class="ubtn big" id="hint-btn" type="button" data-t="hintBtn"></button>
       <button class="ubtn big" id="show" type="button" data-t="show"></button>
+    </div>
+    <p class="english" id="english" lang="en"></p>
+    <p class="cite" id="cite" lang="en"></p>
+    <p class="hint" id="hint" hidden></p>
+    <p class="message" id="message" role="status"></p>
+    <p class="wrote" id="wrote" hidden></p>
+    <div class="answer" id="answer" hidden>
+      <p class="dict" id="dict" lang="la"></p>
+      <p class="head" id="head" lang="en"></p>
+      <a id="entry" href="#"></a>
     </div>
     <div class="keys" id="keys">
       <button type="button" data-ch="ā">ā</button><button type="button" data-ch="ē">ē</button><button type="button" data-ch="ī">ī</button><button type="button" data-ch="ō">ō</button><button type="button" data-ch="ū">ū</button><button type="button" data-ch="ȳ">ȳ</button>

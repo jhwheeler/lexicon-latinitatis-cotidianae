@@ -26,6 +26,35 @@ word that comes back comes back in another of its sentences.
 - **Which examples**: not `composed` (so nothing of ours and nothing from the readers), with at least
   one author among its source tags that is not a handbook, containing the answer (`answer_test`), with
   English, of 4 to 32 words and at most 200 characters (`VERBUM_WORDS`, `VERBUM_CHARS`).
+- **Only ancient authors** (the coordinating session's choice, after Jack's "reading non classical,
+  especially composed, texts is not great"; for Jack to judge): an example with a tag of an author after
+  about AD 600 (`VERBUM_LATE`: Erasmus, Vives, Corderius, Comenius) is left out (62 examples); an author
+  the table does not know (Schottenius, Pontanus) gives no tag and so no card. The Vulgate, Tertullian,
+  Augustine, and Prudentius stay, to be chosen or not by author.
+- **Six cards left out by hand** (`VERBUM_LEFT_OUT`, record id and citation, each with its reason), read
+  by the independent checker and the coordinator: *pergis* (Mart. 14.163.1, "Are you still playing?"),
+  *sēcūrī* (Cic. Att. 12.52.2, "don't worry"), *marem* (Liv. 22.1.13, where *gallum* fits as well), *sī*
+  (Cic. Fam. 9.20.3, *sī mē amās* as "please"), *cujum* (Verg. E. 3.1, the reader types *cujus*), and
+  Catull. 5.7–9 under *deinde* (the sentence prints *dein* twice).
+- **The citation is the reference alone** (`verbum_citation`): nothing after a colon and no "s.v. …",
+  which gave the answer away on seven cards ("Cic. Imp. Pomp. 8: victōriam reportāre (Lewis & Short s.v.
+  victōria)"); the mark "(Lewis & Short)" stays where the source has it, cut down to those words. Other
+  bracketed remarks of a source ("(Publilius Syrus)") are dropped with it.
+- **Other spellings of the same word are right** (`VERBUM_VARIANTS`, Claude's list): *ā / ab / abs*, *ē /
+  ex*, *deinde / dein*, *nihil / nīl*, *atque / ac*, *neque / nec*, *sīve / seu*; not *nī* for *nisi*.
+  Each gap carries its variants (25 sentences); one typed is right, the author's form stands in the
+  gap, and a line says *Auctor scrīpsit «ā».* / "The author wrote ā."
+- **A round keeps heads and sentences apart**: one record per Latin head (*ut* has four records,
+  *ratiō* eight), as the practice's round, and no sentence twice, compared by its text, since one card
+  would otherwise show, filled in, the word the next asks for.
+- **A sentence is named by a key** (`verbum_key`: 6 hex digits of a hash of record id and Latin): the
+  kept round names its sentences so, and a card whose key the data no longer has is dropped from it.
+  `n`, the sentence that comes next, stays an index taken modulo the count.
+- **The keyboard**: the field's buttons (*Probā*, *Indicium*, *Ostende*) stand directly under the
+  sentence, above its English and citation; on a screen of 400px or less the sentence is set a little
+  smaller and the margins narrower; when the field takes the focus the sentence is scrolled to the top
+  under the bar, or further, as long as the field stays in view, until *Probā* ends within the top
+  296px. The page has room below the card during a round so that it can scroll so far.
 - **Which token is the gap** (`verbum_gaps`): a token is the answer when its folded form is one of the
   answer's forms (the stems `answer_test` uses) and the linker (`FormIndex.resolve`, which reads the
   macrons and has the homograph rules of "Every Latin word linked") links it to the answer's head. The
@@ -71,14 +100,17 @@ gzipped; the practice data is 2.9 MB). Counts from the build of 29 November 2026
 | records | 7,834 |
 | with a single-word first term | 5,718 (2,116 left out: several words or sayings) |
 | their examples | 10,314 |
-| cited from an author, not composed | 5,760 |
-| containing the answer (`answer_test`) | 3,415 |
-| left out for length | 181 |
-| left out as doubtful (no safe token) | 596 |
-| **kept** | **2,638 sentences in 1,806 words** |
+| from an author after antiquity | 62 |
+| cited from an ancient author, not composed | 5,698 |
+| containing the answer (`answer_test`) | 3,373 |
+| left out by hand (`VERBUM_LEFT_OUT`) | 6 |
+| left out for length | 178 |
+| left out as doubtful (no safe token) | 587 |
+| **kept** | **2,602 sentences in 1,795 words** |
 
-The brief's 3,884 counted every record; the 3,415 here are those of single-word terms. No example
-lacked its English. 25 authors are offered, Cicero (639 words) to Suetonius (16).
+The brief's 3,884 counted every record; the 3,373 here are those of single-word terms. No example
+lacked its English. 25 authors are offered, Cicero (637 words) to Suetonius (16). The data file is
+0.66 MB, 0.27 MB gzipped.
 
 ## How the gaps were checked
 
@@ -93,6 +125,11 @@ form was wrong. Two classes of mistake were found in the rules and fixed:
    now only terms with no stem in common count as homographs. The 38 sentences this let in were all read;
    all were right.
 
+An independent checker then read 586 of the sentences for the coordinator and found no gap in the
+wrong word; its other findings, vetted by the coordinator, are those applied above (the citations, the
+Latin of the interface, the variants, the heads and sentences in a round, the keys, the keyboard, the
+late authors, and the six cards).
+
 The pieces joined with the form give back each example exactly, and no example is composed: the unit
 tests check it for every sentence. No Latin is composed or copied for the game; the sentences are the
 records' own examples and were not re-checked against the editions here (they were checked when they
@@ -105,13 +142,26 @@ went into the records).
   a sentence of a farm dog's rations; *superstes* is "survive". These are matters of the records, not of
   the gaps; the forms are right.
 - The answer is the form the sentence has; another right form (a synonym, another spelling) is wrong.
-- The Latin of the interface is Claude's, not reviewed by Jack: *Ex auctōribus*, the line under it,
-  *Verba mea* and its two lines, *Auctōrēs*, the deck's help, *Indicium*, *Anglicē* (reused) and *Prīma
+- The Latin of the interface is Claude's, not reviewed by Jack (read again for agreement with *verbum*
+  and *sententia* at the coordinator's request: the status labels are *novum*, *repetendum*, *ēlāpsum*,
+  the count line *1 nunc repetendum · 1 novum*, plural *repetenda*, *nova*; the line under the title is
+  *Sententiae auctōris verbum deest: scrībe id eā fōrmā quam sententia postulat.*, *deest* with the
+  dative): *Ex auctōribus*, the line under it, *Verba mea* and its two lines (*… hīc appārēbunt*),
+  *Auctor scrīpsit «…».*, *Auctōrēs*, the deck's help, *Indicium*, *Anglicē* (reused) and *Prīma
   littera*, *Verbum quod deest*, *Rēctē.*, *Nōn rēctē.*, *Ecce verbum.*, *Cursus cōnfectus* (reused),
   *Rēctē 1 ex 10.*, *Quae nōn tenuistī:*, *Ad fasciculum*, *Proximum verbum redībit …*, *Nūlla hīc
   verba.* The game's name follows the data's *deest* (19 to 1 against *dēest*; Lewis & Short gives *dē-*
   with *deest* in synaeresis).
 - Not looked at on a real iPhone.
+
+## Still to do
+
+- Accept another term of the same record as "also possible" (now only the author's form and its
+  variants are right).
+- Win back some of the 587 sentences dropped as unsafe. The checker read 60 of them: about 45 would be
+  good gaps. A token that spells the record's own head exactly would recover 83; accepting an
+  "ambiguous" link whose candidates include the answer's head would recover 382 but needs reading first,
+  since it lets in *vīsa speciēs* under the noun *vīsum*.
 
 ## For AGENTS.md (Practice)
 
@@ -124,7 +174,17 @@ went into the records).
   leaving an example out: the token must be a form of the answer by `answer_test`'s stems and linked to
   the answer by `FormIndex.resolve`, every such token the same spelling, no homograph under the same
   head able to give it, and a word that is not inflected must stand once; an enclitic stays printed after
-  the gap. Never loosen this to raise the count: a gap in the wrong word is worse than no card. Its
+  the gap. Never loosen this to raise the count: a gap in the wrong word is worse than no card. Only
+  ancient authors (`VERBUM_LATE` lists those left out: Erasmus, Vives, Corderius, Comenius; the
+  coordinating session's choice, for Jack to judge), and not the cards of `VERBUM_LEFT_OUT`, read and
+  found not to ask for their word (add a card there only after reading it). The citation is the reference
+  alone, with "(Lewis & Short)" where the source has it (`verbum_citation`), never what follows a colon or
+  "s.v.", which can give the answer away. Other spellings of the same word are right (`VERBUM_VARIANTS`:
+  *ab* for *ā*, *nīl* for *nihil*; not *nī* for *nisi*), and the author's form is named. A round holds one
+  record per Latin head and no sentence twice (by its text), and names its sentences by the builder's
+  key (`verbum_key`), never by their place. The field's buttons stand under the sentence, above its
+  English, so that they stay above a phone's keyboard; a browser test holds *Probā* within the top 300px
+  at 320 by 568 for the longest sentences. Its
   spacing is the vocabulary practice's (the constants and `dayStart`, `dueFrom`, `boxAfter` copied; a test
   compares them), one record per lexicon record, `{b, due, t, n}`, `n` the sentence that comes next, so
   a word comes back in another of its sentences. Its storage keys are `lexicon-verbum` (progress),
@@ -135,11 +195,14 @@ went into the records).
 
 *Verbum deest* (`verbum-deest.html`) shows a sentence of a Latin author from the lexicon's own examples
 with one word missing, the record's word, and the English of the sentence; you type the word in the
-form the sentence needs. A form without macrons counts unless you require them; *Indicium* gives the
+form the sentence needs. Only ancient authors are used, and the citation shows the reference alone. A
+form without macrons counts unless you require them, and so does another spelling of the same word
+(*ab* for *ā*, *nīl* for *nihil*); *Indicium* gives the
 English headword, then the first letter; *Ostende* shows the word and counts as a miss. Words are spaced
 as in the vocabulary practice, and a word that comes back comes back in another sentence. The deck is
 your words from the vocabulary practice (the default once you have twenty with sentences), authors, and
-categories. About 2,600 sentences of some 1,800 words.
+categories. A round has one word of each Latin head and no sentence twice. About 2,600 sentences of
+some 1,800 words.
 
 ## Wants from the coordinator
 

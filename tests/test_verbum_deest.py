@@ -32,7 +32,7 @@ class VerbumDeestTests(unittest.TestCase):
             self.assertIsNotNone(record, word['i'])
             self.assertEqual(word['l'], builder.ordered_terms(record)[0]['latin'])
             examples = {phrase['latin']: phrase for phrase in record.get('phrases', [])}
-            for pieces, form, english, cite, authors in word['s']:
+            for pieces, form, english, cite, authors, key, *variants in word['s']:
                 with self.subTest(record=word['i'], form=form):
                     self.assertGreaterEqual(len(pieces), 2)
                     latin = form.join(pieces)
@@ -40,11 +40,62 @@ class VerbumDeestTests(unittest.TestCase):
                     phrase = examples[latin]
                     self.assertFalse(builder.composed(phrase))
                     self.assertEqual(english, phrase['english'])
-                    self.assertEqual(cite, builder.plain(phrase['source']))
+                    self.assertEqual(cite, builder.verbum_citation(phrase['source']))
+                    self.assertEqual(key, builder.verbum_key(word['i'], latin))
+                    self.assertEqual(variants, [builder.verbum_variants(form)] if builder.verbum_variants(form) else [])
                     for before, after in zip(pieces, pieces[1:]):
                         self.assertFalse(before and letter.match(before[-1]), 'a letter before the gap')
                         self.assertFalse(after and letter.match(after[0]) and not re.match(r'(que|ne|ve)\b', after), 'a letter after the gap')
                     self.assertTrue(all(0 <= n < len(self.data['authors']) for n in authors))
+
+    def test_no_citation_gives_the_answer_away(self):
+        """The citation is the reference alone: no colon, no "s.v. …", and neither the form taken out nor
+        the answer's head among its words (a work's abbreviation, "Ter. Ad.", is not a word of the text).
+        The mark "(Lewis & Short)" stays where the source has it."""
+        marks = 0
+        for word in self.data['words']:
+            head = builder._folded(builder.term_head(word['l']))
+            for pieces, form, english, cite, *_ in word['s']:
+                with self.subTest(record=word['i'], cite=cite):
+                    self.assertNotIn(':', cite)
+                    self.assertNotIn('s.v.', cite)
+                    words = set(re.findall(r'([^\W\d_]+)(?![\w.])', builder._folded(cite)))
+                    self.assertNotIn(builder._folded(form), words)
+                    self.assertNotIn(head, words)
+                    self.assertRegex(cite, r'^[^()]*(?: \(Lewis & Short\))?$')
+                    marks += cite.endswith('(Lewis & Short)')
+        self.assertGreater(marks, 50)
+        self.assertEqual(builder.verbum_citation('Cic. Imp. Pomp. 8: <span lang="la">victōriam reportāre</span> (Lewis &amp; Short s.v. victōria); Traupman 402'),
+                         'Cic. Imp. Pomp. 8 (Lewis & Short)')
+
+    def test_only_ancient_authors_and_the_cards_left_out_by_hand(self):
+        """Authors after antiquity are left out (the coordinating session's choice); so are the six cards
+        read and found not to ask for their word."""
+        self.assertEqual(builder.VERBUM_LATE, ('erasmus', 'vives', 'corderius', 'comenius'))
+        late = set(builder.VERBUM_LATE)
+        self.assertFalse({a['id'] for a in self.data['authors']} & late)
+        records, kept = self.site['records'], {(w['i'], s[5]) for w in self.data['words'] for s in w['s']}
+        dropped = 0
+        for record in records.values():
+            for phrase in record.get('phrases', []):
+                if set(builder.source_tags(phrase['source'])) & late:
+                    dropped += 1
+                    self.assertNotIn((record['id'], builder.verbum_key(record['id'], phrase['latin'])), kept)
+        self.assertGreater(dropped, 20)
+        self.assertEqual(len(builder.VERBUM_LEFT_OUT), 6)
+        for record_id, label in builder.VERBUM_LEFT_OUT:
+            with self.subTest(record=record_id):
+                phrases = [p for p in records[record_id]['phrases'] if builder.citation_label(p['source']) == label]
+                self.assertEqual(len(phrases), 1)
+                self.assertNotIn((record_id, builder.verbum_key(record_id, phrases[0]['latin'])), kept)
+
+    def test_other_spellings_of_the_same_word_are_carried(self):
+        self.assertEqual(builder.verbum_variants('Ā'), ['ab', 'abs'])
+        self.assertEqual(builder.verbum_variants('ex'), ['ē'])
+        self.assertEqual(builder.verbum_variants('nisi'), [])
+        found = {s[1].lower(): s[6] for w in self.data['words'] for s in w['s'] if len(s) > 6}
+        self.assertEqual(found.get('ā'), ['ab', 'abs'])
+        self.assertTrue({'ē', 'ab', 'nihil', 'neque'} & set(found))
 
     def test_no_composed_example_and_no_reader_is_in_the_data(self):
         for path in ('assets/verbum-deest-data.js', 'assets/verbum-deest.js', 'verbum-deest.html'):

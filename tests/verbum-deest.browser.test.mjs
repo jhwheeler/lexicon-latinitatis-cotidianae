@@ -13,8 +13,12 @@ const overflows = () => page.evaluate(() => document.documentElement.scrollWidth
 const current = () => page.evaluate(() => {
   const round = JSON.parse(localStorage.getItem('lexicon-verbum-round'));
   const item = round.items[round.at], word = window.lexiconVerbumDeest.words.find(w => w.i === item.i);
-  return { id: item.i, s: item.s, form: word.s[item.s][1], pieces: word.s[item.s][0], count: word.s.length, english: word.e };
+  const s = word.s.findIndex(x => x[5] === item.k);
+  return { id: item.i, k: item.k, s, form: word.s[s][1], pieces: word.s[s][0], count: word.s.length, english: word.e };
 });
+// A round kept on the device that holds these sentences, given as [record id, key].
+const keepRound = items => page.evaluate(items => localStorage.setItem('lexicon-verbum-round',
+  JSON.stringify({ items: items.map(([i, k]) => ({ i, k })), at: 0, results: [], step: { state: 'open', typed: '', hints: 0 }, kept: Date.now() })), items);
 const bare = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 before(async () => {
@@ -183,11 +187,92 @@ test('the deck: my words by default, authors and categories narrowing each other
   await page.locator('#start').click();
   const authors = await page.evaluate(() => {
     const data = window.lexiconVerbumDeest, round = JSON.parse(localStorage.getItem('lexicon-verbum-round'));
-    return round.items.map(item => data.words.find(w => w.i === item.i).s[item.s][4].map(n => data.authors[n].id));
+    return round.items.map(item => data.words.find(w => w.i === item.i).s.find(s => s[5] === item.k)[4].map(n => data.authors[n].id));
   });
   assert.ok(authors.every(list => list.includes('cicero') || list.includes('plautus')));
   // The vocabulary practice's progress is read, never written.
   assert.equal(await page.evaluate(() => localStorage.getItem('lexicon-practice')), before);
+});
+
+test('a round keeps heads and sentences apart, and a kept card whose sentence is gone is dropped', async () => {
+  // Every word new: rounds of ten drawn from the whole deck, many times over.
+  const clash = await page.evaluate(() => {
+    const words = window.lexiconVerbumDeest.words, head = l => /^(.+?)(?=\s*(?:,|\(|$))/.exec(l)[1];
+    return words.filter(w => words.some(o => o !== w && head(o.l) === head(w.l))).length;
+  });
+  assert.ok(clash > 10, 'the data has records that share a head');
+  for (let n = 0; n < 15; n++) {
+    await page.evaluate(() => localStorage.removeItem('lexicon-verbum-round'));
+    await page.reload();
+    await page.locator('#start').click();
+    const { heads, texts } = await page.evaluate(() => {
+      const data = window.lexiconVerbumDeest, round = JSON.parse(localStorage.getItem('lexicon-verbum-round'));
+      const head = l => /^(.+?)(?=\s*(?:,|\(|$))/.exec(l)[1];
+      const picked = round.items.map(item => { const w = data.words.find(x => x.i === item.i); return [head(w.l), w.s.find(s => s[5] === item.k)]; });
+      return { heads: picked.map(p => p[0]), texts: picked.map(([, s]) => s[0].join(s[1])) };
+    });
+    assert.equal(new Set(heads).size, heads.length, heads.join(', '));
+    assert.equal(new Set(texts).size, texts.length);
+  }
+  // A kept round whose second card names a sentence the data no longer has: that card is dropped.
+  const [a, b] = await page.evaluate(() => window.lexiconVerbumDeest.words.slice(0, 2).map(w => [w.i, w.s[0][5]]));
+  await keepRound([a, [b[0], 'zzzzzz'], b]);
+  await page.reload();
+  assert.match(await page.locator('#pos').textContent(), /^1 \/ 2$/);
+  assert.equal((await current()).k, a[1]);
+});
+
+test('another spelling of the same word is right, and the author\u2019s form is named', async () => {
+  const item = await page.evaluate(() => {
+    for (const w of window.lexiconVerbumDeest.words) for (const s of w.s) if (s[1] === 'ā' && s[6]) return [w.i, s[5]];
+  });
+  await keepRound([item]);
+  await page.reload();
+  await page.locator('#gap').fill('ab');
+  await page.locator('#check').click();
+  assert.equal(await page.locator('#latin .word.right').count() > 0, true);
+  assert.equal((await page.locator('#latin .word.right').first().textContent()).trim(), 'ā');
+  assert.equal(await page.locator('#wrote').textContent(), 'Auctor scrīpsit «ā».');
+  assert.equal(await page.locator('#wrote span').getAttribute('lang'), 'la');
+});
+
+test('the Latin of a card agrees with verbum', async () => {
+  await page.locator('#start').click();
+  assert.equal(await page.locator('#status').textContent(), 'novum');
+  await page.locator('#close').click();
+  assert.match(await page.locator('#count').textContent(), / nunc repetenda · [\d,]+ nova$/);
+  const one = await page.evaluate(() => window.lexiconVerbumDeest.words.slice(0, 2).map(w => w.i));
+  await page.evaluate(([due, other]) => {
+    const cards = {};
+    window.lexiconVerbumDeest.words.forEach(w => { cards[w.i] = { b: 9, due: Date.now() + 400 * 864e5, t: 0, n: 0 }; });
+    cards[due] = { b: 3, due: Date.now() - 1000, t: 0, n: 0 };
+    delete cards[other];
+    localStorage.setItem('lexicon-verbum', JSON.stringify({ cards, at: 0 }));
+  }, one);
+  await page.evaluate(() => localStorage.removeItem('lexicon-verbum-round'));
+  await page.reload();
+  assert.match(await page.locator('#count').textContent(), / 1 nunc repetendum · 1 novum$/);
+});
+
+test('on a small phone the field and Probā stay above the keyboard, for the longest sentence', async () => {
+  await page.setViewportSize({ width: 320, height: 568 });
+  // The longest sentence of Latin and English together, and the five with the most Latin after the gap.
+  const items = await page.evaluate(() => {
+    const all = [];
+    for (const w of window.lexiconVerbumDeest.words) for (const s of w.s) all.push({ id: [w.i, s[5]], whole: (s[0].join(s[1]) + s[2]).length, after: s[0].slice(1).join(s[1]).length });
+    const longest = all.reduce((a, b) => (b.whole > a.whole ? b : a));
+    return [longest.id, ...all.sort((a, b) => b.after - a.after).slice(0, 5).map(x => x.id)];
+  });
+  for (const item of items) {
+    await keepRound([item]);
+    await page.reload();
+    await page.locator('#gap').focus();
+    await page.waitForTimeout(300);
+    const check = await page.locator('#check').boundingBox(), field = await page.locator('#gap').boundingBox();
+    assert.ok(check.y + check.height <= 300, `${item}: Probā ends at ${check.y + check.height}`);
+    assert.ok(field.y >= 52, `${item}: the field is under the bar (${field.y})`);
+    assert.equal(await overflows(), false);
+  }
 });
 
 test('both languages, and the page follows the practice page’s choice', async () => {

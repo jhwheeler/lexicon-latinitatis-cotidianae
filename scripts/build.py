@@ -3533,7 +3533,49 @@ def practice_data(site):
 VERBUM_WORDS = (4, 32)          # the fewest and the most words in a sentence: too short is unanswerable, too long fills a phone
 VERBUM_CHARS = 200              # the most characters in a sentence
 VERBUM_SOURCE_MIN = 15          # an author is offered in the deck with so many words or more
-VERBUM_AUTHORS = {key for key, *_ in PRACTICE_SOURCES} - set(PRACTICE_HANDBOOKS)
+# Only ancient authors (the coordinating session's choice, 29 November 2026, for Jack to judge, after his
+# words "reading non classical, especially composed, texts is not great"): an example from an author
+# after about AD 600 is left out, and so is one with no author the table knows (Schottenius, Pontanus,
+# and the like are not in PRACTICE_SOURCES, so they give no tag). The Vulgate, Tertullian, Augustine,
+# and Prudentius stay; they can be chosen or not by author.
+VERBUM_LATE = ('erasmus', 'vives', 'corderius', 'comenius')
+VERBUM_AUTHORS = {key for key, *_ in PRACTICE_SOURCES} - set(PRACTICE_HANDBOOKS) - set(VERBUM_LATE)
+# Examples read by someone and left out because their English does not give the word: (record id,
+# citation). Keep it to cases that were read.
+VERBUM_LEFT_OUT = {
+    ('continue', 'Mart. 14.163.1'),        # pergis: "Are you still playing?" does not ask for "continue"
+    ('comfortable-at-ease', 'Cic. Att. 12.52.2'),   # sēcūrī: "don't worry" does not give the adjective
+    ('male', 'Liv. 22.1.13'),              # marem: gallum fits the gap as well ("a hen had turned into a cock")
+    ('if', 'Cic. Fam. 9.20.3'),            # sī mē amās: "please" does not give sī
+    ('whose', 'Verg. E. 3.1'),             # cujum: the reader will type cujus
+    ('then-next', 'Catull. 5.7–9'),        # the sentence prints dein twice and asks deinde
+}
+# Two spellings of one word, either right in a gap (Claude's list, 29 November 2026): a reader who types
+# ab where the author wrote ā has the word. Only pairs that are the same word; nī for nisi is not here.
+VERBUM_VARIANTS = (('ā', 'ab', 'abs'), ('ē', 'ex'), ('deinde', 'dein'), ('nihil', 'nīl'), ('atque', 'ac'),
+                   ('neque', 'nec'), ('sīve', 'seu'))
+
+
+def verbum_citation(source):
+    """The citation a card shows: the reference alone, nothing after a colon and no "s.v. …", with the
+    mark "(Lewis & Short)" where the source has it (the mark belongs on the quotation). The full source
+    could give the answer away ("Cic. Imp. Pomp. 8: victōriam reportāre (Lewis & Short s.v. victōria)")."""
+    label = citation_label(source)
+    return label + (' (Lewis & Short)' if re.search(r'Lewis (?:&|and) Short', plain(source)) else '')
+
+
+def verbum_variants(form):
+    """The other spellings of a form that are right in its gap (VERBUM_VARIANTS)."""
+    lower = form.lower()
+    for group in VERBUM_VARIANTS:
+        if lower in group:
+            return [other for other in group if other != lower]
+    return []
+
+
+def verbum_key(record_id, latin):
+    """A short key that names a sentence of a record whatever its place among the examples."""
+    return hashlib.blake2b(f'{record_id}\0{latin}'.encode(), digest_size=3).hexdigest()
 
 
 def _verbum_forms(term):
@@ -3588,7 +3630,7 @@ def verbum_deest_items(site):
     """The words of the game and their sentences, with the counts of what was left out:
     (words, counts). Each word is (record, [(phrase, pieces, form, authors)])."""
     counts = dict.fromkeys(('records', 'single', 'several', 'with_sentences', 'examples', 'cited', 'with_answer',
-                            'no_english', 'length', 'doubtful', 'kept'), 0)
+                            'late', 'left_out', 'no_english', 'length', 'doubtful', 'kept'), 0)
     words = []
     for record in sorted(site['records'].values(), key=lambda r: (fold(record_english(r)), r['id'])):
         counts['records'] += 1
@@ -3601,8 +3643,12 @@ def verbum_deest_items(site):
         kept = []
         for phrase in record.get('phrases', []):
             counts['examples'] += 1
-            authors = [tag for tag in source_tags(phrase['source']) if tag in VERBUM_AUTHORS]
-            if composed(phrase) or not authors:
+            tags = [] if composed(phrase) else source_tags(phrase['source'])
+            if set(tags) & set(VERBUM_LATE):
+                counts['late'] += 1
+                continue
+            authors = [tag for tag in tags if tag in VERBUM_AUTHORS]
+            if not authors:
                 continue
             counts['cited'] += 1
             if not has_answer(example_words(phrase['latin'])):
@@ -3614,6 +3660,9 @@ def verbum_deest_items(site):
             latin = phrase['latin']
             if not (VERBUM_WORDS[0] <= len(LATIN_TOKEN.findall(latin)) <= VERBUM_WORDS[1]) or len(latin) > VERBUM_CHARS:
                 counts['length'] += 1
+                continue
+            if (record['id'], citation_label(phrase['source'])) in VERBUM_LEFT_OUT:
+                counts['left_out'] += 1
                 continue
             gaps = verbum_gaps(latin, record, term, site)
             if not gaps:
@@ -3634,11 +3683,12 @@ def verbum_deest_data(root, site):
     words with a sentence of the author). words, one per record that has a sentence: i (record id),
     l (the answer's dictionary form, the record's first recommended term), e (the English headword,
     with its sense in brackets), k (category, a number into categories), and s (its sentences, each
-    [pieces, form, English, citation, authors]: the Latin cut at the gap, so that the pieces joined
-    with the form give the example back exactly, more than two pieces where the same form stands
-    several times; the form taken out, as the sentence spells it; the English of the sentence; the
-    citation as the lexicon shows it, plain(source); and the authors, as numbers into authors, those
-    not offered left out)."""
+    [pieces, form, English, citation, authors, key] and, where the form has other right spellings,
+    those spellings last: the Latin cut at the gap, so that the pieces joined with the form give the
+    example back exactly, more than two pieces where the same form stands several times; the form
+    taken out, as the sentence spells it; the English of the sentence; the citation, the reference
+    alone (verbum_citation); the authors, as numbers into authors, those not offered left out; the
+    sentence's key (verbum_key), by which a kept round names it; and the variants (VERBUM_VARIANTS))."""
     words, _ = verbum_deest_items(site)
     count = {}
     for _, kept in words:
@@ -3654,7 +3704,8 @@ def verbum_deest_data(root, site):
     for record, kept in words:
         english = record['english'] + (f' ({record["sense"]})' if 'sense' in record else '')
         out.append({'i': record['id'], 'l': ordered_terms(record)[0]['latin'], 'e': english, 'k': category[record['domain']],
-                    's': [[pieces, form, phrase['english'], plain(phrase['source']), sorted(number[a] for a in authors if a in number)]
+                    's': [[pieces, form, phrase['english'], verbum_citation(phrase['source']), sorted(number[a] for a in authors if a in number),
+                           verbum_key(record['id'], phrase['latin'])] + ([verbum_variants(form)] if verbum_variants(form) else [])
                           for phrase, pieces, form, authors in kept]})
     data = {'categories': categories, 'authors': authors, 'words': out}
     return ('// Generated by scripts/build.py. Do not edit.\nwindow.lexiconVerbumDeest = '

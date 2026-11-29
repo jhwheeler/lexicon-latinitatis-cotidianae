@@ -94,12 +94,13 @@ main{max-width:640px;margin:0 auto;padding-block:16px 40px;
 .links a{display:inline-flex;align-items:center;min-height:44px;color:var(--soft);text-decoration-color:var(--accent);text-underline-offset:.2em}
 
 /* the reading */
-.rhead{display:flex;flex-direction:column;gap:2px}
+.rhead{display:flex;flex-direction:column;gap:4px}
 .rtitle{margin:0;font-size:1.7rem;line-height:1.15;font-weight:400}
 .rby{margin:0;color:var(--muted);font:400 1.02rem/1.35 var(--sans)}
 .ractions{display:flex;flex-wrap:wrap;gap:8px}
-.text{font-size:1.32rem;line-height:1.75;overflow-wrap:break-word}
+.text{font-size:1.22rem;line-height:1.75;overflow-wrap:break-word}
 .text p{margin:0}
+.text .vl{scroll-margin-top:calc(64px + env(safe-area-inset-top,0px))}
 .text.verse .vl{padding-left:1.4em;text-indent:-1.4em}
 .text.prose .vl{margin-bottom:.7em;text-indent:1.2em}
 .text .en{font:400 1rem/1.4 var(--sans);color:var(--soft);text-indent:0;padding-left:0;margin:0 0 .55em}
@@ -116,7 +117,7 @@ main{max-width:640px;margin:0 auto;padding-block:16px 40px;
 .gloss a{display:inline-flex;align-items:center;min-height:44px;color:var(--soft);font-family:var(--sans);text-decoration-color:var(--accent)}
 .rfoot{border-top:1px solid var(--hair);padding-top:12px;display:flex;flex-direction:column;gap:10px}
 .rfoot .ubtn{align-self:flex-start}
-.rhead+.ractions{margin-top:-6px}
+
 .cite{margin:0;font-size:1.05rem}
 .note{margin:0;color:var(--muted);font-size:.95rem}
 .missedlist{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;column-gap:16px}

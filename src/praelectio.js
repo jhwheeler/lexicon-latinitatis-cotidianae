@@ -235,7 +235,13 @@
   q('g-got').addEventListener('click', () => mark(true));
   q('g-undo').addEventListener('click', undo);
   q('g-close').addEventListener('click', () => closeRound(false));
-  q('g-skip').addEventListener('click', () => { const id = round && round.id; closeRound(false); if (id) openPassage(id); });
+  // Straight to the passage: the words marked Iterum so far are kept as the passage's words to go over.
+  q('g-skip').addEventListener('click', () => {
+    const id = round && round.id;
+    if (id && round.missed.length) { state(id).missed = round.missed.slice(); save(); }
+    closeRound(false);
+    if (id) openPassage(id);
+  });
   dialog.addEventListener('cancel', event => { event.preventDefault(); closeRound(false); });
   dialog.addEventListener('keydown', event => {
     if (event.target.closest('a')) return;
@@ -448,10 +454,16 @@
   });
 
   // Start: the passage the address names, and a round left in the middle ---------------------------------------
+  try { history.scrollRestoration = 'manual'; } catch (e) {}     // the place is the page's own, kept by line
   drawLanguage();
   drawLobby();
   const hashed = decodeURIComponent(location.hash.slice(1));
   if (byId.has(hashed)) openPassage(hashed);
+  addEventListener('hashchange', () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (byId.has(id)) { if (!current || current.id !== id) openPassage(id); }
+    else if (current) showLobby();
+  });
   const kept = read(KEY.round, null);
   if (kept && byId.has(kept.id) && Array.isArray(kept.queue) && kept.queue.length && Date.now() - (kept.at || 0) < ROUND_KEEP) {
     const words = byId.get(kept.id).words;

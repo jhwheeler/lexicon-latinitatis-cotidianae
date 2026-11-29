@@ -3,15 +3,256 @@
 <html lang="la" data-theme="light">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
 <title>{{title}}</title>
+<meta name="description" content="Praelēctiō: the words of a short classical passage as cards, then the passage itself, to read, each word glossed at a tap.">
 <link rel="canonical" href="{{canonical}}">
+<meta name="theme-color" content="#f2f0eb">
 {{theme}}
+<script>
+/* The game's theme is the lexicon's, set above as on every page: light unless the reader chose dark
+   there, whatever the system prefers. The browser's bar takes the colour of the ground, as in the clock. */
+if (document.documentElement.dataset.theme === 'dark') document.querySelector('meta[name="theme-color"]').content = '#141311';
+</script>
 {{app}}
+<style>
+/* Praelēctiō (29 November 2026): the words of a short classical passage, as cards, then the passage,
+   to read. The page stands by itself, as the clock and the gap games do, and is dressed as they are:
+   the Minium colours of src/styles.css under the same names, with lapis, the page on --ground and the
+   cards on --card; ink for the text and the main button, red for the rubrics, the control in use, and
+   Iterum; lapis for what was held (Teneō). The round of cards is the vocabulary practice's round (its
+   layer, card, and two marks, copied from the .pgame and .pbtn rules of src/styles.css), the one place
+   with corners and a shadow. The reading is a page of Latin: the serif, large and well spaced, verse
+   line by line with long lines on a hanging indent, prose as paragraphs; the glossed words are not
+   marked until tapped. The faces are the lexicon's, declared here from assets/fonts/. Which element
+   takes which face, the sizes, and the layout are Claude's choices, for Jack to judge. */
+@font-face{font-family:"Lexicon Serif";src:url(assets/fonts/lexicon-serif-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Lexicon Serif";src:url(assets/fonts/lexicon-serif-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Lexicon Serif";src:url(assets/fonts/lexicon-serif-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(assets/fonts/alegreya-sans-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(assets/fonts/alegreya-sans-500.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+:root{
+  color-scheme:light;
+  --paper:#ffffff; --ink:#141414; --soft:#3d3d3d; --muted:#666666; --hair:#dadada; --rule:#141414;
+  --rubric:#b0171f; --accent:#b0171f; --mark:#fbe1dd; --ground:#f2f0eb; --card:#ffffff;
+  --lapis:#24457a; --lapis-soft:#e1e8f3;
+  --serif:"Lexicon Serif","Gentium Book Plus",Gentium,"Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:"Alegreya Sans","Gill Sans","Segoe UI",system-ui,sans-serif;
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#1c1b19; --ink:#e4dfd6; --soft:#c7c1b6; --muted:#9e988d; --hair:#3a3733; --rule:#615c54;
+  --rubric:#d8d1c4; --accent:#d4968a; --mark:#59482a; --ground:#141311; --card:#24221f;
+  --lapis:#9db4d6; --lapis-soft:#2a3345;
+}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--ground);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.4;
+  font-feature-settings:"locl" 0;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ground)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ground);border-bottom:1px solid var(--hair)}
+.top-in{max-width:640px;margin:0 auto;height:52px;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:8px;
+  padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.icon-btn{width:44px;height:44px;display:grid;place-items:center;border:0;background:none;border-radius:8px;color:var(--ink)}
+.icon-btn:hover{background:var(--card)}
+.top h1{margin:0;font-size:1.25rem;font-weight:500;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+main{max-width:640px;margin:0 auto;padding-block:16px 40px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-bottom:max(40px,env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:18px}
+.lead{margin:0;color:var(--soft);font-size:1.05rem}
+.eyebrow{margin:0;font:400 1.05rem/1.2 var(--serif);font-variant-caps:all-small-caps;letter-spacing:.07em;color:var(--rubric)}
+
+/* the lobby: the passages, as rules, not boxes */
+.plist{list-style:none;margin:0;padding:0;border-top:1px solid var(--hair)}
+.pitem{padding:12px 0 10px;border-bottom:1px solid var(--hair);display:flex;flex-direction:column;gap:4px}
+.ptitle{margin:0;font-size:1.3rem;line-height:1.2}
+.pmeta{margin:0;color:var(--muted);font:400 1rem/1.35 var(--sans)}
+.pmeta .state{color:var(--soft)}
+.pmeta .state.read{color:var(--lapis)}
+.pmeta .state svg{width:.8em;height:.8em;vertical-align:-.05em;margin-right:.15em}
+.pacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.ubtn{min-height:44px;padding:0 14px;border:1px solid var(--rule);background:none;border-radius:8px;color:var(--ink);font:400 1.0625rem/1.2 var(--sans);display:inline-flex;align-items:center;gap:.4em;text-decoration:none}
+.ubtn.main{background:var(--ink);border-color:var(--ink);color:var(--paper);font-weight:500}
+.ubtn[aria-pressed="true"]{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.35em}
+.opt{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center;min-height:44px;padding:4px 0;cursor:pointer;font:400 1.0625rem/1.35 var(--sans)}
+.opt input{margin:0;width:18px;height:18px;accent-color:var(--accent)}
+.grp{display:flex;flex-direction:column;gap:4px}
+.grp h2{margin:0 0 3px;font:400 1.1rem/1.1 var(--serif);font-variant-caps:small-caps;letter-spacing:.05em;color:var(--rubric)}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--hair);border-radius:8px;overflow:hidden;max-width:320px}
+.seg button{border:0;background:var(--ground);color:var(--soft);min-height:44px;padding:8px;font:400 1.0625rem/1.2 var(--sans)}
+.seg button[aria-pressed="true"]{background:var(--card);color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.4em}
+.links{display:flex;flex-wrap:wrap;column-gap:22px}
+.links a{display:inline-flex;align-items:center;min-height:44px;color:var(--soft);text-decoration-color:var(--accent);text-underline-offset:.2em}
+
+/* the reading */
+.rhead{display:flex;flex-direction:column;gap:2px}
+.rtitle{margin:0;font-size:1.7rem;line-height:1.15;font-weight:400}
+.rby{margin:0;color:var(--muted);font:400 1.02rem/1.35 var(--sans)}
+.ractions{display:flex;flex-wrap:wrap;gap:8px}
+.text{font-size:1.32rem;line-height:1.75;overflow-wrap:break-word}
+.text p{margin:0}
+.text.verse .vl{padding-left:1.4em;text-indent:-1.4em}
+.text.prose .vl{margin-bottom:.7em;text-indent:1.2em}
+.text .en{font:400 1rem/1.4 var(--sans);color:var(--soft);text-indent:0;padding-left:0;margin:0 0 .55em}
+.text.verse .en{padding-left:1.4em}
+.w{cursor:pointer;border-radius:3px;-webkit-tap-highlight-color:transparent}
+.w.on{background:var(--mark)}
+/* the words marked Iterum in the cards: a quiet dotted rule, nothing more */
+.w.missed{text-decoration:underline dotted var(--muted);text-decoration-thickness:1px;text-underline-offset:.22em}
+.gloss{position:absolute;z-index:20;width:min(300px,calc(100vw - 16px));padding:10px 14px 6px;background:var(--card);border:1px solid var(--hair);
+  border-radius:10px;box-shadow:0 6px 20px rgb(0 0 0 / .14);font-size:1.02rem;line-height:1.35}
+.gloss p{margin:0}
+.gloss .gl{font-size:1.12rem}
+.gloss .ge{color:var(--soft);margin-top:2px}
+.gloss a{display:inline-flex;align-items:center;min-height:44px;color:var(--soft);font-family:var(--sans);text-decoration-color:var(--accent)}
+.rfoot{border-top:1px solid var(--hair);padding-top:12px;display:flex;flex-direction:column;gap:10px}
+.rfoot .ubtn{align-self:flex-start}
+.rhead+.ractions{margin-top:-6px}
+.cite{margin:0;font-size:1.05rem}
+.note{margin:0;color:var(--muted);font-size:.95rem}
+.missedlist{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;column-gap:16px}
+.missedlist a{display:inline-flex;align-items:center;min-height:44px}
+.status{margin:0;min-height:1.4em;color:var(--lapis);font:400 1rem/1.4 var(--sans)}
+.ubtn.done{border-color:var(--lapis);color:var(--lapis)}
+.ubtn svg{width:1em;height:1em}
+
+/* the round: the practice's layer, card, and marks (src/styles.css, .pgame and .pbtn) */
+html.pgame-open,html.pgame-open body{overflow:hidden}
+.pgame{position:fixed;inset:0;width:100%;max-width:none;height:100%;height:100dvh;max-height:none;margin:0;padding:0;border:0;background:var(--ground);color:var(--ink);overflow:hidden;overscroll-behavior:contain}
+.pgame[open]{display:flex;flex-direction:column}
+.pgame::backdrop{background:var(--ground)}
+.pgame-top{flex:none;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;align-items:center;column-gap:8px;padding:max(6px,env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) 4px max(6px,env(safe-area-inset-left,0px));font:400 1rem/1.3 var(--sans)}
+.pgame-icon,.pgame-undo{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;padding:0 8px;border:0;border-radius:12px;background:none;color:var(--soft);font:inherit;cursor:pointer}
+.pgame-undo:disabled{visibility:hidden}
+.pgame-deck{margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--soft)}
+.pgame-pos{min-width:3.2em;margin:0;padding:0 4px;text-align:right;color:var(--muted);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.pgame-bar{flex:none;height:3px;margin:0 16px;border-radius:2px;background:var(--hair);overflow:hidden}
+.pgame-bar span{display:block;height:100%;width:0;background:var(--accent)}
+.pgame-stage{flex:1;min-height:0;display:flex;padding:16px max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px));overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.pgame-card{display:flex;flex-direction:column;justify-content:center;width:min(100%,34rem);min-height:min(100%,22rem);margin:auto;padding:22px 22px 26px;border:1px solid var(--hair);border-radius:20px;background:var(--card);box-shadow:0 1px 2px rgb(0 0 0 / .05),0 10px 28px rgb(0 0 0 / .09);text-align:center}
+.pgame-card.front{cursor:pointer}
+.pgame-status{margin:0 0 auto;color:var(--muted);font:400 .95rem/1.4 var(--sans);font-variant-caps:all-small-caps;letter-spacing:.08em;text-align:left}
+.pgame-cue{margin:18px 0 auto;font:700 clamp(1.5rem,7vw,2.2rem)/1.2 var(--serif);overflow-wrap:anywhere}
+.pgame-card:not(.front) .pgame-cue{margin:10px 0 0;font-size:1.3rem}
+.pgame-back{margin:14px 0 auto;padding-top:16px;border-top:1px solid var(--hair)}
+.pgame-back p{margin:0}
+.pgame-en{font-size:1.35rem;line-height:1.3}
+.pgame-clause{margin-top:14px!important;font-size:1.12rem;font-style:italic;line-height:1.45;color:var(--soft)}
+.pgame-clause b{font-style:normal;font-weight:700;color:var(--ink)}
+.pgame-entry a{display:inline-flex;align-items:center;min-height:44px;color:var(--soft);font-family:var(--sans)}
+.pgame-end{margin:auto 0;font-size:1.2rem;line-height:1.45}
+.pgame-actions{flex:none;width:min(100%,36rem);margin-inline:auto;padding:4px max(16px,env(safe-area-inset-right,0px)) max(14px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:8px}
+.pgame-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);column-gap:12px}
+.pbtn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:56px;padding:0 16px;border:1.5px solid var(--rule);border-radius:16px;background:var(--card);color:var(--ink);font:500 1.15rem/1.2 var(--sans);cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.pbtn svg{flex:none}
+.pbtn:active{transform:translateY(1px)}
+.pbtn-fill,.pbtn-got{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.pbtn-again{border-color:var(--accent);color:var(--rubric)}
+.pbtn-again svg{color:var(--accent)}
+.pskip{align-self:center;min-height:44px;border:0;background:none;color:var(--soft);font:400 1rem/1.2 var(--sans);text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:.25em}
+@media (min-width:560px){.text{font-size:1.42rem}.rtitle{font-size:2rem}}
+</style>
 </head>
 <body>
-<h1 lang="la">{{name}}</h1>
-<p>Placeholder: to be built.</p>
+<header class="top">
+  <div class="top-in">
+    <a class="icon-btn" id="back" href="practice.html" data-label="back">
+      <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M13.5 4.5L7 11l6.5 6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+    </a>
+    <h1 lang="la">{{name}}</h1>
+  </div>
+</header>
+
+<main>
+  <section id="lobby" class="grp" aria-labelledby="lobby-h">
+    <p class="lead" data-i18n="lead"></p>
+    <h2 class="eyebrow" id="lobby-h" data-i18n="passages"></h2>
+    <ul class="plist" id="plist"></ul>
+    <label class="opt" for="opt-all"><input type="checkbox" id="opt-all"><span data-i18n="all"></span></label>
+  </section>
+
+  <section id="reading" hidden>
+    <div class="rhead">
+      <h2 class="rtitle" id="r-title" lang="la"></h2>
+      <p class="rby" id="r-by" lang="en"></p>
+    </div>
+    <div class="ractions">
+      <button class="ubtn" id="r-cards" type="button"></button>
+      <button class="ubtn" id="r-en" type="button" aria-pressed="false"></button>
+    </div>
+    <div class="text" id="r-text" lang="la"></div>
+    <div class="rfoot">
+      <p class="cite" id="r-cite" lang="en"></p>
+      <p class="note" id="r-note" lang="en"></p>
+      <button class="ubtn" id="r-read" type="button" aria-pressed="false"></button>
+      <div id="r-missed">
+        <h3 class="eyebrow" data-i18n="missedH"></h3>
+        <ul class="missedlist" id="r-missed-list" lang="la"></ul>
+        <button class="ubtn" id="r-list" type="button" data-i18n="addList" hidden></button>
+        <p class="status" id="r-status" role="status"></p>
+      </div>
+      <button class="ubtn" id="r-lobby" type="button" data-i18n="lobby"></button>
+    </div>
+  </section>
+
+  <div class="grp">
+    <h2 data-i18n="langH"></h2>
+    <div class="seg" id="lang"><button type="button" data-lang="la" lang="la" aria-pressed="true">Latīnē</button><button type="button" data-lang="en" lang="en" aria-pressed="false">English</button></div>
+  </div>
+
+  <nav class="links" id="links">
+    <a href="index.html" lang="la">Lexicon Latīnitātis Cotīdiānae</a>
+    <a href="practice.html" data-i18n="practice"></a>
+    <a href="hora.html" lang="la">Hōra cum ūnciā</a>
+    <a href="chartae.html" lang="la">Chartae pictae</a>
+    <a href="verbum-deest.html" lang="la">Verbum deest</a>
+    <a href="aenigmata.html" lang="la">Aenigmata</a>
+  </nav>
+</main>
+
+<div class="gloss" id="gloss" role="dialog" hidden></div>
+
+<dialog class="pgame" id="game" aria-labelledby="g-deck">
+  <div class="pgame-top">
+    <button type="button" class="pgame-icon" id="g-close"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <p class="pgame-deck" id="g-deck" lang="la"></p>
+    <button type="button" class="pgame-undo" id="g-undo" disabled><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 7L4.5 11.5 9 16M5 11.5h9a5 5 0 0 1 0 10h-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="undo"></span></button>
+    <p class="pgame-pos" id="g-pos"></p>
+  </div>
+  <div class="pgame-bar"><span id="g-bar"></span></div>
+  <div class="pgame-stage">
+    <article class="pgame-card front" id="g-card">
+      <p class="pgame-status" id="g-status"></p>
+      <p class="pgame-cue" id="g-cue" lang="la" aria-live="polite"></p>
+      <div class="pgame-back" id="g-back" hidden>
+        <p class="pgame-en" id="g-en" lang="en"></p>
+        <p class="pgame-clause" id="g-clause" lang="la"></p>
+        <p class="pgame-entry"><a id="g-entry" href="index.html" data-i18n="open"></a></p>
+      </div>
+    </article>
+  </div>
+  <div class="pgame-actions">
+    <div class="pgame-row" id="g-front"><button type="button" class="pbtn pbtn-fill" id="g-show" data-i18n="show"></button></div>
+    <div class="pgame-row" id="g-marks" hidden><button type="button" class="pbtn pbtn-again" id="g-again"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5M4 4.5v3.2h3.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="again"></span></button><button type="button" class="pbtn pbtn-got" id="g-got"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="got"></span></button></div>
+    <button type="button" class="pskip" id="g-skip" data-i18n="skip"></button>
+  </div>
+</dialog>
+
 <script src="assets/praelectio-data.js"></script>
 <script src="assets/praelectio.js"></script>
+<script>
+if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){
+  addEventListener('load',()=>{ navigator.serviceWorker.register('sw.js').catch(()=>{}); });
+}
+</script>
 </body>
 </html>

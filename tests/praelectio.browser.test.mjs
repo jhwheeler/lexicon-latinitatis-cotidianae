@@ -36,12 +36,18 @@ after(async () => { await browser?.close(); server?.kill(); });
 const passages = () => page.evaluate(() => window.lexiconPraelectio.passages);
 const cue = () => page.locator('#g-cue').textContent();
 const learn = id => page.locator(`[data-passage="${id}"] [data-act="learn"]`).click();
-async function markAll(got = true) {
-  while (await page.locator('#game[open]').count()) {
-    await page.locator('#g-show').click();
-    await page.locator(got ? '#g-got' : '#g-again').click();
-  }
+// The sorting step: tap the words given (indices of the passage's words, or 'all'), then on to the cards.
+async function sortAndLearn(id, indices) {
+  await learn(id);
+  await page.locator('#g-sort').waitFor();
+  if (indices === 'all') {
+    const buttons = page.locator('#g-words .sw');
+    for (let i = 0, n = await buttons.count(); i < n; i++) await buttons.nth(i).click();
+  } else for (const i of indices) await page.locator(`#g-words .sw[data-word="${i}"]`).click();
+  await page.locator('#g-learn').click();
 }
+const hold = async () => { await page.locator('#g-show').click(); await page.locator('#g-got').click(); };
+const sortWords = () => page.locator('#g-words .sw').evaluateAll(nodes => nodes.map(n => n.textContent));
 
 test('the lobby lists the passages, in Latin by default and in English when chosen', async () => {
   const data = await passages();
@@ -55,7 +61,7 @@ test('the lobby lists the passages, in Latin by default and in English when chos
   assert.match(await page.locator('.pitem').first().textContent(), /words · new/);
   assert.equal(await page.evaluate(() => localStorage.getItem('lexicon-practice-lang')), 'en');
   await page.reload();
-  assert.match(await page.locator('#lobby').textContent(), /Ask the words I already hold too/);
+  assert.match(await page.locator('#lobby').textContent(), /Ask the words I already hold or know too/);
   await page.locator('#lang button[data-lang="la"]').click();
   assert.equal(await page.evaluate(() => localStorage.getItem('lexicon-practice-lang')), null);
 });
@@ -63,7 +69,8 @@ test('the lobby lists the passages, in Latin by default and in English when chos
 test('the cards: Iterum brings a word round again, Redī undoes a mark, and the passage opens after them', async () => {
   const data = await passages();
   const passage = data.find(p => p.id === 'ad-terentiam');
-  await learn('ad-terentiam');
+  const MARKED = 6;
+  await sortAndLearn('ad-terentiam', [0, 1, 2, 3, 4, 5]);
   assert.ok(await page.locator('#game[open]').count());
   const first = passage.words[0][0];
   assert.equal(await cue(), first);
@@ -80,10 +87,9 @@ test('the cards: Iterum brings a word round again, Redī undoes a mark, and the 
   assert.equal(await page.locator('#g-undo').isDisabled(), true);
   // Again for good, then every other word held: the first comes round at the end.
   await page.locator('#g-again').click();
-  for (let i = 1; i < passage.words.length; i++) {
+  for (let i = 1; i < MARKED; i++) {
     assert.equal(await cue(), passage.words[i][0]);
-    await page.locator('#g-show').click();
-    await page.locator('#g-got').click();
+    await hold();
   }
   assert.equal(await cue(), first, 'the word marked Iterum comes round again');
   await page.locator('#g-show').click();
@@ -109,12 +115,13 @@ test('a word held in the vocabulary practice is left out, and the switch brings 
   const item = page.locator('[data-passage="cenabis-bene"]');
   assert.match(await item.textContent(), new RegExp(`${passage.words.length - 1} verba \\(1 omissa`));
   await learn('cenabis-bene');
-  assert.equal(await cue(), passage.words[1][0]);
-  assert.match(await page.locator('#g-pos').textContent(), new RegExp(`/ ${passage.words.length - 1}$`));
+  assert.equal(await page.locator('#g-words .sw').count(), passage.words.length - 1);
+  assert.ok(!(await sortWords()).includes(passage.words[0][0]));
+  assert.match(await page.locator('#g-sort-count').textContent(), /1 omissa/);
   await page.locator('#g-close').click();
   await page.locator('#opt-all').check();
   assert.match(await item.textContent(), new RegExp(`${passage.words.length} verba · `));
-  await learn('cenabis-bene');
+  await sortAndLearn('cenabis-bene', [0]);
   assert.equal(await cue(), passage.words[0][0]);
   // The practice's progress is read, never written.
   await page.locator('#g-show').click();
@@ -160,15 +167,22 @@ test('the reading: a tapped word shows its gloss inside the screen at 320 pixels
 test('progress is kept after a reload: the round, the place in a passage, and what was read', async () => {
   const data = await passages();
   const passage = data.find(p => p.id === 'vitam-beatiorem');
+  // In the middle of the sorting: the words tapped are still tapped.
   await learn('vitam-beatiorem');
-  await page.locator('#g-show').click();
-  await page.locator('#g-got').click();
+  await page.locator('#g-words .sw[data-word="1"]').click();
+  await page.locator('#g-words .sw[data-word="4"]').click();
+  await page.reload();
+  assert.equal(await page.locator('#g-sort').isVisible(), true);
+  assert.deepEqual(await page.locator('#g-words .sw[aria-pressed="true"]').evaluateAll(n => n.map(b => Number(b.dataset.word))), [1, 4]);
+  await page.locator('#g-words .sw[data-word="0"]').click();
+  await page.locator('#g-learn').click();
+  await hold();
   await page.locator('#g-show').click();
   await page.reload();
   assert.ok(await page.locator('#game[open]').count(), 'the round opens again');
   assert.equal(await cue(), passage.words[1][0]);
   assert.equal(await page.locator('#g-back').isVisible(), true);
-  assert.equal(await page.locator('#g-pos').textContent(), `1 / ${passage.words.length}`);
+  assert.equal(await page.locator('#g-pos').textContent(), '1 / 3');
   await page.locator('#g-skip').click();
   assert.equal(await page.locator('#reading').isVisible(), true);
   await page.locator('#r-read').click();
@@ -192,7 +206,7 @@ test('progress is kept after a reload: the round, the place in a passage, and wh
 test('the missed words go into the reader’s lists only on a tap, keeping every other list', async () => {
   await page.evaluate(() => localStorage.setItem('lexicon-lists', JSON.stringify([{ id: 'l1', name: 'Mine', items: ['brush-teeth', 'towel'] }])));
   await page.reload();
-  await learn('cenabis-bene');
+  await sortAndLearn('cenabis-bene', [0, 1]);
   await page.locator('#g-show').click();
   await page.locator('#g-again').click();
   await page.locator('#g-skip').click();
@@ -211,9 +225,103 @@ test('the missed words go into the reader’s lists only on a tap, keeping every
   assert.equal(await page.evaluate(() => localStorage.getItem('lexicon-lists')), '{"not": "a list"}');
 });
 
-test('the phone: no sideways scroll, controls tall enough, at 390 and 320 pixels', async () => {
-  for (const width of [390, 320]) {
-    await page.setViewportSize({ width, height: 740 });
+test('the sorting step: a tap marks a word, a second unmarks it, the counts follow, and only marked words become cards', async () => {
+  const passage = (await passages()).find(p => p.id === 'dies-in-tuscis');
+  await learn('dies-in-tuscis');
+  assert.equal(await page.locator('#g-sort .sort-ask').textContent(), 'Quae verba nescīs? Tange.');
+  assert.deepEqual(await sortWords(), passage.words.map(w => w[0]), 'every word, in the order of the text');
+  assert.equal(await page.locator('#g-words .sw[aria-pressed="true"]').count(), 0, 'nothing marked at first');
+  assert.equal(await page.locator('#g-read-now').isVisible(), true);
+  assert.equal(await page.locator('#g-learn').isHidden(), true);
+  const word = i => page.locator(`#g-words .sw[data-word="${i}"]`);
+  await word(2).click(); await word(5).click(); await word(9).click();
+  assert.equal(await word(5).getAttribute('aria-pressed'), 'true');
+  assert.equal(await word(5).evaluate(n => getComputedStyle(n).fontWeight), '700', 'marked by weight, not colour alone');
+  await word(9).click();
+  assert.equal(await word(9).getAttribute('aria-pressed'), 'false');
+  assert.equal(await page.locator('#g-learn').textContent(), 'Verba disce (2)');
+  assert.match(await page.locator('#g-sort-count').textContent(), /36 verba · 2 nōta ut ignōta/);
+  assert.equal(await page.locator('#g-read-now').isHidden(), true);
+  await page.locator('#g-learn').click();
+  assert.equal(await cue(), passage.words[2][0]);
+  await hold();
+  assert.equal(await cue(), passage.words[5][0]);
+  await hold();
+  assert.equal(await page.locator('#reading').isVisible(), true);
+  const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('lexicon-praelectio')));
+  assert.deepEqual(stored.p['dies-in-tuscis'].unknown, [2, 5]);
+  // The words passed over are known now; the two tapped become known when the passage is marked read.
+  assert.equal(stored.known[passage.words[0][2]], 1);
+  assert.equal(stored.known[passage.words[2][2]], undefined);
+  await page.locator('#r-read').click();
+  const after = await page.evaluate(() => JSON.parse(localStorage.getItem('lexicon-praelectio')));
+  assert.equal(after.known[passage.words[2][2]], 1);
+});
+
+test('more than 15 words marked come in sets of 15, each finished before the next, kept across a reload', async () => {
+  // Twenty words of Mēnsa Baucidis, one of them (mēnsa) standing twice in the passage in two senses:
+  // marked once, both senses become cards, so the second set has the six others.
+  const passage = (await passages()).find(p => p.id === 'mensa-baucidis');
+  await sortAndLearn('mensa-baucidis', [...Array(20).keys()]);
+  const sets = await page.evaluate(() => JSON.parse(localStorage.getItem('lexicon-praelectio-round')).sets);
+  assert.deepEqual(sets.map(s => s.length), [15, 6]);
+  assert.deepEqual(sets.flat(), [...sets.flat()].sort((a, b) => a - b), 'in the order of the text');
+  assert.equal(await page.locator('#g-pos').textContent(), '0 / 15');
+  assert.match(await page.locator('#g-deck').textContent(), /pars 1 ex 2/);
+  for (const i of sets[0]) { assert.equal(await cue(), passage.words[i][0]); await hold(); }
+  assert.equal(await page.locator('#g-end').textContent(), 'Pars 1 ex 2 perfecta.');
+  assert.equal(await page.locator('#g-to-passage').isVisible(), true);
+  await page.locator('#g-next-set').click();
+  assert.equal(await page.locator('#g-pos').textContent(), '0 / 6');
+  await hold(); await hold();
+  await page.reload();                                  // in the middle of a set
+  assert.equal(await cue(), passage.words[sets[1][2]][0]);
+  assert.equal(await page.locator('#g-pos').textContent(), '2 / 6');
+  await hold(); await hold(); await hold(); await hold();
+  assert.equal(await page.locator('#reading').isVisible(), true);
+  await page.locator('#r-lobby').click();
+  assert.equal(await page.locator('[data-passage="mensa-baucidis"] .state').getAttribute('data-state'), 'learned');
+});
+
+test('a word passed over is not listed in another passage, the switch brings it back, and a tapped gloss undoes it', async () => {
+  const data = await passages();
+  const first = data.find(p => p.id === 'cenabis-bene'), second = data.find(p => p.id === 'vulpes-et-ciconia');
+  const dinner = second.words.findIndex(w => w[2] === 'dinner');
+  assert.ok(first.words.some(w => w[2] === 'dinner') && dinner >= 0);
+  await learn('cenabis-bene');
+  await page.locator('#g-read-now').click();                  // nothing marked: all known, straight to the passage
+  assert.equal(await page.locator('#reading').isVisible(), true);
+  await page.locator('#r-lobby').click();
+  assert.equal(await page.locator('[data-passage="cenabis-bene"] .state').getAttribute('data-state'), 'learned');
+  const item = page.locator('[data-passage="vulpes-et-ciconia"]');
+  assert.match(await item.textContent(), /omissa/);
+  await learn('vulpes-et-ciconia');
+  assert.ok(!(await sortWords()).includes(second.words[dinner][0]), 'cēna is not listed again');
+  assert.match(await page.locator('#g-sort-count').textContent(), /omissa, quia jam tenēs aut nōvistī/);
+  await page.locator('#g-close').click();
+  await page.locator('#opt-all').check();
+  await learn('vulpes-et-ciconia');
+  assert.ok((await sortWords()).includes(second.words[dinner][0]), 'the switch brings it back');
+  await page.locator('#g-close').click();
+  await page.locator('#opt-all').uncheck();
+  // In the reading of the first passage a tapped gloss of cēnam: not known after all.
+  await page.locator('[data-passage="cenabis-bene"] [data-act="read"]').click();
+  const index = first.words.findIndex(w => w[2] === 'dinner');
+  await page.locator(`#r-text .w[data-g="${index}"]`).first().click();
+  assert.equal(await page.locator(`#r-text .w[data-g="${index}"].missed`).count(), 1);
+  assert.match(await page.locator('#r-missed-list').textContent(), /cēna, cēnae f\./);
+  const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('lexicon-praelectio')));
+  assert.deepEqual(stored.p['cenabis-bene'].missed, [index]);
+  assert.equal(stored.known.dinner, undefined);
+  await page.locator('#r-lobby').click();
+  await learn('vulpes-et-ciconia');
+  assert.ok((await sortWords()).includes(second.words[dinner][0]), 'listed again once looked up');
+});
+
+test('the phone: no sideways scroll, controls tall enough, at 390 by 844 and 320 by 568, the longest list included', async () => {
+  for (const [width, height] of [[390, 844], [320, 568]]) {
+    await page.setViewportSize({ width, height });
+    await page.evaluate(() => localStorage.clear());       // the words sorted at 390 are not known at 320
     await page.goto(at('praelectio.html'));
     const check = async where => {
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, `${where} at ${width}`);
@@ -224,7 +332,13 @@ test('the phone: no sideways scroll, controls tall enough, at 390 and 320 pixels
       assert.deepEqual(short, [], `${where} at ${width}`);
     };
     await check('lobby');
-    await learn('o-fortunatos');
+    await learn('mensa-baucidis');                     // the longest list: 81 entries, 80 words (mēnsa twice)
+    assert.equal(await page.locator('#g-words .sw').count(), 80);
+    await check('sorting');
+    await page.locator('#g-words .sw').nth(40).click();
+    const button = await page.locator('#g-learn').boundingBox();
+    assert.ok(button.y + button.height <= height && button.y > height / 2, 'the controls stay at the foot, in reach');
+    await page.locator('#g-learn').click();
     await page.locator('#g-show').click();
     await check('round');
     const heights = await page.locator('#g-marks .pbtn').evaluateAll(nodes => nodes.map(n => n.getBoundingClientRect().height));

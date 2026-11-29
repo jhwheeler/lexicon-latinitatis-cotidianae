@@ -4,8 +4,10 @@
 
 *Praelēctiō* (`praelectio.html`; Quintilian's word for the teacher's going through a text before the
 pupils read it) is the third of the three games Jack chose on 29 November 2026 ("the deck then
-passage game"). The reader picks a short classical passage from the lobby. First come the words of
-it that he may not know, as cards in the direction reading needs: the front is the dictionary form;
+passage game"). The reader picks a short classical passage from the lobby. First its words (those
+not among the 300 commonest, and not already held or known) are listed on one screen as dictionary
+forms, in the order of the text, and he taps the ones he does not know (*Quae verba nescīs? Tange.*).
+Only those become cards, in the direction reading needs, in sets of at most 15: the front is the dictionary form;
 he says what it means and turns the card (a tap, or *Respōnsum ostende*); the back gives the English
 the word has in this passage, the line or clause it stands in with the word in bold, and a link to its
 entry. He marks *Iterum* (it comes round again in the same sitting until it is held once) or *Teneō*
@@ -17,6 +19,33 @@ the passage read, and the words marked *Iterum*, each a link. The reader can go 
 passage (*Lege*, or *Ad locum ipsum* from the cards) and take the cards again later.
 
 ## Decisions (each Claude's choice, for Jack to judge, unless said otherwise)
+
+- **The sorting step** (added the same day; the coordinating session's design, for Jack to judge: a
+  first round of 19 to 81 cards was the dullness Jack asked these games to end, and most of a
+  passage's words a classicist knows at sight). Choosing *Verba* opens the passage's words on one
+  screen, in the round's layer: each word's dictionary form as a button (44px or more, wrapping in
+  rows), nothing marked at first; a tap marks it unknown (bold, framed in red, on the pale red tint,
+  with a question mark), a second tap unmarks it; the line under the question counts the words, the
+  marked ones, and those left out. At the foot, *Verba disce (N)* / "Learn the words (N)" when any is
+  marked, *Statim lege* / "Read it now" when none is. A word standing twice in a passage in two senses
+  (*mēnsa* in Ovid) is one button, and marking it makes both senses cards.
+- **Sets**: only the marked words become cards, in the order of the text, in sets of at most `SET` =
+  15 (my number), each finished before the next; between sets *Pars 1 ex 2 perfecta.* with *Pars
+  proxima* / "Next set" and *Ad locum ipsum* / "Straight to the passage". *Iterum* and *Redī* work
+  within a set as before.
+- **Known words, remembered across passages** (`known` in `lexicon-praelectio`, keyed by the record
+  id, or by `la:` and the dictionary form where there is no record). A word not marked when the
+  sorting is done is known at once. A word marked unknown becomes known when the passage is marked
+  read, unless it was marked *Iterum* or its gloss was tapped. A known word is not listed in any
+  passage's sorting step; the switch that asks the held words (now *Etiam verba quae jam teneō aut
+  nōvī rogā* / "Ask the words I already hold or know too") asks these too, and the lobby and the
+  sorting screen say how many were left out. A gloss tapped in the reading for a word that was not
+  marked unknown puts the word among the passage's words to go over and takes it out of the known words.
+- **The lobby's count** is the number of words the sorting step would list (held and known ones left
+  out), and its state is *novus*, *verba nōndum didicistī* (sorted, cards not finished), *verba
+  didicistī*, or *lēctus*.
+- **Progress**: the sorting in progress (what is marked) and the set in progress are kept in
+  `lexicon-praelectio-round` and taken up after a reload.
 
 - **The passages**: nine, all classical, nothing composed or adapted. Verse from Jack's own verified
   collections in the latinitas repository, prose copied from the Latin Library and marked by me:
@@ -54,9 +83,7 @@ passage (*Lege*, or *Ad locum ipsum* from the cards) and take the cards again la
   checked by me (*mī*, *tuī*, *dabo*, *quod*, *quem*, *quam*, *quibus*, *haec*, *huic*, *hunc*, *ab*,
   *sine*, *ōre*, *ō*, *deum*, *eōdem*, …). The rule was not loosened anywhere: when the homograph
   guard came in, *māla* (apples) stopped counting as *malus* and got an entry.
-- **The cards' order** is the passage's. The round is all the words not held, so the first rounds
-  are long (19 to 81 words; the Georgics passage 74, Ovid 81). Splitting long passages into rounds of
-  12 is an obvious next step if Jack finds them too long.
+- **The cards' order** is the passage's (within the marked words).
 - **Words already held are left out**: a word whose record stands at box 3 or more in the
   vocabulary practice (`lexicon-practice`, read only; box 3 is three days or more, the practice's
   "known") is not asked; the lobby says how many were left out, and the switch *Etiam verba quae jam
@@ -74,15 +101,17 @@ passage (*Lege*, or *Ad locum ipsum* from the cards) and take the cards again la
   until tapped; the words marked *Iterum* carry a thin dotted underline.
 - **The place in a passage** is the first line at the top of the screen, kept as the reader scrolls;
   the address names the passage (`#mensa-baucidis`), so a reload or a link opens it at that line.
-- **Storage keys**: `lexicon-praelectio` `{all, p: {id: {learned, read, missed, line}}}` and
-  `lexicon-praelectio-round` (the round in progress, with its time; taken up for 12 hours, as the
-  practice's round is, and opened again by itself on reload).
+- **Storage keys**: `lexicon-praelectio` `{all, known, p: {id: {sorted, unknown, learned, read,
+  missed, line}}}` and `lexicon-praelectio-round` (the sorting or the set in progress, with its time;
+  taken up for 12 hours, as the practice's round is, and opened again by itself on reload).
 - **The interface's Latin** is mine and awaits Jack's review, apart from the practice's *Iterum*,
   *Teneō*, *Redī*, *Respōnsum ostende*, *Exī*, his approved *In lexicō aperī*, and the clock's
   *Lingua*, *Vocābulōrum exercitātiō*, *Ad exercitātiōnem*. Mine: *Prīmum verba locī, deinde locus
   ipse legendus*; *Locī*; *Etiam verba quae jam teneō rogā*; *N verba*; *N omissa, quia jam tenēs*;
   *novus*, *verba didicistī*, *lēctus*; *Verba*, *Verba iterum*, *Lege*; *Ad locum ipsum*; *Verbum N
-  ex M*; *Anglicē ostende / cēlā*; *Lēctum notā*, *Lēctum*; *Verba repetenda*; *Nūllum verbum iterum
+  ex M*; *Quae verba nescīs? Tange.*; *N nōta ut ignōta*; *Verba disce (N)*; *Statim lege*; *verba
+  nōndum didicistī*; *Pars N ex M perfecta.*; *Pars proxima*; *pars N ex M*; *Etiam verba quae jam teneō
+  aut nōvī rogā*; *N omissa, quia jam tenēs aut nōvistī*; *Anglicē ostende / cēlā*; *Lēctum notā*, *Lēctum*; *Verba repetenda*; *Nūllum verbum iterum
   rogātum est*; *Haec verba indicibus meīs adde*; *Additum indicibus tuīs*; *Indicēs servārī nōn
   potuērunt*; *Ad omnēs locōs*; *Nūllum verbum rogandum*.
 - **The translations** are mine, made from the Latin, plain, with the serial comma.
@@ -168,22 +197,36 @@ house and table that the lexicon may want: *lagōna* (flagon), *cārica* (dried 
 (endive), *favilla* (embers), *faex* (lees), *olīvum* (olive oil), *fictilia* (earthenware),
 *sacculus* (purse), *verna* (a slave born in the house), *holusculum*.
 
-## What the builder's linking does with some words of these texts (for the coordinator)
+## Wrong links in the lexicon itself (for another change)
 
-Found while checking which words count as common; the builder's rules were not changed:
+Found while checking which words count as common, by `FormIndex.resolve` on the words of these
+passages (`build.load_site`, 29 November 2026); the builder's rules were not changed, and in this game
+the passage's own entries and names take precedence, so none of them shows here:
 
-- *sine* (the preposition) is linked to *sinō*: the lexicon seems to have no record whose term is
-  *sine*, so the form goes to the verb. A wrong link in every example with *sine*.
-- *multandum* is linked to the adverb *multō*, not the verb *multō, multāre* (both are heads of one page).
-- *Venerēs* is linked to *venus* in the record "sex (intercourse)".
-These show in the lexicon's own examples, not only here; here the entries and names take precedence.
+- **sine → sinō.** *sine* (Catull. 13.4 *nōn sine candidā puellā*; Mart. 10.47.8 *sine arte mēnsa*)
+  resolves as linked to *sinō*, whose only record is "allow": the lexicon seems to have no record with
+  the preposition *sine*, so the form goes to the verb's page (`l/sino.html`). Every example of the
+  lexicon with *sine* is likely linked so.
+- **multandum → multō.** *multandum* (Phaedr. 1.26.2) resolves to the head *multō*, whose page serves
+  the adverb (records "a lot", "far, much", "margin") and the verb *multō, multāre* ("fine, penalty")
+  together. The page does have the verb on it, so this is a shared page rather than a plainly wrong one;
+  the verb under its own head would be clearer.
+- **Venerēs → venus.** *Venerēs* (Catull. 13.12, the Venuses) resolves to *venus* in the record
+  "sex (intercourse)", since the lexicon has no record of the goddess's name. A capitalised *Venus* in
+  any example will go there.
+I did not search the lexicon's own pages for each instance; the resolutions above are the builder's
+for these forms, and the same forms in the records' examples resolve the same way.
 
 ## For AGENTS.md (the Practice section)
 
 - `praelectio.html` (`src/praelectio.html`, `src/praelectio.js`, `data/praelectio/<id>.json`, one file
   per passage; 29 November 2026) is *Praelēctiō*, the third of the games Jack chose that day ("the deck
   then passage game"): the words of a short classical passage as cards (Latin to English), then the
-  passage, every word glossed at a tap. **Classical texts only, nothing composed or adapted** (Jack:
+  passage, every word glossed at a tap. A sorting step comes first (the coordinating session's design):
+  the passage's words on one screen, the reader tapping those he does not know; only those become
+  cards, in sets of at most 15 (`SET`); a word not tapped is remembered as known (`known`, by record id
+  or dictionary form) and not listed in another passage, and a word looked up in the reading is
+  taken out of it again. **Classical texts only, nothing composed or adapted** (Jack:
   "reading non classical, especially composed, texts is not great"). Each passage's text is copied
   word for word, in house orthography with every macron, and `scripts/praelectio_check.py` compares it
   with the Latin Library extract in `tests/fixtures/praelectio/` (macrons off, j as i, v as u, letters
@@ -208,15 +251,17 @@ These show in the lexicon's own examples, not only here; here the entries and na
 `data/praelectio/`; 29 November 2026): nine short classical passages, verse and prose (Catullus 13,
 Martial 10.47, two fables of Phaedrus, Cicero's letter to Terentia about the bath at Tusculum, Pliny's
 morning in Tuscany, Horace's country supper, Baucis laying the table, and Vergil's fortunate farmers).
-Pick one, and first its words that are not among the 300 commonest of Latin come as cards: the
-dictionary form on the front; on the back what it means in this passage, the line or clause it stands
+Pick one, and first its words that are not among the 300 commonest of Latin are listed on one
+screen: tap those you do not know. Only those come as cards, in sets of at most 15; the words you
+pass over count as known and are not listed again in another passage (unless you look one up in a
+reading, or ask for every word with the switch). A card has the dictionary form on the front; on the back what it means in this passage, the line or clause it stands
 in, and its entry; *Iterum* brings a word round again in the same sitting, *Teneō* puts it away,
 *Redī* takes back a mark. A word already held in the vocabulary practice (box 3 or more) is left out
 unless asked for. Then the passage opens, to read: a tap on a word gives its dictionary form, its
 English here, and its entry; the English of each line is shown on request; at the foot are the
 citation, "mark as read", and the words marked *Iterum*, which can be added to "My lists" for the
 vocabulary practice. The round in progress and the place in a passage are kept on the device
-(`lexicon-praelectio`, `lexicon-praelectio-round`). Each text is the Latin Library's, word for word
+(`lexicon-praelectio`, with the known words, and `lexicon-praelectio-round`). Each text is the Latin Library's, word for word
 (`scripts/praelectio_check.py`), in the house orthography, with the readings of another edition
 recorded where the passage follows one.
 
@@ -229,7 +274,8 @@ recorded where the passage follows one.
   second `FormIndex` with the repository's frequency list (a few seconds per build of a copy), so that
   a passage is judged as in the full build. If the copies took `refs/latin-frequency.tsv` too, that
   would not be needed.
-- The three wrong links above (*sine*, *multandum*, *Venerēs*) are for the lexicon, not this game.
+- The three wrong links listed above under "Wrong links in the lexicon itself" are for the lexicon,
+  not this game.
 - The commit trailer: common.md asked for "Claude Fable 5.2"; the session's own attribution
   instruction names "Claude Opus 5.5", and my commits use that.
 - Front page line (`PAGE_GAMES`): it fits as it is.

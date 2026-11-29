@@ -160,6 +160,17 @@ html.pgame-open,html.pgame-open body{overflow:hidden}
 .pbtn-again{border-color:var(--accent);color:var(--rubric)}
 .pbtn-again svg{color:var(--accent)}
 .pskip{align-self:center;min-height:44px;border:0;background:none;color:var(--soft);font:400 1rem/1.2 var(--sans);text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:.25em}
+/* the sorting step (the coordinating session's design, for Jack to judge): the passage's words as
+   dictionary forms, wrapping in rows; one tapped as unknown is bold, framed in red, and carries a
+   question mark, so that it differs in more than colour. The list scrolls; the controls stay at the foot. */
+.sort{width:min(100%,40rem);margin:0 auto;align-self:flex-start}
+.sort-ask{margin:0;font:400 1.35rem/1.25 var(--serif)}
+.sort-count{margin:4px 0 12px;color:var(--muted);font:400 1rem/1.35 var(--sans)}
+.sort-words{display:flex;flex-wrap:wrap;gap:8px}
+.sw{min-height:44px;max-width:100%;padding:6px 12px;border:1px solid var(--hair);border-radius:10px;background:var(--card);color:var(--ink);
+  font:400 1.05rem/1.25 var(--serif);text-align:left;overflow-wrap:anywhere;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.sw[aria-pressed="true"]{border:2px solid var(--accent);padding:5px 11px;font-weight:700;background:var(--mark)}
+.sw[aria-pressed="true"]::after{content:" ?";color:var(--rubric);font-family:var(--sans);font-weight:500}
 @media (min-width:560px){.text{font-size:1.42rem}.rtitle{font-size:2rem}}
 </style>
 </head>
@@ -231,6 +242,11 @@ html.pgame-open,html.pgame-open body{overflow:hidden}
   </div>
   <div class="pgame-bar"><span id="g-bar"></span></div>
   <div class="pgame-stage">
+    <section class="sort" id="g-sort" hidden>
+      <p class="sort-ask" data-i18n="sortAsk"></p>
+      <p class="sort-count" id="g-sort-count" aria-live="polite"></p>
+      <div class="sort-words" id="g-words" lang="la"></div>
+    </section>
     <article class="pgame-card front" id="g-card">
       <p class="pgame-status" id="g-status"></p>
       <p class="pgame-cue" id="g-cue" lang="la" aria-live="polite"></p>
@@ -239,11 +255,14 @@ html.pgame-open,html.pgame-open body{overflow:hidden}
         <p class="pgame-clause" id="g-clause" lang="la"></p>
         <p class="pgame-entry"><a id="g-entry" href="index.html" data-i18n="open"></a></p>
       </div>
+      <p class="pgame-end" id="g-end" hidden></p>
     </article>
   </div>
   <div class="pgame-actions">
     <div class="pgame-row" id="g-front"><button type="button" class="pbtn pbtn-fill" id="g-show" data-i18n="show"></button></div>
     <div class="pgame-row" id="g-marks" hidden><button type="button" class="pbtn pbtn-again" id="g-again"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5M4 4.5v3.2h3.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="again"></span></button><button type="button" class="pbtn pbtn-got" id="g-got"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="got"></span></button></div>
+    <div class="pgame-row" id="g-sort-acts" hidden><button type="button" class="pbtn pbtn-fill" id="g-learn"></button><button type="button" class="pbtn pbtn-fill" id="g-read-now" data-i18n="readNow"></button></div>
+    <div class="pgame-row" id="g-done" hidden><button type="button" class="pbtn" id="g-to-passage" data-i18n="skip"></button><button type="button" class="pbtn pbtn-fill" id="g-next-set" data-i18n="nextSet"></button></div>
     <button type="button" class="pskip" id="g-skip" data-i18n="skip"></button>
   </div>
 </dialog>

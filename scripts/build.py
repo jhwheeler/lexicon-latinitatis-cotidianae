@@ -4091,9 +4091,173 @@ def render_sitemap(site, root=ROOT):
 
 # ---- Praelēctiō (29 November 2026): the words of a short classical passage, then the passage.
 # Everything of this game in the builder stands between this line and build_site. ----
+PRAELECTIO_COMMON = 300
+"""A word of a passage needs no card when it is a form of one of the first PRAELECTIO_COMMON lemmas of
+refs/latin-frequency.tsv (Claude's choice, for Jack to judge: the 300 commonest words of the LASLA corpus,
+sum, et, quī, … amō, īra, tamquam, are what any reader of a classical passage knows)."""
+PRAELECTIO_STOPS = re.compile(r'[,;:.!?()«»—–]')
+_PRAELECTIO_FIELDS = ('id', 'order', 'title', 'author', 'work', 'citation', 'kind', 'text', 'english', 'words', 'names', 'checked')
+
+
+def praelectio_common_lemmas(root):
+    """{lemma as the frequency list spells it (u for v, i for j): rank} for the commonest lemmas."""
+    found = {}
+    path = Path(root) / 'refs/latin-frequency.tsv'
+    if not path.exists():
+        path = ROOT / 'refs/latin-frequency.tsv'      # a copy of the sources without refs/ (the unit tests' copies)
+    for line in path.read_text(encoding='utf-8').splitlines():
+        cells = line.split('\t')
+        if len(cells) >= 4 and cells[0].isdigit() and int(cells[0]) <= PRAELECTIO_COMMON:
+            found.setdefault(cells[1], int(cells[0]))
+    return found
+
+
+def praelectio_lemma(word):
+    """A word folded as the frequency list spells its lemmas: no macrons, i for j, u for v, small letters."""
+    return uv_fold(bare_key(word.strip('.!?')))
+
+
+def praelectio_homograph(forms, head):
+    """Whether another headword differs from this one only in its macrons (malus, mālus; malum, mālum):
+    the frequency list has no macrons, so it cannot say which of them is the common one, and such a
+    word is not taken as common unless the passage lists it in `common`."""
+    word = head.strip('.!?')
+    return len({form_key(other.strip('.!?')) for _, other in forms.exact.get(bare_key(word), ())} | {form_key(word)}) > 1
+
+
+def praelectio_tokens(item):
+    """The pieces of one line or sentence: (text, is a word). A word is a run of letters, with a
+    following full stop where the word is an abbreviation (s., d., K., Oct.), which the caller decides."""
+    at = 0
+    for match in LATIN_TOKEN.finditer(item):
+        if match.start() > at:
+            yield item[at:match.start()], False
+        yield match.group(0).rstrip("'’"), True
+        at = match.start() + len(match.group(0).rstrip("'’"))
+    if at < len(item):
+        yield item[at:], False
+
+
+def praelectio_passage(passage, site, common_lemmas, where):
+    """Validate one passage and return it as the page needs it. Every word of the text must be accounted
+    for: a form listed in `words` (glossed by that entry), a name in `names`, or a form of one of the
+    commonest words, either reached safely by the builder's own linking (FormIndex) or listed by the
+    passage in `common` ({form: the word's headword, with its macrons}), whose headword, folded as the
+    frequency list spells it, is among the commonest. A word reached by linking is not taken as common
+    where another headword differs from its own only in macrons (praelectio_homograph)."""
+    fields(passage, _PRAELECTIO_FIELDS, ('note', 'common'))
+    key = string(passage['id'])
+    require(re.fullmatch(r'[a-z][a-z0-9-]*', key) and where == key, f'{where}: the id must be the file\'s name')
+    require(isinstance(passage['order'], int), f'{key}: order must be a number')
+    for name in ('title', 'author', 'work', 'citation'):
+        require(string(passage[name]).strip(), f'{key}: empty {name}')
+    require(passage['kind'] in ('verse', 'prose'), f'{key}: kind must be verse or prose')
+    text, english = strings(passage['text'], f'{key}: text'), strings(passage['english'], f'{key}: english')
+    require(text and all(t.strip() for t in text), f'{key}: the text is empty or has an empty item')
+    require(len(text) == len(english), f'{key}: text has {len(text)} items and english {len(english)}; they must be the same number')
+    require(all(e.strip() for e in english), f'{key}: an item of english is empty')
+    require(isinstance(passage['checked'], dict) and passage['checked'].get('library'), f'{key}: checked must name the Latin Library file')
+    words, names, common = passage['words'], passage['names'], passage.get('common', {})
+    require(isinstance(words, list) and isinstance(names, list) and isinstance(common, dict), f'{key}: words and names must be lists, common a table')
+    glossed, named = {}, {}
+    for i, word in enumerate(words):
+        fields(word, ('forms', 'latin', 'english'), ('record',))
+        forms = strings(word['forms'], f'{key}: forms of {word.get("latin")}')
+        require(forms, f'{key}: {word["latin"]} has no forms')
+        require(string(word['latin']).strip() and string(word['english']).strip(), f'{key}: an entry of words lacks its Latin or English')
+        for form in forms:
+            require(form not in glossed, f'{key}: the form {form} is listed twice in words')
+            glossed[form] = i
+        if 'record' in word:
+            record = site['records'].get(word['record'])
+            require(record, f'{key}: {word["latin"]}: there is no record {word["record"]}')
+            head = form_key(term_head(word['latin']))
+            require(any(form_key(term_head(term['latin'])) == head for term in record['terms']),
+                    f'{key}: {word["latin"]}: the record {word["record"]} has no term {term_head(word["latin"])}')
+    for i, name in enumerate(names):
+        fields(name, ('form', 'english'))
+        require(name['form'] not in named and name['form'] not in glossed, f'{key}: the name {name["form"]} is listed twice')
+        named[string(name['form'])] = i
+    for form, lemma in common.items():
+        require(praelectio_lemma(lemma) in common_lemmas,
+                f'{key}: common lists {form} as a form of {lemma}, which is not among the {PRAELECTIO_COMMON} commonest lemmas')
+        require(form not in glossed and form not in named, f'{key}: {form} is listed in common and in words or names')
+    used, unaccounted, lines = set(), [], []
+    forms = site['forms']
+    for item in text:
+        pieces = []
+        tokens = list(praelectio_tokens(item))
+        for n, (piece, is_word) in enumerate(tokens):
+            if not is_word:
+                if pieces and isinstance(pieces[-1], str):
+                    pieces[-1] += piece
+                else:
+                    pieces.append(piece)
+                continue
+            dotted = n + 1 < len(tokens) and tokens[n + 1][1] is False and tokens[n + 1][0].startswith('.')
+            tries = ([piece + '.'] if dotted else []) + [piece] + [piece[:-len(e)] for e in ('que', 'ne', 've')
+                                                                  if bare_key(piece).endswith(e) and len(piece) > len(e) + 1]
+            gloss = next((t for t in tries if t in glossed), None)
+            name = next((t for t in tries if t in named), None)
+            if gloss is not None:
+                used.add(gloss)
+                pieces.append([piece, glossed[gloss]])
+                continue
+            if name is not None:
+                used.add(name)
+                pieces.append([piece, None, named[name]])
+                continue
+            head, state = forms.resolve(piece)
+            listed = next((t for t in tries if t in common), None)
+            if listed is not None:
+                used.add(listed)
+                # Linked only where the builder's own choice is that very headword, macrons and all
+                # (dīcitur is dīcō's, not dicō's; ōre is ōs's, not os's).
+                safe = state == 'linked' and form_key(head.strip('.!?')) == form_key(common[listed])
+                pieces.append([piece, site['words'][head]['slug']] if safe else [piece])
+            elif state == 'linked' and praelectio_lemma(head) in common_lemmas and not praelectio_homograph(forms, head):
+                pieces.append([piece, site['words'][head]['slug']])
+            else:
+                unaccounted.append(piece)
+                pieces.append([piece])
+        lines.append(pieces)
+    require(not unaccounted, f'{key}: words of the text not accounted for (in words, names, or common): {", ".join(dict.fromkeys(unaccounted))}')
+    unused = [f for f in list(glossed) + list(named) + list(common) if f not in used]
+    require(not unused, f'{key}: listed but not in the text: {", ".join(unused)}')
+    out = {'id': key, 'title': passage['title'], 'author': passage['author'], 'work': passage['work'],
+           'citation': passage['citation'], 'kind': passage['kind'], 'lines': lines, 'english': english,
+           'words': [[w['latin'], w['english'], w.get('record', '')] for w in words],
+           'names': [[n['form'], n['english']] for n in names]}
+    return out
+
+
+def praelectio_passages(root, site):
+    """Every passage of data/praelectio/, validated, in order."""
+    common_lemmas = praelectio_common_lemmas(root)
+    if not site['forms'].frequency:
+        # A copy of the sources without refs/ (the unit tests' copies): the words are read with the
+        # repository's frequency list, so that a passage is judged as the full build judges it.
+        site = dict(site, forms=FormIndex(site['records'], site['words'], ROOT))
+    passages = []
+    for path in sorted((Path(root) / 'data/praelectio').glob('*.json')):
+        passage = json.loads(path.read_text(encoding='utf-8'))
+        passages.append((passage.get('order'), praelectio_passage(passage, site, common_lemmas, path.stem)))
+    require(passages, 'Praelēctiō: no passages in data/praelectio/')
+    orders = [order for order, _ in passages]
+    require(len(set(orders)) == len(orders), 'Praelēctiō: two passages have the same order')
+    return [p for _, p in sorted(passages, key=lambda pair: pair[0])]
+
+
 def praelectio_data(root, site):
-    """assets/praelectio-data.js, from data/praelectio/."""
-    return '// Generated by scripts/build.py. Do not edit.\nwindow.lexiconPraelectio = {};\n'
+    """assets/praelectio-data.js, from data/praelectio/: window.lexiconPraelectio = {passages: [...]}.
+    Each passage: id, title, author, work, citation, kind; lines, one per item of the text, each a list
+    of pieces: a string (what stands between words), [word] (a common word with no safe link), [word,
+    n] (glossed by words[n]), [word, slug] (a common word, linked to l/<slug>.html), or [word, null, n]
+    (the name names[n]); english, one per line; words, each [dictionary form, English in this passage,
+    record id or '']; names, each [form, English]."""
+    data = {'passages': praelectio_passages(root, site)}
+    return ('// Generated by scripts/build.py. Do not edit.\nwindow.lexiconPraelectio = '
+            + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
 
 def build_site(root=ROOT):

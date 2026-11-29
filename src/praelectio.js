@@ -46,7 +46,7 @@
     la: {
       lead: 'Prīmum verba locī, deinde locus ipse legendus.',
       passages: 'Locī', all: 'Etiam verba quae jam teneō aut nōvī rogā',
-      sortAsk: 'Quae verba nescīs? Tange.', marked: n => `${n} nōta ut ignōta`,
+      sortAsk: 'Quae verba nescīs? Tange.', marked: n => `${n} ut ignōta notāta`,
       sortGo: n => `Verba disce (${n})`, readNow: 'Statim lege', sorted: 'verba nōndum didicistī',
       setDone: (i, n) => `Pars ${i} ex ${n} perfecta.`, nextSet: 'Pars proxima', setOf: (i, n) => `pars ${i} ex ${n}`,
       resume: (i, n) => `Perge: pars ${i} ex ${n}`, sortAgain: 'Verba dēnuō dīgere',

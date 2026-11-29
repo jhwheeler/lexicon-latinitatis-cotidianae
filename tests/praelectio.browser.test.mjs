@@ -243,7 +243,7 @@ test('the sorting step: a tap marks a word, a second unmarks it, the counts foll
   await word(9).click();
   assert.equal(await word(9).getAttribute('aria-pressed'), 'false');
   assert.equal(await page.locator('#g-learn').textContent(), 'Verba disce (2)');
-  assert.match(await page.locator('#g-sort-count').textContent(), new RegExp(`${headwords(passage).length} verba · 2 nōta ut ignōta`));
+  assert.match(await page.locator('#g-sort-count').textContent(), new RegExp(`${headwords(passage).length} verba · 2 ut ignōta notāta`));
   assert.equal(await page.locator('#g-read-now').isHidden(), true);
   await page.locator('#g-learn').click();
   assert.equal(await cue(), passage.words[2][0]);

@@ -1,5 +1,5 @@
 {
- "about": "The riddles of Symphosius (Aenigmata), each three hexameters, with the riddle’s title as its answer. The text follows the first witness word for word, with macrons and consonantal j and v added; the punctuation and the macrons are ours; where the metre has a vowel short that the dictionary has long, the line is written as it scans, and the riddle’s scansion field and note say so. The titles are Migne’s, since the first witness has none. Where Migne reads otherwise in more than spelling, the riddle’s note says so. The translations are ours. Compiled by Claude, 29 November 2026, for Jack’s review.",
+ "about": "The riddles of Symphosius (Aenigmata), each three hexameters, with the thing named in the riddle’s title as its answer, in the lexicon’s dictionary form. The text follows the first witness word for word, with macrons and consonantal j and v added; the punctuation and the macrons are ours; where the metre has a vowel short that the dictionary has long, the line is written as it scans, and the riddle’s scansion field and note say so. The titles are Migne’s, since the first witness has none. Where Migne reads otherwise in more than spelling, the riddle’s note says so. The translations are ours. Compiled by Claude, 29 November 2026, for Jack’s review.",
  "sources": [
   {
    "id": "mqdq",
@@ -93,7 +93,7 @@
    ],
    "translation": "Earth gave me my body, and fire my strength. I am born of the earth; my seat is always on high; and the water that drenches me soon leaves me.",
    "record": "roof-tile",
-   "note": "Migne prints a different second and third line, in which the tile seeks the top of the house and is drenched by the rain."
+   "note": "Migne prints a different second and third line: Alta domūs quaerō, sēdēs est semper in īmō; Perfundor liquidīs, sed mē cito dēserit ūmor (“I seek the heights of the house; my seat is always at the bottom. I am drenched with liquids, but the moisture soon leaves me”)."
   },
   {
    "n": 7,
@@ -263,7 +263,7 @@
    ],
    "translation": "Letters fed me, yet I do not know what a letter is. I have lived in books, and I am none the more learned for it. I have eaten up the Muses, and yet I have gained nothing myself.",
    "record": "moth",
-   "note": "The metre has *profēcī* with a short first o; Lewis & Short and the lexicon have *prōfēcī*.",
+   "note": "The metre has *profēcī* with a short first o; Lewis & Short and the lexicon have *prōfēcī* (Lewis & Short notes the first syllable short in the noun *profectus* in Ausonius).",
    "scansion": [
     {
      "line": 3,
@@ -278,7 +278,7 @@
    "pl": 17,
    "title": "Arānea",
    "answer": "arānea, arāneae f.",
-   "accept": [],
+   "accept": ["arāneus"],
    "english": "spider",
    "lines": [
     "Pallas mē docuit texendī nōsse labōrem.",
@@ -325,7 +325,7 @@
     "Sed vōx laude sonat, quasi sē quoque laudet et ipsa;",
     "Cumque canam semper, nūllus mea carmina laudat."
    ],
-   "translation": "Hoarse of sound, I am a singer in the middle of the water. My voice rings with praise, as if it praised itself as well; and though I am always singing, no one praises my songs.",
+   "translation": "Hoarse of sound, I am a singer in the middle of the water. But my voice rings with praise, as if it praised itself as well; and though I am always singing, no one praises my songs.",
    "record": "frog",
    "note": "Migne reads Rauca sonāns, in two words, and quā for quasi."
   },
@@ -387,7 +387,7 @@
     "Ipsa ferēns umerīs sēcūrae praemia brūmae;",
     "Nec gero magna simul, sed congero multa vicissim."
    ],
-   "translation": "I take care for my life and am not lazy at hard work, carrying on my shoulders the rewards of a winter without care. I do not carry much at once, but I gather much, a little at a time.",
+   "translation": "I take care for my life and am not lazy at hard work, carrying on my shoulders the rewards of a winter without care. I do not carry great loads at once, but I gather many small ones, one after another.",
    "record": "ant",
    "note": "The metre has *gero* and *congero* with a short final o, as later verse often does; the dictionary’s forms are *gerō* and *congerō*.",
    "scansion": [
@@ -430,7 +430,7 @@
    "english": "mouse",
    "lines": [
     "Parva mihī domus est, sed jānua semper aperta;",
-    "Exiguō sūmptū furtīvā vīvo sagīnā;",
+    "Exiguō sūmptū fūrtīvā vīvo sagīnā;",
     "Quod mihi nōmen inest, Rōmae quoque cōnsul habēbat."
    ],
    "translation": "My house is small, but its door is always open. At little cost I live on stolen food. The name that is mine a consul of Rome had too.",
@@ -459,7 +459,7 @@
    ],
    "translation": "I am a letter of the sky, written by a flying wing, waging bloody wars in the winged contest of Mars; and I do not fear battle, so long as my enemy is no taller.",
    "record": "crane-bird",
-   "note": "Cranes fly in the shape of a letter and, in the old story, fight the Pygmies. Migne reads pennās … volantēs and volucris discrīmina in the first two lines."
+   "note": "Cranes fly in the shape of a letter and, in the old story, fight the Pygmies. Migne reads pennās per scrīpta volantēs, in three words, and volucris discrīmina in the first two lines."
   },
   {
    "n": 27,
@@ -523,7 +523,7 @@
     "Incolumī dorsō, tēlīs complētus acūtīs,",
     "Sustinet armātās sēdēs habitātor inermis."
    ],
-   "translation": "A house full of thorns, but a guest of small body: with my back unharmed, though it is covered with sharp darts, I carry an armed home, an unarmed dweller.",
+   "translation": "A house full of thorns, but its guest is small of body: with his back unharmed, though covered with sharp darts, the unarmed dweller carries an armed home.",
    "record": "hedgehog",
    "note": "Migne reads cōnfīxus for complētus and segetēs for sēdēs."
   },
@@ -541,7 +541,7 @@
    ],
    "translation": "With raging teeth I am the one who overcomes the sheep, seeking bloody prey and bloody food; and with great fury I can also raise my voice.",
    "record": "wolf",
-   "note": "Bidentēs, sheep, are literally “the two-toothed”, and the wolf has teeth enough. Migne puts quaerēns at the end of the second line. The metre has *vinco* with a short final o, as later verse often does; the dictionary’s form is *vincō*.",
+   "note": "Bidentēs, sheep, are literally “the two-toothed”, and the wolf has teeth enough. Migne has the order quaerēns praedās in the second line. The metre has *vinco* with a short final o, as later verse often does; the dictionary’s form is *vincō*.",
    "scansion": [
     {
      "line": 1,
@@ -632,7 +632,7 @@
     "Pendēns commoveor ventīs et nūtrior undīs;",
     "Pendula sī nōn sim, nōn sum jam jamque futūra."
    ],
-   "translation": "I hang while I am born; and again, I am born while I hang. Hanging, I am moved by the winds and fed by the waters. If I did not hang, I would never come to be.",
+   "translation": "I hang while I am born; and again, I am born while I hang. Hanging, I am moved by the winds and fed by the waters. If I did not hang, I would very soon be no more.",
    "record": "pumpkin",
    "note": "Migne ends the first line pendendō tumēscō, “I swell by hanging”. The metre has *pendeo* with a short final o, as later verse often does; the dictionary’s form is *pendeō*.",
    "scansion": [
@@ -700,7 +700,7 @@
     "Saeptaque nē violer, tēlīs dēfendor acūtīs.",
     "Ō fēlīx, longō sī possim vīvere fātō!"
    ],
-   "translation": "I am the purple of the earth, steeped in a lovely red; and fenced about so that no one may harm me, I am guarded by sharp darts. Happy would I be, if I could live a long life!",
+   "translation": "I am the purple of the earth, steeped in a lovely red; and fenced about so that no one may harm me, I am guarded by sharp darts. How happy I would be, if I could live a long life!",
    "record": "rose",
    "note": "Migne reads colōre for rubōre and possem for possim."
   },
@@ -751,7 +751,7 @@
     "Vix tamen effūgī tōtīs collīsa medullīs;",
     "Et jam fōrma mihī minor est, sed cōpia major."
    ],
-   "translation": "I was among stones that crushed me and pressed on me. I barely escaped, broken in all my marrow; and now my shape is smaller, but my plenty greater.",
+   "translation": "I was among worn stones that pressed on me. I barely escaped, broken in all my marrow; and now my shape is smaller, but my plenty greater.",
    "record": "flour",
    "note": "Migne reads nunc for jam in the third line."
   },
@@ -939,7 +939,7 @@
     "Vīncta solō plānō, manibus compressa duābus,",
     "Dūcor ubīque sequēns, et mē quoque cūncta sequuntur."
    ],
-   "translation": "Great parent of the world, bound by a tight noose, tied up, pressed by two hands on the level ground, I am led everywhere, following; and everything follows me too.",
+   "translation": "Great parent of the world, bound by a tight noose, tied to the level ground, pressed by two hands, I am led everywhere, following; and everything follows me too.",
    "record": "broom",
    "note": "Mundus means both “the world” and “clean”: the broom is the mother of cleanness. Migne reads Jūncta for Vīncta and comprēnsa for compressa."
   },
@@ -957,7 +957,7 @@
    ],
    "translation": "Stiff with curved bronze, I am shaped into an open round. Inside is the moving likeness of a rattling tongue. Set down, I make no sound; but moved, I often ring out.",
    "record": "bell",
-   "note": "Migne makes the bell speak of itself in the third person in the last line (resonat, resultat) and reads quoque for sed."
+   "note": "Migne makes the bell speak of itself in the third person in the last line (resonat, resultat) and has mōtus quoque for sed mōtus."
   },
   {
    "n": 86,

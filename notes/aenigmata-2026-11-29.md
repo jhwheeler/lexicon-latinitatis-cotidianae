@@ -86,7 +86,7 @@ the riddle (`aenigmata.html#16`). 44 riddles are in, of the 100.
   Deoque". The file runs the verses together; they were split at their capitals by script, with a list
   of proper names (*Mūsīs, Cynthia, Mārtis, Rōmae, Jovis* …) that do not begin a line, and each verse was
   assigned to a riddle by its words' overlap with Migne's riddles. The result is exactly 100 riddles of
-  three lines, the preface (20 lines) before them, and one extra line at the end (*Mater me genuit, eadem
+  three lines, the preface (17 lines) before them, and one extra line at the end (*Mater me genuit, eadem
   mox gignitur ex me*), left out.
 - **Second witness**: Caelius Symphosius, *Aenigmata*, J.-P. Migne, *Patrologia Latina* 7, cols. 289–298,
   as transcribed in `antstratfordlol-bit/migne-patrologia`,

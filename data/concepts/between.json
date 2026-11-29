@@ -2,10 +2,11 @@
   "id": "between",
   "english": "between",
   "pos": "preposition",
+  "also": [],
+  "domain": "sermo",
   "also_under": [
     "verba"
   ],
-  "domain": "sermo",
   "terms": [
     {
       "latin": "inter",
@@ -14,16 +15,29 @@
       "comment": "One of the card’s useful spatial words for building."
     }
   ],
+  "phrases": [
+    {
+      "latin": "Cicerōnēs puerī amant inter sē, exercentur, sed discunt",
+      "english": "The two young Ciceros are fond of each other and take their exercise, but they do their lessons too",
+      "source": "Cic. Att. 6.1.12"
+    },
+    {
+      "latin": "Sedē hīc, inter mē et mātrem.",
+      "english": "Sit here, between me and Mum.",
+      "source": "composed"
+    }
+  ],
   "related": [
     "next-to",
     "build"
   ],
   "sources": [
-    "<a href=\"https://dcc.dickinson.edu/latin-core-list1\" rel=\"noopener noreferrer\" target=\"_blank\">Dickinson: Latin Core Vocabulary</a>"
+    "<a href=\"https://dcc.dickinson.edu/latin-core-list1\" rel=\"noopener noreferrer\" target=\"_blank\">Dickinson: Latin Core Vocabulary</a>",
+    "Cicero, <em>Letters to Atticus</em> 6.1.12."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-11-29",
     "by": "Claude"
   }
 }

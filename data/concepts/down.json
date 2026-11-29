@@ -2,10 +2,11 @@
   "id": "down",
   "english": "down",
   "pos": "adverb",
+  "also": [],
+  "domain": "sermo",
   "also_under": [
     "verba"
   ],
-  "domain": "sermo",
   "terms": [
     {
       "latin": "deorsum",
@@ -13,16 +14,24 @@
       "period": "classical"
     }
   ],
+  "phrases": [
+    {
+      "latin": "ignis sūrsum tendit, deorsum lapis",
+      "english": "Fire goes up, a stone goes down.",
+      "source": "Aug. Conf. 13.9.10"
+    }
+  ],
   "related": [
     "up",
     "escalator"
   ],
   "sources": [
-    "The grouped card gave no source for this word."
+    "The grouped card gave no source for this word.",
+    "Augustine, <em>Confessions</em> 13.9.10."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-11-29",
     "by": "Claude"
   }
 }

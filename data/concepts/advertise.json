@@ -2,6 +2,10 @@
   "id": "advertise",
   "english": "advertise",
   "pos": "verb",
+  "also": [
+    "promote",
+    "promote a product"
+  ],
   "domain": "urbs",
   "terms": [
     {
@@ -25,6 +29,13 @@
       "comment": "Traupman gives <span lang=\"la\">praescrībō</span> here, but elsewhere <span lang=\"la\">prōscrībō</span>, which is the classical word for publishing a notice of sale; <span lang=\"la\">praescrībō</span> is to write at the head, to prescribe."
     }
   ],
+  "phrases": [
+    {
+      "latin": "Claudius prōscrīpsit īnsulam",
+      "english": "Claudius advertised the block of flats for sale.",
+      "source": "Cic. Off. 3.66"
+    }
+  ],
   "related": [
     "advertisement"
   ],
@@ -32,15 +43,12 @@
     "<a href=\"https://logeion.org/proscribo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: proscribo</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 130, 269.",
     "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. advertise.",
-    "<a href=\"https://logeion.uchicago.edu/praescribo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: praescribo</a>"
+    "<a href=\"https://logeion.uchicago.edu/praescribo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: praescribo</a>",
+    "Cicero, <em>De officiis</em> 3.66."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-26",
+    "date": "2026-11-29",
     "by": "Claude"
-  },
-  "also": [
-    "promote",
-    "promote a product"
-  ]
+  }
 }

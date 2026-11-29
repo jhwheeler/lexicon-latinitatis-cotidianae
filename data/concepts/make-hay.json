@@ -2,6 +2,7 @@
   "id": "make-hay",
   "english": "make hay",
   "pos": "verb",
+  "also": [],
   "domain": "natura",
   "terms": [
     {
@@ -17,6 +18,13 @@
       ]
     }
   ],
+  "phrases": [
+    {
+      "latin": "faenum, ubi tempus erit, secātō cavētōque nē sērō secēs",
+      "english": "Cut the hay when the time comes, and take care not to cut it late.",
+      "source": "Cato Agr. 53"
+    }
+  ],
   "notes": {
     "faenum": {
       "form": "faenum",
@@ -30,11 +38,12 @@
   ],
   "sources": [
     "<a href=\"https://logeion.org/faenum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: faenum</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 166, 326."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 166, 326.",
+    "Cato, <em>De agri cultura</em> 53."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-11-29",
     "by": "Claude"
   }
 }

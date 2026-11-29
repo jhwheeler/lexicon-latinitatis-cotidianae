@@ -11,12 +11,24 @@
       "latin": "uxōrius, uxōria, uxōrium",
       "status": "recommended",
       "period": "classical",
-      "gloss": "devoted to (or ruled by) one’s wife",
+      "gloss": "too fond of one’s wife, and so led by her: uxorious, henpecked",
       "evidence": [
-        "Verg. A. 4.266: <span lang=\"la\">pulchramque uxōrius urbem exstruis</span>, “excessively fond of one’s wife” (Lewis &amp; Short)",
+        "Verg. A. 4.266–267: <span lang=\"la\">fundāmenta locās pulchramque uxōrius urbem exstruis</span>",
+        "Hor. C. 1.2.19–20: <span lang=\"la\">uxōrius amnis</span>",
         "Traupman 327"
       ],
-      "comment": "Classically “of a wife” (<span lang=\"la\">rēs uxōria</span>, Cic. Off. 3.61); of a man, too fond of his wife, uxorious, in the poets."
+      "comment": "Classically “of a wife” (<span lang=\"la\">rēs uxōria</span>, Cic. Off. 3.61); of a man, “excessively fond of one’s wife” (Lewis &amp; Short). Where the poets use it, the man does his wife’s will: Mercury’s reproach to Aeneas, building Dido’s city for her, and the Tiber, who floods Rome to avenge Ilia’s complaints. That is as near as Latin comes to an adjective for “henpecked”; the rule of the wife herself is said with a verb (see <span lang=\"la\">uxōrī nūbere</span> and the example)."
+    },
+    {
+      "latin": "uxōrī nūbere",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "be the bride of one’s own wife: to be ruled by her (a joke)",
+      "grammar": "with the dative",
+      "evidence": [
+        "Mart. 8.12.1–2: <span lang=\"la\">Uxōrem quārē locuplētem dūcere nōlim quaeritis? Uxōrī nūbere nōlō meae.</span>"
+      ],
+      "comment": "<span lang=\"la\">Nūbere</span> is said of the bride; Martial’s husband who “marries” his rich wife is the one under her rule. Witty, not a plain word: use it as a joke."
     }
   ],
   "related": [
@@ -24,11 +36,21 @@
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/uxorius\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: uxorius</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 327."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 327.",
+    "Plautus, <em>Asinaria</em> 87.",
+    "Horace, <em>Carmina</em> 1.2.19–20.",
+    "Martial, <em>Epigrams</em> 8.12.1–2."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-11-29",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "Argentum accēpī, dōte imperium vēndidī.",
+      "english": "I took the money, and sold my authority for a dowry.",
+      "source": "Plaut. Asin. 87"
+    }
+  ]
 }

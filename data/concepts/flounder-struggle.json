@@ -11,35 +11,65 @@
   "domain": "verba",
   "terms": [
     {
-      "latin": "volūtor, volūtārī, volūtātus sum",
+      "latin": "haesitō, haesitāre, haesitāvī, haesitātum",
       "status": "recommended",
       "period": "classical",
-      "gloss": "flounder, roll about",
+      "gloss": "flounder, be at a loss, falter (stuck, not knowing how to go on)",
       "evidence": [
-        "Varr. RR 3.9.7: <span lang=\"la\">ut gallīnae possint in pulvere volūtārī</span> (Lewis &amp; Short: “roll about, wallow”)",
+        "Liv. 44.25.9: <span lang=\"la\">ubi ad pecūniae mentiōnem ventum erat, ibi haesitābat</span>",
+        "Cic. de Or. 1.115: <span lang=\"la\">sunt quīdam aut ita linguā haesitantēs aut ita vōce absonī</span>",
         "Traupman 316"
       ],
-      "comment": "The literal floundering of a body rolling about, as in mud or dust."
+      "comment": "Literally to stick fast (Caesar’s and Livy’s men in a marsh or shallows); so, in the mind, to be stuck and uncertain, and in speech to falter (Lewis &amp; Short: “so most freq.”). Terence’s <span lang=\"la\">in eōdem lutō haesitās</span> is the very picture of floundering."
     },
     {
-      "latin": "haesitō, haesitāre, haesitāvī, haesitātum",
+      "latin": "titubō, titubāre, titubāvī, titubātum",
       "status": "alternative",
       "period": "classical",
-      "gloss": "flounder, falter (in speech)",
+      "gloss": "falter, stumble (in speech or in an undertaking)",
       "evidence": [
-        "Cic. de Or. 1.25.115: <span lang=\"la\">linguā haesitantēs</span>, stammering (Lewis &amp; Short)",
+        "Cic. Flacc. 22: <span lang=\"la\">sī verbō titubāverint, quō revertantur nōn habēbunt</span>",
+        "Cic. Fam. 12.10.2: <span lang=\"la\">sīn quid forte titubātum, ut fit in bellō</span>"
+      ],
+      "comment": "Literally to stagger, totter; Cicero uses it of witnesses stumbling over a word and of a setback in a campaign."
+    },
+    {
+      "latin": "volūtor, volūtārī, volūtātus sum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "roll about, wallow (a body floundering in dust or mud)",
+      "evidence": [
+        "Varr. RR 3.9.7: <span lang=\"la\">in quō diurnō tempore esse possint atque in pulvere volūtārī</span> (hens)",
         "Traupman 316"
-      ]
+      ],
+      "comment": "Traupman’s word for flounder, but it is rolling and wallowing (Lewis &amp; Short: “roll about, wallow”): hens in dust, a pig in a muddy pool (Col. 7.10.6). It is the body’s floundering only, never faltering or being at a loss."
     }
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/voluto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: voluto</a>",
     "<a href=\"https://logeion.uchicago.edu/haesito\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: haesito</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 316."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 316.",
+    "<a href=\"https://logeion.uchicago.edu/titubo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: titubo</a>",
+    "Terence, <em>Phormio</em> 780.",
+    "Quintilian, <em>Institutio oratoria</em> 1.1.21.",
+    "Cicero, <em>De oratore</em> 1.115; <em>Pro Flacco</em> 22; <em>Epistulae ad familiares</em> 12.10.2.",
+    "Livy, <em>Ab urbe condita</em> 44.25.9."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-11-29",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "in eōdem lutō haesitās",
+      "english": "you’re floundering in the same mud",
+      "source": "Ter. Ph. 780"
+    },
+    {
+      "latin": "loquī prīmum incertā vōce temptāvit et haesit circā fōrmās litterārum",
+      "english": "he first tried to talk in an unsteady voice and floundered over the shapes of the letters",
+      "source": "Quint. 1.1.21"
+    }
+  ]
 }

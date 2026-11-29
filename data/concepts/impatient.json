@@ -9,23 +9,29 @@
   "domain": "verba",
   "terms": [
     {
-      "latin": "inīquō animō ferre",
+      "latin": "impatiēns, impatientis",
       "status": "recommended",
       "period": "classical",
-      "gloss": "to bear impatiently, be impatient with",
+      "gloss": "impatient, unable to wait (impatient of delay)",
+      "grammar": "with the genitive of what one cannot bear: impatiēns morae",
+      "evidence": [
+        "Suet. Cal. 51: <span lang=\"la\">impatiēns morae per manūs ac super capita hominum trānslātus est</span>",
+        "Tac. Hist. 2.40: <span lang=\"la\">aeger morā et speī impatiēns</span>"
+      ],
+      "comment": "Lewis &amp; Short: “that cannot bear, will not endure … impatient of any thing (not ante-Aug.)”. With <span lang=\"la\">morae</span> it is the person who cannot wait. Cicero says the same with a verb: <span lang=\"la\">exspectātiōne torqueor</span> (see the example)."
+    },
+    {
+      "latin": "inīquō animō ferre",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "take ill, resent, chafe at (bear impatiently)",
+      "grammar": "with the accusative of what one bears",
       "evidence": [
         "Cic. Tusc. 2.5 (Lewis &amp; Short)",
         "Traupman 154",
         "Traupman 331"
       ],
-      "comment": "The opposite of <span lang=\"la\">aequō animō ferre</span>, bear patiently. <span lang=\"la\">inīquō animō</span> on its own is “impatiently”.",
-      "grammar": "with the accusative of what one bears"
-    },
-    {
-      "latin": "impatiēns, impatientis",
-      "status": "alternative",
-      "period": "classical",
-      "gloss": "impatient (of), unable to bear"
+      "comment": "The opposite of <span lang=\"la\">aequō animō ferre</span>, bear calmly. It is resentment at something one has to bear, not haste: Traupman’s “be impatient with”. Of someone who cannot wait, use <span lang=\"la\">impatiēns morae</span>. <span lang=\"la\">Inīquō animō</span> on its own is “with ill grace, impatiently”."
     }
   ],
   "phrases": [
@@ -33,6 +39,11 @@
       "latin": "quam quidem contumēliam vīlla pusilla inīquō animō feret",
       "english": "an insult which my little villa will take very ill",
       "source": "Cic. Fam. 12.20"
+    },
+    {
+      "latin": "quā quidem exspectātiōne torqueor",
+      "english": "and the waiting is torture to me",
+      "source": "Cic. Att. 8.14.1"
     }
   ],
   "related": [
@@ -43,7 +54,9 @@
     "<a href=\"https://logeion.uchicago.edu/iniquus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: iniquus</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 154, 331.",
     "<a href=\"https://logeion.uchicago.edu/impatiens\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: impatiens</a>",
-    "Cicero, <em>Epistulae ad familiares</em> 12.20."
+    "Cicero, <em>Epistulae ad familiares</em> 12.20.",
+    "Suetonius, <em>Caligula</em> 51.",
+    "Cicero, <em>Epistulae ad Atticum</em> 8.14.1."
   ],
   "review": {
     "status": "draft",

@@ -5,10 +5,35 @@
   "domain": "culina",
   "terms": [
     {
-      "latin": "perfundō, perfundere",
+      "latin": "perfundō, perfundere, perfūdī, perfūsum",
       "status": "recommended",
       "period": "classical",
-      "comment": "Latin needs no special basting verb."
+      "gloss": "pour over: baste (meat with its juices, fat, or a sauce)",
+      "grammar": "accusative of the food, ablative of the liquid",
+      "evidence": [
+        "Hor. S. 2.4.50: <span lang=\"la\">quālī perfundat piscīs sēcūrus olīvō</span>"
+      ],
+      "comment": "The ordinary verb for pouring a liquid over food: Horace’s cook and the oil on his fish; Apicius pours sauces so (<span lang=\"la\">jūs tālēs perfundēs</span>). We have found no classical word for basting a roast as it cooks (searched Traupman, Morgan–Owens, Levi–Bini, the corpus, and Lewis & Short). Say it with <span lang=\"la\">subinde</span> and the meat’s own juice, as in the example, after Columella’s <span lang=\"la\">quotiēnsque vidēbitur adsiccārī</span>."
+    },
+    {
+      "latin": "superfundō, superfundere, superfūdī, superfūsum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "pour over the top (to keep food moist)",
+      "evidence": [
+        "Col. 12.51.2: <span lang=\"la\">oleum superfundere, nē exārēscat; idque fierī dēbēbit, quotiēnsque vidēbitur adsiccārī</span>"
+      ],
+      "comment": "Mostly poetic and post-Augustan (Lewis &amp; Short); Columella’s word for topping up oil over olive paste whenever it dries, which is the idea of basting."
+    },
+    {
+      "latin": "pertangō, pertangere",
+      "status": "alternative",
+      "period": "late",
+      "gloss": "baste well (literally, touch all over)",
+      "evidence": [
+        "Apic. 6.9: <span lang=\"la\">pullum suō sibi jūre</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Lewis &amp; Short: “to touch all over, i.e. to baste well (post-class.)”, from Apicius alone. It is the only word in the sources for basting as such, but rare."
     }
   ],
   "related": [
@@ -16,11 +41,22 @@
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/perfundo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: perfundo</a>",
-    "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author."
+    "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
+    "<a href=\"https://logeion.uchicago.edu/superfundo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: superfundo</a>",
+    "<a href=\"https://logeion.uchicago.edu/pertango\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pertango</a>",
+    "Horace, <em>Satires</em> 2.4.50.",
+    "Columella, <em>De re rustica</em> 12.51.2."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-11-29",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "Carnem subinde suō jūre perfunde, nē exārēscat.",
+      "english": "Keep basting the meat with its juices so it doesn’t dry out.",
+      "source": "composed"
+    }
+  ]
 }

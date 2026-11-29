@@ -11,9 +11,14 @@
       "latin": "corpus facere",
       "status": "recommended",
       "period": "classical",
+      "gloss": "put on weight, fill out (and so thrive)",
+      "grammar": "corpus as object, often with tantum: tantum corporis facere",
       "evidence": [
+        "Phaedr. 3.7.4–5: <span lang=\"la\">unde sīc, quaesō, nitēs? aut quō cibō fēcistī tantum corporis?</span>",
+        "Cels. 7.3 (Lewis &amp; Short)",
         "M-O s.v. weight"
-      ]
+      ],
+      "comment": "Lewis &amp; Short s.v. <span lang=\"la\">corpus</span>: <span lang=\"la\">corpus facere</span>, “to become fat, to thrive”, and the opposite <span lang=\"la\">corpus āmittere</span>, “to become lean” (Cic. Fam. 7.26.2: <span lang=\"la\">nam et vīrēs et corpus āmīsī</span>)."
     }
   ],
   "related": [
@@ -21,11 +26,22 @@
     "fat-overweight"
   ],
   "sources": [
-    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. weight: gain weight."
+    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. weight: gain weight.",
+    "<a href=\"https://logeion.uchicago.edu/corpus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: corpus</a>",
+    "Phaedrus, <em>Fabulae</em> 3.7.4–5.",
+    "Plautus, <em>Epidicus</em> 9–10.",
+    "Cicero, <em>Epistulae ad familiares</em> 7.26.2."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-11-29",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "Euge, corpulentior vidēre atque habitior.",
+      "english": "Well, well, you look stouter and in better shape.",
+      "source": "Plaut. Epid. 9–10"
+    }
+  ]
 }

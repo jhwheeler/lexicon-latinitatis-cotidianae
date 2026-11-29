@@ -10,15 +10,14 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "tandem",
+      "latin": "tamen",
       "status": "recommended",
       "period": "classical",
-      "gloss": "in the end, after all",
+      "gloss": "after all, all the same: in spite of what was feared or expected",
       "evidence": [
-        "Lucr. 5.137: <span lang=\"la\">solēret tandem in eōdem homine manēre</span>, in the end, after all (Lewis &amp; Short s.v. <span lang=\"la\">tandem</span>)",
-        "Ter. And. 3.4.7: <span lang=\"la\">tandem cognōstī quī siem</span> (Lewis &amp; Short)"
+        "Verg. Ecl. 1.27: <span lang=\"la\">Lībertās, quae sēra tamen respexit inertem</span>"
       ],
-      "comment": "After long delay or against expectation: at last, in the end (Lewis &amp; Short)."
+      "comment": "Lewis &amp; Short: “notwithstanding, nevertheless, for all that”; it stands after the word it marks, and the concession can be left unsaid, as in “it came after all”. This is the “after all” of <span lang=\"la\">vēnit tamen</span>."
     },
     {
       "latin": "nempe",
@@ -30,6 +29,27 @@
         "Traupman 298"
       ],
       "comment": "Lewis &amp; Short: “in stating a notorious or obvious fact or truth, certainly, of course”. Where English “after all” reminds the hearer of a reason, Latin often says <span lang=\"la\">enim</span> in the second place of the clause."
+    },
+    {
+      "latin": "quippe",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "after all, for of course (the reason the hearer must grant)",
+      "evidence": [
+        "Ter. Ph. 363–365: <span lang=\"la\">quippe homō jam grandior, pauper, quoi operā vīta erat, rūrī ferē sē continēbat</span>"
+      ],
+      "comment": "Lewis &amp; Short: “a particle of corroboration … for, for in fact”. Introducing a reason on its own it is comic and Livian (not in Cicero or Caesar, Lewis &amp; Short); Cicero has <span lang=\"la\">quippe quī</span> with the subjunctive."
+    },
+    {
+      "latin": "tandem",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "at last, in the end; in questions, pray (quid tandem?)",
+      "evidence": [
+        "Lucr. 5.137: <span lang=\"la\">solēret tandem in eōdem homine manēre</span>, in the end, after all (Lewis &amp; Short s.v. <span lang=\"la\">tandem</span>)",
+        "Ter. And. 3.4.7: <span lang=\"la\">tandem cognōstī quī siem</span> (Lewis &amp; Short)"
+      ],
+      "comment": "After long delay or waiting: at last, finally (Lewis &amp; Short). Only rarely does it come near “after all” (Lucretius’s “in the end”). In questions it is the impatient “pray” (<span lang=\"la\">quid tandem?</span>). It is not the reminding or conceding “after all”."
     },
     {
       "latin": "rē vērā",
@@ -48,11 +68,27 @@
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/tandem\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: tandem</a> · <a href=\"https://logeion.uchicago.edu/nempe\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: nempe</a> · <a href=\"https://logeion.uchicago.edu/enim\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: enim</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 92, 269, 298."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 92, 269, 298.",
+    "<a href=\"https://logeion.uchicago.edu/tamen\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: tamen</a>",
+    "<a href=\"https://logeion.uchicago.edu/quippe\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: quippe</a>",
+    "Vergil, <em>Eclogae</em> 1.27–29.",
+    "Terence, <em>Phormio</em> 363–365."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-11-29",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "respexit tamen et longō post tempore vēnit",
+      "english": "she looked my way after all, and came, long after",
+      "source": "Verg. Ecl. 1.29"
+    },
+    {
+      "latin": "quippe homō jam grandior, pauper, quoi operā vīta erat, rūrī ferē sē continēbat",
+      "english": "after all, he was getting on, and poor, living by his work; he mostly kept to the country",
+      "source": "Ter. Ph. 363–365"
+    }
+  ]
 }

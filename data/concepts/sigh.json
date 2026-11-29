@@ -2,6 +2,10 @@
   "id": "sigh",
   "english": "sigh",
   "pos": "verb",
+  "also": [
+    "groan",
+    "groan (noun)"
+  ],
   "domain": "corpus",
   "terms": [
     {
@@ -34,6 +38,13 @@
       ]
     }
   ],
+  "phrases": [
+    {
+      "latin": "Cum diū occultē suspīrāssent, posteā jam gemere, ad extrēmum vērō loquī omnēs et clāmāre coepērunt.",
+      "english": "After sighing in secret for a long time, they began to groan, and at last everyone began to speak out and shout.",
+      "source": "Cic. Att. 2.21.2"
+    }
+  ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/gemitus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: gemitus</a>",
     "<a href=\"https://logeion.org/suspiro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: suspiro</a> · <a href=\"https://logeion.org/gemo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: gemo</a>",
@@ -41,11 +52,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-11-29",
     "by": "Claude"
-  },
-  "also": [
-    "groan",
-    "groan (noun)"
-  ]
+  }
 }

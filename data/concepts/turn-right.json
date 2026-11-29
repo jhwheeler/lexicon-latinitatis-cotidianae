@@ -2,6 +2,7 @@
   "id": "turn-right",
   "english": "turn right",
   "pos": "verb",
+  "also": [],
   "domain": "vectura",
   "terms": [
     {
@@ -13,6 +14,13 @@
       ]
     }
   ],
+  "phrases": [
+    {
+      "latin": "Ad compitum dextrōrsum tē verte.",
+      "english": "At the crossroads, turn right.",
+      "source": "composed"
+    }
+  ],
   "related": [
     "turn-left",
     "on-the-right",
@@ -22,12 +30,12 @@
     "<a href=\"https://logeion.org/dextrorsum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dextrorsum</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 173, 206."
   ],
-  "replaces": [
-    "entry-538"
-  ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-11-29",
     "by": "Claude"
-  }
+  },
+  "replaces": [
+    "entry-538"
+  ]
 }

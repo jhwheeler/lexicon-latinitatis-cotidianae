@@ -2,10 +2,14 @@
   "id": "empty",
   "english": "empty",
   "pos": "verb",
+  "also": [
+    "empty into",
+    "flow into"
+  ],
+  "domain": "ludi",
   "also_under": [
     "verba"
   ],
-  "domain": "ludi",
   "terms": [
     {
       "latin": "exināniō, exinānīre",
@@ -22,21 +26,25 @@
       ]
     }
   ],
+  "phrases": [
+    {
+      "latin": "nē tum melle cōgantur sōlō vīvere aut relinquere exinānītās alvōs",
+      "english": "so that they are not forced then to live on honey alone or to leave their emptied hives",
+      "source": "Varro RR 3.16.28"
+    }
+  ],
   "related": [
     "fill",
     "pour-out"
   ],
   "sources": [
     "<a href=\"https://www.alatius.com/ls/index.php?l=exinanio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: exinanio</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 309."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 309.",
+    "Varro, <em>Res rusticae</em> 3.16.28."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-11-29",
     "by": "Claude"
-  },
-  "also": [
-    "empty into",
-    "flow into"
-  ]
+  }
 }

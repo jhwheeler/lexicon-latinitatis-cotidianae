@@ -154,6 +154,17 @@ class PraelectioTests(unittest.TestCase):
             for word in ('Libellus', 'Theodōr', 'Theodor', 'Culīna', 'libell'):
                 self.assertNotIn(word, text, path.name)
 
+    def test_the_repository_has_the_frequency_list_and_a_copy_without_it_still_builds(self):
+        """The passages' words are held against refs/latin-frequency.tsv. The repository always has it, so
+        the site is never built without that check; a copy of the sources and scripts without refs/
+        (tests/test_convert_cards.py makes one) has no list at all, and the passages are then built
+        without the two checks that need it, not refused (GitHub's check, 29 November 2026)."""
+        self.assertTrue((ROOT / 'refs/latin-frequency.tsv').is_file())
+        self.assertTrue(self.common)
+        passage = json.loads(sorted((ROOT / 'data/praelectio').glob('*.json'))[0].read_text(encoding='utf-8'))
+        built = build.praelectio_passage(copy.deepcopy(passage), self.site, None, passage['id'])
+        self.assertEqual(built['id'], passage['id'])
+
 
 if __name__ == '__main__':
     unittest.main()

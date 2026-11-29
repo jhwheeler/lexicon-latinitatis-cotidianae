@@ -568,6 +568,11 @@ class BuildTests(unittest.TestCase):
         self.assertIn('<li data-kind="word"><a href="l/', latin)
         record['terms'][0]['latin'] = 'Fortasse ita est.'
         self.save_record(record)
+        # A passage of Praelēctiō that glosses a word by this record would rightly be refused once the
+        # record no longer has the word (29 November 2026): the test's copy goes without such passages.
+        for passage in (self.root / 'data/praelectio').glob('*.json'):
+            if '"record": "perhaps"' in passage.read_text(encoding='utf-8'):
+                passage.unlink()
         latin = builder.build_site(self.root)['latin.html']
         self.assertIn('<li data-kind="phrase"><a href="c/perhaps.html"><span class="w-la" lang="la">Fortasse ita est.</span>', latin)
 

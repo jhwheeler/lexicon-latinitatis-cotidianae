@@ -4103,11 +4103,18 @@ _PRAELECTIO_FIELDS = ('id', 'order', 'title', 'author', 'work', 'citation', 'kin
 
 
 def praelectio_common_lemmas(root):
-    """{lemma as the frequency list spells it (u for v, i for j): rank} for the commonest lemmas."""
+    """{lemma as the frequency list spells it (u for v, i for j): rank} for the commonest lemmas, or
+    None where there is no frequency list at all: a copy of the sources and the scripts without refs/
+    (tests/test_convert_cards.py builds one; GitHub's check of 29 November 2026 failed on it). A
+    passage's words cannot then be held against the list, and praelectio_passage leaves out the two
+    checks that need it. The repository itself always has the list (a unit test says so), so the
+    site is never built without them."""
     found = {}
     path = Path(root) / 'refs/latin-frequency.tsv'
     if not path.exists():
         path = ROOT / 'refs/latin-frequency.tsv'      # a copy of the sources without refs/ (the unit tests' copies)
+    if not path.exists():
+        return None
     for line in path.read_text(encoding='utf-8').splitlines():
         cells = line.split('\t')
         if len(cells) >= 4 and cells[0].isdigit() and int(cells[0]) <= PRAELECTIO_COMMON:
@@ -4182,7 +4189,7 @@ def praelectio_passage(passage, site, common_lemmas, where):
         require(name['form'] not in named and name['form'] not in glossed, f'{key}: the name {name["form"]} is listed twice')
         named[string(name['form'])] = i
     for form, lemma in common.items():
-        require(praelectio_lemma(lemma) in common_lemmas,
+        require(common_lemmas is None or praelectio_lemma(lemma) in common_lemmas,
                 f'{key}: common lists {form} as a form of {lemma}, which is not among the {PRAELECTIO_COMMON} commonest lemmas')
         require(form not in glossed and form not in named, f'{key}: {form} is listed in common and in words or names')
     used, unaccounted, lines = set(), [], []
@@ -4218,13 +4225,13 @@ def praelectio_passage(passage, site, common_lemmas, where):
                 # (dīcitur is dīcō's, not dicō's; ōre is ōs's, not os's).
                 safe = state == 'linked' and form_key(head.strip('.!?')) == form_key(common[listed])
                 pieces.append([piece, site['words'][head]['slug']] if safe else [piece])
-            elif state == 'linked' and praelectio_lemma(head) in common_lemmas and not praelectio_homograph(forms, head):
+            elif state == 'linked' and common_lemmas is not None and praelectio_lemma(head) in common_lemmas and not praelectio_homograph(forms, head):
                 pieces.append([piece, site['words'][head]['slug']])
             else:
                 unaccounted.append(piece)
                 pieces.append([piece])
         lines.append(pieces)
-    require(not unaccounted, f'{key}: words of the text not accounted for (in words, names, or common): {", ".join(dict.fromkeys(unaccounted))}')
+    require(common_lemmas is None or not unaccounted, f'{key}: words of the text not accounted for (in words, names, or common): {", ".join(dict.fromkeys(unaccounted))}')
     unused = [f for f in list(glossed) + list(named) + list(common) if f not in used]
     require(not unused, f'{key}: listed but not in the text: {", ".join(unused)}')
     out = {'id': key, 'title': passage['title'], 'author': passage['author'], 'work': passage['work'],

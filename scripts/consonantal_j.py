@@ -62,6 +62,7 @@ KEEP = {
     'subium': 'noun in -ium, vocalic i (Egger, from a word-list in Charisius; M-O s.v. moustache)',
     # not Latin: English prose and names
     'apuleius': 'English form of the author’s name in English prose',
+    'velleius': 'English form of the author’s name in a citation',
     'logeion': 'name of the dictionary site',
     'yield': 'English verb in unmarked prose (y counts as a vowel)',
     'yields': 'English verb in unmarked prose (y counts as a vowel)',

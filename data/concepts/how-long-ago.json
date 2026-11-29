@@ -2,10 +2,11 @@
   "id": "how-long-ago",
   "english": "how long ago?",
   "pos": "phrase",
+  "also": [],
+  "domain": "sermo",
   "also_under": [
     "tempus"
   ],
-  "domain": "sermo",
   "terms": [
     {
       "latin": "Quam prīdem?",
@@ -25,6 +26,13 @@
       ]
     }
   ],
+  "phrases": [
+    {
+      "latin": "Quam prīdem nōn ēdistī?",
+      "english": "How long is it since you last ate?",
+      "source": "Plaut. St. 318"
+    }
+  ],
   "related": [
     "how-long",
     "how-soon"
@@ -32,11 +40,12 @@
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/dudum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dudum</a>",
     "<a href=\"https://logeion.org/pridem\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pridem</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 87, 330."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 87, 330.",
+    "Plautus, <em>Stichus</em> 318."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-11-29",
     "by": "Claude"
   }
 }

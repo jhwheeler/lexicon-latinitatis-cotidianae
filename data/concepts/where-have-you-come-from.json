@@ -2,6 +2,10 @@
   "id": "where-have-you-come-from",
   "english": "where have you come from?",
   "pos": "phrase",
+  "also": [
+    "where are you coming from?",
+    "where have you been?"
+  ],
   "domain": "sermo",
   "terms": [
     {
@@ -14,19 +18,23 @@
       ]
     }
   ],
+  "phrases": [
+    {
+      "latin": "Unde venīs et quō tendis?",
+      "english": "Where have you come from, and where are you going?",
+      "source": "Hor. S. 1.9.62–63"
+    }
+  ],
   "related": [
     "where-are-you-off-to"
   ],
   "sources": [
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 16, 138, 190."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 16, 138, 190.",
+    "Horace, <em>Sermones</em> 1.9.62–63."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-11-29",
     "by": "Claude"
-  },
-  "also": [
-    "where are you coming from?",
-    "where have you been?"
-  ]
+  }
 }

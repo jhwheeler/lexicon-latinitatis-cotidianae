@@ -11,7 +11,7 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "Pāctam rem habētō.",
+      "latin": "Pactam rem habētō.",
       "status": "recommended",
       "period": "classical",
       "gloss": "it’s a deal! consider it settled",
@@ -27,18 +27,13 @@
       ]
     }
   ],
-  "related": [
-    "agree"
+  "phrases": [
+    {
+      "latin": "Tuam mihi majōrem fīliam dēspondeās. — Pactam rem habētō.",
+      "english": "Promise me your elder daughter in marriage. — It’s a deal.",
+      "source": "Plaut. Poen. 1156–1157"
+    }
   ],
-  "sources": [
-    "<a href=\"https://logeion.uchicago.edu/pango\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pango</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 96, 301."
-  ],
-  "review": {
-    "status": "draft",
-    "date": "2026-11-12",
-    "by": "Claude"
-  },
   "notes": {
     "pactam": {
       "form": "<span lang=\"la\">pāctam</span>",
@@ -47,5 +42,18 @@
       "html": "Lewis &amp; Short files the phrase under <span lang=\"la\">pangō</span>, agree on; its participle <span lang=\"la\">pāctus</span> is long by Lachmann’s law, unlike <span lang=\"la\">pactus</span> from <span lang=\"la\">pacīscor</span>.",
       "ruling": "lachmann"
     }
+  },
+  "related": [
+    "agree"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/pango\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pango</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 96, 301.",
+    "Plautus, <em>Poenulus</em> 1156–1157."
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-11-29",
+    "by": "Claude"
   }
 }

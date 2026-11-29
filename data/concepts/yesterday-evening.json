@@ -2,10 +2,13 @@
   "id": "yesterday-evening",
   "english": "yesterday evening",
   "pos": "phrase",
+  "also": [
+    "last evening"
+  ],
+  "domain": "sermo",
   "also_under": [
     "tempus"
   ],
-  "domain": "sermo",
   "terms": [
     {
       "latin": "heri vesperī",
@@ -17,20 +20,25 @@
       ]
     }
   ],
+  "phrases": [
+    {
+      "latin": "Sed Antōnius vēnit heri vesperī. Jam fortasse ad mē veniet.",
+      "english": "But Antony arrived yesterday evening. Perhaps he will come to see me now.",
+      "source": "Cic. Att. 10.11.4"
+    }
+  ],
   "related": [
     "this-evening",
     "last-night"
   ],
   "sources": [
     "<a href=\"https://logeion.org/vesper\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: vesper</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 86, 310."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 86, 310.",
+    "Cicero, <em>Epistulae ad Atticum</em> 10.11.4."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-11-29",
     "by": "Claude"
-  },
-  "also": [
-    "last evening"
-  ]
+  }
 }

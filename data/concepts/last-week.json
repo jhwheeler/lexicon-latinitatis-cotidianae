@@ -2,10 +2,11 @@
   "id": "last-week",
   "english": "last week",
   "pos": "phrase",
+  "also": [],
+  "domain": "sermo",
   "also_under": [
     "tempus"
   ],
-  "domain": "sermo",
   "terms": [
     {
       "latin": "superiōre hebdomade",
@@ -25,6 +26,13 @@
       "comment": "Can mean either last week or next week."
     }
   ],
+  "phrases": [
+    {
+      "latin": "Quandō avum vīsistī? — Superiōre hebdomade.",
+      "english": "When did you visit grandfather? — Last week.",
+      "source": "composed"
+    }
+  ],
   "related": [
     "next-week",
     "week"
@@ -35,7 +43,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-11-29",
     "by": "Claude"
   }
 }

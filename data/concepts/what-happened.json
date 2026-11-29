@@ -2,6 +2,9 @@
   "id": "what-happened",
   "english": "what happened?",
   "pos": "phrase",
+  "also": [
+    "what happened to you?"
+  ],
   "domain": "sermo",
   "terms": [
     {
@@ -36,20 +39,25 @@
       "comment": "<span lang=\"la\">Contingit</span> is used mostly of good fortune (Lewis &amp; Short), so after an accident <span lang=\"la\">Quid tibi accidit?</span> is apter."
     }
   ],
+  "phrases": [
+    {
+      "latin": "Nunc advorte animum; namque hoc omne attinet ad tē. — Quid factumst?",
+      "english": "Now pay attention, for all this concerns you. — What’s happened?",
+      "source": "Plaut. Rud. 962a"
+    }
+  ],
   "related": [
     "whats-the-matter"
   ],
   "sources": [
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 56, 60, 100, 133, 191, 325.",
     "<a href=\"https://logeion.uchicago.edu/contingo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: contingo</a>",
-    "<a href=\"https://logeion.uchicago.edu/accido\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: accido</a>"
+    "<a href=\"https://logeion.uchicago.edu/accido\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: accido</a>",
+    "Plautus, <em>Rudens</em> 962a."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-11-29",
     "by": "Claude"
-  },
-  "also": [
-    "what happened to you?"
-  ]
+  }
 }

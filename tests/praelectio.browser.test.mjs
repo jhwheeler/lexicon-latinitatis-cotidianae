@@ -158,7 +158,7 @@ test('the reading: a tapped word shows its gloss inside the screen at 320 pixels
   const word = (await passages()).find(p => p.id === 'dies-in-tuscis').words[Number(await glossed.getAttribute('data-g'))];
   assert.equal(await page.locator('#gloss .gl').textContent(), word[0]);
   assert.equal(await page.locator('#gloss .ge').textContent(), word[1]);
-  assert.match(await page.locator('#gloss a').getAttribute('href'), /^c\/[a-z0-9-]+\.html$/);
+  assert.match(await page.locator('#gloss a').getAttribute('href'), /^c\/[a-z0-9-]+\.html\?ex=praelectio&ad=[a-z0-9-]+$/);
   await page.locator('#r-title').click();
   assert.equal(await page.locator('#gloss').isHidden(), true);
   await page.locator('#r-en').click();
@@ -405,4 +405,35 @@ test('the page asks nothing of another site, and works with the network cut', as
   await app.goto(at('praelectio.html'));
   assert.ok(await app.locator('.pitem').count() >= 6);
   await context.close();
+});
+
+// What the independent checker of the pages found on 29 November 2026 ------------------------------------
+
+test('the lobby is drawn again when the cards are closed, and it counts headwords as the sorting step does', async () => {
+  const twice = (await passages()).find(p => headwords(p).length < p.words.length);
+  assert.ok(twice, 'a passage with a headword that stands twice');
+  const item = page.locator(`[data-passage="${twice.id}"]`);
+  assert.match(await item.textContent(), new RegExp(`\\b${headwords(twice).length} verba · novus`));
+  await learn(twice.id);
+  await page.locator('#g-sort').waitFor();
+  assert.match(await page.locator('#g-sort-count').textContent(), new RegExp(`^${headwords(twice).length} verba`));
+  for (const i of [0, 1, 2]) await page.locator('#g-words .sw').nth(i).click();
+  await page.locator('#g-learn').click();
+  await hold();
+  await page.locator('#g-close').click();
+  // Without a reload, the lobby shows that this passage's cards are in progress.
+  assert.doesNotMatch(await item.textContent(), /novus/);
+});
+
+test('an entry opened from a gloss has a link back to the passage', async () => {
+  const passage = (await passages())[0];
+  await page.locator(`[data-passage="${passage.id}"] [data-act="read"]`).click();
+  const index = passage.words.findIndex(w => w[2]);
+  await page.locator(`[data-g="${index}"]`).first().click();
+  await page.locator('#gloss a').click();
+  await page.waitForURL(url => url.pathname.endsWith(`/c/${passage.words[index][2]}.html`));
+  const back = page.locator('.round-back a');
+  assert.equal(await back.getAttribute('href'), `../praelectio.html#${passage.id}`);
+  await back.click();
+  await page.waitForURL(url => url.pathname.endsWith('/praelectio.html'));
 });

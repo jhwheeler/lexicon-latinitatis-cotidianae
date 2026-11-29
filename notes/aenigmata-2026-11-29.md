@@ -187,3 +187,19 @@ are ours, every one checked against the metre by `scripts/check_hexameter.py`, a
 - `tests/fixtures/` is new in this branch (one file); nothing else outside my files was touched.
 - The foot links of the gap games come from `page_game_links`; my page lists the other two games by hand,
   as the brief asks.
+
+## After the checks (the coordinating session, 29 November 2026)
+
+- An independent checker read all 44 riddles against both witnesses and scanned every line with a scanner
+  of its own: the text and the scansion held; two errors (the translation of riddle 29, in the wrong
+  person; the note on Migne's line in riddle 33), four smaller faults, and ten optional improvements
+  were applied; *fūrtīvā* now has the long vowel the lexicon gives *fūrtum* and *fūrtim* (the metre cannot
+  show it; Lewis & Short leaves it unmarked; de Vaan s.v. *fūr* reports the view that *furtum* was
+  short): for Jack to rule. *mersa* stays short after the lexicon's *mersum*; no authority at hand marks it.
+- A second checker played the page at phone size. Put right: the notes' Latin is set in italic as Latin
+  (the asterisks of the data had been printed); the buttons and the macron keys stand directly under the
+  field; a macron key replaces a selection; the list of riddles has two columns at 320 pixels; a riddle
+  that was only shown is asked again when the rest are solved, and the page says when all are solved; the
+  hint is *Indicium*, as in Verbum deest; the page's line of sources no longer names files and addresses
+  (they are here, above). Left for Jack to judge: at 390 pixels most verses wrap onto a second line
+  (the hanging indent shows it); a smaller face would keep more lines whole.

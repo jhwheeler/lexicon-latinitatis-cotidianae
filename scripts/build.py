@@ -393,11 +393,14 @@ def page_games_items():
 
 def page_game_outputs(root, site):
     """Each game's page, script, and data script: {path: text}. A page may use the tokens theme, app,
-    header, footer, name, title, description_end, and canonical; it need not use them all."""
+    header, footer, name, title, canonical, and links (its foot links to the other games of the list
+    and to every gap game, as a gap game's page has them); it need not use them all."""
     outputs = {}
+    others = [(f'{game["id"]}.html', game['name']) for game in PAGE_GAMES] + [(game['file'], game['name']) for game in gap_games(root)]
     for game in PAGE_GAMES:
         key = game['id']
-        tokens = {'theme': THEME_INIT, 'app': app_head(''), 'header': site_header(''), 'footer': site_footer(''),
+        links = '\n'.join(f'    <a href="{file}" lang="la">{escape(name)}</a>' for file, name in others if file != key + '.html')
+        tokens = {'theme': THEME_INIT, 'app': app_head(''), 'header': site_header(''), 'footer': site_footer(''), 'links': links,
                   'name': escape(game['name']), 'title': escape(f'{game["name"]} · {APP_NAME}'), 'canonical': SITE_URL + key + '.html'}
         page = (root / f'src/{key}.html').read_text(encoding='utf-8')
         outputs[f'{key}.html'] = fill(root / f'src/{key}.html', {name: value for name, value in tokens.items() if '{{' + name + '}}' in page})

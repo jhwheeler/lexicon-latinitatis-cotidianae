@@ -123,7 +123,7 @@ main{max-width:600px;margin:0 auto;padding-block:16px 40px;
 /* the list of every riddle: a solved one with a tick and its answer, a shown one with a dash under a dotted rule */
 .ref{background:var(--card);border:1px solid var(--hair);border-radius:12px;padding:0 16px}
 .ref summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:400 1.0625rem/1.2 var(--sans)}
-.list{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(8.5em,1fr));gap:6px}
+.list{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(7.5em,1fr));gap:6px}
 .list button{width:100%;min-height:44px;padding:4px 8px;border:1px solid var(--hair);background:var(--ground);border-radius:8px;
   display:flex;align-items:center;gap:6px;text-align:left;font:400 1rem/1.15 var(--serif);color:var(--soft)}
 .list button[aria-current="true"]{border-color:var(--accent);color:var(--ink)}
@@ -174,10 +174,7 @@ main{max-width:600px;margin:0 auto;padding-block:16px 40px;
     <div class="answer-row">
       <label for="answer" data-i18n="answerLabel"></label>
       <input id="answer" type="text" lang="" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
-      <p class="pattern" id="pattern" lang="la" aria-live="polite"></p>
-      <p class="was" id="was" lang="" hidden></p>
     </div>
-    <p class="message" id="message" role="status"></p>
     <div class="controls" id="controls">
       <button class="ubtn main" id="check" type="button" data-i18n="check"></button>
       <button class="ubtn" id="hint" type="button" data-i18n="hint"></button>
@@ -189,6 +186,11 @@ main{max-width:600px;margin:0 auto;padding-block:16px 40px;
       <span class="keys-label" data-i18n="keys"></span>
       <button type="button" data-ch="ā">ā</button><button type="button" data-ch="ē">ē</button><button type="button" data-ch="ī">ī</button><button type="button" data-ch="ō">ō</button><button type="button" data-ch="ū">ū</button>
     </div>
+    <!-- The hint's pattern, what was typed, and the verdict stand under the buttons and the macron keys, so
+         that those sit directly under the field, above a phone's keyboard (the pages checker, 29 November 2026). -->
+    <p class="pattern" id="pattern" lang="la" aria-live="polite"></p>
+    <p class="was" id="was" lang="" hidden></p>
+    <p class="message" id="message" role="status"></p>
     <div class="solution" id="solution" hidden>
       <p class="sol-head"><span class="sol-title" id="sol-title" lang="la"></span> · <span class="sol-form" id="sol-form" lang="la"></span></p>
       <p class="sol-en"><span class="label" data-i18n="english"></span><span id="sol-en" lang="en"></span></p>
@@ -221,8 +223,7 @@ main{max-width:600px;margin:0 auto;padding-block:16px 40px;
     <a href="practice.html" data-i18n="practice"></a>
     <a href="hora.html" lang="la">Hōra cum ūnciā</a>
     <a href="chartae.html" lang="la">Chartae pictae</a>
-    <a href="verbum-deest.html" lang="la">Verbum deest</a>
-    <a href="praelectio.html" lang="la">Praelēctiō</a>
+{{links}}
   </nav>
 </main>
 

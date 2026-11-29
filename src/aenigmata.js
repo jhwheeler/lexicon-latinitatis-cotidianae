@@ -15,23 +15,23 @@ const RIDDLES = DATA.riddles;
 const BY_N = new Map(RIDDLES.map(r => [r.n, r]));
 
 const T = {
-  la: { task: 'Quid sum?', answerLabel: 'Respōnsum', check: 'Probā', hint: 'Adjuvā', reveal: 'Ostende', next: 'Perge',
+  la: { task: 'Quid sum?', answerLabel: 'Respōnsum', check: 'Probā', hint: 'Indicium', reveal: 'Ostende', next: 'Perge',
     again: 'Iterum temptā', keys: 'Apicēs', keysLabel: 'Vōcālēs apice notātae', english: 'Anglicē', translation: 'Sententia',
     note: 'Nota', entry: 'In lexicō aperī', listH: 'Omnia aenigmata', optH: 'Optiōnēs', strict: 'Apicēs exigere',
-    restart: 'Dēnuō incipe', restartSure: 'Iterum preme ut omnia dēleās', langH: 'Lingua', sources: 'Textus',
+    restart: 'Dēnuō incipe', restartSure: 'Iterum preme ut omnia dēleās', langH: 'Lingua', sources: 'Fontēs',
     back: 'Ad exercitātiōnem', links: 'Ad lexicon', practice: 'Vocābulōrum exercitātiō',
     eyebrow: n => 'Aenigma ' + roman(n), tally: (n, m) => `Solūta: ${n} ex ${m}`,
     right: 'Rēctē!', wrong: 'Nōndum. Iterum temptā.', apex: 'Verbum rēctum est, apicēs dēsunt.',
-    shownMsg: 'Respōnsum ostēnsum est.', hint1: 'Prīma littera.', hint2: 'Prīma littera et numerus litterārum.',
+    shownMsg: 'Respōnsum ostēnsum est.', allDone: 'Omnia aenigmata solūta sunt.', lastOne: 'Hoc ūnum restat.', hint1: 'Prīma littera.', hint2: 'Prīma littera et numerus litterārum.',
     solved: 'solūtum', shown: 'ostēnsum', open: 'nōndum solūtum', item: n => 'Aenigma ' + roman(n) },
-  en: { task: 'What am I?', answerLabel: 'Answer', check: 'Check', hint: 'Help', reveal: 'Show', next: 'Next riddle',
+  en: { task: 'What am I?', answerLabel: 'Answer', check: 'Check', hint: 'Hint', reveal: 'Show', next: 'Next riddle',
     again: 'Try again', keys: 'Macrons', keysLabel: 'Letters with macrons', english: 'In English', translation: 'Translation',
     note: 'Note', entry: 'Open in the lexicon', listH: 'All the riddles', optH: 'Options', strict: 'Require macrons',
     restart: 'Start over', restartSure: 'Press again to clear all your progress', langH: 'Language', sources: 'Text',
     back: 'Back to practice', links: 'To the lexicon', practice: 'Vocabulary practice',
     eyebrow: n => 'Riddle ' + roman(n), tally: (n, m) => `Solved: ${n} of ${m}`,
     right: 'Right!', wrong: 'Not yet. Try again.', apex: 'The word is right; the macrons are missing.',
-    shownMsg: 'The answer is shown.', hint1: 'The first letter.', hint2: 'The first letter and the number of letters.',
+    shownMsg: 'The answer is shown.', allDone: 'Every riddle is solved.', lastOne: 'This is the only one left.', hint1: 'The first letter.', hint2: 'The first letter and the number of letters.',
     solved: 'solved', shown: 'shown', open: 'not yet solved', item: n => 'Riddle ' + roman(n) }
 };
 
@@ -93,12 +93,20 @@ let hints = 0;           // how many hints were given for the riddle on the scre
 let msg = { key: '', kind: '' };
 
 /* The riddles not yet solved come first, in the edition's order (Claude's choice): Perge goes to the next
-   one after this that is neither solved nor shown, and when none is left, to the next in order. */
+   one after this that is neither solved nor shown; when none is left, to the next that was only shown,
+   which is asked again; and when every riddle is solved it stays, and the page says so (the pages
+   checker, 29 November 2026: Perge had gone silently to a riddle already solved). */
 function nextAfter(n) {
   const after = RIDDLES.filter(r => r.n > n).concat(RIDDLES.filter(r => r.n <= n));
-  return after.find(r => !progress[r.n] && r.n !== n) || after[0];
+  return after.find(r => !progress[r.n] && r.n !== n) || after.find(r => progress[r.n] === 'h' && r.n !== n) || null;
 }
-function firstOpen() { return RIDDLES.find(r => !progress[r.n]) || RIDDLES[0]; }
+function firstOpen() { return RIDDLES.find(r => !progress[r.n]) || RIDDLES.find(r => progress[r.n] === 'h') || RIDDLES[0]; }
+function goOn() {
+  const r = nextAfter(current.n);
+  if (!r) { const all = progress[current.n] === 's'; setMessage(all ? 'allDone' : 'lastOne', all ? 'good' : ''); $next.hidden = true; return false; }
+  show(r, progress[r.n] === 'h');
+  return true;
+}
 
 function drawLines(r, linked) {
   $verse.textContent = '';
@@ -108,7 +116,7 @@ function drawLines(r, linked) {
       if (typeof piece === 'string') { p.appendChild(document.createTextNode(piece)); return; }
       if (!linked) { p.appendChild(document.createTextNode(piece[0])); return; }
       const a = document.createElement('a');
-      a.href = 'l/' + piece[1] + '.html';
+      a.href = 'l/' + piece[1] + '.html?ex=aenigmata&ad=' + r.n;
       a.textContent = piece[0];
       p.appendChild(a);
     });
@@ -154,10 +162,10 @@ function paint() {
     el('sol-form').textContent = r.answer;
     el('sol-en').textContent = r.english;
     el('sol-tr').textContent = r.translation;
-    el('sol-note').textContent = r.note || '';
+    el('sol-note').replaceChildren(...(r.note || '').split(/\*([^*]+)\*/).map((s, i) => { if (!(i % 2)) return document.createTextNode(s); const e = document.createElement('i'); e.lang = 'la'; e.textContent = s; return e; }));
     el('sol-note-p').hidden = !r.note;
     el('entry').hidden = !r.record;
-    if (r.record) el('entry').href = 'c/' + r.record + '.html';
+    if (r.record) el('entry').href = 'c/' + r.record + '.html?ex=aenigmata&ad=' + r.n;
   }
   el('tally').textContent = t('tally')(RIDDLES.filter(x => progress[x.n] === 's').length, RIDDLES.length);
 }
@@ -263,7 +271,7 @@ function reveal() {
 $check.addEventListener('click', check);
 $hint.addEventListener('click', hint);
 $reveal.addEventListener('click', reveal);
-$next.addEventListener('click', () => { show(nextAfter(current.n)); window.scrollTo({ top: 0 }); $answer.focus({ preventScroll: true }); });
+$next.addEventListener('click', () => { if (goOn()) { window.scrollTo({ top: 0 }); $answer.focus({ preventScroll: true }); } });
 $again.addEventListener('click', () => { show(current, true); $answer.focus(); });
 $answer.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
 $answer.addEventListener('input', () => $answer.classList.remove('wrong', 'apex', 'fresh'));
@@ -276,7 +284,7 @@ el('keys').addEventListener('click', e => {
   const ch = e.target.dataset && e.target.dataset.ch;
   if (!ch || $answer.readOnly) return;
   const pos = document.activeElement === $answer ? $answer.selectionStart : (lastPos ?? $answer.value.length);
-  $answer.value = $answer.value.slice(0, pos) + ch + $answer.value.slice(pos);
+  $answer.value = $answer.value.slice(0, pos) + ch + $answer.value.slice(document.activeElement === $answer ? $answer.selectionEnd : pos);
   $answer.dispatchEvent(new Event('input', { bubbles: true }));
   $answer.focus();
   $answer.setSelectionRange(pos + ch.length, pos + ch.length);
@@ -328,6 +336,6 @@ window.addEventListener('hashchange', () => {
   if (r && (!current || r.n !== current.n)) show(r);
 });
 
-if (RIDDLES.length) show(fromHash() || firstOpen());
+if (RIDDLES.length) { const first = fromHash() || firstOpen(); show(first, !location.hash && progress[first.n] === 'h'); }
 applyLang();
 })();

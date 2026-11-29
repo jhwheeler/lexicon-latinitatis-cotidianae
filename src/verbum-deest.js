@@ -462,7 +462,7 @@
     if (answered) {
       q('dict').textContent = word.l;
       q('head').textContent = word.e;
-      q('entry').href = 'c/' + word.i + '.html';
+      q('entry').href = 'c/' + word.i + '.html?ex=verbum-deest';
       q('entry').textContent = t('entry');
     }
     q('asking').hidden = answered; q('keys').hidden = answered; q('going').hidden = !answered;
@@ -530,7 +530,7 @@
     q('missed-h').hidden = !missed.length;
     q('missed').replaceChildren(...missed.map(word => {
       const link = el('a', '', [el('span', 'la', word.l.split(/,|\s\(/)[0], 'la'), el('span', 'en', word.e, 'en')]);
-      link.href = 'c/' + word.i + '.html';
+      link.href = 'c/' + word.i + '.html?ex=verbum-deest';
       return el('li', '', link);
     }));
   }

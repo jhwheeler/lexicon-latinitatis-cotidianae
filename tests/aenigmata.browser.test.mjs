@@ -66,7 +66,7 @@ test('a riddle answered without macrons is right and is shown with them; its wor
   assert.equal(await page.locator('#sol-form').textContent(), withMacron.answer);
   assert.equal(await page.locator('#sol-tr').textContent(), withMacron.translation);
   assert.ok(await page.locator('#verse a').count() > 0, 'the words of the lines are linked once it is answered');
-  assert.match(await page.locator('#verse a').first().getAttribute('href'), /^l\/[^/]+\.html$/);
+  assert.match(await page.locator('#verse a').first().getAttribute('href'), /^l\/[^/]+\.html\?ex=aenigmata&ad=\d+$/);
 });
 
 test('a wrong answer is marked wrong, kept, and can be tried again; with macrons required a bare answer is not taken', async () => {
@@ -143,7 +143,7 @@ test('#16 opens riddle 16, and a link to the entry stands under an answer that h
   assert.equal(await page.locator('#eyebrow').textContent(), 'Aenigma XVI');
   await page.goto(pageUrl('aenigmata.html#' + withRecord.n));
   await page.locator('#reveal').click();
-  assert.equal(await page.locator('#entry').getAttribute('href'), `c/${withRecord.record}.html`);
+  assert.equal(await page.locator('#entry').getAttribute('href'), `c/${withRecord.record}.html?ex=aenigmata&ad=${withRecord.n}`);
   assert.equal(await page.locator('#entry').isVisible(), true);
 });
 
@@ -155,7 +155,7 @@ test('both languages: the interface follows the practice page’s switch, the ri
   assert.equal(await page.locator('#verse').getAttribute('lang'), 'la');
   assert.equal(await page.evaluate(() => localStorage.getItem('lexicon-practice-lang')), 'en');
   await page.reload();
-  assert.equal(await page.locator('#hint').textContent(), 'Help');
+  assert.equal(await page.locator('#hint').textContent(), 'Hint');
   await page.locator('#reveal').click();
   assert.equal(await page.locator('#sol-tr').getAttribute('lang'), 'en');
   assert.equal(await page.locator('#sol-title').getAttribute('lang'), 'la');
@@ -212,4 +212,61 @@ test('the page asks nothing of another site and works with the network cut', asy
   assert.match(await app.locator('#answer').getAttribute('class'), /right/);
   assert.equal(await app.evaluate(() => document.fonts.check('18px "Lexicon Serif"')), true);
   await context.close();
+});
+
+// What the independent checker of the pages found on 29 November 2026 ------------------------------------
+
+test('an entry opened from a riddle has a link back to that riddle, with its answer still shown', async () => {
+  await page.goto(pageUrl('aenigmata.html#' + withRecord.n));
+  await answer(bare(head(withRecord.answer)));
+  await page.locator('#entry').click();
+  await page.waitForURL(url => url.pathname.endsWith(`/c/${withRecord.record}.html`));
+  const back = page.locator('.round-back a');
+  assert.equal(await back.textContent(), '← Redī ad lūdum');
+  assert.equal(await back.getAttribute('href'), `../aenigmata.html#${withRecord.n}`);
+  await back.click();
+  await page.waitForURL(url => url.pathname.endsWith('/aenigmata.html'));
+  assert.equal(await page.locator('#eyebrow').textContent(), 'Aenigma ' + await page.evaluate(n => {
+    const r = [[100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']];
+    let s = ''; for (const [v, c] of r) while (n >= v) { s += c; n -= v; } return s; }, withRecord.n));
+  assert.equal(await page.locator('#solution').isVisible(), true);
+  // An entry opened in the ordinary way has no such link.
+  await page.goto(pageUrl(`c/${withRecord.record}.html`));
+  assert.equal(await page.locator('.round-back').count(), 0);
+});
+
+test('a note’s Latin is set in italic as Latin, without the asterisks of the data', async () => {
+  const noted = RIDDLES.find(r => /\*[^*]+\*/.test(r.note || ''));
+  await page.goto(pageUrl('aenigmata.html#' + noted.n));
+  await page.locator('#reveal').click();
+  assert.equal((await page.locator('#sol-note').textContent()).includes('*'), false);
+  assert.equal(await page.locator('#sol-note i[lang="la"]').first().textContent(), /\*([^*]+)\*/.exec(noted.note)[1]);
+});
+
+test('the buttons and the macron keys stand directly under the field, above the hint and the verdict', async () => {
+  await page.setViewportSize({ width: 320, height: 568 });
+  await page.goto(pageUrl('aenigmata.html#' + first.n));
+  const box = async id => page.locator(id).boundingBox();
+  const field = await box('#answer'), check = await box('#check'), keys = await box('#keys'), message = await box('#message');
+  assert.ok(check.y - (field.y + field.height) < 24, 'Probā is right under the field');
+  assert.ok(keys.y > check.y && message.y > keys.y, 'the keys, then the verdict');
+});
+
+test('a riddle that was only shown is asked again when the rest are solved, and the page says when all are solved', async () => {
+  const last = RIDDLES[RIDDLES.length - 1], shown = RIDDLES[2];
+  await page.evaluate(([riddles, last, shown]) => {
+    const done = {}; for (const n of riddles) if (n !== last) done[n] = n === shown ? 'h' : 's';
+    localStorage.setItem('lexicon-aenigmata', JSON.stringify(done));
+  }, [RIDDLES.map(r => r.n), last.n, shown.n]);
+  await page.goto(pageUrl('aenigmata.html'));
+  await page.reload();
+  assert.ok(page.url().endsWith('#' + last.n), 'the one never seen comes first');
+  await answer(bare(head(last.answer)));
+  await page.locator('#next').click();
+  assert.ok(page.url().endsWith('#' + shown.n), 'then the one that was only shown');
+  assert.equal(await page.locator('#solution').isVisible(), false, 'asked again, its answer not shown');
+  await answer(bare(head(shown.answer)));
+  await page.locator('#next').click();
+  assert.equal(await page.locator('#message').textContent(), 'Omnia aenigmata solūta sunt.');
+  assert.ok(page.url().endsWith('#' + shown.n), 'and the page stays where it is');
 });

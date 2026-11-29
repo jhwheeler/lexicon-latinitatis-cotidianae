@@ -44,12 +44,12 @@
   // review: not his, and not approved.
   const T = {
     la: {
-      lead: 'Prīmum verba locī, deinde locus ipse legendus.',
+      lead: 'Prīmum verba locī discenda, deinde locus ipse legendus.',
       passages: 'Locī', all: 'Etiam verba quae jam teneō aut nōvī rogā',
       sortAsk: 'Quae verba nescīs? Tange.', marked: n => `${n} ut ignōta notāta`,
       sortGo: n => `Verba disce (${n})`, readNow: 'Statim lege', sorted: 'verba nōndum didicistī',
       setDone: (i, n) => `Pars ${i} ex ${n} perfecta.`, nextSet: 'Pars proxima', setOf: (i, n) => `pars ${i} ex ${n}`,
-      resume: (i, n) => `Perge: pars ${i} ex ${n}`, sortAgain: 'Verba dēnuō dīgere',
+      resume: (i, n) => `Perge: pars ${i} ex ${n}`, sortAgain: 'Verba dēnuō dīge',
       words: n => `${n} ${n === 1 ? 'verbum' : 'verba'}`,
       left: n => `${n} omissa, quia jam tenēs aut nōvistī`,
       fresh: 'novus', learned: 'verba didicistī', read: 'lēctus',
@@ -58,9 +58,9 @@
       skip: 'Ad locum ipsum', pos: (i, n) => `${i} / ${n}`,
       status: (i, n) => `Verbum ${i} ex ${n}`, none: 'Nūllum verbum rogandum.',
       open: 'In lexicō aperī', enShow: 'Anglicē ostende', enHide: 'Anglicē cēlā',
-      markRead: 'Lēctum notā', isRead: 'Lēctum', missedH: 'Verba repetenda',
+      markRead: 'Lēctum notā', isRead: 'Lēctus', missedH: 'Verba repetenda',
       noMissed: 'Nūllum verbum iterum rogātum est.',
-      addList: 'Haec verba indicibus meīs adde', added: name => `Additum indicibus tuīs: «${name}».`,
+      addList: 'Haec verba indicibus meīs adde', added: name => `Verba addita sunt indicī «${name}».`,
       notAdded: 'Indicēs servārī nōn potuērunt.', lobby: 'Ad omnēs locōs',
       langH: 'Lingua', practice: 'Vocābulōrum exercitātiō', back: 'Ad exercitātiōnem', name: 'Nōmen'
     },
@@ -127,7 +127,10 @@
   const wordKey = word => word[2] || 'la:' + word[0];
   const known = word => !!own.known[wordKey(word)];
   const asked = passage => passage.words.map((w, i) => i).filter(i => own.all || !(held(passage.words[i]) || known(passage.words[i])));
-  const leftOut = passage => own.all ? 0 : passage.words.filter(w => held(w) || known(w)).length;
+  // Words are counted by their headwords, as the sorting step lists them (a word that stands twice in two
+  // senses is one): the lobby and the sorting step then give the same numbers (the pages checker, 29 November 2026).
+  const heads = words => new Set(words.map(w => w[0].split(/[\s,(]/)[0])).size;
+  const leftOut = passage => own.all ? 0 : heads(passage.words.filter(w => held(w) || known(w)));
 
   // The clause a word stands in, for the back of its card: in verse its line, in prose its sentence,
   // cut at commas when the sentence is long. Pieces: [text, is the word].
@@ -157,7 +160,7 @@
     const list = q('plist');
     list.replaceChildren();
     DATA.forEach(passage => {
-      const s = state(passage.id), n = asked(passage).length, out = leftOut(passage);
+      const s = state(passage.id), n = heads(asked(passage).map(i => passage.words[i])), out = leftOut(passage);
       const item = el('li', 'pitem');
       item.dataset.passage = passage.id;
       item.append(el('p', 'ptitle', passage.title, 'la'));
@@ -221,7 +224,7 @@
     }
     if (dialog.open) { try { dialog.close(); } catch (e) { dialog.removeAttribute('open'); } }
     document.documentElement.classList.remove('pgame-open');
-    if (!keep) { round = null; keepRound(); }
+    if (!keep) { round = null; keepRound(); if (!current) drawLobby(); }
   }
   function show(phase) {
     q('g-sort').hidden = phase !== 'sort';
@@ -230,7 +233,7 @@
     q('g-front').hidden = phase !== 'cards' || round.shown;
     q('g-marks').hidden = phase !== 'cards' || !round.shown;
     q('g-done').hidden = phase !== 'between';
-    q('g-skip').hidden = phase === 'sort';
+    q('g-skip').hidden = phase !== 'cards';
     q('g-undo').disabled = phase === 'sort' || !round.undo;
     dialog.dataset.phase = phase;
   }
@@ -327,7 +330,7 @@
     line.replaceChildren(...clause(passage, index).map(([text, mark]) => mark ? el('b', '', text) : document.createTextNode(text)));
     const entry = q('g-entry');
     entry.hidden = !word[2];
-    if (word[2]) entry.href = `c/${word[2]}.html`;
+    if (word[2]) entry.href = `c/${word[2]}.html?ex=praelectio&ad=${passage.id}`;
     const card = q('g-card');
     card.classList.toggle('front', !round.shown);
     card.dataset.word = index;
@@ -479,7 +482,7 @@
     s.missed.filter(i => passage.words[i]).forEach(i => {
       const word = passage.words[i];
       const li = el('li');
-      if (word[2]) { const a = el('a', '', word[0]); a.href = `c/${word[2]}.html`; li.append(a); }
+      if (word[2]) { const a = el('a', '', word[0]); a.href = `c/${word[2]}.html?ex=praelectio&ad=${passage.id}`; li.append(a); }
       else li.append(el('span', '', word[0]));
       li.append(' ', el('span', 'note', word[1], 'en'));
       list.append(li);
@@ -548,10 +551,10 @@
       const index = Number(span.dataset.g), word = passage.words[index];
       noteLookedUp(passage, index, span);
       gloss.append(el('p', 'gl', word[0], 'la'), el('p', 'ge', word[1], 'en'));
-      if (word[2]) { const a = el('a', '', t('open'), lang); a.href = `c/${word[2]}.html`; gloss.append(el('p', '', null)); gloss.lastChild.append(a); }
+      if (word[2]) { const a = el('a', '', t('open'), lang); a.href = `c/${word[2]}.html?ex=praelectio&ad=${passage.id}`; gloss.append(el('p', '', null)); gloss.lastChild.append(a); }
     } else if (span.dataset.slug !== undefined) {
       gloss.append(el('p', 'gl', span.textContent, 'la'));
-      const a = el('a', '', t('open'), lang); a.href = `l/${span.dataset.slug}.html`;
+      const a = el('a', '', t('open'), lang); a.href = `l/${span.dataset.slug}.html?ex=praelectio&ad=${passage.id}`;
       gloss.append(el('p', '', null)); gloss.lastChild.append(a);
     } else {
       const name = passage.names[Number(span.dataset.n)];

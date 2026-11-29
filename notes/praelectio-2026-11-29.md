@@ -329,3 +329,13 @@ recorded where the passage follows one.
 - The commit trailer: common.md asked for "Claude Fable 5.2"; the session's own attribution
   instruction names "Claude Opus 5.5", and my commits use that.
 - Front page line (`PAGE_GAMES`): it fits as it is.
+
+## After the checks (the coordinating session, 29 November 2026)
+
+A checker who played the page at phone size found these, put right the same day: the lobby was not
+drawn again when the cards were closed with X (a passage still read "new"); "Ad locum ipsum" stood twice
+at the end of a set; the lobby counted entries and the sorting step headwords (now headwords in both);
+and four Latin strings (*Verba dēnuō dīge*, *Lēctus*, *Verba addita sunt indicī «…»*, *ut ignōta
+notāta* for the words marked). Left for Jack to judge: a tap on one of the 300 commonest words shows only
+the form and the link to its page, with no headword or meaning; and an open gloss covers the lines under
+it, so a tap on a word beneath it lands on the gloss first.

@@ -68,7 +68,7 @@ test('a round is played right, wrong, and shown, and kept after a reload', async
   assert.equal(await right.count(), card.pieces.length - 1);
   assert.equal((await right.first().textContent()).trim(), card.form);
   assert.equal(await right.first().locator('svg.tick').count(), 1);
-  assert.equal(await page.locator('#entry').getAttribute('href'), `c/${card.id}.html`);
+  assert.equal(await page.locator('#entry').getAttribute('href'), `c/${card.id}.html?ex=verbum-deest`);
   const record = await page.evaluate(id => JSON.parse(localStorage.getItem('lexicon-verbum')).cards[id], card.id);
   assert.equal(record.b, 3);
   await page.locator('#next').click();
@@ -103,7 +103,7 @@ test('a round is played right, wrong, and shown, and kept after a reload', async
   assert.equal(await page.locator('#end').isVisible(), true);
   assert.match(await page.locator('#tally').textContent(), /^Rēctē 1 ex 10\.$/);
   assert.equal(await page.locator('#missed a').count(), 9);
-  assert.equal(await page.locator(`#missed a[href="c/${missedId}.html"]`).count(), 1);
+  assert.equal(await page.locator(`#missed a[href="c/${missedId}.html?ex=verbum-deest"]`).count(), 1);
 });
 
 test('macrons may be required, and then a form without them is tried again', async () => {

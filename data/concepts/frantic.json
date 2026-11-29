@@ -9,23 +9,64 @@
   "domain": "verba",
   "terms": [
     {
-      "latin": "phrenēticus, phrenētica, phrenēticum",
+      "latin": "trepidus, trepida, trepidum",
       "status": "recommended",
       "period": "classical",
-      "gloss": "frantic, frenzied; delirious",
+      "gloss": "frantic: agitated, alarmed, in a flurry",
       "evidence": [
-        "Cic. Div. 1.81 (Lewis &amp; Short)",
+        "Verg. A. 12.589–590: <span lang=\"la\">illae intus trepidae rērum per cērea castra discurrunt</span> (bees smoked out of the hive)",
+        "Liv. 8.37.6: <span lang=\"la\">Rōmae nocturnus terror ita ex somnō trepidam repente cīvitātem excīvit</span>"
+      ],
+      "comment": "Of people and animals rushing about in alarm (Lewis &amp; Short: “restless, agitated, anxious … in a hurry”). Rare in prose before Augustus (Lewis &amp; Short: perhaps not in Cicero or Caesar); comedy has the verb: <span lang=\"la\">Quid trepidās?</span>"
+    },
+    {
+      "latin": "āmēns, āmentis",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "beside oneself, out of one’s mind (with fear, grief, or love)",
+      "evidence": [
+        "Liv. 2.40.5: <span lang=\"la\">Coriolānus prope ut āmēns cōnsternātus ab sēde suā cum ferret mātrī obviae complexum</span>",
+        "Ter. And. 218: <span lang=\"la\">inceptiōst āmentium, haud amantium</span>"
+      ],
+      "comment": "Lewis &amp; Short: “frantic, distracted (of every kind of passionate excitement)”, often with an ablative of the cause (<span lang=\"la\">āmēns metū</span>). It is also an insult, “mad, senseless” (<span lang=\"la\">homō āmēns</span>), so it suits the frantic who have lost their heads."
+    },
+    {
+      "latin": "phrenēticus, phrenētica, phrenēticum",
+      "status": "avoid",
+      "period": "classical",
+      "gloss": "delirious, raving (with phrenitis): a medical word",
+      "evidence": [
+        "Cic. Div. 1.81: <span lang=\"la\">nec cardiacīs tribuendum hoc sit nec phrenēticīs</span>",
         "Traupman 318"
-      ]
+      ],
+      "comment": "Traupman’s “frantic”, but Cicero, Celsus, and Pliny use it of the delirious sick (Lewis &amp; Short: “mad, delirious, frantic”), and later Latin of the insane. It does not mean frantic with worry or haste."
     }
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/phreneticus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: phreneticus</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 318."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 318.",
+    "<a href=\"https://logeion.uchicago.edu/trepidus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: trepidus</a>",
+    "<a href=\"https://logeion.uchicago.edu/amens\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: amens</a>",
+    "Vergil, <em>Aeneid</em> 12.589–590.",
+    "Livy, <em>Ab urbe condita</em> 2.40.5; 8.37.6.",
+    "Terence, <em>Adelphoe</em> 323–324; <em>Andria</em> 218; <em>Hecyra</em> 314.",
+    "Cicero, <em>De divinatione</em> 1.81."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-11-29",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "Quid est? quid trepidās? … Quid festīnās, mī Geta? Animam recipe.",
+      "english": "What is it? Why are you in such a state? … What’s the rush, Geta? Get your breath back.",
+      "source": "Ter. Ad. 323–324"
+    },
+    {
+      "latin": "trepidārī sentiō et cursārī rūrsum prōrsum",
+      "english": "I can hear a commotion, people running back and forth",
+      "source": "Ter. Hec. 314"
+    }
+  ]
 }

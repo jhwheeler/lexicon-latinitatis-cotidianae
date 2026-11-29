@@ -13,11 +13,12 @@
       "latin": "murmurō, murmurāre, murmurāvī, murmurātum",
       "status": "recommended",
       "period": "classical",
-      "gloss": "hum, murmur",
+      "gloss": "hum, murmur (of bees, water, wind)",
       "evidence": [
-        "Plaut. Aul. 1.1.13: <span lang=\"la\">sēcum murmurat</span> (Lewis &amp; Short: “to murmur, mutter; to rustle, rumble”)",
+        "Col. 9.8.2: <span lang=\"la\">vehemēns sonus intus murmurantium exaudiātur</span> (of bees in the hive)",
         "Traupman 330"
-      ]
+      ],
+      "comment": "The low continuous sound of bees, the sea, a stream (Lewis &amp; Short: “to murmur, mutter; to rustle, rumble”). Said of a person it is to mutter or grumble (<span lang=\"la\">sēcum murmurat</span>, Plaut. Aul. 52), not to hum a tune: for that see <span lang=\"la\">cantillō</span>."
     },
     {
       "latin": "murmur, murmuris n.",
@@ -25,9 +26,21 @@
       "period": "classical",
       "gloss": "a hum, a murmur",
       "evidence": [
+        "Verg. A. 6.709: <span lang=\"la\">strepit omnis murmure campus</span> (bees among the lilies)",
         "Traupman 330"
       ],
-      "comment": "Neuter (Lewis &amp; Short); Traupman prints it as masculine."
+      "comment": "Neuter (Lewis &amp; Short); Traupman prints it as masculine. For the hum of a machine or a refrigerator <span lang=\"la\">murmur</span> is the natural word to stretch (Pliny says <span lang=\"la\">ignis murmurat</span> of a crackling fire, NH 18.357, Lewis &amp; Short); that use is ours."
+    },
+    {
+      "latin": "susurrō, susurrāre",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "hum, buzz softly (of bees); whisper",
+      "register": "vōx plērumque poētica: Verg., Ov.",
+      "evidence": [
+        "Verg. G. 4.260: <span lang=\"la\">tum sonus audītur gravior, tractimque susurrant</span>"
+      ],
+      "comment": "Lewis &amp; Short: “to make a low, continued sound, to hum, buzz, murmur” (poetic and post-classical prose). The noun <span lang=\"la\">susurrus</span> is Vergil’s for the hum of bees that lulls to sleep (Ecl. 1.55)."
     },
     {
       "latin": "bombus, bombī m.",
@@ -35,6 +48,7 @@
       "period": "classical",
       "gloss": "a hum, a buzz (of bees)",
       "evidence": [
+        "Varr. RR 3.16.32: <span lang=\"la\">sī intus faciunt bombum</span> (bees in the hive)",
         "Traupman 330"
       ],
       "comment": "A deep humming or booming sound; of bees, of a horn, of clapping (Lewis &amp; Short)."
@@ -48,6 +62,17 @@
         "Traupman 330"
       ],
       "comment": "Not found in Lewis &amp; Short; Traupman’s word."
+    },
+    {
+      "latin": "cantillō, cantillāre, cantillāvī, cantillātum",
+      "status": "alternative",
+      "period": "post-classical",
+      "gloss": "hum a tune, sing softly to oneself",
+      "evidence": [
+        "Apul. Flor. 15: <span lang=\"la\">quī Polycratī tyrannō dīlēctus Anacreōntēum amīcitiae grātiā cantilat</span>",
+        "Comen. OP 20: <span lang=\"la\">Alauda cantillat, volitāns in āëre</span>"
+      ],
+      "comment": "Lewis &amp; Short: “to sing low, to hum (post-class.; perh. only in App.)”; the Latin Library’s Apuleius writes <span lang=\"la\">cantilat</span>. We have found no classical verb for humming a tune: Plautus, Terence, and Cicero’s letters give none, and <span lang=\"la\">murmurāre</span> of a person is to mutter. Otherwise plain <span lang=\"la\">cantāre</span> serves."
     }
   ],
   "related": [
@@ -58,11 +83,23 @@
     "<a href=\"https://logeion.uchicago.edu/murmuro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: murmuro</a>",
     "<a href=\"https://logeion.uchicago.edu/murmur\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: murmur</a>",
     "<a href=\"https://logeion.uchicago.edu/bombus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: bombus</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 330."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 330.",
+    "<a href=\"https://logeion.uchicago.edu/susurro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: susurro</a>",
+    "<a href=\"https://logeion.uchicago.edu/cantillo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cantillo</a>",
+    "Columella, <em>De re rustica</em> 9.8.2.",
+    "Vergil, <em>Aeneid</em> 6.709; <em>Georgica</em> 4.260; <em>Eclogae</em> 1.55.",
+    "Apuleius, <em>Florida</em> 15."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-11-29",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "saepe levī somnum suādēbit inīre susurrō",
+      "english": "often it will coax you to sleep with its soft humming (the hedge, with its bees)",
+      "source": "Verg. Ecl. 1.55"
+    }
+  ]
 }

@@ -9,21 +9,37 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "ambiguus, ambigua, ambiguum",
+      "latin": "dubius, dubia, dubium",
       "status": "recommended",
       "period": "classical",
-      "gloss": "wavering, undecided",
+      "gloss": "undecided, in two minds, wavering",
+      "grammar": "of a person: with an indirect question (dubius sum quid faciam) or with animī",
       "evidence": [
-        "Liv. 21.52: <span lang=\"la\">per ambiguum favōrem</span>, favour shown to both sides (Lewis &amp; Short)",
-        "Traupman 332"
+        "Hor. S. 1.9.40: <span lang=\"la\">dubius sum, quid faciam</span>",
+        "Curt. 4.12.21: <span lang=\"la\">sīve dubius animī sīve ut suōs experīrētur</span> (Lewis &amp; Short s.v. <span lang=\"la\">dubius</span> gives the type)"
       ],
-      "comment": "Literally “going this way and that”; of a person, wavering between two sides (Liv. 21.52, Lewis &amp; Short)."
+      "comment": "Lewis &amp; Short: “vacillating in mind, uncertain”, the sense “far more freq. and class.” than the literal one."
     },
     {
-      "latin": "dubius, dubia, dubium",
+      "latin": "incertus, incerta, incertum",
       "status": "alternative",
       "period": "classical",
-      "gloss": "doubtful, wavering"
+      "gloss": "undecided, not knowing what to do",
+      "grammar": "often with animī, or with an indirect question",
+      "evidence": [
+        "Liv. 1.7.6: <span lang=\"la\">cōnfūsus atque incertus animī</span>"
+      ]
+    },
+    {
+      "latin": "ambiguus, ambigua, ambiguum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "undecided (of a person, mostly in Tacitus); of things, doubtful, ambiguous",
+      "evidence": [
+        "Tac. Hist. 2.83: <span lang=\"la\">ambiguus cōnsiliī</span>",
+        "Traupman 332"
+      ],
+      "comment": "Traupman’s word. Of things it is “doubtful, of two meanings” (Plautus, Terence, Cicero); of a person, wavering between two sides (<span lang=\"la\">per ambiguum favōrem</span>, Liv. 21.52, Lewis &amp; Short), and in Tacitus undecided about a plan (<span lang=\"la\">ambiguus cōnsiliī</span>). We have found no example in Cicero of a person who cannot decide."
     }
   ],
   "related": [
@@ -33,11 +49,23 @@
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/ambiguus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: ambiguus</a>",
     "<a href=\"https://logeion.uchicago.edu/dubius\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dubius</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 332."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 332.",
+    "<a href=\"https://logeion.uchicago.edu/incertus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: incertus</a>",
+    "Horace, <em>Satires</em> 1.9.40.",
+    "Livy, <em>Ab urbe condita</em> 1.7.6.",
+    "Tacitus, <em>Histories</em> 2.83.",
+    "Plautus, <em>Mercator</em> 890."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-11-29",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "Quid sī mī animus fluctuat?",
+      "english": "And what if I can’t make up my mind?",
+      "source": "Plaut. Merc. 890"
+    }
+  ]
 }

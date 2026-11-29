@@ -34,21 +34,37 @@ def plain(line):
 
 
 class AenigmataDataTest(unittest.TestCase):
-    def test_every_line_scans_or_declares_a_licence_it_needs(self):
+    def test_every_line_scans_as_written_and_every_departure_from_the_dictionary_is_declared_and_needed(self):
+        word = lambda w: r'(?<![^\W\d_])' + re.escape(w) + r'(?![^\W\d_])'
         for riddle in RIDDLES:
             for i, line in enumerate(riddle['lines'], 1):
                 licences = [item for item in riddle.get('licence', []) if item['line'] == i]
+                for item in licences:     # only what no spelling shows
+                    self.assertIn(item['kind'], ('lengthening', 'hiatus'))
                 with self.subTest(riddle=riddle['n'], line=i):
                     ok, message = hexameter.check(line, licences)
                     self.assertTrue(ok, f'{line}: {message}')
-                # A licence that the line does not need would hide a slip: each must be needed.
                 for item in licences:
                     with self.subTest(riddle=riddle['n'], line=i, licence=item['word']):
                         rest = [other for other in licences if other is not item]
                         self.assertFalse(hexameter.check(line, rest)[0], f'the licence on {item["word"]} is not needed')
+                # A vowel written as the metre has it, against the dictionary, is declared, and is needed:
+                # with the dictionary's spelling the line does not scan.
+                for item in [d for d in riddle.get('scansion', []) if d['line'] == i]:
+                    with self.subTest(riddle=riddle['n'], line=i, departure=item['word']):
+                        self.assertRegex(line, word(item['word']))
+                        dictionary_line = re.sub(word(item['word']), item['dictionary'], line, count=1)
+                        self.assertFalse(hexameter.check(dictionary_line, licences)[0], f'{item["dictionary"]} scans: no departure is needed')
+                        self.assertIn(item['word'][0].lower() + item['word'][1:], riddle['note'].replace('*', ''))
+                        self.assertIn(item['dictionary'][0].lower() + item['dictionary'][1:], riddle['note'].replace('*', ''))
                         self.assertTrue(item['why'])
-            if riddle.get('licence') and any(item.get('syllable') for item in riddle['licence']):
-                self.assertIn('licence', riddle.get('note', ''), f'riddle {riddle["n"]}: a licence inside a word is explained in the note')
+        # every word of the data that differs from the lexicon's own spelling only by a short final o is declared
+        declared = {(r['n'], d['word']) for r in RIDDLES for d in r.get('scansion', [])}
+        for riddle in RIDDLES:
+            for w in re.findall(r'[^\W\d_]+', ' '.join(riddle['lines'])):
+                if w.endswith('o') and len(w) > 2 and w.lower() not in ('ego', 'modo', 'quando', 'cito', 'duo', 'quomodo'):
+                    with self.subTest(riddle=riddle['n'], word=w):
+                        self.assertIn((riddle['n'], w), declared, f'{w}: a short final o not declared')
 
     def test_the_checker_finds_slips(self):
         # Vergil scans; a macron taken off or added where it does not belong breaks the line.
@@ -59,8 +75,7 @@ class AenigmataDataTest(unittest.TestCase):
         ok, message = hexameter.check('Pandō domōs clausās, iterum sed claudō patentēs;')
         self.assertFalse(ok)
         self.assertIn('domōs', message)
-        self.assertTrue(hexameter.check('Pandō domōs clausās, iterum sed claudō patentēs;',
-                                        [{'word': 'Pandō', 'kind': 'shortening'}, {'word': 'claudō', 'kind': 'shortening'}])[0])
+        self.assertTrue(hexameter.check('Pando domōs clausās, iterum sed claudo patentēs;')[0])
 
     def test_every_riddle_is_whole_and_in_order(self):
         numbers = [riddle['n'] for riddle in RIDDLES]
@@ -123,14 +138,20 @@ class AenigmataBuildTest(unittest.TestCase):
         self.assertEqual([r['n'] for r in self.payload['riddles']], [r['n'] for r in RIDDLES])
         linked = 0
         for riddle, source in zip(self.payload['riddles'], RIDDLES):
-            for pieces, line in zip(riddle['lines'], source['lines']):
-                # the pieces put back together are the line
+            for i, (pieces, line) in enumerate(zip(riddle['lines'], source['lines']), 1):
+                # the pieces put back together are the line as written, metrical spellings and all
                 self.assertEqual(''.join(p if isinstance(p, str) else p[0] for p in pieces), line)
+                spelt = {d['word']: d['dictionary'] for d in source.get('scansion', []) if d['line'] == i}
+                linked_words = {p[0] for p in pieces if isinstance(p, list)}
+                for written, dictionary in spelt.items():
+                    # a word written as the metre has it links as its dictionary spelling would
+                    if self.site['forms'].resolve(dictionary)[1] == 'linked':
+                        self.assertIn(written, linked_words, f'{written} lost its link')
                 for piece in pieces:
                     if isinstance(piece, list):
                         linked += 1
                         word, slug = piece
-                        head, state = self.site['forms'].resolve(word)
+                        head, state = self.site['forms'].resolve(spelt.get(word, word))
                         self.assertEqual(state, 'linked')
                         self.assertEqual(self.site['words'][head]['slug'], slug)
         self.assertGreater(linked, 100)
@@ -141,7 +162,9 @@ class AenigmataBuildTest(unittest.TestCase):
             ('two lines', lambda r: r.update(lines=r['lines'][:2]), 'three lines'),
             ('no title', lambda r: r.pop('title'), 'missing title'),
             ('a stray character', lambda r: r['lines'].__setitem__(0, r['lines'][0] + ' 7'), 'something other than'),
-            ('a bad licence', lambda r: r.setdefault('licence', []).append({'line': 1, 'word': 'nusquam', 'kind': 'shortening', 'why': 'x'}), 'not in line 1'),
+            ('a bad licence', lambda r: r.setdefault('licence', []).append({'line': 1, 'word': 'nusquam', 'kind': 'hiatus', 'why': 'x'}), 'not in line 1'),
+            ('a shortening as a licence', lambda r: r.setdefault('licence', []).append({'line': 1, 'word': r['lines'][0].split()[0], 'kind': 'shortening', 'why': 'x'}), 'a licence needs'),
+            ('a departure that is not one', lambda r: r.setdefault('scansion', []).append({'line': 1, 'word': r['lines'][0].split()[0], 'dictionary': 'nusquam', 'why': 'x'}), 'differ only in their macrons'),
             ('an unknown field', lambda r: r.update(colour='red'), 'unknown field'),
         ]
         for name, change, message in cases:

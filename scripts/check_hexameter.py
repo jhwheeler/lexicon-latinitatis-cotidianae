@@ -18,14 +18,16 @@ gives and nothing else:
 - the last syllable of the line may be either.
 
 The hexameter is five feet, each a dactyl (heavy light light) or a spondee (heavy heavy), and a
-sixth of two syllables, the first heavy. A line that will not scan with the dictionary's quantities
-is not forced: the riddle declares a licence (the field `licence` in the data: a list of
-{"line": 1-3, "word": the word as written, "kind": "lengthening" | "shortening" | "hiatus", "why",
-and "syllable", the number of the syllable in the word, where it is not the last}), and the checker
-lets that syllable of the word (the last, unless "syllable" says otherwise) be either (lengthening,
-shortening), or keeps the word's final vowel from elision (hiatus).
+sixth of two syllables, the first heavy. In verse the metre decides (the house rule): where the metre
+has a vowel short that the dictionary has long (the final -ō that later verse shortens: pando for
+pandō), the line is written as it scans, and the riddle declares the departure under `scansion`
+({"line", "word" as written, "dictionary", "why"}); the unit test checks that the line does not scan
+with the dictionary's spelling. What no spelling can show is declared as a `licence` ({"line", "word",
+"kind": "lengthening" | "hiatus", "why", and "syllable" where it is not the last}): a syllable
+lengthened in arsis at the caesura may count either way, and a word under hiatus keeps its final vowel
+from elision. (The kind "shortening" is still understood, for trying a line out.)
 
-    python3 scripts/check_hexameter.py "Pandō domōs clausās, iterum sed claudō patentēs;"
+    python3 scripts/check_hexameter.py "Pando domōs clausās, iterum sed claudo patentēs;"
     python3 scripts/check_hexameter.py --data      # every line of data/aenigmata.json
 """
 import argparse

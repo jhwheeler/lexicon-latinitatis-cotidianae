@@ -1,5 +1,5 @@
 {
- "about": "The riddles of Symphosius (Aenigmata), each three hexameters, with the riddle’s title as its answer. The text follows the first witness word for word, with macrons and consonantal j and v added; the punctuation and the macrons are ours. The titles are Migne’s, since the first witness has none. Where Migne reads otherwise in more than spelling, the riddle’s note says so. The translations are ours. Compiled by Claude, 29 November 2026, for Jack’s review.",
+ "about": "The riddles of Symphosius (Aenigmata), each three hexameters, with the riddle’s title as its answer. The text follows the first witness word for word, with macrons and consonantal j and v added; the punctuation and the macrons are ours; where the metre has a vowel short that the dictionary has long, the line is written as it scans, and the riddle’s scansion field and note say so. The titles are Migne’s, since the first witness has none. Where Migne reads otherwise in more than spelling, the riddle’s note says so. The translations are ours. Compiled by Claude, 29 November 2026, for Jack’s review.",
  "sources": [
   {
    "id": "mqdq",
@@ -21,36 +21,37 @@
    "accept": [],
    "english": "key",
    "lines": [
-    "Virtūtēs magnās dē vīribus afferō parvīs.",
-    "Pandō domōs clausās, iterum sed claudō patentēs;",
-    "Servō domum dominō, sed rūrsus servor ab ipsō."
+    "Virtūtēs magnās dē vīribus affero parvīs.",
+    "Pando domōs clausās, iterum sed claudo patentēs;",
+    "Servo domum dominō, sed rūrsus servor ab ipsō."
    ],
    "translation": "I bring great powers out of small strength. I open closed houses, and again I close open ones. I guard the house for its master, and in turn I am guarded by him.",
    "record": "key",
-   "licence": [
+   "note": "The metre has *affero*, *pando*, *claudo*, and *servo* with a short final o, as later verse often does; the dictionary’s forms are *afferō*, *pandō*, *claudō*, and *servō*.",
+   "scansion": [
     {
      "line": 1,
-     "word": "afferō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "affero",
+     "dictionary": "afferō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     },
     {
      "line": 2,
-     "word": "Pandō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "Pando",
+     "dictionary": "Pandō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     },
     {
      "line": 2,
-     "word": "claudō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "claudo",
+     "dictionary": "claudō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     },
     {
      "line": 3,
-     "word": "Servō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "Servo",
+     "dictionary": "Servō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -63,17 +64,18 @@
    "english": "chain",
    "lines": [
     "Nexa ligor ferrō, multōs habitūra ligātōs;",
-    "Vincior ipsa prius, sed vinciō vīncta vicissim;",
+    "Vincior ipsa prius, sed vincio vīncta vicissim;",
     "Et solvī multōs, nec sum tamen ipsa solūta."
    ],
    "translation": "Linked together, I am tied with iron, and I shall hold many tied. I am bound myself first, and once bound I bind in turn. I have set many free, and yet I am not set free myself.",
    "record": "chain",
-   "licence": [
+   "note": "The metre has *vincio* with a short final o, as later verse often does; the dictionary’s form is *vinciō*.",
+   "scansion": [
     {
      "line": 2,
-     "word": "vinciō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "vincio",
+     "dictionary": "vinciō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -118,18 +120,18 @@
    "english": "fog",
    "lines": [
     "Nox ego sum faciē, sed nōn sum nigra colōre,",
-    "Inque diē mediā tenebrās tamen afferō mēcum;",
+    "Inque diē mediā tenebrās tamen affero mēcum;",
     "Nec mihi dant stēllae lūcem nec Cynthia lūmen."
    ],
    "translation": "I am night to look at, but I am not black in colour, and in the middle of the day I bring darkness with me. The stars give me no light, and Cynthia, the moon, no glow.",
    "record": "fog",
-   "note": "Migne reads the accusative diem mediam for diē mediā.",
-   "licence": [
+   "note": "Migne reads the accusative diem mediam for diē mediā. The metre has *affero* with a short final o, as later verse often does; the dictionary’s form is *afferō*.",
+   "scansion": [
     {
      "line": 2,
-     "word": "afferō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "affero",
+     "dictionary": "afferō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -157,18 +159,19 @@
    "accept": [],
    "english": "ice",
    "lines": [
-    "Unda fuī quondam, quod mē cito crēdō futūram;",
+    "Unda fuī quondam, quod mē cito crēdo futūram;",
     "Nunc rigidī caelī dūrīs cōnexa catēnīs,",
     "Nec calcāta patī possum nec nūda tenērī."
    ],
    "translation": "I was once water, and I believe I shall soon be water again. Now, bound by the hard chains of a stiff sky, I can neither bear to be trodden on nor be held in a bare hand.",
    "record": "ice",
-   "licence": [
+   "note": "The metre has *crēdo* with a short final o, as later verse often does; the dictionary’s form is *crēdō*.",
+   "scansion": [
     {
      "line": 1,
-     "word": "crēdō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "crēdo",
+     "dictionary": "crēdō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -182,17 +185,17 @@
    "lines": [
     "Pulvis aquae tenuis modicō cum pondere lāpsus,",
     "Sōle madēns, aestāte fluēns, in frīgore siccus,",
-    "Flūmina factūrus tōtās prius occupō terrās."
+    "Flūmina factūrus tōtās prius occupo terrās."
    ],
    "translation": "Dust of thin water, fallen with a slight weight, wet in the sun, flowing in summer, dry in the cold, I cover the whole earth first, before I make rivers.",
    "record": "snow",
-   "note": "Migne numbers this riddle 12, and the river and fish 11.",
-   "licence": [
+   "note": "Migne numbers this riddle 12, and the river and fish 11. The metre has *occupo* with a short final o, as later verse often does; the dictionary’s form is *occupō*.",
+   "scansion": [
     {
      "line": 3,
-     "word": "occupō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "occupo",
+     "dictionary": "occupō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -206,17 +209,17 @@
    "lines": [
     "Longa feror vēlōx fōrmōsae fīlia silvae,",
     "Innumerīs pariter comitum stīpāta catervīs;",
-    "Currō viās multās, vestīgia nūlla relinquēns."
+    "Curro viās multās, vestīgia nūlla relinquēns."
    ],
    "translation": "Long and swift I am carried, the daughter of a beautiful wood, with a countless crowd of companions packed about me. I run many roads, and leave no track.",
    "record": "ship",
-   "note": "The companions are the oars. Migne reads innumerā … stīpante catervā, in the singular, in the second line.",
-   "licence": [
+   "note": "The companions are the oars. Migne reads innumerā … stīpante catervā, in the singular, in the second line. The metre has *curro* with a short final o, as later verse often does; the dictionary’s form is *currō*.",
+   "scansion": [
     {
      "line": 3,
-     "word": "Currō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "Curro",
+     "dictionary": "Currō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -232,17 +235,17 @@
    "lines": [
     "Mīra tibī referam nostrae prīmōrdia vītae:",
     "Nōndum nātus eram, nec eram jam mātris in alvō;",
-    "Jam positō partū, nātum mē nēmō vidēbat."
+    "Jam positō partū, nātum mē nēmo vidēbat."
    ],
    "translation": "I shall tell you of a wonder, the beginnings of my life. I was not yet born, and yet I was no longer in my mother’s womb; once I had been laid, no one saw that I was born.",
    "record": "chick",
-   "note": "The answer is the phrase; pullus alone is taken too. Migne reads tum for jam in the second line.",
-   "licence": [
+   "note": "The answer is the phrase; pullus alone is taken too. Migne reads tum for jam in the second line. The metre has *nēmo* with a short final o, as later verse often does; the dictionary’s form is *nēmō*.",
+   "scansion": [
     {
      "line": 3,
-     "word": "nēmō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "nēmo",
+     "dictionary": "nēmō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -256,18 +259,17 @@
    "lines": [
     "Littera mē pāvit, nec quid sit littera nōvī.",
     "In librīs vīxī, nec sum studiōsior inde.",
-    "Exēdī Mūsās, nec adhūc tamen ipsa prōfēcī."
+    "Exēdī Mūsās, nec adhūc tamen ipsa profēcī."
    ],
    "translation": "Letters fed me, yet I do not know what a letter is. I have lived in books, and I am none the more learned for it. I have eaten up the Muses, and yet I have gained nothing myself.",
    "record": "moth",
-   "note": "Lewis & Short marks the prō- of prōficiō long, and the lexicon writes it so; the metre needs it short here, so the line keeps the dictionary’s quantity under a licence.",
-   "licence": [
+   "note": "The metre has *profēcī* with a short first o; Lewis & Short and the lexicon have *prōfēcī*.",
+   "scansion": [
     {
      "line": 3,
-     "word": "prōfēcī",
-     "kind": "shortening",
-     "why": "the prō- of prōficiō, long in Lewis & Short, scanned short",
-     "syllable": 1
+     "word": "profēcī",
+     "dictionary": "prōfēcī",
+     "why": "the prō- of prōficiō, long in Lewis & Short and the lexicon, scanned short"
     }
    ]
   },
@@ -295,19 +297,19 @@
    "accept": [],
    "english": "snail",
    "lines": [
-    "Portō domum mēcum, semper migrāre parāta,",
+    "Porto domum mēcum, semper migrāre parāta,",
     "Mūtātōque solō nōn sum miserābilis exul,",
     "Sed mihi concilium dē caelō nāscitur ipsō."
    ],
    "translation": "I carry my house with me, always ready to move, and when I change my ground I am no wretched exile; and my gathering is born of the sky itself.",
    "record": "snail",
-   "note": "Snails come out together after rain. Migne reads cōnsilium, “counsel”, for concilium.",
-   "licence": [
+   "note": "Snails come out together after rain. Migne reads cōnsilium, “counsel”, for concilium. The metre has *porto* with a short final o, as later verse often does; the dictionary’s form is *portō*.",
+   "scansion": [
     {
      "line": 1,
-     "word": "Portō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "Porto",
+     "dictionary": "Portō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -353,23 +355,23 @@
    "lines": [
     "Caeca mihī faciēs, ātrīs obscūra tenebrīs;",
     "Nox est ipse diēs, nec sōl mihi cernitur ūllus;",
-    "Mālō tegī terrā, sīc mē quoque nēmō vidēbit."
+    "Mālo tegī terrā, sīc mē quoque nēmo vidēbit."
    ],
    "translation": "My face is blind, hidden in black darkness. Day itself is night to me, and I see no sun at all. I would rather be covered with earth; and so no one will see me either.",
    "record": "mole-animal",
-   "note": "Migne reads ipsa for ipse in the second line.",
-   "licence": [
+   "note": "Migne reads ipsa for ipse in the second line. The metre has *mālo* and *nēmo* with a short final o, as later verse often does; the dictionary’s forms are *mālō* and *nēmō*.",
+   "scansion": [
     {
      "line": 3,
-     "word": "Mālō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "Mālo",
+     "dictionary": "Mālō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     },
     {
      "line": 3,
-     "word": "nēmō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "nēmo",
+     "dictionary": "nēmō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -383,22 +385,23 @@
    "lines": [
     "Prōvida sum vītae, dūrō nōn pigra labōrī,",
     "Ipsa ferēns umerīs sēcūrae praemia brūmae;",
-    "Nec gerō magna simul, sed congerō multa vicissim."
+    "Nec gero magna simul, sed congero multa vicissim."
    ],
    "translation": "I take care for my life and am not lazy at hard work, carrying on my shoulders the rewards of a winter without care. I do not carry much at once, but I gather much, a little at a time.",
    "record": "ant",
-   "licence": [
+   "note": "The metre has *gero* and *congero* with a short final o, as later verse often does; the dictionary’s forms are *gerō* and *congerō*.",
+   "scansion": [
     {
      "line": 3,
-     "word": "gerō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "gero",
+     "dictionary": "gerō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     },
     {
      "line": 3,
-     "word": "congerō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "congero",
+     "dictionary": "congerō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -427,18 +430,18 @@
    "english": "mouse",
    "lines": [
     "Parva mihī domus est, sed jānua semper aperta;",
-    "Exiguō sūmptū furtīvā vīvō sagīnā;",
+    "Exiguō sūmptū furtīvā vīvo sagīnā;",
     "Quod mihi nōmen inest, Rōmae quoque cōnsul habēbat."
    ],
    "translation": "My house is small, but its door is always open. At little cost I live on stolen food. The name that is mine a consul of Rome had too.",
    "record": "mouse",
-   "note": "Mūs was a surname of the Decii, three of whom were consuls.",
-   "licence": [
+   "note": "Mūs was a surname of the Decii, three of whom were consuls. The metre has *vīvo* with a short final o, as later verse often does; the dictionary’s form is *vīvō*.",
+   "scansion": [
     {
      "line": 2,
-     "word": "vīvō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "vīvo",
+     "dictionary": "vīvō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -466,19 +469,19 @@
    "accept": [],
    "english": "crow",
    "lines": [
-    "Vīvō novem vītās, sī mē nōn Graecia fallit;",
+    "Vīvo novem vītās, sī mē nōn Graecia fallit;",
     "Ātraque sum semper, nūllō compulsa dolōre;",
     "Et nōn īrāscēns ultrō convītia dīcō."
    ],
    "translation": "I live nine lives, if Greece does not lie to me. I am always black, though no grief drives me to it; and without being angry I hurl abuse unprompted.",
    "record": "crow-bird",
-   "note": "A Greek line made the crow live nine generations of men. Migne has the order sī nōn mē in the first line.",
-   "licence": [
+   "note": "A Greek line made the crow live nine generations of men. Migne has the order sī nōn mē in the first line. The metre has *vīvo* with a short final o, as later verse often does; the dictionary’s form is *vīvō*.",
+   "scansion": [
     {
      "line": 1,
-     "word": "Vīvō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "Vīvo",
+     "dictionary": "Vīvō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -492,17 +495,17 @@
    "lines": [
     "Nox mihi dat nōmen prīmō dē tempore noctis;",
     "Plūma mihī nōn est, cum sit mihi pinna volantis;",
-    "Sed redeō in tenebrīs, nec mē committō diēbus."
+    "Sed redeō in tenebrīs, nec mē committo diēbus."
    ],
    "translation": "Night gives me my name, from the first hour of night. I have no feathers, though I have a wing for flying; and I come back in the dark, and do not trust myself to the daylight.",
    "record": "bat-animal",
-   "note": "The name comes from vesper, evening.",
-   "licence": [
+   "note": "The name comes from vesper, evening. The metre has *committo* with a short final o, as later verse often does; the dictionary’s form is *committō*.",
+   "scansion": [
     {
      "line": 3,
-     "word": "committō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "committo",
+     "dictionary": "committō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -532,19 +535,19 @@
    "accept": [],
    "english": "wolf",
    "lines": [
-    "Dentibus īnsānīs ego sum quī vincō bidentēs,",
+    "Dentibus īnsānīs ego sum quī vinco bidentēs,",
     "Sanguineās praedās quaerēns vīctūsque cruentōs;",
     "Multā cum rabiē vōcem quoque tollere possum."
    ],
    "translation": "With raging teeth I am the one who overcomes the sheep, seeking bloody prey and bloody food; and with great fury I can also raise my voice.",
    "record": "wolf",
-   "note": "Bidentēs, sheep, are literally “the two-toothed”, and the wolf has teeth enough. Migne puts quaerēns at the end of the second line.",
-   "licence": [
+   "note": "Bidentēs, sheep, are literally “the two-toothed”, and the wolf has teeth enough. Migne puts quaerēns at the end of the second line. The metre has *vinco* with a short final o, as later verse often does; the dictionary’s form is *vincō*.",
+   "scansion": [
     {
      "line": 1,
-     "word": "vincō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "vinco",
+     "dictionary": "vincō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -573,17 +576,17 @@
    "lines": [
     "Alma Jovis nūtrīx, longō vestīta capillō,",
     "Culmina difficilī peragrāns super ardua gressū,",
-    "Custōdī pecoris tremulā respondeō linguā."
+    "Custōdī pecoris tremulā respondeo linguā."
    ],
    "translation": "The kindly nurse of Jupiter, clothed in long hair, climbing steep heights with a hard step, I answer the herdsman with a trembling tongue.",
    "record": "goat",
-   "note": "The goat Amalthea nursed the infant Jupiter. Migne reads sed et for super.",
-   "licence": [
+   "note": "The goat Amalthea nursed the infant Jupiter. Migne reads sed et for super. The metre has *respondeo* with a short final o, as later verse often does; the dictionary’s form is *respondeō*.",
+   "scansion": [
     {
      "line": 3,
-     "word": "respondeō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "respondeo",
+     "dictionary": "respondeō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -595,25 +598,25 @@
    "accept": [],
    "english": "mallow",
    "lines": [
-    "Ānseris esse pedēs similēs mihi nōlō negāre;",
+    "Ānseris esse pedēs similēs mihi nōlo negāre;",
     "Nec duo sunt tantum, sed plūrēs ōrdine cernis;",
-    "Et tamen hōs ipsōs omnēs ego portō supīnōs."
+    "Et tamen hōs ipsōs omnēs ego porto supīnōs."
    ],
    "translation": "I will not deny that I have feet like a goose’s; and they are not only two, but you see several in a row; and yet I carry all of them upside down.",
    "record": "mallow",
-   "note": "The leaves are the goose’s feet.",
-   "licence": [
+   "note": "The leaves are the goose’s feet. The metre has *nōlo* and *porto* with a short final o, as later verse often does; the dictionary’s forms are *nōlō* and *portō*.",
+   "scansion": [
     {
      "line": 1,
-     "word": "nōlō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "nōlo",
+     "dictionary": "nōlō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     },
     {
      "line": 3,
-     "word": "portō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "porto",
+     "dictionary": "portō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -625,25 +628,25 @@
    "accept": [],
    "english": "gourd",
    "lines": [
-    "Pendeō dum nāscor, rūrsus dum pendeō nāscor;",
+    "Pendeo dum nāscor, rūrsus dum pendeo nāscor;",
     "Pendēns commoveor ventīs et nūtrior undīs;",
     "Pendula sī nōn sim, nōn sum jam jamque futūra."
    ],
    "translation": "I hang while I am born; and again, I am born while I hang. Hanging, I am moved by the winds and fed by the waters. If I did not hang, I would never come to be.",
    "record": "pumpkin",
-   "note": "Migne ends the first line pendendō tumēscō, “I swell by hanging”.",
-   "licence": [
+   "note": "Migne ends the first line pendendō tumēscō, “I swell by hanging”. The metre has *pendeo* with a short final o, as later verse often does; the dictionary’s form is *pendeō*.",
+   "scansion": [
     {
      "line": 1,
-     "word": "Pendeō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "Pendeo",
+     "dictionary": "Pendeō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     },
     {
      "line": 1,
-     "word": "pendeō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "pendeo",
+     "dictionary": "pendeō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -657,31 +660,31 @@
    ],
    "english": "onion",
    "lines": [
-    "Mordeō mordentēs, ultrō nōn mordeō quemquam;",
+    "Mordeo mordentēs, ultrō nōn mordeo quemquam;",
     "Sed sunt mordentem multī mordēre parātī;",
-    "Nēmō timet morsum, dentēs quia nōn habet ūllōs."
+    "Nēmo timet morsum, dentēs quia nōn habet ūllōs."
    ],
    "translation": "I bite those who bite me; of my own accord I bite no one. But many are ready to bite me as I bite; no one fears the bite, for it has no teeth.",
    "record": "onion",
-   "note": "Migne reads habeō, “I have”, for habet.",
-   "licence": [
+   "note": "Migne reads habeō, “I have”, for habet. The metre has *mordeo* and *nēmo* with a short final o, as later verse often does; the dictionary’s forms are *mordeō* and *nēmō*.",
+   "scansion": [
     {
      "line": 1,
-     "word": "Mordeō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "Mordeo",
+     "dictionary": "Mordeō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     },
     {
      "line": 1,
-     "word": "mordeō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "mordeo",
+     "dictionary": "mordeō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     },
     {
      "line": 3,
-     "word": "Nēmō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "Nēmo",
+     "dictionary": "Nēmō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -761,24 +764,24 @@
    "english": "fishhook",
    "lines": [
     "Exiguum mūnus flexū mūcrōnis aduncī",
-    "Fallācēs ēscās mediō circumferō flūctū;",
-    "Blandior ut noceam; mortī praemittō sagīnam."
+    "Fallācēs ēscās mediō circumfero flūctū;",
+    "Blandior ut noceam; mortī praemitto sagīnam."
    ],
    "translation": "A small gift with the curve of a hooked point, I carry deceitful food about in the middle of the waves. I charm so that I may harm; I send bait ahead of death.",
    "record": "hook",
-   "note": "Migne reads corpus for mūnus.",
-   "licence": [
+   "note": "Migne reads corpus for mūnus. The metre has *circumfero* and *praemitto* with a short final o, as later verse often does; the dictionary’s forms are *circumferō* and *praemittō*.",
+   "scansion": [
     {
      "line": 2,
-     "word": "circumferō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "circumfero",
+     "dictionary": "circumferō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     },
     {
      "line": 3,
-     "word": "praemittō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "praemitto",
+     "dictionary": "praemittō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -791,23 +794,24 @@
    "english": "needle",
    "lines": [
     "Longa sed exīlis, tenuī prōducta metallō,",
-    "Mollia dūcō levī comitantia vincula ferrō,",
-    "Et faciem laesīs et nexum reddō solūtīs."
+    "Mollia dūco levī comitantia vincula ferrō,",
+    "Et faciem laesīs et nexum reddo solūtīs."
    ],
    "translation": "Long but slender, drawn out of thin metal, I lead soft bonds that follow the light iron; and I give back their face to things torn, and their joining to things undone.",
    "record": "needle",
-   "licence": [
+   "note": "The metre has *dūco* and *reddo* with a short final o, as later verse often does; the dictionary’s forms are *dūcō* and *reddō*.",
+   "scansion": [
     {
      "line": 2,
-     "word": "dūcō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "dūco",
+     "dictionary": "dūcō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     },
     {
      "line": 3,
-     "word": "reddō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "reddo",
+     "dictionary": "reddō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -837,23 +841,23 @@
    "lines": [
     "Dentibus innumerīs sum tōtō corpore plēna;",
     "Frondicomam subolem morsū dēpāscor acūtō;",
-    "Mandō tamen frūstrā, quia respuō praemia dentis."
+    "Mando tamen frūstrā, quia respuo praemia dentis."
    ],
    "translation": "I am full of countless teeth over my whole body. I feed on leafy offspring with a sharp bite; and yet I chew in vain, for I spit out the reward of my teeth.",
    "record": "saw",
-   "note": "The leafy offspring are the trees, and what the saw spits out is sawdust. Migne puts tōtō before sum in the first line and reads quae for quia.",
-   "licence": [
+   "note": "The leafy offspring are the trees, and what the saw spits out is sawdust. Migne puts tōtō before sum in the first line and reads quae for quia. The metre has *mando* and *respuo* with a short final o, as later verse often does; the dictionary’s forms are *mandō* and *respuō*.",
+   "scansion": [
     {
      "line": 3,
-     "word": "Mandō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "Mando",
+     "dictionary": "Mandō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     },
     {
      "line": 3,
-     "word": "respuō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "respuo",
+     "dictionary": "respuō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   },
@@ -963,19 +967,19 @@
    "accept": [],
    "english": "hammer",
    "lines": [
-    "Nōn ego dē tōtō mihi corpore vindicō vīrēs,",
+    "Nōn ego dē tōtō mihi corpore vindico vīrēs,",
     "Sed capitis pugnā nūllī certāre recūsō;",
     "Grande tamen caput est, tōtum quoque pondus in illō."
    ],
    "translation": "I do not claim my strength from my whole body, but in a fight of heads I refuse no one. My head is big, though, and all my weight is in it.",
    "record": "hammer",
-   "note": "Migne reads mihi for tamen and ipsō for illō in the third line.",
-   "licence": [
+   "note": "Migne reads mihi for tamen and ipsō for illō in the third line. The metre has *vindico* with a short final o, as later verse often does; the dictionary’s form is *vindicō*.",
+   "scansion": [
     {
      "line": 1,
-     "word": "vindicō",
-     "kind": "shortening",
-     "why": "a long final -ō shortened, as late poets often shorten it"
+     "word": "vindico",
+     "dictionary": "vindicō",
+     "why": "a long final -ō shortened, as later verse often shortens it"
     }
    ]
   }

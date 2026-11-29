@@ -13,7 +13,7 @@ describes and presses *Probā* (or Enter); *Adjuvā* gives first the first lette
 letters; *Ostende* shows the answer. A word typed without macrons is right and is shown with them (unless
 *Apicēs exigere* is on); the nominative is asked for, and the genitive need not be typed. Once a riddle is
 answered or shown, the page gives the title and the dictionary form, the English name, a translation, a
-note (a variant of the other witness, what the riddle plays on, or a licence of the metre), the words of
+note (a variant of the other witness, what the riddle plays on, or where the metre departs from the dictionary), the words of
 the lines linked to their pages in the lexicon, and a link to the entry; *Perge* goes on to the next riddle
 not yet done. A list of every riddle (*Omnia aenigmata*) shows which are solved (a tick and the answer) and
 which were shown (a dash under a dotted rule, no answer); any can be opened from it, and the address keeps
@@ -38,17 +38,25 @@ the riddle (`aenigmata.html#16`). 44 riddles are in, of the 100.
 - **The punctuation of the lines is ours.** The MQDQ file is tokenised and its punctuation is partly lost
   (colons appear as full stops); the punctuation was set by sense, with both witnesses in view. The test
   compares words, not punctuation.
-- **Licences.** Symphosius shortens a long final *-ō* again and again (*Pandō*, *claudō*, *Servō* in the
-  key's riddle alone), as late poets do. The dictionary's *-ō* is kept everywhere, and each such word is
-  declared in the riddle's `licence` (35 in all, on 29 lines); the checker lets that syllable count either
-  way, and a test checks that every licence is needed (taking it away breaks the line), so that a licence
-  cannot hide a slip. One licence is of another kind: *prōfēcī* in the bookworm's riddle, where Lewis &
-  Short and the lexicon have *prō-* long and the metre needs it short; the dictionary's quantity is kept and
-  the note says so. Licences are not mentioned in the note when they are only the final *-ō*: the field
-  says it for each.
+- **The metre decides, and the marks follow it** (the house rule for verse, "in verse the metre decides",
+  and the Carmina's practice; the coordinating session's correction of its own brief, the same day, which
+  first had the dictionary's quantity kept under a licence). Symphosius shortens a long final *-ō* again and
+  again (*pando*, *claudo*, *servo* in the key's riddle alone), as later verse does; those words are written
+  with a short *o*, as the line sounds, 34 of them, and *profēcī* in the bookworm's riddle is written with
+  the short *o* the metre needs (Lewis & Short and the lexicon have *prō-*): 35 departures in all, on 29 lines
+  of 23 riddles. Each is declared in the riddle's `scansion` (`{line, word, dictionary, why}`) and said once
+  in its note in a plain sentence ("The metre has *pando*, *claudo*, and *servo* with a short final o, as later
+  verse often does; the dictionary's forms are *pandō*, *claudō*, and *servō*."). The test checks that every
+  line scans as written, and that every departure is needed: with the dictionary's spelling put back, the
+  line does not scan. A `licence` is now only what no spelling can show (a syllable lengthened in arsis at
+  the caesura, hiatus); none of the 44 riddles needs one.
+- **Links of the words written as scanned**: the builder links such a word by its dictionary spelling, which
+  the linker reads, and prints it as the line has it (`aenigmata_pieces`); the linker is unchanged. 29 of the
+  35 are linked, as many as with the dictionary's spelling (the other six, *claudo*, *servo*,
+  *mālo*, *vīvo* twice, *respuo*, were not linked with it either).
 - **mihī, tibī.** Where the metre needs the final *i* of *mihi* or *tibi* long (a common syllable in Lewis
   & Short), it is written long: *mihī* seven times, *tibī* once. Elsewhere it is *mihi*, as the house writes
-  it. This is the house rule "in verse the metre decides", not a licence.
+  it. This is the house rule "in verse the metre decides"; *mihi* and *tibi* have a common final syllable in the dictionary, so these are not counted as departures.
 - **No spaced repetition**: a riddle solved once is solved. Progress is one object, `lexicon-aenigmata`,
   `{"16": "s"}` for solved and `"h"` for shown; a solved riddle is never set back to shown. *Iterum temptā*
   lets a reader try a riddle again without changing what is kept. *Dēnuō incipe* clears the progress after a
@@ -92,7 +100,7 @@ the riddle (`aenigmata.html#16`). 44 riddles are in, of the 100.
   punctuation dropped, v as u, j as i), and `tests/test_aenigmata.py` hashes each line of the data the same
   way, macrons taken off. All 132 lines match the base text word for word.
 - **Macrons**: every line was written with every macron and checked by `scripts/check_hexameter.py`; all
-  132 scan, 29 of them with declared licences. The hidden quantities (vowels in syllables long by position,
+  132 scan as written, 29 of them with a vowel written short against the dictionary (declared, and each needed). The hidden quantities (vowels in syllables long by position,
   which the metre cannot show) were taken from the lexicon's own records first (every word of the lines was
   looked up in the forms of `data/concepts/`: *rūrsus, fōrma, fōrmōsus, nāscor, lāpsus, sūmptū, vīnctus,
   ōrdō, ānser, cōnsul, cīnctus, cōmptus, scrīptus, Mārtis, vīctus, frūstrā, quamvīs, nūllus, ūllus, stēlla,
@@ -111,8 +119,7 @@ the riddle (`aenigmata.html#16`). 44 riddles are in, of the 100.
   mark it.
 - **furtīvā** (the mouse, 25): the lexicon writes *furtīvā* with a short *u* (and *fūrtum* with a long one);
   the lexicon was followed. Bennett was not consulted.
-- **prōfēcī** (16): kept long with a licence, as above. If Jack prefers *profēcī* on the metre's evidence,
-  the licence goes and the line scans as it stands.
+- **profēcī** (16): written as it scans, against Lewis & Short's and the lexicon's *prōficiō*; worth Jack's eye.
 - **gressū** (the goat, 35) and **mersa** (the well): short, as the lexicon's *ingressus* and *mersum*; the
   metre cannot show them.
 - **vīctūs** (the wolf, 33): food, from *vīvō*, long as the lexicon's *vīctus*; the lexicon also has *victus*
@@ -150,9 +157,11 @@ two clones in a few minutes.
     licence, so only hashes of its lines are kept (`tests/fixtures/aenigmata-mqdq-lines.json`); a test
     compares every line. The punctuation is ours.
   - **Every macron is proved by the metre**: `scripts/check_hexameter.py` scans every line with the quantities
-    written; a line that does not scan with the dictionary's quantities keeps them and declares a `licence`
-    (mostly a final *-ō* shortened), and a test checks that every licence is needed. Never change a quantity
-    against the dictionary to make a line scan. Hidden quantities come from the lexicon's records first.
+    written. In verse the metre decides: a vowel the metre has short against the dictionary (mostly a final
+    *-ō*: *pando* for *pandō*) is written as it scans, declared under `scansion` with the dictionary's form, and
+    said in the note; a test checks that each is needed (with the dictionary's spelling the line does not
+    scan). A `licence` is only what no spelling shows (arsis at the caesura, hiatus). Never change a quantity
+    that the metre does not demand. Such words are linked by their dictionary spelling (`aenigmata_pieces`). Hidden quantities come from the lexicon's records first.
   - The builder refuses a malformed riddle and a `record` that does not exist or is of another word.
   - Storage keys `lexicon-aenigmata` (`{"16": "s" | "h"}`) and `lexicon-aenigmata-strict`; never rename them.
   - The strings composed for the page are marked in `src/aenigmata.js` as Claude's, for Jack's review.
@@ -167,7 +176,7 @@ describes in Latin (macrons optional unless you ask for them), and ask for a let
 Once a riddle is answered or shown you get the dictionary form, the English, a translation, and the lines
 with every word linked to the lexicon. Progress (which riddles are solved or shown) stays on the device. The
 text is that of Musisque Deoque, with the titles and variants of Migne's *Patrologia Latina* 7; the macrons
-are ours, every one checked against the metre by `scripts/check_hexameter.py`. 44 of the hundred are in so far.
+are ours, every one checked against the metre by `scripts/check_hexameter.py`, and where the metre shortens a vowel the dictionary has long (Symphosius's short final *o*: *pando*, *claudo*), the line is marked as it sounds and the note gives the dictionary's form. 44 of the hundred are in so far.
 
 ## Wants from the coordinator
 

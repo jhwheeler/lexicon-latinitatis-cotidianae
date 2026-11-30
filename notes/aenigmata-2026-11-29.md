@@ -203,3 +203,13 @@ are ours, every one checked against the metre by `scripts/check_hexameter.py`, a
   hint is *Indicium*, as in Verbum deest; the page's line of sources no longer names files and addresses
   (they are here, above). Left for Jack to judge: at 390 pixels most verses wrap onto a second line
   (the hanging indent shows it); a smaller face would keep more lines whole.
+
+## The breve (30 November 2026)
+
+Jack, on riddle 4 as the page showed it (*affero*, *Pando*, *claudo*, *Servo* with no mark): "Apices desunt
+in verbis". The bare short vowels read as slips, since the note that explains them is shown only after the
+answer. Offered the macrons back (with the note saying that the metre shortens), a breve, or a warning
+under the riddle, he chose the breve: "mālō brevēs signīs indicātās". All 35 departures now carry one
+(34 a final *-ŏ*, and *prŏfēcī* in riddle 16), in the lines, in `scansion`, and in the notes; the checker
+reads a breve as the bare short vowel; the builder refuses a breve in a word that is not declared and a
+declared word without one. The lexicon's face has the breve letters.

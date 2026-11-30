@@ -4122,10 +4122,14 @@ def picture_description(data):
 AENIGMATA_FIELDS = {'n', 'pl', 'title', 'answer', 'accept', 'english', 'lines', 'translation', 'record', 'note', 'scansion', 'licence'}
 AENIGMATA_REQUIRED = ('n', 'title', 'answer', 'accept', 'english', 'lines', 'translation')
 # A licence is only what no spelling shows: a syllable lengthened in arsis at the caesura, and hiatus. A vowel
-# the metre has short where the dictionary has it long is written short, and declared under scansion.
+# the metre has short where the dictionary has it long is written short, with a breve, and declared under
+# scansion (Jack, 30 November 2026, on riddle 4, where affero, pando, claudo, and servo stood without a mark
+# and read as slips: "Apices desunt in verbis"; offered the macrons back, the breve, or a warning under the
+# riddle, he chose the breve: "mālō brevēs signīs indicātās"). A breve stands nowhere else.
 AENIGMATA_LICENCES = ('lengthening', 'hiatus')
 # Latin letters with macrons (and the diaeresis of āëra), and ordinary punctuation: nothing else in a line.
-AENIGMATA_LINE = re.compile(r"[A-Za-zĀāĒēĪīŌōŪūȲȳËëÏï ,.;:!?’'“”‘()…—–-]+")
+AENIGMATA_LINE = re.compile(r"[A-Za-zĀāĒēĪīŌōŪūȲȳËëÏïĂăĔĕĬĭŎŏŬŭ ,.;:!?’'“”‘()…—–-]+")
+AENIGMATA_BREVES = 'ĂăĔĕĬĭŎŏŬŭ'
 
 
 def aenigmata_riddles(root):
@@ -4168,6 +4172,13 @@ def aenigmata_riddles(root):
             require(item['word'] in re.findall(r"[^\W\d_]+", lines[item['line'] - 1]), f'{where}: the word {item["word"]!r} is not in line {item["line"]}')
             require(item['word'] != item['dictionary'] and bare_key(item['word']) == bare_key(item['dictionary']),
                     f'{where}: {item["word"]!r} and {item["dictionary"]!r} must differ only in their macrons')
+            require(sum(c in AENIGMATA_BREVES for c in item['word']) == 1,
+                    f'{where}: {item["word"]!r} must carry one breve, on the vowel the metre has short against {item["dictionary"]!r}')
+        declared = [item['word'] for item in riddle.get('scansion', [])]
+        for line in lines:
+            for word in re.findall(r"[^\W\d_]+", line):
+                require(not any(c in AENIGMATA_BREVES for c in word) or word in declared,
+                        f'{where}: {word!r} has a breve and is not declared under scansion')
         require(not riddle.get('scansion') or riddle.get('note'), f'{where}: a departure from the dictionary is said in the note')
         require('note' not in riddle or (isinstance(riddle['note'], str) and riddle['note']), f'{where}: an empty note')
     return data

@@ -3,16 +3,24 @@
   "english": "truly",
   "pos": "adverb",
   "also": [
-    "indeed"
+    "indeed",
+    "really and truly",
+    "in truth"
   ],
   "domain": "sermo",
   "terms": [
     {
-      "latin": "nae",
+      "latin": "profectō",
       "status": "recommended",
       "period": "classical",
-      "gloss": "truly, indeed",
-      "comment": "With a pronoun."
+      "gloss": "truly, indeed, really",
+      "grammar": "adverb",
+      "evidence": [
+        "Liv. 21.30.7: <span lang=\"la\">nūllās profectō terrās caelum contingere</span>",
+        "Gell. 9.8.1: <span lang=\"la\">vērum est profectō</span>",
+        "Traupman 332"
+      ],
+      "comment": "An outright assertion that a thing is so; it stands anywhere in its clause, most often early."
     },
     {
       "latin": "quidem",
@@ -43,6 +51,18 @@
         "Cic. Off. 3.13: <span lang=\"la\">honestum, quod propriē vērēque dīcitur</span> (Lewis &amp; Short)",
         "Liv. 41.23.13: <span lang=\"la\">immō, sī vērē volumus dīcere, jam incohāvit bellum</span> (Lewis &amp; Short)"
       ]
+    },
+    {
+      "latin": "nē (nae)",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "truly, indeed (only with a pronoun)",
+      "grammar": "interjection, before a personal or demonstrative pronoun",
+      "evidence": [
+        "Plaut. Am. 325: <span lang=\"la\">Nē ego homō īnfēlīx fuī</span>",
+        "Cic. Tusc. 1.99: <span lang=\"la\">Nē ego haud paulō hunc animum mālim quam eōrum omnium fortūnās, quī dē hōc jūdicāvērunt</span>"
+      ],
+      "comment": "Lewis &amp; Short: joined only with the personal pronouns <span lang=\"la\">ego</span> and <span lang=\"la\">tū</span> and with <span lang=\"la\">ille, iste, hic</span> and their adverbs, so <span lang=\"la\">nē ego</span>, <span lang=\"la\">nē tū</span>, <span lang=\"la\">nē ille</span>, never before a noun; and the spelling <span lang=\"la\">nae</span>, common in older editions, is called incorrect there. For “indeed” before anything else, say <span lang=\"la\">profectō</span>, <span lang=\"la\">quidem</span>, or <span lang=\"la\">vērō</span>."
     }
   ],
   "phrases": [
@@ -58,16 +78,20 @@
     }
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/vero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: vero</a>",
-    "<a href=\"https://logeion.uchicago.edu/quidem\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: quidem</a>",
-    "<a href=\"https://logeion.uchicago.edu/nae\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: nae</a>",
+    "<a href=\"https://logeion.uchicago.edu/profecto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: profecto</a> · <a href=\"https://logeion.uchicago.edu/quidem\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: quidem</a> · <a href=\"https://logeion.uchicago.edu/vero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: vero</a> · <a href=\"https://logeion.uchicago.edu/verus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: verus</a> · <a href=\"https://logeion.uchicago.edu/ne\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: ne</a>",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 332.",
-    "<a href=\"https://logeion.uchicago.edu/verus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: verus</a>"
+    "Plautus, <em>Amphitruo</em> 325; Cicero, <em>Tusculanae disputationes</em> 1.99; Livy 21.30.7; Gellius 9.8.1."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-12-01",
     "by": "Claude"
-  }
+  },
+  "related": [
+    "certainly",
+    "of-course",
+    "thats-right",
+    "yes"
+  ]
 }

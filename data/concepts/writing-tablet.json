@@ -8,18 +8,77 @@
       "latin": "tabella, tabellae f.",
       "status": "recommended",
       "period": "classical",
-      "gloss": "writing tablet or letter"
+      "gloss": "a writing tablet; in the plural, a letter or document written on tablets",
+      "evidence": [
+        "Quint. 10.3.32: <span lang=\"la\">relinquendae autem in utrōlibet genere contrā erunt vacuae tabellae</span>",
+        "Ov. Am. 1.11.24"
+      ],
+      "comment": "A small board coated with wax, written on with the stylus (see stylus); a letter sent so was carried by the <span lang=\"la\">tabellārius</span> (see courier). Quintilian advises leaving blank tablets beside the written ones, for additions."
+    },
+    {
+      "latin": "tabula, tabulae f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a writing tablet; a board, a list, an account",
+      "evidence": [
+        "Hor. S. 1.6.74: <span lang=\"la\">laevō suspēnsī loculōs tabulamque lacertō</span>",
+        "Traupman 389"
+      ],
+      "comment": "The plain word for a board; schoolboys went with satchel and tablet hung from the left arm."
+    },
+    {
+      "latin": "cēra, cērae f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "wax; a wax tablet",
+      "evidence": [
+        "Quint. 10.3.31: <span lang=\"la\">scrībī optimē cērīs, in quibus facillima est ratiō dēlendī</span>",
+        "Plin. Ep. 1.6.1"
+      ],
+      "comment": "The wax for the tablet itself; <span lang=\"la\">prīma cēra</span> is the first page (Suet. Ner. 17, Lewis &amp; Short)."
+    },
+    {
+      "latin": "pugillārēs, pugillārium m. pl.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a set of tablets small enough to hold in the hand, a notebook",
+      "evidence": [
+        "Plin. Ep. 1.6.1: <span lang=\"la\">stilus et pugillārēs</span>",
+        "Plin. NH 13.69: <span lang=\"la\">pugillārium enim ūsum fuisse etiam ante Trōjāna tempora invenīmus apud Homērum</span>"
+      ],
+      "comment": "From <span lang=\"la\">pugillus</span>, a handful (Lewis &amp; Short); Traupman gives it for a notepad (see notepad)."
     }
   ],
   "related": [
-    "courier"
+    "courier",
+    "stylus",
+    "wax",
+    "notepad",
+    "note-message"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/tabellarius\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: tabellarius</a>"
+    "<a href=\"https://logeion.uchicago.edu/tabella\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: tabella</a> · <a href=\"https://logeion.uchicago.edu/tabellarius\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: tabellarius</a> · <a href=\"https://logeion.uchicago.edu/tabula\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: tabula</a> · <a href=\"https://logeion.uchicago.edu/cera\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cera</a> · <a href=\"https://logeion.uchicago.edu/pugillaris\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pugillaris</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 389."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-12-01",
     "by": "Claude"
-  }
+  },
+  "also": [
+    "wax tablet",
+    "wax tablets",
+    "writing tablets",
+    "tablet (for writing)"
+  ],
+  "also_under": [
+    "schola"
+  ],
+  "phrases": [
+    {
+      "latin": "Ad rētia sedēbam; erat in proximō nōn vēnābulum aut lancea, sed stilus et pugillārēs; meditābar aliquid ēnotābamque, ut sī manūs vacuās, plēnās tamen cērās reportārem.",
+      "english": "I sat by the nets; beside me was no hunting spear or lance, but a stylus and tablets; I was thinking something over and noting it down, so that if I brought my hands home empty, I should at least bring my tablets home full.",
+      "source": "Plin. Ep. 1.6.1"
+    }
+  ]
 }

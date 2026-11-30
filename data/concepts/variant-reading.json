@@ -1,0 +1,49 @@
+{
+  "id": "variant-reading",
+  "english": "variant reading",
+  "pos": "noun",
+  "also": [
+    "variant (in a text)",
+    "variants",
+    "reading (of a manuscript)",
+    "varia lectio"
+  ],
+  "domain": "schola",
+  "terms": [
+    {
+      "latin": "varia lēctiō",
+      "status": "recommended",
+      "period": "modern",
+      "gloss": "a variant reading",
+      "evidence": [
+        "M-O s.v. variants (textual), variant readings: <span lang=\"la\">variae lēctiōnēs</span>"
+      ],
+      "comment": "The editors’ term. A reading is <span lang=\"la\">lēctiō</span>, as when a printer’s corrector is said to have strayed far <span lang=\"la\">ā vērā lēctiōne</span>, from the true reading (Frisius, 1672, in Morgan–Owens s.v. proofreader); classically <span lang=\"la\">lēctiō</span> is the act of reading, and “a passage read” in late Latin (Lewis &amp; Short)."
+    },
+    {
+      "latin": "scrīptūra, scrīptūrae f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "the reading of a passage, as it is written in the copies",
+      "evidence": [
+        "Gell. 20.6.14: <span lang=\"la\">quī in plērīsque Sallustī exemplāribus scrīptūram istam sincērissimam corrūpērunt</span>"
+      ],
+      "comment": "Gellius’s word for what a manuscript has, when he blames those who altered Sallust’s genuine reading in most copies."
+    }
+  ],
+  "related": [
+    "edit",
+    "copy-text",
+    "original-not-a-copy",
+    "typo"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/lectio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: lectio</a> · <a href=\"https://logeion.uchicago.edu/scriptura\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: scriptura</a>",
+    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. variants (textual), variant readings; s.v. proofreader."
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-01",
+    "by": "Claude"
+  }
+}

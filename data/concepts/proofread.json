@@ -1,0 +1,79 @@
+{
+  "id": "proofread",
+  "english": "proofread",
+  "pos": "verb",
+  "also": [
+    "proofreading",
+    "proof-read",
+    "read the proofs",
+    "check (a text) for mistakes",
+    "proofs",
+    "page proofs"
+  ],
+  "domain": "schola",
+  "also_under": [
+    "labor"
+  ],
+  "terms": [
+    {
+      "latin": "ēmendō, ēmendāre, ēmendāvī, ēmendātum",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "correct (a copy of a text); proofread",
+      "evidence": [
+        "Mart. 7.11.1–2: <span lang=\"la\">Cōgis mē calamō manūque nostrā ēmendāre meōs, Pudēns, libellōs</span>"
+      ],
+      "comment": "The word for freeing a written copy of its slips (<span lang=\"la\">menda</span>, see typo): Martial’s friend wants copies corrected in the poet’s own hand, and Pliny is asked to check and correct a friend’s copies of his speeches (Plin. Ep. 4.26.1). Traupman gives <span lang=\"la\">legere et ēmendāre</span> for proofread (Traupman 366)."
+    },
+    {
+      "latin": "recognōscō, recognōscere, recognōvī, recognitum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "go through (a copy) and check it",
+      "evidence": [
+        "Plin. Ep. 4.26.1: <span lang=\"la\">libellōs meōs … recognōscendōs ēmendandōsque cūrem</span>"
+      ]
+    },
+    {
+      "latin": "plagula, plagulae f.",
+      "status": "alternative",
+      "period": "modern",
+      "gloss": "a proof sheet, a page proof",
+      "evidence": [
+        "M-O s.v. print: page-proof, proof (Erasmus; Hofmann, 1698: <span lang=\"la\">dīligentiam maximam adhibuī plagulīs librī singulīs accūrātē perspiciendīs</span>)"
+      ],
+      "comment": "Classically a sheet of papyrus (Plin. NH 13.77, Lewis &amp; Short); its use for a printer’s proof is early modern."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Petis ut libellōs meōs, quōs studiōsissimē comparāstī, recognōscendōs ēmendandōsque cūrem. Faciam.",
+      "english": "You ask me to have the copies of my speeches, which you have collected so keenly, checked and corrected. I will.",
+      "source": "Plin. Ep. 4.26.1"
+    },
+    {
+      "latin": "legere et ēmendāre",
+      "english": "to proofread",
+      "source": "Traupman 366"
+    }
+  ],
+  "related": [
+    "proofreader",
+    "edit",
+    "typo",
+    "correct-put-right",
+    "printing-press"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/emendo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: emendo</a> · <a href=\"https://logeion.uchicago.edu/recognosco\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: recognosco</a> · <a href=\"https://logeion.uchicago.edu/plagula\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: plagula</a>",
+    "Martial, <em>Epigrammata</em> 7.11.1–2.",
+    "Pliny the Younger, <em>Epistulae</em> 4.26.1.",
+    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. print: page-proof, proof.",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 366."
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-01",
+    "by": "Claude"
+  }
+}

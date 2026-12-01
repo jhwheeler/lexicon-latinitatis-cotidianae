@@ -84,7 +84,7 @@ As in `records.md`, written directly as `data/concepts/<id>.json`, with `"review
 
 ## Checks
 
-`python3 scripts/build.py`, `python3 scripts/consonantal_j.py --check`, `python3 scripts/check_quantities.py`, `python3 -m unittest discover -s tests`. Commit only `data/`.
+`python3 scripts/build.py`, `python3 scripts/consonantal_j.py --check`, `python3 scripts/check_quantities.py`, `python3 scripts/run_tests.py`. Commit only `data/`.
 
 ## Your report
 

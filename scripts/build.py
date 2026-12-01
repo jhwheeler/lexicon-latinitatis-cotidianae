@@ -415,10 +415,12 @@ def service_worker(root, outputs):
     fonts and icons. The pictures of the picture cards (chartae/) are not among them: they are several megabytes, and
     are saved as they are read, like the entry pages (src/chartae.js fetches them once the page has been opened), and unlike them are never cleared away to make room. Its version is a hash of them, so a change to any of them makes the browser
     fetch them all afresh. The entry and word pages are saved as they are read."""
+    # The games' pages are named once, before the files are gone through: reading and checking the gap
+    # games for every one of the site's 17,800 files took more than half of a build (1 December 2026).
+    pages = {'index.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest',
+             *(game['file'] for game in gap_games(root)), *(game['id'] + '.html' for game in PAGE_GAMES)}
     files = sorted(path for path in outputs
-                   if path in ('index.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest')
-                   or path in {game['file'] for game in gap_games(root)} or path in {game['id'] + '.html' for game in PAGE_GAMES}
-                   or path.startswith('k/') or (path.startswith('assets/') and not path.endswith(('.txt', 'legacy.js'))))
+                   if path in pages or path.startswith('k/') or (path.startswith('assets/') and not path.endswith(('.txt', 'legacy.js'))))
     digest = hashlib.sha256()
     for path in files:
         content = outputs[path]
@@ -3436,7 +3438,8 @@ def origin(term):
 def practice_cards(site):
     """The source tags offered as choices, and one card per record: (tags, cards)."""
     records = sorted(site['records'].values(), key=lambda r: (fold(record_english(r)), r['id']))
-    forms = form_index(records)
+    # The same index load_site made for the word pages, where there is one: making it takes seconds.
+    forms = site.get('answer_forms') or form_index(records)
     found = {}
     for record in records:
         main = ordered_terms(record)[0]
@@ -4275,6 +4278,13 @@ def build_site(root=ROOT):
     site = load_site(root)
     LINK_TOTALS.update(link_totals(site))
     outputs = {'index.html': render_index(root, site)}
+    # What is quick to check is checked next, so that a slip in a small file (a gap game, a picture
+    # card, a riddle, a passage) is reported in seconds and not after every page has been drawn. What
+    # these make still takes its place among the files below, in the order it always had. They come
+    # after the front page, which checks the catalog's filters: the games' data counts on them.
+    games = gap_games(root)
+    chartae, pictures = picture_cards(root, site)
+    page_games = page_game_outputs(root, site)
     for key in site['categories']:
         outputs[f'k/{key}.html'] = render_category_page(key, site)
     outputs.update(render_az_pages(site))
@@ -4297,14 +4307,12 @@ def build_site(root=ROOT):
         outputs[f'l/{info["slug"]}.html'] = render_word_page(head, info, site)
     outputs['practice.html'] = fill(root / 'src/practice.html', {
         'theme': THEME_INIT, 'app': app_head(''), 'header': site_header(''), 'footer': site_footer(''),
-        'gap_games': gap_game_links(gap_games(root), ' · '), 'page_games': page_game_links(' · ')})
+        'gap_games': gap_game_links(games, ' · '), 'page_games': page_game_links(' · ')})
     outputs['hora.html'] = fill(root / 'src/hora.html', {'theme': THEME_INIT, 'app': app_head('')})
     # The gap games (Ubi est Theodōrus?, Quis pulsat?; 20 November 2026): pages that stand by themselves as the clock does.
-    games = gap_games(root)
     for game in games:
         outputs[game['file']] = gap_game_page(root, game, games)
     outputs['assets/practice.js'] = (root / 'src/practice.js').read_text(encoding='utf-8')
-    chartae, pictures = picture_cards(root, site)
     picture_data = json.loads(chartae[chartae.index('{'):chartae.rindex('}') + 1])
     outputs['chartae.html'] = fill(root / 'src/chartae.html', {
         'described': escape(picture_description(picture_data)),
@@ -4313,7 +4321,7 @@ def build_site(root=ROOT):
     outputs['assets/chartae-data.js'] = chartae
     outputs.update(pictures)
     outputs['assets/practice-data.js'] = practice_data(site)
-    outputs.update(page_game_outputs(root, site))
+    outputs.update(page_games)
     outputs['review.html'] = render_review_page(root, site)
     outputs['assets/review.js'] = (root / 'src/review.js').read_text(encoding='utf-8')
     outputs['sitemap.xml'] = render_sitemap(site, root)

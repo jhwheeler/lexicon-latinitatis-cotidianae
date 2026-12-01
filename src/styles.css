@@ -48,7 +48,7 @@ button { font:inherit; color:inherit; }
 .wrap { width:min(calc(100% - 32px), 1240px); margin-inline:auto; }
 .lab { color:var(--rubric); font-variant-caps:all-small-caps; letter-spacing:.07em; }
 /* Latin quoted inside English prose is italic, as a foreign word is in print. */
-:is(.side, .notes-list, .comment, .ruling, .rules, .lead, .meta-line, .older-note, footer details) span[lang="la"] { font-style:italic; }
+:is(.side, .notes-list, .comment, .ruling, .rules, .lead, .meta-line, .older-note, footer details, .sense-gloss, .other-list) span[lang="la"] { font-style:italic; }
 
 /* Header: the name, the search, the settings ----------------------------------------------
    One line on a wide screen: the name on the left, the search in the middle, the settings ("Aa":
@@ -378,6 +378,29 @@ span.kind, p.kind:not(:has(a)) { display:block; padding:10px 0; }
 .use-sense { color:var(--soft); font-style:italic; }
 .ex .la { margin:0; font-size:1.15em; font-style:italic; line-height:1.4; }
 .ex .en { margin:1px 0 0; color:var(--soft); }
+/* A Latin word's senses (Jack, 1 December 2026): a numbered list, the gloss as large as the line of
+   glosses it replaces, the label and construction under it, then the example as the examples look. */
+.sense-list { margin:0; padding-left:1.6em; }
+.sense-list > li { margin:0 0 16px; padding-left:.2em; }
+.sense-list > li::marker { color:var(--accent); font:700 .95em var(--sans); }
+.sense-gloss { margin:0; font-size:1.2rem; line-height:1.35; }
+.sense-list .con { font-style:italic; }
+.sense-list .la { margin:6px 0 0; font-size:1.1em; font-style:italic; line-height:1.4; }
+.sense-list .en { margin:1px 0 0; color:var(--soft); }
+.sense-list .from { margin-top:4px; }
+.sense-source { margin:0; color:var(--muted); font:400 .98rem var(--sans); }
+.sense-source a { display:inline-flex; align-items:center; min-height:44px; color:inherit; }
+.other-meta { color:var(--muted); font-size:.92em; }
+.other-list { margin:0; padding:0; list-style:none; }
+.other-list > li { margin:0 0 6px; }
+/* The senses left out: with scripts, folded to about three lines that fade into the page, with
+   "Show more" under them (src/page.js); without scripts, all of them. */
+.other-list.clamped { position:relative; max-height:4.6em; overflow:hidden; transition:max-height .25s ease; }
+.other-list.clamped::after { content:""; position:absolute; inset:auto 0 0; height:2.4em; background:linear-gradient(to bottom, transparent, var(--paper)); pointer-events:none; }
+.other-list.clamped.open::after { display:none; }
+.clamp-toggle { min-height:44px; padding:0; border:0; background:none; color:var(--soft); font:400 1rem var(--sans); cursor:pointer; text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.25em; }
+.clamp-toggle:hover, .clamp-toggle:focus-visible { color:var(--ink); }
+@media (prefers-reduced-motion:reduce) { .other-list.clamped { transition:none; } }
 /* Every word of an example leads to the page of the word it is a form of, quietly: the same ink and no
    underline until the pointer or the keyboard is on it, so that a page of examples is not a web of red
    lines. One class, on the sentence, so that it is easy to change. */

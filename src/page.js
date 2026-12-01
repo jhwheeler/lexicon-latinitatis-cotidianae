@@ -193,6 +193,36 @@
     if (kept !== 'all') apply(kept);
   });
 
+  // Other senses (Jack, 1 December 2026): on a Latin word's page the senses its table leaves out
+  // are folded to a few lines, fading into the page, with "Show more" under them. Without scripts
+  // they are all there; a list no taller than the fold is left as it is.
+  document.querySelectorAll('[data-clamp]').forEach(list => {
+    list.classList.add('clamped');
+    if (list.scrollHeight <= list.clientHeight + 4) { list.classList.remove('clamped'); return; }
+    const button = document.createElement('button');
+    button.type = 'button'; button.className = 'clamp-toggle';
+    button.setAttribute('aria-controls', list.id); button.setAttribute('aria-expanded', 'false');
+    button.textContent = 'Show more';
+    button.addEventListener('click', () => {
+      const open = button.getAttribute('aria-expanded') !== 'true';
+      button.setAttribute('aria-expanded', String(open));
+      button.textContent = open ? 'Show less' : 'Show more';
+      list.classList.toggle('open', open);
+      // The height is given in pixels so that it can move; once open it is let go, so that a
+      // narrower window does not cut the list.
+      list.style.maxHeight = list.scrollHeight + 'px';
+      if (open) {
+        const free = () => { if (list.classList.contains('open')) list.style.maxHeight = 'none'; };
+        list.addEventListener('transitionend', free, { once: true });
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) free();
+      } else {
+        list.offsetHeight;   // from the full height, so that it moves, back to the fold
+        list.style.maxHeight = '';
+      }
+    });
+    list.after(button);
+  });
+
   // Example filters: all examples show without JavaScript; with it, a reader can keep
   // only the quotations from authors or only the sentences we composed.
   document.querySelectorAll('[data-example-filter]').forEach(group => {

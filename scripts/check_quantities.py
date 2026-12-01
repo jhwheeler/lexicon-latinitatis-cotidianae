@@ -2,9 +2,9 @@
 """Compare the vowel lengths of the records' Latin with Lewis & Short, wherever it marks them.
 
 Lewis & Short marks some vowels long (ā) and some short (ă) in its headwords and leaves the rest
-unmarked. For every word that heads a term in data/concepts, this finds the headword in
-refs/lewis-short-headwords.tsv and compares each vowel it marks with ours (a vowel without a
-macron is short). A disagreement is reported unless it is explained:
+unmarked. For every word that heads a term in data/concepts or a table in data/senses, this
+finds the headword in refs/lewis-short-headwords.tsv and compares each vowel it marks with ours
+(a vowel without a macron is short). A disagreement is reported unless it is explained:
 
 - a note of the record gives that form (a note on a form: "fortasse: short final e …"), or
 - a ruling in data/rulings.json lists the form, or
@@ -99,17 +99,21 @@ def check(root=ROOT):
     table = load_headwords(root)
     records = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((root / 'data/concepts').glob('*.json'))]
     explained = explained_forms(root, records)
+    # The tables of senses (data/senses) are read too: their head and the variants in brackets
+    # after it (dēprehendō (dēprendō), …), which no record need give.
+    heads = [(record['id'], TERM_HEAD.match(term['latin']).group(1)) for record in records for term in record['terms']]
+    for path in sorted((root / 'data/senses').glob('*.json')) if (root / 'data/senses').exists() else []:
+        senses = json.loads(path.read_text(encoding='utf-8'))
+        heads.append((f'senses/{path.stem}', senses['forms'].split(',')[0]))
     found = []
-    for record in records:
-        for term in record['terms']:
-            head = TERM_HEAD.match(term['latin']).group(1)
-            for word in re.findall(r'[^\W\d_]+', unicodedata.normalize('NFC', head)):
-                candidates = table.get(base(word), [])
-                results = [(h, compare(word, h)) for h in candidates]
-                comparable = [(h, c) for h, c in results if c is not None]
-                if not comparable or any(not c for _, c in comparable):
-                    continue
-                found.append((record['id'], word, comparable, explained.get(word)))
+    for key, head in heads:
+        for word in re.findall(r'[^\W\d_]+', unicodedata.normalize('NFC', head)):
+            candidates = table.get(base(word), [])
+            results = [(h, compare(word, h)) for h in candidates]
+            comparable = [(h, c) for h, c in results if c is not None]
+            if not comparable or any(not c for _, c in comparable):
+                continue
+            found.append((key, word, comparable, explained.get(word)))
     return found
 
 
@@ -123,7 +127,7 @@ def main():
         if why and not args.all:
             continue
         detail = '; '.join(f'L&S {h}: {", ".join(c)}' for h, c in comparable)
-        print(f'{"  explained" if why else "DISAGREES"}: c/{key}: {word} ({detail})' + (f' [{why}]' if why else ''))
+        print(f'{"  explained" if why else "DISAGREES"}: {key if "/" in key else "c/" + key}: {word} ({detail})' + (f' [{why}]' if why else ''))
     print(f'{len(found)} disagreement(s) with Lewis & Short, {len(unexplained)} unexplained.')
     return 1 if unexplained else 0
 

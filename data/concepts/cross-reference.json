@@ -1,0 +1,75 @@
+{
+  "id": "cross-reference",
+  "english": "cross-reference",
+  "pos": [
+    "noun",
+    "verb"
+  ],
+  "also": [
+    "cross-references",
+    "cross-refer",
+    "see (in a reference)",
+    "cf.",
+    "q.v.",
+    "see above",
+    "see below",
+    "refer the reader to"
+  ],
+  "domain": "schola",
+  "terms": [
+    {
+      "latin": "vidē",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "see (in a reference; abbreviated v. or vid.)",
+      "grammar": "imperative of videō",
+      "evidence": [
+        "M-O s.v. marks: comma: <span lang=\"la\">Virgula est vōx ambigua; vidē Hier. Ep. 112, 19</span>"
+      ],
+      "comment": "Latin refers the reader on with a verb, not a noun: <span lang=\"la\">vidē</span>, see, and <span lang=\"la\">cōnfer</span>, compare. Their use in notes and dictionaries (v., cf., q. v., <span lang=\"la\">quod vidē</span>) is the scholars’ convention since the Renaissance; Lewis &amp; Short and Morgan–Owens write so throughout. Within one book a writer points back with <span lang=\"la\">suprā</span> and forward with <span lang=\"la\">īnfrā</span> (Morgan–Owens s.v. cite), or, like Quintilian, promises to speak of a thing <span lang=\"la\">suō locō</span>, in its place."
+    },
+    {
+      "latin": "cōnfer",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "compare (abbreviated cf.)",
+      "grammar": "imperative of cōnferō",
+      "evidence": [
+        "Cic. Pis. 37: <span lang=\"la\">cōnfer absentiam tuam cum meā</span> (Lewis &amp; Short)"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Nam et maximē necessāria est ōrātōrī, sīcut suō locō dīcam, memoria.",
+      "english": "For memory, as I shall say in its place, is most necessary to an orator.",
+      "source": "Quint. 1.1.36"
+    },
+    {
+      "latin": "jam suprā laudātus",
+      "english": "cited above",
+      "source": "Lüders 1826, in M-O s.v. cite: above"
+    },
+    {
+      "latin": "cujus locum appōnam īnferius",
+      "english": "whose passage I shall set out below",
+      "source": "Mercuriale 1569, in M-O s.v. cite: below"
+    }
+  ],
+  "related": [
+    "footnote",
+    "comment-note",
+    "quote",
+    "index-book"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/video\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: video</a> · <a href=\"https://logeion.uchicago.edu/confero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: confero</a> · <a href=\"https://logeion.uchicago.edu/supra\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: supra</a> · <a href=\"https://logeion.uchicago.edu/infra\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: infra</a>",
+    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. marks: comma; s.v. cite: above; s.v. cite: below.",
+    "Quintilian, <em>Institutio oratoria</em> 1.1.36."
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-01",
+    "by": "Claude"
+  }
+}

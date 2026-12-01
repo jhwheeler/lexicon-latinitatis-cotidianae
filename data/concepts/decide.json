@@ -8,7 +8,8 @@
     "determine",
     "I made up my mind to",
     "I’ve made up my mind",
-    "I have made up my mind"
+    "I have made up my mind",
+    "decide (of the senate)"
   ],
   "domain": "verba",
   "terms": [
@@ -42,6 +43,7 @@
       "period": "classical",
       "gloss": "decide formally, resolve; of a body, decree",
       "evidence": [
+        "Caes. BG 4.17: <span lang=\"la\">Caesar hīs dē causīs Rhēnum trānsīre dēcrēverat</span> (Lewis &amp; Short)",
         "Verg. A. 4.475: <span lang=\"la\">dēcrēvitque morī</span>",
         "Traupman 133, 300",
         "Traupman 301"
@@ -80,6 +82,18 @@
       "evidence": [
         "Traupman 301"
       ]
+    },
+    {
+      "latin": "placuit (mihi)",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "I decided; it was decided, resolved",
+      "grammar": "impersonal, with the dative of the person deciding; ut and the subjunctive, or an infinitive",
+      "evidence": [
+        "Cic. de Or. 1.155: <span lang=\"la\">posteā mihi placuit, ut summōrum ōrātōrum Graecās ōrātiōnēs explicārem</span> (Lewis &amp; Short)",
+        "Cic. Phil. 14.38: <span lang=\"la\">senātuī placēre, ut C. Pānsa …</span> (Lewis &amp; Short)"
+      ],
+      "comment": "“It seemed good to me”: the decision as a view one has come to. In decrees, <span lang=\"la\">senātuī placēre</span> is the formula for “the senate resolves”."
     }
   ],
   "phrases": [
@@ -110,15 +124,15 @@
     "consider"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/destino\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: destino</a>",
+    "<a href=\"https://logeion.uchicago.edu/destino\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: destino</a> · <a href=\"https://logeion.uchicago.edu/placeo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: placeo</a>",
     "<a href=\"https://logeion.uchicago.edu/constituo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: constituo</a> · <a href=\"https://logeion.uchicago.edu/statuo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: statuo</a> · <a href=\"https://logeion.uchicago.edu/decerno\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: decerno</a> · <a href=\"https://logeion.uchicago.edu/certus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: certus</a>",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 9 November 2026. Examples marked “Libellus” quote those texts word for word.",
     "<a href=\"https://logeion.uchicago.edu/censeo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: censeo</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 103, 133, 148, 155, 300, 301."
   ],
   "review": {
-    "status": "reviewed",
-    "date": "2026-11-16",
+    "status": "draft",
+    "date": "2026-12-02",
     "by": "Jack"
   }
 }

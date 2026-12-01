@@ -11,9 +11,21 @@
   "domain": "ludi",
   "terms": [
     {
-      "latin": "reddō, reddere",
+      "latin": "reddō, reddere, reddidī, redditum",
       "status": "recommended",
       "period": "classical"
+    },
+    {
+      "latin": "restituō, restituere, restituī, restitūtum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "give back, return (to its owner)",
+      "evidence": [
+        "Ter. Eun. 1.2.67: <span lang=\"la\">virginem suīs restituere ac reddere</span> (Lewis &amp; Short)",
+        "Liv. 3.68: <span lang=\"la\">āmissa reddent ac restituent</span> (Lewis &amp; Short)",
+        "Caes. B.C. 1.87: <span lang=\"la\">āmissa cuique</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Putting back what was taken or lost, often paired with <span lang=\"la\">reddō</span>."
     }
   ],
   "phrases": [
@@ -38,7 +50,8 @@
   ],
   "sources": [
     "<a href=\"https://www.alatius.com/ls/index.php?l=reddo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: reddo</a>",
-    "Plautus, <em>Aulularia</em> 829–830."
+    "Plautus, <em>Aulularia</em> 829–830.",
+    "<a href=\"https://logeion.uchicago.edu/restituo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: restituo</a>"
   ],
   "review": {
     "status": "draft",

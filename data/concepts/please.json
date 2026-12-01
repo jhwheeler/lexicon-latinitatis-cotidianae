@@ -20,13 +20,13 @@
       "status": "recommended",
       "period": "classical",
       "evidence": [
-        "Plaut.",
-        "Ter.",
+        "Ter. Eun. 1.2.70: <span lang=\"la\">id, amābō, adjūtā mē</span> (Lewis &amp; Short)",
+        "Cic. Att. 2.2.1: <span lang=\"la\">cūrā, amābō tē, Cicerōnem nostrum</span>",
         "Traupman 109: <span lang=\"la\">amābō tē</span>, thank you (for a favour to come)",
         "Traupman 105: please (very informal), <span lang=\"la\">amābō tē</span>",
         "Traupman 22, 393"
       ],
-      "comment": "With an imperative."
+      "comment": "With an imperative. Very frequent in Plautus and Terence, who always says <span lang=\"la\">amābō</span> without <span lang=\"la\">tē</span>; Cicero uses it only in his letters (Lewis &amp; Short)."
     },
     {
       "latin": "quaesō",
@@ -54,6 +54,28 @@
         "Traupman 373"
       ],
       "comment": "Stronger than <span lang=\"la\">quaesō</span>: “please, I beg you”. Plautus also spells it <span lang=\"la\">opsecrō</span>."
+    },
+    {
+      "latin": "ōrō tē",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "please, I beg you",
+      "grammar": "first person of ōrō with tē, thrown into the sentence",
+      "evidence": [
+        "Cic. Att. 4.8.1: <span lang=\"la\">dīc, ōrō tē, clārius</span> (Lewis &amp; Short)"
+      ],
+      "comment": "A formula of politeness like <span lang=\"la\">quaesō</span>, used by Cicero, Livy, and Seneca (Lewis &amp; Short)."
+    },
+    {
+      "latin": "rogō, rogāre, rogāvī, rogātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "please, I ask you",
+      "grammar": "verb, first conjugation; the first person rogō (often with tē or vōs) thrown into the sentence",
+      "evidence": [
+        "Cic. Fam. 10.26: <span lang=\"la\">rogō tē, vidēte, quibus hominibus negōtium dētis</span> (Lewis &amp; Short)",
+        "Suet. Claud. 40: <span lang=\"la\">rogō vōs, quis potest sine offulā vīvere?</span> (Lewis &amp; Short)"
+      ]
     },
     {
       "latin": "sīs",
@@ -108,6 +130,16 @@
       "source": "Plaut. Amph. 765b"
     },
     {
+      "latin": "dīc, ōrō tē, clārius",
+      "english": "say it more plainly, please",
+      "source": "Cic. Att. 4.8.1 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "rogō vōs, quis potest sine offulā vīvere?",
+      "english": "I ask you, who can live without a titbit?",
+      "source": "Suet. Claud. 40 (Lewis &amp; Short)"
+    },
+    {
       "latin": "Quaesō edepol, exsurge; pater advenit.",
       "english": "Please, for goodness’ sake, get up; Father’s coming.",
       "source": "Plaut. Most. 376"
@@ -132,7 +164,9 @@
     "<a href=\"https://logeion.uchicago.edu/amo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: amo</a>",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
     "<a href=\"https://logeion.uchicago.edu/quaeso\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: quaeso</a> · <a href=\"https://logeion.uchicago.edu/obsecro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: obsecro</a> · <a href=\"https://logeion.uchicago.edu/sodes\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sodes</a> · <a href=\"https://logeion.uchicago.edu/volo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: volo (sīs)</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 22, 67, 105, 109, 130, 327, 373, 393."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 22, 67, 105, 109, 130, 327, 373, 393.",
+    "<a href=\"https://logeion.uchicago.edu/oro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: oro</a>",
+    "<a href=\"https://logeion.uchicago.edu/rogo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: rogo</a>"
   ],
   "review": {
     "status": "draft",

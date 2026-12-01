@@ -1,0 +1,59 @@
+{
+  "id": "that-is-to-say",
+  "english": "that is (to say)",
+  "pos": "phrase",
+  "also": [
+    "that is",
+    "i.e.",
+    "namely",
+    "in other words",
+    "which is to say"
+  ],
+  "domain": "verba",
+  "terms": [
+    {
+      "latin": "id est",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "that is, that is to say",
+      "evidence": [
+        "Cic. Brut. 172: <span lang=\"la\">sed domum redeāmus, id est ad nostrōs revertāmur</span> (Lewis &amp; Short s.v. <span lang=\"la\">sum</span>)",
+        "Cic. Lael. 97: <span lang=\"la\">in scēnā, id est in contiōne</span> (Lewis &amp; Short s.v. <span lang=\"la\">sum</span>)"
+      ],
+      "comment": "Brings in a plainer or truer word for what has just been said, in the same case and construction; the abbreviation i.e. stands for it."
+    },
+    {
+      "latin": "hoc est",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "that is, I mean",
+      "evidence": [
+        "Cic. Quint. 76: <span lang=\"la\">quā ratiōne Naevius susceptum negōtium nōn trānsēgerit, hoc est, cūr bona nōn vēndiderit</span> (Lewis &amp; Short s.v. <span lang=\"la\">hic</span>)"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "sed domum redeāmus, id est ad nostrōs revertāmur",
+      "english": "but let us go home, that is, come back to our own people",
+      "source": "Cic. Brut. 172 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "quā ratiōne Naevius susceptum negōtium nōn trānsēgerit, hoc est, cūr bona nōn vēndiderit",
+      "english": "why Naevius did not carry through the business he had taken on, that is, why he did not sell the goods",
+      "source": "Cic. Quint. 76 (Lewis &amp; Short s.v. <span lang=\"la\">hic</span>)"
+    }
+  ],
+  "related": [
+    "explain",
+    "mean-signify"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/sum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sum</a> · <a href=\"https://logeion.uchicago.edu/hic\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: hic</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

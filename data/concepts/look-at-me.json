@@ -11,6 +11,17 @@
       "evidence": [
         "Traupman 33"
       ]
+    },
+    {
+      "latin": "Hūc ad mē spectā!",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "look here at me!",
+      "evidence": [
+        "Plaut. Most. 3.2.149: <span lang=\"la\">quaesō hūc ad mē spectā</span> (Lewis &amp; Short)",
+        "Afran. ap. Isid. Orig. 12.8.16: <span lang=\"la\">ad mē</span> (Lewis &amp; Short)"
+      ],
+      "comment": "<span lang=\"la\">Spectāre ad</span>, to look towards; the plural is <span lang=\"la\">Hūc ad mē spectāte!</span>"
     }
   ],
   "related": [
@@ -18,11 +29,19 @@
     "pay-attention"
   ],
   "sources": [
+    "<a href=\"https://logeion.uchicago.edu/specto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: specto</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 33."
   ],
   "review": {
     "status": "draft",
     "date": "2026-11-09",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "quaesō hūc ad mē spectā",
+      "english": "please, look over here at me",
+      "source": "Plaut. Most. 3.2.149 (Lewis &amp; Short)"
+    }
+  ]
 }

@@ -1,0 +1,67 @@
+{
+  "id": "it-is-agreed",
+  "english": "it is agreed",
+  "pos": "phrase",
+  "also": [
+    "it is agreed that",
+    "everyone agrees",
+    "it is generally agreed",
+    "it is well known that",
+    "it is an established fact",
+    "it is common knowledge",
+    "undisputed",
+    "it is undisputed"
+  ],
+  "domain": "sermo",
+  "terms": [
+    {
+      "latin": "cōnstat",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "it is agreed, it is established, it is well known",
+      "grammar": "impersonal form of cōnstō, cōnstāre, with the accusative and infinitive",
+      "evidence": [
+        "Caes. BG 4.29: <span lang=\"la\">quod omnibus cōnstābat hiemārī in Galliā oportēre</span> (Lewis &amp; Short)",
+        "Cic. Mil. 15: <span lang=\"la\">Factumne sit? At cōnstat.</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Of facts no one disputes; the person who is sure in the dative (<span lang=\"la\">mihi cōnstat</span>). As a parenthesis, <span lang=\"la\">id quod cōnstat</span>, “as everyone agrees”."
+    },
+    {
+      "latin": "inter omnēs cōnstat",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "everyone agrees",
+      "grammar": "phrase: with the accusative and infinitive",
+      "evidence": [
+        "Cic. Phil. 2.106: <span lang=\"la\">inter omnīs cōnstābat nēminem esse resalūtātum</span> (Lewis &amp; Short)",
+        "Caes. BG 7.44; Nep. Alc. 1.1; Quint. 6.1.8 (Lewis &amp; Short)"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "quid porrō quaerendum est? Factumne sit? At cōnstat. Ā quō? At patet.",
+      "english": "What else is there to ask? Whether it was done? That is agreed. By whom? That is plain.",
+      "source": "Cic. Mil. 15 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "sed tum nimis inter omnīs cōnstābat nēminem esse resalūtātum",
+      "english": "but at that time everyone was only too well agreed that no one had had his greeting returned",
+      "source": "Cic. Phil. 2.106 (Lewis &amp; Short)"
+    }
+  ],
+  "related": [
+    "agree",
+    "sure",
+    "know",
+    "everyone"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/consto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: consto</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

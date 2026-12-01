@@ -10,20 +10,38 @@
     {
       "latin": "pugnantia loquī",
       "status": "recommended",
-      "period": "modern",
+      "period": "classical",
       "gloss": "contradict oneself",
       "evidence": [
+        "Cic. Tusc. 1.13: <span lang=\"la\">pugnantia tē loquī nōn vidēs?</span> (Lewis &amp; Short s.v. <span lang=\"la\">pugnō</span>)",
         "Traupman 95",
         "Traupman 296"
       ],
-      "comment": "Traupman’s phrase, “to say things that fight each other”. <span lang=\"la\">Pugnantia</span> in this sense is classical (Hor. S. 1.1.103, <span lang=\"la\">pugnantia sēcum … compōnere</span>, Lewis &amp; Short s.v. <span lang=\"la\">compōnō</span>); the phrase with <span lang=\"la\">loquī</span> was not found in Lewis &amp; Short or the loci."
+      "comment": "“To say things that fight each other”: <span lang=\"la\">pugnantia</span>, contradictions (Lewis &amp; Short s.v. <span lang=\"la\">pugnō</span>); so Horace, <span lang=\"la\">pugnantia sēcum … compōnere</span> (Hor. S. 1.1.103, Lewis &amp; Short s.v. <span lang=\"la\">compōnō</span>)."
+    },
+    {
+      "latin": "sēcum pugnāre",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "contradict oneself, be at odds with oneself",
+      "grammar": "pugnō with mēcum, tēcum, sēcum (ipse)",
+      "evidence": [
+        "Cic. Phil. 2.18: <span lang=\"la\">tōtā in ōrātiōne tuā tēcum ipse pugnārēs</span> (Lewis &amp; Short)",
+        "Hor. Ep. 1.1.97: <span lang=\"la\">pugnat sententia sēcum</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Of a speaker or of an opinion."
     }
   ],
   "phrases": [
     {
       "latin": "Pugnantia tē loquī nōn vidēs?",
-      "english": "Don't you see that you are contradicting yourself?",
+      "english": "Don’t you see that you are contradicting yourself?",
       "source": "Cic. Tusc. 1.13"
+    },
+    {
+      "latin": "tam erās excors, ut tōtā in ōrātiōne tuā tēcum ipse pugnārēs",
+      "english": "you were so senseless that you contradicted yourself all through your speech",
+      "source": "Cic. Phil. 2.18 (Lewis &amp; Short)"
     }
   ],
   "sources": [

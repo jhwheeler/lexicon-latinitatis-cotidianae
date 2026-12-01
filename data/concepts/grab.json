@@ -11,7 +11,7 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "prehendō, prehendere",
+      "latin": "prehendō, prehendere, prehendī, prehēnsum",
       "status": "recommended",
       "period": "classical",
       "gloss": "grab or take hold of"
@@ -45,6 +45,17 @@
         "Plaut. Aul. 827: <span lang=\"la\">jam ut ēriperēs apparābās</span>"
       ],
       "comment": "To snatch or tear something away from someone (Lewis &amp; Short), where <span lang=\"la\">arripiō</span> is to snatch it up for oneself."
+    },
+    {
+      "latin": "rapiō, rapere, rapuī, raptum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "snatch, grab (greedily or in haste)",
+      "evidence": [
+        "Hor. Ep. 1.17.45: <span lang=\"la\">sūmāsne pudenter an rapiās</span> (Lewis &amp; Short)",
+        "Verg. A. 7.340: <span lang=\"la\">arma rapiat juventūs</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The plain verb of snatching, set against taking politely (<span lang=\"la\">sūmere</span>): <span lang=\"la\">Nōlī rapere!</span>"
     }
   ],
   "phrases": [
@@ -72,6 +83,11 @@
       "latin": "lepidē hercle animum tuom temptāvī. jam ut ēriperēs apparābās",
       "english": "I tested you nicely, by Hercules: you were getting ready to snatch it straight away",
       "source": "Plaut. Aul. 827"
+    },
+    {
+      "latin": "Rapere est, nōn petere, quidquid invītō auferās.",
+      "english": "Whatever you take from someone against his will is grabbing, not asking.",
+      "source": "Publil. Sent. R 26"
     }
   ],
   "related": [
@@ -80,10 +96,11 @@
     "arm"
   ],
   "sources": [
-    "<a href=\"https://alatius.com/ls/index.php?l=prehendo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: prehendo</a> · <a href=\"https://logeion.uchicago.edu/eripio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: eripio</a>",
+    "<a href=\"https://alatius.com/ls/index.php?l=prehendo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: prehendo</a> · <a href=\"https://logeion.uchicago.edu/eripio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: eripio</a> · <a href=\"https://logeion.uchicago.edu/rapio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: rapio</a>",
     "<a href=\"https://logeion.uchicago.edu/corripio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: corripio</a>",
     "<a href=\"https://logeion.uchicago.edu/arripio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: arripio</a>",
-    "Plautus, <em>Aulularia</em> 827."
+    "Plautus, <em>Aulularia</em> 827.",
+    "Publilius Syrus, <em>Sententiae</em> R 26."
   ],
   "review": {
     "status": "draft",

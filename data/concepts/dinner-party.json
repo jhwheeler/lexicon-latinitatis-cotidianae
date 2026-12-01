@@ -11,6 +11,18 @@
       "evidence": [
         "M-O"
       ]
+    },
+    {
+      "latin": "cēnam dare (alicui)",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "give (someone) a dinner, have people to dinner",
+      "grammar": "phrase: dō, dare, dedī, datum, with the dative of the guests",
+      "evidence": [
+        "Plaut. Capt. 4.4.2: <span lang=\"la\">quī cēnam parasītīs dabit</span> (Lewis &amp; Short s.v. <span lang=\"la\">dō</span>)",
+        "Cic. Fam. 9.20.2; Cic. Mur. 75 (Lewis &amp; Short s.v. <span lang=\"la\">dō</span>)"
+      ],
+      "comment": "Latin says it with a verb: to give a dinner. <span lang=\"la\">Prandium dare</span> is the same with lunch (Cic. Mur. 67, Lewis &amp; Short)."
     }
   ],
   "related": [
@@ -19,11 +31,19 @@
   ],
   "sources": [
     "<a href=\"https://logeion.org/convivium\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: convivium</a>",
-    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. banquet."
+    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. banquet.",
+    "<a href=\"https://logeion.uchicago.edu/do\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: do</a>"
   ],
   "review": {
     "status": "draft",
     "date": "2026-11-09",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "quī cēnam parasītīs dabit",
+      "english": "who will give the hangers-on a dinner",
+      "source": "Plaut. Capt. 4.4.2 (Lewis &amp; Short)"
+    }
+  ]
 }

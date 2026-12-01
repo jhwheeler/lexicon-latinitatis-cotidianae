@@ -10,14 +10,23 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "Rem acū tetigistī.",
+      "latin": "Tetigistī acū.",
       "status": "recommended",
       "period": "classical",
+      "gloss": "you’ve hit the nail on the head (literally “you’ve touched it with a needle”)",
       "evidence": [
-        "Plaut. Rud. 5.2.19: <span lang=\"la\">tetigistī acū</span> (Lewis &amp; Short s.v. <span lang=\"la\">tangō</span>)",
+        "Plaut. Rud. 1305–1306: <span lang=\"la\">Tum tū mendīcus es? — Tetigistī acū.</span>"
+      ]
+    },
+    {
+      "latin": "Rem acū tetigistī.",
+      "status": "alternative",
+      "period": "renaissance",
+      "gloss": "you’ve hit the nail on the head",
+      "evidence": [
         "Traupman 257"
       ],
-      "comment": "Literally “you have touched the thing with a needle”. Traupman’s order is <span lang=\"la\">acū rem tetigistī</span>."
+      "comment": "Plautus’s phrase with <span lang=\"la\">rem</span> added, as the later school dialogues have it (Cordier, Schottenius); Traupman’s order is <span lang=\"la\">acū rem tetigistī</span>."
     }
   ],
   "phrases": [
@@ -28,6 +37,7 @@
     }
   ],
   "sources": [
+    "<a href=\"https://logeion.uchicago.edu/tango\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: tango</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 257.",
     "Plautus, <em>Rudens</em> 1305–1306."
   ],

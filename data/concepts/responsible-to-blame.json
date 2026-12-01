@@ -60,6 +60,7 @@
       "gloss": "it is someone’s doing (that something did not happen)",
       "grammar": "phrase: per + accusative, mostly with quōminus or nē",
       "evidence": [
+        "Caes. BC 1.41: <span lang=\"la\">Caesar ubi cognōvit per Afrānium stāre, quōminus proeliō dīmicārētur</span> (Lewis &amp; Short, s.v. <span lang=\"la\">stō</span>)",
         "Quint. 3.6.78: <span lang=\"la\">nōn per mē stetit, sed per illud</span> (Lewis &amp; Short, s.v. <span lang=\"la\">stō</span>)",
         "Liv. 8.2.2 (Lewis &amp; Short)"
       ],
@@ -138,6 +139,27 @@
         "Liv. 8.19.10: <span lang=\"la\">aliquem extrā culpam bellī esse jūdicāre</span> (Lewis &amp; Short s.v. <span lang=\"la\">culpa</span>)",
         "Traupman 313"
       ]
+    },
+    {
+      "latin": "culpam in aliquem cōnferre",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "put the blame on someone",
+      "evidence": [
+        "Plaut. Am. 2.2.156; Ter. Eun. 2.3.97; Cic. Att. 9.2a.1 (Lewis &amp; Short s.v. <span lang=\"la\">cōnferō</span>)",
+        "Traupman 94, 280: push the blame on, <span lang=\"la\">culpam in (+ acc.) cōnferre</span>"
+      ]
+    },
+    {
+      "latin": "vitiō dare (alicui aliquid)",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "count something against someone as a fault, blame someone for it",
+      "evidence": [
+        "Ter. And. 8: <span lang=\"la\">nunc quam rem vitiō dent, quaesō, animum attendite</span> (Lewis &amp; Short s.v. <span lang=\"la\">dō</span>)",
+        "Cic. Off. 1.71, 2.58; Brut. 277 (Lewis &amp; Short s.v. <span lang=\"la\">dō</span>)"
+      ],
+      "comment": "With two datives, like <span lang=\"la\">vitiō vertere</span>, and the commoner of the two (Lewis &amp; Short); <span lang=\"la\">laudī dare</span> counts a thing to someone’s credit."
     }
   ],
   "phrases": [
@@ -185,6 +207,11 @@
       "latin": "extrā culpam esse",
       "english": "not to be at fault",
       "source": "Traupman 195"
+    },
+    {
+      "latin": "hoc vitiō datur",
+      "english": "this is counted as a fault",
+      "source": "Ter. Ad. 3.3.64 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -195,8 +222,10 @@
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/culpa\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: culpa</a> · <a href=\"https://logeion.uchicago.edu/penes\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: penes</a> · <a href=\"https://logeion.uchicago.edu/sto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sto</a> · <a href=\"https://logeion.uchicago.edu/auctor\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: auctor</a>",
     "<a href=\"https://logeion.uchicago.edu/vitium\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: vitium</a> · <a href=\"https://logeion.uchicago.edu/culpa\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: culpa</a> · <a href=\"https://logeion.uchicago.edu/impropero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: impropero</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 94, 98, 193–195, 313, 324.",
-    "<a href=\"https://logeion.uchicago.edu/culpa\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: culpa</a> · <a href=\"https://logeion.uchicago.edu/culpo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: culpo</a>"
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 94, 98, 193–195, 280, 313, 324.",
+    "<a href=\"https://logeion.uchicago.edu/culpa\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: culpa</a> · <a href=\"https://logeion.uchicago.edu/culpo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: culpo</a>",
+    "<a href=\"https://logeion.uchicago.edu/confero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: confero</a>",
+    "<a href=\"https://logeion.uchicago.edu/do\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: do</a>"
   ],
   "review": {
     "status": "draft",

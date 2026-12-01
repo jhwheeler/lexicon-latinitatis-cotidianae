@@ -34,6 +34,18 @@
       ],
       "grammar": "phrase: the genitive of price, quantī",
       "comment": "The price asked about is in the genitive, <span lang=\"la\">quantī</span>, with <span lang=\"la\">cōnstat, emis, vēndis</span>; so are <span lang=\"la\">tantī, plūris, minōris</span>. A price named is in the ablative: <span lang=\"la\">magnō, parvō, asse</span> (see cost a lot)."
+    },
+    {
+      "latin": "Quantī est?",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "how much is it?",
+      "grammar": "phrase: the genitive of price with est",
+      "evidence": [
+        "Ter. Ad. 5.9.20: <span lang=\"la\">ā mē argentum, quantī est, sūmitō</span> (Lewis &amp; Short s.v. <span lang=\"la\">sum</span>)",
+        "Cic. Verr. 2.3.194: <span lang=\"la\">sī ūllō in locō frūmentum tantī fuit, quantī iste aestimāvit</span> (Lewis &amp; Short s.v. <span lang=\"la\">sum</span>)"
+      ],
+      "comment": "<span lang=\"la\">Esse</span> with the genitive of price is to be worth, to cost: <span lang=\"la\">tantī est</span>, it costs so much."
     }
   ],
   "phrases": [
@@ -61,6 +73,11 @@
       "latin": "Centum dēnāriīs cōnstat.",
       "english": "It costs 100 denarii.",
       "source": "Traupman 297"
+    },
+    {
+      "latin": "sī ūllō in locō frūmentum tantī fuit, quantī iste aestimāvit",
+      "english": "if grain anywhere cost as much as he valued it at",
+      "source": "Cic. Verr. 2.3.194 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -70,7 +87,7 @@
     "change"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/consto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: consto</a>",
+    "<a href=\"https://logeion.uchicago.edu/consto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: consto</a> · <a href=\"https://logeion.uchicago.edu/sum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sum</a>",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 113, 120, 127, 131, 139, 212–213, 297, 330."
   ],

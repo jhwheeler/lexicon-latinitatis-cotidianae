@@ -9,6 +9,17 @@
       "status": "recommended",
       "period": "classical",
       "gloss": "rebuild from the foundations"
+    },
+    {
+      "latin": "restituō, restituere, restituī, restitūtum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "rebuild, set up again (what was destroyed)",
+      "evidence": [
+        "Caes. B.G. 1.28: <span lang=\"la\">oppida vīcōsque, quōs incenderant</span> (Lewis &amp; Short)",
+        "Vell. 2.45.3: <span lang=\"la\">domum ā Clōdiō disjectam</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The single classical verb for rebuilding a house, a town, or a statue that was burnt or thrown down (see restore)."
     }
   ],
   "related": [
@@ -16,11 +27,19 @@
     "foundations"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/renovo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: renovo</a>"
+    "<a href=\"https://logeion.uchicago.edu/renovo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: renovo</a>",
+    "<a href=\"https://logeion.uchicago.edu/restituo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: restituo</a>"
   ],
   "review": {
     "status": "draft",
     "date": "2026-11-09",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "senātus dēcrēvit, ut Minerva nostra, quam turbō dējēcerat, restituerētur",
+      "english": "the senate decreed that our Minerva, which a whirlwind had thrown down, should be set up again",
+      "source": "Cic. Fam. 12.25a.1 (Lewis &amp; Short)"
+    }
+  ]
 }

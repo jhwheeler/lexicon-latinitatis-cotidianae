@@ -1,0 +1,63 @@
+{
+  "id": "wear-off",
+  "english": "wear off",
+  "sense": "of a pain or an illness: pass, go away",
+  "pos": "verb",
+  "also": [
+    "go away (of a pain or an illness)",
+    "pass off",
+    "pass (of a pain)",
+    "has it gone?",
+    "the pain has gone",
+    "subside (of a fever)"
+  ],
+  "domain": "corpus",
+  "terms": [
+    {
+      "latin": "abeō, abīre, abiī, abitum",
+      "status": "recommended",
+      "period": "classical",
+      "grammar": "verb, irregular (ab + eō)",
+      "gloss": "go away, pass (of a pain, sickness, or mood)",
+      "evidence": [
+        "Cic. Att. 14.10.2: <span lang=\"la\">nausea jam plānē abiit?</span> (Lewis &amp; Short)",
+        "Cic. Fam. 9.20 (Lewis &amp; Short s.v. <span lang=\"la\">abeō</span>)"
+      ],
+      "comment": "The pain or the illness is the subject: it goes away, as a person does."
+    },
+    {
+      "latin": "dēcēdō, dēcēdere, dēcessī, dēcessum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "abate, subside (of a fever)",
+      "evidence": [
+        "Nep. Att. 22.3: <span lang=\"la\">febrēs</span> (Lewis &amp; Short s.v. <span lang=\"la\">dēcēdō</span>)",
+        "Cic. Att. 7.2: <span lang=\"la\">quartāna</span> (Lewis &amp; Short s.v. <span lang=\"la\">dēcēdō</span>)"
+      ],
+      "comment": "Said above all of a fever leaving the body; Cicero sets it against <span lang=\"la\">accēdere</span>, of the fever coming on."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "nausea jam plānē abiit?",
+      "english": "Has your sickness quite gone now?",
+      "source": "Cic. Att. 14.10.2 (Lewis &amp; Short)"
+    }
+  ],
+  "related": [
+    "pain",
+    "hurt",
+    "relieve-pain",
+    "nausea",
+    "go-away"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/abeo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: abeo</a>",
+    "<a href=\"https://logeion.uchicago.edu/decedo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: decedo</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

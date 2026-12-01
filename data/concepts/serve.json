@@ -16,7 +16,7 @@
   "domain": "urbs",
   "terms": [
     {
-      "latin": "ministrō, ministrāre",
+      "latin": "ministrō, ministrāre, ministrāvī, ministrātum",
       "status": "recommended",
       "period": "classical",
       "gloss": "serve at table",
@@ -46,6 +46,28 @@
         "Traupman 68, 73"
       ],
       "comment": "Traupman gives <span lang=\"la\">servīre</span> for serving a person at table (<span lang=\"la\">Possumne tibi nunc servīre?</span>); classically it means to be a slave or to be devoted to someone (Lewis &amp; Short). A waiter <span lang=\"la\">ministrat</span>."
+    },
+    {
+      "latin": "īnferō, īnferre, intulī, illātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "bring in, serve (a dish, a course)",
+      "evidence": [
+        "Plin. NH 9.120: <span lang=\"la\">īnferrī mēnsam secundam jussī</span> (Lewis &amp; Short)",
+        "Apic. 5.8.1: <span lang=\"la\">Faseolī viridēs et cicer ex sale, cumīnō, oleō et merō modicō īnferuntur.</span>"
+      ],
+      "comment": "Of the dishes carried in: <span lang=\"la\">appōnere</span> sets a dish before the guest, <span lang=\"la\">īnferre</span> brings it into the dining room."
+    },
+    {
+      "latin": "pōnō, pōnere, posuī, positum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "serve up, set on the table",
+      "evidence": [
+        "Hor. S. 2.2.23: <span lang=\"la\">positō pāvōne</span> (Lewis &amp; Short)",
+        "Plin. Ep. 2.6.3: <span lang=\"la\">eadem omnibus pōnō</span>"
+      ],
+      "comment": "The simple verb is rarer in classical prose than <span lang=\"la\">appōnere</span> (Lewis &amp; Short); it is common in Horace’s satires, Martial, and Pliny’s letters."
     }
   ],
   "phrases": [
@@ -58,6 +80,16 @@
       "latin": "Appōnam cibum quam prīmum.",
       "english": "I’ll serve your meal as soon as I can.",
       "source": "Traupman 68"
+    },
+    {
+      "latin": "īnferrī mēnsam secundam jussī",
+      "english": "I ordered dessert to be served",
+      "source": "Plin. NH 9.120 (Lewis &amp; Short s.v. <span lang=\"la\">īnferō</span>)"
+    },
+    {
+      "latin": "eadem omnibus pōnō",
+      "english": "I serve the same to everyone",
+      "source": "Plin. Ep. 2.6.3"
     }
   ],
   "related": [
@@ -65,9 +97,10 @@
     "restaurant"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/ministro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: ministro</a>",
+    "<a href=\"https://logeion.uchicago.edu/ministro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: ministro</a> · <a href=\"https://logeion.uchicago.edu/pono\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pono</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 67, 68, 73, 164, 170, 403.",
     "<a href=\"https://logeion.uchicago.edu/appono\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: appono</a>",
+    "<a href=\"https://logeion.uchicago.edu/infero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: infero</a>",
     "<a href=\"https://logeion.uchicago.edu/servio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: servio</a>"
   ],
   "review": {

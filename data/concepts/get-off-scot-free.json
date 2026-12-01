@@ -31,6 +31,18 @@
         "Cic. Verr. 2.5.149: <span lang=\"la\">injūriam inultam impūnītamque dīmittere</span> (Lewis &amp; Short s.v. <span lang=\"la\">impūnītus</span>)",
         "Traupman 196"
       ]
+    },
+    {
+      "latin": "inultum auferre",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "get away with (something) unpunished",
+      "grammar": "phrase: auferō, auferre, abstulī, ablātum, with the thing done as object and inultum agreeing with it",
+      "register": "vōx cōmica: Ter.",
+      "evidence": [
+        "Ter. And. 3.5.4: <span lang=\"la\">id inultum numquam auferet</span> (Lewis &amp; Short s.v. <span lang=\"la\">auferō</span>)",
+        "Ter. Ad. 3.4.8 (Lewis &amp; Short s.v. <span lang=\"la\">auferō</span>)"
+      ]
     }
   ],
   "related": [
@@ -39,11 +51,19 @@
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/impunis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: impunis</a> · <a href=\"https://logeion.uchicago.edu/impunitus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: impunitus</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 196."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 196.",
+    "<a href=\"https://logeion.uchicago.edu/aufero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: aufero</a>"
   ],
   "review": {
     "status": "draft",
     "date": "2026-11-12",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "id inultum numquam auferet",
+      "english": "he will never get away with that",
+      "source": "Ter. And. 3.5.4 (Lewis &amp; Short)"
+    }
+  ]
 }

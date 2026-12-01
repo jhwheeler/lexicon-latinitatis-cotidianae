@@ -17,7 +17,9 @@
     "on that point",
     "at this point",
     "the point is",
-    "now here’s the point"
+    "now here’s the point",
+    "what are you getting at?",
+    "what are you driving at?"
   ],
   "domain": "sermo",
   "terms": [
@@ -79,6 +81,28 @@
         "Liv. 26.18: <span lang=\"la\">postrēmō eō dēcursum est, ut …</span> (Lewis &amp; Short s.v. <span lang=\"la\">dēcurrō</span>)",
         "Traupman 105: it got to the point where, <span lang=\"la\">eō dēcursum est ut (+ subj.)</span>"
       ]
+    },
+    {
+      "latin": "Quō pertinet?",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "what is the point of it? what is it driving at?",
+      "evidence": [
+        "Cic. Agr. 2.20: <span lang=\"la\">illud quō pertineat, vidēte</span> (Lewis &amp; Short)",
+        "Cic. ND 3.60: <span lang=\"la\">quōrsum quidque pertineat</span> (Lewis &amp; Short)"
+      ],
+      "comment": "<span lang=\"la\">Pertinēre</span>, “tend, lead to”; in an indirect question <span lang=\"la\">quō pertineat</span>, and with <span lang=\"la\">quōrsum</span> the same."
+    },
+    {
+      "latin": "Quō spectat haec ōrātiō?",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "what is this talk driving at? what are you getting at?",
+      "evidence": [
+        "Cic. Att. 8.2.4: <span lang=\"la\">quō igitur haec spectat ōrātiō?</span> (Lewis &amp; Short)",
+        "Cic. Phil. 7.26: <span lang=\"la\">quōrsum haec omnis spectat ōrātiō?</span> (Lewis &amp; Short)"
+      ],
+      "comment": "<span lang=\"la\">Spectāre</span> of words, “to aim at, tend towards”; <span lang=\"la\">quōrsum</span> for <span lang=\"la\">quō</span> is as common."
     }
   ],
   "phrases": [
@@ -131,6 +155,16 @@
       "latin": "Nihil ad rem pertinet.",
       "english": "You miss the point; that’s beside the point.",
       "source": "Traupman 362"
+    },
+    {
+      "latin": "illud quō pertineat, vidēte",
+      "english": "see what that is driving at",
+      "source": "Cic. Agr. 2.20 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "quōrsum haec omnis spectat ōrātiō?",
+      "english": "what is all this talk driving at?",
+      "source": "Cic. Phil. 7.26 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -139,8 +173,9 @@
     "worth-doing"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/res\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: res</a> · <a href=\"https://logeion.uchicago.edu/propositum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: propositum</a> · <a href=\"https://logeion.uchicago.edu/hactenus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: hactenus</a> · <a href=\"https://logeion.uchicago.edu/decurro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: decurro</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 104–106, 362."
+    "<a href=\"https://logeion.uchicago.edu/res\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: res</a> · <a href=\"https://logeion.uchicago.edu/propositum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: propositum</a> · <a href=\"https://logeion.uchicago.edu/hactenus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: hactenus</a> · <a href=\"https://logeion.uchicago.edu/decurro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: decurro</a> · <a href=\"https://logeion.uchicago.edu/pertineo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pertineo</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 104–106, 362.",
+    "<a href=\"https://logeion.uchicago.edu/specto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: specto</a>"
   ],
   "review": {
     "status": "draft",

@@ -5247,3 +5247,778 @@ No notes and no proposals.
 
 ### builder
 - (none: no page-pickup notes among group F's words)
+
+
+# The fifth pass: 92 nouns, adjectives, and adverbs
+
+The 92 most frequent of the words that are not verbs (*populus*, *bellum*, *corpus*, *pater*, *nōmen*, *rēx*, *urbs*, *vīta*, *domus*, *terra*, *virtūs*, *bene*, *semper*, …). In all: 121 changes applied, 30 proposals or notes declined, 21 points left for Jack, and 7 notes for the builder.
+
+## For Jack
+
+- **corpus**: corpse: should *corpus*, Caesar's and Livy's ordinary word for the bodies of the dead, lead over *cadāver*? L&S has *cadāver* also as a term of contempt. Left as an alternative, as the brief requires.
+- **honor**: The unified form leads with *honor*, as L&S's headword does. If you prefer Cicero's *honōs* first, both records and the table must change together.
+- **navis**: launch-boat lists "put out to sea" under also. That is really *solvere* (set-sail), not *dēdūcere*; I left the record alone.
+- **navis**: in-the-same-boat rests on one letter of Cicero, a political image; keep it or drop it.
+- **parvus**: childhood: should the plain *ā parvō* (Liv. 1.39 *puer in domō ā parvō ēductus*) and *ā parvīs* (Cic. Leg. 2.9) stand beside *ā parvulō*? This is a matter of taste, so I left it.
+- **rex**: The chess, cards, and draughts king (king-game, checkmate) is filed under sense 4 (B.2, the "king" of a game). Should it instead be a sixth sense labelled modern?
+- **umquam**: ever: add "than ever" and "ever before" to also (L&S II, Plaut. Epid. 1.1.63)? Not done: the record is reviewed by you, and a search nicety is not worth unreviewing it.
+- **pater**: Cato Agr. 2.1 is spelt *paterfamiliās* in head-of-the-family (as Lewis & Short cites it s.v. *familia*) but *pater familiās* in greet (a full quotation). Which spelling to use for this passage depends on the edition, so I did not change either.
+- **urbs**: go-into-town: the term `in urbem īre` rests on Ovid's *ībis in urbem*, where the city is Rome, and on Vergil's verbless *in urbem*. Lewis & Short's own articles have no instance of *in urbem īre* for going into town from the country.
+- **deinde**: I could not check Cic. Agr. 3.11 against a text here. It is quoted as then-next quotes it, without the L&S mark.
+- **miser**: Terence abbreviations: "Ter. Heaut." (50) beside "Ter. Haut." (39), and "Ter. Ph." (100) beside "Ter. Phorm." (6). Which form is the house's is your choice. "Ter. Andr." still stands in split-the-bill, i-want-a-word-with-you, and tear-weeping. Those records are not mine, so I did not touch them.
+- **miser**: do-wrong cites Heaut. by act, scene, and line (L&S), while disappoint cites the same play by continuous line. Both styles are allowed; whether to unify them is for you.
+- **scelus**: im-done-for, and the table's sense 2: the example writes *ubi illic est scelus, quī mē perdidit?* (Ter. And. 3.5.1, marked L&S), but L&S prints *quid* (evidently a misprint). Either cite it from an edition by its line (And. 607) and drop the mark, or keep the mark with a word that the Latin follows the edition. I could not read an edition here.
+- **tam**: like-two-peas-in-a-pod: L&S cites the milk proverb as Plaut. Mil. 2.2.87 s.v. *tam* and as 2.2.85 s.v. *lac*; the record follows *lac*. Leo's line number would settle it, and I had no text of Plautus here.
+- **vērus**: The De amicitia is cited "Cic. Amic." 125 times and "Cic. Lael." 126 times. Which one to use is a house-style choice.
+- **cōpia**: access and available, `cōpiam facere`: the evidence quotes Ter. Ph. 113 as *sibi ut ejus faciat cōpiam*. Lewis & Short (Phorm. 1.2.63) prints *obsecrat, ut sibi ejus faciat copiam*. No edition of Terence could be reached here (no local text; the Perseids text failed to load), so the word order is unchecked. If the Oxford text has *ut sibi*, the two records should be changed to match.
+- **mare**: I wrote *mare superum, inferum, nostrum* in lower case, as Lewis & Short and the along example do. The lexicon capitalises *mare Internum*. Say if these should be capitalised too.
+- **mōs**: Whether Traupman's *in mōrem venīre* should leave the fashion record altogether. It is kept there for now, with the corrected English.
+- **terra**: ground: whether `terra` should lead (or be recommended beside `solum` and `humus`) for everyday "on the ground", "pick it up off the ground". It went in as an alternative only, as the brief requires.
+- **virtūs**: *Macte virtūte*: well-done-praise cites Cic. Att. 12.6.3, while congratulations and Lewis & Short both have 12.6.2. I could not check the Purser/Perseus sections here, so I kept each record's number and only changed the style.
+- **virtūs**: guts-courage example: the table and the new example spell it *cottīdiānīs*, as Lewis & Short prints it; the house mostly writes *cotīdiānus*. Say which you want there.
+
+## For the builder
+
+- **For the coordinating session**: vita: the word page for *vīta* should not pick up words that merely contain the string (*vītō, invītō, invītus, cīvitās, gravitās*, the *-itās* nouns, *vītāmīnum, lēvīta, pītuīta, avītus, fortuītus, grātuītus*); *aqua vītae* (whisky) is a set phrase, not filed.
+- **For the coordinating session**: domus: the word page for *domus* should not pick up *dominus, domina, dominor, dominium, dominātiō, domicilium, domō* "tame", *indomitus, abdōmen*, or *Dominus* in Christian phrases.
+- **vultus**: urbs: the word page for *urbs* should not pick up words that only contain the string *urbi* (*turbō, turbidus, cucurbita, suburbia*, and others). *suburbia* is its own word.
+- **verbum**: none in this group
+- **vērus**: None of the notes for these words were page-pickup notes.
+- **vetus**: vetus: the page for *vetus* should not use the recognize example Verg. A. 5.575–576 (*veterum parentum*) to illustrate either sense. L&S files it under I.A ("aged"); the record translates it "forebears".
+- **Records changed**: terra: the word page for *terra* should not pick up *subterrāneus* and *mediterrāneus* (basement, metro, metro-train, inland, internal, mediterranean).
+
+## What each group did
+
+### Group A
+
+## Group A: sense-table follow-ups applied (2 December 2026)
+
+Build: `build.py --out /tmp/site-A` passes; `consonantal_j.py --check` passes; `standing_notes.py` clean. `verify3.py` listed two examples (corpus), both fixed. `check_quantities.py` reports one new unexplained disagreement, see "in-the-same-boat" under navis.
+
+### amor
+**Applied**
+- darling: added `amor, amōris m.` (alternative, "the beloved, darling", chiefly pl. *amōrēs*), evidence Cic. Div. 1.36 and Cic. Att. 2.19 (L&S); example *amōrēs et dēliciae tuae* (Cic. Div. 1.36, L&S); L&S link. Entered under the lexicon's dictionary form, not as the proposed *amōrēs meī*, which L&S does not quote. Sense II.A now lists `darling`.
+
+**Declined**: none. **For Jack**: none.
+
+### oculus
+**Applied**
+- darling: added `ocule mī` (alternative, vōx cōmica), evidence Plaut. Curc. 203 (loci) and Plaut. Ps. 1.2.46 (L&S); example *Bene valē, ocule mī.* (Curc. 203); L&S link; Curculio 203 added to the Plautus source line. Sense "darling" lists `darling`.
+- sleep-well: dropped the example *Bene valē, ocule mī.* (a farewell, nothing about sleep; it stands under goodbye) and the source line "Plautus, Curculio 203", now cited by nothing.
+- goodbye: example source `Plaut. <em>Curc.</em> 203` changed to plain `Plaut. Curc. 203`.
+
+**Declined**: none. **For Jack**: none.
+
+### vita
+**Applied**
+- darling: added `mea vīta` (alternative), evidence Cic. Fam. 14.4.1 (quoted, in the loci) and Cic. Fam. 14.2.3, Plaut. Stich. 4.2.6 (L&S); example Cic. Fam. 14.4.1; L&S link. Sense II.D lists `darling`.
+
+**Declined**
+- Note on practical (*ad ūsum vītae pertinēns* filed under II.B): only a report of the filing, so nothing to do.
+
+**For Jack**: none.
+
+### corpus
+**Applied**
+- corpse: added `corpus, corporis n.` (alternative, "a dead body"), evidence Caes. BG 2.10; 2.27; Liv. 32.13.8 (L&S, which gives no quotation), with a comment setting it against *cadāver*; L&S link. Sense I.B.2 lists `corpse`.
+- body: the editor's note was wrong. L&S does cite Juv. 10.356, s.v. *mēns* ("mens sana in corpore sano, Juv 10, 356"). Made the evidence exact: `Juv. 10.356: mēns sāna in corpore sānō (Lewis & Short s.v. mēns)`.
+- frame: `corpus birotāle` keeps "LLH" and gains Caes. BC 1.54, *corpus* of the framework of boats (L&S s.v. *corpus*); L&S link.
+- Table corpus: sense I.B.5 example → *quī līberum corpus … in servitūtem addīxissent* (L&S has "(sc. Virginiam)" there); sense II example → *quae … coalēscere in populī ūnīus corpus poterat* (L&S has "(multitudo)").
+
+**Declined**: none.
+
+**For Jack**
+- corpse: should *corpus*, Caesar's and Livy's ordinary word for the bodies of the dead, lead over *cadāver*? L&S has *cadāver* also as a term of contempt. Left as an alternative, as the brief requires.
+
+### domus
+**Applied**
+- family-wife-and-children: the term `domus, domūs f.` gets the gloss "one’s household, one’s family" and evidence Cic. Att. 4.12 *domus tē nostra tōta salūtat* and Liv. 3.32 (L&S II.B); L&S link added to sources.
+
+**Declined**
+- Note on manufacturer (*domus fabricātōria* filed under sense 1): only a report of the filing, so nothing to do.
+
+**For Jack**: none.
+
+### fortis
+**Applied**
+- olympic-games: example *sīc ut fortis equus* → *sīcut fortis equus* (L&S and the loci collection, Cic. Sen. 14, both read *sīcut*). English "like a brave horse" → "like a powerful horse" (L&S I, the physical sense, "a powerful horse").
+- brave: `fortis, forte` gets the evidence Caes. BG 1.1.3 *hōrum omnium fortissimī sunt Belgae* (L&S). Comment "Brave and strong;" → "Brave; of bodily strength only rarely (Lewis & Short);".
+- courageous: the same Caesar evidence added to `fortis, forte`.
+
+**Declined**
+- Plin. Ep. 4.1.7 in the table: checked against the Perseus text (Mynors), where *contingat modo tē fīliamque tuam fortēs invenīre* is §7 of 4.1. The citation is right and needs no change.
+
+**For Jack**: none.
+
+### honor
+**Applied**
+- honour: `honor (honōs), honōris m.` gets the evidence Cic. Tusc. 1.4 *honōs alit artēs* (L&S).
+- office-public: dictionary form `honōs (honor), honōris m.` → `honor (honōs), honōris m.`, as in honour and in the sense table. The two heads would otherwise have split the word's page.
+
+**Declined**
+- office-public, Cic. Verr. 2.5.35: checked against the Perseus text (Peterson, OCT). It reads *ita quaestor sum factus ut mihi illum honōrem tum nōn sōlum datum, sed etiam crēditum et commissum putārem*, in §35, exactly as the record has it. L&S's wording is its own; no change.
+
+**For Jack**
+- The unified form leads with *honor*, as L&S's headword does. If you prefer Cicero's *honōs* first, both records and the table must change together.
+
+### ira
+**Applied**
+- anger: evidence "Cic. Tusc. 4.21 (Lewis & Short)" now quotes L&S: *īra est libīdō poeniendī ejus quī videātur laesisse injūriā*.
+- lover: `Ter. And. 3.3.23 … integrātiōst (Lewis & Short, s.v. amō)` (evidence and example) → `Ter. And. 555`, *amantium īrae amōris integrātiō est*, as in lovers-quarrels and the verified loci collection (And. 555).
+
+**Declined**
+- L&S's misplaced "acuere iram, id. ib. 12, 590": the citation is not used in the lexicon.
+
+**For Jack**: none.
+
+### mater
+**Applied**
+- mistress-of-the-house: added `māterfamiliās, mātrisfamiliās f.` (alternative, "the lady of the house"), modelled on *paterfamiliās* in head-of-the-family (grammar line, plural *mātrēs familiās*). Evidence: Cic. Cael. 32; Cic. Top. 14 *uxōris duae fōrmae: ūna mātrumfamiliās* (L&S s.v. *familia*). Also an L&S link, and head-of-the-family under related. Table sense "mistress of a household" lists the record.
+- mother: `māter, mātris f.` gets the evidence Ter. Eun. 107 *Samia mihi māter fuit* (checked in the Perseus text, line 107) and Cic. Lael. 11 *dē pietāte in mātrem* (L&S).
+
+**Declined**: none. **For Jack**: none.
+
+### navis
+**Applied**
+- New record **set-sail** ("set sail", verb, vectura). Recommended `nāvem solvō, solvere, solvī, solūtum`, evidence Plaut. Merc. 1.1.91 and Caes. BG 4.36 (L&S s.v. *solvō* I.B.2.d). Alternative `solvō, solvere, solvī, solūtum` used with no object, evidence Cic. Fam. 16.9.2 and Cic. Off. 3.50 (L&S). Examples Cic. Fam. 16.9.2 and Plaut. Am. 1.1.259 (L&S). Related: launch-boat, boat-trip, departure, ship, sail. Table sense I lists it.
+- New record **in-the-same-boat** ("in the same boat", phrase, sermo). Term `ūna nāvis est` with a genitive, evidence and example Cic. Fam. 12.25.5 *ūna nāvis est jam bonōrum omnium* (L&S s.v. *nāvis* II). Table sense II lists it.
+- ship: `nāvis, nāvis f.` gets the evidence Cic. Sen. 72 *nāvem cōnstruere* and Caes. BG 4.28 *nāvēs lēnī ventō solvērunt* (L&S).
+
+**Declined**: none.
+
+**For Jack**
+- launch-boat lists "put out to sea" under also. That is really *solvere* (set-sail), not *dēdūcere*; I left the record alone.
+- in-the-same-boat rests on one letter of Cicero, a political image; keep it or drop it.
+
+### parvus
+**Applied**
+- make-light-of: added `parvī facere` (alternative, "think little of, care little for"), with the grammar line "genitive of value: parvī facere, dūcere, pendere, aestimāre". Written without the proposed bracket "(dūcere, pendere)", because a comma inside the term would cut its head. Evidence Plaut. Mil. 4.8.41 and Cic. Fin. 2.24 (L&S); example *parvī ego illōs faciō* (L&S); L&S link. Table sense "slight, unimportant" lists it.
+- young: `parvus, parva, parvum` gets the evidence Cic. Fin. 3.16 *salūtāria appetant parvī* and Cic. Leg. 2.9 *ā parvīs didicimus* (L&S).
+- younger: `minor nātū` gets the evidence Cic. Lael. 32 *quī minor est nātū* (L&S s.v. *parvus*); L&S link.
+- youngest: `minimus nātū` gets the evidence Cic. de Or. 2.58 *minimus nātū hōrum omnium* and Sall. Jug. 11.3 *quī minimus ex illīs erat* (L&S s.v. *parvus*); L&S link.
+
+**Declined**: none.
+
+**For Jack**
+- childhood: should the plain *ā parvō* (Liv. 1.39 *puer in domō ā parvō ēductus*) and *ā parvīs* (Cic. Leg. 2.9) stand beside *ā parvulō*? This is a matter of taste, so I left it.
+
+### poena
+No proposals or notes.
+
+### rex
+**Declined**
+- The homograph note (the cognomen *Rēx*) is a report, so nothing to do.
+- Hor. Ep. 1.1.59–60 rendered differently in five records: each rendering suits its record. Not changed.
+
+**For Jack**
+- The chess, cards, and draughts king (king-game, checkmate) is filed under sense 4 (B.2, the "king" of a game). Should it instead be a sixth sense labelled modern?
+
+### simul
+**Applied**
+- together: added `simul` (alternative, "together, at the same time, all at once"), evidence Cic. Inv. 2.14 and Ter. And. 3.2.31 (L&S), with a comment on *simul cum* = *ūnā cum*; example Cic. Lael. 67 *multōs modiōs salis simul … edendōs esse* (L&S); L&S link. Table sense 1 lists it.
+- hold-my-hand: the example source "Plaut. Most. 332–333" → "332–333c", as in come-on and the loci collection.
+
+**Declined**
+- come-on: "332–333c" is not a stray letter. It is Leo's half-line 333c, as in the loci collection; left as it is.
+- same: *simul* kept there for its also-name "at the same time".
+- you-cant-have-it-both-ways: the record already cites Most. 791–792 by the line of the play, and its source line names Plautus's play. Which edition the line numbers follow is a standing matter ("How the sources were read"), not for a record. No change.
+
+**For Jack**: none.
+
+### umquam
+**Applied**
+- may-it-turn-out-well: example source "Verg. <em>Ecl.</em> 8, 7–8" → "Verg. E. 8.7–8". The English loses its usage note "(for waiting at the oven)" and reads "Will that day ever come?".
+
+**Declined**: none.
+
+**For Jack**
+- ever: add "than ever" and "ever before" to also (L&S II, Plaut. Epid. 1.1.63)? Not done: the record is reviewed by you, and a search nicety is not worth unreviewing it.
+
+### voluptas
+No proposals or notes.
+
+### For the coordinating session
+- `check_quantities.py`: in-the-same-boat's *ūna* (the feminine of *ūnus* in *ūna nāvis*) is read as the adverb *ūnā*. `data/quantity-exceptions.json` needs `"ūna": "the feminine of ūnus (ūna nāvis), not the adverb ūnā"`. That file is outside what this brief lets me edit.
+
+### Builder
+- vita: the word page for *vīta* should not pick up words that merely contain the string (*vītō, invītō, invītus, cīvitās, gravitās*, the *-itās* nouns, *vītāmīnum, lēvīta, pītuīta, avītus, fortuītus, grātuītus*); *aqua vītae* (whisky) is a set phrase, not filed.
+- domus: the word page for *domus* should not pick up *dominus, domina, dominor, dominium, dominātiō, domicilium, domō* "tame", *indomitus, abdōmen*, or *Dominus* in Christian phrases.
+
+### Group B
+
+## Group B: proposals and editor's notes applied (2 December 2026)
+
+`scripts/build.py --out /tmp/site-B` passes. `consonantal_j.py --check` passes. `check_quantities.py` finds 1 unexplained disagreement, and it is not in any record touched here (`c/in-the-same-boat`, *ūna*). `verify3.py` reports 0 for all 16 words, before and after. Nothing committed.
+
+Passages marked "read in Perseus" were checked in the Perseus `canonical-latinLit` texts: Leo's Plautus, Purser's Cicero letters, and Rice Holmes's Caesar. Those passages are cited by line or section, without the Lewis & Short mark.
+
+### aciēs
+**Applied**
+- point-of-a-sword: added `aciēs, aciēī f.` (alternative, classical, "the cutting edge of a blade"), with evidence Cic. Verr. 2.5.113 *(aciēs) secūrium* and Verg. G. 2.365 *(aciēs) falcis* (both L&S I.A), a comment on how it differs from *mūcrō*, and an L&S source link. Lewis & Short gives only bare genitives, so the record has no example. Table sense 1 → `point-of-a-sword`.
+- battle: added Caes. BG 7.29 *in aciē vincere* (L&S I.B.2.c) to the *aciēs* term, for its gloss "a pitched battle".
+
+**Declined**
+- The note that Verg. A. 2.333–334 uses *aciēs* of a line of blades: the note itself says the example is right for *mūcrō*, so nothing was changed.
+
+**For Jack**: none.
+
+### aqua
+**Applied**
+- stuck: added `mihi aqua haeret` (alternative, "I'm stuck, I'm at a loss (literally, the water stops for me)"), with evidence Cic. Off. 3.117 (L&S II.F) and Cic. Q. fr. 2.6.1. It has a comment on the water-clock, the example from Q. fr. 2.6.1 (copied from problem), and an L&S source link. Table sense 5 → `stuck`.
+- water: added Plaut. Curc. 313 *Vīn' aquam?* (copied from want) as evidence, in front of Traupman.
+- sprinkle: the example *adspersistī aquam*, "Plaut. Truc., quoted by L&S", is now the full line read in Perseus. The Latin is *Ah, aspersistī aquam. Jam rediit animus.* (Plaut. Truc. 366–367, Leo's spelling), and the English gives the figurative sense with the literal picture in brackets. A duplicate Lewis & Short *aspergo* source line (logeion.org) was removed.
+- like-two-peas-in-a-pod: added the example *ex ūnō puteō similior numquam potis aqua aquāī sūmī quam haec est atque ista hospita*, read in Perseus as Plaut. Mil. 551–552. Lewis & Short cites the passage as "Mil. 1, 6, 70".
+
+**Declined**: none. **For Jack**: none.
+
+### bene
+**Applied**
+- thank-you: added `Bene facis.` (alternative, "thanks! that's kind of you", register *vōx sermōnis cotīdiānī: Plaut., Ter.; Cic.*). Evidence: Ter. Eun. 1.2.106, Plaut. Rud. 3.6.43, and Cic. Ac. 1.25 (all L&S I.A.2.f). It has a comment pointing to *Bene fēcistī* + *quod*, the example *Bene sānē facis, sed ēnītar ut Latīnē loquar* (Cic. Ac. 1.25, L&S), and an L&S *bene* source link. Table sense 6 → `thank-you`.
+- very: added `bene` (alternative, "very, quite, well and truly (with an adjective or adverb)", with the same grammar line as well-adverb). Evidence: Cic. Att. 4.9.2 *bene māne haec scrīpsī* and Cic. Mur. 69 *bene magna caterva* (L&S II). It has the example from Att. 4.9.2 and an L&S source link. Table sense 7 → `very`.
+- no-thank-you: the evidence line "Plaut. Men. 2.3.36 (L&S s.v. *tam*)" was checked in Leo's Menaechmi and is now *Plaut. Men. 387: Bene vocās: tam grātiast.*, read in the text. The two Lewis & Short numbers (2.3.36 and 2.3.41) were both act-and-scene numbers, and the line is 387 in Leo.
+
+**Declined**
+- Writing the well-adverb term as `bene, melius, optimē`: the comparison is already in its grammar line. Every other record writes plain `bene`, and the builder treats two dictionary forms with different second forms as different words, so the change would split the word's page.
+
+**For Jack**: none.
+
+### crīmen
+Nothing in the notes.
+
+### eques
+**Applied**
+- New record **rider** (sense "on a horse", domain *ludi*): `eques, equitis m.` is recommended, written as knight-chess writes it. Evidence: Liv. 1.27.7 and Hor. Ep. 1.2.65 (L&S I). The example is Liv. 1.27.7, copied from gallop. Related: horse-riding, horse, cavalry, and gallop. Table sense 1 → `rider`.
+- social-class: the `equitēs` gloss "the knights, the Roman middle class" (Traupman's equation) now reads "the knights, the equestrian order (ranking between the senate and the people)", after L&S II.B. Added Cic. Clu. 152 and Caes. BC 1.23.2 (L&S) as evidence in front of Traupman.
+- cavalry: the `equitēs` evidence "Lewis & Short s.v. eques" is replaced by Caes. BG 1.48 *equitum mīlia erant sex…* (as so-many has it) and Caes. BG 1.15.3 (L&S). A duplicate *equitatus* source line was removed.
+
+**Declined**: Liv. 8.7.10 *equus excussit equitem*, which the proposal named: it is not in Lewis & Short's article and I could not read it here, so it is not used. **For Jack**: none.
+
+### fortūna
+**Applied**
+- good-heavens: added evidence for *Per fortūnās!* from texts read in Perseus (Purser): Cic. Att. 5.11.1 *nē prōvincia nōbīs prōrogētur, per fortūnās! dum ades, quicquid prōvidērī poterit prōvidē* and Cic. Att. 3.20.1 *ad quae reciperanda, per fortūnās! incumbe*. Att. 5.11.1 was also added as an example.
+
+### hostis
+**Applied**
+- enemy: the gender now reads `hostis, hostis m./f.`, the lexicon's way of writing a common noun (L&S "comm."; the feminine of a woman, as in Ter. Hec. 5.2.23). The table's `forms` was changed to match. Added the evidence Cic. Imp. Pomp. 28 *quī saepius cum hoste cōnflīxit quam quisquam cum inimīcō concertāvit* (L&S II.A) and the example Cic. Off. 1.39 (copied from word-promise). **enemy had been reviewed by Jack. It is now set back to draft, 2026-12-02, by Jack.**
+
+### laus
+**Applied**
+- glory: added `laus, laudis f.` (alternative, "credit, good name, renown (earned by deeds)"), with evidence Cic. Fam. 15.6.1 *in laude vīvere* and Cic. Tusc. 1.3 *Fabiō laudī datum est, quod pingeret* (L&S I). It has a comment on *laudī dare*, the example Liv. 21.46.8 (copied from young), and an L&S source link. Table sense 2 → `glory`.
+- praise: added Cic. Off. 2.47 *laude afficere aliquem* (L&S) to the *laus* term, in front of the Quintilian line.
+
+**Declined**
+- The note that the town *Laus, Laudis* has no file: it is not an everyday word, so no record was made.
+
+### metus
+**Applied**
+- fear: Lewis & Short's definition, Cic. Tusc. 5.52 *est metus futūrae aegritūdinis sollicita exspectātiō*, now stands first in the evidence. Tusc. 4.64 (L&S "cf.") stays after it.
+
+### nōmen
+**Applied**
+- reputation: added `nōmen, nōminis n.` (alternative, "a name, renown: a big name"). Evidence: Cic. Brut. 238 *hujus magnum nōmen fuit* and Cic. Or. 22 *magnum in ōrātōribus nōmen habēre* (L&S II.A). It has a comment that gives *nōmen habēre*, the example from Brut. 238, and an L&S source link. The proposal asked for the term *nōmen habēre*; I entered the noun because the headword is a noun, and the phrase is in the comment. Table sense 4 → `reputation`.
+- im-done-for: the English of Ter. Ph. 386 was "Help, I've lost the name!", which reads as if the name were mislaid. It is now "Heavens, I'm done for: I've forgotten the name.", in line with by-hercules and the other three records.
+
+**Declined**
+- The note on which records the table files under senses 1 and 3: it only describes the filing and asks for nothing, so there was nothing to change.
+
+### pater
+**Applied**
+- ancestors: added `patrēs, patrum m. pl.` (alternative, "our fathers, the generations before us"). Evidence: Cic. Or. 18 *patrum nostrōrum aetās* and Cic. Div. Caec. 69 *patrēs majōrēsque nostrī* (L&S II.B). It has a comment on *nostrī* and *majōrēs*, and an L&S *pater* source link. Table sense 3 → `ancestors`.
+- head-of-the-family: in Cato Agr. 2.1, the perfect is now marked: *ubi ad vīllam vēnit*, not *venit*.
+- father: added Cic. Amic. 1 *ā patre ita eram dēductus ad Scaevolam* (as introduce has it) and Ter. Ad. 901 *Ehem, pater mī, tū hīc erās?* (as my has it) as evidence, in front of Traupman.
+
+**For Jack**
+- Cato Agr. 2.1 is spelt *paterfamiliās* in head-of-the-family (as Lewis & Short cites it s.v. *familia*) but *pater familiās* in greet (a full quotation). Which spelling to use for this passage depends on the edition, so I did not change either.
+
+### pōpulus
+**Applied**
+- poplar: the term had no evidence. It now has Verg. E. 7.66 *pōpulus in fluviīs, abiēs in montibus altīs* (as fir has it) and Plin. NH 16.85 (L&S). The comment now names *pōpulus alba*, the white or silver poplar (Hor. C. 2.3.9, L&S). The sources line was a sentence, not a citation; it is replaced by the L&S link ("populus (pōpulus, poplar)").
+
+### sanguis
+**Applied**
+- blood: added Cic. ND 2.138 *sanguis per vēnās in omne corpus diffunditur* (as artery has it) and Plaut. Most. 2.2.76 *guttam haut habeō sanguinis* (L&S I) as evidence, and an L&S *sanguis* source link.
+
+### sōl
+**Applied**
+- east: added `sōl oriēns, sōlis orientis m.` (alternative, "the east (literally, the rising sun)"). Evidence, read in Perseus: Caes. BG 1.1.6 *spectant in septentriōnem et orientem sōlem* and BG 7.69 *quae pars collis ad orientem sōlem spectābat*. Table sense 4 → `east`.
+- west: added `sōl occidēns, sōlis occidentis m.` (alternative). Evidence: Caes. BG 5.13 *alterum vergit ad Hispāniam atque occidentem sōlem* (read in Perseus) and Varr. RR 1.13 (L&S). Table sense 4 → `west`.
+- face-direction: Caes. BG 1.1.6 was checked in Rice Holmes's text. The singular *septentriōnem* is right: Lewis & Short's *sōl* article has it, and its *spectō* article's *septentriōnēs* is wrong. The evidence now reads *Belgae … spectant in septentriōnem et orientem sōlem*, without the L&S mark. The same misquotation in **northward** was corrected the same way.
+
+### urbs
+**Applied**
+- New record **go-into-town** (pos verb, domain *urbs*): `in urbem īre` is recommended. Evidence: Verg. E. 9.1 *quō tē, Moeri, pedēs? an, quō via dūcit, in urbem?* and Ov. Tr. 1.1.1 *sine mē, liber, ībis in urbem* (both from the latinitas loci collections). The comment says that *urbs* is the town as against *rūs*, and names *in urbem commeāre*. Examples: Verg. E. 9.1, Mor. 81–82 (as heavy has it), and Ter. Hec. 174–175 (as commute has it). Table sense 1 → `go-into-town`.
+
+**Declined**
+- The capital-city note: it only confirms that *urbs prīnceps* is correctly marked modern, so there was nothing to change.
+
+**For Jack**
+- go-into-town: the term `in urbem īre` rests on Ovid's *ībis in urbem*, where the city is Rome, and on Vergil's verbless *in urbem*. Lewis & Short's own articles have no instance of *in urbem īre* for going into town from the country.
+
+### vultus
+**Applied**
+- face: added Cic. de Or. 3.221 *imāgō animī vultus est, indicēs oculī* (L&S I.A) to the *vultus* term, in front of Traupman.
+- terrible-frightening: the source "Ov. M. 1.264–269" of *madidīs Notus ēvolat ālīs, terribilem … vultum* is now "Ov. Met. 1.264–265", in the records' usual style.
+
+### Builder
+- urbs: the word page for *urbs* should not pick up words that only contain the string *urbi* (*turbō, turbidus, cucurbita, suburbia*, and others). *suburbia* is its own word.
+
+### Group C
+
+## Group C: proposals and editor's notes acted on (2 December 2026)
+
+The build (`--out /tmp/site-C`) and `consonantal_j.py --check` pass. `check_quantities.py` reports one unexplained disagreement, *ūna* in in-the-same-boat, which is not in this group's records. Every record changed was a draft before, so no review status was reset.
+
+### amicus
+- **applied**: none
+- **declined**: the note that the adjective has its own table needs no action
+- **for Jack**: senses/amicus, sense I.B: Lewis & Short gives only "Liv. 37, 54" for *sociō atque amīcō rēgī*. The section number needs an edition, and no Livy text could be reached here.
+
+### arma
+- **applied**: weapon: the *arma* comment now says what Lewis & Short I.B says: properly arms for defence and close fighting, as against *tēla*, missiles, with which they are often paired. "Then weapons of every kind" was not in the article and is gone. weapon: Cicero's *arma alia ad tegendum, alia ad nocendum* (Cic. Caec. 21, Lewis & Short) added as an example beside Traupman's *tēla ad tegendum et ad nocendum*. senses/arma, sense II: the example now reads as printed, *tenēre semper arma … quibus vel tēctus ipse esse possīs, vel …*, without the bracketed *sc. eloquentiae*.
+- **declined**: none
+- **for Jack**: Traupman's *tēla ad tegendum et ad nocendum* stays. *Tēlum* is properly an offensive weapon, but Traupman also lists *tēla* for "offensive weapons". Should Cicero's wording replace Traupman's?
+
+### beneficium
+- **applied**: due-to: new alternative term *beneficiō + gen.* ("thanks to, by the kindness or help of"), with Cic. Fam. 11.22.1 *beneficiō tuō salvus* and Caes. BG 1.53 *sortium beneficiō* (both Lewis & Short), an example, and the L&S link. pension: comment on *beneficium annuum* saying that it is a modern extension, since Lewis & Short has no sense of a pension. senses/beneficium I.B.1 now lists due-to.
+- **declined**: none
+- **for Jack**: none
+
+### cur
+- **applied**: reason: new alternative term *causa nūlla est cūr (+ subjunctive)*, with Cic. Rosc. Am. 146 and N.D. 3.9 (Lewis & Short s.v. *cūr*). reason: the English of Cic. N.D. 1.115 corrected to "what reason is there, then, for you to say …", and the source restyled to "Cic. N.D.". not-lift-a-finger: the English of Liv. 7.13.7 now keeps the second person ("why you, a veteran general … sit"). why: the *cūr* comment adds the early spelling *quor*. senses/cur I.A, I.B now lists reason.
+- **declined**: the Cic. Leg. 1.4 *tandem* note needs no change, since the record already corrects L&S's misprint
+- **for Jack**: none
+
+### equus
+- **applied**: tooth-and-nail: new alternative term *equīs virīsque*, with Liv. 5.37 and Cic. Phil. 8.21 (Lewis & Short s.v. *equus*); the comment mentions Cicero's order *virīs equīsque*. horse: classical evidence added from the record's own text, Cic. Sen. 34 *in equum omnīnō nōn ascendere*. hippopotamus: the bare "Plin." became "Plin. NH 8.95 (Lewis & Short)", and Pliny's *equus fluviātilis* was added as an alternative (Plin. NH 8.73, L&S s.v. *equus*). senses/equus I.B.1 now lists tooth-and-nail.
+- **declined**: horse: the left-over line under Sources that names the readers stays. AGENTS.md keeps such lines in the data, and the site does not show them. Examples for senses I.B.1 and II.C: Lewis & Short quotes no text for either, and the suggested passages could not be read here.
+- **for Jack**: the Cicero passage for *virīs equīsque*, which L&S cites as "Off. 3, 33", is not given with a section number (the proposal's 3.116 could not be checked in a text).
+
+### frater
+- **applied**: new record **siblings** (noun, sermo). *frātrēs, frātrum m. pl.* is recommended (classical: Tac. Ann. 12.4, with Dig. 10.2.38, both L&S s.v. *frāter*). *frātrēs sorōrēsque* is an alternative (post-classical: Dig. 38.10.10.8, L&S s.v. *latus*). The one example is Dig. 10.2.38 *Lūcius et Titia frātrēs*. brother: classical evidence added, Cic. Q. Fr. 1.3.1 *mī frāter, mī frāter, mī frāter* (Lewis & Short). senses/frater II.B now lists siblings.
+- **declined**: none
+- **for Jack**: Lewis & Short's evidence for *frātrēs* meaning brother and sister is thin: the Digest, Tacitus (of an incestuous pair, which is why it is not quoted as an example), and an inscription. I marked it classical on the strength of Tacitus. Should *frātrēs sorōrēsque* lead instead, since it is unambiguous?
+
+### ignis
+- **applied**: stew: the term is now *lentō ignī coquere*, with a form note (L&S: the ablative is usually *ignī*; Col. 12.42.2, Cato Agr. 95) saying that Traupman 385 has *igne*. kindle-a-fire: *ignem excitāre* gained evidence, Caes. BG 7.24.4 and Lucr. 6.308 (Lewis & Short s.v. *excitō*). fail-give-out: "Publ. N 31" became "Publil. Sent. N 31". no-thank-you: "Hor. *Epist.* I 7, 15–16" became "Hor. Ep. 1.7.15–16".
+- **declined**: none
+- **for Jack**: about 20 other records still cite Publilius as "Publ. X n". Those were outside this note and were left as they are.
+
+### legio
+- **applied**: legion: the gloss now says what a legion was ("a Roman army unit of ten cohorts, between 4,200 and 6,000 men", after L&S I). In the evidence, the bare "Lewis & Short s.v. *legiō*" became Cic. Phil. 4.2 *Mārtia* (Lewis & Short), and Caes. BG 1.42.5 was added.
+- **declined**: none
+- **for Jack**: none
+
+### miles
+- **applied**: knight-chess: the *mīles* comment now cites the classical board-game piece, Ov. Tr. 2.477 *discolor ut rēctō grassētur līmite mīles* (Lewis & Short).
+- **declined**: *mīles* as a term on pawn. Ovid's piece in *latrunculī* is not a pawn as such.
+- **for Jack**: *mīles* as a classical alternative on counter-playing-piece. It is Ovid only, a single poetic use, so I did not add it. senses/miles I.B: the example writes *mīsit* where Lewis & Short misprints *inisit* (Caes. BG 5.10). It is kept corrected, so verify3 will keep listing it.
+
+### nox
+- nothing to do
+
+### pax
+- **applied**: new record **with-all-due-respect** (phrase, sermo). The term is *pāce tuā*, with Cic. Tusc. 5.12 *pāce tuā dīxerim* and Liv. 3.19.7 *C. Claudī pāce loquar* (L&S), and the examples are Cic. Tusc. 5.12 and Ov. Am. 3.2.60. thats-enough: new alternative *Pāx!* (*vōx cōmica: Plaut., Ter.*), with Plaut. Mil. 3.1.213 *pāx, abī* and Ter. Heaut. 2.3.49 (L&S), and the example *pāx, abī*. peace: the comment keeps Traupman's *domī mīlitiaeque* and adds *pāce bellōque* (Suet. Aug. 61) and *bellō ac pāce* (Liv. 8.35). Lewis & Short s.v. *domus* itself glosses *domī mīlitiaeque* as "in war and peace", so it was not called wrong. security: comment added on *pāx* as peace at home, against robbers and riots. senses/pax I.B.2 now lists with-all-due-respect, and I.B.4 lists thats-enough.
+- **declined**: none (the homograph *Pāx*, a slave's name, needs no action)
+- **for Jack**: none
+
+### populus-populi
+- **applied**: common-people: new alternative *populus, populī m.*, with Hor. S. 1.1.66 *populus mē sībilat* and Mart. 8.15.3 (L&S), a comment setting it against *vulgus*, and the Horace as an example. front-forepart: the English of Ov. F. 1.136 now says "the street", after L&S II.3. senses/populus-populi I.B.3, II.2 now lists common-people.
+- **declined**: none
+- **for Jack**: border: the section number of Liv. 27.17 (*ut cujusque populī fīnēs trānsīret*) could not be checked here, since no text could be reached.
+
+### satis
+- **applied**: content-satisfied: new alternative *satis habēre*, with Sall. J. 31.20 *vōs satis habēbātis animam retinēre* and Quint. 6.5.11 (L&S s.v. *satis*), and the Sallust as an example. enough: the two Latin quotations in the evidence of *satis superque* are now wrapped in `<span lang="la">`. thats-enough: the duplicated evidence of *Ohē, jam satis est!* was cut to "Hor. S. 1.5.12–13" and "Mart. 4.89.1". senses/satis I.A.1.a.β now lists content-satisfied.
+- **declined**: none
+- **for Jack**: none
+
+### superus
+- **applied**: upper: *inferumque* became *īnferumque* in Plaut. Merc. 5.1.1, after the house rule of a long vowel before *nf*. Lewis & Short prints *infĕrus* with the *i* unmarked, and the lexicon writes *īnfer-* in most places.
+- **declined**: the note that *superior, suprēmus, summus* are pointers needs no action
+- **for Jack**: *inferus* and *inferum* still stand unmarked in some other records (5 and 2 instances), beside *īnferī, īnferior*.
+
+### verbum
+- **applied**: example: new alternative *verbī causā (verbī grātiā)*, with Cic. Fat. 12 and Fin. 5.30 (Lewis & Short s.v. *verbum*), and the Fat. 12 sentence as an example. proverb: new alternative *vetus verbum*, with Ter. Ad. 803 (from the records) and Plaut. Truc. 4.4.32 (Lewis & Short), and the Terence as an example. how-do-you-say-it-in-latin: *par Graecō* became *pār Graecō*. literal: "Cic. Fin. 1.2.4" became "Cic. Fin. 1.4". senses/verbum I.B.1–5 now also lists example, and II.A.1–2 lists proverb.
+- **declined**: none
+- **for Jack**: equal.json cites the *pār Graecō* passage as Fin. 2.12 (Lewis & Short's own "2, 4, 12"), while three other records give 2.13. Which section is right needs a text.
+
+### builder
+- none in this group
+
+### Group D
+
+## Group D: proposals and editor's notes applied (2 December 2026)
+
+Build `scripts/build.py --out /tmp/site-D` passes; `consonantal_j.py --check` passes; `check_quantities.py`: 0 unexplained. Nothing committed. Records that were reviewed and that I changed went back to draft, dated 2026-12-02 (`by` kept).
+
+`verify3.py` still lists four examples. I left all four as they are:
+- auctōritās sense 3 (Cic. Off. 3.100), gēns sense 1 (Sall. Jug. 95.3), and tam sense 5 (Plaut. Men. 2.3.36) differ from L&S only because L&S's bracketed explanations are left out: *(Reguli)*, *(sc. Corneliae)*, and *(ad prandium)*. The sense-table rules require that.
+- vērus sense 4 (Caes. BG 4.8) writes *esse* where L&S misprints *esso*.
+
+### amīcus
+**Applied**
+- friendly: *amīcus* now has the evidence Cic. Fam. 1.8.5 and Ter. Ad. 3.3.86 (L&S I), placed ahead of Traupman. *amīcē* now has Cic. Amic. 9 *facis amīcē* (L&S b).
+
+### auctōritās
+**Applied**
+- influence: Cic. Off. 3.105 *id maximā auctōritāte philosophī adfirmant* (L&S II.E) is now the first evidence line. The Lael. 13 and BG 1.3.1 lines stay, since they still fit loosely.
+- influence: added "authority (standing, weight)" to `also`.
+
+### cīvis
+Nothing in the notes.
+
+### deinde
+**Applied**
+- what-now: *Quid deinde?* changed from modern to classical. Its evidence is now Cic. Agr. 3.11 and Plaut. Amph. 1098, copied from then-next. I removed the comment "not found…" and added source lines (the L&S link for deinde, Cicero *De lege agraria* 3.11, Plautus *Amphitruo* 1098).
+
+**For Jack**
+- I could not check Cic. Agr. 3.11 against a text here. It is quoted as then-next quotes it, without the L&S mark.
+
+### exercitus
+**Declined**
+- A record or table for the participle *exercitus, -a, -um*: L&S has only a cross-reference to *exerceō*, and it is not a daily word.
+
+### gēns
+**Declined**
+- The suggestion to write *ubi tū's gentium* in where, world, and hide-and-seek. The loci-plautus collection was checked against Leo's text, and it prints *ubi tū es gentium?* (Rud. 469). L&S's *tu's* is a different edition's reading, so the records stand.
+
+### imperium
+**Applied**
+- command-military: the gloss "command, the supreme power" now reads "command (of troops), the supreme command" (L&S II.B.3, which is what Suet. Tib. 12 shows).
+
+### lībertās
+Nothing in the notes.
+
+### miser
+**Applied**
+- alas: new alternative term *Mē miserum!* (classical, "poor me! oh, misery!", grammar: accusative of exclamation; a woman says *mē miseram*). Evidence:
+  - Cic. Q. Fr. 1.4.4 (L&S s.v. *exitium*)
+  - Cic. Fam. 3.11.3 (as the excite record has it)
+  - Ov. M. 1.653 (L&S s.v. *ingeminō*)
+
+  L&S's article on *miser* itself does not cite the phrase. Also added the example Cic. Q. Fr. 1.4.4 *mē miserum! ego omnibus meīs exitiō fuerō*, the L&S link for miser, and a source line for Fam. 3.11.3. The table's sense 1 now lists alas.
+- perspective: "Ter. An. 646" → "Ter. And. 646" (evidence and example).
+
+**For Jack**
+- Terence abbreviations: "Ter. Heaut." (50) beside "Ter. Haut." (39), and "Ter. Ph." (100) beside "Ter. Phorm." (6). Which form is the house's is your choice. "Ter. Andr." still stands in split-the-bill, i-want-a-word-with-you, and tear-weeping. Those records are not mine, so I did not touch them.
+- do-wrong cites Heaut. by act, scene, and line (L&S), while disappoint cites the same play by continuous line. Both styles are allowed; whether to unify them is for you.
+
+### numquam
+**Applied**
+- always: the evidence for *numquam nōn* now also has Cic. de Or. 1.112 *numquam nōn ineptum* and Quint. 7.2.33 *probī mōrēs numquam nōn plūrimum prōfuerint* (L&S I.B.2), plus the L&S link for numquam.
+
+### pectus
+**Applied**
+- chest-body (was reviewed, now draft): added the evidence Quint. 11.3.141 *dignitās, quae est in lātitūdine pectoris* (L&S I), ahead of Traupman.
+- breast-poultry (was reviewed, now draft): added the evidence Mart. 13.52.2 and the example Mart. 13.52.1–2, copied from yum-yum, plus the source lines L&S pectus and Martial *Epigrams* 13.52.
+- from-the-heart: *tōtō pectore* now also has Cic. Leg. 1.49 *sī nōn ipse amīcus per sē amātur tōtō pectore ut dīcitur* (L&S II.B).
+
+### praesidium
+**Applied**
+- protect: "Nep. Ages. 3 (Lewis &amp; Short): *praesidiō suīs*" → "Nep. Ages. 3: *proficīscī praesidiō suīs* (Lewis &amp; Short)". This is L&S's text, with the mark at the end where the records put it.
+
+**Declined**
+- Varro LL 5.90 as an etymology: no record or note asks for it now.
+
+### scelus
+**Applied**
+- rascal: new alternative term *scelus, sceleris n.* ("villain, scoundrel (properly a crime)", register *vōx convīciī: Plaut., Ter.*). Evidence: Plaut. Bacch. 5.1.9 *is mē scelus attondit* and Plaut. Truc. 2.7.60 *scelus virī* (L&S II.B). Its comment says it is neuter but taken up by a masculine pronoun. Also added the example Plaut. Pers. 5.2.15 *tē ad terram, scelus, adflīgam*, copied from knock-down, and the L&S link. The table's sense 2 now lists rascal.
+
+**For Jack**
+- im-done-for, and the table's sense 2: the example writes *ubi illic est scelus, quī mē perdidit?* (Ter. And. 3.5.1, marked L&S), but L&S prints *quid* (evidently a misprint). Either cite it from an edition by its line (And. 607) and drop the mark, or keep the mark with a word that the Latin follows the edition. I could not read an edition here.
+
+### tam
+**Applied**
+- New record **not-so-much-as** ("not so much … as", conjunction, verba). Its term is *nōn tam … quam* (recommended, classical), with evidence Ter. Heaut. 4.3.8, Cic. Fam. 7.3.2 (both L&S I.C), and Cic. Or. 90. Examples:
+  - Heaut. 4.3.8 (L&S)
+  - Or. 90, copied from sarcastic
+  - Plin. Ep. 9.36.3, copied from purpose
+  - Fam. 7.3.2 (L&S)
+
+  Related: as-as, rather, more-degree. Draft. The table's sense 3 now lists it.
+- so-very: the evidence Ter. Heaut. 4.3.8 was the *nōn tam … quam* use, so it moved to not-so-much-as. In its place: Cic. Sen. 44 *quōrsum igitur tam multa dē voluptāte?* and Cic. Rep. 1.14 *quid tū, inquit, tam māne?* (L&S II.B).
+- why-so-sad: added the evidence Plaut. Bacch. 4.4.17 *quid vōs maestōs tam trīstīsque cōnspicor?* (L&S II.B.1) and the L&S link for tam.
+- not-so-fast: added the example Plaut. Pers. 4.6.11 *quid tam properās?* ("why are you in such a hurry?", L&S II.B.3) and the L&S link for tam. I did not add it as evidence for *Eho, nōn tam cito!*, because it is not the same phrase.
+
+**Declined**
+- Ter. Ad. 2.4.14 *nē tam quidem*: it only makes sense with a gesture, so it is not a usable example.
+
+**For Jack**
+- like-two-peas-in-a-pod: L&S cites the milk proverb as Plaut. Mil. 2.2.87 s.v. *tam* and as 2.2.85 s.v. *lac*; the record follows *lac*. Leo's line number would settle it, and I had no text of Plautus here.
+
+### vērus
+**Applied**
+- truth: "Ter. An. 2.6.6" → "Ter. And. 2.6.6", and "Ter. An. 68, quoted in Cic. Amic. 89" → "Ter. And. 68, …".
+
+**Declined**
+- The *esso* misprint: the example already writes *esse*. Nothing to change.
+
+**For Jack**
+- The De amicitia is cited "Cic. Amic." 125 times and "Cic. Lael." 126 times. Which one to use is a house-style choice.
+
+### Builder
+- None of the notes for these words were page-pickup notes.
+
+### Group E
+
+## Group E: records acted on (2 December 2026)
+
+Words: annus aurum consul denique filius hinc inde littera mors oppidum pecunia proelium semper telum vetus. Build `--out /tmp/site-E` passes; `consonantal_j.py --check` passes. Nothing committed.
+
+### annus
+- **applied**: none needed.
+- **declined**: none.
+- **for Jack**: none.
+- Note: `verify3.py annus` lists Liv. 37.2.11 *prōrogātum in annum imperium est*, but only because the L&S text has an OCR break ("im perium"). The example is word for word, so I left it unchanged.
+
+### aurum
+No proposals and no notes.
+
+### consul
+No proposals and no notes.
+
+### denique
+- **applied**
+  - in-short: added *dēnique* as an alternative term ("in short, in a word; indeed (capping a list)"), with the evidence Cic. Pis. 45 *nēmō bonus, nēmō dēnique cīvis est* (L&S II.B.2). Its comment sets it apart from *ad summam*. Added the example Sall. J. 76 *arma, tēla, locōs, tempora, dēnique nātūram ipsam industriā vīcerat* (L&S) and the L&S line for *denique*.
+  - only-then (new record, adverb, tempus): *tum dēnique* is recommended (Plaut. Capt. 1.2.39 and Cic. Att. 16.5.5, both through L&S) and *tum dēmum* is an alternative (Plaut. Mil. 4.8.56 *sī id faciēs, tum dēmum scībis*; Caes. BG 1.17; L&S s.v. *dēmum*). It has a comment for *nunc dēnique*, the Cicero example, and one composed sentence. I checked first that no record covers it: finally-at-last has *dēmum* glossed "only then", but its headword is "at last".
+  - finally-lastly: replaced the second piece of evidence for *dēnique*, Cic. Att. 1.6.2 *tum dēnique*. It illustrates L&S I.B.d ("only then"), not this sense. The new evidence is Caes. BC 1.72.2 *cūr dēnique fortūnam perīclitārētur?* (L&S II.B).
+  - senses/denique.json: added `in-short` to sense II.B.2 and `only-then` to sense I.B.d.
+- **declined**: none.
+- **for Jack**: none.
+
+### filius
+- **applied**
+  - son: the term *fīlius* had only "Traupman 24" as evidence. I added Hor. C. 3.27.68 *Venus et remissō fīlius arcū* (L&S). The record was **reviewed**, so it is now a draft dated 2026-12-02.
+- **declined**: none.
+- **for Jack**
+  - stepbrother: *vitricī fīlius* and *novercae fīlius* are marked `modern` because they are Traupman's phrases (p. 385). The comment says every word is classical. Under the rule on ordinary combinations, they could be marked classical, or moved to the phrases, but then the record would have no term. You need to decide which.
+
+### hinc
+- **applied**
+  - therefore: added *hinc* as an alternative term ("hence, from this (of a cause); that is why"), with the evidence Cic. Off. 3.36 *hinc sīcae, hinc venēna, hinc falsa testāmenta nāscuntur* and Quint. 1.1.32 *hinc enim accidit dubitātiō* (both L&S I.B.2). Its comment says that *hinc* points back to a cause and does not draw a conclusion as *itaque* does, and gives *hinc illae lacrimae*. Added the Cicero sentence as an example and the L&S line for *hinc*.
+  - from-here: the gloss of *hinc* is now "from here" instead of "from here, hence", since the causal sense now has its own place under therefore.
+  - tear-weeping: "Ter. Andr. 125–126" is now "Ter. And. 125–126". I made the same fix in split-the-bill ("Ter. Andr. 88–89", twice) and i-want-a-word-with-you ("Ter. Andr. 29"). With those, "Andr." is gone; the house form, "And.", is in 178 files.
+  - senses/hinc.json: added `therefore` to sense I.B.2.
+- **declined**: none.
+- **for Jack**
+  - Ter. And. 126 is quoted with two spellings. aha and tear-weeping have *lacrumae*; from-here has *lacrimae*. The OCT (Kauer–Lindsay) prints *lacrumae*. The latinitas loci-terentius prints *lacrimae* and notes "(OCT *lacrumae*)". Which edition's form should the lexicon use? (tear-weeping also has *attat,* where the other two have *attat!*.)
+  - The Heauton timorumenos is cited as "Ter. Haut." in 52 files and "Ter. Heaut." in 107. The latinitas AGENTS.md uses *Heaut.* Choose one; the change would touch about 52 files, some of them reviewed.
+  - senses/hinc.json sense 4 ("from this point on; after this, next") puts together *jam hinc* (I.A), the Quintilian citations at the end of I.B.2, and the post-Augustan time sense II.A. L&S has no such division. Should it stay as it is, or be split?
+
+### inde
+- **applied**
+  - since-a-time: added the term *jam inde ā, ab + abl.* as an alternative ("ever since, right from (a time)"), with the evidence Cic. N.D. 2.124 *jam inde ab ortū* and Liv. 4.36 *jam inde ab incūnābulīs* (L&S s.v. *inde*, II.A and II.C), plus Ter. Heaut. 183–184, which is already among the record's examples. Added the L&S line for *inde*.
+  - adopt-child: the English of Ter. Ad. 46–48 now reads "of them I adopted the elder as my own" instead of "then I adopted…". L&S cites this line under I.C, "of them".
+  - childhood and rear-bring-up: the English of Ter. Ad. 47–48 is now "of the two, I adopted the elder as my own; …" instead of "so I adopted…".
+  - from-there: in the comment, the example of the time sense was Cic. Fam. 16.9.2, but there *inde* means "from there". It is now *altera castra sunt adortī, inde tertia* (Caes. BC 3.9, L&S II.B), with a pointer to then (next).
+  - senses/inde.json: added `since-a-time` to sense II.A, II.C.
+- **declined**: none.
+- **for Jack**: none.
+
+### littera
+- **applied**
+  - letter-alphabet: "Cic. Div. 1.13.23" is now "Cic. Div. 1.23" (book and section).
+- **declined**: none. **for Jack**: none.
+
+### mors
+- **applied**
+  - senses/mors.json: the example is now word for word as L&S prints it: *mortem ejus (Clōdiī) lacerārī*, "that his (Clodius’s) corpse was mangled".
+
+### oppidum
+- **applied**
+  - town: added the evidence Cic. Verr. 2.4.72 *Segesta est oppidum pervetus in Siciliā* (L&S). I also merged the two Traupman lines into one ("Traupman 174, 180, 206, 396").
+- **declined**
+  - Varro's etymology from *ops* needs no action: no record or sense table repeats it (searched).
+- **for Jack**: none.
+
+### pecunia
+- **applied**
+  - money: replaced the evidence "Lewis & Short s.v. pecūnia" with Cic. Verr. 2.3.171 *pecūniam cōgere ā cīvitātibus* and Plaut. Capt. 2.2.8 *praesentī pecūniā mercārī aliquid* (both L&S II). Traupman 131 is kept.
+  - earn: the gloss of *pecūniam facere* is now "make money, amass wealth", with the comment "Of building up a fortune rather than earning a wage." (L&S I, Cic. Div. 1.111.)
+- **declined**: none. **for Jack**: none.
+
+### proelium
+- **applied**
+  - appeal-plea: "Caes. B.G. 1.51.3" is now "Caes. BG 1.51.3", in the example and in the sources.
+- **for Jack**
+  - 74 other records still write "Caes. B.G.", against 543 that write "Caes. BG". A mechanical sweep would fix them. I didn't run it because other agents are editing many of those files at the same time.
+
+### semper
+- **applied**
+  - available: "Ennius in Gell. 2.29.20" is now "Enn. in Gell. 2.29.20", as in yourself and one other record.
+  - senses/semper.json: the II.B example is now word for word as L&S prints it: *horrēscō semper, ubi pultāre hasce (forēs) occipiō miser*, with the English adjusted to match.
+- **declined**
+  - The note on always and forever agreeing with L&S needs no change.
+- **for Jack**
+  - Publilius is cited in several forms: "Publil. Sent." (76 citations), "Publ." (53), "Publil." (12), "Publil. Syr." (10), and "Publ. Syr." (2). idea writes "Publ. S 31"; lack and most-degree write "Publil. Sent. S 31". Choose one form for a sweep.
+
+### telum
+- **applied**
+  - shot-gun: under *tēla conjicere*, the evidence quoted words L&S does not print (*tēla in nostrōs*) and was written "B.G.". It is now "Caes. BG 1.26 (Lewis & Short s.v. *tēlum*, under *tēla … conjicere*)", with a second line, Liv. 38.26.7 *nūbēs levium tēlōrum conjecta obruit aciem Gallōrum* (L&S s.v. *tēlum*). Added the L&S line for *telum*. I couldn't read the text of BG 1.26.3 here, so it is cited by reference only and not quoted.
+
+### vetus
+- **applied**
+  - old-of-things: the comment on *vetus* now reads: "Of a person it can mean aged (*senex, vetus, dēcrepitus*, Plaut. Merc. 2.2.20, Lewis & Short), but more often one of long standing; for old people the everyday word is *senex*." This follows L&S I.A.
+  - ancient: the grammar line of *vetus* is now "adjective, third declension, one ending; comparative vetustior", as in old-of-things. The evidence is now cited from L&S s.v. *vetus* I.C, with *ut ajunt*: *crēdendum est veteribus et prīscīs, ut ajunt, virīs*.
+- **declined**: none. **for Jack**: none (see builder).
+
+### Builder
+- vetus: the page for *vetus* should not use the recognize example Verg. A. 5.575–576 (*veterum parentum*) to illustrate either sense. L&S files it under I.A ("aged"); the record translates it "forebears".
+
+### Group F
+
+## Group F: applied notes and proposals (2 December 2026)
+
+Words: ante, bellum, cōpia, diū, flūmen, honestus, injūria, mare, mōs, parum, pēs, rēgnum, servus, terra, virtūs.
+`verify3.py` reported nothing for any of the fifteen tables (0 examples not word for word). Build to /tmp/site-F passed; `consonantal_j.py --check` passed; `check_quantities.py` reports nothing in these records (its one unexplained case, in-the-same-boat, is not ours).
+
+### ante
+**applied**
+- previously: the adverb `ante` had Cic. Sen. 19 (*annō ante mē cēnsōrem*) as evidence, where *ante* is the preposition. Replaced it with Cic. Lael. 42 *vīgintī annīs ante* and Cic. Phil. 2.40 *paucīs diēbus ante* (Lewis & Short II.B.1.c).
+- before-a-time: the grammar of `annō ante` now says that *ante* is either an adverb (*annīs ante*) or governs an accusative (*annō ante mē cēnsōrem*). Added Cic. Lael. 42 as adverbial evidence. Sen. 19 stays.
+- carthage: Plin. NH 15.75 *tertium ante diem*: the English "three days ago" is now "the day before yesterday", as in before-a-time.
+- in-front-of: added Cic. Mil. 10 *ante suum fundum* (Lewis & Short) before the Traupman evidence.
+
+**declined**
+- *ōstium* / *ostium*: the note is mistaken. The Latin of every record writes *ōstium*. The grep hits for "ostium" are Logeion link targets (which keep their spelling) and *hostium*.
+
+**for Jack**: none.
+
+### bellum
+**applied**
+- war: the double account of the verbs of war in the `bellum` comment is cut to one sentence; "the regular expression" now stands after *bellum indīcere*.
+- war: `duellum` gets citations in place of the bare note: Cic. Leg. 2.21 *quīque agent rem duellī* and Hor. C. 3.5.38 *pācem duellō miscuit* (both Lewis & Short). Also a one-line comment: archaic, used in prose only in old formulas, otherwise poetic.
+
+**declined**: none. **for Jack**: none.
+
+### cōpia
+**applied**
+- vocabulary: new term `cōpia verbōrum` (alternative, classical), evidence Cic. de Or. 3.125 and Quint. 1.8.8 (Lewis & Short s.v. *cōpia* II.A). The table's sense II.A gets `concepts: ["vocabulary"]`. The existing example, which cites Traupman 402, is untouched.
+- possibility: new term `cōpia, cōpiae f.` (alternative), with the gerund genitive or the infinitive and *cōpia est*. Evidence Sall. C. 17.6 and Plaut. Aul. 2.2.76 (Lewis & Short II.B); added the Sallust sentence as an example. Sense II.B now has `concepts: ["available", "possibility"]`.
+
+**declined**
+- The goddess or town *Cōpia*: an information note only; no action.
+
+**for Jack**
+- access and available, `cōpiam facere`: the evidence quotes Ter. Ph. 113 as *sibi ut ejus faciat cōpiam*. Lewis & Short (Phorm. 1.2.63) prints *obsecrat, ut sibi ejus faciat copiam*. No edition of Terence could be reached here (no local text; the Perseids text failed to load), so the word order is unchecked. If the Oxford text has *ut sibi*, the two records should be changed to match.
+
+### diū
+**applied**
+- day-and-night: new term `noctū diūque (diū noctūque)` (alternative, classical). Evidence Sall. J. 38.3 and Tac. Ann. 15.12 *diū noctūque iter properābunt* (Lewis & Short s.v. *diū* 1); the Tacitus is also added as an example, with the same English as the sense table. Added Lewis & Short links for *diū* and *noctū*. Sense 1 of the table gets `concepts: ["day-and-night"]`.
+- fiercely: Caes. BG 1.26 is now 1.26.1, in the evidence and in the example's source.
+
+**declined**
+- "No record has diū in senses 2 or 3 as a term": an information note; nothing to do.
+
+**for Jack**: none.
+
+### flūmen
+**applied**
+- river: `flūmen` gets Caes. BG 1.12.1 *flūmen est Arar* and Cic. Leg. 2.6 *nec ūllum hōc frīgidius flūmen attigī* (Lewis & Short) before the Traupman pages.
+- current-water: BG 7.58 and 7.60 are now 7.58.5 and 7.60.3, in the evidence and in the source line.
+
+**declined**: none. **for Jack**: none.
+
+### honestus
+**applied**
+- honourable: `honestus` gets Caes. BG 5.45.2 *locō nātus honestō*. `honestē` gets Cic. Rep. 4.3 *beātē et honestē vīvere* (Lewis & Short s.v. *honestus*).
+- moral-good: `honestē` gets Cic. Sen. 70 *ad bene honestēque vīvendum* (the record's own example) and Cic. Rep. 4.3.
+
+**declined**: none. **for Jack**: none.
+
+### injūria
+**applied**
+- deservedly: new term `nec injūriā` (alternative, classical, "and rightly so"), evidence Cic. Q. Fr. 3.8.6 *hoc horret Milō: nec injūriā* (Lewis & Short I), also added as an example. Sense "unjustly" gets `concepts: ["deservedly"]`.
+
+**declined**: none. **for Jack**: none.
+
+### mare
+**applied**
+- sea: `mare` gets Ter. Hec. 3.4.5 *numquam ingressus es mare* (Lewis & Short, act and scene numbering) before Traupman 206.
+- mediterranean: new term `mare nostrum` (alternative, classical), cited as Caes. BG 5.1 and Sall. J. 17 (Lewis & Short s.v. *mare* I.B). The quotations are not given, since Lewis & Short cites only the lemma form.
+- adriatic: new term `mare superum` (alternative), evidence Cic. de Or. 3.69 (Lewis & Short) and Cic. Att. 16.8.2 (the along record's quotation).
+- tyrrhenian-sea: new term `mare inferum` (alternative), evidence Cic. de Or. 3.69 and Att. 8.3.5 (Lewis & Short).
+- The table's sense I.B already listed all three records.
+
+**declined**: none.
+
+**for Jack**
+- I wrote *mare superum, inferum, nostrum* in lower case, as Lewis & Short and the along example do. The lexicon capitalises *mare Internum*. Say if these should be capitalised too.
+
+### mōs
+**applied**
+- like-prep: new term `mōre + gen.` (alternative, classical), evidence Cic. Fam. 12.17.3 *omnium mōre* and Hor. C. 4.2.27–28 *apis Matīnae mōre modōque* (Lewis & Short III.A). Example: Cic. Verr. 2.1.66 *Graecō mōre bibere*. Sense III.A gets `concepts: ["like-prep"]`.
+- practice-custom: `mōs` gets Cic. Brut. 84 *mōs est hominum, ut nōlint eundem plūribus rēbus excellere* (Lewis & Short) as its first evidence. Added the example Liv. 42.21.7 *quod jam in mōrem vēnerat*, "which had by then become customary".
+- style-fashion: Traupman's *in mōrem venīre* is now glossed "to come into use, become customary", which is its classical sense (Liv. 42.21.7, Lewis & Short), in place of "to come into fashion". *mōre fierī* is untouched.
+
+**declined**: none.
+
+**for Jack**
+- Whether Traupman's *in mōrem venīre* should leave the fashion record altogether. It is kept there for now, with the corrected English.
+
+### parum
+**applied**
+- too-little: *leporis parum* is now *lepōris parum* (Cic. Brut. 240), from *lepor, lepōris*, "charm", not *lepus*, "hare".
+
+**declined**: none. **for Jack**: none.
+
+### pēs
+**applied**
+- out: new term `pedem efferre` (alternative, classical; the place left in the ablative). Evidence Cic. Att. 8.2.4 *pedem portā nōn plūs extulit quam domō suā* and Cic. Cael. 34 *pedem līmine efferre* (Lewis & Short s.v. *pēs* I.A). The Atticus sentence is also added as an example. The step sense now has `concepts: ["escape", "out"]`.
+- New record **leg-furniture** ("leg", of a table, a chair, or a bed; domain domus-structura). Term `pēs, pedis m.`, with evidence Ov. M. 8.661 and Sen. Ben. 2.34.2 (Lewis & Short II.A); the Ovid line, the same as the table's, is the example. Related: leg, table, chair, stool, bed, furniture. Sense II.A gets `concepts: ["leg-furniture"]`, and the leg record now links to it.
+- escape: `sē in pedēs conjicere` gets Ter. Eun. 5.2.5 *ego mē in pedēs* (Lewis & Short s.v. *pēs*).
+- pump: the gloss of our description `pedēs porrigere / retrahere` now reads "stretch out / pull back the feet (and with them the legs)". The comment adds that *pēs* is classically the foot.
+
+**declined**
+- ground-level / *plānō pede*: the table already lists it under other senses as "not in this article"; nothing to fix.
+- Metrical-foot example, Cic. de Or. 3.182: the note only confirms that our section number is right against Lewis & Short's misprint; nothing to fix.
+
+**for Jack**: none.
+
+### rēgnum
+**applied**
+- tyranny: added `rēgnum, rēgnī n.` (alternative, classical, "one-man rule, despotism") in place of the proposed saying *Hoc vērō rēgnum est!* as a term. A noun record should get the noun, and the saying goes in as the example: Cic. Att. 2.12.1 *hoc vērō rēgnum est, et ferrī nūllō pactō potest*, with the table's English. Further evidence: Cic. Lael. 41 *Ti. Gracchus rēgnum occupāre cōnātus est* (Lewis & Short I.B.2). Sense I.B.2 gets `concepts: ["tyranny"]`.
+
+**declined**
+- The saying as a term of its own: see above. It stands as the example.
+
+**for Jack**: none.
+
+### servus
+**applied**
+- slave: "*serva* is rare" now reads "*serva* is mostly ante-classical, chiefly in Plautus" (Lewis & Short I.B: "mostly anteclass. for ancilla"). I did not use the editor's "Plautine and poetic", because Lewis & Short also cites Livy.
+
+**declined**
+- The adjective *servus*, a homograph: an information note; no record needs it now.
+
+**for Jack**: none.
+
+### terra
+**applied**
+- ground: added `terra, terrae f.` (alternative, "the ground that things fall on and are picked up from"). Evidence Cic. Caecin. 60 *tollere saxa dē terrā* and Plaut. Poen. 2.38 (Lewis & Short I); the Cicero is also added as an example. Since the record was being revised, `solum` and `humus` got citations too: solum, Liv. 24.47 and Cic. Par. 49; humus, Sall. J. 101 and Cic. Sen. 59. Solum's empty comment ("Material and surface vocabulary.") gave way to a gloss. Added Lewis & Short links for *solum* and *terra*. The table's ground sense gets `ground` in `concepts`.
+- New record **earth-planet** ("Earth", the planet; domain natura). Term `terra, terrae f.`, with evidence Cic. Tusc. 1.40 *terra in mediō mundō sita* and Cic. Rep. 1.22 *umbra terrae*; the example is Cic. N.D. 2.98 (Lewis & Short). The comment points to world for *orbis terrārum*. The table's "the earth, the world" sense gets `earth-planet` in `concepts`.
+
+**declined**
+- earthquake under the ground sense: both senses rest on Lewis & Short I.A, and "the ground shakes" is a fair reading, so the filing stands.
+
+**for Jack**
+- ground: whether `terra` should lead (or be recommended beside `solum` and `humus`) for everyday "on the ground", "pick it up off the ground". It went in as an alternative only, as the brief requires.
+
+### virtūs
+**applied**
+- guts-courage: added `virtūs, virtūtis f.` (alternative, "courage, valour (above all in war)"), evidence Caes. BG 1.1.4 and Cic. Fam. 5.2.8 (Lewis & Short II.C). The Caesar sentence, as the table has it, is also added as an example. Sense II.C gets `concepts: ["guts-courage"]`.
+- New record **virtue** (domain verba). Term `virtūs, virtūtis f.`, with evidence Cic. Rep. 1.2 *virtūs in ūsū suī tōta posita est* and Cic. Fam. 13.28a.2 (Lewis & Short II.B.1); the Rep. passage is the example. Related: moral-good, quality-trait, guts-courage, chastity, honourable. Sense II.B.1 gets `concepts: ["virtue"]`.
+- well-done-praise: the citations are now in the records' style: Liv. 2.12.14, Cic. Att. 12.6.3, Verg. A. 9.641, Verg. E. 5.34.
+
+**declined**
+- congratulations and well-done-praise filed under "merit": the formula praises any achievement, so the filing stands.
+- The notes on examples elsewhere (depend-rely, freedom, worth-doing): information only.
+
+**for Jack**
+- *Macte virtūte*: well-done-praise cites Cic. Att. 12.6.3, while congratulations and Lewis & Short both have 12.6.2. I could not check the Purser/Perseus sections here, so I kept each record's number and only changed the style.
+- guts-courage example: the table and the new example spell it *cottīdiānīs*, as Lewis & Short prints it; the house mostly writes *cotīdiānus*. Say which you want there.
+
+### Records changed
+New: earth-planet, leg-furniture, virtue. Changed: adriatic, before-a-time, carthage, current-water, day-and-night, deservedly, escape, fiercely, ground, guts-courage, honourable, in-front-of, leg, like-prep, mediterranean, moral-good, out, possibility, practice-custom, previously, pump, river, sea, slave, style-fashion, too-little, tyranny, tyrrhenian-sea, vocabulary, war, well-done-praise. All were drafts already; none needed setting back. Tables changed: copia, diu, injuria, mos, pes, regnum, terra, virtus (`concepts` only).
+
+### builder
+- terra: the word page for *terra* should not pick up *subterrāneus* and *mediterrāneus* (basement, metro, metro-train, inland, internal, mediterranean).

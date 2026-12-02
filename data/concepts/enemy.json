@@ -9,10 +9,11 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "hostis, hostis m.",
+      "latin": "hostis, hostis m./f.",
       "status": "recommended",
       "period": "classical",
       "evidence": [
+        "Cic. Imp. Pomp. 28: <span lang=\"la\">quī saepius cum hoste cōnflīxit quam quisquam cum inimīcō concertāvit</span> (Lewis &amp; Short)",
         "Traupman XXI",
         "Traupman 186",
         "Traupman 310"
@@ -31,6 +32,11 @@
   ],
   "phrases": [
     {
+      "latin": "ad supplicium redīre māluit quam fidem hostī datam fallere",
+      "english": "he chose to go back to be put to death rather than break the word he had given the enemy",
+      "source": "Cic. Off. 1.39"
+    },
+    {
       "latin": "Hostēs veniunt? — Nōn veniunt.",
       "english": "Are enemies coming? — They aren’t.",
       "source": "Libellus II, <span lang=\"la\">Sintra: castellum et puteus</span>"
@@ -47,8 +53,8 @@
     "<a href=\"https://logeion.uchicago.edu/inimicus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: inimicus</a>"
   ],
   "review": {
-    "status": "reviewed",
-    "date": "2026-11-16",
+    "status": "draft",
+    "date": "2026-12-02",
     "by": "Jack"
   }
 }

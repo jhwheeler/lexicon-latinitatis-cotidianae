@@ -8,14 +8,24 @@
   "domain": "urbs",
   "terms": [
     {
-      "latin": "hortī (pūblicī)",
+      "latin": "hortī, hortōrum m. pl.",
       "status": "recommended",
       "period": "classical",
+      "gloss": "gardens, a park (the great gardens of Rome)",
       "evidence": [
         "Lewis &amp; Short s.v. <span lang=\"la\">hortus</span> I: <span lang=\"la\">Hortī Caesaris, Agrippīnae, Domitiae</span>, the parks of Rome; <span lang=\"la\">Hortī Maecēnātis</span>, on the Esquiline",
-        "Traupman 174, 356",
-        "M-O s.v. park"
+        "Traupman 174, 356"
       ]
+    },
+    {
+      "latin": "hortī pūblicī",
+      "status": "alternative",
+      "period": "modern",
+      "gloss": "a public park",
+      "evidence": [
+        "M-O s.v. park"
+      ],
+      "comment": "The adjective is the modern handbooks’ addition; the ancient parks of Rome are simply <span lang=\"la\">hortī</span>, with the owner’s name."
     },
     {
       "latin": "viridārium, viridāriī n.",
@@ -23,7 +33,7 @@
       "period": "classical",
       "evidence": [
         "Traupman 356",
-        "Cic. Att."
+        "Cic. Att. 2.3.2: <span lang=\"la\">viridāriōrum</span>, the views of a house’s pleasure gardens"
       ]
     }
   ],

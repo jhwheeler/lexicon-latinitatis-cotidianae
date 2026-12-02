@@ -12,26 +12,26 @@
   "domain": "schola",
   "terms": [
     {
-      "latin": "subaudiō, subaudīre, subaudīvī, subaudītum",
-      "status": "recommended",
-      "period": "late",
-      "gloss": "to understand (a word left out), to supply it",
-      "evidence": [
-        "Dig. 28.5.1; Aug. Civ. 15.7 (Lewis &amp; Short)",
-        "Traupman 249, 400"
-      ],
-      "comment": "A word left out but meant is <span lang=\"la\">subaudītur</span>: <span lang=\"la\">subaudītur «ego» sī dīcam «sum philosophus»</span>, “ego” is understood if I say “sum philosophus” (Traupman 249). The verb is post-classical (the jurists, Augustine); classical grammar says that a word <span lang=\"la\">deest</span>, is wanting, or explains it with <span lang=\"la\">intellegere</span>."
-    },
-    {
       "latin": "audiō, audīre, audīvī, audītum",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "gloss": "(passive) be understood, be supplied (of a word left out)",
       "evidence": [
         "Quint. 9.3.58: <span lang=\"la\">simul enim audītur coepit</span> (Lewis &amp; Short)",
         "Quint. 8.5.12 (Lewis &amp; Short s.v. <span lang=\"la\">audiō</span>)"
       ],
-      "comment": "Quintilian’s use, in the passive: the word left out “is heard” with the rest. <span lang=\"la\">Subaudiō</span> is the later compound."
+      "comment": "Quintilian’s use, in the passive: the word left out “is heard” (<span lang=\"la\">audītur</span>) with the rest, that is, it is understood. Classical grammar also says that a word <span lang=\"la\">deest</span>, is wanting, or explains it with <span lang=\"la\">intellegere</span>."
+    },
+    {
+      "latin": "subaudiō, subaudīre, subaudīvī, subaudītum",
+      "status": "alternative",
+      "period": "late",
+      "gloss": "to understand (a word left out), to supply it",
+      "evidence": [
+        "Dig. 28.5.1; Aug. Civ. 15.7 (Lewis &amp; Short)",
+        "Traupman 249, 400"
+      ],
+      "comment": "The later compound, from the jurists and Augustine (Lewis &amp; Short: post-classical). A word left out but meant is <span lang=\"la\">subaudītur</span>: <span lang=\"la\">subaudītur «ego» sī dīcam «sum philosophus»</span>, “ego” is understood if I say “sum philosophus” (Traupman 249)."
     }
   ],
   "related": [
@@ -45,7 +45,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-12-02",
     "by": "Claude"
   },
   "phrases": [

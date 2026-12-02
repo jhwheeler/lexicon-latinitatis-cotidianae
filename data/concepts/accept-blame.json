@@ -11,14 +11,8 @@
   "domain": "labor",
   "terms": [
     {
-      "latin": "culpam in sē recipere / culpam agnōscere",
-      "status": "recommended",
-      "period": "classical",
-      "comment": "These imply more than neutral answerability."
-    },
-    {
       "latin": "culpam in sē suscipere",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "gloss": "take the blame upon oneself (often for someone else)",
       "grammar": "suscipiō with in sē and the accusative",
@@ -26,6 +20,12 @@
         "Cic. Verr. 2.4.91: <span lang=\"la\">quī in sē suscipere istīus culpam crīmenque cuperet</span> (Lewis &amp; Short)",
         "Cic. Phil. 11.9: <span lang=\"la\">quī suscipit in sē scelus</span> (Lewis &amp; Short)"
       ]
+    },
+    {
+      "latin": "culpam in sē recipere / culpam agnōscere",
+      "status": "alternative",
+      "period": "ours",
+      "comment": "These imply more than neutral answerability. A phrase of ours made of classical words: neither is in Lewis &amp; Short (s.vv. <span lang=\"la\">culpa</span>, <span lang=\"la\">recipiō</span>, <span lang=\"la\">agnōscō</span>) or the loci collections. Cicero’s phrase is <span lang=\"la\">culpam in sē suscipere</span> (above)."
     },
     {
       "latin": "sibi imputāre",
@@ -66,7 +66,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-15",
+    "date": "2026-12-02",
     "by": "Claude"
   }
 }

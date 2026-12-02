@@ -11,19 +11,8 @@
   "domain": "corpus",
   "terms": [
     {
-      "latin": "ūrīnor, ūrīnārī",
-      "status": "recommended",
-      "period": "classical",
-      "gloss": "dive, go under water",
-      "evidence": [
-        "Varro, L.L. 5.126",
-        "Plin. NH 11.188; participle <span lang=\"la\">ūrīnantēs</span>, NH 9.91 (Lewis &amp; Short)",
-        "Traupman 305"
-      ]
-    },
-    {
       "latin": "sē mergere (mergī)",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "gloss": "dive, go under (of birds, divers, swimmers)",
       "grammar": "mergō, mergere, mersī, mersum, reflexive or passive",
@@ -31,7 +20,19 @@
         "Cic. N.D. 2.124: <span lang=\"la\">avēs, quae sē in marī mergunt</span> (Lewis &amp; Short s.v. <span lang=\"la\">mergō</span>)",
         "Sen. Dial. 4.12.4: <span lang=\"la\">in immēnsam altitūdinem mergī, ac sine ūllā respīrandī vice perpetī maria</span> (Lewis &amp; Short s.v. <span lang=\"la\">mergō</span>)"
       ],
-      "comment": "The ordinary verb, “plunge, dip” (see plunge), said of oneself; <span lang=\"la\">ūrīnor</span> is the rarer special word."
+      "comment": "The ordinary verb, “plunge, dip” (see plunge), said of oneself: Cicero’s and Seneca’s way of saying it; <span lang=\"la\">ūrīnor</span> is the rarer special word."
+    },
+    {
+      "latin": "ūrīnor, ūrīnārī",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "dive, go under water",
+      "evidence": [
+        "Varro, L.L. 5.126",
+        "Plin. NH 11.188; participle <span lang=\"la\">ūrīnantēs</span>, NH 9.91 (Lewis &amp; Short)",
+        "Traupman 305"
+      ],
+      "comment": "The special word for diving, and a rare one: Varro, a fragment of Cicero, and the elder Pliny."
     }
   ],
   "phrases": [

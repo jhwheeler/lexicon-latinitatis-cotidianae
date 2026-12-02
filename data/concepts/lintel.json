@@ -5,23 +5,25 @@
   "domain": "aedificatio",
   "terms": [
     {
-      "latin": "jugūmentum, jugūmentī n.",
-      "status": "recommended",
-      "period": "classical",
-      "evidence": [
-        "Cato Agr. 14, 1; L&amp;S jŭgūmentum"
-      ]
-    },
-    {
       "latin": "līmen superum, līminis superī n.",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "gloss": "the lintel, the upper sill of a doorway",
       "evidence": [
-        "Plaut. Merc. 5.1.1: <span lang=\"la\">līmen superum īnferumque, salvē</span> (Lewis &amp; Short)",
+        "Plaut. Merc. 830: <span lang=\"la\">Līmen superum īnferumque, salvē</span>",
         "Novius in Non. 336.14: <span lang=\"la\">līmen superum, quod mihi miserō saepe cōnfrēgit caput</span> (Lewis &amp; Short)"
       ],
       "comment": "The head-piece of the doorway, as against <span lang=\"la\">līmen īnferum</span>, the sill; plain <span lang=\"la\">līmen</span> is the threshold (see threshold)."
+    },
+    {
+      "latin": "jugūmentum, jugūmentī n.",
+      "status": "alternative",
+      "period": "classical",
+      "evidence": [
+        "Cato Agr. 14.1 (Lewis &amp; Short)"
+      ],
+      "gloss": "a cross-beam, lintel",
+      "comment": "Early Latin and rare: Lewis &amp; Short cites only Cato, in a builder’s contract, beside <span lang=\"la\">līmina</span> and <span lang=\"la\">postēs</span>."
     }
   ],
   "phrases": [
@@ -31,9 +33,9 @@
       "source": "Cato, Agr. 14, 1"
     },
     {
-      "latin": "līmen superum īnferumque, salvē",
-      "english": "lintel and threshold, greetings!",
-      "source": "Plaut. Merc. 5.1.1 (Lewis &amp; Short)"
+      "latin": "Līmen superum īnferumque, salvē, simul autem valē",
+      "english": "Lintel and threshold, hello, and goodbye as well!",
+      "source": "Plaut. Merc. 830"
     }
   ],
   "related": [

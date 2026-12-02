@@ -5,24 +5,26 @@
   "domain": "vestitus",
   "terms": [
     {
-      "latin": "coāctilia, coāctilium n.",
+      "latin": "coāctum, coāctī n.",
       "status": "recommended",
+      "period": "classical",
+      "gloss": "thick fulled cloth, a felt covering",
+      "evidence": [
+        "Caes. BC 3.44: <span lang=\"la\">omnēs ferē mīlitēs aut ex coāctīs aut ex centōnibus aut ex coriīs tunicās aut tegimenta fēcerant</span>",
+        "Plin. NH 8.192: <span lang=\"la\">vestis coācta</span> (Lewis &amp; Short s.v. <span lang=\"la\">cōgō</span>)"
+      ],
+      "comment": "The participle of <span lang=\"la\">cōgō</span> used as a noun: wool pressed together. Lewis &amp; Short renders it “a thick, fulled covering, a mattress”; in Caesar the soldiers make tunics and coverings of it against arrows."
+    },
+    {
+      "latin": "coāctilia, coāctilium n.",
+      "status": "alternative",
       "period": "post-classical",
       "evidence": [
         "M-O s.v. cloth, types: felt",
         "Dig."
-      ]
-    },
-    {
-      "latin": "coāctum, coāctī n.",
-      "status": "alternative",
-      "period": "classical",
-      "gloss": "thick fulled cloth, a felt covering",
-      "evidence": [
-        "Caes. BC 3.44 (Lewis &amp; Short s.v. <span lang=\"la\">cōgō</span>)",
-        "Plin. NH 8.192: <span lang=\"la\">vestis coācta</span> (Lewis &amp; Short s.v. <span lang=\"la\">cōgō</span>)"
       ],
-      "comment": "The participle of <span lang=\"la\">cōgō</span> used as a noun: wool pressed together. Lewis &amp; Short renders it “a thick, fulled covering, a mattress”; <span lang=\"la\">coāctilia</span> is the later word."
+      "gloss": "felt, felted cloth",
+      "comment": "The later word, from the jurists (Digest); <span lang=\"la\">coāctum</span> is Caesar’s."
     }
   ],
   "related": [
@@ -35,7 +37,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-12-02",
     "by": "Claude"
   }
 }

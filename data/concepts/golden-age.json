@@ -9,25 +9,26 @@
   "domain": "tempus",
   "terms": [
     {
-      "latin": "aurea aetās, aureae aetātis f.",
-      "status": "recommended",
-      "period": "classical",
-      "gloss": "the golden age: the first and happiest age of the world in myth; any time of greatest happiness",
-      "evidence": [
-        "Ov. Met. 1.89: <span lang=\"la\">aetās</span> (Lewis &amp; Short s.v. <span lang=\"la\">aureus</span>)"
-      ],
-      "comment": "Ovid’s phrase for the first age of his myth of the ages. Of a happy time in general the prose writers say <span lang=\"la\">aureum saeculum</span> (below)."
-    },
-    {
       "latin": "aureum saeculum, aureī saeculī n.",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "gloss": "a golden age, a happy age",
       "evidence": [
-        "Tac. Dial. 12: <span lang=\"la\">fēlīx et aureum</span> (<span lang=\"la\">saeculum</span>) (Lewis &amp; Short s.v. <span lang=\"la\">saeculum</span>)",
+        "Tac. Dial. 12: <span lang=\"la\">fēlīx illud et, ut mōre nostrō loquar, aureum saeculum</span>",
         "Verg. A. 6.792: <span lang=\"la\">aurea saecula</span> (Lewis &amp; Short s.v. <span lang=\"la\">saeculum</span>)"
       ],
-      "comment": "Vergil’s plural, <span lang=\"la\">aurea saecula</span>, is poetic; Tacitus, the elder Seneca, and Quintilian have the singular (Lewis &amp; Short)."
+      "comment": "The prose phrase for a golden age, of a happy time in general: Tacitus gives it as the phrase of his own day, and the elder Seneca and Quintilian have it too (Lewis &amp; Short). Vergil’s plural, <span lang=\"la\">aurea saecula</span>, is poetic."
+    },
+    {
+      "latin": "aurea aetās, aureae aetātis f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "the golden age of myth, the first and happiest age of the world",
+      "evidence": [
+        "Ov. Met. 1.89: <span lang=\"la\">aetās</span> (Lewis &amp; Short s.v. <span lang=\"la\">aureus</span>)"
+      ],
+      "comment": "Ovid’s phrase for the first age of his myth of the ages; of a happy time in general the prose writers say <span lang=\"la\">aureum saeculum</span> (above).",
+      "register": "vōx poētica: Ov."
     }
   ],
   "related": [

@@ -5,23 +5,26 @@
   "domain": "ludi",
   "terms": [
     {
-      "latin": "canentium chorus",
-      "status": "recommended",
-      "period": "modern",
-      "evidence": [
-        "M-O s.v. chorus"
-      ]
-    },
-    {
       "latin": "chorus, chorī m.",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "gloss": "a choir; (classically) a band of dancers and singers",
       "evidence": [
         "Cic. Phil. 5.15: <span lang=\"la\">saltātōrēs, citharistās, tōtum dēnique cōmissātiōnis Antōniānae chorum</span> (Lewis &amp; Short)",
         "Hor. A. P. 193: <span lang=\"la\">āctōris partēs chorus officiumque virīle dēfendat</span> (Lewis &amp; Short)",
         "Traupman 290"
-      ]
+      ],
+      "comment": "Classically a band that sings and dances together, and the chorus of a play; Traupman gives it for a choir."
+    },
+    {
+      "latin": "canentium chorus",
+      "status": "alternative",
+      "period": "modern",
+      "gloss": "a chorus of singers",
+      "evidence": [
+        "M-O s.v. chorus"
+      ],
+      "comment": "Morgan–Owens’s phrase, for when it must be plain that the chorus sings and does not dance."
     }
   ],
   "related": [

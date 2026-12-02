@@ -11,7 +11,11 @@
       "latin": "ferrum, ferrī n.",
       "status": "recommended",
       "period": "classical",
-      "gloss": "iron or steel according to context"
+      "gloss": "iron or steel according to context",
+      "evidence": [
+        "Caes. BG 5.12.5 (Lewis &amp; Short)",
+        "Cic. N.D. 2.151 (Lewis &amp; Short)"
+      ]
     },
     {
       "latin": "chalybs, chalybis m.",
@@ -19,6 +23,17 @@
       "period": "classical",
       "gloss": "steel",
       "comment": "An ancient noun, chiefly poetic in the classical evidence."
+    },
+    {
+      "latin": "ferreus, ferrea, ferreum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "made of iron or steel, iron",
+      "evidence": [
+        "Caes. BG 5.12.4: <span lang=\"la\">Britannī ūtuntur aut aere aut tāleīs ferreīs … prō nummō</span> (Lewis &amp; Short)",
+        "Caes. BG 3.13.4: <span lang=\"la\">(ferreī) clāvī</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The adjective: an iron gate, a steel knife. A thing only fitted or tipped with iron is <span lang=\"la\">ferrātus</span>."
     }
   ],
   "phrases": [
@@ -26,6 +41,11 @@
       "latin": "culter ferreus",
       "english": "iron/steel knife",
       "source": "composed"
+    },
+    {
+      "latin": "Britannī ūtuntur aut aere aut tāleīs ferreīs … prō nummō",
+      "english": "the Britons use either bronze or iron bars for money",
+      "source": "Caes. BG 5.12.4 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -35,7 +55,7 @@
     "knife"
   ],
   "sources": [
-    "<a href=\"https://alatius.com/ls/index.php?l=ferrum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: ferrum</a> · <a href=\"https://alatius.com/ls/index.php?l=chalybs\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: chalybs</a>"
+    "<a href=\"https://alatius.com/ls/index.php?l=ferrum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: ferrum</a> · <a href=\"https://alatius.com/ls/index.php?l=chalybs\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: chalybs</a> · <a href=\"https://logeion.uchicago.edu/ferreus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: ferreus</a>"
   ],
   "review": {
     "status": "draft",

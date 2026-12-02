@@ -17,6 +17,17 @@
       "evidence": [
         "Traupman 57"
       ]
+    },
+    {
+      "latin": "lacertus, lacertī m.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "the arm, above all as strong and muscular",
+      "evidence": [
+        "Cic. Tusc. 2.37: <span lang=\"la\">quam umerōs, lacertōs, manūs</span> (Lewis &amp; Short)",
+        "Cic. Sen. 27: <span lang=\"la\">nōbilitātus ex lateribus et lacertīs suīs</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Strictly the upper arm (see upper arm); used of the whole arm above all where its strength is meant, in throwing, fighting, or an embrace, and chiefly in the plural."
     }
   ],
   "related": [
@@ -29,12 +40,19 @@
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/bracchium\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: bracchium</a>",
-    "<a href=\"https://logeion.org/bracchium\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: bracchium</a>",
+    "<a href=\"https://logeion.uchicago.edu/lacertus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: lacertus</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 57."
   ],
   "review": {
     "status": "draft",
     "date": "2026-11-12",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "nam scūtum gladium galeam in onere nostrī mīlitēs nōn plūs numerant quam umerōs, lacertōs, manūs",
+      "english": "for our soldiers count shield, sword, and helmet no more a burden than their shoulders, arms, and hands",
+      "source": "Cic. Tusc. 2.37 (Lewis &amp; Short)"
+    }
+  ]
 }

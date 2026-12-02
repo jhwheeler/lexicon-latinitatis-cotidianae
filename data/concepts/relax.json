@@ -10,20 +10,37 @@
     {
       "latin": "animum relaxāre",
       "status": "recommended",
-      "period": "modern",
+      "period": "classical",
       "gloss": "relax, unwind",
       "evidence": [
+        "Cic. Off. 1.122: <span lang=\"la\">relaxāre animōs et dare sē jūcunditātī</span> (Lewis &amp; Short)",
+        "Phaedr. 3 prol. 13: <span lang=\"la\">animum relaxēs</span>",
         "M-O s.v. relax"
       ]
     },
     {
       "latin": "sē ex labōre relaxāre",
       "status": "alternative",
-      "period": "modern",
+      "period": "classical",
       "gloss": "relax, unwind",
       "evidence": [
+        "Cic. Fam. 7.1.5: <span lang=\"la\">molestissimās occupātiōnēs meās. quibus sī mē relaxārō</span>",
+        "Cic. Leg. 1.11: <span lang=\"la\">tū ā contentiōnibus cottīdiē relaxēs aliquid</span> (Lewis &amp; Short)",
         "M-O s.v. relax"
-      ]
+      ],
+      "comment": "Cicero has the ablative alone (<span lang=\"la\">occupātiōnibus</span>) or <span lang=\"la\">ā</span> (<span lang=\"la\">ā contentiōnibus</span>) for what one rests from."
+    },
+    {
+      "latin": "animum laxāre",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "rest the mind, unwind (from work or worry)",
+      "grammar": "phrase (laxō, laxāre), with ā or ab and the ablative",
+      "evidence": [
+        "Liv. 32.5.2: <span lang=\"la\">ab adsiduīs labōribus itinerum pugnārumque laxāverat animum</span>",
+        "Cic. De Or. 3.230: <span lang=\"la\">ā contentiōne disputātiōnis animōs cūramque laxēmus</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The simple verb beside the commoner <span lang=\"la\">relaxāre</span>."
     },
     {
       "latin": "sē remittere",
@@ -43,6 +60,11 @@
       "latin": "Reddās amīcīs tempora, uxōrī vacēs, animum relaxēs, ōtium dēs corporī.",
       "english": "Give your time back to your friends, be free for your wife, relax your mind, give your body a rest.",
       "source": "Phaedr. 3 prol. 12–13"
+    },
+    {
+      "latin": "ā contentiōne disputātiōnis animōs cūramque laxēmus",
+      "english": "let us rest our minds and our attention from the strain of the debate",
+      "source": "Cic. De Or. 3.230 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -50,7 +72,7 @@
     "massage"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/remitto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: remitto</a>",
+    "<a href=\"https://logeion.uchicago.edu/remitto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: remitto</a> · <a href=\"https://logeion.uchicago.edu/relaxo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: relaxo</a> · <a href=\"https://logeion.uchicago.edu/laxo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: laxo</a>",
     "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. relax.",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 370.",
     "Phaedrus, <em>Fabulae</em> 3, prologue 12–13."

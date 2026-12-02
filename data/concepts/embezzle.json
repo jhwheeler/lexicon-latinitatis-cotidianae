@@ -39,6 +39,17 @@
       ]
     },
     {
+      "latin": "āvertō, āvertere, āvertī, āversum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "make off with, embezzle (money, public funds)",
+      "evidence": [
+        "Cic. Verr. 2.1.4: <span lang=\"la\">pecūniam pūblicam</span> (Lewis &amp; Short)",
+        "Tac. H. 1.53: <span lang=\"la\">compertum pūblicam pecūniam āvertisse</span> (Lewis &amp; Short)"
+      ],
+      "comment": "<span lang=\"la\">Pecūniam (pūblicam) āvertere</span>, to divert money to oneself; properly “turn aside”, and so also of carrying off plunder or cattle."
+    },
+    {
       "latin": "ēvertō, ēvertere, ēvertī, ēversum",
       "status": "avoid",
       "period": "classical",
@@ -46,12 +57,13 @@
       "evidence": [
         "Traupman 309"
       ],
-      "comment": "Classically <span lang=\"la\">ēvertere aliquem bonīs</span> is to turn someone out of his property, to ruin him (Plautus, Cicero), not to embezzle."
+      "comment": "Classically <span lang=\"la\">ēvertere aliquem bonīs</span> is to turn someone out of his property, to ruin him (Plautus, Cicero), not to embezzle. Lewis &amp; Short gives the sense “embezzle” to <span lang=\"la\">āvertere</span>, which Traupman’s form probably stands for."
     }
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/peculatus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: peculatus</a>",
     "<a href=\"https://logeion.uchicago.edu/peculor\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: peculor</a>",
+    "<a href=\"https://logeion.uchicago.edu/averto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: averto</a>",
     "<a href=\"https://logeion.uchicago.edu/everto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: everto</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 309."
   ],
@@ -59,5 +71,12 @@
     "status": "draft",
     "date": "2026-11-12",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "compertum pūblicam pecūniam āvertisse",
+      "english": "it was found that he had embezzled public money",
+      "source": "Tac. H. 1.53 (Lewis &amp; Short)"
+    }
+  ]
 }

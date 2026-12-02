@@ -1,0 +1,67 @@
+{
+  "id": "distract",
+  "english": "distract",
+  "pos": "verb",
+  "also": [
+    "call away",
+    "keep from (work or study)",
+    "take someone’s mind off something",
+    "divert (the attention)"
+  ],
+  "domain": "verba",
+  "terms": [
+    {
+      "latin": "āvocō, āvocāre, āvocāvī, āvocātum",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "distract, call away (from what one is doing)",
+      "grammar": "verb, first conjugation, transitive, with ab and the ablative",
+      "evidence": [
+        "Plin. Ep. 9.2.1: <span lang=\"la\">frīgidīs negōtiīs, quae simul et āvocant animum et comminuunt</span> (Lewis &amp; Short)",
+        "Cic. Arch. 12 (Lewis &amp; Short)"
+      ],
+      "comment": "Lewis &amp; Short calls drawing someone away from an action or purpose the usual sense of the word; of the attention, <span lang=\"la\">animum āvocāre</span>."
+    },
+    {
+      "latin": "abdūcō, abdūcere, abdūxī, abductum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "draw away, keep (someone) from a pursuit, work, or duty",
+      "grammar": "verb, third conjugation, transitive, with ā and the ablative",
+      "evidence": [
+        "Cic. Fam. 4.4.5: <span lang=\"la\">ā quō studiō tē abdūcī negōtiīs intellegō</span> (Lewis &amp; Short)",
+        "Plaut. Rud. 1.2.1: <span lang=\"la\">vōs ā vostrīs abdūxī negōtiīs</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Its first sense is to lead someone away (see lead away)."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "multum distringēbar frīgidīs negōtiīs, quae simul et āvocant animum et comminuunt",
+      "english": "I was much taken up with dull business, which both distracts the mind and wears it down",
+      "source": "Plin. Ep. 9.2.1 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "ab iīs quae āvocant abductus, et liber et mihi relictus",
+      "english": "taken away from what distracts me, free and left to myself",
+      "source": "Plin. Ep. 9.36.2 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "ā quō studiō tē abdūcī negōtiīs intellegō",
+      "english": "I understand that business keeps you from that pursuit",
+      "source": "Cic. Fam. 4.4.5 (Lewis &amp; Short)"
+    }
+  ],
+  "related": [
+    "disturb",
+    "lead-away"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/avoco\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: avoco</a> · <a href=\"https://logeion.uchicago.edu/abduco\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: abduco</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

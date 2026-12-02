@@ -15,14 +15,28 @@
       "period": "classical",
       "gloss": "point at someone",
       "evidence": [
+        "Plaut. Ps. 4.7.45: <span lang=\"la\">In hunc intende digitum, hic lēnōst</span> (Lewis &amp; Short s.v. <span lang=\"la\">intendō</span>)",
         "Traupman 98"
-      ]
+      ],
+      "comment": "With <span lang=\"la\">in</span> + acc. in Plautus, <span lang=\"la\">ad</span> + acc. in Traupman."
     },
     {
       "latin": "digitō intentō",
       "status": "alternative",
       "period": "classical",
       "gloss": "pointing"
+    },
+    {
+      "latin": "digitō mōnstrāre",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "point out with the finger",
+      "register": "vōx plērumque poētica: Hor., Pers.",
+      "evidence": [
+        "Hor. S. 2.8.26: <span lang=\"la\">digitō</span> (Lewis &amp; Short)",
+        "Hor. C. 4.3.22: <span lang=\"la\">quod mōnstror digitō praetereuntium</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Of showing someone a thing by pointing; in the passive, <span lang=\"la\">digitō mōnstrārī</span>, to be pointed out, that is, to be famous."
     }
   ],
   "phrases": [
@@ -30,10 +44,21 @@
       "latin": "Theodōrus pittam cum cucurbitulīs, melongēnīs, piperītidibus rubrīs poposcit, nōn per patrem sed ipse, digitō in imāginem intentō.",
       "english": "Theo asked for the pitta with courgettes, aubergines, and red peppers, not through Dad but himself, pointing at the picture.",
       "source": "Libellus VI, <span lang=\"la\">Reditus: per Alpēs domum</span>"
+    },
+    {
+      "latin": "quod mōnstror digitō praetereuntium",
+      "english": "that passers-by point me out with their fingers",
+      "source": "Hor. C. 4.3.22 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "In hunc intende digitum, hic lēnōst.",
+      "english": "Point your finger at this one: he’s the pimp.",
+      "source": "Plaut. Ps. 4.7.45 (Lewis &amp; Short)"
     }
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/intendo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: intendo</a>",
+    "<a href=\"https://logeion.uchicago.edu/monstro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: monstro</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 98.",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author."
   ],

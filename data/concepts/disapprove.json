@@ -19,6 +19,18 @@
         "Traupman 304"
       ],
       "comment": "Traupman prints <span lang=\"la\">improbrāre</span>, apparently a misprint for <span lang=\"la\">improbāre</span>."
+    },
+    {
+      "latin": "condemnō, condemnāre, condemnāvī, condemnātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "condemn, blame (a person or an act)",
+      "grammar": "verb, first conjugation; the person in the accusative, the fault in the genitive",
+      "evidence": [
+        "Cic. N.D. 2.73: <span lang=\"la\">ceterōs causā incognitā condemnātis</span> (Lewis &amp; Short)",
+        "Caes. BG 7.19: <span lang=\"la\">aliquem summae inīquitātis</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Stronger than <span lang=\"la\">improbāre</span>: to find someone guilty of a fault outside a court, as a court finds him guilty of a crime (see condemn)."
     }
   ],
   "phrases": [
@@ -26,10 +38,18 @@
       "latin": "ego ista studia nōn improbō, moderāta modo sint",
       "english": "I don't disapprove of those pursuits, as long as they are kept within bounds.",
       "source": "Cic. de Or. 2.156"
+    },
+    {
+      "latin": "vestra amātis; ceterōs causā incognitā condemnātis",
+      "english": "you love your own ideas and condemn everyone else’s without a hearing",
+      "source": "Cic. N.D. 2.73 (Lewis &amp; Short)"
     }
   ],
+  "related": [
+    "condemn"
+  ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/improbo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: improbo</a>",
+    "<a href=\"https://logeion.uchicago.edu/improbo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: improbo</a> · <a href=\"https://logeion.uchicago.edu/condemno\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: condemno</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 304.",
     "Cicero, <em>De oratore</em> 2.156."
   ],

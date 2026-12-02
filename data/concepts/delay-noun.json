@@ -1,0 +1,69 @@
+{
+  "id": "delay-noun",
+  "english": "delay",
+  "sense": "a holding up, a wait",
+  "pos": "noun",
+  "also": [
+    "without delay",
+    "sorry for the delay",
+    "hold-up",
+    "postponement"
+  ],
+  "domain": "tempus",
+  "terms": [
+    {
+      "latin": "mora, morae f.",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "a delay, a holding up",
+      "evidence": [
+        "Caes. BC 3.75: <span lang=\"la\">moram ad īnsequendum intulit</span> (Lewis &amp; Short)",
+        "Cic. Mil. 54: <span lang=\"la\">mora aut tergiversātiō</span> (Lewis &amp; Short)"
+      ],
+      "comment": "<span lang=\"la\">Sine morā</span>, without delay; <span lang=\"la\">moram facere</span> (+ dat.) or <span lang=\"la\">afferre, inferre, interpōnere</span>, to cause a delay; <span lang=\"la\">per mē nūlla est mora</span>, I am not holding things up. Short <span lang=\"la\">o</span>: <span lang=\"la\">mōra</span> are blackberries."
+    },
+    {
+      "latin": "dīlātiō, dīlātiōnis f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a putting off, postponement",
+      "evidence": [
+        "Liv. 21.52: <span lang=\"la\">alter nūllam dīlātiōnem patiēbātur</span> (Lewis &amp; Short)",
+        "Cic. Phil. 3.2: <span lang=\"la\">temporis</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Of a thing put off to a later time (see put off), where <span lang=\"la\">mora</span> is any holding up."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "per mē nūlla est mora",
+      "english": "there’s no delay on my part",
+      "source": "Ter. And. 3.4.14 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "quod ego, ut dēbuī, sine morā fēcī",
+      "english": "which I did at once, as I ought",
+      "source": "Cic. ad Brut. 1.18.1 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "moram ad īnsequendum intulit",
+      "english": "it held up the pursuit",
+      "source": "Caes. BC 3.75 (Lewis &amp; Short)"
+    }
+  ],
+  "related": [
+    "delay-linger",
+    "put-off",
+    "immediate-time",
+    "keep-someone-waiting",
+    "delayed-flight"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/mora\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: mora</a> · <a href=\"https://logeion.uchicago.edu/dilatio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dilatio</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

@@ -26,6 +26,24 @@
         "Traupman 131",
         "Traupman 71, 167, 174"
       ]
+    },
+    {
+      "latin": "forum, forī n.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "market, market-place (as a place for buying and selling)",
+      "evidence": [
+        "Varr. LL 5.145: <span lang=\"la\">quae vēndere vellent quō cōnferrent, forum appellārunt</span> (Lewis &amp; Short)",
+        "Sall. Jug. 47.1: <span lang=\"la\">forum rērum vēnālium</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The market as a place, named by what was sold there (<span lang=\"la\">forum holitōrium</span>, <span lang=\"la\">forum piscārium</span>); <span lang=\"la\">mercātus</span> is rather the market as an event, a fair, and <span lang=\"la\">macellum</span> the provisions market."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "forum rērum vēnālium tōtīus rēgnī maximē celebrātum",
+      "english": "the busiest market for goods in the whole kingdom",
+      "source": "Sall. Jug. 47.1 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -38,16 +56,16 @@
     "seller"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/mercatus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: mercatus</a> · <a href=\"https://logeion.uchicago.edu/macellum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: macellum</a>",
+    "<a href=\"https://logeion.uchicago.edu/mercatus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: mercatus</a> · <a href=\"https://logeion.uchicago.edu/macellum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: macellum</a> · <a href=\"https://logeion.uchicago.edu/forum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: forum</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 71, 128, 131, 167, 174."
-  ],
-  "replaces": [
-    "entry-225",
-    "libelli-225"
   ],
   "review": {
     "status": "draft",
     "date": "2026-11-12",
     "by": "Claude"
-  }
+  },
+  "replaces": [
+    "entry-225",
+    "libelli-225"
+  ]
 }

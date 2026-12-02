@@ -17,14 +17,27 @@
       "latin": "tribuō, tribuere, tribuī, tribūtum",
       "status": "recommended",
       "period": "classical",
-      "gloss": "allot, assign, bestow; grant, pay (thanks, honour)",
+      "gloss": "allot, assign, bestow; grant, pay (thanks, honour); attribute (to)",
       "grammar": "verb, third conjugation; the thing in the accusative, the person in the dative",
       "evidence": [
         "Cic. Off. 1.14: <span lang=\"la\">in tribuendō suum cuique</span> (Lewis &amp; Short)",
         "Cic. Imp. Pomp. 52: <span lang=\"la\">sī ūnī omnia tribuenda sint</span> (Lewis &amp; Short)",
-        "Caes. BC 3.4 (Lewis &amp; Short)"
+        "Caes. BG 5.7: <span lang=\"la\">quod tantum dignitātis cīvitātī Aeduae tribuerat</span> (Lewis &amp; Short)",
+        "Cic. Att. 3.4: <span lang=\"la\">miseriae nostrae potius quam incōnstantiae tribuere</span> (Lewis &amp; Short)"
       ],
       "comment": "From <span lang=\"la\">tribus</span>, properly to deal out by tribes (Lewis &amp; Short). Of rewards and gifts, and of thanks, pardon, honour, and credit."
+    },
+    {
+      "latin": "dōnō, dōnāre, dōnāvī, dōnātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "present (someone) with, reward with (an honour, citizenship)",
+      "grammar": "verb, first conjugation: the person in the accusative, the gift in the ablative (aliquem aliquā rē)",
+      "evidence": [
+        "Cic. Verr. 2.3.80: <span lang=\"la\">aliquem ānulō aureō</span> (Lewis &amp; Short)",
+        "Caes. BG 1.47.4: <span lang=\"la\">cīvitāte</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Unlike <span lang=\"la\">tribuō</span>, which takes the thing given as its object, <span lang=\"la\">dōnō</span> here takes the person: <span lang=\"la\">aliquem cīvitāte dōnāre</span>, to make someone a citizen."
     }
   ],
   "phrases": [
@@ -32,6 +45,11 @@
       "latin": "in tribuendō suum cuique",
       "english": "in giving each his own",
       "source": "Cic. Off. 1.14 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "meritōs in proeliīs mōre mīlitiae dōnat",
+      "english": "he rewards those who had earned it in battle, in the soldiers’ way",
+      "source": "Sall. J. 54.1 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -40,7 +58,7 @@
     "give"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/tribuo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: tribuo</a>"
+    "<a href=\"https://logeion.uchicago.edu/tribuo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: tribuo</a> · <a href=\"https://logeion.uchicago.edu/dono\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dono</a>"
   ],
   "review": {
     "status": "draft",

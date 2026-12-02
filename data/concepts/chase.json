@@ -11,9 +11,12 @@
   "domain": "ludi",
   "terms": [
     {
-      "latin": "persequor, persequī",
+      "latin": "persequor, persequī, persecūtus sum",
       "status": "recommended",
-      "period": "classical"
+      "period": "classical",
+      "evidence": [
+        "Caes. BG 7.67: <span lang=\"la\">fugientēs ūsque ad flūmen persequuntur</span> (Lewis &amp; Short)"
+      ]
     },
     {
       "latin": "cōnsector, cōnsectārī, cōnsectātus sum",
@@ -32,6 +35,18 @@
       "evidence": [
         "Plaut. Pers. 2.1.5: <span lang=\"la\">equidem tē jam sector quīntum hunc annum</span> (Lewis &amp; Short)"
       ]
+    },
+    {
+      "latin": "īnsequor, īnsequī, īnsecūtus sum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "pursue, press hard on (an enemy, someone fleeing)",
+      "grammar": "verb, third conjugation, deponent, with the accusative",
+      "evidence": [
+        "Liv. 26.6.7: <span lang=\"la\">ad hostem īnsequendum</span> (Lewis &amp; Short)",
+        "Cic. Phil. 2.21: <span lang=\"la\">aliquem gladiō strictō</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Going after someone who is ahead or running away, as Caesar and Livy say of an enemy."
     }
   ],
   "phrases": [
@@ -44,6 +59,11 @@
       "latin": "equidem tē jam sector quīntum hunc annum",
       "english": "why, I have been running after you for five years now",
       "source": "Plaut. Pers. 2.1.5 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "Leporēs duo quī īnsequitur, is neutrum capit.",
+      "english": "Whoever chases two hares catches neither.",
+      "source": "Ps.-Publil. L 3"
     }
   ],
   "related": [
@@ -55,7 +75,8 @@
     "<a href=\"https://logeion.uchicago.edu/consector\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: consector</a>",
     "<a href=\"https://www.alatius.com/ls/index.php?l=persequor\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: persequor</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 330.",
-    "<a href=\"https://logeion.uchicago.edu/sector\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sector</a>"
+    "<a href=\"https://logeion.uchicago.edu/sector\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sector</a>",
+    "<a href=\"https://logeion.uchicago.edu/insequor\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: insequor</a>"
   ],
   "review": {
     "status": "draft",

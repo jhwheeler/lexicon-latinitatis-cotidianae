@@ -22,7 +22,7 @@
         "Catull. 4.1",
         "Traupman 376"
       ],
-      "comment": "The everyday word for seeing with the eyes, and also for seeing to something (<span lang=\"la\">vidē ut</span>), and for understanding (see I get it). The passive <span lang=\"la\">videor</span> is “seem” (see seem)."
+      "comment": "The everyday word for seeing with the eyes, and also for seeing to something (<span lang=\"la\">vidē ut</span>), and for understanding (see understand). The passive <span lang=\"la\">videor</span> is “seem” (see seem)."
     },
     {
       "latin": "cernō, cernere, crēvī, crētum",
@@ -30,7 +30,8 @@
       "period": "classical",
       "gloss": "make out, see clearly",
       "evidence": [
-        "Lewis &amp; Short s.v. <span lang=\"la\">videō</span>: <span lang=\"la\">syn. cernō</span>"
+        "Ter. Ad. 3.3.85: <span lang=\"la\">sī satis cernō, is hercle'st</span> (Lewis &amp; Short)",
+        "Cic. Ac. 2.80: <span lang=\"la\">ego Catulī Cūmānum ex hōc locō cernō, Pompejānum nōn cernō</span> (Lewis &amp; Short)"
       ],
       "comment": "Seeing something distinctly, picking it out from what is around it; its perfect <span lang=\"la\">crēvī</span> sounds like the perfect of <span lang=\"la\">crēscō</span>, so in speech prefer <span lang=\"la\">vīdī</span>."
     },
@@ -40,11 +41,24 @@
       "period": "classical",
       "gloss": "catch sight of",
       "evidence": [
-        "Ter., Cic., Caes. (Lewis &amp; Short)",
+        "Caes. BG 4.12: <span lang=\"la\">ubi prīmum nostrōs equitēs cōnspexērunt</span> (Lewis &amp; Short)",
+        "Plaut. Curc. 274: <span lang=\"la\">Prō dī immortālēs, quem cōnspiciō? quis illic est?</span>",
         "Traupman 287",
         "Traupman 379"
       ],
       "comment": "Getting a sight of someone or something, often suddenly: “there he is!”"
+    },
+    {
+      "latin": "aspiciō, aspicere, aspexī, aspectum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "catch sight of, spot",
+      "evidence": [
+        "Ter. And. 1.1.91: <span lang=\"la\">forte ūnam aspiciō adulēscentulam</span> (Lewis &amp; Short)",
+        "Plaut. Am. 1.1.164: <span lang=\"la\">periī, sī mē aspexerit</span> (Lewis &amp; Short)",
+        "Cic. Div. 1.73: <span lang=\"la\">equum alacrem laetus aspexit</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Its main sense is “look at”; in the perfect and in narrative it is often “get a sight of, spot”, as <span lang=\"la\">cōnspiciō</span> is."
     }
   ],
   "phrases": [
@@ -67,6 +81,11 @@
       "latin": "revidēre",
       "english": "to see again",
       "source": "Traupman 376"
+    },
+    {
+      "latin": "forte ūnam aspiciō adulēscentulam",
+      "english": "by chance I catch sight of a young woman",
+      "source": "Ter. And. 1.1.91 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -75,10 +94,11 @@
     "seem",
     "appear",
     "i-get-it",
+    "understand",
     "meet"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/video\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: video</a> · <a href=\"https://logeion.uchicago.edu/cerno\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cerno</a> · <a href=\"https://logeion.uchicago.edu/conspicio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: conspicio</a>",
+    "<a href=\"https://logeion.uchicago.edu/video\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: video</a> · <a href=\"https://logeion.uchicago.edu/cerno\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cerno</a> · <a href=\"https://logeion.uchicago.edu/conspicio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: conspicio</a> · <a href=\"https://logeion.uchicago.edu/aspicio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: aspicio</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 287, 376, 379."
   ],
   "review": {

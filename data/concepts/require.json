@@ -64,13 +64,24 @@
       ]
     },
     {
-      "latin": "dēsīderō, dēsīderāre",
+      "latin": "dēsīderō, dēsīderāre, dēsīderāvī, dēsīderātum",
       "status": "alternative",
       "period": "classical",
       "gloss": "need, feel the want of",
       "evidence": [
         "Traupman 350"
       ]
+    },
+    {
+      "latin": "poscō, poscere, poposcī",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "call for, require (of a situation or a need)",
+      "evidence": [
+        "Caes. BG 7.1: <span lang=\"la\">quod rēs poscere vidēbātur</span> (Lewis &amp; Short)",
+        "Caes. BG 4.2: <span lang=\"la\">cum ūsus poscit</span> (Lewis &amp; Short)"
+      ],
+      "comment": "With a thing as subject: <span lang=\"la\">rēs, ūsus, negōtium poscit</span>."
     }
   ],
   "phrases": [
@@ -103,6 +114,11 @@
       "latin": "multa exigere",
       "english": "to be demanding",
       "source": "Traupman 302"
+    },
+    {
+      "latin": "quod rēs poscere vidēbātur",
+      "english": "as the situation seemed to require",
+      "source": "Caes. BG 7.1 (Lewis &amp; Short s.v. <span lang=\"la\">poscō</span>)"
     }
   ],
   "related": [
@@ -111,7 +127,7 @@
     "lack"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/requiro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: requiro</a> · <a href=\"https://logeion.uchicago.edu/opus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: opus</a> · <a href=\"https://logeion.uchicago.edu/postulo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: postulo</a> · <a href=\"https://logeion.uchicago.edu/egeo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: egeo</a>",
+    "<a href=\"https://logeion.uchicago.edu/requiro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: requiro</a> · <a href=\"https://logeion.uchicago.edu/opus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: opus</a> · <a href=\"https://logeion.uchicago.edu/postulo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: postulo</a> · <a href=\"https://logeion.uchicago.edu/egeo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: egeo</a> · <a href=\"https://logeion.uchicago.edu/posco\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: posco</a>",
     "Terence’s <em>Andria</em> and <em>Adelphoe</em> (Parry numbers the line 997) and Cicero’s <em>Laelius</em>.",
     "<a href=\"https://logeion.uchicago.edu/opus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: opus</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 69, 104, 302, 350."

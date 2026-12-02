@@ -1,0 +1,65 @@
+{
+  "id": "cant-help",
+  "english": "can’t help",
+  "sense": "be unable not to do something",
+  "pos": "phrase",
+  "also": [
+    "cannot help",
+    "can’t help doing",
+    "I couldn’t help telling you",
+    "I can’t help it",
+    "can’t but",
+    "cannot but"
+  ],
+  "domain": "verba",
+  "terms": [
+    {
+      "latin": "facere nōn possum quīn",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "I can’t help (doing), I can’t keep from (doing)",
+      "grammar": "phrase: with quīn and the subjunctive",
+      "evidence": [
+        "Cic. Fam. 6.13.1: <span lang=\"la\">facere nōn potuī quīn tibi sententiam dēclārārem meam</span> (Lewis &amp; Short s.v. <span lang=\"la\">possum</span>)",
+        "Cic. Att. 8.14.1: <span lang=\"la\">ut nihil ad tē dem litterārum, facere nōn possum</span> (Lewis &amp; Short s.v. <span lang=\"la\">possum</span>)"
+      ],
+      "comment": "Also without <span lang=\"la\">facere</span>: <span lang=\"la\">nōn possum quīn exclāmem</span>, “I can’t help crying out” (Plaut. Trin. 3.2.79, Lewis &amp; Short). Or with an <span lang=\"la\">ut</span>-clause: <span lang=\"la\">ut nihil ad tē dem litterārum, facere nōn possum</span>, “I can’t bring myself to send you no letter”, that is, I can’t help writing (Cic. Att. 8.14.1)."
+    },
+    {
+      "latin": "nōn possum nōn",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "I can’t but, I can’t help (doing)",
+      "grammar": "phrase: with the infinitive",
+      "evidence": [
+        "Cic. Fam. 1.9.26: <span lang=\"la\">aequitātem tuam nōn potuī nōn probāre</span> (Lewis &amp; Short s.v. <span lang=\"la\">possum</span>)",
+        "Cic. Fam. 5.14.2: <span lang=\"la\">nōn possum tē nōn accūsāre</span> (Lewis &amp; Short s.v. <span lang=\"la\">possum</span>)"
+      ],
+      "comment": "The two negatives make a strong positive: “I must, I am bound to”."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "facere nōn potuī quīn tibi sententiam dēclārārem meam",
+      "english": "I couldn’t help letting you know what I think",
+      "source": "Cic. Fam. 6.13.1 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "nōn possum tē nōn accūsāre",
+      "english": "I can’t help finding fault with you",
+      "source": "Cic. Fam. 5.14.2 (Lewis &amp; Short)"
+    }
+  ],
+  "related": [
+    "laugh",
+    "able"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/possum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: possum</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

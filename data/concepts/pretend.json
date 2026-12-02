@@ -35,9 +35,22 @@
   "domain": "ludi",
   "terms": [
     {
-      "latin": "fingō, fingere",
+      "latin": "fingō, fingere, fīnxī, fictum",
       "status": "recommended",
       "period": "classical"
+    },
+    {
+      "latin": "simulō, simulāre, simulāvī, simulātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "pretend (that), make out, feign",
+      "grammar": "verb, first conjugation; with the accusative and infinitive, or an accusative (aegrum simulāre, to pretend to be ill)",
+      "evidence": [
+        "Ter. Hec. 184: <span lang=\"la\">simulat sē ad mātrem accersī ad rem dīvīnam</span>",
+        "Caes. BG 4.4: <span lang=\"la\">illī revertī sē in suās sēdēs simulāvērunt</span> (Lewis &amp; Short)",
+        "Liv. 25.8.12: <span lang=\"la\">Hannibal aegrum simulābat</span> (Lewis &amp; Short)"
+      ],
+      "comment": "To pretend that something is so which is not, in earnest, to deceive; its opposite is <span lang=\"la\">dissimulāre</span>. For make-believe in play, <span lang=\"la\">fingere</span> and <span lang=\"la\">agere</span>."
     },
     {
       "latin": "dissimulō, dissimulāre, dissimulāvī, dissimulātum",
@@ -86,6 +99,11 @@
       "latin": "Assimulābō quasi nunc exeam.",
       "english": "I’ll pretend I’m just going out.",
       "source": "Ter. Eun. 3.2.8 (Lewis &amp; Short s.v. <span lang=\"la\">quasi</span>)"
+    },
+    {
+      "latin": "Hannibal aegrum simulābat",
+      "english": "Hannibal pretended to be ill",
+      "source": "Liv. 25.8.12 (Lewis &amp; Short)"
     },
     {
       "latin": "adsimulāre quasi (+ subj.)",
@@ -149,7 +167,7 @@
   ],
   "sources": [
     "<a href=\"https://www.alatius.com/ls/index.php?l=fingo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: fingo</a> · <a href=\"https://logeion.uchicago.edu/ago\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: ago</a>",
-    "<a href=\"https://logeion.uchicago.edu/dissimulo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dissimulo</a> · <a href=\"https://logeion.uchicago.edu/assimulo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: assimulo</a>",
+    "<a href=\"https://logeion.uchicago.edu/dissimulo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dissimulo</a> · <a href=\"https://logeion.uchicago.edu/assimulo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: assimulo</a> · <a href=\"https://logeion.uchicago.edu/simulo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: simulo</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 106, 343.",
     "Horace, <em>Epistles</em> 1.1.59–60.",
     "Suetonius, <em>Nero</em> 35.5.",

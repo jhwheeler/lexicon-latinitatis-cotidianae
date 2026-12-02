@@ -14,7 +14,8 @@
       "status": "recommended",
       "period": "classical",
       "evidence": [
-        "L&amp;S"
+        "Cic. Att. 2.15.3: <span lang=\"la\">ut in Formiānō tibi praestōler</span> (Lewis &amp; Short)",
+        "Ter. Eun. 5.5.5: <span lang=\"la\">quem praestōlāre, Parmenō?</span> (Lewis &amp; Short)"
       ]
     },
     {
@@ -27,6 +28,16 @@
         "Ter. And. 523: <span lang=\"la\">ibi mē opperīre</span>"
       ],
       "comment": "The usual comic word for waiting; Cicero has it too."
+    },
+    {
+      "latin": "exspectō, exspectāre, exspectāvī, exspectātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "wait for, await",
+      "evidence": [
+        "Plaut. Bacch. 5.2.86: <span lang=\"la\">īte intrō, fīliī vōs exspectant intus</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The ordinary verb in every period; it also means to expect (see wait)."
     }
   ],
   "phrases": [
@@ -36,16 +47,22 @@
       "source": "Plaut. Asin. 827b"
     },
     {
+      "latin": "īte intrō, fīliī vōs exspectant intus",
+      "english": "go inside: your sons are waiting for you indoors",
+      "source": "Plaut. Bacch. 5.2.86 (Lewis &amp; Short)"
+    },
+    {
       "latin": "Hīc in statiōne autoraedam longam opperiēmur.",
       "english": "We’ll wait for the bus here at the stop.",
       "source": "composed"
     }
   ],
   "related": [
-    "waiting-room"
+    "waiting-room",
+    "wait"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/praestolor\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: praestolor</a> · <a href=\"https://logeion.uchicago.edu/opperior\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: opperior</a>",
+    "<a href=\"https://logeion.uchicago.edu/praestolor\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: praestolor</a> · <a href=\"https://logeion.uchicago.edu/opperior\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: opperior</a> · <a href=\"https://logeion.uchicago.edu/exspecto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: exspecto</a>",
     "Plautus, <em>Asinaria</em> 827b. Terence, <em>Andria</em> 523."
   ],
   "review": {

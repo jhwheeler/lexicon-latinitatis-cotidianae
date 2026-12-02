@@ -21,7 +21,11 @@
       "latin": "colligō, colligere, collēgī, collēctum",
       "status": "recommended",
       "period": "classical",
-      "gloss": "gather"
+      "gloss": "gather",
+      "evidence": [
+        "Caes. BG 3.18: <span lang=\"la\">sarmenta virgultaque</span> (Lewis &amp; Short)",
+        "Ter. Ad. 5.3.62: <span lang=\"la\">stipulam</span> (Lewis &amp; Short)"
+      ]
     },
     {
       "latin": "cōgō, cōgere, coēgī, coāctum",
@@ -47,6 +51,18 @@
         "Suet. Cal. 46: <span lang=\"la\">ut conchās legerent</span>"
       ],
       "comment": "The verb for picking things up off the ground one at a time; see also “pick”."
+    },
+    {
+      "latin": "in ūnum locum cōnferre",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "bring together into one place",
+      "grammar": "phrase: cōnferō, cōnferre, contulī, collātum, with the things in the accusative",
+      "evidence": [
+        "Caes. BG 1.24: <span lang=\"la\">sarcinās in ūnum locum</span> (Lewis &amp; Short s.v. <span lang=\"la\">cōnferō</span>)",
+        "Col. 1.6.7: <span lang=\"la\">quō omne rūsticum īnstrūmentum</span> (Lewis &amp; Short s.v. <span lang=\"la\">cōnferō</span>)"
+      ],
+      "comment": "Of putting things together in one place, as baggage or tools; <span lang=\"la\">colligere</span> is gathering them up."
     }
   ],
   "phrases": [
@@ -79,6 +95,11 @@
       "latin": "repente ut conchās legerent galeāsque et sinūs replērent imperāvit",
       "english": "suddenly he ordered them to collect shells and fill their helmets and the folds of their clothes",
       "source": "Suet. Cal. 46"
+    },
+    {
+      "latin": "impedīmenta in ūnum locum contulērunt",
+      "english": "they brought the baggage together in one place",
+      "source": "Caes. BG 1.24 (Lewis &amp; Short s.v. <span lang=\"la\">impedīmentum</span>)"
     }
   ],
   "related": [
@@ -91,7 +112,8 @@
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 33, 107, 320.",
     "<a href=\"https://logeion.uchicago.edu/charta\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: charta</a>",
     "Cicero, <em>De oratore</em> 2.22.",
-    "Suetonius, <em>Caligula</em> 46."
+    "Suetonius, <em>Caligula</em> 46.",
+    "<a href=\"https://logeion.uchicago.edu/confero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: confero</a> · <a href=\"https://logeion.uchicago.edu/impedimentum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: impedimentum</a>"
   ],
   "review": {
     "status": "draft",

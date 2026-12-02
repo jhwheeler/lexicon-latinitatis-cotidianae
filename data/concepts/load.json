@@ -9,7 +9,24 @@
       "latin": "onerō, onerāre, onerāvī, onerātum",
       "status": "recommended",
       "period": "classical",
-      "comment": "An ancient verb used for toy vehicles."
+      "gloss": "load (a cart, a ship, an animal)",
+      "evidence": [
+        "Caes. BG 5.1: <span lang=\"la\">ad celeritātem onerandī</span> (Lewis &amp; Short)",
+        "Verg. G. 1.273–274: <span lang=\"la\">costās agitātor asellī vīlibus aut onerat pōmīs</span>"
+      ],
+      "comment": "The vehicle or animal is the object and the load is in the ablative: <span lang=\"la\">nāvim magnam multīs mercibus</span> (<span lang=\"la\">onerāre</span>), load a big ship with many goods (Plaut. Men. 25, Lewis &amp; Short)."
+    },
+    {
+      "latin": "impōnō, impōnere, imposuī, impositum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "put (people or goods) on board, load into (a ship or a cart)",
+      "grammar": "verb, third conjugation: what is loaded in the accusative, with in and the accusative of the ship or vehicle",
+      "evidence": [
+        "Caes. BC 3.103.1: <span lang=\"la\">aeris magnō pondere in nāvēs impositō</span> (Lewis &amp; Short)",
+        "Caes. BC 3.14.1: <span lang=\"la\">legiōnēs equitēsque Brundisiī in nāvēs</span> (Lewis &amp; Short)"
+      ],
+      "comment": "<span lang=\"la\">Onerō</span> takes the vehicle or the animal as its object (load the cart); <span lang=\"la\">impōnō</span> takes the people or things put into it (load the bags into the cart)."
     }
   ],
   "phrases": [
@@ -17,6 +34,11 @@
       "latin": "saepe oleō tardī costās agitātor asellī vīlibus aut onerat pōmīs",
       "english": "Often the driver of a slow donkey loads its flanks with oil or cheap fruit.",
       "source": "Verg. G. 1.273–274"
+    },
+    {
+      "latin": "cum Crassus exercitum Brundisiī impōneret",
+      "english": "when Crassus was putting his army on board at Brundisium",
+      "source": "Cic. Div. 2.84 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -26,7 +48,8 @@
   ],
   "sources": [
     "<a href=\"https://www.alatius.com/ls/index.php?l=onero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: onero</a>",
-    "Vergil, <em>Georgica</em> 1.273–274."
+    "Vergil, <em>Georgica</em> 1.273–274.",
+    "<a href=\"https://logeion.uchicago.edu/impono\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: impono</a>"
   ],
   "review": {
     "status": "draft",

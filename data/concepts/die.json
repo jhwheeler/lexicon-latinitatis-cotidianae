@@ -101,7 +101,8 @@
       "gloss": "meet (one’s day, death): die; go to meet, go round",
       "evidence": [
         "Nep. Milt. 7.6: <span lang=\"la\">diem suprēmum</span> (Lewis &amp; Short)",
-        "Cic. Phil. 5.48 (Lewis &amp; Short)"
+        "Cic. Phil. 5.48 (Lewis &amp; Short)",
+        "Plaut. Men. 62: <span lang=\"la\">quom ipse obiit diem</span>"
       ]
     },
     {
@@ -110,9 +111,34 @@
       "period": "classical",
       "gloss": "perish, be lost, come to nothing; die",
       "evidence": [
-        "Caes. BG 5.30: <span lang=\"la\">aut ferrō aut famē interīre</span> (Lewis &amp; Short)",
+        "Caes. BG 5.30: <span lang=\"la\">aut ferrō aut famē interīre</span> (Lewis &amp; Short s.v. <span lang=\"la\">ferrum</span>)",
+        "Cic. ND 3.14: <span lang=\"la\">nōn intellegō, quōmodo, calōre exstīnctō, corpora intereant</span> (Lewis &amp; Short)",
         "Ov. Met. 2.305 (Lewis &amp; Short)"
       ]
+    },
+    {
+      "latin": "pereō, perīre, periī, peritum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "perish, lose one’s life (by hunger, illness, shipwreck, violence)",
+      "evidence": [
+        "Cic. Cat. 2.21: <span lang=\"la\">sī vīvere honestē nōn possunt, perīre turpiter velint</span> (Lewis &amp; Short)",
+        "Cic. Deiot. 25: <span lang=\"la\">naufragiō</span> (Lewis &amp; Short)",
+        "Hor. Ep. 1.7.86: <span lang=\"la\">morbō</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Dying before one’s time, often violently; the cause goes in the ablative (<span lang=\"la\">famē, morbō, naufragiō perīre</span>). Its exclamation <span lang=\"la\">Periī!</span> is “I’m done for!” (see I’m done for!)."
+    },
+    {
+      "latin": "ē vītā excēdere",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "depart this life, pass away",
+      "evidence": [
+        "Cic. Rep. 2.27: <span lang=\"la\">excessit ē vītā</span>",
+        "Cic. Fin. 3.60 (Lewis &amp; Short)",
+        "Cic. Tusc. 1.29: <span lang=\"la\">vītā</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Cicero’s usual gentle phrase, also <span lang=\"la\">vītā excēdere</span>; <span lang=\"la\">excēdere</span> alone for “die” is post-Augustan (Lewis &amp; Short)."
     }
   ],
   "phrases": [
@@ -145,6 +171,11 @@
       "latin": "omnia mūtantur, nihil interit",
       "english": "everything changes, nothing perishes",
       "source": "Ov. Met. 15.165"
+    },
+    {
+      "latin": "nōn intellegō, quamobrem, sī vīvere honestē nōn possunt, perīre turpiter velint",
+      "english": "I do not understand why, if they cannot live honourably, they want to die disgracefully",
+      "source": "Cic. Cat. 2.21 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -160,7 +191,8 @@
     "<a href=\"https://logeion.uchicago.edu/ebullio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: ebullio</a>",
     "<a href=\"https://logeion.uchicago.edu/letum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: letum</a>",
     "<a href=\"https://logeion.uchicago.edu/obeo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: obeo</a>",
-    "<a href=\"https://logeion.uchicago.edu/intereo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: intereo</a>"
+    "<a href=\"https://logeion.uchicago.edu/intereo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: intereo</a>",
+    "<a href=\"https://logeion.uchicago.edu/pereo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pereo</a> · <a href=\"https://logeion.uchicago.edu/excedo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: excedo</a>"
   ],
   "review": {
     "status": "draft",

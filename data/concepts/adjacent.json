@@ -28,6 +28,17 @@
       ]
     },
     {
+      "latin": "contingō, contingere, contigī, contāctum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "border on, reach as far as (of lands, places)",
+      "grammar": "verb, third conjugation, with the accusative or the dative",
+      "evidence": [
+        "Caes. BG 7.7: <span lang=\"la\">quī fīnēs Arvernōrum contingunt</span> (Lewis &amp; Short)",
+        "Caes. BG 1.38: <span lang=\"la\">ut rādīcēs montis ex utrāque parte rīpae flūminis contingant</span> (Lewis &amp; Short)"
+      ]
+    },
+    {
       "latin": "conterminus, contermina, conterminum",
       "status": "alternative",
       "period": "classical",
@@ -48,20 +59,24 @@
       "period": "classical",
       "gloss": "joined, adjoining",
       "evidence": [
+        "Ov. Tr. 4.10.110: <span lang=\"la\">jūncta pharetrātīs Sarmatis ōra Getīs</span> (Lewis &amp; Short s.v. <span lang=\"la\">jungō</span>)",
+        "Front. Strat. 2.5.6: <span lang=\"la\">quibus (campīs) jūnctae palūdēs erant</span> (Lewis &amp; Short s.v. <span lang=\"la\">jungō</span>)",
         "Traupman 202: adjoining nations, <span lang=\"la\">jūnctae nātiōnēs</span>",
         "Traupman 269"
-      ]
+      ],
+      "comment": "Of lands lying next to one another the participle is poetic and post-Augustan (Ovid, Velleius, Frontinus)."
     },
     {
       "latin": "adjungor, adjungī, adjūnctus sum + dat.",
       "status": "alternative",
-      "period": "modern",
-      "gloss": "adjoin",
+      "period": "classical",
+      "gloss": "adjoin; adjūnctus, adjoining",
       "evidence": [
+        "Cic. Caec. 4: <span lang=\"la\">huic fundō continentia quaedam praedia et adjūncta mercātur</span> (Lewis &amp; Short)",
         "Traupman 202",
         "Traupman 268"
       ],
-      "comment": "We have found no classical instance of the passive of <span lang=\"la\">adjungō</span> for a place adjoining another; <span lang=\"la\">adjacēre</span> is the classical word."
+      "comment": "Chiefly the participle <span lang=\"la\">adjūnctus</span>, of land lying next to other land, which Lewis &amp; Short calls especially frequent of places (Cicero, Nepos, Curtius); <span lang=\"la\">adjacēre</span> is the plainer word."
     },
     {
       "latin": "fīnitimus, fīnitima, fīnitimum",
@@ -82,10 +97,8 @@
   "sources": [
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 202, 268, 269.",
     "<a href=\"https://logeion.uchicago.edu/adjaceo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: adjaceo</a>",
-    "<a href=\"https://logeion.uchicago.edu/conterminus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: conterminus</a>",
-    "<a href=\"https://logeion.uchicago.edu/jungo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: jungo</a>",
-    "<a href=\"https://logeion.uchicago.edu/adjungo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: adjungo</a>",
-    "<a href=\"https://logeion.uchicago.edu/finitimus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: finitimus</a> · <a href=\"https://logeion.uchicago.edu/conterminus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: conterminus</a> · <a href=\"https://logeion.uchicago.edu/jungo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: jungo</a> · <a href=\"https://logeion.uchicago.edu/adjungo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: adjungo</a>"
+    "<a href=\"https://logeion.uchicago.edu/finitimus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: finitimus</a> · <a href=\"https://logeion.uchicago.edu/conterminus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: conterminus</a> · <a href=\"https://logeion.uchicago.edu/jungo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: jungo</a> · <a href=\"https://logeion.uchicago.edu/adjungo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: adjungo</a>",
+    "<a href=\"https://logeion.uchicago.edu/contingo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: contingo</a>"
   ],
   "review": {
     "status": "draft",
@@ -97,6 +110,11 @@
       "latin": "jūncta cubicula",
       "english": "adjoining rooms",
       "source": "Traupman 269"
+    },
+    {
+      "latin": "paulātim deinde sē pandēns, quā contingit ulteriōrem Hispāniam",
+      "english": "then, widening little by little where it borders on Further Spain",
+      "source": "Plin. NH 3.29"
     }
   ]
 }

@@ -25,18 +25,38 @@
         "Traupman 259: you’re singing the same old tune, <span lang=\"la\">cantilēnam eandem canis</span>"
       ],
       "comment": "L&amp;S: <span lang=\"la\">cantilēna</span> is usually disparaging."
+    },
+    {
+      "latin": "cantō, cantāre, cantāvī, cantātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "keep telling, harp on, din into (someone)",
+      "grammar": "verb, first conjugation, with the accusative; ut + subjunctive for a warning",
+      "evidence": [
+        "Plaut. Trin. 2.2.12: <span lang=\"la\">haec diēs noctēs cantō, ut caveās</span> (Lewis &amp; Short)",
+        "Ter. Heaut. 2.3.19: <span lang=\"la\">harum mōrēs</span> (<span lang=\"la\">cantāre</span>) (Lewis &amp; Short)"
+      ],
+      "comment": "Said of what one repeats, often as a warning, to no effect: “how many times have I told you”."
     }
   ],
   "related": [
-    "song"
+    "song",
+    "how-many-times-do-i-have-to-tell-you"
   ],
   "sources": [
-    "<a href=\"https://logeion.org/cantilena\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cantilena</a>",
+    "<a href=\"https://logeion.org/cantilena\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cantilena</a> · <a href=\"https://logeion.uchicago.edu/canto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: canto</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 100, 259, 326."
   ],
   "review": {
     "status": "draft",
     "date": "2026-11-12",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "haec diēs noctēs cantō, ut caveās",
+      "english": "I keep telling you this day and night, so that you’ll watch out",
+      "source": "Plaut. Trin. 2.2.12 (Lewis &amp; Short)"
+    }
+  ]
 }

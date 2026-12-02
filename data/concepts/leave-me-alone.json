@@ -9,8 +9,22 @@
       "status": "recommended",
       "period": "classical",
       "evidence": [
+        "Plaut. Mil. 4.3.2; Plaut. Stich. 2.2.11 (Lewis &amp; Short)",
+        "Ter. Ad. 2.1.18: <span lang=\"la\">(omittere) mulierem</span>, to let go of the woman (Lewis &amp; Short)",
         "Traupman 102",
         "Traupman 338"
+      ],
+      "comment": "Literally “let go of me” (Lewis &amp; Short: let go, let loose; rare in this sense, perhaps not in Cicero); “leave me alone” is a stretch of it (see let me go)."
+    },
+    {
+      "latin": "Sine mē!",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "let me be, let me go",
+      "register": "vōx cōmica: Ter.",
+      "evidence": [
+        "Ter. Heaut. 1.1.38: <span lang=\"la\">Nē labōrā. — Sine mē.</span> (Lewis &amp; Short)",
+        "Ter. Ad. 3.2.23: <span lang=\"la\">quisquis es, sine mē</span> (Lewis &amp; Short)"
       ]
     }
   ],
@@ -19,12 +33,19 @@
     "stop-it"
   ],
   "sources": [
-    "<a href=\"https://logeion.org/omitto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: omitto</a>",
+    "<a href=\"https://logeion.org/omitto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: omitto</a> · <a href=\"https://logeion.uchicago.edu/sino\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sino</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 102, 338."
   ],
   "review": {
     "status": "draft",
     "date": "2026-11-09",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "quisquis es, sine mē",
+      "english": "whoever you are, let me go",
+      "source": "Ter. Ad. 3.2.23 (Lewis &amp; Short)"
+    }
+  ]
 }

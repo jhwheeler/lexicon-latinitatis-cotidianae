@@ -18,9 +18,13 @@
   "domain": "ludi",
   "terms": [
     {
-      "latin": "jaciō, jacere",
+      "latin": "jaciō, jacere, jēcī, jactum",
       "status": "recommended",
-      "period": "classical"
+      "period": "classical",
+      "evidence": [
+        "Cic. Mil. 15: <span lang=\"la\">lapidēs</span> (Lewis &amp; Short)",
+        "Caes. BG 7.24: <span lang=\"la\">āridam māteriam dē mūrō in aggerem</span> (Lewis &amp; Short)"
+      ]
     },
     {
       "latin": "conjiciō, conjicere, conjēcī, conjectum",
@@ -51,6 +55,18 @@
         "Ov. Tr. 4.2.50: <span lang=\"la\">jactātō flōre tegente viās</span> (Lewis &amp; Short)"
       ],
       "comment": "The frequentative of <span lang=\"la\">jaciō</span>: throwing things about again and again, which is what a child is told not to do."
+    },
+    {
+      "latin": "mittō, mittere, mīsī, missum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "throw, let fly (a ball, a weapon)",
+      "evidence": [
+        "Caes. B.C. 3.93: <span lang=\"la\">pīla</span> (Lewis &amp; Short)",
+        "Ov. Met. 11.8: <span lang=\"la\">hastam</span> (Lewis &amp; Short)",
+        "Sen. Ben. 2.17.4: <span lang=\"la\">audācius pilam mittēmus</span>"
+      ],
+      "comment": "Throwing to someone or at a mark; <span lang=\"la\">pilam mittere</span> is Seneca’s phrase for throwing the ball in a game of catch (see pass the ball)."
     }
   ],
   "phrases": [
@@ -98,6 +114,11 @@
       "latin": "Deucaliōn vacuum lapidēs jactāvit in orbem",
       "english": "Deucalion threw stones into the empty world",
       "source": "Verg. G. 1.62"
+    },
+    {
+      "latin": "sī cum exercitātō et doctō negōtium est, audācius pilam mittēmus",
+      "english": "if we are playing with a practised, skilful partner, we shall throw the ball more boldly",
+      "source": "Sen. Ben. 2.17.4"
     }
   ],
   "related": [
@@ -106,7 +127,7 @@
     "ball"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/conicio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: conicio</a> · <a href=\"https://logeion.uchicago.edu/emitto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: emitto</a> · <a href=\"https://logeion.uchicago.edu/jacto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: jacto</a>",
+    "<a href=\"https://logeion.uchicago.edu/jacio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: jacio</a> · <a href=\"https://logeion.uchicago.edu/conicio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: conicio</a> · <a href=\"https://logeion.uchicago.edu/emitto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: emitto</a> · <a href=\"https://logeion.uchicago.edu/jacto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: jacto</a> · <a href=\"https://logeion.uchicago.edu/mitto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: mitto</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 44, 339, 393.",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
     "Vergil, <em>Georgics</em> 1.62."

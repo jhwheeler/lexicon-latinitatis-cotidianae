@@ -24,15 +24,35 @@
         "Traupman 338"
       ],
       "comment": "From <span lang=\"la\">manus</span> and <span lang=\"la\">dō</span>, “put into someone’s hand” (Lewis &amp; Short). Not <span lang=\"la\">mandō, mandere</span>, to chew."
+    },
+    {
+      "latin": "permittō, permittere, permīsī, permissum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "leave (a matter, a decision) to someone, hand over",
+      "grammar": "verb, third conjugation: alicui aliquid",
+      "evidence": [
+        "Cic. Q. fr. 2.9.2: <span lang=\"la\">tōtum eī negōtium permīsī</span> (Lewis &amp; Short)",
+        "Caes. BC 1.36: <span lang=\"la\">(alicui) summam bellī administrandī</span> (Lewis &amp; Short)"
+      ],
+      "comment": "To hand a matter over to someone’s judgement or power, where <span lang=\"la\">mandō</span> gives a charge."
     }
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/mando\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: mando</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 102, 338."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 102, 338.",
+    "<a href=\"https://logeion.uchicago.edu/permitto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: permitto</a>"
   ],
   "review": {
     "status": "draft",
     "date": "2026-11-12",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "tōtum eī negōtium permīsī",
+      "english": "I left the whole business to him",
+      "source": "Cic. Q. fr. 2.9.2 (Lewis &amp; Short)"
+    }
+  ]
 }

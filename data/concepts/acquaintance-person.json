@@ -1,0 +1,60 @@
+{
+  "id": "acquaintance-person",
+  "english": "acquaintance",
+  "sense": "a person one knows",
+  "pos": "noun",
+  "also": [
+    "acquaintances",
+    "people one knows",
+    "someone I know",
+    "a friend of mine (an acquaintance)"
+  ],
+  "domain": "sermo",
+  "terms": [
+    {
+      "latin": "nōtus, nōtī m.",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "an acquaintance; in the plural, the people one knows",
+      "grammar": "noun, second declension, mostly in the plural (nōtī)",
+      "evidence": [
+        "Caes. BC 1.74.5: <span lang=\"la\">hī suōs nōtōs hospitēsque quaerēbant</span> (Lewis &amp; Short s.v. <span lang=\"la\">nōscō</span>)",
+        "Cic. Cael. 3 (Lewis &amp; Short s.v. <span lang=\"la\">nōscō</span>)",
+        "Hor. S. 1.1.85 (Lewis &amp; Short s.v. <span lang=\"la\">nōscō</span>)"
+      ],
+      "comment": "The participle of <span lang=\"la\">nōscō</span>, “known”, used as a noun."
+    },
+    {
+      "latin": "familiāris, familiāris m.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a close acquaintance, a friend of the house",
+      "evidence": [
+        "Cic. Fam. 3.1.2: <span lang=\"la\">biduō factus est mihi familiāris</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Someone one knows well, nearer to a friend than <span lang=\"la\">nōtus</span>."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "hī suōs nōtōs hospitēsque quaerēbant",
+      "english": "these looked for their acquaintances and their hosts",
+      "source": "Caes. BC 1.74.5 (Lewis &amp; Short)"
+    }
+  ],
+  "related": [
+    "acquaintance",
+    "friend",
+    "know-person",
+    "associate-partner"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/nosco\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: nosco</a>",
+    "<a href=\"https://logeion.uchicago.edu/familiaris\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: familiaris</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

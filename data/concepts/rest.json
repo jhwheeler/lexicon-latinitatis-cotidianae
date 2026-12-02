@@ -20,7 +20,11 @@
       "latin": "quiēscō, quiēscere, quiēvī, quiētum",
       "status": "recommended",
       "period": "classical",
-      "gloss": "rest, take a break"
+      "gloss": "rest, take a break",
+      "evidence": [
+        "Cic. Rep. 6.11: <span lang=\"la\">renovat prīstina bella, nec potest quiēscere</span> (Lewis &amp; Short)",
+        "Plaut. Mil. 2.2.59: <span lang=\"la\">numquam hodiē quiēscet</span> (Lewis &amp; Short)"
+      ]
     },
     {
       "latin": "requiēscō, requiēscere, requiēvī, requiētum",
@@ -41,6 +45,18 @@
         "Lucr. 6.1178: <span lang=\"la\">nec requiēs erat ūlla malī</span> (Lewis &amp; Short)",
         "Cic. Off. 2.6 (Lewis &amp; Short)"
       ]
+    },
+    {
+      "latin": "sē reficere",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "rest and get one’s strength back, recover (from toil, heat, or illness)",
+      "grammar": "phrase: reficiō, reficere, refēcī, refectum, with sē; what one recovers from with ex + abl.",
+      "evidence": [
+        "Caes. BG 3.5: <span lang=\"la\">sē ex labōre</span> (<span lang=\"la\">reficere</span>) (Lewis &amp; Short)",
+        "Cic. Q. fr. 3.1.1: <span lang=\"la\">ego ex magnīs calōribus in Arpīnātī mē refēcī</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Rest that restores one’s strength: of soldiers after their toil (Caesar), of anyone after heat or illness. The passive <span lang=\"la\">reficī</span> says the same."
     }
   ],
   "phrases": [
@@ -86,8 +102,13 @@
     },
     {
       "latin": "omnia dēpōne, corporī servī",
-      "english": "put everything aside and look after your body",
-      "source": "Cic. Fam. 16.4"
+      "english": "drop everything and look after your health",
+      "source": "Cic. Fam. 16.4.4"
+    },
+    {
+      "latin": "ego ex magnīs calōribus in Arpīnātī mē refēcī",
+      "english": "I got over the great heat at my place at Arpinum",
+      "source": "Cic. Q. fr. 3.1.1 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -103,6 +124,7 @@
     "<a href=\"https://logeion.org/quiesco\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: quiesco</a> · <a href=\"https://logeion.org/paulisper\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: paulisper</a>",
     "<a href=\"https://logeion.uchicago.edu/requiesco\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: requiesco</a>",
     "<a href=\"https://logeion.uchicago.edu/requies\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: requies</a>",
+    "<a href=\"https://logeion.uchicago.edu/reficio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: reficio</a>",
     "Plautus, <em>Mercator</em> 373; <em>Epidicus</em> 204–205.",
     "Cicero, <em>Letters to Friends</em> 16.4."
   ],

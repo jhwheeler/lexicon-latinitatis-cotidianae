@@ -1,0 +1,64 @@
+{
+  "id": "drown",
+  "english": "drown",
+  "pos": "verb",
+  "also": [
+    "be drowned",
+    "drowned",
+    "drowning",
+    "nearly drown",
+    "go under (in water)"
+  ],
+  "domain": "verba",
+  "terms": [
+    {
+      "latin": "mergō, mergere, mersī, mersum",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "drown (someone), sink; passive, drown, go under",
+      "grammar": "verb, third conjugation, transitive; passive mergī, to drown",
+      "evidence": [
+        "Verg. A. 6.348: <span lang=\"la\">nec mē deus aequore mersit</span> (Lewis &amp; Short)",
+        "Curt. 4.8.8: <span lang=\"la\">mersa nāvis omnēs dēstituit</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Latin says it with the verbs of sinking, above all in the passive: <span lang=\"la\">mergī</span>, “to go under”. The same verbs are said of ships (see plunge)."
+    },
+    {
+      "latin": "summergō (submergō), summergere, summersī, summersum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "sink, drown; passive, go under",
+      "grammar": "verb, third conjugation, transitive; most often passive",
+      "evidence": [
+        "Cic. Div. 1.73: <span lang=\"la\">summersus equus vorāginibus</span> (Lewis &amp; Short)",
+        "Liv. 24.8.13: <span lang=\"la\">aliquot procellīs summersī paene sumus</span> (Lewis &amp; Short)"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "nec mē deus aequore mersit",
+      "english": "nor did a god drown me in the sea",
+      "source": "Verg. A. 6.348 (Lewis &amp; Short s.v. <span lang=\"la\">mergō</span>)"
+    },
+    {
+      "latin": "aliquot procellīs summersī paene sumus",
+      "english": "we were nearly sunk by several storms",
+      "source": "Liv. 24.8.13 (Lewis &amp; Short s.v. <span lang=\"la\">summergō</span>)"
+    }
+  ],
+  "related": [
+    "plunge",
+    "dive-underwater",
+    "swim",
+    "die"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/mergo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: mergo</a> · <a href=\"https://logeion.uchicago.edu/summergo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: summergo</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

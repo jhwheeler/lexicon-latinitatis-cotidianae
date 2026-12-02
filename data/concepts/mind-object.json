@@ -69,6 +69,30 @@
       "evidence": [
         "Traupman 345: <span lang=\"la\">aegrē (molestē) ferre</span>"
       ]
+    },
+    {
+      "latin": "facile (aequō animō) patī",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "not mind, be content with",
+      "grammar": "phrase: patior, patī, passus sum, with an accusative and infinitive or an object",
+      "evidence": [
+        "Cic. Fam. 5.7.2: <span lang=\"la\">apud mē plūs officiī residēre facillimē patior</span> (Lewis &amp; Short)",
+        "Plaut. As. 2.2.108: <span lang=\"la\">quaesō aequō animō patitor</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The opposite, to mind, to take it badly: <span lang=\"la\">molestē, aegrē, inīquō animō patī</span> (<span lang=\"la\">perinīquō patiēbar animō tē ā mē dīgredī</span>, Cic. Fam. 12.18.1, Lewis &amp; Short)."
+    },
+    {
+      "latin": "nōn recūsō quōminus (quīn)",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "I don’t object to (someone doing something), I don’t mind if",
+      "grammar": "phrase: recūsō, recūsāre, recūsāvī, recūsātum, negated, with quōminus or quīn and the subjunctive",
+      "evidence": [
+        "Cic. Fin. 1.7: <span lang=\"la\">nec recūsābō, quōminus omnēs mea legant</span> (Lewis &amp; Short)",
+        "Cic. Ac. 2.7: <span lang=\"la\">nōn possumus, quīn aliī ā nōbīs dissentiant, recūsāre</span> (Lewis &amp; Short)"
+      ],
+      "comment": "For “I don’t mind” followed by a clause; <span lang=\"la\">nōn moror</span> stands alone."
     }
   ],
   "phrases": [
@@ -86,6 +110,16 @@
       "latin": "Nōn labōrō sī manēs, modo taceās.",
       "english": "I don’t mind if you stay, as long as you’re quiet.",
       "source": "Traupman 103"
+    },
+    {
+      "latin": "cōnsilium meum ā tē probārī … facile patior",
+      "english": "I am very content to have my plan approved by you",
+      "source": "Cic. Att. 15.2.2 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "nec recūsābō, quōminus omnēs mea legant",
+      "english": "nor shall I object to everyone reading what I write",
+      "source": "Cic. Fin. 1.7 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -95,9 +129,10 @@
     "mind-your-fingers"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/molestus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: molestus</a> · <a href=\"https://logeion.uchicago.edu/moror\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: moror</a>",
+    "<a href=\"https://logeion.uchicago.edu/molestus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: molestus</a> · <a href=\"https://logeion.uchicago.edu/moror\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: moror</a> · <a href=\"https://logeion.uchicago.edu/recuso\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: recuso</a>",
     "Ter. Eun. 460 and Cic. Clu. 168, Phil. 13.35.",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 103, 105, 345."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 103, 105, 345.",
+    "<a href=\"https://logeion.uchicago.edu/patior\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: patior</a>"
   ],
   "review": {
     "status": "draft",

@@ -1,0 +1,79 @@
+{
+  "id": "soak-up",
+  "english": "soak up",
+  "pos": "verb",
+  "also": [
+    "absorb",
+    "drink up (of soil or a plant)",
+    "soak in",
+    "take up (a liquid)"
+  ],
+  "domain": "domus",
+  "also_under": [
+    "culina"
+  ],
+  "terms": [
+    {
+      "latin": "bibō, bibere, bibī",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "soak up, absorb (of a jar, the soil, wool, paper)",
+      "grammar": "verb, third conjugation, with the accusative of the liquid",
+      "evidence": [
+        "Cato Agr. 100: <span lang=\"la\">metrēta oleum nōn bibet</span> (Lewis &amp; Short)",
+        "Verg. G. 2.218: <span lang=\"la\">bibit hūmōrem</span> (Lewis &amp; Short)",
+        "Plin. NH 8.193: <span lang=\"la\">lānārum nigrae nūllum colōrem bibunt</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The ordinary verb “drink” said of things: a jar, the earth, a meadow, wool taking a dye."
+    },
+    {
+      "latin": "combibō, combibere, combibī",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "soak up completely, drink up",
+      "evidence": [
+        "Ov. Met. 13.410: <span lang=\"la\">āra cruōrem</span> (Lewis &amp; Short)",
+        "Col. 12.50.17: <span lang=\"la\">testa oleum</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Rare before Augustus (Lewis &amp; Short); the prefix says that nothing is left."
+    },
+    {
+      "latin": "sorbeō, sorbēre, sorbuī",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "suck in, absorb",
+      "evidence": [
+        "Plin. NH 13.81: <span lang=\"la\">minus sorbet polītūra charta</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Properly “suck in, sup up”; of things absorbing, poetic and post-Augustan (Lewis &amp; Short)."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "id sī fēceris, metrēta oleum nōn bibet",
+      "english": "if you do this, the jar will not soak up the oil",
+      "source": "Cato Agr. 100 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "lānārum nigrae nūllum colōrem bibunt",
+      "english": "black wools take up no dye",
+      "source": "Plin. NH 8.193 (Lewis &amp; Short)"
+    }
+  ],
+  "related": [
+    "soak",
+    "wet",
+    "sponge",
+    "drink"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/bibo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: bibo</a>",
+    "<a href=\"https://logeion.uchicago.edu/combibo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: combibo</a>",
+    "<a href=\"https://logeion.uchicago.edu/sorbeo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sorbeo</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

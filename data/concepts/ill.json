@@ -61,9 +61,11 @@
     {
       "latin": "morbō corripī",
       "status": "alternative",
-      "period": "modern",
+      "period": "classical",
       "gloss": "come down with an illness",
       "evidence": [
+        "Suet. Jul. 45: <span lang=\"la\">morbō bis inter rēs agendās correptus est</span> (Lewis &amp; Short)",
+        "Plin. Ep. 1.12.4: <span lang=\"la\">pedum dolōre</span> (Lewis &amp; Short)",
         "Traupman 95",
         "Traupman 294"
       ]
@@ -88,6 +90,24 @@
       "evidence": [
         "Traupman 65"
       ]
+    },
+    {
+      "latin": "graviter affectus",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "seriously ill",
+      "evidence": [
+        "Cic. Att. 14.17: <span lang=\"la\">Caesarem Neapolī adfectum graviter videam</span> (Lewis &amp; Short)",
+        "Liv. 28.26: <span lang=\"la\">quem adfectum vīsūrōs crēdiderant</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The participle of <span lang=\"la\">afficiō</span>, of a person in poor health or not yet recovered; alone it can mean simply “unwell” (Livy)."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "quem adfectum vīsūrōs crēdiderant",
+      "english": "whom they had expected to find ill",
+      "source": "Liv. 28.26 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -100,7 +120,9 @@
     "<a href=\"https://logeion.org/aeger\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: aeger</a> · <a href=\"https://logeion.org/aegrotus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: aegrotus</a> · <a href=\"https://logeion.org/aegroto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: aegroto</a>",
     "<a href=\"https://logeion.uchicago.edu/validus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: validus</a>",
     "<a href=\"https://logeion.uchicago.edu/valetudinarius\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: valetudinarius</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 55, 62, 65, 95, 294, 313, 331."
+    "<a href=\"https://logeion.uchicago.edu/afficio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: afficio</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 55, 62, 65, 95, 294, 313, 331.",
+    "<a href=\"https://logeion.uchicago.edu/corripio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: corripio</a>"
   ],
   "review": {
     "status": "draft",

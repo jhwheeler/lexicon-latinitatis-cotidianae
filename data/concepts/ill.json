@@ -23,6 +23,7 @@
       "period": "classical",
       "gloss": "ill, sick",
       "evidence": [
+        "Cic. Cat. 1.31: <span lang=\"la\">hominēs aegrī morbō gravī</span> (Lewis &amp; Short)",
         "Traupman 65",
         "Traupman 331"
       ]
@@ -53,6 +54,7 @@
       "period": "classical",
       "gloss": "fall ill",
       "evidence": [
+        "Cic. Clu. 175: <span lang=\"la\">in morbum incidere</span> (Lewis &amp; Short s.v. <span lang=\"la\">morbus</span>)",
         "Traupman 65",
         "Traupman 313",
         "Traupman 331"
@@ -100,6 +102,7 @@
       "period": "classical",
       "gloss": "sickly, not strong",
       "evidence": [
+        "Hor. S. 2.5.45: <span lang=\"la\">validus male fīlius</span>, a sickly son (Lewis &amp; Short)",
         "Traupman 65"
       ]
     },
@@ -113,6 +116,16 @@
         "Liv. 28.26: <span lang=\"la\">quem adfectum vīsūrōs crēdiderant</span> (Lewis &amp; Short)"
       ],
       "comment": "The participle of <span lang=\"la\">afficiō</span>, of a person in poor health or not yet recovered; alone it can mean simply “unwell” (Livy)."
+    },
+    {
+      "latin": "īnfirmus, īnfirma, īnfirmum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "unwell, poorly, not strong",
+      "evidence": [
+        "Cic. Ac. 1.14: <span lang=\"la\">sum admodum īnfirmus</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Properly “not strong”: milder than <span lang=\"la\">aeger</span>."
     }
   ],
   "phrases": [
@@ -125,6 +138,11 @@
       "latin": "graviōre morbō implicitus",
       "english": "taken seriously ill",
       "source": "Caes. BC 3.18.1 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "sum admodum īnfirmus",
+      "english": "I am rather unwell",
+      "source": "Cic. Ac. 1.14 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -139,7 +157,9 @@
     "<a href=\"https://logeion.uchicago.edu/valetudinarius\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: valetudinarius</a>",
     "<a href=\"https://logeion.uchicago.edu/afficio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: afficio</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 55, 62, 65, 95, 294, 313, 331.",
-    "<a href=\"https://logeion.uchicago.edu/corripio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: corripio</a> · <a href=\"https://logeion.uchicago.edu/implico\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: implico</a>"
+    "<a href=\"https://logeion.uchicago.edu/corripio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: corripio</a> · <a href=\"https://logeion.uchicago.edu/implico\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: implico</a>",
+    "<a href=\"https://logeion.uchicago.edu/morbus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: morbus</a>",
+    "<a href=\"https://logeion.uchicago.edu/infirmus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: infirmus</a>"
   ],
   "review": {
     "status": "draft",

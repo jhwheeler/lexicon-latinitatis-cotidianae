@@ -5,9 +5,24 @@
   "domain": "ludi",
   "terms": [
     {
-      "latin": "commodō, commodāre",
+      "latin": "commodō, commodāre, commodāvī, commodātum",
       "status": "recommended",
-      "period": "classical"
+      "period": "classical",
+      "evidence": [
+        "Cic. Off. 1.51: <span lang=\"la\">quicquid sine dētrīmentō possit commodārī, id tribuātur vel ignōtō</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Of a thing lent for use and given back itself; money or goods repaid in kind are <span lang=\"la\">mūtuum dare</span> (Lewis &amp; Short)."
+    },
+    {
+      "latin": "pecūniam mūtuam dare",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "lend money",
+      "evidence": [
+        "Cic. Att. 11.3.3: <span lang=\"la\">cui magnam dedimus pecūniam mūtuam</span>",
+        "Cic. Agr. 2.83: <span lang=\"la\">mūtuum frūmentum dare</span> (Lewis &amp; Short s.v. <span lang=\"la\">mūtuus</span>)"
+      ],
+      "comment": "<span lang=\"la\">Mūtuus</span> agrees with what is lent: <span lang=\"la\">mūtuum frūmentum dare</span>, lend grain (see loan)."
     }
   ],
   "phrases": [
@@ -19,10 +34,12 @@
   ],
   "related": [
     "give-back",
-    "share"
+    "share",
+    "loan"
   ],
   "sources": [
-    "<a href=\"https://www.alatius.com/ls/index.php?l=commodo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: commodo</a>"
+    "<a href=\"https://www.alatius.com/ls/index.php?l=commodo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: commodo</a>",
+    "<a href=\"https://logeion.uchicago.edu/mutuus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: mutuus</a>"
   ],
   "review": {
     "status": "draft",

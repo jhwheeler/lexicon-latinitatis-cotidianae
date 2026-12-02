@@ -46,7 +46,7 @@
       "grammar": "adverb",
       "evidence": [
         "Ter. Heaut. 263: <span lang=\"la\">errat vidēlicet</span>",
-        "Cic. Fin. 2.75: <span lang=\"la\">rem vidēlicet difficilem et obscūram!</span>"
+        "Cic. Caecin. 44: <span lang=\"la\">quid metuēbant? Vim vidēlicet.</span> (Lewis &amp; Short)"
       ],
       "comment": "From <span lang=\"la\">vidēre licet</span>, “one may see”; classical, but much rarer than <span lang=\"la\">scīlicet</span>, and ironic too (Lewis &amp; Short)."
     },
@@ -75,11 +75,25 @@
     {
       "latin": "manifestē",
       "status": "alternative",
-      "period": "classical",
+      "period": "post-classical",
       "gloss": "evidently, plainly",
       "evidence": [
+        "Apul. M. 6, p. 180: <span lang=\"la\">manifestē comperīre</span> (Lewis &amp; Short)",
+        "Sulp. Sev. Chron. 2.7.5; Dig. 50.16.243 (Lewis &amp; Short)",
         "Traupman 311"
-      ]
+      ],
+      "comment": "Lewis &amp; Short calls this form post-classical; the classical adverb is <span lang=\"la\">manifestō</span>."
+    },
+    {
+      "latin": "appāret id etiam caecō",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "even a blind man can see that",
+      "evidence": [
+        "Liv. 32.34.3: <span lang=\"la\">appāret id quidem etiam caecō</span> (Lewis &amp; Short)",
+        "Quint. 12.7.9: <span lang=\"la\">caecīs hoc, ut ajunt, satis clārum est</span> (Lewis &amp; Short)"
+      ],
+      "comment": "A proverbial way of saying that something is obvious, built on <span lang=\"la\">appāret</span>; Quintilian quotes the saying as such (<span lang=\"la\">ut ajunt</span>)."
     }
   ],
   "phrases": [
@@ -97,6 +111,11 @@
       "latin": "ā tē litterās exspectābam, nōndum scīlicet; nam hās māne rescrībēbam.",
       "english": "I was expecting a letter from you — not yet, obviously, for I am writing this in the morning.",
       "source": "Cic. Att. 13.2b.1"
+    },
+    {
+      "latin": "caecīs hoc, ut ajunt, satis clārum est",
+      "english": "this is plain enough to the blind, as they say",
+      "source": "Quint. 12.7.9 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -109,7 +128,7 @@
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/appareo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: appareo</a> · <a href=\"https://logeion.uchicago.edu/scilicet\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: scilicet</a> · <a href=\"https://logeion.uchicago.edu/videlicet\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: videlicet</a> · <a href=\"https://logeion.uchicago.edu/perspicuus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: perspicuus</a> · <a href=\"https://logeion.uchicago.edu/manifestus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: manifestus</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 105, 311, 353.",
-    "Cicero (Phil. 2.84, Att. 13.2b.1, Fin. 2.75, de Or. 2.342) and Terence (Eun. 485, Heaut. 263)."
+    "Cicero (Phil. 2.84, Att. 13.2b.1, de Or. 2.342) and Terence (Eun. 485, Heaut. 263)."
   ],
   "review": {
     "status": "draft",

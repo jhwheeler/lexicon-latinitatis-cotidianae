@@ -1,0 +1,73 @@
+{
+  "id": "as-far-as-i-can-tell",
+  "english": "as far as I can tell",
+  "pos": "phrase",
+  "also": [
+    "from what I hear",
+    "as far as I hear",
+    "from what I gather",
+    "so I hear",
+    "as far as I can guess"
+  ],
+  "domain": "sermo",
+  "terms": [
+    {
+      "latin": "quantum suspicor",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "as far as I can guess, as far as I can tell",
+      "grammar": "phrase: quantum, adverb, with the indicative",
+      "evidence": [
+        "Ter. Eun. 142: <span lang=\"la\">sed, ego quantum suspicor, ad virginem animum adjēcit</span>"
+      ],
+      "comment": "Set into the sentence as an aside, like English “as far as I can tell”."
+    },
+    {
+      "latin": "quantum audiō",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "from what I hear, as far as I hear",
+      "grammar": "phrase: quantum, adverb, with the indicative",
+      "evidence": [
+        "Ter. And. 423b: <span lang=\"la\">Herus, quantum audiō, uxōre excidit.</span>"
+      ],
+      "comment": "Of what one has been told, not what one has worked out."
+    },
+    {
+      "latin": "quod sciam",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "as far as I know",
+      "grammar": "relative clause of restriction, with the subjunctive",
+      "evidence": [
+        "Cic. Fin. 2.7: (Epicūrus) sē ūnus, quod sciam, sapientem profitērī est ausus (Lewis &amp; Short s.v. quī)"
+      ],
+      "comment": "See know."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Herus, quantum audiō, uxōre excidit.",
+      "english": "From what I hear, my master has lost his bride.",
+      "source": "Ter. And. 423b"
+    },
+    {
+      "latin": "sed, ego quantum suspicor, ad virginem animum adjēcit.",
+      "english": "But as far as I can tell, he has set his heart on the girl.",
+      "source": "Ter. Eun. 142–143"
+    }
+  ],
+  "related": [
+    "know",
+    "for-my-part"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/quantus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: quantus</a>",
+    "<a href=\"https://logeion.uchicago.edu/scio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: scio</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

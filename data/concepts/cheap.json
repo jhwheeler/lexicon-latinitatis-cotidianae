@@ -8,7 +8,9 @@
     "inexpensive",
     "it’s cheap",
     "that’s cheap",
-    "it’s cheaper here"
+    "it’s cheaper here",
+    "for a song",
+    "for next to nothing"
   ],
   "domain": "urbs",
   "also_under": [
@@ -20,6 +22,8 @@
       "status": "recommended",
       "period": "classical",
       "evidence": [
+        "Cic. Verr. 2.3.195: <span lang=\"la\">frūmentum quoniam vīlius erat</span> (Lewis &amp; Short)",
+        "Cic. Fin. 2.91: <span lang=\"la\">rēs vīlissimae</span> (Lewis &amp; Short)",
         "Traupman 130",
         "Traupman 289",
         "Traupman 332"
@@ -38,9 +42,26 @@
         "Traupman 304"
       ],
       "comment": "Literally “(going) for mud”."
+    },
+    {
+      "latin": "nummō sēstertiō",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "for a song, for next to nothing (literally, for one sesterce)",
+      "grammar": "ablative of price, with a verb of selling, buying, or valuing; also sēstertiō nummō",
+      "evidence": [
+        "Cic. Rab. Post. 45: <span lang=\"la\">tua, Postume, nummō sēstertiō ā mē addīcuntur</span> (Lewis &amp; Short s.v. <span lang=\"la\">sēstertius</span>)",
+        "Sen. Ep. 95.59: <span lang=\"la\">dīvitiae, grātia, potentia, sēstertiō nummō aestimanda sunt</span> (Lewis &amp; Short s.v. <span lang=\"la\">sēstertius</span>)"
+      ],
+      "comment": "Of a sale or a valuation at a mere token price; <span lang=\"la\">vīlis</span> is the word for something that simply costs little."
     }
   ],
   "phrases": [
+    {
+      "latin": "ecquis est, quī bona C. Rabīriī Postumī nummō sēstertiō sibi addīcī velit?",
+      "english": "is there anyone who would want the property of Gaius Rabirius Postumus knocked down to him for a single sesterce?",
+      "source": "Cic. Rab. Post. 45 (Lewis &amp; Short s.v. <span lang=\"la\">sēstertius</span>)"
+    },
     {
       "latin": "«Bene ēmistī,» inquit avus. «Hōc annī tempore vīlia sunt māla.»",
       "english": "“That’s a bargain,” said Grandpa. “Apples are cheap at this time of year.”",
@@ -64,7 +85,7 @@
     "get-a-bargain"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/vilis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: vilis</a>",
+    "<a href=\"https://logeion.uchicago.edu/vilis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: vilis</a> · <a href=\"https://logeion.uchicago.edu/sestertius\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sestertius</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 96, 130, 289, 304, 332.",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
     "<a href=\"https://logeion.uchicago.edu/lutum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: lutum</a>",

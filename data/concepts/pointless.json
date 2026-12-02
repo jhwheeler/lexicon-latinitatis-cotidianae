@@ -31,11 +31,24 @@
       ]
     },
     {
+      "latin": "inūtilis, inūtile",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "useless, of no use, no good (for a job)",
+      "grammar": "adjective, third declension: with ad + gerund or noun, or the dative",
+      "evidence": [
+        "Caes. BG 4.29.3: <span lang=\"la\">ad nāvigandum inūtilēs</span>",
+        "Caes. BG 2.16: <span lang=\"la\">per aetātem ad pugnam inūtilēs</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Of a tool, a thing, or a person that cannot serve its purpose, where the other words say that something is not needed."
+    },
+    {
       "latin": "inānis, ināne",
       "status": "alternative",
       "period": "classical",
       "gloss": "empty, idle, vain",
       "evidence": [
+        "Cic. de Or. 3.7: <span lang=\"la\">ō inānēs nostrās contentiōnēs!</span> (Lewis &amp; Short)",
         "Traupman 362"
       ]
     },
@@ -61,15 +74,21 @@
       "latin": "dē quō quid sentiam, nihil attinet dīcere",
       "english": "there is no point in saying what I think about it",
       "source": "Cic. Fam. 4.7.3 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "reliquae cum essent fūnibus, ancorīs reliquīsque armāmentīs āmissīs ad nāvigandum inūtilēs",
+      "english": "the rest, having lost their cables, anchors, and the rest of their tackle, were no use for sailing",
+      "source": "Caes. BG 4.29.3"
     }
   ],
   "related": [
     "relevant"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/supervacaneus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: supervacaneus</a> · <a href=\"https://logeion.uchicago.edu/supervacuus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: supervacuus</a> · <a href=\"https://logeion.uchicago.edu/inanis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: inanis</a> · <a href=\"https://logeion.uchicago.edu/attineo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: attineo</a>",
+    "<a href=\"https://logeion.uchicago.edu/supervacaneus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: supervacaneus</a> · <a href=\"https://logeion.uchicago.edu/supervacuus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: supervacuus</a> · <a href=\"https://logeion.uchicago.edu/inanis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: inanis</a> · <a href=\"https://logeion.uchicago.edu/attineo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: attineo</a> · <a href=\"https://logeion.uchicago.edu/inutilis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: inutilis</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 362.",
-    "Cicero, <em>Epistulae ad familiares</em> 3.5.1."
+    "Cicero, <em>Epistulae ad familiares</em> 3.5.1.",
+    "Caesar, <em>Gallic War</em> 4.29.3."
   ],
   "review": {
     "status": "draft",

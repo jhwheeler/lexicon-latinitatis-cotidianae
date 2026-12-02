@@ -1,0 +1,60 @@
+{
+  "id": "but-if",
+  "english": "but if",
+  "pos": "conjunction",
+  "also": [
+    "if on the other hand",
+    "if however"
+  ],
+  "domain": "verba",
+  "terms": [
+    {
+      "latin": "sīn",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "but if, if on the other hand",
+      "grammar": "conjunction: the second of two conditions, after sī; with the moods of sī",
+      "evidence": [
+        "Cic. Cat. 1.18: <span lang=\"la\">sī est vērus, nē opprimar; sīn falsus</span> (Lewis &amp; Short)",
+        "Cic. Fam. 14.4.3: <span lang=\"la\">sī est spēs nostrī reditūs … sīn, ut ego metuō, trānsāctum est</span>"
+      ],
+      "comment": "Sets a second condition against a first: <span lang=\"la\">sī … sīn …</span>, “if … but if …”. With the verb left out, <span lang=\"la\">sīn minus</span> or <span lang=\"la\">sīn aliter</span> is “but if not” (see if not)."
+    },
+    {
+      "latin": "sīn autem",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "but if, on the other hand",
+      "grammar": "conjunction, the same as sīn, with more weight",
+      "evidence": [
+        "Cic. Lael. 14: <span lang=\"la\">sīn autem illa vēriōra</span> (Lewis &amp; Short s.v. <span lang=\"la\">sīn</span>)",
+        "Plaut. Pers. 4.1.6: <span lang=\"la\">sī malus est … sīn autem frūgī’st</span> (Lewis &amp; Short s.v. <span lang=\"la\">sīn</span>)"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "sī domī sum, forīs est animus: sīn forīs sum, animus domī est",
+      "english": "if I’m at home, my mind is out; but if I’m out, my mind is at home",
+      "source": "Plaut. Merc. 3.4.2 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "sī est spēs nostrī reditūs, eam cōnfirmēs et rem adjuvēs; sīn, ut ego metuō, trānsāctum est, quōquō modō potes ad mē fac veniās.",
+      "english": "if there is hope of my return, strengthen it and help the cause; but if, as I fear, it is all over, come to me any way you can.",
+      "source": "Cic. Fam. 14.4.3"
+    }
+  ],
+  "related": [
+    "if",
+    "if-not",
+    "otherwise"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/sin\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sin</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

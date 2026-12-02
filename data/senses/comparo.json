@@ -4,8 +4,9 @@
   "senses": [
     {
       "gloss": "compare, liken (one thing with another)",
+      "label": "from <span lang=\"la\">compār</span>",
       "construction": "<span lang=\"la\">cum</span> + abl. (<span lang=\"la\">rem cum rē</span>); + dat. (<span lang=\"la\">sē nēminī comparāre</span>); <span lang=\"la\">inter sē</span>; in Terence <span lang=\"la\">ad</span> + acc.; <span lang=\"la\">comparandī causā</span>, “by way of comparison”",
-      "ls": "II.A.2",
+      "ls": "1. II.A.2",
       "example": {
         "latin": "cum meum factum cum tuō comparō",
         "english": "when I compare what I did with what you did",
@@ -17,9 +18,9 @@
     },
     {
       "gloss": "rank (someone) with, put on a level with, set up as equal to",
-      "label": "rare but classical",
+      "label": "from <span lang=\"la\">compār</span>; rare but classical",
       "construction": "+ dat.; passive <span lang=\"la\">comparārī</span>, “be put on a level with”",
-      "ls": "II.A.1",
+      "ls": "1. II.A.1",
       "example": {
         "latin": "et sē mihi comparat Ajāx?",
         "english": "and does Ajax set himself up as my equal?",
@@ -28,8 +29,9 @@
     },
     {
       "gloss": "pair, couple, match; match (one opponent against another)",
+      "label": "from <span lang=\"la\">compār</span>",
       "construction": "<span lang=\"la\">cum</span> + abl. or + dat.; <span lang=\"la\">inter sē</span>; often in the passive (<span lang=\"la\">male comparātī</span>, “ill-matched”)",
-      "ls": "I.A, I.B",
+      "ls": "1. I.A, I.B",
       "example": {
         "latin": "ut ego cum patrōnō disertissimō comparer",
         "english": "that I should be matched against a most eloquent advocate",
@@ -41,31 +43,104 @@
     },
     {
       "gloss": "settle between themselves (who does what), share out (duties, provinces)",
-      "label": "of magistrates; chiefly Livy",
+      "label": "from <span lang=\"la\">compār</span>; of magistrates; chiefly Livy",
       "construction": "<span lang=\"la\">comparāre inter sē</span>, with an object (<span lang=\"la\">prōvinciās</span>), an indirect question, or <span lang=\"la\">ut</span> + subj.; often beside <span lang=\"la\">sortīrī</span>, “draw lots”",
-      "ls": "II.B",
+      "ls": "1. II.B",
       "example": {
         "latin": "inter sē decemvirī comparābant, quōs īre ad bellum, quōs praeesse exercitibus oportēret",
         "english": "the decemvirs settled among themselves which of them should go to the war and which should command the armies",
         "source": "Liv. 3.41.7 (Lewis &amp; Short)"
+      }
+    },
+    {
+      "gloss": "prepare, get ready, make ready (a meal, a journey, a war, a plot)",
+      "label": "from <span lang=\"la\">parō</span>",
+      "construction": "with an object: <span lang=\"la\">convīvium, iter, fugam, bellum, īnsidiās alicui</span>; <span lang=\"la\">ad</span> + acc. or gerund of the purpose; absolute, “make preparations”",
+      "ls": "2. I.A",
+      "example": {
+        "latin": "magnificē et ōrnātē convīvium comparat",
+        "english": "he gets a dinner ready on a grand and lavish scale",
+        "source": "Cic. Verr. 2.1.65 (Lewis &amp; Short)"
+      },
+      "concepts": [
+        "prepare"
+      ]
+    },
+    {
+      "gloss": "get oneself ready, prepare (for something)",
+      "label": "from <span lang=\"la\">parō</span>",
+      "construction": "<span lang=\"la\">sē comparāre</span> + <span lang=\"la\">ad</span> + acc. or gerund (<span lang=\"la\">ad iter, ad respondendum</span>); in Terence with an infinitive",
+      "ls": "2. I.A",
+      "example": {
+        "latin": "sē ad omnīs cāsūs",
+        "english": "(they prepare) themselves for anything that may happen",
+        "source": "Caes. BG 7.79 (Lewis &amp; Short)"
+      },
+      "concepts": [
+        "prepare-oneself"
+      ]
+    },
+    {
+      "gloss": "get, acquire, procure; buy; raise (troops, a fleet); win (friends, authority)",
+      "label": "from <span lang=\"la\">parō</span>",
+      "construction": "with an object, often + dat. of the person (<span lang=\"la\">sibi</span>): <span lang=\"la\">mīlitēs, classem comparāre</span>; <span lang=\"la\">amīcitiās, auctōritātem sibi comparāre</span>",
+      "ls": "2. II.A, II.A.2",
+      "example": {
+        "latin": "nautās gubernātōrēsque comparārī jubet",
+        "english": "he orders sailors and helmsmen to be got together",
+        "source": "Caes. BG 3.9 (Lewis &amp; Short)"
+      },
+      "concepts": [
+        "buy"
+      ]
+    },
+    {
+      "gloss": "it is arranged, it is the custom, so it is ordered (by nature or law)",
+      "label": "from <span lang=\"la\">parō</span>; chiefly impersonal passive",
+      "construction": "<span lang=\"la\">ita (sīc) comparātum est ut</span> + subj.; <span lang=\"la\">mōre majōrum comparātum est</span>; <span lang=\"la\">nātūrā comparātum est</span>",
+      "ls": "2. I.B",
+      "example": {
+        "latin": "mōre majōrum comparātum est",
+        "english": "it was so laid down by the custom of our ancestors",
+        "source": "Cic. Rosc. Am. 153 (Lewis &amp; Short)"
       }
     }
   ],
   "other": [
     {
       "gloss": "weigh up, consider (how, whether); show by comparing",
-      "ls": "II.A.3",
+      "ls": "1. II.A.3",
       "note": "rare: Accius, the Rhetorica ad Herennium, Livy, Tacitus, Cic. Off. 2.16"
     },
     {
       "gloss": "set (one gift) against another, offer in return",
-      "ls": "II.C",
+      "ls": "1. II.C",
       "note": "one passage of Terence (Eun. 2.3.63)"
+    },
+    {
+      "gloss": "of persons: be so made, be so disposed (<span lang=\"la\">sīc fuimus semper comparātī, ut</span>)",
+      "ls": "2. I.B",
+      "note": "rare (Cic. de Or. 3.32)"
+    },
+    {
+      "gloss": "set (one’s face) to match another’s",
+      "ls": "2. I.A",
+      "note": "Plautus only (<span lang=\"la\">vultum ē vultū</span>, Amph. 3.3.5)"
+    },
+    {
+      "gloss": "passive with middle force: get ready to go, set out (<span lang=\"la\">in Boeōtiam comparātī sunt</span>)",
+      "ls": "2. I.A",
+      "note": "Livy (42.43.4) and the Rhetorica ad Herennium"
+    },
+    {
+      "gloss": "win over (tribunes) to one’s side",
+      "ls": "2. II.B",
+      "note": "one passage of Livy (4.48.11)"
     }
   ],
   "notes": [
-    "There are two verbs <span lang=\"la\">comparō</span>, both with a short <span lang=\"la\">a</span> and the same forms: this one, from <span lang=\"la\">compār</span>, “matched”, means “compare, match”; the other, from <span lang=\"la\">parō</span>, means “get ready, provide, buy”. Two things set side by side, or <span lang=\"la\">cum</span> and a dative, point to this one; a single thing made or got (<span lang=\"la\">bellum, cēnam, sē ad iter</span>) to the other.",
-    "Also spelled <span lang=\"la\">conparō</span>. The adverb <span lang=\"la\">comparātē</span>, “by comparison”, is Cicero’s (Top. 84)."
+    "There are two verbs <span lang=\"la\">comparō</span>, with a short <span lang=\"la\">a</span> and the same forms, and this page has both: one, from <span lang=\"la\">compār</span>, “matched”, means “compare, match”; the other, <span lang=\"la\">com-</span> with <span lang=\"la\">parō</span>, means what <span lang=\"la\">parō</span> means, a little more emphatically: “get ready, provide, buy”. Two things set side by side, or <span lang=\"la\">cum</span> and a dative, point to the first; a single thing made or got (<span lang=\"la\">bellum, cēnam, sē ad iter</span>) to the second.",
+    "Also spelled <span lang=\"la\">conparō</span>. The adverb <span lang=\"la\">comparātē</span>, “by comparison”, is Cicero’s (Top. 84); Plautus has an old form <span lang=\"la\">conparāssit</span> for <span lang=\"la\">comparāverit</span>."
   ],
   "review": {
     "status": "draft",

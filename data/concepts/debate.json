@@ -8,7 +8,9 @@
   "also": [
     "a debate",
     "hold a debate",
-    "public debate"
+    "public debate",
+    "argue both sides",
+    "for and against"
   ],
   "domain": "verba",
   "also_under": [
@@ -61,6 +63,17 @@
         "Caes. BC 1.67: <span lang=\"la\">disputātur in cōnsiliō</span> (Lewis &amp; Short)"
       ],
       "comment": "The ordinary verb of Cicero’s philosophical and rhetorical works for arguing a question out; <span lang=\"la\">contrā disputāre</span>, to argue the other side (Lewis &amp; Short)."
+    },
+    {
+      "latin": "in utramque partem disserere",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "argue both sides, argue for and against",
+      "evidence": [
+        "Cic. de Or. 3.107 (Lewis &amp; Short s.v. <span lang=\"la\">uterque</span>)",
+        "Cic. Ac. 2.124: <span lang=\"la\">utramque in partem multa dīcuntur</span> (Lewis &amp; Short s.v. <span lang=\"la\">uterque</span>)"
+      ],
+      "comment": "Cicero’s phrase for weighing a question from both sides; <span lang=\"la\">dīcere</span> or <span lang=\"la\">disputāre</span> may stand for <span lang=\"la\">disserere</span>."
     }
   ],
   "phrases": [
@@ -68,6 +81,11 @@
       "latin": "nam cum sint duo genera dēcertandī, ūnum per disceptātiōnem, alterum per vim, cumque illud proprium sit hominis, hoc bēluārum, cōnfugiendum est ad posterius, sī ūtī nōn licet superiōre",
       "english": "for there are two ways of settling a dispute, one by debate and the other by force, and since the first belongs to man and the second to beasts, we may resort to the second only if we cannot use the first",
       "source": "Cic. Off. 1.34"
+    },
+    {
+      "latin": "utramque in partem multa dīcuntur",
+      "english": "much is said on both sides",
+      "source": "Cic. Ac. 2.124 (Lewis &amp; Short s.v. <span lang=\"la\">uterque</span>)"
     }
   ],
   "related": [
@@ -77,7 +95,7 @@
     "speech"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/disceptatio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: disceptatio</a> · <a href=\"https://logeion.uchicago.edu/discepto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: discepto</a> · <a href=\"https://logeion.uchicago.edu/altercatio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: altercatio</a> · <a href=\"https://logeion.uchicago.edu/disputo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: disputo</a>",
+    "<a href=\"https://logeion.uchicago.edu/disceptatio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: disceptatio</a> · <a href=\"https://logeion.uchicago.edu/discepto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: discepto</a> · <a href=\"https://logeion.uchicago.edu/altercatio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: altercatio</a> · <a href=\"https://logeion.uchicago.edu/disputo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: disputo</a> · <a href=\"https://logeion.uchicago.edu/uterque\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: uterque</a>",
     "Cic. Off. 1.34 and Att. 1.16.10, Liv. 21.19.1.",
     "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. debate.",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 177, 179, 301."

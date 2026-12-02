@@ -24,7 +24,7 @@
         "Traupman 135, 292",
         "Traupman 203"
       ],
-      "comment": "The classical word: the sky over a place, and so its air, weather, and climate (Lewis &amp; Short). It takes adjectives freely: <span lang=\"la\">caelum salūbre</span> (Cic. Div. 1.130), <span lang=\"la\">palustre</span> (Liv. 22.2.11), and <span lang=\"la\">gravitās caelī</span> is an unhealthy climate (Cic. Att. 11.22.2). Its first sense is the sky (see sky); for the weather of one day see weather."
+      "comment": "The classical word: the sky over a place, and so its air, weather, and climate (Lewis &amp; Short). It takes adjectives freely: <span lang=\"la\">caelum salūbre</span> (Cic. Div. 1.130), <span lang=\"la\">palustre</span> (Liv. 22.2.11); an unhealthy climate is <span lang=\"la\">gravitās caelī</span> (below). Its first sense is the sky (see sky); for the weather of one day see weather."
     },
     {
       "latin": "caelī temperātiō",
@@ -35,6 +35,29 @@
         "Cic. N.D. 2.13: <span lang=\"la\">commoda, quae percipiuntur caelī temperātiōne</span> (Lewis &amp; Short)"
       ],
       "comment": "Cicero’s phrase; Tacitus says <span lang=\"la\">caelī temperiēs</span> (Ann. 4.67, below). Both mean a climate tempered between heat and cold, not any climate."
+    },
+    {
+      "latin": "caelī clēmentia",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a mild climate",
+      "register": "post-Augustan (Lewis &amp; Short)",
+      "evidence": [
+        "Luc. 8.366: <span lang=\"la\">ēmollit gentēs clēmentia caelī</span> (Lewis &amp; Short)",
+        "Flor. 3.3.18: <span lang=\"la\">sōlī caelīque</span> (clēmentia) (Lewis &amp; Short)"
+      ],
+      "comment": "The mildness of the sky; classically <span lang=\"la\">clēmentia</span> is mercy, and this sense is mostly post-Augustan (Lewis &amp; Short). Of a mild season, <span lang=\"la\">aestātis clēmentia</span> (Plin. Ep. 5.6.5, below)."
+    },
+    {
+      "latin": "gravitās caelī",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "an unhealthy, oppressive climate",
+      "evidence": [
+        "Cic. Att. 11.22.2: <span lang=\"la\">corpore vix sustineō gravitātem hujus caelī</span> (Lewis &amp; Short)",
+        "Liv. 23.34.11: <span lang=\"la\">caelī aquārumque</span> (gravitās) (Lewis &amp; Short)"
+      ],
+      "comment": "Cicero’s and Livy’s phrase: the heaviness of the air of a place, which makes people ill."
     },
     {
       "latin": "clima, climatis n.",
@@ -75,9 +98,19 @@
       "source": "Liv. 5.54.3 (Lewis &amp; Short)"
     },
     {
+      "latin": "corpore vix sustineō gravitātem hujus caelī",
+      "english": "my body can hardly stand this unhealthy climate",
+      "source": "Cic. Att. 11.22.2 (Lewis &amp; Short)"
+    },
+    {
       "latin": "fervēns (frīgidum, temperātum, tepidum) caelum",
       "english": "a hot (cold, temperate, warm) climate",
       "source": "Traupman 292"
+    },
+    {
+      "latin": "aestātis mīra clēmentia: semper āēr spīritū aliquō movētur",
+      "english": "the summer is wonderfully mild: there is always a breath of air stirring",
+      "source": "Plin. Ep. 5.6.5"
     }
   ],
   "related": [
@@ -86,7 +119,7 @@
     "air"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/caelum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: caelum</a> · <a href=\"https://logeion.uchicago.edu/temperatio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: temperatio</a> · <a href=\"https://logeion.uchicago.edu/temperies\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: temperies</a> · <a href=\"https://logeion.uchicago.edu/clima\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: clima</a>",
+    "<a href=\"https://logeion.uchicago.edu/caelum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: caelum</a> · <a href=\"https://logeion.uchicago.edu/temperatio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: temperatio</a> · <a href=\"https://logeion.uchicago.edu/temperies\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: temperies</a> · <a href=\"https://logeion.uchicago.edu/clima\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: clima</a> · <a href=\"https://logeion.uchicago.edu/gravitas\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: gravitas</a> · <a href=\"https://logeion.uchicago.edu/clementia\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: clementia</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 135, 203, 292.",
     "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. climate; p. 292."
   ],

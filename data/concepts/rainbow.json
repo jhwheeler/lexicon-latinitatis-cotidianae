@@ -7,10 +7,22 @@
     {
       "latin": "arcus caelestis",
       "status": "recommended",
-      "period": "modern",
+      "period": "classical",
       "evidence": [
+        "Plin. NH 21.41: <span lang=\"la\">flōret versicolōrī speciē, sīcut arcus caelestis, unde et nōmen</span>",
         "Traupman 136, 368",
         "M-O s.v. rainbow"
+      ],
+      "comment": "The elder Pliny’s phrase, explaining the name of the iris; the bare <span lang=\"la\">arcus</span> says the same where the sense is clear."
+    },
+    {
+      "latin": "arcus, arcūs m.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "the rainbow (by itself, where the sense is clear)",
+      "evidence": [
+        "Cic. N.D. 3.51: <span lang=\"la\">arcus ipse ex nūbibus efficitur quōdam modō colōrātīs</span> (Lewis &amp; Short)",
+        "Verg. A. 5.88: <span lang=\"la\">ceu nūbibus arcus mīlle jacit variōs adversō sōle colōrēs</span> (Lewis &amp; Short)"
       ]
     },
     {
@@ -29,10 +41,17 @@
       "latin": "Ecce arcus caelestis! Quot colōrēs vidēs?",
       "english": "Look, a rainbow! How many colours can you see?",
       "source": "composed"
+    },
+    {
+      "latin": "ecce autem bibit arcus, pluet crēdō hercle hodiē",
+      "english": "look, the rainbow’s drinking; it’ll rain today, I bet",
+      "source": "Plaut. Curc. 132"
     }
   ],
   "sources": [
     "<a href=\"https://logeion.org/arcus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: arcus</a>",
+    "Pliny, <em>Naturalis historia</em> 21.41.",
+    "Plautus, <em>Curculio</em> 132.",
     "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. rainbow.",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 136, 368."
   ],

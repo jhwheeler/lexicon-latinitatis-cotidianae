@@ -34,6 +34,17 @@
         "Lewis &amp; Short s.v. <span lang=\"la\">brevis</span>: <span lang=\"la\">brevī tempore</span> and <span lang=\"la\">brevī</span> are classical"
       ],
       "comment": "Short for <span lang=\"la\">brevī tempore</span>, “within a short time”: <span lang=\"la\">Brevī redībō</span>, I'll be back soon. It does not mean “for a short time”."
+    },
+    {
+      "latin": "cito",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "soon, before long",
+      "evidence": [
+        "Cic. Fam. 16.20: <span lang=\"la\">cōnfīdō … cito tē firmum fore</span>",
+        "Phaedr. 3.14.10: <span lang=\"la\">cito rumpēs arcum, semper sī tēnsum habueris</span> (Lewis &amp; Short s.v. <span lang=\"la\">cieō</span>)"
+      ],
+      "comment": "Also “quickly” (see quickly); <span lang=\"la\">mox</span> is only of time."
     }
   ],
   "phrases": [
@@ -41,6 +52,11 @@
       "latin": "Quandō rūrsus volābimus? — Mox. Nōndum dīmidium itineris cōnfēcimus.",
       "english": "When will we fly again? — Soon. We haven’t done half the journey yet.",
       "source": "Libellus I, <span lang=\"la\">Iter in Lūsitāniam</span>"
+    },
+    {
+      "latin": "cito rumpēs arcum, semper sī tēnsum habueris",
+      "english": "you’ll soon break the bow if you always keep it strung",
+      "source": "Phaedr. 3.14.10 (Lewis &amp; Short s.v. <span lang=\"la\">cieō</span>)"
     },
     {
       "latin": "jam jam",
@@ -71,13 +87,13 @@
     "as-soon-as"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/mox\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: mox</a> · <a href=\"https://logeion.uchicago.edu/brevis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: brevis</a>",
+    "<a href=\"https://logeion.uchicago.edu/mox\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: mox</a> · <a href=\"https://logeion.uchicago.edu/brevis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: brevis</a> · <a href=\"https://logeion.uchicago.edu/cieo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cieo</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 88, 298, 382.",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII. Examples marked “Libellus” quote those texts word for word."
   ],
   "review": {
-    "status": "reviewed",
-    "date": "2026-11-16",
+    "status": "draft",
+    "date": "2026-12-02",
     "by": "Jack"
   }
 }

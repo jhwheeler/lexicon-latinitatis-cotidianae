@@ -57,6 +57,30 @@
         "Traupman 338"
       ],
       "comment": "In Cicero mostly in the letters (Lewis &amp; Short)."
+    },
+    {
+      "latin": "sī nōn … at (certē) …",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "if not …, at least …",
+      "grammar": "sī nōn in the first clause, at (often with certē or tamen) in the second",
+      "evidence": [
+        "Cato Agr. 2.1: <span lang=\"la\">sī nōn eō diē, at postrīdiē</span> (Lewis &amp; Short)",
+        "Catull. 30.11: <span lang=\"la\">sī tū oblītus es, at dī meminērunt</span> (Lewis &amp; Short)",
+        "Quint. 12.11.31: <span lang=\"la\">sī nōn magnam ūtilitātem adferet, at certē, quod magis petimus, bonam voluntātem</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The classical pattern for “if not this, at least that”: <span lang=\"la\">at</span> brings in what still holds."
+    },
+    {
+      "latin": "quidem",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "at least, at any rate (of the word it follows)",
+      "grammar": "adverb, after the word it limits",
+      "evidence": [
+        "Cic. N.D. 1.57: <span lang=\"la\">ex mē quidem nihil audīre potuissēs</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Limits what is said to one person, time, or thing: <span lang=\"la\">meā quidem sententiā</span>, “in my opinion at least”."
     }
   ],
   "phrases": [
@@ -74,13 +98,23 @@
       "latin": "sī nōn ingenium, certē brevitātem approbā",
       "english": "if not my talent, at least approve my brevity",
       "source": "Phaedr. 4 epil. 7"
+    },
+    {
+      "latin": "sī tū oblītus es, at dī meminērunt",
+      "english": "if you have forgotten, the gods at least remember",
+      "source": "Catull. 30.11 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "ex mē quidem nihil audīre potuissēs",
+      "english": "from me, at any rate, you could have heard nothing",
+      "source": "Cic. N.D. 1.57 (Lewis &amp; Short)"
     }
   ],
   "related": [
     "least"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/saltem\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: saltem</a> · <a href=\"https://logeion.uchicago.edu/certe\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: certe</a> · <a href=\"https://logeion.uchicago.edu/parvus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: parvus (minimum)</a> · <a href=\"https://logeion.uchicago.edu/utique\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: utique</a>",
+    "<a href=\"https://logeion.uchicago.edu/saltem\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: saltem</a> · <a href=\"https://logeion.uchicago.edu/certe\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: certe</a> · <a href=\"https://logeion.uchicago.edu/parvus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: parvus (minimum)</a> · <a href=\"https://logeion.uchicago.edu/utique\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: utique</a> · <a href=\"https://logeion.uchicago.edu/at\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: at</a> · <a href=\"https://logeion.uchicago.edu/quidem\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: quidem</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 338.",
     "Terence (Eun. 639–640) and Cicero (Att. 9.6.5, 13.48.2)."
   ],

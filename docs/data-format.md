@@ -31,6 +31,38 @@ References:
 
 Category headings, filter labels, per-category counts, and the hero entry total are generated. Dates and review notes are editorial text in `src/page.html`; rebuilding does not invent a new review date.
 
+## Sense tables
+
+`data/senses/<name>.json` holds the table of senses of one Latin word (Jack, 1 December 2026; the editorial rules are in [records.md](records.md), "Sense tables"). `<name>` is free: lower-case ASCII letters, digits, and hyphens (`deprehendo`, `incido-cado`). The word is found by `head` and `forms`.
+
+```json
+{
+  "head": "dēprehendō",
+  "forms": "dēprehendō (dēprendō), dēprehendere, dēprehendī, dēprehēnsum",
+  "senses": [
+    {
+      "gloss": "catch (someone in the act), find out; take by surprise",
+      "label": "chiefly post-Augustan",
+      "construction": "<span lang=\"la\">in</span> + abl. (<span lang=\"la\">in adulteriō, in scelere</span>)",
+      "ls": "II.A",
+      "example": {"latin": "…", "english": "…", "source": "Liv. 22.33.1"},
+      "concepts": ["catch-red-handed", "surprise"]
+    }
+  ],
+  "other": [{"gloss": "overtake, equal, imitate (a parent)", "ls": "II.B.2", "note": "Statius only"}],
+  "notes": ["The contracted forms <span lang=\"la\">dēprendō</span> and …"],
+  "review": {"status": "draft", "date": "2026-12-01", "by": "Claude"}
+}
+```
+
+- `head`, `forms`, and `senses` (at least one) are required; a sense needs `gloss`, and an other sense `gloss`. Everything else is optional.
+- English prose that may quote Latin, marked `<span lang="la">…</span>` and validated as the records' comments are: the `gloss` of a sense and of an other sense, `label`, `construction`, an other sense's `note`, each line of `notes`, and the example's `source`, a citation in the form the records' examples use. Plain text without a span is fine; where a gloss is used as plain text (the page's description), its tags are taken out.
+- Plain text, without markup: `ls`, and the example's `latin` and `english`. The example's Latin is linked word by word on the page, as the examples of the records are.
+- `concepts`: ids of records; the builder refuses one that is not a record.
+- `head` must be a word that has a page (`l/<word>.html`). Where a head has several words (`volō, velle` beside `volō, volāre`), the table belongs to the one whose dictionary form agrees with the first two items of `forms`, brackets left out; the builder refuses a table that fits none of them or more than one, and two tables for one word. A word whose records give no dictionary form (an adverb, a particle) takes the table of its head.
+- `review` is as a record's; a table without it is shown as not yet reviewed.
+- Unknown fields are refused. `scripts/consonantal_j.py` reads the tables' Latin, and `scripts/check_quantities.py` their heads.
+
 ## Entry example
 
 This abbreviated example illustrates the shape; it is not an additional vocabulary entry:

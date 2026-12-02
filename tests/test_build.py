@@ -1688,6 +1688,90 @@ class BuildTests(unittest.TestCase):
         self.assertIn('<p class="forms" lang="la">volō, velle, voluī</p>', page)
         self.assertNotIn('<p class="forms" lang="la">volō, volēbam</p>', page)
 
+    def sense_table(self, **more):
+        """A small table of senses for fortasse, written into the test's copy of the data."""
+        table = dict({'head': 'fortasse', 'forms': 'fortasse',
+                      'senses': [{'gloss': 'perhaps, it may be', 'label': 'everyday', 'construction': 'with the indicative (<span lang="la">fortasse pluet</span>)',
+                                  'ls': 'I', 'example': {'latin': 'Fortasse pluet.', 'english': 'Perhaps it will rain.', 'source': 'Cic. Att. 1.1'},
+                                  'concepts': ['perhaps']},
+                                 {'gloss': 'about, roughly (with numbers)'}, {'gloss': 'like <span lang="la">forsitan</span>'}, {'gloss': 'fourth sense'}],
+                      'other': [{'gloss': 'a rare sense', 'ls': 'II', 'note': 'comedy only'},
+                                {'gloss': 'in <span lang="la">haud fortasse</span>', 'note': 'as <span lang="la">nōn</span>'}],
+                      'notes': ['<span lang="la">fortassis</span> is the same word.'],
+                      'review': {'status': 'draft', 'date': '2026-12-01', 'by': 'Claude'}}, **more)
+        (self.root / 'data/senses').mkdir(exist_ok=True)
+        for old in (self.root / 'data/senses').glob('*.json'):
+            old.unlink()
+        self.write('data/senses/fortasse.json', table)
+        return table
+
+    def test_a_sense_table_takes_the_place_of_the_line_of_glosses(self):
+        # Jack, 1 December 2026: each Latin word gets a table of its main senses, the senses left out
+        # under "Other senses", and the notes useful to a reader.
+        (self.root / 'data/senses').mkdir(exist_ok=True)
+        for old in (self.root / 'data/senses').glob('*.json'):
+            old.unlink()
+        before = builder.build_site(self.root)
+        self.sense_table()
+        outputs = builder.build_site(self.root)
+        page = outputs['l/fortasse.html']
+        self.assertNotIn('<p class="def">', page)
+        self.assertIn('<h2 id="senses-0-h">Senses</h2>', page)
+        self.assertIn('<p class="sense-gloss">perhaps, it may be</p>', page)
+        self.assertIn('<span class="lab">everyday</span> · <span class="con">with the indicative (<span lang="la">fortasse pluet</span>)</span>', page)
+        self.assertIn('<span class="src">Cic. Att. 1.1</span>', page)
+        self.assertIn('<p class="from">In the lexicon: <a href="../c/perhaps.html">perhaps</a></p>', page)
+        self.assertIn('After Lewis &amp; Short</a> · <a href="../index.html#about">Not yet reviewed</a>.', page)
+        self.assertIn('<ul class="other-list" id="other-0" data-clamp><li>a rare sense <span class="other-meta">comedy only · L&amp;S II</span></li>'
+                      '<li>in <span lang="la">haud fortasse</span> <span class="other-meta">as <span lang="la">nōn</span></span></li></ul>', page)
+        self.assertIn('<p class="sense-gloss">like <span lang="la">forsitan</span></p>', page)
+        self.assertIn('<ol class="notes-list"><li><span class="n">1</span><span lang="la">fortassis</span> is the same word.</li>', page)
+        # The description gives the first three senses, as plain text.
+        self.assertIn('(perhaps, it may be; about, roughly (with numbers); like forsitan)', page)
+        self.assertNotIn('fourth sense)', page.split('<meta name="description"')[1].split('>')[0])
+        # A word without a table is as it was.
+        self.assertEqual(outputs['l/forsitan.html'], before['l/forsitan.html'])
+        self.assertIn('<p class="def">', outputs['l/forsitan.html'])
+
+    def test_a_sense_table_is_refused_when_it_is_wrong(self):
+        for change, message in ((dict(senses=[{'gloss': 'perhaps', 'concepts': ['no-such-entry']}]), 'Unknown concept'),
+                                (dict(colour='red'), 'Unknown fields'),
+                                (dict(senses=[{'gloss': 'perhaps', 'colour': 'red'}]), 'Unknown fields'),
+                                (dict(head='nūllumverbum', forms='nūllumverbum'), 'which has no page'),
+                                (dict(senses=[]), 'No senses'),
+                                (dict(senses=[{'gloss': '<b>perhaps</b>'}]), 'Unsupported rich-text tag'),
+                                (dict(senses=[{'gloss': 'perhaps', 'example': {'latin': '<i>Fortasse.</i>', 'english': 'Perhaps.', 'source': 'Ter. And. 1'}}]),
+                                 'plain text only')):
+            with self.subTest(change=change):
+                self.sense_table(**change)
+                with self.assertRaisesRegex(ValueError, message):
+                    builder.build_site(self.root)
+        self.sense_table()
+        self.write('data/senses/fortasse-2.json', self.read('data/senses/fortasse.json'))
+        with self.assertRaisesRegex(ValueError, 'Two tables of senses'):
+            builder.build_site(self.root)
+
+    def test_a_sense_table_goes_to_the_word_its_forms_agree_with(self):
+        # volō, velle and volō, volāre share a head and a page; the table goes under the one whose
+        # dictionary form its forms begin with.
+        record = self.record('perhaps')
+        record['terms'] += [{'latin': 'volō, volāre, volāvī, volātum', 'status': 'alternative', 'period': 'classical', 'gloss': 'fly'},
+                            {'latin': 'volō, velle, voluī', 'status': 'alternative', 'period': 'classical', 'gloss': 'want'}]
+        self.save_record(record)
+        self.sense_table(head='volō', forms='volō (voltō), velle, voluī', other=[], notes=[])
+        page = next(page for path, page in builder.build_site(self.root).items()
+                    if path.startswith('l/') and '<h1 class="hw" lang="la">volō</h1>' in page)
+        words = {part.split('<')[0]: part for part in page.split('<h2 id="uses-h">')[0].split('<p class="forms" lang="la">')[1:]}
+        self.assertEqual(sorted(words), ['volō, velle, voluī', 'volō, volāre, volāvī, volātum'])
+        self.assertIn('<p class="sense-gloss">perhaps, it may be</p>', words['volō, velle, voluī'])
+        self.assertNotIn('<p class="def">', words['volō, velle, voluī'])
+        self.assertIn('<p class="def">', words['volō, volāre, volāvī, volātum'])
+        self.assertNotIn('sense-gloss', words['volō, volāre, volāvī, volātum'])
+        for forms in ('volō, ferre', 'volō'):
+            self.sense_table(head='volō', forms=forms)
+            with self.assertRaisesRegex(ValueError, 'fits none'):
+                builder.build_site(self.root)
+
     def test_broken_link_between_pages_rejected(self):
         record = self.record('perhaps')
         record['related'] = [self.card]

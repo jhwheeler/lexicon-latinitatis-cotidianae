@@ -246,6 +246,28 @@ def process(root=ROOT):
             note['html'] = respell_html(note['html'], changes, where)
         record['sources'] = [respell_html(s, changes, where) for s in record['sources']]
         results[path] = record
+    # Tables of senses: the head, the forms, and the examples are Latin; the glosses, labels,
+    # constructions, sources, and notes are English that may quote Latin in <span lang="la">.
+    folder = root / 'data/senses'
+    for path in sorted(folder.glob('*.json')) if folder.exists() else []:
+        table = json.loads(path.read_text(encoding='utf-8'))
+        where = 'senses/' + path.stem
+        table['head'] = respell_text(table['head'], True, changes, where)
+        table['forms'] = respell_text(table['forms'], True, changes, where)
+        for sense in table['senses']:
+            for key in ('gloss', 'label', 'construction'):
+                if key in sense:
+                    sense[key] = respell_html(sense[key], changes, where)
+            if 'example' in sense:
+                sense['example']['latin'] = respell_text(sense['example']['latin'], True, changes, where)
+                sense['example']['source'] = respell_html(sense['example']['source'], changes, where)
+        for other in table.get('other', []):
+            for key in ('gloss', 'note'):
+                if key in other:
+                    other[key] = respell_html(other[key], changes, where)
+        if 'notes' in table:
+            table['notes'] = [respell_html(n, changes, where) for n in table['notes']]
+        results[path] = table
     # Rulings: titles are unmarked prose; decisions, reasons and history are rich text.
     rulings_path = root / 'data/rulings.json'
     if rulings_path.exists():

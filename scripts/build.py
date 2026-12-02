@@ -2693,12 +2693,9 @@ def use_sense(record):
     return f' <span class="use-sense">({escape(record["sense"])})</span>' if 'sense' in record else ''
 
 
-def render_word_page(head, info, site):
-    """A Latin word's page: the forms and grammar, every entry that uses it, its notes and the
-    rulings on it, and examples from the entries where it is the recommended word."""
-    links = Links(site, 'word', current_word=head)
-    uses, within = info['uses'], info['within']
-    parts = ['<p class="kind">Latin word</p>', f'<h1 class="hw" lang="la">{escape(head)}</h1>']
+def word_groups(uses):
+    """The words a Latin word's page sets out one under another, each as (the term shown, its uses):
+    the homographs of word_homographs, or one word with its looser uses."""
     groups = word_homographs(uses)
     if len(groups) == 1:
         # One word: its dictionary form, and its own senses before those of the looser uses. A looser
@@ -2714,14 +2711,132 @@ def render_word_page(head, info, site):
                 apart.setdefault(grammar(use[1]), []).append(use)
         groups = [(shown, mine + [use for use in loose if not (grammar(use[1]) and grammar(use[1]) != own)])]
         groups += [(found[0][1], found) for found in apart.values()]
-    for n, (shown, mine) in enumerate(groups or [(uses[0][1], uses)]):
+    return groups or [(uses[0][1], uses)]
+
+
+def dictionary_key(latin):
+    """A dictionary form's first two items, without what stands in brackets, the second cut to its
+    first word as word_homographs compares them: dēprehendō (dēprendō), dēprehendere, … gives
+    (dēprehendō, dēprehendere); frōns, frondis f. gives (frōns, frondis)."""
+    items = [item.split() for item in re.sub(r'\s*\([^)]*\)', '', latin).split(',')[:2]]
+    return tuple(item[0] if item else '' for item in items)
+
+
+def load_senses(root, site):
+    """The tables of senses, data/senses/<name>.json (Jack, 1 December 2026: a Latin word's page
+    showed as its meaning only the glosses of the entries it happens to be filed under). Each is
+    put on its word as info['senses'][n], n being the place of the word on the page (word_groups):
+    where a head has several words, the one whose dictionary form agrees with the table's forms."""
+    folder = root / 'data/senses'
+    for path in sorted(folder.glob('*.json')) if folder.exists() else []:
+        table = json.loads(path.read_text(encoding='utf-8'))
+        where = f'data/senses/{path.name}'
+        require(re.fullmatch(SLUG, path.stem), f'The name of {where} must be lower-case ASCII letters, digits, and hyphens')
+        fields(table, ('head', 'forms', 'senses'), ('other', 'notes', 'review'))
+        head, forms = string(table['head']), string(table['forms'])
+        plain_text = lambda value, name: require(not re.search(r'<|&(amp|quot|lt|gt);', string(value)),
+                                                 f'Markup in the {name} of {where}: plain text only')
+        require(isinstance(table['senses'], list) and table['senses'], f'No senses in {where}')
+        for sense in table['senses']:
+            fields(sense, ('gloss',), ('label', 'construction', 'ls', 'example', 'concepts'))
+            # English prose that may quote Latin in <span lang="la">, validated as the records' comments are.
+            for name in ('gloss', 'label', 'construction'):
+                if name in sense:
+                    rich(sense[name])
+            if 'ls' in sense:
+                plain_text(sense['ls'], 'Lewis & Short division')
+            if 'example' in sense:
+                fields(sense['example'], ('latin', 'english', 'source'))
+                plain_text(sense['example']['latin'], 'example'), plain_text(sense['example']['english'], 'example')
+                rich(sense['example']['source'])
+            for key in strings(sense.get('concepts', []), f'Concepts in {where}'):
+                require(key in site['records'], f'Unknown concept in {where}: {key}')
+        require(isinstance(table.get('other', []), list), f'Other senses in {where} must be a list')
+        for other in table.get('other', []):
+            fields(other, ('gloss',), ('ls', 'note'))
+            rich(other['gloss'])
+            if 'note' in other:
+                rich(other['note'])
+            if 'ls' in other:
+                plain_text(other['ls'], 'Lewis & Short division')
+        for note in strings(table.get('notes', []), f'Notes in {where}'):
+            rich(note)
+        if 'review' in table:
+            fields(table['review'], ('status', 'date', 'by'))
+            require(table['review']['status'] in ('draft', 'reviewed'), f'Invalid review status in {where}')
+            require(re.fullmatch(DATE, string(table['review']['date'])), f'Invalid review date in {where}')
+            string(table['review']['by'])
+        require(head in site['words'], f'{where} is for “{head}”, which has no page: no entry has it as a word')
+        info = site['words'][head]
+        groups = word_groups(info['uses'])
+        fits = [n for n, (shown, _) in enumerate(groups) if dictionary_key(shown['latin']) == dictionary_key(forms)]
+        if not fits and len(groups) == 1 and ',' not in groups[0][0]['latin']:
+            fits = [0]   # a word with no dictionary form in the records (an adverb, a particle) has only itself
+        require(len(fits) == 1, f'{where} fits ' + ('none' if not fits else 'more than one') + f' of the words “{head}”: '
+                + '; '.join(shown['latin'] for shown, _ in groups) + '. Its forms must begin as the dictionary form of one of them')
+        tables = info.setdefault('senses', {})
+        require(fits[0] not in tables, f'Two tables of senses for “{groups[fits[0]][0]["latin"]}”: {tables.get(fits[0], {}).get("_file")} and {where}')
+        table['_file'] = where
+        tables[fits[0]] = table
+
+
+def sense_table_html(table, n, head, links):
+    """A word's table of senses (Jack, 1 December 2026), in place of its one line of glosses: each
+    sense with its label, construction, example, and the entries that answer it; then the senses
+    left out, which src/page.js folds to a few lines with "Show more"."""
+    items = []
+    for sense in table['senses']:
+        meta = ' · '.join(x for x in (f'<span class="lab">{sense["label"]}</span>' if sense.get('label') else '',
+                                      f'<span class="con">{sense["construction"]}</span>' if sense.get('construction') else '') if x)
+        item = [f'<p class="sense-gloss">{sense["gloss"]}</p>']
+        if meta:
+            item.append(f'<p class="meta-line">{meta}</p>')
+        if 'example' in sense:
+            ex = sense['example']
+            item.append(f'<p class="la tap" lang="la">{links.text(ex["latin"])}</p>'
+                        f'<p class="en">{escape(ex["english"])}<span class="src">{ex["source"]}</span></p>')
+        if sense.get('concepts'):
+            item.append('<p class="from">In the lexicon: ' + ', '.join(
+                f'<a href="{links.concept(key)}">{escape(links.site["records"][key]["english"])}</a>{use_sense(links.site["records"][key])}'
+                for key in sense['concepts']) + '</p>')
+        items.append('<li>' + ''.join(item) + '</li>')
+    lookup = re.sub(r'[^a-z]', '', fold(head))
+    # A table without a review is a draft, as every record is until the editor has read it.
+    review = table.get('review', {'status': 'draft'})
+    out = [f'<section class="sec sense-table" aria-labelledby="senses-{n}-h"><div class="sec-head"><h2 id="senses-{n}-h">Senses</h2></div>'
+           '<ol class="sense-list">' + ''.join(items) + '</ol>'
+           f'<p class="sense-source"><a href="https://logeion.uchicago.edu/{lookup}" rel="noopener noreferrer" target="_blank">'
+           f'After Lewis &amp; Short</a> · {review_state(review, links.up)}</p></section>']
+    if table.get('other'):
+        rows = ''.join(f'<li>{o["gloss"]} <span class="other-meta">'
+                       + ' · '.join(x for x in (o.get('note', ''), f'L&amp;S {escape(o["ls"])}' if o.get('ls') else '') if x)
+                       + '</span></li>' for o in table['other'])
+        out.append(f'<section class="sec other-senses" aria-labelledby="other-{n}-h"><div class="sec-head"><h2 id="other-{n}-h">Other senses</h2></div>'
+                   f'<ul class="other-list" id="other-{n}" data-clamp>{rows}</ul></section>')
+    return ''.join(out)
+
+
+def render_word_page(head, info, site):
+    """A Latin word's page: the forms and grammar, every entry that uses it, its notes and the
+    rulings on it, and examples from the entries where it is the recommended word."""
+    links = Links(site, 'word', current_word=head)
+    uses, within = info['uses'], info['within']
+    tables = info.get('senses', {})
+    parts = ['<p class="kind">Latin word</p>', f'<h1 class="hw" lang="la">{escape(head)}</h1>']
+    for n, (shown, mine) in enumerate(word_groups(uses)):
         if shown['latin'] != head:
             parts.append(f'<p class="forms" lang="la">{escape(shown["latin"])}</p>')
         gram = grammar_html(shown) or next((grammar_html(t) for _, t in mine if grammar_html(t)), '')
         if gram:
             parts.append(f'<p class="gram">{gram}</p>')
-        found = distinct_glosses(t.get('gloss', r['english']) for r, t in mine)
-        parts.append(f'<p class="def">{escape("; ".join(found))}</p>')
+        if n in tables:
+            # A table of senses stands where the line of glosses stood, and its first three senses
+            # are what the page's description says the word means.
+            found = [plain(sense['gloss']) for sense in tables[n]['senses'][:3]]
+            parts.append(sense_table_html(tables[n], n, head, links))
+        else:
+            found = distinct_glosses(t.get('gloss', r['english']) for r, t in mine)
+            parts.append(f'<p class="def">{escape("; ".join(found))}</p>')
         meanings = found if n == 0 else meanings + [m for m in found if m not in meanings]
 
     items = []
@@ -2739,7 +2854,9 @@ def render_word_page(head, info, site):
                  '<ul class="uses">' + ''.join(items) + '</ul></section>')
     parts.append(word_family_lines(head, site, links))
 
-    notes, seen = [], set()
+    # The notes of the sense tables come first: they are about the word, the records' about its uses.
+    notes, seen = [f'<li><span class="n">{i + 1}</span>{note}</li>'
+                   for i, note in enumerate(note for n in sorted(tables) for note in tables[n].get('notes', []))], set()
     for record, term in uses:
         for name in term.get('notes', []):
             if (record['id'], name) in seen:
@@ -2904,6 +3021,7 @@ def load_site(root):
     site = {'catalog': catalog, 'categories': categories, 'entries': entries, 'legacy': legacy, 'rulings': rulings}
     site['records'] = load_records(root, categories, legacy, rulings)
     site['words'] = word_index(site['records'])
+    load_senses(root, site)
     site['forms'] = FormIndex(site['records'], site['words'], root)
     site['answer_forms'] = form_index(site['records'].values())
     site['families'] = load_families(root, site['words'], site['records'], site['forms'].term_stems)

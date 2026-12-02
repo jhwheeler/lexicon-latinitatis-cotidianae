@@ -7,7 +7,9 @@
     "incisors",
     "front teeth",
     "molars",
-    "back teeth"
+    "back teeth",
+    "canines",
+    "eye-teeth"
   ],
   "domain": "domus",
   "terms": [
@@ -17,6 +19,8 @@
       "period": "classical",
       "comment": "Plural <strong lang=\"la\">dentēs</strong>.",
       "evidence": [
+        "XII Tab. 10.9: <span lang=\"la\">cui aurō dentēs jūnctī escunt</span> (Lewis &amp; Short)",
+        "Cic. N.D. 2.134 (Lewis &amp; Short)",
         "Traupman 59, 396"
       ]
     },
@@ -32,14 +36,35 @@
       ]
     },
     {
+      "latin": "dentēs canīnī",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "the canine teeth, eye-teeth",
+      "evidence": [
+        "Varr. RR 2.7.3; Cels. 8.1; Plin. NH 11.160 (Lewis &amp; Short)"
+      ]
+    },
+    {
+      "latin": "dentēs genuīnī",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "the back teeth, molars",
+      "evidence": [
+        "Cic. N.D. 2.134 (Lewis &amp; Short s.v. <span lang=\"la\">genuīnus</span>)"
+      ],
+      "comment": "<span lang=\"la\">Genuīnus</span>, of the cheek; also used alone as a noun, <span lang=\"la\">genuīnī</span> (Lewis &amp; Short)."
+    },
+    {
       "latin": "dentēs māxillārēs",
       "status": "alternative",
       "period": "classical",
       "gloss": "the back teeth, molars",
       "evidence": [
+        "Cels. 6.9; Plin. NH 11.166 (Lewis &amp; Short s.v. <span lang=\"la\">māxillāris</span>)",
+        "Cels. 8.1 (Lewis &amp; Short)",
         "Traupman 59"
       ],
-      "comment": "<span lang=\"la\">Māxillāris</span>, of the jaw, is in Lewis &amp; Short."
+      "comment": "<span lang=\"la\">Māxillāris</span>, of the jaw, is post-Augustan (Celsus, Pliny; Lewis &amp; Short); Cicero’s word is <span lang=\"la\">genuīnī</span>."
     }
   ],
   "related": [
@@ -49,6 +74,8 @@
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/dens\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dens</a>",
+    "<a href=\"https://logeion.uchicago.edu/caninus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: caninus</a>",
+    "<a href=\"https://logeion.uchicago.edu/genuinus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: genuinus</a>",
     "<a href=\"https://logeion.uchicago.edu/maxillaris\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: maxillaris</a>",
     "<a href=\"https://logeion.uchicago.edu/primoris\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: primoris</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 59, 332, 347, 396."

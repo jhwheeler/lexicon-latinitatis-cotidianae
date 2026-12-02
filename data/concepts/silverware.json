@@ -10,15 +10,27 @@
   "domain": "culina",
   "terms": [
     {
-      "latin": "argentea ēscāria",
+      "latin": "argentum, argentī n.",
       "status": "recommended",
       "period": "classical",
-      "gloss": "the silver cutlery, silverware",
+      "gloss": "the silver: silver plate, dishes, cups, and cutlery",
+      "evidence": [
+        "Plin. Ep. 3.1.9: <span lang=\"la\">appōnitur cēna in argentō pūrō et antīquō</span> (Lewis &amp; Short)",
+        "Plaut. Ps. 162: <span lang=\"la\">tū argentum ēluitō</span>"
+      ],
+      "comment": "The classical word for the household silver as a whole: the plate and cups as well as the spoons. Lewis &amp; Short has <span lang=\"la\">argentum ēscārium</span>, the silver for the table, in the Digest."
+    },
+    {
+      "latin": "argentea ēscāria",
+      "status": "alternative",
+      "period": "modern",
+      "gloss": "silver cutlery, silverware",
       "evidence": [
         "Traupman 125",
         "<span lang=\"la\">ēscāria</span>, Juv. 12.46",
         "Traupman 73"
-      ]
+      ],
+      "comment": "Traupman’s phrase, not in Lewis &amp; Short. <span lang=\"la\">Ēscāria</span> alone, dishes for the table, is Juvenal’s."
     },
     {
       "latin": "īnstrūmenta ēscāria",
@@ -29,17 +41,6 @@
         "Traupman 300",
         "Traupman 316"
       ]
-    },
-    {
-      "latin": "argentum, argentī n.",
-      "status": "alternative",
-      "period": "classical",
-      "gloss": "the silver: silver plate, dishes, and cups",
-      "evidence": [
-        "Plin. Ep. 3.1.9: <span lang=\"la\">appōnitur cēna in argentō pūrō et antīquō</span> (Lewis &amp; Short)",
-        "Plaut. Ps. 162: <span lang=\"la\">tū argentum ēluitō</span>"
-      ],
-      "comment": "The classical word for the household silver as a whole: the plate and cups as well as the spoons."
     }
   ],
   "phrases": [

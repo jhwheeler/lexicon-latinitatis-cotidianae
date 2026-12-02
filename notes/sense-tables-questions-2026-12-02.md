@@ -2,6 +2,8 @@
 
 Every point the records passes of 2 December 2026 left for Jack to decide, gathered from the group reports in `sense-tables-2026-12-02.md` (519 in all, by pass; the word before each is the Latin word whose table raised it). Nothing here was changed: each is a choice of which word leads, a doubt about a term or a citation that could not be settled from Lewis & Short, or a wider question about the lexicon. Where a report set a point down twice, once under its word and once in its closing list, both may stand here.
 
+**Since then:** Jack ruled on most of these on 2 December 2026, and the rulings were applied the same day; `sense-tables-rulings-2026-12-02.md` says what was done and lists the questions that are still open, restated. This list is kept as the record of what was asked.
+
 ## The first 91 words (80)
 
 - **īnferō**: case-law: lītem alicui īnferre ("to sue someone") rests on Traupman 196 alone. In Cicero lītem īnferre seems to be the assessment of damages (Clu. 116), so the phrase may be Traupman's own. Keep it, or set lītem alicui intendere (Cic. de Or. 1.42, already in the record) in its place?

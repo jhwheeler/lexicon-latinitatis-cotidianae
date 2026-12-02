@@ -5,21 +5,15 @@
   "domain": "aedificatio",
   "terms": [
     {
-      "latin": "ā fundāmentīs renovāre",
-      "status": "recommended",
-      "period": "classical",
-      "gloss": "rebuild from the foundations"
-    },
-    {
       "latin": "restituō, restituere, restituī, restitūtum",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "gloss": "rebuild, set up again (what was destroyed)",
       "evidence": [
         "Caes. B.G. 1.28: <span lang=\"la\">oppida vīcōsque, quōs incenderant</span> (Lewis &amp; Short)",
         "Vell. 2.45.3: <span lang=\"la\">domum ā Clōdiō disjectam</span> (Lewis &amp; Short)"
       ],
-      "comment": "The single classical verb for rebuilding a house, a town, or a statue that was burnt or thrown down (see restore)."
+      "comment": "The classical verb for rebuilding a house, a town, or a statue that was burnt or thrown down (see restore); <span lang=\"la\">reficiō</span> is used rather of repairing what is damaged (see repair). To say “from the foundations”, Latin adds <span lang=\"la\">ā fundāmentīs</span>, as in the composed example."
     }
   ],
   "related": [
@@ -40,6 +34,11 @@
       "latin": "senātus dēcrēvit, ut Minerva nostra, quam turbō dējēcerat, restituerētur",
       "english": "the senate decreed that our Minerva, which a whirlwind had thrown down, should be set up again",
       "source": "Cic. Fam. 12.25a.1 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "Villam vetustāte collāpsam ā fundāmentīs renovāvit.",
+      "english": "He rebuilt from the foundations a country house that had fallen down with age.",
+      "source": "composed"
     }
   ]
 }

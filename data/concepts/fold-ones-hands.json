@@ -8,9 +8,21 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "manūs jungere",
+      "latin": "manūs conjungere",
       "status": "recommended",
-      "period": "classical"
+      "period": "renaissance",
+      "gloss": "put one’s hands together (in prayer)",
+      "evidence": [
+        "Corderius, <em>Coll.</em> I 2: <span lang=\"la\">flexīs genibus, et conjūnctīs manibus dīxī precātiōnem Dominicam</span> (sixteenth century)"
+      ],
+      "comment": "A schoolboy in Cordier’s colloquies says his prayers on his knees with his hands joined. No ancient author has the phrase in Lewis &amp; Short; the nearest is Ovid’s <span lang=\"la\">digitīs inter sē pectine jūnctīs</span>, of fingers interlaced like the teeth of a comb (Ov. M. 9.299, Lewis &amp; Short s.v. <span lang=\"la\">pectinātim</span>; a gesture to hinder a birth)."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Flexīs genibus, et conjūnctīs manibus dīxī precātiōnem Dominicam, cum grātiārum āctiōne.",
+      "english": "On my knees, with my hands together, I said the Lord’s Prayer, with a thanksgiving.",
+      "source": "Corderius, <em>Coll.</em> I 2 (sixteenth century)"
     }
   ],
   "related": [
@@ -19,11 +31,11 @@
     "give-thanks"
   ],
   "sources": [
-    "<a href=\"https://logeion.org/jungo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: jungo</a>"
+    "Mathurin Cordier, <em>Colloquia scholastica</em> I 2."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-12-02",
     "by": "Claude"
   }
 }

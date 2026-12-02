@@ -1,7 +1,10 @@
 {
   "id": "one-of-a-kind",
   "english": "one of a kind",
-  "pos": "phrase",
+  "pos": [
+    "phrase",
+    "adjective"
+  ],
   "also": [
     "sui generis",
     "unique"
@@ -9,17 +12,8 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "suī generis",
-      "status": "recommended",
-      "period": "modern",
-      "evidence": [
-        "Traupman 257"
-      ],
-      "comment": "Literally “of its own kind”. Every word is classical; we have found no classical instance of the phrase."
-    },
-    {
       "latin": "singulāris, singulāre",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "gloss": "unique, matchless, remarkable (of a person or a quality)",
       "grammar": "adjective, third declension",
@@ -27,7 +21,17 @@
         "Cic. Brut. 293: <span lang=\"la\">Catō, summus et singulāris vir</span> (Lewis &amp; Short)",
         "Cic. Ac. 2.132: <span lang=\"la\">Aristotelēs meō jūdiciō in philosophiā prope singulāris</span> (Lewis &amp; Short)"
       ],
-      "comment": "Cicero’s ordinary word for a person or a quality without equal, for good or ill: <span lang=\"la\">singulāris virtūs</span>, but also <span lang=\"la\">nēquitia singulāris</span> (Lewis &amp; Short)."
+      "comment": "Cicero’s ordinary word for a person or a thing without equal, for good or ill: <span lang=\"la\">singulāris virtūs</span>, but also <span lang=\"la\">nēquitia singulāris</span> (Lewis &amp; Short). The modern phrase <span lang=\"la\">suī generis</span> says the same."
+    },
+    {
+      "latin": "suī generis",
+      "status": "alternative",
+      "period": "modern",
+      "evidence": [
+        "Traupman 257"
+      ],
+      "comment": "Literally “of its own kind”: the modern phrase, used in English too. Every word is classical; we have found no classical instance of the phrase in this sense (Livy’s <span lang=\"la\">suī generis hominem</span>, Lewis &amp; Short s.v. <span lang=\"la\">suus</span>, is “a man of his own class”). For a person or a quality, <span lang=\"la\">singulāris</span>.",
+      "gloss": "of its own kind, unique"
     },
     {
       "latin": "ūnicus, ūnica, ūnicum",

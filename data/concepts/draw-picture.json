@@ -17,24 +17,26 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "dēlīneō, dēlīneāre, dēlīneāvī, dēlīneātum",
-      "status": "recommended",
-      "period": "classical",
-      "gloss": "draw or outline",
-      "evidence": [
-        "Traupman 306"
-      ]
-    },
-    {
       "latin": "pingō, pingere, pīnxī, pictum",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "gloss": "make a picture (of), portray; properly, paint",
       "evidence": [
         "Cic. de Or. 2.69: <span lang=\"la\">pingere hominis speciem</span> (Lewis &amp; Short)",
         "Cic. Inv. 2.1: <span lang=\"la\">Helenae simulācrum</span> (<span lang=\"la\">pingere</span>) (Lewis &amp; Short)"
       ],
-      "comment": "The ordinary classical word for making a picture of something, with brush or pencil (see paint); <span lang=\"la\">dēlīneāre</span> is the drawing of outlines and lines."
+      "comment": "The ordinary classical word for making a picture of something, with brush or pencil (see paint)."
+    },
+    {
+      "latin": "dēlīneō, dēlīneāre, dēlīneāvī, dēlīneātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "draw or outline",
+      "evidence": [
+        "Plin. NH 35.89: <span lang=\"la\">imāginem in pariete carbōne</span> (<span lang=\"la\">dēlīneāre</span>) (Lewis &amp; Short)",
+        "Traupman 306"
+      ],
+      "comment": "The drawing of outlines and lines; rare: one passage of the elder Pliny, a likeness sketched in charcoal on a wall, and then Tertullian."
     }
   ],
   "phrases": [

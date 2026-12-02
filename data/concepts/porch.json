@@ -5,26 +5,28 @@
   "domain": "domus-structura",
   "terms": [
     {
-      "latin": "pergula, pergulae f.",
-      "status": "recommended",
-      "period": "modern",
-      "evidence": [
-        "Traupman 124",
-        "M-O s.v. porch"
-      ],
-      "comment": "Anciently a booth projecting from the front of a house."
-    },
-    {
       "latin": "porticus, porticūs f.",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
-      "gloss": "colonnaded porch",
+      "gloss": "a porch, portico (roofed, on columns or posts)",
       "evidence": [
         "Plaut. Most. 3.2.69: <span lang=\"la\">porticum aedificāre</span> (Lewis &amp; Short)",
         "M-O s.v. porch",
         "Traupman 124",
         "Traupman 174"
-      ]
+      ],
+      "comment": "The classical word for a roof carried on columns, from a long colonnade to the porch of a house (Lewis &amp; Short: “colonnade, … porch, portico”); Morgan–Owens gives it first for a house’s porch."
+    },
+    {
+      "latin": "pergula, pergulae f.",
+      "status": "alternative",
+      "period": "modern",
+      "evidence": [
+        "Traupman 124",
+        "M-O s.v. porch"
+      ],
+      "comment": "Traupman’s word for a porch. Anciently a booth or shed projecting from the front of a house, used as a stall or a workshop (Pliny; Lewis &amp; Short).",
+      "gloss": "a porch projecting from the front of a house"
     }
   ],
   "related": [

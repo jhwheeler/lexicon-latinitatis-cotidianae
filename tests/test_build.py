@@ -1592,7 +1592,7 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(kind('soap', 'sāpō, sāpōnis m.', ['Plin. NH 28.191'], pos='noun'), 'w')
         # Traupman's list of proverbs and sayings (pp. 254–259), and the lines of Publilius Syrus.
         self.assertEqual(kind('practice makes perfect', 'Exercitātiō optima magistra est.', ['Traupman 258']), 's')
-        self.assertEqual(kind('a woman loves or hates', 'Aut amat aut ōdit mulier, nīl est tertium.', ['Publil. Sent. A 6']), 's')
+        self.assertEqual(kind('a woman loves or hates', 'Aut amat aut ōdit mulier, nīl est tertium.', ['Publ. Syr. A 6']), 's')
         self.assertEqual(kind('how are you?', 'Quid agis?', ['Traupman 15, 17–18', 'Traupman 330']), 'p')
         self.assertEqual(kind('no, thank you', 'benignē', ['Traupman 250, 393']), 'p')
         # Cited from authors alone: a statement is a saying, a turn of conversation is not.

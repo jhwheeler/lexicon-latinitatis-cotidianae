@@ -1,0 +1,60 @@
+{
+  "id": "string-instrument",
+  "english": "string",
+  "sense": "of a musical instrument",
+  "pos": "noun",
+  "also": [
+    "strings",
+    "guitar string",
+    "violin string",
+    "lyre string"
+  ],
+  "domain": "ludi",
+  "terms": [
+    {
+      "latin": "nervus, nervī m.",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "a string of a musical instrument",
+      "evidence": [
+        "Cic. de Or. 3.216: <span lang=\"la\">ut nervī in fidibus</span>",
+        "Cic. Rosc. Am. 134: <span lang=\"la\">cotīdiānō cantū vōcum et nervōrum et tībiārum</span>",
+        "M-O s.v. string (of musical instrument)"
+      ],
+      "comment": "The sinew, and so the gut string made from it; usually plural, the strings together. The stringed instrument itself is <span lang=\"la\">fidēs</span> (see lyre)."
+    },
+    {
+      "latin": "chorda, chordae f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a string of a musical instrument, catgut",
+      "evidence": [
+        "Cic. de Or. 3.216: <span lang=\"la\">vōcēs ut chordae sunt intentae</span>",
+        "Phaedr. App. 14.2: <span lang=\"la\">temptāvit chordās ungulā</span>"
+      ],
+      "comment": "The Greek word (χορδή), common in the poets."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "nam vōcēs ut chordae sunt intentae, quae ad quemque tāctum respondeant",
+      "english": "for voices are stretched like strings, which answer to every touch",
+      "source": "Cic. de Or. 3.216"
+    }
+  ],
+  "related": [
+    "lyre",
+    "guitar",
+    "violin",
+    "play-instrument"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/nervus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: nervus</a> · <a href=\"https://logeion.uchicago.edu/chorda\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: chorda</a>",
+    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. string (of musical instrument)."
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

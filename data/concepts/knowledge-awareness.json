@@ -9,7 +9,8 @@
     "to the best of my knowledge",
     "knowingly",
     "unknowingly",
-    "behind my back"
+    "behind my back",
+    "with my eyes open"
   ],
   "domain": "verba",
   "terms": [
@@ -69,6 +70,18 @@
         "Cic. Ac. 2.146: <span lang=\"la\">sī sciēns falleret</span>",
         "Plaut. Poen. 112: <span lang=\"la\">dissimulat sciēns sē scīre</span>"
       ]
+    },
+    {
+      "latin": "prūdēns et sciēns",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "knowingly, with one’s eyes open",
+      "grammar": "two adjectives agreeing with the subject: prūdēns, prūdentis and sciēns, scientis",
+      "evidence": [
+        "Cic. Fam. 6.6.6: <span lang=\"la\">sīc ego prūdēns et sciēns ad pestem ante oculōs positam sum profectus</span>",
+        "Ter. Eun. 1.1.27: <span lang=\"la\">et prūdēns, sciēns, vīvus vidēnsque pereō</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Of doing something harmful or wrong in full awareness of what one is doing."
     }
   ],
   "phrases": [
@@ -86,6 +99,11 @@
       "latin": "et is omnīs linguās scit, sed dissimulat sciēns sē scīre",
       "english": "and he knows every language, but knowingly pretends that he does not",
       "source": "Plaut. Poen. 112"
+    },
+    {
+      "latin": "ut in fābulīs Amphiarāus, sīc ego prūdēns et sciēns ad pestem ante oculōs positam sum profectus",
+      "english": "like Amphiaraus in the stories, I set out knowingly, with my eyes open, towards a ruin I could see before me",
+      "source": "Cic. Fam. 6.6.6"
     }
   ],
   "related": [
@@ -93,7 +111,7 @@
     "knowledge"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/insciens\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: insciens</a> · <a href=\"https://logeion.uchicago.edu/clam\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: clam</a> · <a href=\"https://logeion.uchicago.edu/scio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: scio</a> · <a href=\"https://logeion.uchicago.edu/ignarus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: ignarus</a>",
+    "<a href=\"https://logeion.uchicago.edu/insciens\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: insciens</a> · <a href=\"https://logeion.uchicago.edu/clam\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: clam</a> · <a href=\"https://logeion.uchicago.edu/scio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: scio</a> · <a href=\"https://logeion.uchicago.edu/ignarus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: ignarus</a> · <a href=\"https://logeion.uchicago.edu/prudens\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: prudens</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 337.",
     "Cicero (Fam. 5.2.3, Ac. 2.146), Plautus (Trin. 167, Poen. 112), Terence (Heaut. 98), and Caesar (BC 2.32.8).",
     "Plautus and Terence are quoted in the spelling of the Perseus texts (<span lang=\"la\">apsente</span>, <span lang=\"la\">omnīs</span>)."

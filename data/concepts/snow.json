@@ -9,6 +9,7 @@
       "status": "recommended",
       "period": "classical",
       "evidence": [
+        "Cic. N.D. 1.24: <span lang=\"la\">pars terrārum obriguit nive pruīnāque</span> (Lewis &amp; Short)",
         "Traupman 136"
       ]
     },
@@ -22,6 +23,17 @@
         "Traupman 136: snowdrift"
       ],
       "comment": "Lewis &amp; Short gives only “snow” (Lucretius, Apuleius); Traupman uses it for a snowdrift."
+    },
+    {
+      "latin": "agger niveus",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a snowdrift",
+      "evidence": [
+        "Verg. G. 3.354: <span lang=\"la\">aggeribus niveīs īnfōrmis terra</span> (Lewis &amp; Short s.v. <span lang=\"la\">agger</span>)",
+        "Traupman 381"
+      ],
+      "comment": "<span lang=\"la\">Agger</span> is a heap or bank; Vergil’s snowdrifts are <span lang=\"la\">aggerēs niveī</span>."
     }
   ],
   "phrases": [
@@ -41,9 +53,9 @@
       "source": "Traupman 43"
     },
     {
-      "latin": "agger niveus",
-      "english": "a snowdrift",
-      "source": "Traupman 381"
+      "latin": "aggeribus niveīs īnfōrmis terra",
+      "english": "the land, shapeless under snowdrifts",
+      "source": "Verg. G. 3.354 (Lewis &amp; Short s.v. <span lang=\"la\">agger</span>)"
     }
   ],
   "related": [
@@ -55,6 +67,7 @@
     "<a href=\"https://logeion.uchicago.edu/nix\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: nix</a>",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
     "<a href=\"https://logeion.uchicago.edu/ninguis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: ninguis</a>",
+    "<a href=\"https://logeion.uchicago.edu/agger\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: agger</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 43, 49, 136, 381."
   ],
   "review": {
@@ -65,6 +78,7 @@
   "also": [
     "powdery snow",
     "powder snow",
-    "snowfall"
+    "snowfall",
+    "snowdrift"
   ]
 }

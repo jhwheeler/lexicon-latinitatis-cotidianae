@@ -5,7 +5,9 @@
   "also": [
     "put on",
     "give a name to",
-    "bestow (a name)"
+    "bestow (a name)",
+    "put in",
+    "insert"
   ],
   "domain": "verba",
   "terms": [
@@ -18,6 +20,18 @@
         "Tac. Ann. 2.56: <span lang=\"la\">quod illī nōmen indiderant ex nōmine urbis</span> (Lewis &amp; Short)",
         "Liv. 7.2.6: <span lang=\"la\">nōmen histriōnibus inditum</span> (Lewis &amp; Short)"
       ]
+    },
+    {
+      "latin": "īnserō, īnserere, īnseruī, īnsertum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "put in, insert, thread (one thing into another)",
+      "grammar": "verb, third conjugation: in + acc. or the dative",
+      "evidence": [
+        "Cic. Verr. 2.4.37: <span lang=\"la\">collum in laqueum</span> (<span lang=\"la\">īnserere</span>) (Lewis &amp; Short)",
+        "Caes. BG 3.14: <span lang=\"la\">falcēs longuriīs</span> (<span lang=\"la\">īnserere</span>) (Lewis &amp; Short)"
+      ],
+      "comment": "The everyday verb for putting one thing into another: a thread into a needle, a beak into a jar. Another verb from <span lang=\"la\">serō</span> “sow”, <span lang=\"la\">īnserō, īnsēvī, īnsitum</span>, is to graft (see graft): the present forms are the same, and the perfect and supine tell them apart."
     }
   ],
   "phrases": [
@@ -25,13 +39,20 @@
       "latin": "quod illī nōmen indiderant ex nōmine urbis",
       "english": "the name they had given him from the name of the city",
       "source": "Tac. Ann. 2.56 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "grāna ciceris ex spatiō distante missa in acum continuō et sine frūstrātiōne īnserēbat",
+      "english": "he would throw chickpeas from a distance and get them onto a needle every time, without a miss",
+      "source": "Quint. 2.20.3"
     }
   ],
   "related": [
-    "name"
+    "name",
+    "put-between",
+    "graft"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/indo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: indo</a>"
+    "<a href=\"https://logeion.uchicago.edu/indo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: indo</a> · <a href=\"https://logeion.uchicago.edu/insero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: insero</a>"
   ],
   "review": {
     "status": "draft",

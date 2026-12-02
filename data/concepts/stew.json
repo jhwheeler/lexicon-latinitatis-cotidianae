@@ -14,12 +14,15 @@
   "domain": "culina",
   "terms": [
     {
-      "latin": "lentō igne coquere",
+      "latin": "lentō ignī coquere",
       "status": "recommended",
       "period": "modern",
       "gloss": "stew, cook slowly",
       "evidence": [
         "Traupman 385"
+      ],
+      "notes": [
+        "abl-igni"
       ]
     },
     {
@@ -53,5 +56,13 @@
     "status": "draft",
     "date": "2026-11-09",
     "by": "Claude"
+  },
+  "notes": {
+    "abl-igni": {
+      "form": "<span lang=\"la\">lentō ignī</span>",
+      "claim": "ablative in -ī",
+      "against": "Traupman 385 <span lang=\"la\">lentō igne</span>",
+      "html": "Lewis &amp; Short s.v. <span lang=\"la\">ignis</span>: the ablative is usually <span lang=\"la\">ignī</span>, <span lang=\"la\">igne</span> poetic and post-Augustan. Columella 12.42.2 has <span lang=\"la\">lentō ignī</span>, Cato Agr. 95 <span lang=\"la\">ignī lēnī coquitō</span>."
+    }
   }
 }

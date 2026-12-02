@@ -1,0 +1,65 @@
+{
+  "id": "set-sail",
+  "english": "set sail",
+  "pos": "verb",
+  "also": [
+    "put to sea",
+    "weigh anchor",
+    "leave port",
+    "sail (leave port)",
+    "the boat leaves"
+  ],
+  "domain": "vectura",
+  "terms": [
+    {
+      "latin": "nāvem solvō, solvere, solvī, solūtum",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "set sail, put to sea (literally “loose the ship” from the land)",
+      "grammar": "verb phrase, third conjugation: nāvem (nāvēs) solvere; from a port, ab or ex + ablative, or the ablative alone",
+      "evidence": [
+        "Plaut. Merc. 1.1.91: <span lang=\"la\">eīsce cōnfectīs nāvem solvimus</span> (Lewis &amp; Short s.v. <span lang=\"la\">solvō</span>)",
+        "Caes. BG 4.36: <span lang=\"la\">nāvēs solvit</span> (Lewis &amp; Short s.v. <span lang=\"la\">solvō</span>)"
+      ],
+      "comment": "The ship may also be the subject: <span lang=\"la\">nāvēs … solvērunt</span>, “the ships set sail” (Caes. BG 4.28), or, in the passive, <span lang=\"la\">nāvis solūta est</span> (Plautus)."
+    },
+    {
+      "latin": "solvō, solvere, solvī, solūtum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "set sail (with no object: of the traveller)",
+      "evidence": [
+        "Cic. Fam. 16.9.2: <span lang=\"la\">nōs eō diē cēnātī solvimus</span> (Lewis &amp; Short)",
+        "Cic. Off. 3.50: <span lang=\"la\">complūrēs mercātōrēs Alexandrīā solvisse</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Used alone, <span lang=\"la\">nāvem</span> being understood; its everyday senses are to untie, to pay, and to solve (see undo, pay)."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "nōs eō diē cēnātī solvimus",
+      "english": "we set sail that day after dinner",
+      "source": "Cic. Fam. 16.9.2 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "nam noctū hāc solūta est nāvis nostra ē portū Persicō",
+      "english": "for our ship set sail from the Persian harbour last night",
+      "source": "Plaut. Am. 1.1.259 (Lewis &amp; Short s.v. solvō)"
+    }
+  ],
+  "related": [
+    "launch-boat",
+    "boat-trip",
+    "departure",
+    "ship",
+    "sail"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/solvo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: solvo</a> · <a href=\"https://logeion.uchicago.edu/navis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: navis</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

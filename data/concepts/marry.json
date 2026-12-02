@@ -16,6 +16,7 @@
       "period": "classical",
       "gloss": "marry (of the man)",
       "evidence": [
+        "Cic. Clu. 125: <span lang=\"la\">in mātrimōnium dūcere alicujus fīliam</span> (Lewis &amp; Short s.v. <span lang=\"la\">mātrimōnium</span>)",
         "Traupman 21"
       ]
     },
@@ -28,6 +29,17 @@
         "Cic. Div. 1.104: <span lang=\"la\">virgō nūpsit eī, cui Caecilia nūpta fuerat</span> (Lewis &amp; Short)"
       ],
       "comment": "+ dat."
+    },
+    {
+      "latin": "uxōrem dūcere",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "marry, take a wife (of the man)",
+      "evidence": [
+        "Plaut. Mil. 3.1.86: <span lang=\"la\">licuit uxōrem dōtātam dūcere</span> (Lewis &amp; Short s.v. <span lang=\"la\">uxor</span>)",
+        "Ter. And. 780–781: <span lang=\"la\">coāctus lēgibus eam uxōrem dūcet</span>"
+      ],
+      "comment": "The commonest phrase for a man’s marrying, “very frequent” (Lewis &amp; Short s.v. <span lang=\"la\">uxor</span>): the woman is in the accusative, <span lang=\"la\">eam uxōrem dūcere</span>."
     }
   ],
   "phrases": [
@@ -35,6 +47,11 @@
       "latin": "sī qua volēs aptē nūbere, nūbe parī",
       "english": "If you want to marry well, marry your equal.",
       "source": "Ov. Her. 9.32"
+    },
+    {
+      "latin": "Coāctus lēgibus eam uxōrem dūcet.",
+      "english": "The law will force him to marry her.",
+      "source": "Ter. And. 780–781"
     }
   ],
   "related": [
@@ -45,9 +62,10 @@
     "wedding"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/nubo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: nubo</a>",
+    "<a href=\"https://logeion.uchicago.edu/nubo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: nubo</a> · <a href=\"https://logeion.uchicago.edu/uxor\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: uxor</a> · <a href=\"https://logeion.uchicago.edu/matrimonium\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: matrimonium</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 21.",
-    "Ovid, <em>Heroides</em> 9.32."
+    "Ovid, <em>Heroides</em> 9.32.",
+    "Terence, <em>Andria</em> 780–781."
   ],
   "review": {
     "status": "draft",

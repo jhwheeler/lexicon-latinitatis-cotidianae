@@ -1,0 +1,55 @@
+{
+  "id": "siblings",
+  "english": "siblings",
+  "pos": "noun",
+  "also": [
+    "sibling",
+    "brothers and sisters",
+    "brother and sister",
+    "have any siblings"
+  ],
+  "domain": "sermo",
+  "terms": [
+    {
+      "latin": "frātrēs, frātrum m. pl.",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "brothers and sisters, a brother and a sister",
+      "evidence": [
+        "Tac. Ann. 12.4: <span lang=\"la\">frātrum</span>, of a brother and a sister (Lewis &amp; Short s.v. <span lang=\"la\">frāter</span>)",
+        "Dig. 10.2.38: <span lang=\"la\">Lūcius et Titia frātrēs</span> (Lewis &amp; Short s.v. <span lang=\"la\">frāter</span>)"
+      ],
+      "comment": "The plural of <span lang=\"la\">frāter</span> takes in a sister too, as Greek <em>adelphoí</em> does (Lewis &amp; Short); but most often it means brothers, so where that matters say <span lang=\"la\">frātrēs sorōrēsque</span>."
+    },
+    {
+      "latin": "frātrēs sorōrēsque",
+      "status": "alternative",
+      "period": "post-classical",
+      "gloss": "brothers and sisters",
+      "evidence": [
+        "Dig. 38.10.10.8: <span lang=\"la\">sunt et ex lateribus cognātī ut frātrēs sorōrēsque</span> (Lewis &amp; Short s.v. <span lang=\"la\">latus</span>)"
+      ],
+      "comment": "Plain and unambiguous; the jurists also write <span lang=\"la\">frātrēs et sorōrēs</span>."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Lūcius et Titia frātrēs",
+      "english": "Lucius and Titia, brother and sister",
+      "source": "Dig. 10.2.38 (Lewis &amp; Short)"
+    }
+  ],
+  "related": [
+    "brother",
+    "sister",
+    "twins"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/frater\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: frater</a> · <a href=\"https://logeion.uchicago.edu/soror\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: soror</a> · <a href=\"https://logeion.uchicago.edu/latus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: latus</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

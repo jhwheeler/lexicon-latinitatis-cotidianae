@@ -18,6 +18,24 @@
       "evidence": [
         "Traupman 174, 403"
       ]
+    },
+    {
+      "latin": "mūrus, mūrī m.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a wall, above all a town wall (mostly in the plural)",
+      "evidence": [
+        "Cic. N.D. 3.94: <span lang=\"la\">mūrī urbis</span> (Lewis &amp; Short)",
+        "Caes. BG 7.65: <span lang=\"la\">Helviī intrā oppida mūrōsque compelluntur</span> (Lewis &amp; Short)"
+      ],
+      "comment": "<span lang=\"la\">Mūrus</span> is the wall itself, which one can walk along or climb; <span lang=\"la\">moenia</span> are a town’s walls as its defences."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Helviī intrā oppida mūrōsque compelluntur",
+      "english": "the Helvii are driven back inside their towns and walls",
+      "source": "Caes. BG 7.65 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -26,7 +44,7 @@
     "wall"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/moenia\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: moenia</a>",
+    "<a href=\"https://logeion.uchicago.edu/moenia\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: moenia</a> · <a href=\"https://logeion.uchicago.edu/murus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: murus</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 174, 403."
   ],
   "replaces": [
@@ -34,8 +52,8 @@
     "libelli-245"
   ],
   "review": {
-    "status": "reviewed",
-    "date": "2026-11-16",
+    "status": "draft",
+    "date": "2026-12-02",
     "by": "Jack"
   }
 }

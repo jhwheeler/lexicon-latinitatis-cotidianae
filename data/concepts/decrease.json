@@ -13,7 +13,9 @@
     "diminish",
     "wane",
     "reduction",
-    "fall (in number or amount)"
+    "fall (in number or amount)",
+    "make smaller",
+    "reduce"
   ],
   "domain": "verba",
   "terms": [
@@ -22,12 +24,13 @@
       "status": "recommended",
       "period": "classical",
       "grammar": "verb, third conjugation, transitive; in the passive, to grow less",
-      "gloss": "make less, lessen; in the passive, decrease",
+      "gloss": "make less, make smaller, lessen; in the passive, decrease",
       "evidence": [
         "Cic. Sen. 21: <span lang=\"la\">at memoria minuitur</span>",
-        "Cic. Off. 1.123: <span lang=\"la\">senibus autem labōrēs corporis minuendī</span>"
+        "Cic. Off. 1.123: <span lang=\"la\">senibus autem labōrēs corporis minuendī</span>",
+        "Cic. Fam. 3.8.2: <span lang=\"la\">sūmptūs cīvitātum</span> (Lewis &amp; Short)"
       ],
-      "comment": "Transitive: to make less (see make smaller); the passive is the everyday “to go down, grow less”."
+      "comment": "Transitive: to make less or smaller; the passive is the everyday “to go down, grow less”."
     },
     {
       "latin": "dēcrēscō, dēcrēscere, dēcrēvī, dēcrētum",
@@ -72,6 +75,11 @@
       "source": "Cic. Sen. 21"
     },
     {
+      "latin": "frīgora jam Zephyrī minuunt",
+      "english": "Now the west winds lessen the cold.",
+      "source": "Ov. Tr. 3.12.1"
+    },
+    {
       "latin": "mūtat terra vicēs et dēcrēscentia rīpās flūmina praetereunt",
       "english": "the earth goes through its changes, and the rivers, going down, flow past within their banks",
       "source": "Hor. C. 4.7.3–4"
@@ -84,12 +92,16 @@
   ],
   "related": [
     "increase",
-    "make-smaller",
-    "less"
+    "less",
+    "break-into-pieces"
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/minuo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: minuo</a> · <a href=\"https://logeion.uchicago.edu/decresco\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: decresco</a> · <a href=\"https://logeion.uchicago.edu/deminuo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: deminuo</a> · <a href=\"https://logeion.uchicago.edu/deminutio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: deminutio</a>",
-    "Horace (C. 4.7.3–4)."
+    "Horace (C. 4.7.3–4).",
+    "Ovid, <em>Tristia</em> 3.12.1."
+  ],
+  "replaces": [
+    "make-smaller"
   ],
   "review": {
     "status": "draft",

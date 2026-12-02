@@ -10,13 +10,14 @@
   "domain": "vectura",
   "terms": [
     {
-      "latin": "praestōlor, praestōlārī, praestōlātus sum",
+      "latin": "exspectō, exspectāre, exspectāvī, exspectātum",
       "status": "recommended",
       "period": "classical",
+      "gloss": "wait for, await",
       "evidence": [
-        "Cic. Att. 2.15.3: <span lang=\"la\">ut in Formiānō tibi praestōler</span> (Lewis &amp; Short)",
-        "Ter. Eun. 5.5.5: <span lang=\"la\">quem praestōlāre, Parmenō?</span> (Lewis &amp; Short)"
-      ]
+        "Plaut. Bacch. 5.2.86: <span lang=\"la\">īte intrō, fīliī vōs exspectant intus</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The ordinary verb in every period; it also means to expect (see wait)."
     },
     {
       "latin": "opperior, opperīrī, oppertus (opperītus) sum",
@@ -30,26 +31,27 @@
       "comment": "The usual comic word for waiting; Cicero has it too."
     },
     {
-      "latin": "exspectō, exspectāre, exspectāvī, exspectātum",
+      "latin": "praestōlor, praestōlārī, praestōlātus sum",
       "status": "alternative",
       "period": "classical",
-      "gloss": "wait for, await",
       "evidence": [
-        "Plaut. Bacch. 5.2.86: <span lang=\"la\">īte intrō, fīliī vōs exspectant intus</span> (Lewis &amp; Short)"
+        "Cic. Att. 2.15.3: <span lang=\"la\">ut in Formiānō tibi praestōler</span> (Lewis &amp; Short)",
+        "Ter. Eun. 5.5.5: <span lang=\"la\">quem praestōlāre, Parmenō?</span> (Lewis &amp; Short)"
       ],
-      "comment": "The ordinary verb in every period; it also means to expect (see wait)."
+      "gloss": "stand ready for, wait for (someone)",
+      "comment": "To be on hand waiting for someone where he will arrive, with the dative or the accusative."
     }
   ],
   "phrases": [
     {
-      "latin": "At ego tē opperiar domī.",
-      "english": "Well, I’ll wait for you at home.",
-      "source": "Plaut. Asin. 827b"
-    },
-    {
       "latin": "īte intrō, fīliī vōs exspectant intus",
       "english": "go inside: your sons are waiting for you indoors",
       "source": "Plaut. Bacch. 5.2.86 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "At ego tē opperiar domī.",
+      "english": "Well, I’ll wait for you at home.",
+      "source": "Plaut. Asin. 827b"
     },
     {
       "latin": "Hīc in statiōne autoraedam longam opperiēmur.",
@@ -62,12 +64,12 @@
     "wait"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/praestolor\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: praestolor</a> · <a href=\"https://logeion.uchicago.edu/opperior\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: opperior</a> · <a href=\"https://logeion.uchicago.edu/exspecto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: exspecto</a>",
+    "<a href=\"https://logeion.uchicago.edu/exspecto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: exspecto</a> · <a href=\"https://logeion.uchicago.edu/opperior\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: opperior</a> · <a href=\"https://logeion.uchicago.edu/praestolor\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: praestolor</a>",
     "Plautus, <em>Asinaria</em> 827b. Terence, <em>Andria</em> 523."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-23",
+    "date": "2026-12-02",
     "by": "Claude"
   }
 }

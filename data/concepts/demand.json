@@ -11,13 +11,25 @@
   "domain": "verba",
   "terms": [
     {
-      "latin": "flāgitō, flāgitāre, flāgitāvī, flāgitātum",
+      "latin": "poscō, poscere, poposcī",
       "status": "recommended",
+      "period": "classical",
+      "gloss": "demand, claim, insist on",
+      "evidence": [
+        "Cic. Planc. 48: <span lang=\"la\">poscō atque adeō flāgitō crīmen</span> (Lewis &amp; Short)",
+        "Liv. 2.45.6: <span lang=\"la\">pugnam</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The ordinary verb for demanding, with <span lang=\"la\">ab</span> and the ablative of the person or a double accusative; <span lang=\"la\">flāgitāre</span> is to press for it again and again."
+    },
+    {
+      "latin": "flāgitō, flāgitāre, flāgitāvī, flāgitātum",
+      "status": "alternative",
       "period": "classical",
       "gloss": "demand urgently, press for, importune",
       "evidence": [
         "Cic. Verr. 2.5.71: <span lang=\"la\">quī reliquōs nōn dēsīderāret sōlum, sed etiam posceret et flāgitāret</span> (Lewis &amp; Short)"
-      ]
+      ],
+      "comment": "To press for something again and again, more urgently than <span lang=\"la\">poscere</span>: <span lang=\"la\">poscō atque adeō flāgitō</span> (Cic. Planc. 48)."
     },
     {
       "latin": "exigō, exigere, exēgī, exāctum",
@@ -29,17 +41,6 @@
         "Cic. Fin. 2.119: <span lang=\"la\">exigerem ex tē cōgeremque, ut respondērēs</span> (Lewis &amp; Short)"
       ],
       "comment": "To claim what one is owed rather than press for it: <span lang=\"la\">ab</span> or <span lang=\"la\">ex</span> and the ablative of the person, or <span lang=\"la\">ut</span> and the subjunctive."
-    },
-    {
-      "latin": "poscō, poscere, poposcī",
-      "status": "alternative",
-      "period": "classical",
-      "gloss": "demand, claim, insist on",
-      "evidence": [
-        "Cic. Planc. 48: <span lang=\"la\">poscō atque adeō flāgitō crīmen</span> (Lewis &amp; Short)",
-        "Liv. 2.45.6: <span lang=\"la\">pugnam</span> (Lewis &amp; Short)"
-      ],
-      "comment": "The ordinary verb for demanding, with <span lang=\"la\">ab</span> and the ablative of the person or a double accusative; <span lang=\"la\">flāgitāre</span> is to press for it again and again."
     },
     {
       "latin": "īnstō, īnstāre, īnstitī, īnstātum",
@@ -85,7 +86,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-15",
+    "date": "2026-12-02",
     "by": "Claude"
   }
 }

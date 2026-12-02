@@ -10,16 +10,8 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "cognātus, cognātī m.; cognāta, cognātae f.",
-      "status": "recommended",
-      "period": "classical",
-      "evidence": [
-        "Traupman 24"
-      ]
-    },
-    {
       "latin": "propinquus, propinquī m.; propinqua, propinquae f.",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "gloss": "a relative, a relation",
       "evidence": [
@@ -27,7 +19,18 @@
         "Cic. Off. 1.53: <span lang=\"la\">societās propinquōrum</span> (Lewis &amp; Short)",
         "Cic. Mur. 73: <span lang=\"la\">virgō Vestālis hujus propinqua et necessāria</span> (Lewis &amp; Short)"
       ],
-      "comment": "The adjective <span lang=\"la\">propinquus</span>, “near”, used as a noun: Cicero’s everyday word for one’s relations, <span lang=\"la\">propinquī meī</span>."
+      "comment": "The adjective <span lang=\"la\">propinquus</span>, “near”, used as a noun: Cicero’s everyday word for one’s relations, <span lang=\"la\">propinquī meī</span>, and the general one."
+    },
+    {
+      "latin": "cognātus, cognātī m.; cognāta, cognātae f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a blood relation, kinsman",
+      "evidence": [
+        "Traupman 24",
+        "Cic. Caecin. 15: <span lang=\"la\">amīcī cognātīque alicujus</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Narrower than <span lang=\"la\">propinquus</span>: a relation by blood, on the father’s or the mother’s side (Lewis &amp; Short), the two often paired, <span lang=\"la\">propinquī cognātīque</span>."
     },
     {
       "latin": "necessārius, necessāriī m.; necessāria, necessāriae f.",
@@ -58,7 +61,7 @@
     "family-tree"
   ],
   "sources": [
-    "<a href=\"https://logeion.org/cognatus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cognatus</a> · <a href=\"https://logeion.uchicago.edu/necessarius\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: necessarius</a> · <a href=\"https://logeion.uchicago.edu/propinquus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: propinquus</a>",
+    "<a href=\"https://logeion.uchicago.edu/cognatus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cognatus</a> · <a href=\"https://logeion.uchicago.edu/necessarius\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: necessarius</a> · <a href=\"https://logeion.uchicago.edu/propinquus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: propinquus</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 24."
   ],
   "review": {

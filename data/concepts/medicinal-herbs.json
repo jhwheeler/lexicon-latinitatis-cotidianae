@@ -8,9 +8,30 @@
   "domain": "corpus",
   "terms": [
     {
-      "latin": "herbae medicae",
+      "latin": "herbae salūtārēs",
       "status": "recommended",
-      "period": "classical"
+      "period": "classical",
+      "gloss": "healing herbs",
+      "evidence": [
+        "Ov. R. Am. 45: <span lang=\"la\">terra salūtārēs herbās, eademque nocentēs, nūtrit</span>"
+      ],
+      "comment": "Ovid’s phrase, set against harmful herbs. The adjective <span lang=\"la\">medicus</span> is poetic and post-Augustan (Lewis &amp; Short), and <span lang=\"la\">herbae medicae</span> is not found in the authors."
+    },
+    {
+      "latin": "herbae salūbrēs",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "healthful herbs",
+      "evidence": [
+        "Tib. 2.3.13: <span lang=\"la\">nec potuit cūrās sānāre salūbribus herbīs</span>"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Terra salūtārēs herbās, eademque nocentēs, nūtrit, et urtīcae proxima saepe rosa est.",
+      "english": "The earth feeds healing herbs and harmful ones alike, and the rose is often next to the nettle.",
+      "source": "Ov. R. Am. 45–46"
     }
   ],
   "related": [
@@ -18,7 +39,10 @@
     "herbal-tea"
   ],
   "sources": [
-    "<a href=\"https://logeion.org/medicus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: medicus</a>"
+    "<a href=\"https://logeion.uchicago.edu/medicus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: medicus</a>",
+    "<a href=\"https://logeion.uchicago.edu/salutaris\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: salutaris</a> · <a href=\"https://logeion.uchicago.edu/salubris\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: salubris</a>",
+    "Ovid, <em>Remedia amoris</em> 45–46.",
+    "Tibullus 2.3.13."
   ],
   "review": {
     "status": "draft",

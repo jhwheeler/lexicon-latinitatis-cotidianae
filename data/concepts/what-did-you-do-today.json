@@ -8,18 +8,19 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "Quid hodiē fēcistī?",
-      "status": "recommended",
-      "period": "ours",
-      "comment": "A question of ours made of classical words. Pliny asks it with another verb: <span lang=\"la\">hodiē quid ēgistī?</span> (Ep. 1.9.2)."
-    },
-    {
       "latin": "Hodiē quid ēgistī?",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "evidence": [
-        "Plin. <em>Epist.</em> I 9, 2"
-      ]
+        "Plin. Ep. 1.9.2: <span lang=\"la\">Nam sī quem interrogēs «Hodiē quid ēgistī?»</span>"
+      ],
+      "comment": "Pliny’s words: the question one asks a friend at Rome about his day, to which the answer is a list of duties."
+    },
+    {
+      "latin": "Quid hodiē fēcistī?",
+      "status": "alternative",
+      "period": "ours",
+      "comment": "A question of ours made of classical words, with <span lang=\"la\">facere</span> for Pliny’s <span lang=\"la\">agere</span> (<span lang=\"la\">hodiē quid ēgistī?</span>, Ep. 1.9.2)."
     },
     {
       "latin": "Heri quid ēgistī?",
@@ -46,7 +47,8 @@
     "how-did-you-find-it"
   ],
   "sources": [
-    "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author."
+    "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
+    "Pliny, <em>Epistulae</em> 1.9.2."
   ],
   "replaces": [
     "entry-240",

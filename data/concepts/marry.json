@@ -11,14 +11,15 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "in mātrimōnium dūcere",
+      "latin": "uxōrem dūcere",
       "status": "recommended",
       "period": "classical",
-      "gloss": "marry (of the man)",
+      "gloss": "marry, take a wife (of the man)",
       "evidence": [
-        "Cic. Clu. 125: <span lang=\"la\">in mātrimōnium dūcere alicujus fīliam</span> (Lewis &amp; Short s.v. <span lang=\"la\">mātrimōnium</span>)",
-        "Traupman 21"
-      ]
+        "Plaut. Mil. 3.1.86: <span lang=\"la\">licuit uxōrem dōtātam dūcere</span> (Lewis &amp; Short s.v. <span lang=\"la\">uxor</span>)",
+        "Ter. And. 780–781: <span lang=\"la\">coāctus lēgibus eam uxōrem dūcet</span>"
+      ],
+      "comment": "The commonest phrase for a man’s marrying, “very frequent” (Lewis &amp; Short s.v. <span lang=\"la\">uxor</span>): the woman is in the accusative, <span lang=\"la\">eam uxōrem dūcere</span>."
     },
     {
       "latin": "nūbō, nūbere, nūpsī, nūptum",
@@ -31,15 +32,15 @@
       "comment": "+ dat."
     },
     {
-      "latin": "uxōrem dūcere",
+      "latin": "in mātrimōnium dūcere",
       "status": "alternative",
       "period": "classical",
-      "gloss": "marry, take a wife (of the man)",
+      "gloss": "marry (of the man)",
       "evidence": [
-        "Plaut. Mil. 3.1.86: <span lang=\"la\">licuit uxōrem dōtātam dūcere</span> (Lewis &amp; Short s.v. <span lang=\"la\">uxor</span>)",
-        "Ter. And. 780–781: <span lang=\"la\">coāctus lēgibus eam uxōrem dūcet</span>"
+        "Cic. Clu. 125: <span lang=\"la\">in mātrimōnium dūcere alicujus fīliam</span> (Lewis &amp; Short s.v. <span lang=\"la\">mātrimōnium</span>)",
+        "Traupman 21"
       ],
-      "comment": "The commonest phrase for a man’s marrying, “very frequent” (Lewis &amp; Short s.v. <span lang=\"la\">uxor</span>): the woman is in the accusative, <span lang=\"la\">eam uxōrem dūcere</span>."
+      "comment": "The same with the marriage named outright, the woman in the accusative: <span lang=\"la\">in mātrimōnium dūcere alicujus fīliam</span>."
     }
   ],
   "phrases": [
@@ -69,7 +70,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-29",
+    "date": "2026-12-02",
     "by": "Claude"
   }
 }

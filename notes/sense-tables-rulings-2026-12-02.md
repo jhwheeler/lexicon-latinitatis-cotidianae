@@ -755,3 +755,127 @@ Two passes over the whole lexicon came with the recommendations: the Latin of 77
 - cancel: the recommendation was to keep it
 - future (posterus): the recommendation was to keep Hor. C. 1.11.7–8 as a general illustration.
 - aevum: the recommendation was not to add *in (omne) aevum* to forever.
+
+## The spellings, quantities, and forms
+
+Jack ruled on the thirteen questions of spelling, quantity, and form the same day ("probō omnia": each as recommended above), and on one more: a change of form only (the abbreviation of a work, the address of a link, the punctuation of our English) leaves a reviewed record reviewed (`AGENTS.md`, under Review). The four records that an abbreviation pass had set back to draft have their status and date again (a-woman-loves-or-hates, design-plan, big, current), and the five that had been kept out of the Logeion pass now have the one host and stay reviewed (a-hundred-times, bay-sea, hand, perhaps, school).
+
+The rulings are in `data/rulings.json`: `eo-compounds-perfect`, `dilectus`, `prendo` (extended to the compounds), `ascisco`, `lepos` (now with *arbōs* and *honōs*), `genitive-plural-um`, and `utriusque`. Two things in them go beyond the words of Jack's answer and wait for his eye: *redeō*, *prōdeō*, and *dēpereō* keep the one perfect, since Lewis & Short attests no *-īvī* for them; and the reason given for the short *-um* (the old ending *-om*) still wants a source that was read. The record choice-act still leads with *dēlēctus* (the choosing, not the levy).
+
+### The compounds of *eō*
+
+### SX: the compounds of eō give both perfects (Jack, 2 December 2026)
+
+- abeō: abeō, abīre, abiī (abīvī), abitum; 3 records (away-off, go-away, wear-off), table yes; Lewis & Short: "ĭvi or ii".
+- adeō: adeō, adīre, adiī (adīvī), aditum; 1 record (approach), table no; Lewis & Short: "ĭī, and rarely īvi".
+- anteeō: anteeō, anteīre, anteiī (anteīvī); 1 record (go-before), table no; Lewis & Short: "īvi or ii" (no supine). Already in this shape: unchanged.
+- circumeō: circumeō, circumīre, circumiī (circumīvī), circumitum; 2 records (around, detour), table yes; Lewis & Short: "īvi or ii, circuĭtum". The comment in around that said "the perfect is also circumīvī" now says only "Also spelt circueō; the supine is also circuitum (Lewis & Short)."
+- coeō: coeō, coīre, coiī (coīvī), coitum; 2 records (screw-sexual, set-solidify), table yes; Lewis & Short: "īvi or ii".
+- exeō: exeō, exīre, exiī (exīvī), exitum; 4 records (end-come-to-an-end, log-out, out-of, out), table no; Lewis & Short: "ĭi (rarely īvi, Gell. 12, 12, 3; Plaut. Rud. 2, 6, 50)".
+- ineō: ineō, inīre, iniī (inīvī), initum; 1 record (log-in), table yes; Lewis & Short: "īvi and ĭi".
+- intereō: intereō, interīre, interiī (interīvī), interitum; 1 record (die), table yes; Lewis & Short: "ĭi, ĭtum (perf. -īvi, App. M. 7, 7)".
+- obeō: obeō, obīre, obiī (obīvī), obitum; 1 record (die), table yes; Lewis & Short: "īvi or ĭi (obivi, Verg. A. 6, 801)". Already in this shape: unchanged.
+- pereō: pereō, perīre, periī (perīvī), peritum; 2 records (die, lose-something), table yes; Lewis & Short: "ĭi (īvī)" (perivit, App. M. 4, 21).
+- praeeō: praeeō, praeīre, praeiī (praeīvī), praeitum; 1 record (ahead-in-front), table no; Lewis & Short: "īvi and ĭi". The record had praeīvī (praeiī); turned round so that every compound has the one shape -iī (-īvī).
+- praetereō: praetereō, praeterīre, praeteriī (praeterīvī), praeteritum; 3 records (pass-of-time, past-place, skip-leave-out), table yes; Lewis & Short: "īvi, and more freq. ĭi".
+- subeō: subeō, subīre, subiī (subīvī), subitum; 1 record (undergo), table yes (its forms already had subīvī); Lewis & Short: "ĭi ... perf. subīvit, Ov. F. 1, 314; Stat. S. 2, 1, 155".
+- trānseō: trānseō, trānsīre, trānsiī (trānsīvī), trānsitum; 3 records (across, pass-of-time, skip-leave-out), table yes (its forms already had trānsīvī); Lewis & Short: "īvi or ĭi".
+- vēneō: vēneō, vēnīre, vēniī (vēnīvī); 2 records (for-sale, sell), table no; Lewis & Short: "īvi or ii, ī^tum" (supine common, short by Priscian, long in Sedulius). Before this the two records differed (for-sale had "vēneō, vēnīre", sell "vēneō, vēnīre, vēniī"); now one form. No supine was given before and none is added. The grammar line of discount ("phrase: vēneō, vēnīre, vēniī with …") was brought into line.
+
+Sense tables: the forms of abeo, circumeo, coeo, ineo, intereo, pereo, and praetereo were changed; obeo, subeo, and transeo already matched. No table note said that we write only -iī; the notes of abeo, circumeo, coeo, ineo, obeo, praetereo, and transeo already name both perfects and are true as they stand.
+
+Ruling added to data/rulings.json: id `eo-compounds-perfect`, kind `orthography` (three of the four orthography rulings carry `forms`, so it has them: the fifteen compounds above). Its html says that redeō, prōdeō, and dēpereō keep -iī alone, since Lewis & Short gives no -īvī for them.
+
+Checks: build.py --out /tmp/site-SX passed; consonantal_j.py --check clean; check_quantities.py 152 disagreements, 0 unexplained (no objection to any -īvī form); family_sample.py --word abeō, trānseō, praeeō, circumeō: one family of 32 words, as before; vēneō has one page (l/veneo.html) and no family, as it had none before.
+
+#### Left as it was
+- redeō (return; table redeo): redeō, redīre, rediī, reditum. Lewis & Short gives "ĭi, ĭtum" only, and its article cites no form in -īvī anywhere.
+- prōdeō (come-out, sprout-verb; table prodeo): prōdeō, prōdīre, prōdiī, prōditum. Lewis & Short gives "ĭi, ĭtum" only; no -īvī in the article.
+- dēpereō (love): dēpereō, dēperīre, dēperiī. Lewis & Short gives "ii" only; no -īvī in the article. (Found in addition to the list in the brief.)
+- queō, nequeō: not compounds of eō; untouched.
+- ambiō (campaign-political): ambiō, ambīre, ambīvī, ambītum. Lewis & Short: "although from the root eo, it is regularly conjugated throughout" (like audiō); untouched.
+- introeō: no record has it as a term.
+- Note for Jack: the eo table's note says "The compounds (abeō, redeō, trānseō) go the same way" right after naming both perfects. It is about the stem and was left alone, but read with the perfects it suggests a redīvī that Lewis & Short does not give. If Jack wants every compound to show both, redeō, prōdeō, and dēpereō need a source for the -īvī form other than Lewis & Short.
+
+#### Reviewed records now drafts
+- none (every record changed was already a draft).
+
+### The other rulings
+
+### SY: Jack's rulings of 2 December 2026 on spellings, quantities, and forms
+
+Build (`scripts/build.py --out /tmp/site-SY`) passes; `consonantal_j.py --check` passes; `check_quantities.py`: 152 disagreements, 0 unexplained. `data/quantity-exceptions.json` was not touched. Nothing of the compounds of *eō* was touched.
+
+#### 1. dīlēctus for the levy
+- draft-military: term `dīlēctus, dīlēctūs m.` → `dīlēctus (dēlēctus), dīlēctūs m.` (*dīlēctum habēre* was already right).
+- recruit: term `dēlēctum habēre` → `dīlēctum habēre`; grammar → `verb phrase: dīlēctus (dēlēctus), dīlēctūs m.; habeō, habēre`; comment now says *dīlēctum agere* and that modern editions print *dīlēctus*, Lewis & Short entering *dēlēctus*. The evidence quotation "Caes. BG 6.1: *per lēgātōs dēlēctum habēre* (Lewis & Short)" keeps the dictionary's spelling, as the ruling says.
+- Tables: edico (construction list *dēlēctum* → *dīlēctum*); deligo-legere (note: the levy is now *dīlēctum habēre*, "which modern editions of Cicero and Caesar print *dīlēctus*").
+- Ruling `dilectus` (orthography). What I read: Lewis & Short *dēlēctus* (its list of editors on each side); the Latin Library's Caesar BG 6.1, read today with WebFetch: "...legatos dilectum habere instituit".
+- Not changed: choice-act (the choosing, not the levy) still leads `dēlēctus (dīlēctus), dēlēctūs m.`, and its comment says "Also the levy of soldiers". The two records now give the word in two forms with different heads. The ruling covers only the levy, so I did not change choice-act. Whether it should lead with *dīlēctus* as well is left for Jack.
+
+#### 2. prendō and the contracted compounds
+- No record changed: every *prend-* form in the data is short, and every *prēns-* form is long.
+- I updated the existing ruling `prendo` (16 Nov) rather than adding a duplicate: the decision now includes *dēprendō, comprendō, reprendō*, the forms list has them, the html gives the reason, and a history line is dated 2026-12-02.
+- What I read: Lewis & Short *prĕhendo … and sync. pren-do* (unmarked) and *dē-prĕhendo or dēprendo*. De Vaan 487, page image: *prehendō … contracted prendō*, *apprendere, compre(he)ndere, dēpre(he)ndere, repre(he)ndere*, all with a short e.
+- The reason differs from the one in the brief. De Vaan, after Livingston, does not derive the short e directly from the short e of *prehendō*. He has *\*prai-χend-* contract to a long *\*-prēnd-* after a prefix, which was later shortened to *prendere*; in his account *prehendere* is another spelling of that form. The ruling says what he says. Lewis & Short's short *prĕ-hendo* is cited as it prints it.
+
+#### 3. ipse vīderit
+- business-concern: grammar `phrase: perfect subjunctive of videō` → `phrase: future perfect of videō`, which agrees with leave-it-to-me.
+- Neither record nor any table writes *vīderīs*, so no form changed. No ruling was asked for.
+
+#### 4. ascīscō
+- integrate: `asciscō, asciscere, ascīvī, ascītum` → `ascīscō (adscīscō), ascīscere, ascīvī, ascītum`, now the same as in recruit and adopt-take-up. In the evidence, *asciscendum* → *ascīscendum* and *adsciscunt* → *adscīscunt*. The Arch. 4 example → *putētis ascīscendum fuisse*, and the comment's *adsciscō* → *adscīscō*. The note "Left unmarked until checked" is replaced by a note on the form (long i before sc), citing the ruling.
+- Ruling `ascisco` (quantity).
+- What I read: Lewis & Short's *scisco* has the present unmarked: "scisco, scīvi, scītum". So Lewis & Short does not mark *scīscō* long; it marks only the perfect and the participle, for both verbs. The long vowel rests on de Vaan 545, s.v. *sciō* (checked in the page image, since the OCR loses the marks): *scīscere (scīvī, scītum)*, *cōnscīscere*, *praescīscere*, *rescīscere*. The old note said that de Vaan does not mark the vowel; that was an OCR artefact.
+
+#### 5. capessō
+- take-in-hand and the capesso table: `capessīvī (capessiī)` → `capessīvī`.
+- Table note made true to Lewis & Short: "The perfect is *capessīvī* (Sallust, Tacitus); the form *capessiī*, given by the grammarians Diomedes and Charisius, is probably an error." Lewis & Short: "īvi (Sall. …; Tac. A. 15, 49), or ii (Tac. A. 12, 30: capessi, given by Diom. … and by Charis. …, but apparently erroneously)".
+
+#### 6. arbōs, honōs
+- Ruling `lepos`: *arbōs* and *honōs* added to its forms. Its html gains a sentence: Lewis & Short prints *arbŏs* (short o) and *hŏnos* with the vowel of the ending unmarked; de Vaan prints *arbōs* (50, s.v. *arbor*, for Vergil and Ovid) and *honōs, -ōris* (288). A history line is dated 2026-12-02.
+- I read both de Vaan pages as images. The question as put said that de Vaan leaves *arbos* unmarked; that was an OCR artefact, since he prints *arbōs*.
+- The records already wrote *arbōs* and *honōs* everywhere, so none changed.
+
+#### 7. mortālis
+- human (the term *mortālis, mortālis m.*): new comment "Lewis & Short gives the noun as of common gender; the feminine is rare."
+- people (*mortālēs, mortālium m. pl.*): the same sentence added to its comment.
+- The dictionary form stays m. The record `mortal` was not touched.
+- Lewis & Short: "subst.: mortālis, is, comm." The rarity of the feminine is Jack's ruling; Lewis & Short does not say it.
+
+#### 8. dulcia
+- sweets: `dulcia, dulcium n.` → `dulcia, dulciōrum n. pl.`. The comment now says that the noun is declined in the second declension, genitive *dulciōrum* (Lewis & Short; Morgan–Owens).
+- dulcis table: the gloss's form → *dulcia, dulciōrum* n. pl.
+- `data/chartae.json`, card `dulcia`: latin → `dulcia, dulciōrum n. pl.`, so that it matches the record. This is outside concepts and senses, but the ruling asks for one form everywhere.
+- What I read: Lewis & Short s.v. *dulcis* I.B: "Subst. and heterocl., dulcia, ōrum, n., sweet cakes … (late Lat.)". Morgan–Owens s.v. sweets: "dulcia, orum n. pl. ¶ Hist. Aug. PRUD."
+
+#### 9. Genitive plural in short -um
+- virtus table: *deūm virtūte* → *deum virtūte*.
+- Other long *-ūm* genitives corrected:
+  - unicorn: *duūm* → *duum*, twice.
+  - consido table: *duūm mīlium spatiō* → *duum*.
+  - how-old-are-you: *sēnūm septēnūmque dēnūm* → *sēnum septēnumque dēnum*.
+  - build-up and the extollo table: *līberūm* → *līberum*.
+- Ruling `genitive-plural-um` (quantity). What I read:
+  - Lewis & Short prints *sēstertiūm, deūm, nummūm, dīvūm, duūm* in its articles, but its article on *deus* gives "Gen.: deōrum and deum" unmarked, and *divom* beside *divum*.
+  - De Vaan (page images) prints the ending short: *deōrum, deum* (167, s.v. *deus*), *socium* (569), *armum* (54).
+- Could not read: no Allen & Greenough or Bennett is in `scripts/lookup.py` or the latinitas refs. The short vowel therefore rests in the ruling on de Vaan's marking. The statement that the ending is the old *-om* rests on the spelling *dīvom* in Lewis & Short. Neither grammar has been read for it, so that part of the ruling's reason still needs its source.
+
+#### 10. utriusque
+- *utrīusque* → *utriusque* everywhere (16 places):
+  - records: bilingual ×3, build ×2, classic-author, fan-supporter, negotiation, sex ×2, we ×2;
+  - the secus table;
+  - the `data/chartae.json` card line that quotes Cic. Q. Fr. 2.4.2.
+- *utrīus*, *neutrīus*, and the like were not touched.
+- Ruling `utriusque` (quantity). It cites Lewis & Short s.v. *uterque*, "always with ĭ", and Hor. C. 3.8.5, where the i is the sixth syllable of a Sapphic line.
+
+#### 11. Ter. Ph. 363, quoi
+- I read the Oxford text in the Latin Library with WebFetch, and the line numbers were checked against the printed markers: 362 "si illum minu' norat; quippe homo iam grandior", 363 "pauper, quoi opera vita erat, ruri fere", 364 "se continebat".
+- *cui* → *quoi* in poor-needy (evidence), usually (example), and after-all (evidence and example), and in the tables pauper and quippe, which quote the same lines.
+- The reference was also corrected. after-all and the quippe table, whose quotation begins *quippe homō jam grandior*, cited "Ter. Ph. 363–365"; in the Oxford numbering that is **362–364**. usually and pauper (363–364) and poor-needy (363) were already right.
+
+#### Rulings needing no change
+- Sea names in lower case and *gentilīcius*: nothing done, as instructed.
+
+#### Reviewed records now drafts
+None. Every record and table I changed was already a draft.

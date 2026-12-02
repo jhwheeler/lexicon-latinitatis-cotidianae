@@ -11,9 +11,14 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "vigilō, vigilāre",
+      "latin": "vigilō, vigilāre, vigilāvī, vigilātum",
       "status": "recommended",
-      "period": "classical"
+      "period": "classical",
+      "gloss": "keep watch, be on guard",
+      "evidence": [
+        "Cic. Phil. 6.18: <span lang=\"la\">excubābō vigilābōque prō vōbīs</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Intransitive, absolutely or with <span lang=\"la\">prō</span> + ablative; to keep an eye on someone or something is <span lang=\"la\">adservāre</span> or <span lang=\"la\">custōdīre</span>."
     },
     {
       "latin": "adservō (asservō), adservāre, adservāvī, adservātum",
@@ -24,6 +29,16 @@
         "Plaut. Men. 2.2.75: <span lang=\"la\">adservātōte haec</span>; Cic. Arch. 5 (Lewis &amp; Short s.v. <span lang=\"la\">asservō</span>)",
         "Traupman 97",
         "Traupman 312"
+      ]
+    },
+    {
+      "latin": "custōdiō, custōdīre, custōdīvī, custōdītum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "keep an eye on, watch over (someone)",
+      "evidence": [
+        "Cic. Cat. 1.6: <span lang=\"la\">multōrum tē oculī et aurēs nōn sentientem … speculābuntur atque custōdient</span> (Lewis &amp; Short)",
+        "Traupman 404"
       ]
     }
   ],
@@ -42,6 +57,11 @@
       "latin": "oculōs intentāre in (+ acc.)",
       "english": "to keep one’s eyes on",
       "source": "Traupman 336"
+    },
+    {
+      "latin": "multōrum tē oculī et aurēs nōn sentientem … speculābuntur atque custōdient",
+      "english": "the eyes and ears of many will spy on you and watch you without your knowing it",
+      "source": "Cic. Cat. 1.6 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -50,8 +70,10 @@
   ],
   "sources": [
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
+    "<a href=\"https://logeion.uchicago.edu/vigilo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: vigilo</a>",
     "<a href=\"https://logeion.uchicago.edu/asservo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: asservo</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 97, 312, 336."
+    "<a href=\"https://logeion.uchicago.edu/custodio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: custodio</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 97, 312, 336, 404."
   ],
   "review": {
     "status": "draft",

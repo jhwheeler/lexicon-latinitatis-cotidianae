@@ -8,10 +8,24 @@
   "domain": "culina",
   "terms": [
     {
-      "latin": "condō, condere",
+      "latin": "condō, condere, condidī, conditum",
       "status": "recommended",
       "period": "classical",
-      "gloss": "put away or store"
+      "gloss": "put away or store",
+      "evidence": [
+        "Cato Agr. 99: <span lang=\"la\">in vās fictile conditō</span>"
+      ]
+    },
+    {
+      "latin": "repōnō, repōnere, reposuī, repositum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "lay up, put by (for later), store",
+      "evidence": [
+        "Cic. N.D. 2.156: <span lang=\"la\">nec … condendī ac repōnendī ūlla pecudum scientia est</span> (Lewis &amp; Short)",
+        "Quint. 2.16.16: <span lang=\"la\">alimenta in hiemem</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Of food and stores laid up against a later need, often with <span lang=\"la\">in</span> and the accusative of the time (<span lang=\"la\">in hiemem</span>); Cicero pairs it with <span lang=\"la\">condere</span>."
     }
   ],
   "phrases": [
@@ -19,6 +33,11 @@
       "latin": "Fīcī āridae sī volēs utī integrae sint, in vās fictile conditō.",
       "english": "If you want dried figs to keep whole, store them in an earthenware jar.",
       "source": "Cato Agr. 99"
+    },
+    {
+      "latin": "formīcae farris acervum tēctō repōnunt",
+      "english": "the ants store up a heap of grain under cover",
+      "source": "Verg. A. 4.403 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -27,7 +46,7 @@
     "pantry"
   ],
   "sources": [
-    "<a href=\"https://alatius.com/ls/index.php?l=condo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: condo</a>",
+    "<a href=\"https://alatius.com/ls/index.php?l=condo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: condo</a> · <a href=\"https://logeion.uchicago.edu/repono\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: repono</a>",
     "Cato, <em>Dē agrī cultūrā</em> 99."
   ],
   "review": {

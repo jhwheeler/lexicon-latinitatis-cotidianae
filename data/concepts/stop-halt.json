@@ -1,0 +1,75 @@
+{
+  "id": "stop-halt",
+  "english": "stop",
+  "sense": "bring to a halt",
+  "pos": "verb",
+  "also": [
+    "stop (something moving)",
+    "halt (something)",
+    "stop the car",
+    "stop the machine",
+    "stop the bleeding",
+    "stem (a flow)",
+    "rein in"
+  ],
+  "domain": "verba",
+  "terms": [
+    {
+      "latin": "sistō, sistere, stitī, statum",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "stop, halt, check (something moving: steps, horses, water, blood)",
+      "grammar": "verb, third conjugation, transitive",
+      "evidence": [
+        "Liv. 1.12.5: <span lang=\"la\">fugam foedam siste</span> (Lewis &amp; Short)",
+        "Tac. A. 15.54: <span lang=\"la\">quibus sistitur sanguis</span> (Lewis &amp; Short)",
+        "Traupman 215, 286: <span lang=\"la\">autoraedam sistere, raedam sistere</span>"
+      ],
+      "comment": "In this sense not before the Augustan age (Lewis &amp; Short): Livy, Pliny, Tacitus, and the poets. Coming to a halt oneself is <span lang=\"la\">cōnsistō</span> or <span lang=\"la\">subsistō</span> (see halt); leaving off an activity is <span lang=\"la\">dēsinō</span>."
+    },
+    {
+      "latin": "sustineō, sustinēre, sustinuī, sustentum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "hold back, rein in (horses, a chariot)",
+      "grammar": "verb, second conjugation, transitive",
+      "evidence": [
+        "Caes. BG 4.33: <span lang=\"la\">equōs</span> (<span lang=\"la\">sustinēre</span>) (Lewis &amp; Short s.v. <span lang=\"la\">sustineō</span>)",
+        "Cic. Lael. 63: <span lang=\"la\">est igitur prūdentis sustinēre ut currum sic impetum benevolentiae</span> (Lewis &amp; Short s.v. <span lang=\"la\">sustineō</span>)"
+      ],
+      "comment": "Holding back what is already moving, as a driver checks his horses; Cicero uses the image of a rush of feeling."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "fugam foedam siste",
+      "english": "stop this shameful flight",
+      "source": "Liv. 1.12.5 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "amnis, siste parumper aquās",
+      "english": "river, hold back your waters a little while",
+      "source": "Ov. Am. 3.6.2 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "autoraedam sistere",
+      "english": "to stop the car",
+      "source": "Traupman 215"
+    }
+  ],
+  "related": [
+    "stop-cease",
+    "halt",
+    "turn-off-tap",
+    "prevent"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/sisto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sisto</a> · <a href=\"https://logeion.uchicago.edu/sustineo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sustineo</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 215, 286."
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-02",
+    "by": "Claude"
+  }
+}

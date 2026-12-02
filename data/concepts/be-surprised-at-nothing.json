@@ -4,7 +4,9 @@
   "pos": "phrase",
   "also": [
     "nil admirari",
-    "don’t be amazed at anything"
+    "don’t be amazed at anything",
+    "be dazzled by nothing",
+    "be moved by nothing"
   ],
   "domain": "sermo",
   "terms": [
@@ -15,7 +17,8 @@
       "evidence": [
         "Hor. Ep. 1.6.1: <span lang=\"la\">nīl admīrārī prope rēs est ūna … sōlaque quae possit facere et servāre beātum</span> (Lewis &amp; Short s.v. <span lang=\"la\">admīror</span>)",
         "Traupman 259"
-      ]
+      ],
+      "gloss": "be dazzled by nothing, be carried away by nothing (into wonder or desire)"
     },
     {
       "latin": "Nīl mīrāre.",
@@ -29,11 +32,19 @@
     }
   ],
   "sources": [
+    "<a href=\"https://logeion.uchicago.edu/admiror\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: admiror</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 259."
   ],
   "review": {
     "status": "draft",
     "date": "2026-11-12",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "nīl admīrārī prope rēs est ūna, Numīcī, sōlaque quae possit facere et servāre beātum",
+      "english": "to be dazzled by nothing, Numicius, is almost the one and only thing that can make a man happy and keep him so",
+      "source": "Hor. Ep. 1.6.1–2 (Lewis &amp; Short)"
+    }
+  ]
 }

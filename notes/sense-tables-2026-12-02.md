@@ -3352,3 +3352,1076 @@ No proposals or notes.
 - `build.py --out /tmp/site-M`: the build passes. A first run failed on another group's file (senses/sterno.json, unknown concept spread-cover), and the run a minute later passed.
 - `consonantal_j.py --check`: passes.
 - `check_quantities.py`: 0 unexplained.
+
+
+# The third pass: 101 more verbs
+
+The next 101 verbs by frequency. In all: 184 changes applied, 49 proposals or notes declined, 46 points left for Jack, and 8 notes for the builder.
+
+## For Jack
+
+- **dēpellō**: whether ablactō (late, but the Bible's word for weaning a child) should lead rather than dēpellō (classical, of animals). Suet. Tib. 44, the one classical use of a child, was not quoted (its context is obscene).
+- **īnspiciō**: examine-patient: whether aegrum īnspicere should stay labelled classical or become modern (M-O's construction on Plautus's morbum īnspicere).
+- **īnspiciō**: check-the-time: hōrās īnspicere is labelled classical on Traupman 89, 395 alone; Lewis & Short has no such phrase under hōra or īnspiciō. Probably modern; not changed without a source either way.
+- **meditor**: policy: the example "haec ego ad tē … ut jam dē tuā quoque ratiōne meditēre" is cited as Cic. Fam. 1.8.3; Lewis & Short cites the same words as Fam. 1, 8, 4. The Latin Library text has no section numbers, and Purser's could not be read here; left as it is.
+- **repōnō**: the store record was drafted by Jack (review "by": "Jack"); his condō line was only completed (principal parts, evidence), not otherwise changed.
+- **admīror**: Should the headword "be surprised at nothing" change? L&S reads *nīl admīrārī* as not being carried away by anything into wonder or desire, and the headword catches only the wonder. The gloss and search names now say so.
+- **concīdō**: I couldn't read Cato's or Columella's text here. Both terms rest on L&S's citations, and in each L&S gives only the adverb, with the verb understood.
+- **dēprecor**: The headword "beg off" means "excuse oneself" in current English, which *dēprecor* never means. Should it become "plead to be spared"? I left the headword and id alone.
+- **exhauriō**: Should *exhauriō* lead "empty"? L&S calls *exināniō* "rare but class.", while *exhaurīre* is the usual word for emptying out water.
+- **vigilō**: keep-watch's `also` names ("keep an eye on", "keep an eye on that guy", "keep one's eyes on") want a transitive verb, but its recommended *vigilō* is intransitive. Should they move to a record led by *adservō*, or should *adservō* lead here?
+- **advertō**: pay-attention: the existing term *Animadverte* carries as its second evidence line the Plautine *animum advortite*, which now belongs rather to the new term; moving it is a matter of taste, left as it is.
+- **captō**: sponger: the drafter suggests Mart. 2.18.1 *Captō tuam, pudet heu, sed captō, Maxime, cēnam* as a classical source for *cēnam captāre*; it was quoted from memory, is not in Lewis & Short s.v. *captō*, and is not in the Martial loci file, so it was not added. If the line checks out in an edition, it would be a better example than Traupman’s phrase.
+- **intermittō**: "not a day goes by without": if Ter. Ad. 293 (Lewis & Short 3.1.6) reads in the Oxford text with a negative and *quīn* (as the drafter believes), it would make a good entry or example, with Cato Agr. 38.2 *ignem cavētō nē intermittās quīn semper siet* (in the Cato loci) beside it.
+- **mergō**: dive-underwater: the drafter thinks *sē mergere* should lead, since *ūrīnor* is rare (Varro, a fragment of Cicero, the elder Pliny) while *sē mergere* is Cicero’s and Seneca’s. It was added as an alternative, as the brief requires; whether it should displace *ūrīnor* is yours to say.
+- **mergō**: drown: Morgan–Owens gives *fluctibus haurīrī* (1652) and *suffōcārī* (Marco Polo) for "drown (v.i.)"; neither was entered, since the classical verbs serve.
+- **pingō**: draw-picture: the drafter argues that *pingō* should lead, since *dēlīneō* has one passage in Lewis & Short (Plin. NH 35.89 *imāginem in pariete carbōne*, then Tertullian) and the lexicon’s own drawing examples already use *pingō*. Added as an alternative; whether it should lead is yours. (*dēlīneō*’s only evidence is Traupman 306; Plin. NH 35.89 could be added.)
+- **redimō**: The records cite Cicero’s letters to Quintus both as "Q. fr." (107) and "Q. Fr." (49); only supplier was changed. A pass to make them one style is for you to order.
+- **saeviō**: angry: *saeviō* might sit as well, or better, under lose-ones-temper (a child’s tantrum, "don’t rage so"); it went to angry as proposed.
+- **dīripiō**: plunder: the Quintilian example shows "scramble for" (Lewis & Short II.B), not plundering, and no record covers "scramble for". Keep it with a note, or remove it?
+- **signō**: Cato Agr. 155 has three different translations, in coal, leak, and stop-raining, and leak prints it as a full sentence with a capital. Unify them? It is a matter of taste.
+- **signō**: sign is a noun record, but it lists the verbs *notō* and *signō* as alternatives. Should they get an entry of their own, "mark (put a mark on)"?
+- **amplector**: Sense 1's example in the table, Cic. Rep. 6.14 *ille mē amplexus atque ōsculāns flēre prohibēbat*: Lewis & Short notes that Orelli reads *complexus* there. Keep it (the commoner reading, and a good line), or swap it for Plaut. Most. 1.4.9 *vīsne ego tē ac tūte mē amplectāre?* or Tac. H. 3.25 *exsanguem amplexus*? I left it as it is.
+- **coërceō**: (none). The arceo table's note (not one of my words) still writes *coerceō* without the diaeresis.
+- **custōdiō**: (none)
+- **dispergō**: (none)
+- **excīdō**: (none)
+- **extendō**: roll-out: the recommended term is *in orbēs tenuēs extendere*, marked ours. Lewis & Short has *extendere* classically of flattening a material: Plin. NH 13.82 *chartam malleō* and NH 32.65 *cutem*. Should those stand as evidence, and is the phrase then a composed example rather than a coinage? I changed nothing.
+- **foveō**: (none)
+- **indō**: (none)
+- **lūgeō**: (none)
+- **obligō**: Apicius's *amylō obligāre*, "thicken (a sauce)", is a phrase in the starch record. Should starch gain it as a term, labelled Apicius, if the cookbook wants a verb for thickening? I did not add it.
+- **prōdeō**: (none)
+- **remaneō**: (none)
+- **sileō**: (none)
+- **testor**: (none)
+- **excidō (excido-cado)**: on-the-tip-of-my-tongue: the composed example *Excidit mihi verbum* could first be heard as "a word slipped out (of my mouth)", which is sense II.A. A clearer version would be *Verbum mihi dē memoriā excidit*: Lewis & Short has *excidere dē memoriā*, Liv. 29.19. This is a matter of taste in a composed sentence, so I did not change it.
+- **extollō**: build-up: *extollō* is the recommended term, labelled classical. Lewis & Short gives the building sense (I.2) as ante- and post-classical only: one figurative line of Plautus and the Digest. *exstruō* is the classical verb and now has the classical evidence. Should *exstruō* lead, and should *extollō* be relabelled or dropped?
+- **extollō**: lay-it-on-thick: should *in majus extollere* lead, ahead of the rare adjective *pūtidiusculus*? It is a phrase, as the headword is.
+- **extollō**: The table's example Plaut. Most. 1.3.21 prints *vituperārier*. Lewis & Short has the misprint *virtuperarier*. I kept the correct form, against the brief's "exactly as Lewis & Short prints".
+- **lūstrō**: look-over: *lūstrō* is recommended for a sense Lewis & Short calls poetic. Prose has only Cic. Off. 1.57, and that use is figurative. Keep it as the leader?
+- **lūstrō**: go-shopping: Traupman's *Per tabernās lūstrāvī* uses *lūstrō* intransitively with *per*. Lewis & Short has the verb only as transitive (*Aegyptum lūstrāvit*); the classical shape would be *tabernās lūstrāvī*. The example is already sourced to Traupman 378. Keep it, recast it, or add a classical one beside it?
+- **renovō**: rebuild: the recommended *ā fundāmentīs renovāre* is labelled classical but has no citation. Lewis & Short does not have *renovō* with *ā fundāmentīs*. Attested nearby: *villa ā fundāmentīs inchoāta* (Suet. Caes. 46), *ā fundāmentīs prōruere* (Liv. 26.13.16), and Vives's *ā fundāmentīs ērigere* (loci, Exerc. 12). Options:
+- **renovō**: relabel it as ours, though a coinage beside the attested *restituō* conflicts with the rule on coinages;
+- **renovō**: recommend *restituō* instead;
+- **renovō**: give the phrase as an example with its parts' sources.
+- **sistō**: stop-cease: now that stop-halt exists, should *sistō* come out of stop-cease, whose sense is "cease, leave off"? It stays there for now, corrected.
+
+## For the builder
+
+- **trādūcō**: none: no note for these fifteen words was a page-pickup note.
+- **vigilō**: horreō: the page should not pick up *horrēscō referēns* (look) or the adjectives *horridus*, *horrendus*, and *horribilis* (grim, in-general, lair, monster, rude-impolite, terrible-bad, terrible-frightening). The comet record's *horrentēs crīne sanguineō* (Plin. NH 2.89) is this verb, sense 1.
+- **Checks**: captō: the word page should not pick up examples of *captus* (from *capiō*), *captīvus*, or *captiō* (army, for-a-time, no-not-any, occupy-seize, wonderful, proud-of, magic-wand, lair, destructive, defeat, sex); the real *captō* examples are attention, aware, complain, look-up-at, shady, snare, that-way, whole-in-one-piece, whenever, fish-verb (and now catch-out, sponger).
+- **Checks**: pingō: the word page should not pick up lines of *pinguis*, *impingō*, *compingō*, or *dēpingō* (creamy, greasy, abandon, feed, satay, prison, shackles, carefully-cautiously, and others).
+- **subdūcō**: cōnsīderō: the page for *cōnsīderō* should not pick up the examples of *cōnsīdō* in winter-adjective (Cic. Rep. 1.18 *cōnsīderent*), dizziness, or free-unoccupied (*cōnsīdere*).
+- **subigō**: None of my notes were page-pickup notes.
+- **testor**: (none: no page-pickup notes for these words)
+- **tingō**: No page-pickup notes in this group.
+
+## What each group did
+
+### Group A
+
+## Group A: proposals and editor's notes acted on (2 December 2026)
+
+Build (`--out /tmp/site-A`) passes. `consonantal_j.py --check` passes. `check_quantities.py` reports 0 unexplained. `verify3.py` listed one example not word for word (comprimō, Cic. Ac. 2.145, which had dropped Lewis & Short's "(digitōs)"); it is fixed and all 15 tables now pass. No record I changed was `reviewed`, so no review state was reset. Two new records: `wean` and `view-house`. Passages marked as read in a text were read in the Latin Library texts (CLTK mirror) on 2 December 2026.
+
+### invītō
+**Applied**
+- attract: added invītō (alternative, classical; evidence Cic. Sen. 57, Ov. Met. 11.604, L&S II.B), example Ov. Met. 11.604, L&S link in sources; sense 4 of the table linked to attract.
+- get-fetch: Cic. Att. 5.1.3 aligned to the checked text (loci collection, Latin Library/Purser) "tū invītā mulierēs, ego virōs accīverō" in the acciō evidence and the example (English "men"), L&S mark dropped since the text was read; L&S prints puerōs (s.v. acciō).
+- invite: evidence Cic. Att. 5.1.3 given its quotation "tū invītā mulierēs".
+**Declined**
+- none
+**For Jack**
+- none
+
+
+### sollicitō
+**Applied**
+- disturb: added sollicitō (alternative, classical; evidence Plaut. Ep. 5.2.15, Ov. Ars 1.484, Liv. 1.21.2, L&S II.A.2.g), example Plaut. Ep. 5.2.15; L&S link; table sense 2 linked.
+- attract: added sollicitō (alternative, classical; evidence Plin. Ep. 3.19.1, Sen. Ep. 88.7, L&S II.B.2; comment: chiefly poetic and post-Augustan in this sense), example Plin. Ep. 3.19.1; L&S link; table sense 5 linked.
+**Declined**
+- none
+**For Jack**
+- none
+
+
+### comprimō
+**Applied**
+- control-restrain: added comprimō (alternative, classical; evidence Cic. Pis. 59, Liv. 2.23.10, Plaut. Cas. 2.3.32 comprime tē, L&S II.B), example Liv. 26.10.10; L&S link; table senses 3 and 4 (II.B.1, II.B.2) linked.
+- squeeze: term comprimō given evidence Cic. Ac. 2.145 and Phaedr. 4.2.14 (L&S I).
+- table example Cic. Ac. 2.145 made word for word: L&S prints "(digitōs)"; English adjusted.
+**Declined**
+- none
+**For Jack**
+- none
+
+
+### dēpellō
+**Applied**
+- wean (new entry, verb, domain sermo like baby and nappy): dēpellō recommended (classical; Varr. RR 2.2.17, Verg. E. 7.15, Verg. G. 3.187, read in the Latin Library texts; comment that it is the farmers' word, of a child only Suet. Tib. 44); ablactō alternative (late; Vulg. Gen. 21.8 crēvit igitur puer et ablactātus est, the Bible's word for a child); examples Varr. RR 2.2.17 and Verg. E. 3.82; related breast-female, baby, milk. Table sense 6 linked.
+**Declined**
+- none
+**For Jack**
+- whether ablactō (late, but the Bible's word for weaning a child) should lead rather than dēpellō (classical, of animals). Suet. Tib. 44, the one classical use of a child, was not quoted (its context is obscene).
+
+
+### distinguō
+**Applied**
+- punctuation: added distinguō (alternative, classical; evidence Quint. 1.8.1, Quint. 11.2.27, L&S I.B.2.a), example Quint. 1.8.1; L&S link; table sense 2 linked.
+- editor's note on distīnctiō: nothing to do (the noun is already quoted from Isidore under colon-punctuation; Diomedes is late and L&S gives only "distinctio est silentii nota, etc.").
+**Declined**
+- none
+**For Jack**
+- none
+
+
+### exclūdō
+**Applied**
+- exclude: Ter. Eun. 49 (Exclūsit: revocat., as the record shall quotes it) added to the evidence of exclūdō for the literal "shut the door on (someone)".
+**Declined**
+- none
+**For Jack**
+- none
+
+
+### exuō
+**Applied**
+- take-off: exuō given classical evidence beside Traupman: Plaut. Men. 1.3.16 (sī nōn saltās, exue igitur), Petr. 62 (ille exuit sē, as the record along quotes it), Lucr. 4.61 (serpēns exuit in spīnīs vestem).
+**Declined**
+- none
+**For Jack**
+- none
+
+
+### gemō
+**Applied**
+- sigh: term gemō given its full form gemō, gemere, gemuī, gemitum (as in pigeon, after L&S), and evidence Cic. Att. 2.21.2 (the record's own example) beside Traupman.
+- pigeon: Verg. E. 1.59 corrected to 1.58 (checked in the Latin Library text, whose line numbers put "nec gemere āëriā cessābit turtur ab ulmō" at 58, as turtle-dove has it); the evidence now quotes the whole line and drops the Lewis & Short mark, since it was read in the text.
+**Declined**
+- none
+**For Jack**
+- none
+
+
+### īnspiciō
+**Applied**
+- view-house (new entry "view", sense "a house or flat one might buy or rent", verb, domain domus-structura): īnspiciō recommended (classical; Plaut. Most. 753 and Suet. Oth. 6, both read in the Latin Library texts, and Cic. Fam. 9.7.2 praedium suum, L&S I.B.1); examples Plaut. Most. 752–754 (… Nōn sunt vēnālēs) and Suet. Oth. 6 (quasi vēnālem domum īnspectūrus abscessit); the proposed domum vēnālem īnspicere is not a term but stands in the comment and the Suetonius example; related house, apartment, buy, rent-hire. Table sense 2 linked.
+- examine-patient: comment added that only morbum īnspicere is attested (Plautus) and aegrum īnspicere is built on it (Morgan–Owens offers aegrōtum, aegrōtantem, or morbum īnspicere).
+**Declined**
+- none
+**For Jack**
+- examine-patient: whether aegrum īnspicere should stay labelled classical or become modern (M-O's construction on Plautus's morbum īnspicere).
+- check-the-time: hōrās īnspicere is labelled classical on Traupman 89, 395 alone; Lewis & Short has no such phrase under hōra or īnspiciō. Probably modern; not changed without a source either way.
+
+
+### meditor
+**Applied**
+- think-ponder: added meditor (alternative, classical; evidence Cic. Att. 9.17.1 and Cic. N.D. 3.1, L&S I.ζ), example Cic. Att. 9.17.1; L&S link; table sense 1 linked. Hor. S. 1.9.2, named in the proposal, is not quoted in the L&S article and was not used.
+- practice: meditor given further evidence, Cic. Brut. 302 and Quint. 10.3.30 (L&S II).
+**Declined**
+- none
+**For Jack**
+- policy: the example "haec ego ad tē … ut jam dē tuā quoque ratiōne meditēre" is cited as Cic. Fam. 1.8.3; Lewis & Short cites the same words as Fam. 1, 8, 4. The Latin Library text has no section numbers, and Purser's could not be read here; left as it is.
+
+
+### ostentō
+**Applied**
+- none
+**Declined**
+- none (both notes are remarks, not corrections: the archaic ostentārier is rightly left out of the table as a bare form, and nūllō pactō, Cic. Agr. 2.18, is quoted nowhere in the data)
+**For Jack**
+- none
+
+
+### quiēscō
+**Applied**
+- sleep: added quiēscō (alternative, classical; evidence Cic. Verr. 2.4.32 and Plaut. Amph. 2.2.100, L&S I.B.2; comment: the gentler word, as in Bene quiēvistī?), example Cic. Verr. 2.4.32; L&S line; table sense 2 linked. Plin. Ep. 3.16, named in the proposal, is not in the L&S article and was not used.
+- rest: the recommended quiēscō given evidence Cic. Rep. 6.11 and Plaut. Mil. 2.2.59 (L&S I.A).
+- sport: Hor. Ars 379–381 "quiēscit" retranslated "he keeps out of it" for "he stays still" (L&S II.B, cease, desist).
+**Declined**
+- none
+**For Jack**
+- none
+
+
+### repōnō
+**Applied**
+- store: added repōnō (alternative, classical; evidence Cic. N.D. 2.156 and Quint. 2.16.16, L&S I.C.1), example Verg. A. 4.403 as L&S prints it (formīcae farris acervum tēctō repōnunt); L&S link; table sense 4 linked. Also gave the recommended condō its full form condō, condere, condidī, conditum (as in create and establish) and the evidence Cato Agr. 99, the record's own example.
+- depend-rely: added the phrase spem in aliquō repōnere (alternative, classical; evidence Caes. BC 2.41, Cic. Tusc. 5.36, Liv. 1.49, L&S II.B), example Caes. BC 2.41; L&S link; table sense 7 linked.
+- replace: repōnō given Cic. Fam. 7.18.2 (nōn putō tē meās epistulās dēlēre, ut repōnās tuās, L&S I.D, substitute) as evidence beside the restore-sense citations; gloss "replace (what was lost or broken); put back" changed to "…; substitute" ("put back" is the sense of put-away).
+- put-away: recommended repōnō given evidence Cato Agr. 68 (as position quotes it) and Cic. Verr. 2.1.146 (L&S I.A.1).
+**Declined**
+- none
+**For Jack**
+- the store record was drafted by Jack (review "by": "Jack"); his condō line was only completed (principal parts, evidence), not otherwise changed.
+
+
+### stringō
+**Applied**
+- pick: added stringō (alternative, classical; evidence Cato Agr. 65.1, Verg. G. 1.305, Caes. BC 3.58, L&S I.B.2; comment: stripping by hand, against legere and carpere), example Cato Agr. 65.1; L&S link; table sense 3 linked. (Record drafted by Jack; nothing of his changed.)
+- draw-tight: evidence Liv. 22.51 given its quotation (stricta mātūtīnō frīgore vulnera), and that passage added as the first example, so that the headword sense is illustrated (the Ovid example, of grazing, stays: the term's gloss covers it). Plaut. Ps. 1.1.66 (tē stringam ad carnārium) not used: L&S has no article for carnārium to check its form.
+**Declined**
+- none
+**For Jack**
+- none
+
+
+### trādūcō
+**Applied**
+- convince: added the phrase ad suam sententiam trādūcere (alternative, classical; evidence Cic. Clu. 144 and Cic. Fin. 4.2, L&S II.B.1), example Cic. Fin. 4.2; L&S link; table sense 4 linked.
+- spend-time: added trādūcō (alternative, classical; evidence Cic. Sen. 82, Cic. Planc. 31, Hor. Ep. 1.18.97, L&S II.B.4), example Cic. Tusc. 3.25; L&S link; table sense 5 linked.
+- lead-across: "pass (time)" dropped from the gloss, now that spend-time carries that sense.
+**Declined**
+- by-the-means, Caes. BG 1.12.2: no change; the Latin Library text reads "trēs jam partēs cōpiārum Helvētiōs id flūmen trādūxisse", as the record has it (Lewis & Short's word order and trānsdūxisse are its own).
+**For Jack**
+- none
+
+### Builder
+- none: no note for these fifteen words was a page-pickup note.
+
+### Group B
+
+## Group B: proposals and editor's notes acted on (2 December 2026)
+
+Build (`--out /tmp/site-B`) passes. `consonantal_j.py --check` passes. `check_quantities.py` reports 0 unexplained. `verify3.py` listed no example in any of the 15 tables that isn't word for word, so no example had to be re-quoted. No record I changed was `reviewed`, so no review state was reset.
+
+### admīror
+**Applied**
+- be-surprised: added *admīror, admīrārī, admīrātus sum* as an alternative ("be surprised at, wonder (why, how)"), with its constructions in a comment. Evidence: Cic. Att. 6.9.1 and Plaut. Am. 99 (*quid admīrātī estis?*), both from L&S II.B. Example: *admīrātus sum brevitātem epistulae*. Added an L&S link. Also completed *mīror, mīrārī* to *mīror, mīrārī, mīrātus sum*, the form admire uses. Sense II.B now lists `be-surprised`.
+- admire: the bare "Hor. Ep. 1.6.1" evidence line (L&S II.A, not admiring) is replaced by Cic. de Or. 1.51. "Cic. de Or. 1.20 fin." is now "1.20". The Horace example moved to be-surprised-at-nothing.
+- be-surprised-at-nothing: the term now has the gloss "be dazzled by nothing, be carried away by nothing (into wonder or desire)". "be dazzled by nothing" and "be moved by nothing" were added to `also`. The record now has the Horace passage as its example and an L&S link.
+
+**For Jack**
+- Should the headword "be surprised at nothing" change? L&S reads *nīl admīrārī* as not being carried away by anything into wonder or desire, and the headword catches only the wonder. The gloss and search names now say so.
+
+### cantō
+**Applied**
+- crow-rooster: added *cantō* as an alternative ("of a cock or other bird, crow, sing"). Evidence: Plaut. Mil. 3.1.96 and Cic. Div. 2.57 (L&S I.B). Example: *prius quam gallī cantent*. Added an L&S link. Sense I.B now lists `crow-rooster`.
+- the-same-old-song: added *cantō* as an alternative ("keep telling, harp on, din into (someone)"), with *ut* + subjunctive for a warning. Evidence: Plaut. Trin. 2.2.12 and Ter. Heaut. 2.3.19 (L&S II.C.2). Example: *haec diēs noctēs cantō, ut caveās*. Also linked how-many-times-do-i-have-to-tell-you under `related`. Sense II.C.2 now lists `the-same-old-song`.
+- labour: changed *canta, sed ambulā* to *cantā* (imperative).
+- fall-on-deaf-ears: the comment on *ad surdās aurēs cantāre* no longer says "no classical instance". It now says the phrase is Ovid's too (Am. 3.7.61) and that Propertius has *surdō cantāre* (4.8.47), both from L&S.
+- sing: the *cantō* term gained evidence Cic. Cat. 2.23 (*saltāre et cantāre*) and Verg. E. 7.5.
+- play-instrument: the *cantāre + abl.* term gained evidence Nep. Epam. 2.1 (*tībiīs*) and Plaut. Epid. 3.4.64. Its comment now says that L&S calls it less common than *canere* for instruments.
+
+**Declined**
+- New entry "keep telling (someone)". The-same-old-song already covers it (its `also` has "harp on" and "keep on about"), so I added the word there instead.
+- The note on sing's comment (*canere* is the usual word for birds). The note itself says it isn't wrong, and *cantō* is now under crow-rooster.
+
+### concīdō
+**Applied**
+- chop: the *concīdō* term had no evidence. It now has Ov. F. 2.647 (*ligna*) and Col. 12.22 (*haec minūtē*) from L&S, plus Apic. 5.3.4 from the record's own example.
+- chop-finely: *minūtim concīdere* was "modern" on "M-O" alone. L&S s.v. *minuō* cites *minūtim concidere* from Cato Agr. 123, and M-O cites Cato too. So the term is now `classical`, with that evidence and "M-O s.v. chop". A comment gives L&S's labels: *minūtim* is ante-classical and post-Augustan, *minūtē* classical. I added *minūtē concīdere* as an alternative (Col. 12.22, L&S s.v. *concīdō*) and L&S links for *minuō* and *concīdō*.
+
+**For Jack**
+- I couldn't read Cato's or Columella's text here. Both terms rest on L&S's citations, and in each L&S gives only the adverb, with the verb understood.
+
+### dēprecor
+**Applied**
+- beg-off: the evidence "Suet. Caes. 29" (L&S I.A.b, "beg someone not to") is replaced by Sall. J. 24.10, which fits the record's main sense. The Tusc. 2.52 example now reads "who pleaded to be spared no kind of punishment, and refused none". Added "plead to be spared" to `also`.
+
+**For Jack**
+- The headword "beg off" means "excuse oneself" in current English, which *dēprecor* never means. Should it become "plead to be spared"? I left the headword and id alone.
+
+### distō
+Nothing to act on.
+
+### exhauriō
+**Applied**
+- empty: added *exhauriō* as an alternative ("empty by drawing off or bailing (water); drain (a vessel)"). Evidence: Cic. Sen. 17 (*sentīnam exhauriant*) and Cic. Clu. 31 (*exhaustum pōculum*). The Sen. 17 example moved here from exhaust-use-up, with the English corrected to "(while) others bail out the bilge". Added an L&S link. Also completed *exināniō, exinānīre* to *exināniō, exinānīre, exinānīvī, exinānītum* (L&S).
+- drain: added *exhauriō* as an alternative ("drink up, drain"). Evidence: Cic. Phil. 2.63 (*vīnum*) and Clu. 31. The Schottennius example *Prōsit, sed nōn exhauriās tōtum.* moved here from exhaust-use-up; cheers keeps its own copy. Added an L&S link.
+- exhaust-use-up: both literal examples moved out, as above. The record now has no examples; its comment still names the literal senses.
+- The table's sense I now lists `empty` and `drain`.
+
+**For Jack**
+- Should *exhauriō* lead "empty"? L&S calls *exināniō* "rare but class.", while *exhaurīre* is the usual word for emptying out water.
+
+### festīnō
+**Applied**
+- boat-trip: "Cic. Fam. 16.4" is now "16.4.3" in the evidence, the example, and the source line. This matches care-about's citation of the same sentence, and the Latin Library text confirms it is the same letter.
+- complete: "Gell. 16.14.2 (Cato)" is now "Cato in Gell. 16.14.2", the style of different and of the records in general.
+
+### horreō
+**Applied**
+- bristle-verb: added evidence for the prose senses: Cic. Tusc. 5.85, Cic. Agr. 2.101, and Ter. Eun. 1.2.4 (L&S). A comment says the literal "bristle" is chiefly poetic and not in Cicero's prose. Added the Tusc. 5.85 example.
+
+### intereō
+**Applied**
+- die: the Caes. BG 5.30 evidence now says "s.v. *ferrum*". Added Cic. ND 3.14 (*corpora intereant*) from L&S s.v. *intereō*.
+- im-done-for: *Interiī!* gained Ter. Hec. 3.1.42 and Plaut. Most. 4.3.36 (L&S II.B) before Traupman. Added an L&S link.
+
+### mentior
+Nothing to act on.
+
+### penetrō
+**Applied**
+- penetrate: added classical intransitive evidence before Tacitus: Cic. Brut. 142 and Cic. Verr. 2.5.96 (*in ipsum portum*). Added the Brut. 142 example. A comment says the plain accusative is poetic and post-Augustan.
+
+**Declined**
+- The quantity note: unmarked *penetrō* is right as it stands.
+- The note on the Plautine reflexive under guts-courage: it is information only.
+
+### redigō
+**Applied**
+- remind: added *in memoriam redigere* as an alternative ("recall (something) to someone's mind"). Evidence: Ter. Phorm. 2.3.36 and Cic. Phil. 2.18 (L&S I.B). Example: *tū, quī ais, redige in memoriam*. Added an L&S link. Sense I.B now lists `remind`.
+- tidy-up: added *in ōrdinem redigere* as an alternative ("put in order, arrange"). Evidence: Auct. Her. 3.9.16 (L&S's number; the note said 3.16) and Quint. 8.3.9. Added an L&S link. Sense II.B now lists `tidy-up`.
+- bring-back: the *redigō* gloss is now "drive back; bring back (to a former state); reduce (to a state)", without "collect (money)". The table's II.A sense no longer lists `bring-back`.
+
+**Declined**
+- Replacing the composed example in order (*Omnia in ōrdinem redigāmus.*). That record has no *redigō* term, and the cited evidence now stands in tidy-up.
+
+### repugnō
+**Applied**
+- consistent-with: added *inter sē repugnāre* as an alternative ("be inconsistent, contradict each other"). Evidence: Cic. Tusc. 3.72 and ND 1.30 (L&S II.B.3). The example is the table's Tusc. 3.72 sentence. Added an L&S link. Sense II.B.3 now lists `consistent-with`.
+- oppose: "Caes. B.C. 1.32" is now "Caes. BC 1.32".
+
+### struō
+**Applied**
+- build: the *struō* term gained Caes. BC 2.10 and Cato Agr. 38.1 (L&S) before Traupman. A comment says the word is properly to pile one thing on another, and that L&S's citations for "build" are mostly from poets.
+
+### vigilō
+**Applied**
+- keep-watch: *vigilō, vigilāre* is completed to *vigilō, vigilāre, vigilāvī, vigilātum*, with the gloss "keep watch, be on guard" and evidence Cic. Phil. 6.18 (L&S I.B.2). A comment says the verb is intransitive, and that "keep an eye on" is *adservāre* or *custōdīre*. Added an L&S link.
+- be-awake: added Cic. Rep. 6.10 and Ter. Eun. 2.2.46 (L&S I.A) before Traupman.
+
+**For Jack**
+- keep-watch's `also` names ("keep an eye on", "keep an eye on that guy", "keep one's eyes on") want a transitive verb, but its recommended *vigilō* is intransitive. Should they move to a record led by *adservō*, or should *adservō* lead here?
+
+### Builder
+- horreō: the page should not pick up *horrēscō referēns* (look) or the adjectives *horridus*, *horrendus*, and *horribilis* (grim, in-general, lair, monster, rude-impolite, terrible-bad, terrible-frightening). The comet record's *horrentēs crīne sanguineō* (Plin. NH 2.89) is this verb, sense 1.
+
+### Group C
+
+## Group C: proposals and editor's notes applied
+
+### advertō
+**Applied**
+- pay-attention: added `Animum adverte (advertite).` (alternative, classical; evidence Ter. And. 8 and Dolab. ap. Cic. Fam. 9.9, both from Lewis & Short II; comment names the comic spelling *advortite*); example Plaut. Mil. 3.1.169 *nunc hūc animum advortite ambō*; Lewis & Short line for *advertō* in sources. Sense II.A of the table now lists pay-attention. The term is written in the classical spelling, which Dolabella's letter attests, rather than the proposal's archaic *advorte*.
+
+**Declined**
+- notice: an example of *advertō* itself: the record already has two (Cic. Tusc. 5.65, Cato Agr. 1.2 *id animum advertitō*), so Caes. BG 5.18 is not needed.
+- verify3: Caes. BG 5.18 in the table is reported only because Lewis & Short prints "copiashostium" run together; the table's separated words are right. No change.
+
+**For Jack**
+- pay-attention: the existing term *Animadverte* carries as its second evidence line the Plautine *animum advortite*, which now belongs rather to the new term; moving it is a matter of taste, left as it is.
+
+### captō
+**Applied**
+- opportunity: added `occāsiōnem captāre` (alternative, classical, "watch for one’s chance, wait for the right moment"; evidence Liv. 38.44.3; Suet. Caes. 7, Lewis & Short II.A); "watch for one’s chance" and "wait for the right moment" added to `also`; Lewis & Short line for *captō*. Lewis & Short quotes no sentence, so no example. Table sense "listen out for, watch for" now lists opportunity.
+- catch-out (new entry, verb, sense "try to trip someone up", domain verba): *captō* recommended, evidence Cic. Ac. 2.94 and Plaut. Amph. 2.2.189 (Lewis & Short II.B.1); examples Plaut. Amph. 795–796 (copied from that-way) and Ter. Hec. 1.1.16 (Lewis & Short); related detect, trick-deceive, catch-snag. Table sense II.B.1 lists it.
+- sponge / sponger: Traupman’s `cēnam captāre`, "to sponge a meal", moved from the noun *sponge* (bath sponge) to *sponger*, with "sponge a meal" and "cadge a dinner" in its `also` and Traupman p. 384 under its sources; taken out of sponge’s `also` and `phrases` (sponge keeps its Traupman line, which *spongia* cites).
+
+**Declined**
+- none.
+
+**For Jack**
+- sponger: the drafter suggests Mart. 2.18.1 *Captō tuam, pudet heu, sed captō, Maxime, cēnam* as a classical source for *cēnam captāre*; it was quoted from memory, is not in Lewis & Short s.v. *captō*, and is not in the Martial loci file, so it was not added. If the line checks out in an edition, it would be a better example than Traupman’s phrase.
+
+### concutiō
+**Applied**
+- shock: added *concutiō, concutere, concussī, concussum* (alternative, classical, "shake, alarm (someone); be badly shaken"; evidence Sall. C. 24.1 and Verg. A. 5.700, Lewis & Short II.B.2.a); example Sall. C. 24.1 *quod factum prīmō populārēs conjūrātiōnis concusserat*; Lewis & Short line. Table sense II.B.2 lists shock.
+
+**Declined**
+- none.
+
+**For Jack**
+- none.
+
+### dētineō
+**Applied**
+- delay-linger: added *dētineō, dētinēre, dētinuī, dētentum* (alternative, classical, "hold (someone) up, detain, keep"; evidence Caes. BG 3.12 and Lentul. ap. Cic. Fam. 12.15, Lewis & Short s.vv. *dētineō*, *dēmoror*); example Caes. BG 3.12 *nāvēs tempestātibus dētinēbantur*; Lewis & Short line; am-i-keeping-you added to `related`. Table sense I lists delay-linger.
+
+**Declined**
+- am-i-keeping-you: Fam. 12.5.5 in Lewis & Short s.v. *dētineō* is indeed a misprint for 12.15 (its article on *dēmoror* and the letter itself); the record already cites 12.15, which is right. The section (12.15.5) was not added, since Lewis & Short does not give it and the letter could not be read here.
+
+**For Jack**
+- none.
+
+### dormiō
+No proposals or notes; verify3 reports nothing. No change.
+
+### expleō
+**Applied**
+- age: added `… annum explēre` (alternative, classical, "complete one’s …th year, reach the age of …"; evidence Tac. H. 1.48 and Plin. NH 7.154, Lewis & Short II.B.2.c; the comment says *annum trīgēsimum explēre* is to turn thirty); examples Tac. H. 1.48 *explēbat annum trīgēsimum* and Traupman’s *annum explēre* (moved from complete); "turn thirty" and "complete one’s thirtieth year" in `also`; Traupman p. 294 added to the record’s Traupman line; Lewis & Short line for *expleō*. Table sense II.B.2.c lists age.
+- complete: Traupman’s `annum explēre`, "to complete a year", taken out of the examples (time sense, not finishing a task) and moved to age; Traupman p. 294 stays under its sources, which *cōnficiō* still cites.
+
+**Declined**
+- none.
+
+**For Jack**
+- none.
+
+### flagrō
+**Applied**
+- hot: the term *flagrāns, flagrantis* had as evidence only "Lewis & Short s.v. flagrō"; replaced with Liv. 44.36.7 *flagrantissimō aestū* and Hor. C. 3.13.9 *flagrantis hōra Canīculae* (both Lewis & Short s.v. *flagrō*).
+- catch-red-handed: the modern term *flagrantī dēlictō dēprehendere* now cites its late antecedent, Cod. Just. 9.13.1 *adhūc flagrantī crīmine comprehēnsī* (Lewis & Short s.v. *flagrō*); its comment, which said Lewis & Short "has no such phrase", now says it has only that late antecedent; Lewis & Short link for *flagrō* added to the sources line.
+
+**Declined**
+- none.
+
+**For Jack**
+- none.
+
+### incitō
+**Applied**
+- encourage: added *incitō, incitāre, incitāvī, incitātum* (alternative, classical, "spur on, rouse (someone to act)"; evidence Cic. de Or. 1.262 and Caes. BG 3.10.1, Lewis & Short II.A); example Cic. Div. 2.5 *quōrum studiō legendī meum scrībendī studium in diēs incitātur*; Lewis & Short line. Table sense II.A lists encourage.
+- gallop: added `equō incitātō` (alternative, classical, "at full speed, at a gallop"; evidence Cic. N.D. 3.15 and Caes. BG 4.12, Lewis & Short s.v. *incitō*, P. a. A); example Cic. N.D. 3.15; Lewis & Short line. Table sense P. a. lists gallop.
+- stimulate: the term *incitō* had only Col. 4.22.3 (not ante-Augustan, the plant sense); Cic. de Or. 1.90 *ēloquendī celeritātem incitat* (Lewis & Short II.B.3) added before it. Cic. Div. 2.5, which the note also suggests, went to encourage, since it is already under motivate.
+
+**Declined**
+- none.
+
+**For Jack**
+- none.
+
+### intermittō
+**Applied**
+- pause: the term *intermittō* cited as evidence Traupman 386 *opus intermittere*, "to go on strike", which is strike-work’s sense (and is already there); replaced with Cic. Fam. 7.12.1 *quod tū mihi litterās mittere intermīsissēs* and Cic. Div. 1.74 *ut nihil intermitterent* (both Lewis & Short); p. 386 taken out of the record’s Traupman line (nothing else in it cites that page).
+
+**Declined**
+- new entry "not a day goes by without", term `nūllum diem intermittere quīn`: Lewis & Short gives only *ūnum diem, quīn veniat* (Ter. Ad. 3.1.6), *tempus, quīn* (Plaut. Bacch. 2.2.31), and *diem* (Cic. Att. 9.16.1, without *quīn*); the negation the phrase needs is not in the article, and the full line of Terence could not be read here. No citation, no term.
+
+**For Jack**
+- "not a day goes by without": if Ter. Ad. 293 (Lewis & Short 3.1.6) reads in the Oxford text with a negative and *quīn* (as the drafter believes), it would make a good entry or example, with Cato Agr. 38.2 *ignem cavētō nē intermittās quīn semper siet* (in the Cato loci) beside it.
+
+### mergō
+**Applied**
+- dive-underwater: added `sē mergere (mergī)` (alternative, classical, "dive, go under"; evidence Cic. N.D. 2.124 *avēs, quae sē in marī mergunt* and Sen. Dial. 4.12.4 *in immēnsam altitūdinem mergī …*, of divers, both Lewis & Short s.v. *mergō*); example Cic. N.D. 2.124; plunge added to `related`; Lewis & Short link for *mergō*. The bare evidence line "Pliny" under *ūrīnor* now reads "Plin. NH 11.188; participle *ūrīnantēs*, NH 9.91 (Lewis & Short)". Table sense "dive, go under" lists dive-underwater.
+- drown (new entry, verb, domain verba): *mergō* recommended ("drown (someone), sink; passive, drown, go under"; evidence Verg. A. 6.348, Curt. 4.8.8), *summergō (submergō), summergere, summersī, summersum* alternative (Cic. Div. 1.73, Liv. 24.8.13), all from Lewis & Short; examples Verg. A. 6.348 and Liv. 24.8.13; related plunge, dive-underwater, swim, die. Table sense "sink (a ship); drown" lists drown.
+
+**Declined**
+- Plin. Ep. 9.33.5 (the dolphin, *mergitur*), proposed as evidence: not in Lewis & Short s.v. *mergō*, so not cited.
+
+**For Jack**
+- dive-underwater: the drafter thinks *sē mergere* should lead, since *ūrīnor* is rare (Varro, a fragment of Cicero, the elder Pliny) while *sē mergere* is Cicero’s and Seneca’s. It was added as an alternative, as the brief requires; whether it should displace *ūrīnor* is yours to say.
+- drown: Morgan–Owens gives *fluctibus haurīrī* (1652) and *suffōcārī* (Marco Polo) for "drown (v.i.)"; neither was entered, since the classical verbs serve.
+
+### pingō
+**Applied**
+- draw-picture: added *pingō, pingere, pīnxī, pictum* (alternative, classical, "make a picture (of), portray; properly, paint"; evidence Cic. de Or. 2.69 and Cic. Inv. 2.1, Lewis & Short I; the comment sets it beside *dēlīneāre*, the drawing of outlines); Lewis & Short link. Table sense I.A lists draw-picture.
+- paint: the term’s dictionary form `pingō, pingere` completed to `pingō, pingere, pīnxī, pictum` (Lewis & Short; as the table and draw-picture write it); classical evidence added before Traupman: Cic. de Or. 2.69 *pingere hominis speciem*, Cic. Brut. 75 *tabula picta* (Lewis & Short).
+- embroider: the bare evidence line "Ov." now reads Ov. M. 6.23 *pingere acū* (Lewis & Short s.v. *pingō*); Verg. A. 9.582 marked as Lewis & Short s.v. *acus* cites it (for *acū pingere*); Cic. Tusc. 5.61 *textile strāgulum, magnificīs operibus pictum* added to `acū pictus` as classical prose evidence; Lewis & Short link for *acus*.
+
+**Declined**
+- embroider: moving Verg. A. 9.582 (*pictus acū chlamydem*) from *acū pingere* to *acū pictus*: Lewis & Short s.v. *acus* cites it for *acū pingere* and does not quote the words, which could not be read here; left where it is.
+
+**For Jack**
+- draw-picture: the drafter argues that *pingō* should lead, since *dēlīneō* has one passage in Lewis & Short (Plin. NH 35.89 *imāginem in pariete carbōne*, then Tertullian) and the lexicon’s own drawing examples already use *pingō*. Added as an alternative; whether it should lead is yours. (*dēlīneō*’s only evidence is Traupman 306; Plin. NH 35.89 could be added.)
+
+### redimō
+**Applied**
+- supplier: the term `redemptor, redemptōris m.` corrected to `redēmptor, redēmptōris m.` (the house’s *ēmpt-*, as in contractor, ransom, buy), with *redēmptōrī* in its evidence line and example; the citation "Cic. Q. Fr. 2.4.2" made "Cic. Q. fr. 2.4.2", the style of build and of most records (107 against 49).
+- build: *redemptōrī* in the example from Cic. Q. fr. 2.4.2 corrected to *redēmptōrī*.
+
+**Declined**
+- verify3: Cic. Phil. 13.10 and Cic. Fam. 2.16.4 in the table are reported only because Lewis & Short has a bracketed explanation inside each, *eam (domum)* and *quam (acerbitātem)*, which the rules for tables leave out; the Latin is otherwise word for word. No change.
+
+**For Jack**
+- The records cite Cicero’s letters to Quintus both as "Q. fr." (107) and "Q. Fr." (49); only supplier was changed. A pass to make them one style is for you to order.
+
+### saeviō
+**Applied**
+- angry: added *saeviō, saevīre, saeviī, saevītum* (alternative, classical, "be in a rage, rage (at someone)", grammar with *in* + acc.; evidence Ter. And. 5.2.27 *ah, nē saevī tantopere* and Plaut. Cas. 3.5.20 *here mī, nimium saevīs*, Lewis & Short II.A; the comment says it is stronger than *īrāscor*, comedy’s word, and, by Lewis & Short, not Cicero’s); example Ter. And. 5.2.27; Lewis & Short line. Table sense "be in a rage" lists angry.
+- cruel: the *saeviō* term, a verb under an adjective headword, now has the gloss "be cruel to, vent one’s fury on", the construction *in* + acc. in its grammar line, and a comment that Latin uses a verb here; its first evidence line, Sall. Cat. 10.1 (Fortune raging, not cruelty to anyone), replaced with Liv. 1.1.1 *cōnstat Trōjā captā in cēterōs saevītum esse Trōjānōs* (Lewis & Short II.A). Liv. 3.45 stays; the Sallust passage stays among the examples.
+
+**Declined**
+- none.
+
+**For Jack**
+- angry: *saeviō* might sit as well, or better, under lose-ones-temper (a child’s tantrum, "don’t rage so"); it went to angry as proposed.
+
+### studeō
+**Applied**
+- study (new entry, verb, sense "apply oneself to learning", domain schola): *studeō, studēre, studuī* recommended ("study, be at one’s books, be a student"; evidence Quint. 12.11.19 (Lewis & Short II.B) and Plin. Ep. 2.8.1, as the or record quotes it; the comment says the bare verb is first-century usage and Cicero’s is *litterīs studēre*), `litterīs studēre` alternative (Cic. Brut. 322, Lewis & Short I.d); examples Plin. Ep. 4.13.3 (copied from student) and Quint. 12.11.19; related learn, student, study-under, subject-school, homework. Table sense II.B lists study. The form *studeō, studēre, studuī* is the one the lexicon uses elsewhere (Lewis & Short gives no supine).
+- student: *studēns, studentis* was marked modern with the comment "not classical"; Lewis & Short cites the noun from Plin. Ep. 5.5.5 *in habitū studentis*, so the period is now classical, that line stands beside Traupman, and the comment says it is once in the younger Pliny and the usual modern word; study added to `related`.
+- interest-curiosity: the *studeō* term had the line "Traupman 101: *mūsicae studeō*" twice; the bare repeat dropped, and Caes. BG 3.10.3 *omnēs autem hominēs nātūrā lībertātī studēre* (as the freedom record quotes it) added as the ancient citation.
+
+**Declined**
+- speak-a-language: Traupman’s *Ubi Latīnē studuistī?* is a modern turn but correctly marked as Traupman’s; the note itself asks for no change.
+- compost-heap, big: Cato Agr. 5.8 *studē ut habeās* is rendered "make sure you have", "be sure to have", which fits the rare *studeō ut* + subj.; nothing to change.
+
+**For Jack**
+- none.
+
+### vulnerō
+No proposals or notes; verify3 reports nothing. No change.
+
+### Checks
+`python3 scripts/build.py --out /tmp/site-C` builds (17,884 files); `consonantal_j.py --check` passes; `check_quantities.py`: 0 unexplained.
+
+### Builder
+- captō: the word page should not pick up examples of *captus* (from *capiō*), *captīvus*, or *captiō* (army, for-a-time, no-not-any, occupy-seize, wonderful, proud-of, magic-wand, lair, destructive, defeat, sex); the real *captō* examples are attention, aware, complain, look-up-at, shady, snare, that-way, whole-in-one-piece, whenever, fish-verb (and now catch-out, sponger).
+- pingō: the word page should not pick up lines of *pinguis*, *impingō*, *compingō*, or *dēpingō* (creamy, greasy, abandon, feed, satay, prison, shackles, carefully-cautiously, and others).
+
+### Group D
+
+## Group D: proposals and editor's notes acted on (2 December 2026)
+
+Build: `python3 scripts/build.py --out /tmp/site-D` passed; `consonantal_j.py --check` passed; `check_quantities.py` 0 unexplained.
+
+verify3: for dirigo, exsequor, floreo (2), porrigo, and subduco, the flagged examples are L&S's text with its bracketed glosses removed ((Etesiis), (Pompei), (lentiscus), (magna Graecia), (loci), (tunicis)), as the sense-table rules require. They were left as they are. The reficio one (Cic. Opt. Gen. 19) corrects L&S's misprint *pecumā* to *pecūniā* and was also kept. No other words were flagged.
+
+### advocō
+- applied: none
+- declined: none
+- for Jack: none
+
+### cēnō
+- applied:
+  - after-a-time: added the term *cēnātus, cēnāta, cēnātum* (alternative, classical), evidence Cic. Fam. 16.9.2 *nōs eō diē cēnātī solvimus* and Cic. Deiot. 20 (L&S); example Fam. 16.9.2; L&S link. Added to sense 2 concepts.
+  - dine: evidence beside Traupman: Plaut. Am. 310–311 *cēnāvī modo* (from the Plautus loci, read in the text) and Nep. Att. 14.1 *apud eum cēnātum est* (L&S, for the impersonal in the comment); Plautus added to sources.
+  - whats-for-dinner: added Petr. 76.1 *quid prīdiē cēnāveram* as an example (wording copied from had-auxiliary); sources line now "66.1, 76.1".
+- declined: the term *Quid cēnābimus?* (whats-for-dinner). It is unattested as a phrase; the record got the Petronius example instead.
+- for Jack: dine/eat-out, Cic. Q. fr. 3.1.19 *cum Pompōnia forīs cēnāret*. L&S cites the same passage for *forās*. One of the two is a variant, and we need Purser's reading before it can stand as evidence for *forīs cēnāre*. I could not check the edition here.
+
+### cōnsīderō
+- applied:
+  - examine-closely: added *cōnsīderō, cōnsīderāre, cōnsīderāvī, cōnsīderātum* (alternative), evidence Cic. Verr. 2.4.33 (L&S) and Gell. 2.21.2; Gellius example (wording copied from star); L&S link; related: consider. Added to sense 1 concepts.
+  - consider: added Cic. Verr. 2.4.33 (L&S) and Gell. 2.21.2 to the term's evidence. The record was already a draft, dated today.
+- declined: none
+- for Jack: none
+
+### dīrigō
+- applied:
+  - straighten: added evidence for "direct" and "aim": Caes. BC 3.25.4 *cursum ad lītora* and Liv. 2.6 *equum in cōnsulem* (both L&S).
+- declined: none
+- for Jack: whether the record should be headed "direct" rather than "straighten", since L&S calls I.B the commonest use.
+
+### ērumpō
+- applied:
+  - burst-out-laughing: added *rīsus ērumpit* (alternative, classical), evidence and example Cic. de Or. 2.235 *rīsus quō pactō ita repente ērumpat* (L&S); L&S link. Added to sense 2 concepts.
+  - teething: added *dentēs ērumpunt* (alternative), evidence Plin. NH 11.170 (L&S). Added to sense 5 concepts. While there, I replaced the vague evidence "Plin." for *dentītiō* with Plin. NH 28.257 (L&S) and changed the logeion.org link to logeion.uchicago.edu.
+  - escape and opportunity: both now translate Phaedr. 2.8.8–9 the same way, with the speech marked: "“Only spare me,” he said; “when I get the chance I’ll break out again.”"
+- declined: none
+- for Jack: burst-out-laughing's only recommended term is modern (Traupman's *rīsum effundere*); the classical *rīsus ērumpit* has the laugh as its subject, so it stays an alternative.
+
+### exsequor
+- applied: none (the note only records a check)
+- declined: none
+- for Jack: none
+
+### flōreō
+- applied:
+  - thrive: added *flōreō, flōrēre, flōruī* (alternative), evidence Cic. Lael. 13 and Cic. Flacc. 16 (L&S); Laelius example; L&S link. Added to sense 2 concepts.
+  - bloom: replaced the bare evidence "Lewis & Short" with Cic. Div. 1.16 and Cic. N.D. 2.19 (L&S).
+  - boom-prosperity: replaced Cic. de Or. 1.1 (which is about a person's honours, L&S II.A.a) with Cic. Lael. 13 (L&S).
+- declined: none
+- for Jack: none
+
+### increpō
+- applied: none
+- declined: none
+- for Jack: none
+
+### lacerō
+- applied: none
+- declined: none
+- for Jack: none
+
+### nūbō
+- applied:
+  - marriage: added *nūptum dare (collocāre)* (alternative), evidence Liv. 1.49 *Mamiliō fīliam nūptum dat* and Caes. BG 1.18 *nūptum … collocāsse* (L&S); Livy example; L&S link. Added to sense 3 concepts.
+  - marry: completed the term as *nūbō, nūbere, nūpsī, nūptum*; gave the "+ dat." comment an evidence line, Cic. Div. 1.104 (L&S); changed the logeion.org link to logeion.uchicago.edu.
+- declined: none
+- for Jack: none
+
+### porrigō
+- applied:
+  - stretch-out: added *porrigō, porrigere, porrēxī, porrēctum* (alternative), evidence Cic. Div. 1.120 and Liv. 8.8 (L&S); example Cic. Div. 1.120 *animal membra porrigit, contrahit*; L&S link; related: pass-hand. Added to sense 1 concepts.
+  - not-lift-a-finger: the evidence now cites Cic. Fin. 3.57 (L&S s.v. *digitus*), keeping L&S's definition.
+- declined: none (the note about the homograph *porrīgō*, "dandruff", needs no action)
+- for Jack: none
+
+### reficiō
+- applied:
+  - rest: added *sē reficere* (alternative), evidence Caes. BG 3.5 and Cic. Q. fr. 3.1.1 (L&S); Q. fr. example; L&S link. Added to sense 3 concepts.
+  - repair: changed "Pliny, Ep. 9.39.1" to "Plin. Ep. 9.39.1"; added Cic. Opt. Gen. 19 and Caes. BG 4.29 (L&S).
+- declined: none
+- for Jack: none
+
+### scindō
+- applied:
+  - New record carve-meat ("carve", sense "meat at table", culina): *scindō* is recommended (Sen. Vit. Beat. 17; Sen. Brev. Vit. 12, both L&S) and *secō* is an alternative (Juv. 5.124; Verg. A. 1.212, both L&S). The comment mentions *scissor* and *carptor*. Related: carve, slice-verb, roast, roast-dish, cut. Added to sense 5 concepts.
+  - carve: added `"sense": "in wood, stone, or metal"` so that the two "carve" entries can be told apart (a draft; nothing else changed).
+  - tear: added Cic. Fam. 5.20.9 *epistulam* and Liv. 3.58 *vestem* (L&S) before Traupman 391; changed the logeion.org link to logeion.uchicago.edu.
+- declined: none
+- for Jack: carve-meat has no example. The obvious one, Sen. Ep. 47.6 *alius pretiōsās avēs scindit*, is not in L&S or the loci, so I could not verify it here.
+
+### subdūcō
+- applied:
+  - New record pull-up-clothes ("pull up", sense "clothes", vestitus): *subdūcō, subdūcere, subdūxī, subductum*, evidence Hor. S. 1.2.26 and Liv. 27.28.10 (L&S). The comment says that L&S calls the sense rare. Its examples are the two composed sentences already in trousers and socks, copied word for word. Added to sense 1 concepts. The proposal's term *subdūcere (brācās, pedūlia)* was not used: those objects are our own combination.
+  - sum-calculation: added *ratiōnem subdūcere* (alternative), evidence Plaut. Curc. 371 and Cic. Fam. 1.9.10 (L&S). Added to sense 7 concepts.
+  - slip-away: removed the bare term *subdūcō*, whose gloss and evidence (beaching ships, taking food away) were not "slip away". The verb keeps its page through pull-up-clothes. Gave *sē subdūcere* classical evidence beside Traupman: Cic. Q. fr. 3.4.1 and Ter. Eun. 4.7.25 (L&S). Removed the Tusc. 2.40 example, which is sense II.A, "take away".
+  - night-light and nocturnal: Mart. 14.42 now has one translation in both, "…for your slave has had his lamp stolen" (L&S II.C.1).
+- declined: none
+- for Jack:
+  - roller-shutter: the note proposes citing Liv. 27.28.10 *cataractam fūnibus subdūcere* in the comment on *trānsenna* as the classical model for "pull up the shutter". I did not touch it, because that comment calls the term a house ruling.
+  - pull-up-clothes rests on a sense L&S calls rare, and the Horace passage is a risqué one. Is it the word you want for trousers and socks?
+
+### builder
+- cōnsīderō: the page for *cōnsīderō* should not pick up the examples of *cōnsīdō* in winter-adjective (Cic. Rep. 1.18 *cōnsīderent*), dizziness, or free-unoccupied (*cōnsīdere*).
+
+### Group E
+
+## Group E: what I did with the sense-table notes
+
+The build (`--out /tmp/site-E`), `consonantal_j.py --check`, and `check_quantities.py` (0 unexplained) all pass. Where the brief needed an edition, I read the Perseus text of Caesar BG, Cicero's *De officiis*, and Quintilian, and the Latin Library's Varro LL 6.
+
+### afflīgō
+**Applied**
+- knock-down: added afflīgō (adflīgō), afflīgere, afflīxī, afflīctum as an alternative (dash to the ground, knock down). Evidence: Plaut. Pers. 5.2.15 and Cic. Pis. 38. The Plautus line is now an example, and the Lewis & Short link is under sources.
+- senses/affligo: knock-down added to sense I.
+
+**Declined**
+- come-on, "Plaut. Most. 332–333c": this is not a typo. Leo numbers split lines with letters, and the loci collection cites the passage as 332–333c. The less exact one is hold-my-hand's "332–333", which I left as it is.
+
+**For Jack**
+- Nothing.
+
+### circumeō
+**Applied**
+- detour: added circumeō, circumīre, circumiī, circumitum as an alternative (go round, go the long way round). Evidence: Quint. 2.13.16 and Plaut. As. 3.3.152. The Quintilian sentence is now an example (*incīderint* from *incīdō*, "cut off"), and the Lewis & Short link is under sources.
+- around: added Nep. Hann. 12.4 (*ut omnēs forēs aedificiī circumīret*) as evidence for the transitive use. A short comment now gives the other spelling *circueō*, the perfect *circumīvī*, and the supine *circuitum*. The dictionary form stays as it was.
+- senses/circumeo: detour added to sense I.A.
+
+**Declined / For Jack**
+- Nothing.
+
+### cūnctor
+**Applied**
+- hesitate: removed the second copy of Cic. Amic. 44 (the one marked Lewis & Short). The first copy, read in a text, stays.
+
+**Declined / For Jack**
+- Nothing.
+
+### dīripiō
+**Applied**
+- plunder: the Caesar passage is BG 2.17.3 in the Perseus text (Rice Holmes), and the edition reads *quā pulsā impedīmentīsque dīreptīs*. The evidence line and the example are now that fragment, cited as Caes. BG 2.17.3 without the Lewis & Short mark, with new English.
+- plunder: the gloss now leads with "plunder, sack, lay waste", and "tear apart" comes last.
+
+**Declined**
+- The Quintilian text (Quint. 6.1.47, *quōs illī dīripere coepērunt*) matches the Perseus edition word for word, so I left it unchanged.
+
+**For Jack**
+- plunder: the Quintilian example shows "scramble for" (Lewis & Short II.B), not plundering, and no record covers "scramble for". Keep it with a note, or remove it?
+
+### ēvocō
+**Applied**
+- army: added ēvocō, ēvocāre, ēvocāvī, ēvocātum as an alternative (call up troops). Evidence: Caes. BC 1.8.1 and BC 1.23.2, plus Traupman 186. The Lewis & Short link is under sources.
+- senses/evoco: army added to sense 2 (I.A, I.B.2).
+
+**Declined / For Jack**
+- Nothing.
+
+### exstō
+**Applied**
+- stand-out: added exstō, exstāre as an alternative (stick out of water or the ground; be prominent). Evidence: Caes. BG 5.18.5 and Cic. de Or. 3.101 (*exstāre atque ēminēre*). The Caesar clause is now an example, and the Lewis & Short link is under sources.
+- exist: added Cic. Off. 2.48 as an example, the whole clause as the Perseus text has it (*exstant epistulae et Philippī ad Alexandrum et Antipatrī … fīlium*).
+- senses/exsto: stand-out added to senses I and I.B.
+
+**Declined**
+- exist, the dictionary form: the note itself says *exstō, exstāre* can stay as it is.
+
+**For Jack**
+- Nothing.
+
+### for
+**Declined**
+- talk, Varr. LL 6.52 *faciunt*: the Latin Library text (CLTK mirror) reads *cum id faciunt, jam fārī*, so the record already follows an edition. Lewis & Short's *faciant* is Müller's reading.
+
+**For Jack**
+- Nothing.
+
+### incumbō
+**Declined**
+- look, Verg. A. 2.203–205 "lean on the sea": the note itself calls this defensible, so it is a matter of taste.
+- cube-shape, Vitr.: the note asks for no change.
+- senses/incumbo, flagged by verify3 (Verg. A. 1.84): *incubuēre marī* is Lewis & Short's *incubuere (venti) mari* without the bracketed word, as the table rules require.
+
+**For Jack**
+- Nothing.
+
+### lacessō
+**Applied**
+- provoke: added lacessō, lacessere, lacessīvī, lacessītum as an alternative (provoke, pick a quarrel, start it). Evidence: Cic. Phil. 2.1 (worded as in it-wasnt-me) and Ter. Phorm. prol. 14. The Phil. 2.1 sentence is now an example, copied from it-wasnt-me, and the Lewis & Short link is under sources.
+- challenge: added Cic. Pis. 55 (*sponsiōne mē … lacessīvit*) as evidence, before Off. 1.20.
+- senses/lacesso: provoke added to sense 1.
+
+**Declined**
+- Tusc. 5.121: the sense table already cites it so, so nothing was needed.
+
+**For Jack**
+- Nothing.
+
+### obeō
+**Applied**
+- go-to-school: *scholam obīre* is now marked modern, with a comment saying it is Traupman's phrase and why (what Lewis & Short gives for *obīre* and for *schola*).
+- go-to-school: added Suet. Gram. 7 (*scholam alicujus*, Lewis & Short s.v. *frequentō*) as evidence for *scholam frequentāre*, and the Lewis & Short link for frequento under sources.
+- die: added Plaut. Men. 62 (*quom ipse obiit diem*) as evidence for obeō.
+
+**Declined / For Jack**
+- Nothing.
+
+### praepōnō
+**Applied**
+- priority: this record already covers "put first" (it is in its `also`). I added praepōnō, praepōnere, praeposuī, praepositum to it as an alternative (put first, rank one thing above another), with a grammar line (accusative and dative). Evidence: Cic. Phil. 9.15 and Plaut. Rud. 4.2.11. The Rudens line is now an example, and the Lewis & Short link is under sources.
+- in-charge: the gloss of praepōnō is now "put in charge of, set over", and it has the same grammar line as praeficiō.
+- senses/praepono: priority added to sense II.
+
+**Declined**
+- New entry "put first": the priority record already covers it.
+
+**For Jack**
+- Nothing.
+
+### refugiō
+- No notes or proposals, and verify3 found nothing.
+
+### signō
+**Applied**
+- sign: signō has two new evidence lines: Cato Agr. 155 (*et signāre carbōne*), a prose citation, and Cic. Att. 11.1.1 (*accēpī ā tē signātum libellum*), for "seal".
+
+**Declined**
+- senses/signo, flagged by verify3 (Quint. 8.6.19): it differs only by the house spelling *subjiciendīs* for Lewis & Short's *subiciendis*, so it stands.
+
+**For Jack**
+- Cato Agr. 155 has three different translations, in coal, leak, and stop-raining, and leak prints it as a full sentence with a capital. Unify them? It is a matter of taste.
+- sign is a noun record, but it lists the verbs *notō* and *signō* as alternatives. Should they get an entry of their own, "mark (put a mark on)"?
+
+### subigō
+**Applied**
+- dig: added subigō, subigere, subēgī, subāctum as an alternative (dig over, break up the ground). Evidence: Cato Agr. 161.1, Cic. Leg. 2.45, and Verg. G. 1.125. The Cato sentence is now an example, and the Lewis & Short link is under sources.
+- knead: the term now has its full dictionary form, subigō, subigere, subēgī, subāctum. Its evidence is Cato Agr. 74 (*aquae paulātim additō subigitōque pulchrē*), and the Lewis & Short link is under sources.
+- senses/subigo: dig added to sense I.B (dig over).
+
+**Declined / For Jack**
+- Nothing.
+
+### Builder
+- None of my notes were page-pickup notes.
+
+### Group F
+
+## Group F: what was done
+
+Build `scripts/build.py --out /tmp/site-F` passes; `consonantal_j.py --check` passes; `check_quantities.py`: 0 unexplained.
+
+### amplector
+**applied**
+- hug: the term is now `amplector, amplectī, amplexus sum` (Lewis & Short "exus, 3, v. dep."). No other record has the verb.
+
+**declined**
+- (none)
+
+**for Jack**
+- Sense 1's example in the table, Cic. Rep. 6.14 *ille mē amplexus atque ōsculāns flēre prohibēbat*: Lewis & Short notes that Orelli reads *complexus* there. Keep it (the commoner reading, and a good line), or swap it for Plaut. Most. 1.4.9 *vīsne ego tē ac tūte mē amplectāre?* or Tac. H. 3.25 *exsanguem amplexus*? I left it as it is.
+
+### coërceō
+**applied**
+- performance (example Cic. Leg. agr. 1.26), control-restrain (evidence Tac. Agr. 4.4), further-additional (evidence Caes. BC 3.57), and the table's sense 4 example: *coercēre, coercuisset, coercendum* are now *coërc-*, as the head and Lewis & Short write it, so the forms link to the word.
+- Table sense 5 example (verify3): *ut quasi extrā rīpās…* became *ut nōs quasi extrā rīpās diffluentēs coërcēret*. Lewis & Short prints *(nos)*, and the word is in Cicero's text; the English "to rein us in" already assumed it.
+
+**declined**
+- (none)
+
+**for Jack**
+- (none). The arceo table's note (not one of my words) still writes *coerceō* without the diaeresis.
+
+### custōdiō
+**applied**
+- watch-observe → keep-watch: *custōdiō* was a term under "watch (look at, observe)", backed only by Traupman 404, whose entry is "watch tr (guard)". It is now gone from watch-observe (along with its L&S source link) and added to keep-watch as an alternative, glossed "keep an eye on, watch over (someone)". Evidence: Cic. Cat. 1.6 *multōrum tē oculī et aurēs nōn sentientem … speculābuntur atque custōdient* (L&S II.A) and Traupman 404. The same line is added as an example, and the sources gain the L&S link and p. 404.
+- Table sense 3 now points to `keep-watch`, not `watch-observe`.
+
+**declined**
+- yourself: Fam. 9.14.8 and Att. 14.17A.8 are the same letter, so there is nothing to fix.
+
+**for Jack**
+- (none)
+
+### dispergō
+**applied**
+- (none)
+
+**declined**
+- The note about the missing *dispersī* of scattered soldiers: Lewis & Short prints no text for those citations, so there is no example to add.
+- verify3 lists senses 1 and 3. Both drop only Lewis & Short's bracketed explanations, *(deus)* and *(duo milia evocatorum)*, which the table rules say to leave out. They are otherwise word for word, so I left them.
+
+**for Jack**
+- (none)
+
+### excīdō
+**applied**
+- cut-down-tree: *excīdō, excīdere, excīdī, excīsum* added as an alternative, glossed "cut down, fell (trees); cut out (a tree, a root)". Evidence: Caes. BC 2.15.1 *omnēs arborēs longē lātēque* and Cic. Att. 15.4.2 *excīsa enim est arbor, nōn ēvulsa* (both L&S). The comment warns against *excidō*, "fall out". The Cicero line is added as an example, and the L&S link to the sources. Table sense "cut down, fell (trees)" → `cut-down-tree`.
+- cut-out and table sense 1: Liv. 9.16 → Liv. 9.16.18 in the evidence, the example, and the Sources line. I read the Perseus text of Livy: book 9, chapter 16, section 18.
+- Sest. 95 (table sense "raze"): checked against Peterson's text (Perseus). *oppugnavit excidit incendit* is in section 95, chapter 44, so the citation stands.
+
+**declined**
+- (none)
+
+**for Jack**
+- (none)
+
+### extendō
+**applied**
+- extend-lengthen: *extendō, extendere, extendī, extentum (extēnsum)*, written as in stretch-out, added as an alternative, glossed "draw out, keep (a fight, a party, work) going into a later hour". Evidence: Liv. 27.2.6 and Suet. Tit. 7 *cōmissātiōnēs ad mediam noctem* (both L&S). A comment gives the *ad/in* + acc. construction; the Livy line is added as an example, and the L&S link to the sources. Table sense II.B → `extend-lengthen`.
+
+**declined**
+- (none)
+
+**for Jack**
+- roll-out: the recommended term is *in orbēs tenuēs extendere*, marked ours. Lewis & Short has *extendere* classically of flattening a material: Plin. NH 13.82 *chartam malleō* and NH 32.65 *cutem*. Should those stand as evidence, and is the phrase then a composed example rather than a coinage? I changed nothing.
+
+### foveō
+**applied**
+- New record `keep-warm` (verb, culina): *foveō, fovēre, fōvī, fōtum*, recommended. Evidence: Cic. N.D. 2.129 *ut et pennīs foveant, nē frīgore laedantur* and Plaut. Capt. 4.2.67 *lāridum atque epulās fovērī foculīs ferventibus* (both L&S). Both lines are also examples. Related: heat, hot, wrap-up-warm, hen. Draft, 2026-12-02. Before writing it I searched the lexicon for warm, keep warm, heat, incubate, and brood; heat covers only warming up (*calefaciō*). Table sense I → `keep-warm`.
+- bathe-sore-limb: added Cels. 6.8, Col. 6.12.4 *genua calidō acētō*, and Verg. A. 12.420 *vulnus lymphā* (all L&S II.A) before Traupman 61–62, and the Celsus line as an example.
+
+**declined**
+- The logeion.org link: 1,049 records use logeion.org, so it is not a mistake.
+
+**for Jack**
+- (none)
+
+### indō
+**applied**
+- (none)
+
+**declined**
+- name: the Men. 263 evidence line carries no "(Lewis & Short)" mark, so its modern-edition text is fine as it is.
+
+**for Jack**
+- (none)
+
+### lūgeō
+**applied**
+- fall-down: the composed line now reads *Ānsa dēcidit! — Nōlī flēre; eam glūtinābimus.* In every Lewis & Short citation *lūgeō* is mourning, not a child crying.
+- grief: the *lūgeō* term gains Cic. Mil. 20 *lūget senātus, maeret equester ōrdō* and Liv. 2.7 *mātrōnae annum, ut parentem, eum lūxērunt* (both L&S) before Traupman 156.
+
+**declined**
+- (none)
+
+**for Jack**
+- (none)
+
+### obligō
+**applied**
+- bandage: *obligō, obligāre, obligāvī, obligātum* added as an alternative, glossed "bind up, bandage (a wound, a broken leg)". Evidence: Cic. N.D. 3.57 *vulnus* and Plaut. Men. 5.3.9 *crūs frāctum* (both L&S I.C). Example: Cic. Tusc. 2.38 *medicum requīrēns, ā quō obligētur* (L&S). The L&S link is added. Table sense I.C → `bandage`.
+- mortgage: the bare verb *obligō* added as an alternative rather than the proposed *pignorī obligāre*, because the verb alone is the classical usage (Plautus, Cicero, Suetonius) and *pignorī* is the Digest's. Gloss "mortgage, pledge (land, a house)". Evidence: Cic. Agr. 3.9 *obligāta praedia*, Suet. Vesp. 4 *omnia praedia frātrī*, and Dig. 39.2.44 *aedēs pignorī* (all L&S); the comment explains *pignorī*. Example: Plaut. Truc. 2.1.4. Table sense II.B.2.b → `mortgage`.
+- fracture and table sense 1: in the Plautus line *obligāsse* is now "bandaged", not "set" (L&S I.C cites this passage).
+- Table sense II.B.2.b and the new mortgage example (verify3): *aedēs* → *aedīs*, as Lewis & Short prints it (*aedis*); the long *ī* is mine, for the old i-stem plural.
+
+**declined**
+- (none)
+
+**for Jack**
+- Apicius's *amylō obligāre*, "thicken (a sauce)", is a phrase in the starch record. Should starch gain it as a term, labelled Apicius, if the cookbook wants a verb for thickening? I did not add it.
+
+### prōdeō
+**applied**
+- out: *forās prōdīre* added as an alternative, glossed "come out (of the house), come out of doors". Evidence: Plaut. Poen. 5.2.158 and Cic. de Or. 2.353 (L&S s.v. *prōdeō*, which gives no text). Table sense I → `out`.
+- public: *in pūblicum prōdīre* added as an alternative, glossed "appear in public, go out in public". Evidence: Cic. Att. 8.11.7 (L&S) and Traupman 366. Table sense "appear" → `public`.
+- sprout-verb: *prōdeō* added as an alternative, glossed "come up (of seeds and plants)". Evidence: Varr. RR 1.45 *ea seges sērius prōdit*, Col. 11.3.9 *prōdeuntia sēmina*, and Ov. F. 1.154 *herba* (all L&S). The Varro line is added as an example. Table sense I.B.1 → `sprout-verb`.
+- come-out: the second evidence line, "Ov. F. 1.33 (Lewis & Short)" (*uterō mātris prōdīre*, "be born"), is replaced by Cic. Fam. 14.5.1 *quam longissimē poteris obviam nōbīs prōdeās*, as meet-by-chance has it.
+
+**declined**
+- (none)
+
+**for Jack**
+- (none)
+
+### remaneō
+**applied**
+- remain-stay: the comment now adds that the verb is used of things that are left or last (*animōs remanēre post mortem*, Cic. Tusc. 1.26, L&S).
+
+**declined**
+- remain-stay evidence Cic. Att. 7.14.3: *praeter cēterās* is in the edition (Perseus text checked), and the line is not marked "(Lewis & Short)", so it stands.
+- verify3, table sense 3 (Caes. BG 7.35): it drops only L&S's bracketed *(sublicarum)*, so I left it.
+
+**for Jack**
+- (none)
+
+### sileō
+**applied**
+- keep-it-to-yourself: *Tū hoc silēbis.* added as an alternative, glossed "you’ll say nothing of this", with a grammar line. Evidence: Cic. Att. 2.18.3 (L&S s.v. *sileō*). The comment says the future works as a friendly command and that *silēre* is stronger than *tacēre*. The L&S link is added. Table sense I.b–d → `keep-it-to-yourself`.
+
+**declined**
+- (none)
+
+**for Jack**
+- (none)
+
+### testor
+**applied**
+- so-help-me: *deōs testor* added as an alternative, glossed "I call the gods to witness, as heaven is my witness". Evidence: Ter. Hec. 3.5.26 *id testor deōs* and Cic. Caecin. 83 *ego omnēs hominēs deōsque testor* (L&S). The Cicero line is added as an example, and the L&S link to the sources. Table sense II → `so-help-me`.
+- will-testament: *testor, testārī, testātus sum* added as an alternative, glossed "make a will". Evidence: Liv. 1.34.3 *immemor in testandō nepōtis dēcessisset* and Cic. Inv. 2.62 (L&S). The L&S link is added. Table sense I.B.2 → `will-testament`.
+- witness: the *testor* term gains Ov. Pont. 4.15.11 *testēre licet* and Quint. 11.3.172 *quasi inclāmāret aut testārētur locūtus est* (L&S I.A), placed before the existing remark and Traupman 197.
+
+**declined**
+- (none)
+
+**for Jack**
+- (none)
+
+### builder
+- (none: no page-pickup notes for these words)
+
+No record I changed was `reviewed`, so no review status was reset.
+
+### Group G
+
+## Group G: records acted on (2 December 2026)
+
+Build `--out /tmp/site-G`: passes. `consonantal_j.py --check`: passes. `check_quantities.py`: 0 unexplained.
+
+### arceō
+**applied**
+- keep-off: term now `arceō, arcēre, arcuī, arctum` (Lewis & Short's supine; matches the table's head). Added Sen. Ep. 8.5 (*vestis arceat frīgus*, copied from against) as an example of "keep out the cold".
+- verify3 listed Ov. Met. 12.427. Left as it is: the only difference is Lewis & Short's bracketed *(dicta)*, which the rules leave out.
+
+**declined**: none. **for Jack**: none.
+
+### comitor
+**applied**
+- accompany: the comitor term gets Caes. BG 6.8 (*comitātī eōs ex cīvitāte excessērunt*) as classical prose evidence, ahead of Suetonius and Pliny.
+- accompany: the example's source `Ter. Phorm. 1.2.36` is now `Ter. Ph. 1.2.36` (the style 43 other act-scene citations use).
+
+**declined**
+- Cic. Rep. 2.44 (*prospera fortūna comitāta est*). It shows the non-personal sense, and the record covers only the personal one. It is already the table's example for that sense.
+
+**for Jack**: none.
+
+### dēclārō
+**applied**
+- winner: new alternative term *victōrem dēclārāre*, with evidence and example Verg. A. 5.245 (Lewis & Short s.v. *dēclārō*). The table's sense I.B is linked to winner.
+- opinion: new example *facere nōn potuī quīn tibi sententiam dēclārārem meam* (Cic. Fam. 6.13.1, Lewis & Short s.v. *possum*). It goes in as an example, not as a term (see declined).
+- illustrate-explain: the dēclārō term had no evidence. Added Cic. Lael. 24 and Fam. 5.13.1 (Lewis & Short II).
+- verify3 listed Cic. Fin. 2.13. Left as it is: the script cannot match the Greek ἡδονή (Lewis & Short has it in beta code), and the bracketed *(verbum)* is left out by rule.
+
+**declined**
+- *sententiam suam dēclārāre* as a term of opinion. Lewis & Short's *dēclārō* article does not have the phrase, so it went in as a quoted example instead.
+
+**for Jack**: none.
+
+### disputō
+**applied**
+- debate: new alternative term *disputō, disputāre, disputāvī, disputātum*, with evidence Cic. de Or. 1.158 (*dē omnī rē in contrāriās partēs*) and Caes. BC 1.67 (*disputātur in cōnsiliō*). The table's sense II is linked to debate.
+- discuss: replaced the evidence line Cic. Rep. 1.10, a fragment without the verb, with Cic. N.D. 3.95 (*ea, quae disputāvī, disserere māluī quam jūdicāre*).
+
+**declined**
+- The note on N.D. 3, 40 fin. = 3.95 was only for information. Nothing to do.
+
+**for Jack**: none.
+
+### excidō (excido-cado)
+**applied**
+- fall-down: new alternative term *excidō, excidere, excidī*, "fall out (of the hand, a pocket), drop". Evidence: Cic. Pis. 9 fin. (*gladiī dē manibus excidērunt*) and Plaut. Bacch. 4.4.17 (*num quī nummī excidērunt, here, tibi*), both cited by Lewis & Short's own reference, with the mark. The Plautus line is also added as an example. The table's sense I.A is linked to fall-down.
+
+**declined**
+- The note on the file name was only for information.
+
+**for Jack**
+- on-the-tip-of-my-tongue: the composed example *Excidit mihi verbum* could first be heard as "a word slipped out (of my mouth)", which is sense II.A. A clearer version would be *Verbum mihi dē memoriā excidit*: Lewis & Short has *excidere dē memoriā*, Liv. 29.19. This is a matter of taste in a composed sentence, so I did not change it.
+
+### extollō
+**applied**
+- lay-it-on-thick: new alternative term *in majus extollere*, with evidence Liv. 28.31 and Plin. Ep. 3.11.1 (Lewis & Short s.v. *extollō*) and Traupman 311. The table's sense "praise highly; exaggerate" is linked to it.
+- build-up: added evidence to both terms. *extollō* gets the only citation Lewis & Short has for the sense (Plaut. Most. 1.2.41). *exstruō* gets Cic. Mil. 74 (*aedificium in aliēnō*) and Caes. BG 6.17.4 (*tumulōs*).
+
+**declined**: none.
+
+**for Jack**
+- build-up: *extollō* is the recommended term, labelled classical. Lewis & Short gives the building sense (I.2) as ante- and post-classical only: one figurative line of Plautus and the Digest. *exstruō* is the classical verb and now has the classical evidence. Should *exstruō* lead, and should *extollō* be relabelled or dropped?
+- lay-it-on-thick: should *in majus extollere* lead, ahead of the rare adjective *pūtidiusculus*? It is a phrase, as the headword is.
+- The table's example Plaut. Most. 1.3.21 prints *vituperārier*. Lewis & Short has the misprint *virtuperarier*. I kept the correct form, against the brief's "exactly as Lewis & Short prints".
+
+### fulgeō
+**applied**
+- lightning: the *fulget* term gets Cic. Div. 2.149 (*sī fulserit, sī tonuerit*), beside Traupman.
+
+**declined**: none. **for Jack**: none.
+
+### indulgeō
+**applied**
+- New entry spoil-child ("spoil", sense "a child: be too soft on"). No record had the sense: spoil goes to damage and to food gone off, and humour-someone is going along with someone.
+  - Recommended: *indulgeō*, with Cic. Lael. 89 and Att. 9.9.2 (*nimis indulgenter*).
+  - Alternatives: *dēlicātum habēre* (Plaut. Men. 1.2.10, Lewis & Short s.v. *dēlicātus*: "I have spoiled you"; also M-O s.v. spoil) and *indulgentia* (Cic. Fam. 10.23.4, *nimia indulgentia*).
+  - Examples: Plautus, and Vives Exerc. 1 (*Adeōne es jam dēlicātus?*, from the loci collection, where it is checked against one transcription only).
+  - The table's sense I.A is linked to it.
+
+**declined**: none. **for Jack**: none.
+
+### lūstrō
+**applied**
+- look-over: the form is now `lūstrō, lūstrāre, lūstrāvī, lūstrātum`, as explore has it. The gloss now reads "look over, survey (with the eyes); think over", where it used to mix II.B and II.D. Register *vōx plērumque poētica: Verg.*, since Lewis & Short marks II.D as poetic. Evidence: Verg. A. 8.153 and Cic. Off. 1.57.
+
+**declined**
+- The homograph *lustrō, lustrōnis* has no record. Nothing to do.
+
+**for Jack**
+- look-over: *lūstrō* is recommended for a sense Lewis & Short calls poetic. Prose has only Cic. Off. 1.57, and that use is figurative. Keep it as the leader?
+- go-shopping: Traupman's *Per tabernās lūstrāvī* uses *lūstrō* intransitively with *per*. Lewis & Short has the verb only as transitive (*Aegyptum lūstrāvit*); the classical shape would be *tabernās lūstrāvī*. The example is already sourced to Traupman 378. Keep it, recast it, or add a classical one beside it?
+
+### onerō
+**applied**
+- load: the recommended term had no gloss and no evidence, and its comment was "An ancient verb used for toy vehicles". Now:
+  - gloss "load (a cart, a ship, an animal)";
+  - evidence Caes. BG 5.1 (*ad celeritātem onerandī*) and Verg. G. 1.273–274;
+  - comment on the construction (the vehicle as object, the load in the ablative; Plaut. Men. 25), in place of the old one.
+
+**declined**
+- The charge-battery note only confirms the record. Nothing to do.
+
+**for Jack**: none.
+
+### prōsequor
+**applied**
+- accompany: the *prōsequor* term gets Caes. BC 3.91 (*eum mīlitēs ēlēctī circiter CXX sunt prōsecūtī*) as prose evidence.
+
+**declined**: none. **for Jack**: none.
+
+### renovō
+**applied**
+- restore: new alternative term *renovō*, "do up (an old building), make new again", with Cic. N.D. 2.61 and Agr. 2.34. Linked to sense I.1.
+- New entry renew ("take up again"). Recommended *renovō*, with evidence Cic. Fam. 12.28.2 (*societātem*), Liv. 34.31, and Caes. BG 3.2, and examples Verg. A. 2.3 and Cic. Quinct. 70. Linked to sense II.
+- New entry refresh ("restore someone's strength").
+  - Recommended *reficiō*, the natural leader (Caes. BG 7.32.1, Liv. 1.7.4).
+  - Alternatives *recreō* (Caes. BC 3.74, Cic. Planc. 2) and *renovō* (Liv. 21.21, Quint. 1.3.9).
+  - Three examples.
+  - Linked to sense II.B.2.
+  - Another group has meanwhile added the intransitive *sē reficere* to rest. refresh is the transitive sense, and it does not repeat their citations.
+
+**declined**
+- update: the note on the comment ("temples restored and fields ploughed afresh"). The comment is accurate; the fallow sense is a nuance, not an error.
+
+**for Jack**
+- rebuild: the recommended *ā fundāmentīs renovāre* is labelled classical but has no citation. Lewis & Short does not have *renovō* with *ā fundāmentīs*. Attested nearby: *villa ā fundāmentīs inchoāta* (Suet. Caes. 46), *ā fundāmentīs prōruere* (Liv. 26.13.16), and Vives's *ā fundāmentīs ērigere* (loci, Exerc. 12). Options:
+  - relabel it as ours, though a coinage beside the attested *restituō* conflicts with the rule on coinages;
+  - recommend *restituō* instead;
+  - give the phrase as an example with its parts' sources.
+
+### sistō
+**applied**
+- New entry stop-halt ("stop", sense "bring to a halt"). It answers stopping the car, a machine, or the bleeding.
+  - Recommended *sistō*, with Liv. 1.12.5 (*fugam foedam siste*), Tac. A. 15.54 (*quibus sistitur sanguis*), and Traupman 215, 286.
+  - Alternative *sustineō*, "rein in" (Caes. BG 4.33, Cic. Lael. 63).
+  - The comment says the sense is not ante-Augustan.
+  - Linked to sense III.B.
+- stop-cease, *sistō* term: gloss "bring to a stop, check; put an end to", where it used to read "come to a stop; bring to a stop". Evidence Liv. 1.12.5 and Ov. Met. 14.803 (*pāce tamen sistī bellum placet*) beside Traupman 385. A comment says it is not the word for leaving off an activity or for halting oneself.
+- active: Cic. Att. 10.16.6 changed in the evidence and in the example from *siste* to *sistās*, as Lewis & Short prints it. The English is now "(that) you present yourself to us in Greece fit and well".
+- turn-off-tap, *aquam sistere*: evidence Verg. A. 4.489 and Ov. Am. 3.6.2. A comment says the phrase is classically used of rivers and that its use for a tap is ours. The term itself (house ruling *taps*) is untouched. Added the Lewis & Short link for *sisto*.
+
+**declined**: none.
+
+**for Jack**
+- stop-cease: now that stop-halt exists, should *sistō* come out of stop-cease, whose sense is "cease, leave off"? It stays there for now, corrected.
+
+### tingō
+**applied**
+- plunge: new alternative term `tingō (tinguō), tingere, tīnxī, tīnctum`, "dip, wet", with Ov. Met. 4.343 and Plin. NH 8.169. The Pliny passage is also added as an example. Linked to sense I.A.
+- colour: the term's form now matches dye, `tingō (tinguō), …`. Evidence Ov. Met. 6.9 and Hor. C. 2.16.36 (as dye cites it) added beside Traupman 293.
+
+**declined**: none. **for Jack**: none.
+
+### builder
+- No page-pickup notes in this group.

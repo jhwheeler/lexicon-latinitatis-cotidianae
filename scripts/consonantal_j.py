@@ -51,7 +51,7 @@ KEEP = {
     'deiot': 'abbreviation of Cicero’s Pro rege Deiotaro in citations: the i is a vowel (Dēiŏtarus, Greek Δηιόταρος)',
     'dēiotarus': 'Greek Δηιόταρος, vocalic i', 'dēiotarō': 'Greek Δηιόταρος, vocalic i', 'dēiotarum': 'Greek Δηιόταρος, vocalic i',
     'gāium': 'trisyllabic Gāĭus', 'gāiō': 'trisyllabic Gāĭus', 'gāiī': 'trisyllabic Gāĭus', 'gāī': 'trisyllabic Gāĭus',
-    'iambus': 'Greek ἴαμβος', 'iambīs': 'Greek ἴαμβος (Lewis & Short ĭambus)', 'iambum': 'Greek ἴαμβος', 'iambō': 'Greek ἴαμβος', 'iambī': 'Greek ἴαμβος', 'dēianīra': 'Greek Δηιάνειρα, vocalic i',
+    'iambus': 'Greek ἴαμβος', 'iambīs': 'Greek ἴαμβος (Lewis & Short ĭambus)', 'iambum': 'Greek ἴαμβος', 'iambō': 'Greek ἴαμβος', 'iambī': 'Greek ἴαμβος', 'arduior': 'comparative of arduus, vocalic i', 'dēianīra': 'Greek Δηιάνειρα, vocalic i',
     'gaius': 'three syllables, Gā-i-us (Lewis & Short Gāĭus); in the sense tables, the jurist named in English',
     'coiēre': 'form of coeō', 'isaiah': 'English, in a note of the sense tables', 'iambics': 'English', 'iambic': 'English', 'plebeians': 'English', 'plebeian': 'English', 'tarpeian': 'English', 'plēiadum': 'Greek Πλειάδες, vocalic i', 'iōnia': 'Greek Ἰωνία', 'iōnēs': 'Greek Ἴωνες', 'iōta': 'Greek ἰῶτα',
     'iātralīptēs': 'Greek ἰᾱτραλείπτης, vocalic i', 'iātralīptae': 'Greek ἰᾱτραλείπτης, vocalic i',

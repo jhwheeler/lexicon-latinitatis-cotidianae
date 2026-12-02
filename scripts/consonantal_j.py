@@ -53,7 +53,7 @@ KEEP = {
     'gāium': 'trisyllabic Gāĭus', 'gāiō': 'trisyllabic Gāĭus', 'gāiī': 'trisyllabic Gāĭus', 'gāī': 'trisyllabic Gāĭus',
     'iambus': 'Greek ἴαμβος', 'iambīs': 'Greek ἴαμβος (Lewis & Short ĭambus)', 'iambum': 'Greek ἴαμβος', 'iambō': 'Greek ἴαμβος',
     'gaius': 'three syllables, Gā-i-us (Lewis & Short Gāĭus); in the sense tables, the jurist named in English',
-    'coiēre': 'form of coeō', 'iōnia': 'Greek Ἰωνία', 'iōnēs': 'Greek Ἴωνες', 'iōta': 'Greek ἰῶτα',
+    'coiēre': 'form of coeō', 'isaiah': 'English, in a note of the sense tables', 'iambics': 'English', 'iambic': 'English', 'iōnia': 'Greek Ἰωνία', 'iōnēs': 'Greek Ἴωνες', 'iōta': 'Greek ἰῶτα',
     'iātralīptēs': 'Greek ἰᾱτραλείπτης, vocalic i', 'iātralīptae': 'Greek ἰᾱτραλείπτης, vocalic i',
     'iātralīptēn': 'Greek ἰᾱτραλείπτης, vocalic i',
     'iatraliptice': 'Lewis & Short headword in a citation label (Greek ἰατραλειπτική)',

@@ -1,12 +1,11 @@
 {
   "id": "amount-money",
   "english": "amount",
-  "sense": "a sum of money; a total",
+  "sense": "a sum of money",
   "pos": "noun",
   "also": [
     "sum",
-    "sum of money",
-    "total"
+    "sum of money"
   ],
   "also_under": [
     "verba"
@@ -17,40 +16,35 @@
       "latin": "summa, summae f.",
       "status": "recommended",
       "period": "classical",
-      "gloss": "a sum, the total; a sum of money",
+      "gloss": "a sum of money",
       "evidence": [
         "Liv. 22.61.1: <span lang=\"la\">pecūniae summa hominēs mōvit</span> (Lewis &amp; Short)",
-        "Cic. Off. 1.59",
-        "Plaut. Mil. 46"
+        "Liv. 30.16.12: <span lang=\"la\">pecūniae summam quantam imperāverit, parum convenit</span> (Lewis &amp; Short)",
+        "Ter. Ad. 5.3.30: <span lang=\"la\">dē summā nihil dēcēdet</span> (Lewis &amp; Short)"
       ],
-      "comment": "The amount a reckoning comes to, counting every item (Lewis &amp; Short); <span lang=\"la\">summa pecūniae</span>, a sum of money."
+      "comment": "Of money, the amount paid, owed, or raised: <span lang=\"la\">summa pecūniae</span>, or <span lang=\"la\">summa</span> alone (Lewis &amp; Short). The total of any reckoning is under total."
     }
   ],
   "phrases": [
     {
-      "latin": "Quanta istaec hominum summast? — Septem mīlia.",
-      "english": "What does that come to in men? — Seven thousand.",
-      "source": "Plaut. Mil. 46"
-    },
-    {
-      "latin": "addendō dēdūcendōque vidēre, quae reliquī summa fīat, ex quō, quantum cuique dēbeātur, intellegās",
-      "english": "to see, by adding and subtracting, what the balance comes to, so that you understand how much is owed to each",
-      "source": "Cic. Off. 1.59"
+      "latin": "pecūniae summa hominēs mōvit",
+      "english": "the size of the sum moved people",
+      "source": "Liv. 22.61.1 (Lewis &amp; Short)"
     }
   ],
   "related": [
     "amount",
     "money",
     "count",
-    "pay"
+    "pay",
+    "total-sum"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/summa\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: summa</a>",
-    "Plautus, <em>Miles gloriosus</em>, and Cicero’s <em>De officiis</em>."
+    "<a href=\"https://logeion.uchicago.edu/summa\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: summa</a>"
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-12-02",
     "by": "Claude"
   }
 }

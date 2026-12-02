@@ -13,35 +13,38 @@
   "domain": "ludi",
   "terms": [
     {
-      "latin": "solum, solī n.",
-      "status": "recommended",
-      "period": "classical",
-      "gloss": "the ground, the floor; soil",
-      "evidence": [
-        "Liv. 24.47: <span lang=\"la\">solō aequāta omnia</span> (Lewis &amp; Short)",
-        "Cic. Par. 49: <span lang=\"la\">aurāta tēcta in vīllīs et sola marmorea</span> (Lewis &amp; Short)"
-      ]
-    },
-    {
       "latin": "humus, humī f.",
       "status": "recommended",
       "period": "classical",
       "gloss": "earth, ground, or soil",
       "evidence": [
-        "Sall. Jug. 101.11: <span lang=\"la\">humus īnfecta sanguine</span> (Lewis &amp; Short)",
+        "Cic. Cat. 1.26: <span lang=\"la\">jacēre humī</span> (Lewis &amp; Short)",
+        "Sall. J. 101.11: <span lang=\"la\">humus īnfecta sanguine</span> (Lewis &amp; Short)",
         "Cic. Sen. 59: <span lang=\"la\">(humus) subācta atque pūra</span> (Lewis &amp; Short)"
-      ]
+      ],
+      "comment": "The everyday word for the ground underfoot: <span lang=\"la\">humī</span>, on the ground; <span lang=\"la\">humum</span>, to the ground; <span lang=\"la\">ab humō</span>, off the ground."
     },
     {
       "latin": "terra, terrae f.",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "gloss": "the ground (that things fall on and are picked up from)",
       "evidence": [
         "Cic. Caecin. 60: <span lang=\"la\">tollere saxa dē terrā</span> (Lewis &amp; Short)",
         "Plaut. Poen. 2.38: <span lang=\"la\">tam crēbrī ad terram accidēbant quam pira</span> (Lewis &amp; Short)"
       ],
-      "comment": "With verbs of falling, setting down, and picking up: <span lang=\"la\">ad terram, in terram, dē terrā</span>."
+      "comment": "With verbs of falling, setting down, and picking up, beside <span lang=\"la\">humus</span>: <span lang=\"la\">ad terram, in terram, dē terrā</span>."
+    },
+    {
+      "latin": "solum, solī n.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "the ground, the floor; soil",
+      "evidence": [
+        "Liv. 24.47: <span lang=\"la\">solō aequāta omnia</span> (Lewis &amp; Short)",
+        "Cic. Par. 49: <span lang=\"la\">aurāta tēcta in vīllīs et sola marmorea</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The ground as a base: the floor of a building, the soil under a field; <span lang=\"la\">solō aequāre</span>, to level with the ground."
     }
   ],
   "related": [
@@ -51,11 +54,11 @@
     "gravel"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/solum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: solum</a> · <a href=\"https://logeion.uchicago.edu/humus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: humus</a> · <a href=\"https://logeion.uchicago.edu/terra\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: terra</a>"
+    "<a href=\"https://logeion.uchicago.edu/humus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: humus</a> · <a href=\"https://logeion.uchicago.edu/terra\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: terra</a> · <a href=\"https://logeion.uchicago.edu/solum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: solum</a>"
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-12-02",
     "by": "Claude"
   },
   "phrases": [

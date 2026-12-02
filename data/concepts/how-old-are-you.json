@@ -12,22 +12,24 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "Quot annōrum es?",
+      "latin": "Quot annōs nātus (nāta) es?",
       "status": "recommended",
+      "period": "classical",
+      "gloss": "how old are you?",
+      "comment": "Age is given with <span lang=\"la\">nātus</span> and the accusative of the years, as Terence’s old man is told <span lang=\"la\">annōs sexāgintā nātus es</span>, you’re sixty. Answered in the same form: <span lang=\"la\">Trēs annōs nātus sum</span>, I’m three. The ordinal with <span lang=\"la\">agō</span> counts the year one is in, which is one more: the same child <span lang=\"la\">quārtum annum agit</span>, is in his fourth year, since the first year runs from birth to the first birthday (see age).",
+      "evidence": [
+        "Ter. Heaut. 62: <span lang=\"la\">quid quaeris? annōs sexāgintā nātus es</span>",
+        "Cic. de Or. 3.74: <span lang=\"la\">annōs nātus ūnum et vīgintī</span> (Lewis &amp; Short s.v. <span lang=\"la\">nāscor</span>)",
+        "Traupman 330"
+      ]
+    },
+    {
+      "latin": "Quot annōrum es?",
+      "status": "alternative",
       "period": "ours",
       "gloss": "how old are you?",
       "grammar": "question: the genitive of quality, “of how many years are you?”",
       "comment": "A question of ours made of classical words: the genitive of age is Cicero’s, as in <span lang=\"la\">puerī annōrum sēnūm septēnūmque dēnūm</span> (Verr. 2.2.122, Lewis &amp; Short s.v. <span lang=\"la\">sēnī</span>)."
-    },
-    {
-      "latin": "Quot annōs nātus (nāta) es?",
-      "status": "alternative",
-      "period": "classical",
-      "gloss": "how old are you?",
-      "comment": "Answered in the same form: <span lang=\"la\">Trēs annōs nātus sum</span>, I’m three. The ordinal with <span lang=\"la\">agō</span> counts the year one is in, which is one more: the same child <span lang=\"la\">quārtum annum agit</span>, is in his fourth year, since the first year runs from birth to the first birthday (see age).",
-      "evidence": [
-        "Traupman 330"
-      ]
     }
   ],
   "phrases": [
@@ -64,6 +66,8 @@
     "a-man-of"
   ],
   "sources": [
+    "<a href=\"https://logeion.uchicago.edu/nascor\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: nascor</a>",
+    "Terence, <em>Heauton timorumenos</em> 62.",
     "The phrase is composed; the grouped card gave no source.",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
     "Fōrm. VI 19 is from the Latīnitās loci collection of Franmōrārius, <span lang=\"la\">Dē variīs Latīnīs Graecīsque colloquendī fōrmulīs</span>, a modern book; the classical instances are cited beside it.",

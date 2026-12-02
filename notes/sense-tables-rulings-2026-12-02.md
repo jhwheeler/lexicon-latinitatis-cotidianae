@@ -285,6 +285,8 @@ No text with the needed numbering could be read for these; they stand as they we
 
 ## Still for Jack
 
+**Since then (the same day):** Jack said to carry out the recommendations below, all but the questions of spelling, quantity, and form, which he rules on one by one. What was done with each is under "The recommendations carried out" at the end of this note; the questions stand here as they were put.
+
 ### Which of two classical words leads (35)
 
 - **poscō / demand**: *flāgitō* leads, with *poscō* as an alternative. Both are classical. Lewis & Short makes *poscō* the general verb and *flāgitō* its intensive (Cic. Planc. 48 *poscō atque adeō flāgitō*). Should *poscō* lead? Recommendation: yes, *poscō* first, and *flāgitō* for pressing again and again.
@@ -517,3 +519,239 @@ No text with the needed numbering could be read for these; they stand as they we
 - **secundum**: the records write the preposition's construction as "+ acc." (about 52) and "(+ accusative)" (about 43): according-to-rule has one, along the other. Which house style should be used? Recommendation: "+ acc.", in one scripted pass.
 - **unde**: the frequency list (outside data/concepts and data/senses) calls *unde* a "conjunction", but L&S treats it as an adverb throughout. Correct the list's label? Recommendation: relabel it "adverb" in the frequency list.
 - **dē**: the records write "dē + abl." (about-concerning, as-for) and "dē (+ ablative)" (from-place, off). Make them one house style? Recommendation: "+ abl.", in the same pass as *secundum*.
+
+## The recommendations carried out
+
+Jack's second set of answers, 2 December 2026: carry out the recommendations (the spelling questions excepted); the further works cited two ways take Lewis & Short's abbreviation, Caesar excepted (*BG*, *BC*); Terence is read in the Oxford text. 139 changes were made and 17 records written; 13 recommendations were not carried out, for the reasons given; 47 were to keep things as they stood.
+
+Three records were merged into others or renamed, each recorded under `replaces`: spot-on into hit-the-nail-on-the-head, make-smaller into decrease, and beg-off, now plead-to-be-spared. The builder writes no page at the old addresses, so an outside link to one of them no longer finds its page.
+
+Two passes over the whole lexicon came with the recommendations: the Latin of 77 files now has « » for quoted speech, and the case a preposition takes is written "(+ acc.)", "(+ abl.)" in the 60 files that spelled it out. A third, one host for the Logeion links (logeion.uchicago.edu), was made in 1,030 records; the five reviewed records it would have touched for the link alone (a-hundred-times, bay-sea, hand, perhaps, school) were left as they were, reviewed, with the old host.
+
+### New records
+
+- plead-to-be-spared: plead to be spared — dēprecor, dēprecārī, dēprecātus sum (a rename of beg-off, not a new concept)
+- join-someone: join (a person, a group) — sē adjungere (alicui)
+- keep-an-eye-on: keep an eye on — adservō (asservō), adservāre, adservāvī, adservātum
+- fingers-names: names of the fingers — digitus medius
+- decree: decree (of the senate, a magistrate) — dēcernō, dēcernere, dēcrēvī, dēcrētum
+- side-with: side with — stāre ab aliquō (cum aliquō, prō aliquō)
+- light-kindle: light (a fire, a candle, a lamp) — accendō, accendere, accendī, accēnsum
+- match-equal: match (be as good as) — aequō, aequāre, aequāvī, aequātum
+- put-to-bed: put to bed (a child) — in lectō collocāre
+- mark-put-a-mark-on: mark (put a mark on) — notō, notāre, notāvī, notātum
+- tie-a-knot: tie a knot — nōdum nectere
+- in-advance: in advance (of payment) — in antecessum
+- sleep-easy: sleep easy (have nothing to worry about) — in utramvīs aurem dormīre
+- mortal: mortal (subject to death) — mortālis, mortāle
+- go-into-exile: go into exile — in exsilium īre
+- sane-of-sound-mind: sane — sānus, sāna, sānum
+- chrysalis: chrysalis — chrȳsallis, chrȳsallidis f.
+
+### Applied
+
+- demand: poscō now leads (recommended); flāgitō alternative, its comment now "press for again and again" with Cic. Planc. 48; comments match.
+- live-on-food: vīvō + abl. now leads; vēscor alternative as the eating word; comments rewritten for the new order; Caesar example first.
+- wait-for: exspectō leads, then opperior (comic word), then praestōlor, given a gloss and comment from Lewis & Short; sources reordered.
+- a-friend-in-need: Ennius's Amīcus certus in rē incertā cernitur leads; Plautus's line alternative, given a gloss; comments and sources reordered.
+- have-something-done: cūrō + gerundive made recommended beside jubeō; comment adjusted; Caes. BG 1.13.1 example added (read in the Latin Library).
+- untie: solvō added as leader (Ter. And. 955 jubē solvī, obsecrō, read in Oxford text; Plaut. Truc., Cic. Verr. via L&S); resolvō alternative.
+- corpse: corpus leads, with Caes. BG 2.10.3 quoted from the Latin Library as evidence and example; cadāver alternative (carcass, term of contempt).
+- ground: humus leads (humī, humum, ab humō; Cic. Cat. 1.26), terra recommended beside it; solum moved to alternative (floor, soil).
+- noble: nōbilis leads; generōsus alternative for stock and spirit; comments rewritten; sources and examples reordered.
+- marry: uxōrem dūcere leads; nūbō stays recommended for the woman; in mātrimōnium dūcere alternative. Ter. And. 780–781 checked in Oxford text.
+- sweets: *bellāria, bellāriōrum n.* added and leads (Gell. 13.11.7, read today; L&S refs); *dulcia* now alternative, still late; comments adjusted.
+- relative: *propinquus* leads; *cognātus* alternative with gloss "a blood relation", L&S evidence (Cic. Caecin. 15), and a comment on the difference.
+- immoderate: *immoderātus* leads with L&S evidence (Cic. Att. 13.28.3, Div. 1.60); *nimius* second; *immodicus* third, its comment adjusted.
+- medicinal-herbs: options without a recommendation; chose Ovid's *herbae salūtārēs* (R. Am. 45, read today); *herbae salūbrēs* (Tib. 2.3.13) alternative; unattested *herbae medicae* dropped.
+- bottom-part: *fundus* leads (noun for noun); *īmus* alternative; both comments adjusted; domain moved from `ludi` to `verba`.
+- compassion: *misericordia* leads; *clēmentia* alternative, glossed "mercy, clemency", with a comment on the difference; *clēmēns* unchanged.
+- bland: *īnsulsus* leads; *lēnis* alternative, glossed "mild, not harsh"; both comments adjusted.
+- trustworthy: *fidēlis* leads; *fīdus* second; both comments adjusted.
+- radish: *rādīx* leads; *rādīcula* alternative ("a small radish", L&S Col./Cels.). Picture card `radicula`: latin is now *rādīx*, also *rādīcula*, line changed to match.
+- champion-defender: *dēfēnsor* leads; *vindex* alternative for "champion, avenger"; both comments adjusted.
+- how-old-are-you: *Quot annōs nātus (nāta) es?* now leads (Ter. Heaut. 62 read today in the Latin Library; Cic. de Or. 3.74, L&S). *Quot annōrum es?* is an alternative (still ours).
+- what-did-you-do-today: Pliny's *Hodiē quid ēgistī?* now leads (Ep. 1.9.2 read today; citation restyled). *Quid hodiē fēcistī?* is an alternative (ours). Comments rewritten.
+- eager: removed *cupienter* (an ante-classical adverb under an adjective) and the L&S line for *cupio* that only it used. The sense table needed no change.
+- switch-off: added "and ours" to the comment on *exstinguō* ("modern, and ours"). Period stays classical.
+- roll-out: *extendō, extendere, extendī, extentum (extēnsum)* is now the classical term (Plin. NH 13.82, 32.65, L&S). The comment says the dough use is ours. *in orbēs tenuēs extendere* became a composed example.
+- mayor: *praefectus urbī* relabelled classical, glossed "prefect of the city: mayor", with Tac. A. 6.10 and Suet. Aug. 33 (L&S s.v. *praeficiō*). The comment says the mayor use is modern.
+- time: the example *quā tempestāte* stays. Its English now says it is old-fashioned or poetic, in prose chiefly the historians (Sallust, Livy).
+- northward, eastward, southward: *in septentriōnēs / orientem / merīdiem versus* relabelled classical, with Caes. BG 7.8 as evidence for the construction (westward was already classical). eastward and westward added to versus-adv sense 1.
+- brake: no evidence for *frēnum* or *frēnāre* (the Lexicon Latinum Hodiernum PDF was blocked again), so both are now alternatives. *sufflāmen* leads, glossed "drag on a wheel: a brake", and *rotās sufflāmināre* stays recommended.
+- take-care-not-to: kept the headword and dropped the `sense` "not let it happen", which repeated its `also`. No other record has this headword.
+- cackle, hoot, quack: clāmat became clāmō, clāmāre, clāmāvī, clāmātum, glossed "cry, call (of a bird)"; strīdet likewise became strīdeō, strīdēre, strīdī (same fault). Comments adjusted.
+- be-surprised-at-nothing: headword now "be moved by nothing"; "be surprised at nothing" moved into also. Id kept, since the question asked only for the headword.
+- plead-to-be-spared: beg-off renamed (id and headword), with replaces ["beg-off"]; "beg off" is not a search name. References updated in spare.json and senses/deprecor.json.
+- whim: libīdō still leads; its comment now gives the main sense (desire, often lust) and says when it means a whim.
+- bride: bare marītus replaced by novus marītus (Plaut. Cas. 5.1.6, Lewis & Short; Traupman 283); the comment covers bare marītus and Pliny's recēns marītus.
+- cheek, jaw: mālae, mālārum f. pl. became māla, mālae f. with grammar "noun, first declension, usually plural"; plural glosses kept. No family is formed with mālum.
+- of, from-place, off, out-of, basis, due-to, according-to-rule, since-a-time: the preposition is now "ex, ē (+ abl.)", and senses/ex.json forms match. Another agent normalised "(+ ablative)" to "(+ abl.)".
+- case-law: dropped lītem alicui īnferre. Rab. Post. 10, read today, is also about assessing damages. Removed "or īnferre" from the construction in senses/lis.json.
+- word: dropped "you took the words right out of my mouth" from also, and Traupman's example; added take-the-words-out-of-someones-mouth to related.
+- shade: dropped both Traupman 287 examples with respondēre, and the Traupman line from sources, which is no longer cited.
+- carry-on-ones-shoulders: deleted our in umerīs portāre; added umerīs sustinēre (Cic. Sen. 33, Lewis & Short s.v. umerus) as an alternative; added to senses/sustineo.json concepts.
+- prison: term *in carcerem inclūdere* removed (Cic. Att. 2.1.8 already an example); the *carcer* comment now names *inclūdere* with Liv. 38.59 and 38.60.6 and the Cicero; *prison* taken out of includo.json's concepts.
+- steam: composed *Vapor surgit.* and *Vapor exit.* removed; the fuller sentence and *Ecce vapōrem.* kept.
+- plunder: Quint. 6.1.47 (scrambling for knucklebones) removed from the examples.
+- stop-cease: *sistō* removed along with its L&S source link; *stop-halt* added to related; *stop-cease* taken out of sisto.json's concepts.
+- exclude: *praetermittō* removed along with its L&S link; *skip-leave-out* added to related; *exclude* taken out of praetermitto.json's concepts.
+- embarrass: *ērubēscō* removed; the *rubōrem incutere* comment now points to *ērubēscō* (intransitive), I'm ashamed, and blush; the Truc. example moved to blush; *embarrass* taken out of erubesco.json's concepts.
+- weapon: Traupman's *tēla ad tegendum et ad nocendum* dropped; Cicero's *arma alia ad tegendum, alia ad nocendum* (Caec. 21) kept.
+- style-fashion: Traupman's *in mōrem venīre* dropped; practice-custom already had *quod jam in mōrem vēnerat* (Liv. 42.21.7, L&S), so nothing was added there.
+- pick-on: Traupman's *familia* example replaced by Cic. Balb. 57 *nōn illō inimīcō, sed hōc maledicō dente carpunt* (L&S); its search phrase removed from `also`.
+- after-all: *tandem* removed along with its L&S link; *finally-at-last* added to related; *after-all* taken out of tandem.json's concepts.
+- begin: bare noun *initium, initiī n.* (Traupman 384 only) removed; *initium facere* stays, so begin stays in initium.json.
+- obscurus: *obscūrus* removed from darkness (*tenebrae* leads); *darkness* taken out of obscurus.json's concepts; *per obscūrum* examples kept.
+- philosophia: the Varro sentence (Gell. 15.19.2) removed from your; kept in amount and effort.
+- surgeon: *medicus vulnerārius* replaced by *vulnerārius, vulnerāriī m.* (Plin. NH 29.13, L&S); *medicus vulnerum* (NH 29.22) in its comment; *surgeon* taken out of medicus.json's concepts.
+- thalamus: Verg. G. 4.189–190 (bees) dropped from bedroom; it stays in the thalamus table.
+- compassionate: removed the nouns clēmentia and hūmānitās, their Lewis & Short lines, and "compassion" and "mercy" from also; taken out of clēmentia's table.
+- agree: removed cōnsēnsus and its Lewis & Short link; "by common agreement" moved from agree's also to consensus's; agree taken out of cōnsēnsus's table.
+- else: dropped sīn aliter, its Cicero example, "or else" from also, and its source lines; else taken out of sīn's table.
+- steam: already done by an earlier pass. Only the Celsus quotation and two composed examples remain, so nothing to change.
+- your-turn: dropped the example extrā ōrdinem (Traupman 399) and "out of turn" from also.
+- long-ago: deleted dūdum and its source pages (Traupman 394–395, L&S dudum) and the alias "a while ago" (now on a-little-while-ago); out of dūdum's table.
+- im-glad-youre-back: moved Plaut. Amph. 683 to a-little-while-ago (line read today in the Latin Library) and updated both records' Plautus source lines.
+- enjoy: dropped Sed etiam mē dēlectat basipilā lūdere. (Traupman 42) and page 42 from the Traupman line.
+- as-if: removed Cic. Att. 8.14.2 from tamquam's evidence and the examples; gloss and grammar now "as if, as though", with the subjunctive. It stays in like-prep.
+- in-a-low-voice: dropped the term vōce summissā; its Cic. Or. 56 quotation (checked in L&S s.v. summittō) is now evidence for summissā vōce.
+- hit-the-nail-on-the-head: spot-on merged in (replaces, also_under ludi, its related, L&S acus, the Labrax comment); spot-on.json deleted; references in hit-the-target and tango updated.
+- ensure: added see-to-it to related, and ensure to see-to-it's related (a new related list).
+- decrease: make-smaller merged in (replaces; "make smaller" and "reduce" in also; Cic. Fam. 3.8.2 evidence; Ov. Tr. example); make-smaller.json deleted; references updated.
+- join-someone: new record "join (a person, a group)" led by *sē adjungere (alicui)*, with its evidence and the Plaut. As. example moved from join.
+- join: *sē adjungere* and the Plaut. As. example moved out; sense "things together" added; related and the L&S adjungo link updated.
+- keep-an-eye-on: new record "keep an eye on" led by *adservō* (Plaut. Rud. 3.4.72 added), with *custōdiō* and the transitive examples moved from keep-watch.
+- keep-watch: *adservō*, *custōdiō*, the three transitive examples, and the "keep an eye on" names moved to keep-an-eye-on; *vigilō* left alone.
+- rēx (senses/rex): sixth sense "king (in chess, draughts, or cards)", labelled modern; king-game and checkmate moved to it from sense 4.
+- amount-money: narrowed to "a sum of money" (L&S II.B.2): Liv. 22.61.1 and 30.16.12 and Ter. Ad. as evidence; "total" taken out; summa table sense 1 updated.
+- total-sum: took the Cic. Off. 1.59 example from amount-money (Plaut. Mil. 46 was already there); source line updated.
+- fingers-names: new record "names of the fingers": *digitus medius*, *ānulāris*, and *minimus* moved from index-finger.
+- index-finger: now *index* alone; *digitus extrēmus* (fingertip) moved to finger; digitus and parvus tables now point to fingers-names.
+- album (senses/album): new table for the noun, taking III.A, III.B, and their other senses out of albus; adds a modern "photo album" sense.
+- so-very: *ut ita dīcam* (Traupman 382) moved to sort-of as an example; "so to speak" taken out of also.
+- decree: new verb record "decree (of the senate, a magistrate)" led by *dēcernō*; dēcernō table sense I.A (decree) now points to it.
+- side-with: new record "side with" led by *stāre ab aliquō (cum aliquō, prō aliquō)*: Cic. Brut. 273, Liv. 26.41.17, Liv. 2.12.
+- side: "side with" and "be on the side of" moved to side-with; was reviewed, now draft.
+- light-kindle: new record "light (a fire, a candle, a lamp)" led by *accendō*: Phaedr. 3.19.4, Cic. Off. 1.51, Cic. Pis. 5; Erasmus candle example.
+- match-equal: new verb entry "match (be as good as)" led by aequō, aequiperō alternative; "match (be as good as)" dropped from equal's also; aequo table II.
+- put-to-bed: new entry led by in lectō collocāre; Eun. 593 read in the Oxford text: "in lectō … conlocārunt" (not "in lectum … conlocant"); Tusc. 2.39 read.
+- mark-put-a-mark-on: new verb entry led by notō, signō alternative; both terms, Ov. example, and their sources taken out of sign; signo table I.A moved, "sign" dropped elsewhere.
+- tie-a-knot: new verb entry led by nōdum nectere (Verg. A. 12.603; E. 8.77 has nōdīs nectere), nōdō alternative; knot's verbal also-forms moved; necto table I.A.
+- in-advance: new entry "in advance (of payment)", in antecessum, post-classical; Sen. Ep. 118.1 read (edition prints anticessum, quoted so). Table sense is under "other".
+- sleep-easy: new phrase entry, in utramvīs aurem dormīre (Ter. Heaut. 342, read), in dextram aurem (Plin. Ep. 4.29.1, read); Plautus Ps. 123–124 is only a twist on it.
+- mortal: new adjective entry mortālis, mortāle (Cic. Leg. 1.61, N. D. 3.32); immortal now relates to it. The mortalis table is the noun's, so no concepts added.
+- strange-unfamiliar: dropped "stranger" from also; the optional new entry was not made.
+- go-into-exile: new entry led by in exsilium īre (Cat. 1.20, 1.23 read), with revocātum dē exsiliō (Liv. 27.34, read) among examples; exsilium table I.
+- sane-of-sound-mind: new adjective entry "sane" led by sānus; "sane" dropped from the phrase record sane's also, both related; sanus table II.A.
+- chrysalis: new noun entry, chrȳsallis (Plin. NH 11.112, 11.117 per Lewis & Short; Pliny's text could not be fetched today).
+- rain: no separate rainwater entry; added *aqua pluvia* (Cic. Mur. 22, read in the Latin Library: *tū ut aquae pluviae arceantur*) as an alternative.
+- derive-get: narrowed the gloss of *percipiō* to "get, feel (pleasure, grief) from".
+- undergo: trimmed `also` to "submit to, endure, face (danger), take upon oneself"; dropped "go under" and "come up to".
+- offer: Publ. Syr. B 1 now reads "What is needed is twice welcome if you offer it unasked." in offer, if, initiative, and the offerō table.
+- compromise: Cic. Off. 2.64 English unified ("to give up a little of one’s rights … generous …") in compromise, sometimes, oneself, generous, and the dēcēdō and līberālis tables.
+- sit-up: kept *sē ērigere* as the leader; read Verg. A. 4.690 in the Latin Library and added it as an elbow example.
+- violate: gloss of *violō* is now "violate, do violence to; break (a law, a treaty)".
+- leak: Cato Agr. 155 unified, lower case as a fragment, in leak, coal, stop-raining, and the signō table.
+- on-the-tip-of-my-tongue: composed example now *Verbum mihi dē memoriā excidit; …* (after Liv. 29.19, *excidere dē memoriā*).
+- pure: gloss reworded by sense: "clean, unstained, unmixed; pure, innocent (in conduct); plain, correct (of style)".
+- opposite: Ter. Ad. 583 now "right by the public basin …", here and in the lacus table.
+- stomach: Hor. S. 2.2.17–18 rendered "bread with salt will quiet a growling stomach well enough", as in soften; the lātrō sense table matched too.
+- on-top-of: term head *super* written *super (+ accusative)*; still links to l/super.
+- about-concerning: *super + abl.* written *super (+ ablative)*; over already had *super (+ accusative)*.
+- otherwise: Att. 1.2.1 already reads "but if it turns out otherwise". Another pass removed it from else; if-not has no English for it.
+- dried-fruit: *frūctūs siccī* changed to *frūctūs āridī*, still ours; comment cites Plaut. Rud. and Lucr. (L&S). Added to the āridus table's concepts.
+- meet-by-chance: example and evidence now read *forte occucurrit* (Stowasser's text read today, and L&S); a comment explains the metre.
+- beat-eggs, cup, ferment, fry, leaven: the composed *mitte/mittēmus* became *inditō*, *adde*, *indēmus*, *adde*, and *adde* (with the dative where it fits).
+- stop-it: *Omitte …!* added as an alternative, with Plaut. Pers. 431 (Leo, read today) as an example; added to the omittō table, II.B.2.
+- a-willing-horse-needs-no-spur: *currentem hortārī* added as an alternative (Cic. Fin. 5.6, Att. 5.9.1; L&S). Record set back to draft.
+- basketball: a note on Traupman's sentence says classical prose uses *mālō*; *praeferō* + inf. is only in Horace and Columella. The sentence is unchanged.
+- lose-ones-temper: *saeviō* added as an alternative (it stays in angry); added to the saeviō table's concepts.
+- go-shopping: Traupman 378's sentence dropped; composed *Tabernās lūstrāvī ut vestēs emerem.* added; p. 378 taken off the Traupman source line.
+- move-game: added *calcem ciēre* as a classical verb-phrase alternative, "make a move", Plaut. Poen. 4.2.86 (Lewis & Short s.v. cieō); added to cieō table sense I.
+- childhood: added *ā parvō* alternative; Liv. 1.39.6 read today (Perseus XML, Latin Library: *ut in domō ā parvō ēductum*); Cic. Leg. 2.9 *ā parvīs*; parvus table.
+- vinum (table): removed rum and gin from sense II.C concepts; cider stays.
+- pulses (Cic. N. D. sweep): central pass already run; fixed the one leftover, "Cic. ND II 156" → "Cic. N. D. 2.156".
+- portus (table): dropped the "port (on a computer)" sense; note kept, reworded to point at the modern computer use (Traupman 261).
+- portus / logeion domain: all logeion.org links → logeion.uchicago.edu (1,035 records); 17 resulting duplicate source lines removed; five reviewed records reset to draft.
+- future (porro): added *porrō* "henceforth, in future", vōx cōmica, rare in prose; Ter. And. 22, Hec. 764 (Oxford text, read today), Liv. 40.36 (L&S).
+- porro (table): sense II.A.2 example re-quoted from the Oxford text (Ter. Hec. 764, no L&S mark); concepts now include future.
+- luna / sintra: removed sintra from lūna's moon sense concepts (unfiled until *Mōns Lūnae* has an ancient source); sintra record untouched.
+- role (potentia): added *potestās, potestātis f.* as modern alternative, "function (of a word)", Traupman 240 *Cujus est potestātis?*; Traupman line updated.
+- strength (rōbur): domain culina → verba, also_under culina.
+- pestis (Cic. N. D.): already swept to Lewis & Short's "N. D." (with space, as docs/records.md says). Fixed the last stray, pulses "Cic. ND II 156" → "Cic. N. D. 2.156" with L&S quotation.
+- hērēs (quotation marks): «» swept over Latin examples, forms, and lang="la" spans in 77 files (‘ ’ and top-level “ ” → « »; nested “ ” inside «» kept; elision ’ untouched). None reviewed.
+- chair (arcus sellae): example source now "Traupman 122; cf. Tac. A. 15.57" (passage read in the Latin Library); passage not quoted.
+- reverse (retrō): term now "the other way round, conversely", Quint. 5.10.74 idem retrō (L&S); Liv. 30.10, Traupman 275, and the car note moved to backwards; table retrō I.a no longer lists reverse.
+- lock-verb: occlūdō kept as leader; chose to add obserō, obserāre as alternative, Ter. Eun. 763 tū abī atque obserā ōstium intus (Oxford text, Latin Library); comment adjusted.
+- chain (catēna): domain vectura → officina (tools, beside cord, hook, iron-rod), with also_under vectura.
+- istīc: new sense "oh, all right; very well then (giving in)", labelled comedy, example Plaut. Trin. 573, Rud. 1331b in construction; concepts oh-all-right; redundant note removed.
+- practice-custom (sollemnis): added sollemne, sollemnis n. "usual practice, custom", Cic. Att. 7.6.1 read in the Latin Library, plus the full sentence as example; table sense II.B lists practice-custom, L&S mark dropped.
+- secundum ("+ acc."): 85 "(+ accusative)/(+ ablative)" in 60 files → "(+ acc.)/(+ abl.)". Bracket kept: bare "dē + abl." makes term_head "dē + abl.", not "dē".
+- dē ("+ abl."): done in the same pass as secundum (off, from-place, and others: "dē (+ ablative)" → "dē (+ abl.)"); bare-vs-bracket left as the builder needs.
+
+### Not applied
+
+- videō (look out on): mistaken premise: face-direction already has "look out on", answered by *prōspiciō* (Hor. Ep. 1.10.23; Plin. Ep. 2.17.12). Could add *videō* there as an alternative.
+- starch (obligō): the recommendation depended on the cookbook needing the verb. It thickens only intransitively (dōnec crassum fīat), never amylō obligāre.
+- one-people (error, loci-catullus.md): the gloss to change is in the latinitas repository; this pass may edit only the lexicon’s concepts and senses.
+- Ars Poetica (*dīdūcō*): already swept centrally: "Hor. A. P." throughout, 0 of the other forms left.
+- Ter. Ph. / Ter. Phorm.: already decided (*Ph.*) and swept centrally; 0 "Ter. Phorm." left.
+- Caes. B.G. / Caes. BG: already swept centrally to *BG*; 0 "Caes. B.G." left.
+- religio / Cic. N.D.: central pass already run; 0 "Cic. N.D." left (the one "Cic. ND" leftover fixed under pulses).
+- contrarius (Ov. Met. → Ov. M.): already carried out lexicon-wide; no "Ov. Met." remains in data/concepts or data/senses.
+- Sallust's Catiline (Sall. Cat. → Sall. C.): already carried out lexicon-wide; no "Sall. Cat." remains.
+- frūmentārius (Caes. B.G. → BG): already carried out; no "Caes. B.G." remains.
+- fecundus (Tac. Ann. → Tac. A.): already carried out lexicon-wide; no "Tac. Ann." remains.
+- noverca (Logeion hosts): the recommendation puts the pass after this round, for the coordinating session (still 1,035 files with logeion.org).
+- unde (frequency list label): the list is outside data/concepts and data/senses, which this pass may not edit; for the coordinating session.
+
+### Kept as it is
+
+- wrap-up-warm: the recommendation was to keep sē bene operīre leading.
+- pretend: the recommendation was to keep fingō, since the record is about play.
+- spread-cover: the recommendation was to keep sternō; no plainer prose verb answers.
+- empty: the recommendation was to keep exināniō for containers.
+- husband: the recommendation was to keep marītus.
+- siblings: the recommendation was to keep frātrēs.
+- rain: the recommendation was to keep it (*pluvia* first).
+- lenient: the recommendation was to keep it (*lēnis* first).
+- otherwise-in-other-respects: the recommendation was to keep it (*cēterum* first).
+- prone-to: the recommendation was to keep it (*prōclīvis* first).
+- natural-death: the recommendation was to keep it (Pliny's *mors nātūrālis* leading, classical).
+- stranger: the recommendation was to keep it (*peregrīnus* first).
+- very-early: the recommendation was to keep it (*bene māne* stays first)
+- switch-on: the recommendation was to keep it (*accendō* stays classical)
+- state-condition: the recommendation was to keep it (*bene (male) habitus* stays *vōx prīsca*; L&S cites Plaut. Epid., Ter. Eun.)
+- coat-of-arms: the recommendation was to keep it (`renaissance` stays; Du Cange's site again could not be fetched, so the editor's layer is still unknown)
+- dont-touch: the recommendation was to keep it (*Nōlī tangere.* stays ours)
+- im-here: the recommendation was to keep it (*Hīc sum.* stays ours)
+- honor/honōs: the recommendation was to keep it (honor first)
+- dōnō / donate: the recommendation was to keep it as an alternative
+- cōnferō / undertake: the recommendation was to keep it as a labelled modern alternative
+- dō / summons: the recommendation was to keep diem dare, labelled modern
+- obtineō / extend-reach: the recommendation was to keep it as an alternative
+- in-the-same-boat: the recommendation was to keep it (Livy 44.22.12 shows the image was current).
+- radius: the recommendation was to keep it.
+- nisi: the recommendation was to keep the table's note on comic nisi.
+- wait / wait-for: the recommendation was to keep them apart.
+- implicātus (senses/implico sense 6): wait until *implicātus* gets its own table.
+- hinc (senses/hinc sense 4): keep merged.
+- lēgātiō (delegation, embassy): keep separate.
+- ūrō: "the shoe pinches" is already an example under pinch (*Sī calceus ūrit…*, Traupman 360; ūrō table sense lists pinch).
+- rēgnō: no "domineer" entry.
+- minae: only if an ancient-money group is started; none has been (sesterce and talent stand alone).
+- mental (valētūdō animī): the recommendation was to keep it in mental.
+- legacy: the recommendation was to keep it.
+- stomach (lātrō): the recommendation was to decline the entry and keep Horace under stomach.
+- solve: the recommendation was to keep both senses of *expediō*; "sort out (a difficulty)" covers Pis. 74.
+- couple-a-few: the recommendation was to keep the Catullus English, which fits this record’s sense.
+- stuck (also huge, tear): the recommendation was to keep "splinter" for *stirps* in Gell. 5.14.
+- load: the recommendation was to keep "cheap fruit" for Verg. G. 1.273–274.
+- confero (sense table): the recommendation was to keep it
+- consisto (sense table, consist-in, halt, pause): the recommendation was to keep it
+- sum (*id est* under Other senses): the recommendation was to keep it
+- wean: the recommendation was to keep it
+- cancel: the recommendation was to keep it
+- future (posterus): the recommendation was to keep Hor. C. 1.11.7–8 as a general illustration.
+- aevum: the recommendation was not to add *in (omne) aevum* to forever.

@@ -5,17 +5,35 @@
   "domain": "verba",
   "terms": [
     {
-      "latin": "resolvō, resolvere, resolvī, resolūtum",
+      "latin": "solvō, solvere, solvī, solūtum",
       "status": "recommended",
+      "period": "classical",
+      "gloss": "untie, loosen; set free (from bonds)",
+      "evidence": [
+        "Ter. And. 955: <span lang=\"la\">jubē solvī, obsecrō</span>",
+        "Plaut. Truc. 5.62: <span lang=\"la\">solve zōnam</span> (Lewis &amp; Short)",
+        "Cic. Verr. 2.5.11: <span lang=\"la\">ad pālum adligātī repente solūtī sunt</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The plain classical word for untying a knot, a belt, or a prisoner."
+    },
+    {
+      "latin": "resolvō, resolvere, resolvī, resolūtum",
+      "status": "alternative",
       "period": "classical",
       "gloss": "untie, unfasten, loosen",
       "evidence": [
-        "Ov. Met. 1.382: <span lang=\"la\">cīnctās vestēs</span> (Lewis &amp; Short)",
+        "Ov. M. 1.382: <span lang=\"la\">cīnctās vestēs</span> (Lewis &amp; Short)",
         "Cels. 7.4.4: <span lang=\"la\">nōdum</span> (Lewis &amp; Short)"
-      ]
+      ],
+      "comment": "Rare before the Augustan age (Lewis &amp; Short); later common, of clothes, hair, and knots."
     }
   ],
   "phrases": [
+    {
+      "latin": "jubē solvī, obsecrō",
+      "english": "have him untied, I beg you",
+      "source": "Ter. And. 955"
+    },
     {
       "latin": "quem suā sponte vīnxerit, nōn resolvat",
       "english": "one whom he has put in chains on his own authority he is not to untie",
@@ -23,11 +41,17 @@
     }
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/resolvo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: resolvo</a>"
+    "<a href=\"https://logeion.uchicago.edu/solvo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: solvo</a> · <a href=\"https://logeion.uchicago.edu/resolvo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: resolvo</a>",
+    "Terence, <em>Andria</em> 955."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-15",
+    "date": "2026-12-02",
     "by": "Claude"
-  }
+  },
+  "related": [
+    "undo",
+    "tie",
+    "knot"
+  ]
 }

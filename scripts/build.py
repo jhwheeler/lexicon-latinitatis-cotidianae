@@ -188,7 +188,7 @@ ABBREVIATIONS = frozenset("""C p pp s.v s.vv ed ch chs cf fr vb vol Cic Fam Att 
 Phil Ad Men Div Rep B.G Am Aul Brut Agr Tusc Amic Most Mil Liv Fin Lael Cat S J G Th A Hec Plin D Arch Trin Amph Sest Ac Bacch Poen
 Phorm F N.D Q Capt N Gai Inst Rosc Curc Caecin Hor Cael Ann E Phaedr Fōrm P Top As Serm Clu Br Paus Cist Epid Col Leg Truc Eum Carm
 Pont Progymn Ov L Tr Rud Planc Fr Met Lig Merc Clem Ben Aug Par praef Suet Man Mart Imp Pomp M Inv Verg Catull Quint Mor Asin Tac
-Vulg Publil Publ Syr Ps Ps.-Publil Ps.-Publ Fl Tur Cels Varr Lucr Mt Cor Sall Nep Gell Petr Juv Prop Tib Stat Curt Vitr Apic""".split())
+Vulg Publil Publ Syr Ps Ps.-Publil Ps.-Publ Fl H Tur Cels Varr Lucr Mt Cor Sall Nep Gell Petr Juv Prop Tib Stat Curt Vitr Apic""".split())
 
 
 def source_sentences(source):

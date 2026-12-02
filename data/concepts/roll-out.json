@@ -11,17 +11,26 @@
   "domain": "culina",
   "terms": [
     {
-      "latin": "in orbēs tenuēs extendere",
+      "latin": "extendō, extendere, extendī, extentum (extēnsum)",
       "status": "recommended",
-      "period": "ours",
-      "gloss": "roll out thin",
-      "comment": "Our description: stretch into thin rounds, as dough is rolled out with a rolling pin (see rolling pin). Traupman and Morgan–Owens have no verb for rolling out dough."
+      "period": "classical",
+      "gloss": "stretch out flat, beat out thin: roll out (dough)",
+      "evidence": [
+        "Plin. NH 13.82: <span lang=\"la\">chartam malleō</span> (Lewis &amp; Short)",
+        "Plin. NH 32.65: <span lang=\"la\">cutem</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Classically to stretch or beat a material out flat, as paper with a mallet or skin smooth (the elder Pliny); its use for rolling out dough is ours. Traupman and Morgan–Owens have no verb for rolling out dough."
     }
   ],
   "phrases": [
     {
       "latin": "Massam cylindrō tenuem extende.",
       "english": "Roll the dough out thin with the rolling pin.",
+      "source": "composed"
+    },
+    {
+      "latin": "in orbēs tenuēs extendere",
+      "english": "to roll out into thin rounds",
       "source": "composed"
     },
     {
@@ -35,6 +44,7 @@
     "dough"
   ],
   "sources": [
+    "<a href=\"https://logeion.uchicago.edu/extendo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: extendo</a>",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
     "Cato, <em>De agri cultura</em> 76."
   ],

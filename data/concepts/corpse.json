@@ -11,8 +11,19 @@
   "domain": "corpus",
   "terms": [
     {
-      "latin": "cadāver, cadāveris n.",
+      "latin": "corpus, corporis n.",
       "status": "recommended",
+      "period": "classical",
+      "gloss": "a dead body, a corpse",
+      "evidence": [
+        "Caes. BG 2.10.3: <span lang=\"la\">per eōrum corpora reliquōs audācissimē trānsīre cōnantēs multitūdine tēlōrum reppulērunt</span>",
+        "Caes. BG 2.27; Liv. 32.13.8 (Lewis &amp; Short)"
+      ],
+      "comment": "The ordinary word for the body of someone dead, in Caesar and Livy as in speech."
+    },
+    {
+      "latin": "cadāver, cadāveris n.",
+      "status": "alternative",
       "period": "classical",
       "evidence": [
         "Lucr. 2.415 (Lewis &amp; Short)",
@@ -20,17 +31,8 @@
         "Lewis &amp; Short: “a dead body of man or brute, a corpse, carcass (class.)”",
         "Traupman 297"
       ],
-      "gloss": "a dead body, corpse, carcass"
-    },
-    {
-      "latin": "corpus, corporis n.",
-      "status": "alternative",
-      "period": "classical",
-      "gloss": "a dead body, a corpse",
-      "evidence": [
-        "Caes. BG 2.10; 2.27; Liv. 32.13.8 (Lewis &amp; Short)"
-      ],
-      "comment": "Caesar’s and Livy’s word for the bodies of the dead; <span lang=\"la\">cadāver</span> is the carcass, and serves also as a term of contempt (Lewis &amp; Short)."
+      "gloss": "a dead body, corpse, carcass",
+      "comment": "The carcass, of a man or a beast; it serves also as a term of contempt (Lewis &amp; Short)."
     }
   ],
   "related": [
@@ -40,11 +42,19 @@
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/cadaver\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cadaver</a> · <a href=\"https://logeion.uchicago.edu/corpus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: corpus</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 169, 297."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 169, 297.",
+    "Caesar, <em>Bellum Gallicum</em> 2.10.3."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-12-02",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "per eōrum corpora reliquōs audācissimē trānsīre cōnantēs multitūdine tēlōrum reppulērunt",
+      "english": "the rest, who were boldly trying to cross over their bodies, they drove back with a hail of missiles",
+      "source": "Caes. BG 2.10.3"
+    }
+  ]
 }

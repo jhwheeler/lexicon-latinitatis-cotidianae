@@ -10,20 +10,8 @@
   "domain": "culina",
   "terms": [
     {
-      "latin": "vēscor, vēscī",
-      "status": "recommended",
-      "period": "classical",
-      "gloss": "live on, feed on, eat",
-      "grammar": "deponent verb, third conjugation, with the ablative",
-      "evidence": [
-        "Cic. Tusc. 5.32.90: <span lang=\"la\">lacte, cāseō, carne</span> (Lewis &amp; Short)",
-        "Traupman 340"
-      ],
-      "comment": "What one lives on goes into the ablative: <span lang=\"la\">lacte vēscuntur</span>, they live on milk."
-    },
-    {
       "latin": "vīvō, vīvere, vīxī, vīctum",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "gloss": "live on (a food, a means of support)",
       "grammar": "verb, third conjugation, with the ablative",
@@ -31,19 +19,31 @@
         "Caes. BG 4.10: <span lang=\"la\">piscibus atque ōvīs avium vīvere</span> (Lewis &amp; Short)",
         "Hor. Ep. 1.12.8: <span lang=\"la\">herbīs vīvis et urtīcā</span> (Lewis &amp; Short)"
       ],
-      "comment": "The plainer word. What one lives on goes in the ablative, as with <span lang=\"la\">vēscor</span>; <span lang=\"la\">parvō vīvere</span> is to live on little (Hor. S. 2.2.1, Lewis &amp; Short)."
+      "comment": "The plain word: what one lives on goes in the ablative (<span lang=\"la\">lacte atque pecore vīvunt</span>); <span lang=\"la\">parvō vīvere</span> is to live on little (Hor. S. 2.2.1, Lewis &amp; Short)."
+    },
+    {
+      "latin": "vēscor, vēscī",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "live on, feed on, eat",
+      "grammar": "deponent verb, third conjugation, with the ablative",
+      "evidence": [
+        "Cic. Tusc. 5.32.90: <span lang=\"la\">lacte, cāseō, carne</span> (Lewis &amp; Short)",
+        "Traupman 340"
+      ],
+      "comment": "The eating word, to feed on: what one eats goes into the ablative, as with <span lang=\"la\">vīvere</span>; <span lang=\"la\">lacte vēscuntur</span>, they live on milk."
     }
   ],
   "phrases": [
     {
-      "latin": "Numidae plērumque lacte et ferīnā carne vēscēbantur",
-      "english": "The Numidians lived mostly on milk and game.",
-      "source": "Sall. Jug. 89.7"
-    },
-    {
       "latin": "neque multum frūmentō, sed maximam partem lacte atque pecore vīvunt",
       "english": "they live not much on grain, but mostly on milk and the meat of their herds",
       "source": "Caes. BG 4.1.8"
+    },
+    {
+      "latin": "Numidae plērumque lacte et ferīnā carne vēscēbantur",
+      "english": "The Numidians lived mostly on milk and game.",
+      "source": "Sall. J. 89.7"
     }
   ],
   "related": [
@@ -56,7 +56,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-29",
+    "date": "2026-12-02",
     "by": "Claude"
   }
 }

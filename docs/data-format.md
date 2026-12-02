@@ -116,7 +116,7 @@ Unknown fields, unsupported block types, duplicate entry IDs or HTML anchors, un
 1. Fetch current `main` and read `AGENTS.md`.
 2. Edit the relevant topic JSON. Add a catalog category and filter only when necessary.
 3. Keep attested words, later technical uses, and our working formations clearly distinguished; preserve citations and macrons. Write consonantal i as j (`python3 scripts/consonantal_j.py --list`, then `--write`; rules in `AGENTS.md`).
-4. Run `python3 scripts/build.py` and `python3 -m unittest discover -s tests -v`.
+4. Run `python3 scripts/build.py` and `python3 scripts/run_tests.py`.
 5. Open the affected pages in a browser (the category page, the entry's page) and check the search.
 6. Commit the sources only; the site is not kept in the repository (since 15 November 2026). Open a PR; on `main` the workflow `.github/workflows/pages.yml` builds the site and publishes it.
 

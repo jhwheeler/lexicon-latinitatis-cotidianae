@@ -5,6 +5,13 @@ on:
   pull_request:
 permissions:
   contents: read
+# A new push to a pull request stops the check of the push before it; every push to main is checked.
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+# Two jobs side by side (1 December 2026): the unit tests, shared out among the runner's processors
+# (scripts/run_tests.py), and the browser tests. One after the other, with the unit tests in a
+# single process, a check took an hour to an hour and a half.
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -16,9 +23,17 @@ jobs:
       - name: Validate the data and build the site
         run: python3 scripts/build.py
       - name: Test the builder
-        run: python3 -m unittest discover -s tests -v
+        run: python3 scripts/run_tests.py -v --times 15
       - name: Compare vowel lengths with Lewis & Short
         run: python3 scripts/check_quantities.py
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # npm test builds the site first.
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

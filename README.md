@@ -21,6 +21,7 @@ Site: https://jhwheeler.github.io/lexicon-latinitatis-cotidianae/
 - `src/review.html`, `src/review.js`: the flag on every entry and the page that gathers a reader's flags into a report; `scripts/apply_review.py` applies a review report to the records. The editor does not review on the site: he has a private page of his own, built by `scripts/editor_review.py` (see Review below and [docs/review.md](docs/review.md)).
 - `src/editor/`, `scripts/editor_review.py`: the editor's private review page, published as an artifact and not part of the site; the script builds it into `.editor-review/` (not committed) and turns its saved verdicts into a report.
 - `scripts/build.py`: validates the data and generates the site: the front page, a page per category, the English and Latin words from A to Z, a page per record and per Latin word, the rulings, the search data, the practice pages with their cards, and the redirects from the old single page.
+- `scripts/run_tests.py`: runs the unit tests in several processes at once (see Tests in AGENTS.md).
 - `scripts/consonantal_j.py`: writes consonantal i as j in the Latin (the lexicon's orthography; see AGENTS.md) and checks that none is left.
 - `scripts/convert_cards.py`, `scripts/check_quantities.py`, `scripts/check_libelli.py`, `scripts/coverage.py`, `scripts/lookup.py`: converting cards, checking vowel lengths against Lewis & Short and quotations against the readers, measuring coverage of core word lists, and looking words up in the reference works (see AGENTS.md and `docs/`).
 - `scripts/family_sample.py`: draws a seeded sample of the word families with Lewis & Short's derivations, for checking them; also lists every family and the words left out as ambiguous.
@@ -30,8 +31,10 @@ Edit the topic JSON, then run these commands from the repository root (Python 3.
 
 ```sh
 python3 scripts/build.py
-python3 -m unittest discover -s tests -v
+python3 scripts/run_tests.py
 ```
+
+The second runs the unit tests in several processes, one for each processor (`-k text` for the tests with that text in their name, `-v` for a line each, `--times 15` for the slowest); `python3 -m unittest discover -s tests` runs the same tests one after another. See Tests in AGENTS.md.
 
 Commit the source changes only. **The site is not kept in the repository** (Jack, 15 November 2026; until then every change carried thousands of generated files). The build writes it beside the sources, for looking at and for the tests (`index.html`, `k/`, `c/`, `l/`, `words.html`, `latin.html`, `how-we-decide.html`, `how-practice-works.html`, `rulings.html`, `practice.html`, `hora.html`, `chartae.html` with the pictures in `chartae/`, `theodorus.html`, `quis-pulsat.html`, `hic-an-ille.html`, `bis-bina.html`, `heri-hodie-cras.html`, `verbum-deest.html`, `aenigmata.html`, `praelectio.html`, `review.html`, `sitemap.xml`, `manifest.webmanifest`, `sw.js`, and `assets/` with the stylesheet, the scripts, the search data, the fonts, and the icons), and git ignores all of it. Do not edit generated files: the next build overwrites them. The PR check rejects invalid data or a broken link between pages. The counts, the lists, and the contents are generated.
 

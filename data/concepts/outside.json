@@ -15,7 +15,12 @@
       "latin": "extrā",
       "status": "recommended",
       "period": "classical",
-      "comment": "One of the card’s useful spatial words for building."
+      "grammar": "adverb; preposition with the accusative",
+      "evidence": [
+        "Cic. Leg. 2.58: <span lang=\"la\">extrā portam Collīnam</span> (Lewis &amp; Short)",
+        "Hor. Ep. 2.1.31: <span lang=\"la\">nīl intrā est oleam, nīl extrā est in nuce dūrī</span> (Lewis &amp; Short)"
+      ],
+      "comment": "As an adverb, outside, on the outside; as a preposition with the accusative, outside, beyond (<span lang=\"la\">extrā mūrōs</span>). The opposite is <span lang=\"la\">intrā</span>."
     }
   ],
   "phrases": [
@@ -23,6 +28,11 @@
       "latin": "nīl intrā est oleam, nīl extrā est in nuce dūrī",
       "english": "there is nothing hard inside an olive, nothing hard outside a nut",
       "source": "Hor. Ep. 2.1.31 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "fīnēs terminīque, extrā quōs ēgredī nōn possim",
+      "english": "bounds and limits outside which I may not step",
+      "source": "Cic. Quinct. 35 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -30,6 +40,7 @@
     "build"
   ],
   "sources": [
+    "<a href=\"https://logeion.uchicago.edu/extra\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: extra</a>",
     "<a href=\"https://dcc.dickinson.edu/latin-core-list1\" rel=\"noopener noreferrer\" target=\"_blank\">Dickinson: Latin Core Vocabulary</a>",
     "Horace, <em>Epistles</em> 2.1.31."
   ],

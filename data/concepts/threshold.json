@@ -2,6 +2,9 @@
   "id": "threshold",
   "english": "threshold",
   "pos": "noun",
+  "also": [
+    "doorstep"
+  ],
   "domain": "aedificatio",
   "terms": [
     {
@@ -9,9 +12,18 @@
       "status": "recommended",
       "period": "classical",
       "evidence": [
+        "Plaut. Cas. 4.4.1: <span lang=\"la\">sēnsim super attolle līmen pedēs, nova nūpta</span> (Lewis &amp; Short)",
         "Traupman 123",
         "Traupman 306"
-      ]
+      ],
+      "gloss": "threshold, doorstep, sill"
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "sēnsim super attolle līmen pedēs, nova nūpta",
+      "english": "lift your feet carefully over the threshold, new bride",
+      "source": "Plaut. Cas. 4.4.1 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -27,8 +39,5 @@
     "status": "draft",
     "date": "2026-11-09",
     "by": "Claude"
-  },
-  "also": [
-    "doorstep"
-  ]
+  }
 }

@@ -17,10 +17,10 @@
     "passage",
     "misquote"
   ],
+  "domain": "schola",
   "also_under": [
     "verba"
   ],
-  "domain": "schola",
   "terms": [
     {
       "latin": "prōferō, prōferre, prōtulī, prōlātum",
@@ -88,6 +88,17 @@
         "Ter. Heaut. 4.3.23: <span lang=\"la\">quam causam afferam?</span> (Lewis &amp; Short)",
         "Traupman 367"
       ]
+    },
+    {
+      "latin": "citō, citāre, citāvī, citātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "cite (an author as authority), call to witness",
+      "evidence": [
+        "Liv. 4.20.8: <span lang=\"la\">librī, quōs Macer Licinius citat identidem auctōrēs</span> (Lewis &amp; Short)",
+        "Cic. Off. 1.75: <span lang=\"la\">quamvīs citētur Salamīs clārissimae testis victōriae</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Used of the author or witness called on, not of the words quoted; the word is first a summons, as of a witness to court."
     }
   ],
   "phrases": [
@@ -105,6 +116,11 @@
       "latin": "aliīs verbīs pōnere",
       "english": "to misquote",
       "source": "Traupman 346"
+    },
+    {
+      "latin": "librī, quōs Macer Licinius citat identidem auctōrēs",
+      "english": "the books which Macer Licinius again and again cites as his authorities",
+      "source": "Liv. 4.20.8 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -119,7 +135,7 @@
     "excerpt"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/profero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: profero</a> · <a href=\"https://logeion.uchicago.edu/laudo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: laudo</a> · <a href=\"https://logeion.uchicago.edu/locus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: locus</a> · <a href=\"https://logeion.uchicago.edu/aio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: aio</a> · <a href=\"https://logeion.uchicago.edu/affero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: affero</a>",
+    "<a href=\"https://logeion.uchicago.edu/profero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: profero</a> · <a href=\"https://logeion.uchicago.edu/laudo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: laudo</a> · <a href=\"https://logeion.uchicago.edu/locus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: locus</a> · <a href=\"https://logeion.uchicago.edu/aio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: aio</a> · <a href=\"https://logeion.uchicago.edu/affero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: affero</a> · <a href=\"https://logeion.uchicago.edu/cito\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cito</a>",
     "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. cite (a source).",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 30, 346, 367.",
     "<a href=\"https://logeion.uchicago.edu/excerpo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: excerpo</a>"

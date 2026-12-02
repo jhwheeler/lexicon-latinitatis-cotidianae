@@ -9,10 +9,10 @@
     "for a long time now",
     "long since"
   ],
+  "domain": "tempus",
   "also_under": [
     "verba"
   ],
-  "domain": "tempus",
   "terms": [
     {
       "latin": "jam",
@@ -40,6 +40,18 @@
         "Traupman 285"
       ],
       "comment": "Latin keeps the present where English says “have been”: <span lang=\"la\">jam dūdum adsum</span>, I’ve been here for ages (Traupman 88)."
+    },
+    {
+      "latin": "ōlim",
+      "status": "alternative",
+      "period": "post-classical",
+      "gloss": "for a long time now, for ages (with a present or perfect tense)",
+      "grammar": "adverb",
+      "evidence": [
+        "Plin. Ep. 8.9.1: <span lang=\"la\">ōlim nōn librum in manūs sūmpsī</span> (Lewis &amp; Short)",
+        "Sen. Ep. 77.3: <span lang=\"la\">ōlim jam nec perit quicquam mihi nec acquīritur</span> (Lewis &amp; Short)"
+      ],
+      "comment": "In this sense mostly after Augustus (Pliny, Seneca, Tacitus), not in Cicero (Lewis &amp; Short), who says <span lang=\"la\">jam dūdum</span> or <span lang=\"la\">jam diū</span>."
     }
   ],
   "phrases": [
@@ -52,6 +64,11 @@
       "latin": "jam diū ignōrō quid agās; nihil enim scrībis",
       "english": "I haven’t known how you are for a long time now; you don’t write",
       "source": "Cic. Fam. 7.9.1"
+    },
+    {
+      "latin": "ōlim nōn librum in manūs sūmpsī: ōlim nesciō, quid sit ōtium",
+      "english": "I haven’t picked up a book for ages; for ages I haven’t known what leisure is",
+      "source": "Plin. Ep. 8.9.1 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -60,7 +77,7 @@
     "its-getting-dark"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/jam\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: jam</a> · <a href=\"https://logeion.uchicago.edu/dudum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dudum</a>",
+    "<a href=\"https://logeion.uchicago.edu/jam\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: jam</a> · <a href=\"https://logeion.uchicago.edu/dudum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dudum</a> · <a href=\"https://logeion.uchicago.edu/olim\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: olim</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 88, 270, 285."
   ],
   "review": {

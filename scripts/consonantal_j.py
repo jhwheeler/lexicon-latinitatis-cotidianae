@@ -68,6 +68,8 @@ KEEP = {
     'logeion': 'name of the dictionary site',
     'yield': 'English verb in unmarked prose (y counts as a vowel)',
     'yields': 'English verb in unmarked prose (y counts as a vowel)',
+    'yielding': 'English in unmarked prose (y counts as a vowel)', 'unyielding': 'English in unmarked prose (y counts as a vowel)',
+    'phoebēius': 'Greek Φοιβήϊος, vocalic i (Ov. Met. 2.545)', 'iasiōnē': 'Greek ἰασιώνη, vocalic i',
     'pharmacopoeia': 'English noun in unmarked prose',
     'ionic': 'English adjective in unmarked prose (the Ionic dialect)',
     'spazzaturaio': 'Italian headword of Levi–Bini in a citation',

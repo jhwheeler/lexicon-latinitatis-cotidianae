@@ -485,9 +485,17 @@
     "date": "2026-11-12",
     "by": "Jack",
     "status": "current",
-    "html": "Like <span lang=\"la\">honōs</span> and <span lang=\"la\">arbōs</span>, the old nominative in -ōs keeps its long vowel. Lewis &amp; Short prints <span lang=\"la\">lĕpos</span>.",
+    "html": "Like <span lang=\"la\">honōs</span> and <span lang=\"la\">arbōs</span>, the old nominative in -ōs keeps its long vowel. Lewis &amp; Short prints <span lang=\"la\">lĕpos</span>. Lewis &amp; Short prints <span lang=\"la\">arbŏs</span>, with a short o, and <span lang=\"la\">hŏnos</span>, leaving the vowel of the ending unmarked; de Vaan prints <span lang=\"la\">arbōs</span> (50, s.v. <span lang=\"la\">arbor</span>, of Vergil and Ovid) and <span lang=\"la\">honōs, -ōris</span> (288).",
     "forms": [
-      "lepōs"
+      "lepōs",
+      "arbōs",
+      "honōs"
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "html": "<span lang=\"la\">arbōs</span> and <span lang=\"la\">honōs</span> added to the forms."
+      }
     ]
   },
   {
@@ -559,13 +567,22 @@
     "id": "prendo",
     "kind": "quantity",
     "title": "prendō with a short e",
-    "decision": "Write <span lang=\"la\">prendō, prendere, prendī, prēnsum</span>.",
+    "decision": "Write <span lang=\"la\">prendō, prendere, prendī, prēnsum</span> and the contracted compounds (<span lang=\"la\">dēprendō</span>, <span lang=\"la\">comprendō</span>, <span lang=\"la\">reprendō</span>) with a short e; the vowel is long only before ns: <span lang=\"la\">prēnsum</span>, <span lang=\"la\">dēprēnsus</span>.",
     "date": "2026-11-16",
     "by": "Jack",
     "status": "current",
-    "html": "Lewis &amp; Short gives the contracted form of <span lang=\"la\">prehendō</span> without a mark. De Vaan (487, s.v. <span lang=\"la\">prehendō</span>) prints “contracted <span lang=\"la\">prendō</span>” and the compounds <span lang=\"la\">apprendere</span>, <span lang=\"la\">compre(he)ndere</span>, <span lang=\"la\">dēpre(he)ndere</span>, and <span lang=\"la\">repre(he)ndere</span>. The vowel is long only before <span lang=\"la\">ns</span>: <span lang=\"la\">prēnsum</span>, <span lang=\"la\">prēnsō</span>, <span lang=\"la\">dēprēnsus</span>. The entry had <span lang=\"la\">prēndō</span>.",
+    "html": "Lewis &amp; Short marks the e of <span lang=\"la\">prehendō</span> short (<span lang=\"la\">prĕhendo</span>) and gives the contracted <span lang=\"la\">prendō</span> and <span lang=\"la\">dēprendō</span> without a mark. De Vaan (487, s.v. <span lang=\"la\">prehendō</span>) prints “contracted <span lang=\"la\">prendō</span>” and the compounds <span lang=\"la\">apprendere</span>, <span lang=\"la\">compre(he)ndere</span>, <span lang=\"la\">dēpre(he)ndere</span>, and <span lang=\"la\">repre(he)ndere</span>, all with a short e. After Livingston, he takes the contracted stem to have been long at first (*-prēnd-, after a prefix) and to have been shortened afterwards, giving <span lang=\"la\">prendere</span>. The vowel is long only before ns: <span lang=\"la\">prēnsum</span>, <span lang=\"la\">prēnsō</span>, <span lang=\"la\">dēprēnsus</span>. The entry had <span lang=\"la\">prēndō</span>.",
     "forms": [
-      "prendō"
+      "prendō",
+      "dēprendō",
+      "comprendō",
+      "reprendō"
+    ],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "html": "Extended to the contracted compounds (<span lang=\"la\">dēprendō</span>, <span lang=\"la\">comprendō</span>, <span lang=\"la\">reprendō</span>), with the reason for the short vowel. The entries already wrote them so."
+      }
     ]
   },
   {
@@ -681,6 +698,90 @@
       "prōmptū",
       "prōmptuārium",
       "prōmptum"
+    ]
+  },
+  {
+    "id": "eo-compounds-perfect",
+    "kind": "orthography",
+    "title": "The compounds of eō give both perfects",
+    "decision": "The dictionary form of a compound of <span lang=\"la\">eō</span> gives the perfect in <span lang=\"la\">-iī</span> with the form in <span lang=\"la\">-īvī</span> after it in brackets, as <span lang=\"la\">eō, īre, iī (īvī), itum</span> does: <span lang=\"la\">abeō, abīre, abiī (abīvī), abitum</span>; <span lang=\"la\">trānseō, trānsīre, trānsiī (trānsīvī), trānsitum</span>.",
+    "date": "2026-12-02",
+    "by": "Jack",
+    "status": "current",
+    "html": "Lewis &amp; Short gives both perfects for most of the compounds (<span lang=\"la\">anteeō, circumeō, coeō, ineō, obeō, praeeō, praetereō, trānseō, vēneō</span>: <span lang=\"la\">īvi or ii</span>), calls <span lang=\"la\">-īvī</span> rare for <span lang=\"la\">adeō</span> and <span lang=\"la\">exeō</span>, and cites it from single authors for <span lang=\"la\">intereō</span> (Apuleius), <span lang=\"la\">pereō</span>, and <span lang=\"la\">subeō</span> (Ovid); the form in <span lang=\"la\">-iī</span> is the commoner, so it comes first. Both are shown because these are verbs in <span lang=\"la\">-īre</span>, whose perfect in <span lang=\"la\">-īvī</span> (<span lang=\"la\">audīvī</span>) stands beside the shorter <span lang=\"la\">-iī</span>, and a reader meets both. For <span lang=\"la\">redeō, prōdeō</span>, and <span lang=\"la\">dēpereō</span> Lewis &amp; Short gives <span lang=\"la\">-iī</span> alone and cites no form in <span lang=\"la\">-īvī</span>, so those keep the one perfect.",
+    "forms": [
+      "abeō",
+      "adeō",
+      "anteeō",
+      "circumeō",
+      "coeō",
+      "exeō",
+      "ineō",
+      "intereō",
+      "obeō",
+      "pereō",
+      "praeeō",
+      "praetereō",
+      "subeō",
+      "trānseō",
+      "vēneō"
+    ]
+  },
+  {
+    "id": "dilectus",
+    "kind": "orthography",
+    "title": "dīlēctus for the levy, with dēlēctus in brackets",
+    "decision": "Where the levy is meant, write <span lang=\"la\">dīlēctus</span> first, with <span lang=\"la\">dēlēctus</span> in brackets: <span lang=\"la\">dīlēctus (dēlēctus), dīlēctūs m.</span>, <span lang=\"la\">dīlēctum habēre</span>. A quotation keeps what its edition prints.",
+    "date": "2026-12-02",
+    "by": "Jack",
+    "status": "current",
+    "html": "Modern editions of Cicero and Caesar print <span lang=\"la\">dīlēctus</span>; the Latin Library’s Caesar reads <span lang=\"la\">lēgātōs dīlēctum habēre īnstituit</span> at BG 6.1. Lewis &amp; Short enters the word as “<span lang=\"la\">dēlēctus</span> or <span lang=\"la\">dīlēctus</span>”: it says that <span lang=\"la\">dīlēctus</span> stands often in the best manuscripts and was adopted by Halm in Quintilian and Cicero, Weissenborn in Livy, and Dietsch in Sallust, while Baiter and Kayser in Cicero and Dinter and Nipperdey in Caesar printed <span lang=\"la\">dēlēctus</span>, as its own quotations do.",
+    "forms": [
+      "dīlēctus",
+      "dīlēctum habēre"
+    ]
+  },
+  {
+    "id": "ascisco",
+    "kind": "quantity",
+    "title": "ascīscō with a long ī",
+    "decision": "Write <span lang=\"la\">ascīscō (adscīscō), ascīscere, ascīvī, ascītum</span> with a long ī throughout, like <span lang=\"la\">scīscō</span>.",
+    "date": "2026-12-02",
+    "by": "Jack",
+    "status": "current",
+    "html": "<span lang=\"la\">ascīscō</span> is a compound of <span lang=\"la\">scīscō</span>, as <span lang=\"la\">cōnscīscō</span> and <span lang=\"la\">rescīscō</span> are, and <span lang=\"la\">scīscō</span> is the inchoative of <span lang=\"la\">scīre</span>, with its long ī. De Vaan (545, s.v. <span lang=\"la\">sciō</span>) prints <span lang=\"la\">scīscere (scīvī, scītum)</span>, <span lang=\"la\">cōnscīscere</span>, <span lang=\"la\">praescīscere</span>, and <span lang=\"la\">rescīscere</span>. Lewis &amp; Short marks the long vowel only in the perfect and the participle of both verbs (<span lang=\"la\">scisco, scīvi, scītum</span>; <span lang=\"la\">ascisco, īvi, ītum</span>) and leaves the present unmarked. The entry for integrate had left <span lang=\"la\">asciscō</span> unmarked until it could be checked.",
+    "forms": [
+      "ascīscō",
+      "ascīscere"
+    ]
+  },
+  {
+    "id": "genitive-plural-um",
+    "kind": "quantity",
+    "title": "The contracted genitive plural in -um is short",
+    "decision": "Write the genitive plural in -um with a short vowel: <span lang=\"la\">sēstertium</span>, <span lang=\"la\">deum</span>, <span lang=\"la\">nummum</span>, <span lang=\"la\">dīvum</span>, and so <span lang=\"la\">duum</span>, <span lang=\"la\">līberum</span>, <span lang=\"la\">sēnum</span>. Quotations follow the rule, since the macrons are ours.",
+    "date": "2026-12-02",
+    "by": "Jack",
+    "status": "current",
+    "html": "Lewis &amp; Short prints <span lang=\"la\">sēstertiūm</span>, <span lang=\"la\">deūm</span>, <span lang=\"la\">nummūm</span>, <span lang=\"la\">dīvūm</span>, and <span lang=\"la\">duūm</span> in its articles and quotations, but not throughout: its article on <span lang=\"la\">deus</span> gives the genitive plural as “<span lang=\"la\">deōrum</span> and <span lang=\"la\">deum</span>”, and the old spelling <span lang=\"la\">dīvom</span> beside <span lang=\"la\">dīvum</span>. De Vaan, who marks every long vowel, prints the ending short: <span lang=\"la\">deōrum, deum</span> (167, s.v. <span lang=\"la\">deus</span>), <span lang=\"la\">socium</span> (569, s.v. <span lang=\"la\">socius</span>), <span lang=\"la\">armum</span> (54, s.v. <span lang=\"la\">arma</span>). The ending is the old genitive plural in -om, which the spelling <span lang=\"la\">dīvom</span> keeps.",
+    "forms": [
+      "sēstertium",
+      "deum",
+      "nummum",
+      "dīvum"
+    ]
+  },
+  {
+    "id": "utriusque",
+    "kind": "quantity",
+    "title": "utriusque with a short i",
+    "decision": "Write the genitive of <span lang=\"la\">uterque</span> as <span lang=\"la\">utriusque</span>, with a short i. This ruling does not decide <span lang=\"la\">utrīus</span>, <span lang=\"la\">alterīus</span>, and the like.",
+    "date": "2026-12-02",
+    "by": "Jack",
+    "status": "current",
+    "html": "Lewis &amp; Short, s.v. <span lang=\"la\">uterque</span>: “gen. sing. utriusque, always with ĭ”, citing Plautus, Lucretius, Catullus, Horace, and Ovid. Horace’s <span lang=\"la\">docte sermōnēs utriusque linguae</span> (C. 3.8.5) scans only with a short i, in the sixth syllable of a Sapphic line. Seven entries had written <span lang=\"la\">utrīusque</span>.",
+    "forms": [
+      "utriusque"
     ]
   }
 ]

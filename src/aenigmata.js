@@ -108,13 +108,16 @@ function goOn() {
   return true;
 }
 
-function drawLines(r, linked) {
+/* Every word of the lines is a link to its page, before the riddle is answered as after (Jack, 3 December
+   2026: "Velim ut omnia verba in aenigmatīs vincula sint"): a word looked up while guessing is the point
+   of the game. Until then no word was linked before the answer, lest a page give it away; the builder's
+   check found no word whose page lists the answer's entry or its family. */
+function drawLines(r) {
   $verse.textContent = '';
   r.lines.forEach(pieces => {
     const p = document.createElement('p');
     pieces.forEach(piece => {
       if (typeof piece === 'string') { p.appendChild(document.createTextNode(piece)); return; }
-      if (!linked) { p.appendChild(document.createTextNode(piece[0])); return; }
       const a = document.createElement('a');
       a.href = 'l/' + piece[1] + '.html?ex=aenigmata&ad=' + r.n;
       a.textContent = piece[0];
@@ -144,7 +147,7 @@ function show(r, fresh) {
     $answer.className = view;
   }
   el('eyebrow').textContent = T.la.eyebrow(r.n);
-  drawLines(r, view !== 'open');
+  drawLines(r);
   paint();
   drawList();
   try { history.replaceState(null, '', '#' + r.n); } catch (e) {}
@@ -237,7 +240,7 @@ function finish(how) {
   $answer.lang = 'la';
   $answer.className = how;
   $pattern.textContent = '';
-  drawLines(current, true);
+  drawLines(current);
   setMessage(how === 'right' ? 'right' : 'shownMsg', how === 'right' ? 'good' : '');
   paint();
   drawList();

@@ -43,7 +43,9 @@ DIAERESIS = '̈'
 VOWELS = set('aeiouy')
 MUTES = set('pbtdcgf')
 LIQUIDS = set('lr')
-WORD = re.compile(r"[A-Za-zĀāĒēĪīŌōŪūȲȳËëÏï]+")
+# The breve letters are short vowels marked as short: the house writes them where the metre shortens a vowel the
+# dictionary has long (afferŏ for afferō; Jack, 30 November 2026). They scan as the bare vowel does.
+WORD = re.compile(r"[A-Za-zĀāĒēĪīŌōŪūȲȳËëÏïĂăĔĕĬĭŎŏŬŭ]+")
 MONOSYLLABLES = {'cui': [('ui', True)], 'huic': [('ui', True)]}   # cui, huic: one long syllable in verse
 
 

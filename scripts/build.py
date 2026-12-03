@@ -4119,13 +4119,17 @@ def picture_description(data):
 
 # ---- Aenigmata (29 November 2026): the riddles of Symphosius. Everything of this game in the builder
 # stands between this line and fill. ----
-AENIGMATA_FIELDS = {'n', 'pl', 'title', 'answer', 'accept', 'english', 'lines', 'translation', 'record', 'note', 'scansion', 'licence'}
+AENIGMATA_FIELDS = {'n', 'pl', 'title', 'answer', 'accept', 'english', 'lines', 'translation', 'record', 'note', 'scansion', 'licence', 'links'}
 AENIGMATA_REQUIRED = ('n', 'title', 'answer', 'accept', 'english', 'lines', 'translation')
 # A licence is only what no spelling shows: a syllable lengthened in arsis at the caesura, and hiatus. A vowel
-# the metre has short where the dictionary has it long is written short, and declared under scansion.
+# the metre has short where the dictionary has it long is written short, with a breve, and declared under
+# scansion (Jack, 30 November 2026, on riddle 4, where affero, pando, claudo, and servo stood without a mark
+# and read as slips: "Apices desunt in verbis"; offered the macrons back, the breve, or a warning under the
+# riddle, he chose the breve: "mālō brevēs signīs indicātās"). A breve stands nowhere else.
 AENIGMATA_LICENCES = ('lengthening', 'hiatus')
 # Latin letters with macrons (and the diaeresis of āëra), and ordinary punctuation: nothing else in a line.
-AENIGMATA_LINE = re.compile(r"[A-Za-zĀāĒēĪīŌōŪūȲȳËëÏï ,.;:!?’'“”‘()…—–-]+")
+AENIGMATA_LINE = re.compile(r"[A-Za-zĀāĒēĪīŌōŪūȲȳËëÏïĂăĔĕĬĭŎŏŬŭ ,.;:!?’'“”‘()…—–-]+")
+AENIGMATA_BREVES = 'ĂăĔĕĬĭŎŏŬŭ'
 
 
 def aenigmata_riddles(root):
@@ -4168,18 +4172,41 @@ def aenigmata_riddles(root):
             require(item['word'] in re.findall(r"[^\W\d_]+", lines[item['line'] - 1]), f'{where}: the word {item["word"]!r} is not in line {item["line"]}')
             require(item['word'] != item['dictionary'] and bare_key(item['word']) == bare_key(item['dictionary']),
                     f'{where}: {item["word"]!r} and {item["dictionary"]!r} must differ only in their macrons')
+            require(sum(c in AENIGMATA_BREVES for c in item['word']) == 1,
+                    f'{where}: {item["word"]!r} must carry one breve, on the vowel the metre has short against {item["dictionary"]!r}')
+        for item in riddle.get('links', []):
+            require(isinstance(item, dict) and {'line', 'word', 'head'} <= set(item) <= {'line', 'word', 'head', 'why'}
+                    and item['line'] in (1, 2, 3) and isinstance(item['head'], str) and item['head']
+                    and isinstance(item.get('why', 'x'), str) and item.get('why', 'x'),
+                    f'{where}: a choice of link needs line, word, head, and, where the linker finds the form under no word, why')
+            require(item['word'] in re.findall(r"[^\W\d_]+", lines[item['line'] - 1]), f'{where}: the linked word {item["word"]!r} is not in line {item["line"]}')
+        require(len({(c['line'], c['word']) for c in riddle.get('links', [])}) == len(riddle.get('links', [])), f'{where}: a word is chosen twice in links')
+        declared = [item['word'] for item in riddle.get('scansion', [])]
+        for line in lines:
+            for word in re.findall(r"[^\W\d_]+", line):
+                require(not any(c in AENIGMATA_BREVES for c in word) or word in declared,
+                        f'{where}: {word!r} has a breve and is not declared under scansion')
         require(not riddle.get('scansion') or riddle.get('note'), f'{where}: a departure from the dictionary is said in the note')
         require('note' not in riddle or (isinstance(riddle['note'], str) and riddle['note']), f'{where}: an empty note')
     return data
 
 
-def aenigmata_pieces(line, departures, site):
-    """A line as pieces, each linked word as [word, slug]. A word written as the metre has it (pando for
-    pandō) is linked by its dictionary spelling, which the linker reads, and printed as the line has it."""
+def aenigmata_pieces(line, departures, site, choices=(), where='data/aenigmata.json', unlinked=None):
+    """A line as pieces, each word as [word, slug]: every word of a riddle leads to its page (Jack,
+    3 December 2026: "Velim ut omnia verba in aenigmatīs vincula sint"). A word written as the metre has
+    it (pandŏ for pandō) is linked by its dictionary spelling, which the linker reads, and printed as the
+    line has it. The linker links what it can choose safely; a word it cannot choose (clausās: claudō or
+    clausus), or chooses wrongly, is linked by a choice made by hand in the riddle's `links`, read in the
+    line: its `head` must be one of the words the linker finds for the form, and a form the linker finds
+    under no word (rabiē, the spelling cēspite) needs a `why`. The builder refuses a choice that is not
+    used and a choice the linker makes itself; a word left unlinked is printed as a warning and added to
+    `unlinked`, and the tests refuse it."""
     for item in departures:
-        line_dictionary = re.sub(r'(?<![^\W\d_])' + re.escape(item['word']) + r'(?![^\W\d_])', item['dictionary'], line, count=1)
-        line = line_dictionary
+        line = re.sub(r'(?<![^\W\d_])' + re.escape(item['word']) + r'(?![^\W\d_])', item['dictionary'], line, count=1)
     pending = [(item['dictionary'], item['word']) for item in departures]
+    chosen = {item['word']: item for item in choices}
+    unlinked = [] if unlinked is None else unlinked
+    used = set()
     pieces = []
     for piece, state, head in latin_words(line, site['forms']):
         shown = piece
@@ -4188,9 +4215,42 @@ def aenigmata_pieces(line, departures, site):
                 shown = written
                 del pending[k]
                 break
-        pieces.append([shown, site['words'][head]['slug']] if state == 'linked' else shown)
-    require(not pending, f'data/aenigmata.json: {pending} not found when linking')
+        if not state:
+            pieces.append(piece)
+            continue
+        choice = chosen.get(shown)
+        if choice:
+            used.add(shown)
+            pick = choice['head']
+            require(pick in site['words'], f'{where}: {shown!r} is linked to {pick!r}, which is no word of the lexicon')
+            found = aenigmata_candidates(piece, site['forms'])
+            if found:
+                require(pick in found, f'{where}: {shown!r} is no form of {pick!r} (the linker finds {sorted(found)})')
+                require(not (state == 'linked' and head == pick), f'{where}: the linker links {shown!r} to {pick!r} itself; drop the choice')
+            else:
+                require(choice.get('why'), f'{where}: the linker finds {shown!r} under no word, so the choice of {pick!r} needs a why')
+            head = pick
+        elif state != 'linked':
+            unlinked.append(f'{where}: {shown}')     # the tests require none (test_aenigmata); a copy of the data
+            pieces.append(shown)                     # without the frequency list links less, and must still build
+            continue
+        pieces.append([shown, site['words'][head]['slug']])
+    require(not pending, f'{where}: {pending} not found when linking')
+    require(used == set(chosen), f'{where}: links not used: {sorted(set(chosen) - used)}')
     return pieces
+
+
+def aenigmata_candidates(word, forms):
+    """The words the linker finds for a form, as it is written or without an enclitic (Saeptaque)."""
+    found = forms.candidates(word)
+    if not found:
+        bare = bare_key(word)
+        for enclitic in _ENCLITICS:
+            if bare.endswith(enclitic) and len(bare) > len(enclitic) + 1:
+                found = forms.candidates(form_key(word)[:-len(enclitic)])
+                if found:
+                    break
+    return set(found)
 
 
 def aenigmata_data(root, site):
@@ -4199,7 +4259,7 @@ def aenigmata_data(root, site):
     page, and the entry of its answer where the lexicon has one whose Latin is the answer's word. The
     builder refuses a record that does not exist or whose Latin is another word."""
     data = aenigmata_riddles(root)
-    out = []
+    out, unlinked = [], []
     for riddle in data['riddles']:
         where = f'data/aenigmata.json: riddle {riddle["n"]}'
         item = {key: riddle[key] for key in ('n', 'pl', 'title', 'answer', 'accept', 'english', 'translation', 'note') if key in riddle}
@@ -4210,9 +4270,12 @@ def aenigmata_data(root, site):
             wanted = [term_head(riddle['answer'])] + [term_head(a) for a in riddle['accept']]
             require(any(head in heads for head in wanted), f'{where}: the record {riddle["record"]!r} is not of the word {wanted[0]!r} (it has {sorted(heads)})')
             item['record'] = riddle['record']
-        item['lines'] = [aenigmata_pieces(line, [d for d in riddle.get('scansion', []) if d['line'] == i], site)
+        item['lines'] = [aenigmata_pieces(line, [d for d in riddle.get('scansion', []) if d['line'] == i], site,
+                                          [c for c in riddle.get('links', []) if c['line'] == i], f'{where}, line {i}', unlinked)
                          for i, line in enumerate(riddle['lines'], 1)]
         out.append(item)
+    if unlinked:
+        print(f'Aenigmata: {len(unlinked)} words not linked; choose them in the riddles\' links: ' + '; '.join(unlinked[:5]))
     payload = {'sources': [source['cite'] for source in data['sources']], 'riddles': out}
     return ('// Generated by scripts/build.py from data/aenigmata.json. Do not edit.\n'
             'window.lexiconAenigmata = ' + json.dumps(payload, ensure_ascii=False, separators=(',', ':')) + ';\n')

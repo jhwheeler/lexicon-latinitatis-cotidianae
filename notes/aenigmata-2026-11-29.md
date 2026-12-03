@@ -63,9 +63,9 @@ the riddle (`aenigmata.html#16`). 44 riddles are in, of the 100.
   second press (no dialog box).
 - **Order**: the riddles not yet done come first, in the edition's order; the page opens on the first
   riddle neither solved nor shown, unless the address names one. No shuffle switch.
-- **The links in the lines** are shown only after the riddle is answered or shown, as the brief asks. They
-  are made by the builder's own rules (`latin_words`, `FormIndex.resolve` and `choose`), unchanged; 797 of
-  the 928 words of the 132 lines are linked.
+- **The links in the lines** were shown only after the riddle was answered or shown, as the brief asked,
+  and made by the builder's own rules alone; 797 of the 928 words of the 132 lines were linked. Since
+  3 December 2026 every word is linked, before the answer as after: see `aenigmata-links-2026-12-03.md`.
 - **The interface's Latin**, marked in `src/aenigmata.js` as Claude's, for Jack's review: *Quid sum?*,
   *Respōnsum*, *Adjuvā*, *Anglicē*, *Sententia*, *Nota*, *Omnia aenigmata*, *Dēnuō incipe*, *Iterum preme ut
   omnia dēleās*, *Textus*, *Solūta: 3 ex 44*, *Rēctē!*, *Nōndum. Iterum temptā.*, *Verbum rēctum est, apicēs
@@ -203,3 +203,13 @@ are ours, every one checked against the metre by `scripts/check_hexameter.py`, a
   hint is *Indicium*, as in Verbum deest; the page's line of sources no longer names files and addresses
   (they are here, above). Left for Jack to judge: at 390 pixels most verses wrap onto a second line
   (the hanging indent shows it); a smaller face would keep more lines whole.
+
+## The breve (30 November 2026)
+
+Jack, on riddle 4 as the page showed it (*affero*, *Pando*, *claudo*, *Servo* with no mark): "Apices desunt
+in verbis". The bare short vowels read as slips, since the note that explains them is shown only after the
+answer. Offered the macrons back (with the note saying that the metre shortens), a breve, or a warning
+under the riddle, he chose the breve: "mālō brevēs signīs indicātās". All 35 departures now carry one
+(34 a final *-ŏ*, and *prŏfēcī* in riddle 16), in the lines, in `scansion`, and in the notes; the checker
+reads a breve as the bare short vowel; the builder refuses a breve in a word that is not declared and a
+declared word without one. The lexicon's face has the breve letters.

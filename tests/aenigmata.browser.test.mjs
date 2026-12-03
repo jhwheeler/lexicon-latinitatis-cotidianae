@@ -46,16 +46,17 @@ after(async () => { await browser?.close(); server?.kill(); });
 
 const answer = async text => { await page.locator('#answer').fill(text); await page.locator('#check').click(); };
 
-test('the first riddle opens with its number in Roman numerals, three lines, and no answer or links', async () => {
+test('the first riddle opens with its number in Roman numerals, three lines, no answer, and every word linked', async () => {
   assert.match(await page.locator('#eyebrow').textContent(), /^Aenigma [IVXLC]+$/);
   assert.equal(await page.locator('#verse p').count(), 3);
-  assert.equal(await page.locator('#verse a').count(), 0, 'no word is linked before the riddle is answered');
+  const words = first.lines.join(' ').match(/\p{L}+/gu).length;
+  assert.equal(await page.locator('#verse a').count(), words, 'every word is linked before the riddle is answered');
   assert.equal(await page.locator('#solution').isVisible(), false);
   assert.equal(page.url().endsWith('#' + first.n), true);
   assert.equal(await page.locator('html').getAttribute('lang'), 'la');
 });
 
-test('a riddle answered without macrons is right and is shown with them; its words are then linked', async () => {
+test('a riddle answered without macrons is right and is shown with them; its words stay linked', async () => {
   await page.goto(pageUrl('aenigmata.html#' + withMacron.n));
   await page.locator('#answer').fill(bare(head(withMacron.answer)).toUpperCase());
   await page.locator('#answer').press('Enter');
@@ -65,7 +66,7 @@ test('a riddle answered without macrons is right and is shown with them; its wor
   assert.equal(await page.locator('#solution').isVisible(), true);
   assert.equal(await page.locator('#sol-form').textContent(), withMacron.answer);
   assert.equal(await page.locator('#sol-tr').textContent(), withMacron.translation);
-  assert.ok(await page.locator('#verse a').count() > 0, 'the words of the lines are linked once it is answered');
+  assert.ok(await page.locator('#verse a').count() > 0, 'the words of the lines are still linked once it is answered');
   assert.match(await page.locator('#verse a').first().getAttribute('href'), /^l\/[^/]+\.html\?ex=aenigmata&ad=\d+$/);
 });
 

@@ -12,7 +12,7 @@
   "domain": "verba",
   "terms": [
     {
-      "latin": "dēlēctus (dīlēctus), dēlēctūs m.",
+      "latin": "dīlēctus (dēlēctus), dīlēctūs m.",
       "status": "recommended",
       "period": "classical",
       "gloss": "a choosing, a careful selection; discernment",
@@ -20,7 +20,10 @@
         "Caesar in Cic. Brut. 253: <span lang=\"la\">verbōrum dīlēctum orīginem esse ēloquentiae</span>",
         "Cic. Off. 1.49: <span lang=\"la\">acceptōrum autem beneficiōrum sunt dīlēctūs habendī</span>"
       ],
-      "comment": "Lewis &amp; Short gives both spellings (<span lang=\"la\">dīlēctus</span> in many editions, after the best manuscripts); <span lang=\"la\">sine dēlēctū</span>, without discrimination. Also the levy of soldiers. Making a choice is usually the verb, <span lang=\"la\">ēligere</span> (see choose)."
+      "comment": "The same word as the levy (<span lang=\"la\">dīlēctum habēre</span>). <span lang=\"la\">sine dīlēctū</span>, without discrimination. Making a choice is usually the verb, <span lang=\"la\">ēligere</span> (see choose).",
+      "notes": [
+        "dilectus"
+      ]
     },
     {
       "latin": "ēlēctiō, ēlēctiōnis f.",
@@ -46,6 +49,15 @@
       "source": "Cic. Off. 1.49"
     }
   ],
+  "notes": {
+    "dilectus": {
+      "form": "<span lang=\"la\">dīlēctus</span>",
+      "claim": "dī- first, dē- in brackets",
+      "against": "Lewis &amp; Short <span lang=\"la\">dēlēctus</span> or <span lang=\"la\">dīlēctus</span>, quoting <span lang=\"la\">dēlēctus</span>",
+      "html": "The modern editions of Cicero print <span lang=\"la\">dīlēctus</span> in this sense: Miller at Off. 1.49 (<span lang=\"la\">acceptōrum autem beneficiōrum sunt dīlēctūs habendī</span>), Wilkins at Brut. 253 and De or. 3.150, Schiche at Fin. 5.90.",
+      "ruling": "dilectus"
+    }
+  },
   "related": [
     "choose",
     "choice",

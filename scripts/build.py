@@ -2650,8 +2650,16 @@ def render_concept_page(record, site, categories):
                       scripts=('review',))
 
 
+def was_record(old):
+    """Whether a replaced ID was a record's, with a page of its own at c/<id>.html. The IDs and anchors
+    of the old grouped cards (entry-550, smoothie-111, libelli-213) end in a number; they were places
+    on the old single page, which assets/legacy.js still leads on from, and never had a page. No
+    record's ID ends in a number."""
+    return not re.search(r'-\d+$', old)
+
+
 def replaced_page(old, record):
-    """c/<old>.html for an ID the record replaces (a record merged into it or renamed: spot-on into
+    """c/<old>.html for a record's ID the record replaces (a record merged into it or renamed: spot-on into
     hit-the-nail-on-the-head), so that a link from outside to the old address still lands. The site
     is on GitHub Pages, with no redirects on the server: a refresh that needs no script, the record's
     page as the canonical address, and a sentence with the link. Marked noindex, and listed nowhere:
@@ -4430,7 +4438,7 @@ def build_site(root=ROOT):
         'header': site_header(''), 'footer': site_footer('')})
     for key, record in sorted(site['records'].items()):
         outputs[f'c/{key}.html'] = render_concept_page(record, site, site['categories'])
-        outputs.update({f'c/{old}.html': replaced_page(old, record) for old in record.get('replaces', [])})
+        outputs.update({f'c/{old}.html': replaced_page(old, record) for old in record.get('replaces', []) if was_record(old)})
     for head, info in sorted(site['words'].items(), key=lambda item: item[1]['slug']):
         outputs[f'l/{info["slug"]}.html'] = render_word_page(head, info, site)
     outputs['practice.html'] = fill(root / 'src/practice.html', {

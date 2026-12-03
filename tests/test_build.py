@@ -434,9 +434,12 @@ class BuildTests(unittest.TestCase):
 
     def test_replaced_ids_lead_to_their_record(self):
         records = [self.read(f'data/concepts/{p.name}') for p in sorted((self.root / 'data/concepts').glob('*.json'))]
-        record = next(r for r in records if r.get('replaces'))
-        old, key = record['replaces'][0], record['id']
+        # A record's old ID gets a page; the anchor of an old grouped card (it ends in a number) never had one.
+        record = next(r for r in records if any(builder.was_record(old) for old in r.get('replaces', [])))
+        old, key = next(old for old in record['replaces'] if builder.was_record(old)), record['id']
+        card = next(old for r in records for old in r.get('replaces', []) if not builder.was_record(old))
         outputs = builder.build_site(self.root)
+        self.assertNotIn(f'c/{card}.html', outputs)
         page = outputs[f'c/{old}.html']
         self.assertIn('<meta name="robots" content="noindex">', page)
         self.assertIn(f'<meta http-equiv="refresh" content="0; url={key}.html">', page)

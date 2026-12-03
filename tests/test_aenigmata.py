@@ -149,7 +149,7 @@ class AenigmataBuildTest(unittest.TestCase):
         script = builder.aenigmata_data(ROOT, cls.site)
         cls.payload = json.loads(script[script.index('=') + 1:].strip().rstrip(';'))
 
-    def test_the_data_script_has_every_riddle_with_its_words_linked_by_the_builders_rules(self):
+    def test_the_data_script_has_every_riddle_with_every_word_linked(self):
         self.assertEqual([r['n'] for r in self.payload['riddles']], [r['n'] for r in RIDDLES])
         linked = 0
         for riddle, source in zip(self.payload['riddles'], RIDDLES):
@@ -162,15 +162,49 @@ class AenigmataBuildTest(unittest.TestCase):
                     # a word written as the metre has it links as its dictionary spelling would
                     if self.site['forms'].resolve(dictionary)[1] == 'linked':
                         self.assertIn(written, linked_words, f'{written} lost its link')
+                chosen = {c['word']: c['head'] for c in source.get('links', []) if c['line'] == i}
                 for piece in pieces:
+                    # every word is linked (Jack, 3 December 2026): by the linker's own rules, or by the
+                    # choice made by hand in the riddle's links
+                    self.assertIsInstance(piece, str if not re.search(r'[^\W\d_]', piece if isinstance(piece, str) else piece[0]) else list)
                     if isinstance(piece, list):
                         linked += 1
                         word, slug = piece
-                        head, state = self.site['forms'].resolve(spelt.get(word, word))
-                        self.assertEqual(state, 'linked')
+                        if word in chosen:
+                            head = chosen[word]
+                        else:
+                            head, state = self.site['forms'].resolve(spelt.get(word, word))
+                            self.assertEqual(state, 'linked')
                         self.assertEqual(self.site['words'][head]['slug'], slug)
-        self.assertGreater(linked, 100)
+        self.assertEqual(linked, sum(len(re.findall(r'[^\W\d_]+', line)) for r in RIDDLES for line in r['lines']))
         self.assertEqual(len(self.payload['sources']), 2)
+
+    def test_a_word_the_linker_cannot_choose_is_linked_by_a_choice_read_in_the_line(self):
+        by_n = {r['n']: r for r in RIDDLES}
+        def pieces(n, i, choices):
+            r = by_n[n]
+            departures = [d for d in r.get('scansion', []) if d['line'] == i]
+            return builder.aenigmata_pieces(r['lines'][i - 1], departures, self.site, choices)
+        own = [c for c in by_n[4].get('links', []) if c['line'] == 2]
+        self.assertIn(['clausās', self.site['words']['claudō']['slug']], pieces(4, 2, own))
+        cases = [
+            ('no choice', [c for c in own if c['word'] != 'clausās'], 'is not linked'),
+            ('a word the form is not of', [c for c in own if c['word'] != 'clausās'] + [{'line': 2, 'word': 'clausās', 'head': 'vīvō'}], 'is no form of'),
+            ('no word of the lexicon', [c for c in own if c['word'] != 'clausās'] + [{'line': 2, 'word': 'clausās', 'head': 'clausāre'}], 'no word of the lexicon'),
+            ('a choice the linker makes itself', own + [{'line': 2, 'word': 'domōs', 'head': 'domus'}], 'itself'),
+            ('a choice not used', own + [{'line': 2, 'word': 'nusquam', 'head': 'domus'}], 'not used'),
+        ]
+        for name, choices, message in cases:
+            with self.subTest(case=name), self.assertRaises(ValueError) as raised:
+                pieces(4, 2, choices)
+            self.assertIn(message, str(raised.exception))
+        # a form the linker finds under no word needs a why
+        rabie = [dict(c) for c in by_n[33]['links'] if c['word'] == 'rabiē']
+        self.assertTrue(rabie and rabie[0].get('why'))
+        rabie[0].pop('why')
+        with self.assertRaises(ValueError) as raised:
+            pieces(33, 3, rabie)
+        self.assertIn('needs a why', str(raised.exception))
 
     def test_the_builder_refuses_a_malformed_riddle(self):
         cases = [

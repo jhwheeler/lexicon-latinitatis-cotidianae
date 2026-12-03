@@ -63,9 +63,9 @@ the riddle (`aenigmata.html#16`). 44 riddles are in, of the 100.
   second press (no dialog box).
 - **Order**: the riddles not yet done come first, in the edition's order; the page opens on the first
   riddle neither solved nor shown, unless the address names one. No shuffle switch.
-- **The links in the lines** are shown only after the riddle is answered or shown, as the brief asks. They
-  are made by the builder's own rules (`latin_words`, `FormIndex.resolve` and `choose`), unchanged; 797 of
-  the 928 words of the 132 lines are linked.
+- **The links in the lines** were shown only after the riddle was answered or shown, as the brief asked,
+  and made by the builder's own rules alone; 797 of the 928 words of the 132 lines were linked. Since
+  3 December 2026 every word is linked, before the answer as after: see `aenigmata-links-2026-12-03.md`.
 - **The interface's Latin**, marked in `src/aenigmata.js` as Claude's, for Jack's review: *Quid sum?*,
   *Respōnsum*, *Adjuvā*, *Anglicē*, *Sententia*, *Nota*, *Omnia aenigmata*, *Dēnuō incipe*, *Iterum preme ut
   omnia dēleās*, *Textus*, *Solūta: 3 ex 44*, *Rēctē!*, *Nōndum. Iterum temptā.*, *Verbum rēctum est, apicēs

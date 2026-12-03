@@ -415,6 +415,7 @@ class BuildTests(unittest.TestCase):
             'Invalid period': lambda r: r['terms'][0].update(period='ancient'),
             'Unknown related': lambda r: r.update(related=['no-such-concept']),
             'which still exists': lambda r: r.update(replaces=[self.card]),
+            'which is still a record': lambda r: r.update(replaces=['soap']),
             'Unknown fields': lambda r: r.update(lattin='x'),
             'Invalid review': lambda r: r['review'].update(status='done'),
             'needs both form and claim': lambda r: r['notes']['short-e'].pop('claim'),
@@ -430,6 +431,24 @@ class BuildTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, message):
                     builder.build_site(self.root)
         self.save_record(original)
+
+    def test_replaced_ids_lead_to_their_record(self):
+        records = [self.read(f'data/concepts/{p.name}') for p in sorted((self.root / 'data/concepts').glob('*.json'))]
+        # A record's old ID gets a page; the anchor of an old grouped card (it ends in a number) never had one.
+        record = next(r for r in records if any(builder.was_record(old) for old in r.get('replaces', [])))
+        old, key = next(old for old in record['replaces'] if builder.was_record(old)), record['id']
+        card = next(old for r in records for old in r.get('replaces', []) if not builder.was_record(old))
+        outputs = builder.build_site(self.root)
+        self.assertNotIn(f'c/{card}.html', outputs)
+        page = outputs[f'c/{old}.html']
+        self.assertIn('<meta name="robots" content="noindex">', page)
+        self.assertIn(f'<meta http-equiv="refresh" content="0; url={key}.html">', page)
+        self.assertIn(f'<link rel="canonical" href="{builder.SITE_URL}c/{key}.html">', page)
+        self.assertIn(f'<a href="{key}.html">', page)
+        self.assertIn('<html lang="en"', page)
+        self.assertNotIn(f'c/{old}.html', outputs['sitemap.xml'])
+        self.assertNotIn(f'c/{old}.html', outputs['assets/search-data.js'])
+        self.assertNotIn(f'c/{old}.html', outputs['sw.js'])
 
     def test_grammar_is_read_from_the_dictionary_form(self):
         cases = {'caccabus (cacabus), caccabī m.': 'noun, second declension', 'rādula, rādulae f.': 'noun, first declension',

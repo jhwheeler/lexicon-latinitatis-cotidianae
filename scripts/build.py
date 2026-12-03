@@ -737,6 +737,9 @@ def load_records(root, categories, legacy, rulings):
         headwords[key] = record['id']
     replaced = [old for r in records.values() for old in r.get('replaces', [])]
     require(len(replaced) == len(set(replaced)), 'An old entry is replaced by two concepts')
+    # A replaced ID gets a page that leads to its record (replaced_page), so it cannot be a live record's too.
+    live = sorted(set(replaced) & set(records))
+    require(not live, f'A record replaces {", ".join(live)}, which is still a record')
     for record in records.values():
         for target in record.get('related', []):
             require(target in records or target in legacy, f'Unknown related target in concept {record["id"]}: {target}')
@@ -2647,6 +2650,30 @@ def render_concept_page(record, site, categories):
                       scripts=('review',))
 
 
+def was_record(old):
+    """Whether a replaced ID was a record's, with a page of its own at c/<id>.html. The IDs and anchors
+    of the old grouped cards (entry-550, smoothie-111, libelli-213) end in a number; they were places
+    on the old single page, which assets/legacy.js still leads on from, and never had a page. No
+    record's ID ends in a number."""
+    return not re.search(r'-\d+$', old)
+
+
+def replaced_page(old, record):
+    """c/<old>.html for a record's ID the record replaces (a record merged into it or renamed: spot-on into
+    hit-the-nail-on-the-head), so that a link from outside to the old address still lands. The site
+    is on GitHub Pages, with no redirects on the server: a refresh that needs no script, the record's
+    page as the canonical address, and a sentence with the link. Marked noindex, and listed nowhere:
+    not in the sitemap, the search, the lists, the practice, or what the service worker saves."""
+    key = record['id']
+    english = record['english'] + (f' ({record["sense"]})' if 'sense' in record else '')
+    body = (f'<h1 class="hw">Moved</h1>\n<p>This entry is now <a href="{key}.html">{escape(english)}</a>.</p>')
+    page = page_shell(f'{english} · {SITE_NAME}', f'This entry is now “{english}”.', f'c/{key}.html', '../', body)
+    head = '<meta charset="utf-8">\n'
+    require(head in page, 'The page shell has no charset line')
+    return page.replace(head, head + '<meta name="robots" content="noindex">\n'
+                        f'<meta http-equiv="refresh" content="0; url={key}.html">\n', 1)
+
+
 def word_homographs(uses):
     """The words that share a head, each as (the term whose dictionary form stands for it, its
     uses): volō, velle beside volō, volāre; frōns, frondis beside frōns, frontis; the noun medicus
@@ -4411,6 +4438,7 @@ def build_site(root=ROOT):
         'header': site_header(''), 'footer': site_footer('')})
     for key, record in sorted(site['records'].items()):
         outputs[f'c/{key}.html'] = render_concept_page(record, site, site['categories'])
+        outputs.update({f'c/{old}.html': replaced_page(old, record) for old in record.get('replaces', []) if was_record(old)})
     for head, info in sorted(site['words'].items(), key=lambda item: item[1]['slug']):
         outputs[f'l/{info["slug"]}.html'] = render_word_page(head, info, site)
     outputs['practice.html'] = fill(root / 'src/practice.html', {

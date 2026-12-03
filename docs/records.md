@@ -2,7 +2,7 @@
 
 The lexicon has **one record per concept**: one sense of an English word, with every Latin form for it. The first 23 records (8 November 2026) were a pilot converted from four grouped entries; by 9 November every grouped topic card (`data/entries/`, see `data-format.md`) had been converted, batch by batch, into records that stay drafts until a person has read them. New words go in as records.
 
-The builder renders each record as a page of its own at `c/<id>.html`; lists it, with its leading Latin, on its category's page (`k/<domain>.html`, and on the pages of any categories in `also_under`) and in `words.html`; indexes it for the search (`assets/search-data.js`); shows it on `rulings.html` under each ruling its notes cite; and lists it on the page of each Latin word it uses (`l/<word>.html`, below), which `latin.html` lists in turn. `how-we-decide.html` states the general rules and links to the rulings page, and back. `sitemap.xml` lists every page.
+The builder renders each record as a page of its own at `c/<id>.html`; lists it, with its leading Latin, on its category's page (`k/<domain>.html`, and on the pages of any categories in `also_under`) and in `words.html`; indexes it for the search (`assets/search-data.js`); shows it on `rulings.html` under each ruling its notes cite; and lists it on the page of each Latin word it uses (`l/<word>.html`, below), which `latin.html` lists in turn. `how-we-decide.html` states the general rules and links to the rulings page, and back. `sitemap.xml` lists every page but those left at the addresses of replaced IDs (see `replaces`, below).
 
 ## A record: `data/concepts/<id>.json`
 
@@ -48,7 +48,7 @@ The builder renders each record as a page of its own at `c/<id>.html`; lists it,
 | `related` | no | other concept IDs (or the ID of a grouped card, should one remain) |
 | `sources` | yes | the lines of “Sources”, in rich text: citations only, each work once, no standing notes (see below); an empty list where there is nothing to cite |
 | `review` | yes | `status` (`draft` or `reviewed`), `date` (YYYY-MM-DD), `by` |
-| `replaces` | no | IDs and anchors of grouped entries this record absorbs; they stay valid links |
+| `replaces` | no | IDs and anchors of grouped entries, or IDs of records merged into this one or renamed, that this record absorbs; they stay valid links. For each that was a record's ID (the IDs and anchors of the old grouped cards end in a number and never had a page), the builder writes `c/<old id>.html`, a page marked noindex that leads to this record's page without needing scripts (a refresh, the canonical link, and a sentence with the link) and is listed nowhere; it refuses an ID that is still a record's or that two records claim |
 
 A **term** has `latin` (lemma with genitive and gender, or principal parts), `status` (`recommended`, `alternative`, `avoid`), `period` (`classical`, `post-classical`, `late`, `medieval`, `renaissance`, `modern`, `ours`), and optionally `gloss` (English, if narrower than the headword), `grammar` (see below), `register` (rich text, in the house’s Latin labels), `evidence` (a list of citations in rich text: “Traupman 50”, “M-O s.v. swimming”, “Plin. NH 7.78”, with a quotation where it helps), `comment` (rich text), and `notes` (footnote keys).
 

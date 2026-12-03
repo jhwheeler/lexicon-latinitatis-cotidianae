@@ -9,7 +9,7 @@ Jack's ruling of 2 December: Terence is quoted and numbered after the Oxford tex
 - About 250 quotations were re-quoted because the words really differed (Parry's or Lewis & Short's reading against the edition's).
 - About 310 were respelled only, to the edition's forms (*quom, vostrī, maxumē, adloquī, inmodestus*, run-together *est* as *-st*). The edition's dropped final *s* (*eiu', Dāvo'*) is written out, as before; its run-together *es* is kept (*Frūgī homō's*, Ad. 959, like *gāneō's*, Heaut. 1034).
 - About 570 citations were renumbered to the continuous line numbers.
-- One reviewed record went back to draft: `own`. No other reviewed record was touched.
+- One reviewed record went back to draft: `own`. No other reviewed record was touched in this pass (the second pass, below, sent back `house`).
 - After the pass the script finds 1,673 quotations: 1,503 agree outright, and the 170 it still flags were each read against the text. They are its own false alarms: the dropped *s*, the editor's brackets (*sī[ve] ista uxor*), cuts we mark with an ellipsis, the house's *j* (*conjiciō, rejiciat*), words too few to find, and three misprints in the Latin Library's Adelphoe (*ueque* for *neque*, *hae* for *hāc*, *m* for *in*).
 
 ### Line numbers of the Adelphoe
@@ -477,6 +477,248 @@ Read with the section above: the Adelphoe numbers were settled afterwards as sai
 - data/senses/produco.json: Ter. Eun. 133–134 (was 1.2.54): ancillam prōdūxit, vēndidit (Lewis & Short's paraphrase) → pretium spērāns īlicō prōdūcit, vēndit (English: "hoping for a good price, he puts her up for sale at once and sells her"; mark dropped)
 - data/senses/resto.json: Ter. Ph. 85 (was 1.2.35): restābat aliud nihil, nisi … → restābat aliud nīl nisi oculōs pāscere (mark dropped)
 
+## Terence's places in act, scene, and line
+
+A second pass, by five agents, took the 194 citations of Terence in 175 files that still stood in Lewis & Short's act–scene–line form, most of them a bare place after a word. For each, the words Lewis & Short quote there were found in the Oxford text, and the citation now gives its line. A bare place keeps its "(Lewis & Short)" mark. One record keeps the old form on purpose: `favour-kindness` says how the dictionary cites the line ("as Ad. 2.3.1"). One reviewed record went back to draft, because a reference changed: `house`.
+
+### Words changed
+
+- data/senses/servitus.json: Ter. And. 36: apud mē jūsta et clēmēns servitūs → apud mē jūsta et clēmēns fuerit servitūs (the edition has *fuerit*; L&S's quotation left it out without marking the cut; this note carried no "(Lewis & Short)" mark)
+- data/concepts/popular.json: the comment's "Lewis & Short s.v. grātia" → "s.v. bene". L&S cites Eun. 5, 8, 61 (*gratiam habeo maximam*) under *bene*, not under *gratia*. This is a citation fix, not a change to the Latin.
+- data/concepts/favour-kindness.json: Hec. 390: hanc grātiam ut sibi dēs → hanc grātiam tē utī sibi dēs; "(Lewis & Short)" dropped; English "grant him this favour" → "grant her this favour" (sibi is Philumena, for whom her mother asks: "pro illa nunc rogat"; "him" was wrong before)
+- data/concepts/i-dont-feel-well.json: Eun. 328–329: fit mihi obviam īnfēlīciter (Lewis & Short's run-together, words from two speeches) → fit mī obviam … immō enimvērō īnfēlīciter
+- data/concepts/launch-bring-out.json: Eun. 134: ancillam prōdūxit, vēndidit (Lewis & Short's paraphrase) → prōdūcit, vēndit; "(old numbering)" and "(Lewis & Short)" dropped
+- data/concepts/recognize-acknowledge.json: Ad. 188: lēnō sum, fateor → lēnō sum, perniciēs commūnis, fateor, adulēscentium (Oxford's order; still shows fateor thrown into the sentence). The comment's final "(Lewis & Short)" was left in place, because it covers the whole comment's account of usage, not only this quotation
+- data/senses/opto.json: Eun. 1057: ā mē optātō, id optātum ferēs → ā mē optātō: id optātum auferēs
+- data/senses/quoad.json: Ph. 147–148: senem quoad exspectātis vestrum? → senem quoad exspectātis vostrum?
+- data/senses/simulo.json: And. 375: cūr simulat? → quor simulat?
+- feel-cold.json: Ter. Ad. 36: *nē ille alserit* (Lewis & Short) → *nē aut ille alserit* (the edition's words; mark dropped, Latin wrapped in a `lang="la"` span like the other evidence lines; somewhere.json already quotes the line this way)
+- senses/dedo.json (gloss): *Dāvō istuc dēdam negōtī* → *Dāvō ego istuc dēdam jam negōtī* (the Oxford text and L&S agree on this)
+- senses/praecipito.json (gloss): *hāc tē praecipitātō*, “dash off this way!” → *istāc praecipitātō*, “dash down that way!” (Oxford Ad. 575 reads *istac praecipitato*, with no *te*; L&S and Parry have *hac te praecipitato*)
+- data/concepts/tiny.json: And. 35: ā parvulō (Lewis & Short) → ā parvolō (the edition's spelling; the Lewis & Short mark dropped)
+- data/senses/placeo.json: Hec. 241: placita est condiciō → placitast condiciō (the edition's run-together form; still shows the perfect placitus sum)
+- data/concepts/poke.json: Hec. 467: the comment "Terence has the simple verb, latus fodere" → "Terence has the simple verb, nōlī fodere, don’t dig me in the side" (latus is not in the line; nōlī fodere is the edition's and L&S's words alike, so "by Lewis & Short" stays)
+
+### Evidence that no longer supported its word
+
+- im-done-for.json: *Nūllus sum!*. The record cited "Ter. Ph. 5.8.50 (Lewis & Short s.v. nūllus)", but L&S s.v. *nūllus* cites only Ph. 1, 4, 1 (*nullus es, Geta*, Ph. 179) and And. 3, 4, 20 (And. 599), and no L&S article cites Phorm. 5, 8, 50. In L&S's scene division (their 5.8 is Parry's 5.7: 5.8.93 = Ph. 986), 5.8.50 is Ph. 943, *sepultus sum*. *nullu' sum* stands one verse before, at Ph. 942. I replaced the place with "Ter. Ph. 942: *nūllus sum*", read today, and dropped the false L&S mark.
+- nonsense.json: *Aufer nūgās!*. The comment said "Terence has *Aufer!* alone, “stop it!” (Ad. 5.8.14, Lewis & Short)". The Oxford text at Ad. 937 (Parry 938) reads *Insanis: aufer te*, “take yourself off”, which no longer illustrates *auferre* as “drop, leave off”. I removed the clause, so the comment now reads only “*Auferre* here is “drop, leave off”.” Not my file and not changed: senses/aufero.json gives an absolute *Aufer!* “Stop it!” in its gloss and construction, presumably on the strength of this same passage. Whoever owns that table should check it.
+- data/concepts/so-what.json: Quid posteā? — the Oxford text at Eun. 793 has "quid tum postea?", not "quid postea?". Removed the place from Quid posteā? (it keeps Cic. Rosc. Am. 94 and Liv. 4.4) and added it to Quid tum posteā? in the same record as "Ter. Eun. 793: quid tum posteā?" (read in the edition, no mark).
+- data/senses/aufero.json (main session): the absolute *Aufer!*, "Stop it!", rested on Ad. 937 alone (Lewis & Short: *Īnsānīs? Aufer!*), where the Oxford text reads *aufer tē*. It was taken out of the gloss and the construction; *aufer nūgās* and the rest stand.
+
+### Left unsettled, or worth knowing
+
+- data/concepts/favour-kindness.json: the evidence line "Ter. Ad. 254: beneficium accipere (Lewis & Short, as Ad. 2.3.1)" was already in Oxford numbering, and the words are at Ad. 254. The "as Ad. 2.3.1" records Lewis & Short's own citation, in the way other records do ("as Fin. 1.7"), so I left it. Delete it if no old-style place should stand anywhere
+- data/concepts/obligation.json: "(Lewis & Short: officium suum facere, “to do one’s duty”)" is Lewis & Short's lemma phrase, attributed to them, and was left as it is. The Oxford text has "qui suom officium facit"
+
+### Every place renumbered
+
+#### Slice 00
+
+- data/concepts/abortion.json: Ter. Hec. 3.3.38 → 398 (dicam abortum esse)
+- data/concepts/away-off.json: Ter. Eun. 5.2.65 → 904 (quicquam dare ausim neque te servare: apage te)
+- data/concepts/bless-you.json: Ter. Ad. 5.7.20 → 917–918 (Di tibi, Demea, / bene faciant; Parry 918b–919)
+- data/concepts/change-clothes.json: Ter. Eun. 3.5.61 → 609 (muta vestem; ubi mutem / ubi mutes follow at 610, 612)
+- data/concepts/drop-everything.json: Ter. And. 2.5.1 → 412 (erus me relictis rebus iussit)
+- data/concepts/factory.json: Ter. Ad. 4.2.45 → 584 (est pistrilla, ei exaduorsum fabrica)
+- data/concepts/fondle.json: Ter. Heaut. 3.3.6 → 567 (atque eius amicam subigitare)
+- data/concepts/get-off-scot-free.json: Ter. Ad. 3.4.8 → 454 (haud sic auferent)
+- data/concepts/hello.json: Ter. And. 4.5.7 → 802 (o Mysis, salve! salvos sis, Crito)
+- data/concepts/however.json: Ter. And. 3.2.27 → 507 (sed nilo setius referetur; the edition writes the contracted *nilo*, the same word)
+- data/concepts/india.json: Ter. Eun. 3.1.23 → 413 (elephantis quem Indicis praefecerat)
+- data/concepts/last-final.json: Ter. And. 2.1.22 → 322 (hodie postremum me vides; quoted words match the edition, mark kept)
+- data/concepts/madness.json: Ter. Ad. 4.7.40 → 758 (hoscin mores! hanc dementiam!; Parry 759)
+- data/concepts/no-thank-you.json: Ter. Hec. 3.2.20 → 355 (quid es tam tristis? recte, mater)
+- data/concepts/nowhere.json: Ter. Ad. 2.2.38 → 246 (nusquam abeo; a comment)
+- data/concepts/opportunity.json: Ter. Eun. 3.5.58 → 604–606 (an ego occasionem … amitterem?)
+- data/concepts/popular.json: Ter. Eun. 5.8.61 → 1091 (gratiam habeo maxumam; a comment)
+- data/concepts/really.json: Ter. And. 5.3.4 → 875 (ain tandem, civis Glyceriumst?)
+- data/concepts/screw-sexual.json: Ter. Heaut. 3.3.6 → 567 (amicam subigitare)
+- data/concepts/somehow.json: Ter. Ph. 5.1.19 → 746 (id porro aliqua uxor mea rescisceret)
+- data/concepts/suitcase.json: Ter. Eun. 4.6.16 → 754 (in risco)
+- data/concepts/thats-enough.json: Ter. Heaut. 2.3.49 → 291 (reiectus neglegenter; pax; L&S's place starts at 290, capillus …, but *pax* stands in 291)
+- data/concepts/too-excessively.json: Ter. Heaut. 5.5.1 → 1045 (nimis graviter cruciat; a comment)
+- data/concepts/visible.json: Ter. Eun. 2.3.2 → 293 (illam e conspectu amisi meo; quoted words match, mark kept)
+- data/senses/assequor.json: Ter. Ph. 5.8.89 → 982 (adsequere, retine)
+- data/senses/comparo.json: Eun. 2.3.63 → 355 (quod donum huic dono contra conparet)
+- data/senses/edictum.json: Heaut. 4.1.10 → 623 (me advorsum edictum tuom)
+- data/senses/fallo.json: Ter. And. 3.2.24 → 505 (tibi verba censes. falso!)
+- data/senses/gratus.json: Ter. Heaut. 2.3.21 → 262 (tum quom gratum mi esse potuit nolui)
+- data/senses/miser.json: Eun. 5.2.7 → 846–847 (ita miserrimus / fui fugitando)
+- data/senses/operio.json: Ad. 2.1.28 → 182 (usque ad necem operiere loris)
+- data/senses/possum.json: Ter. Eun. 4.4.44 → 712–713 (possumne ego hodie ex te exsculpere / verum?)
+- data/senses/quiesco.json: And. 4.2.8 → 691 (quam facile potuerat quiesci)
+- data/senses/servitus.json: Ter. And. 1.1.9 → 36 (apud me iusta et clemens fuerit servitus)
+- data/senses/tu.json: Eun. 4.3.22 → 664 (tam infandum facinus, mea tu, ne audivi quidem)
+
+#### Slice 01
+
+- data/concepts/affable.json: Ter. Ad. 5.6.8 → 896 (meditor esse adfabilis)
+- data/concepts/badly.json: Ter. Hec. 3.2.2 → 337 (male metuo ne Philumenae)
+- data/concepts/bold.json: Ter. Eun. 4.4.42 → 709 (o scelestum atque audacem hominem)
+- data/concepts/chant-repeated.json: Ter. Ad. 4.7.32 → 750 (ut habeas quicum cantites)
+- data/concepts/enable.json: Ter. Hec. 2.1.31 → 228 (non mea opera neque pol culpa evenit)
+- data/concepts/favour-kindness.json: Ter. Eun. 4.4.56 → 723 (illi gratum feceris)
+- data/concepts/favour-kindness.json: Ter. Hec. 3.3.30 → 390 (hanc gratiam te uti sibi des; words changed too, see below)
+- data/concepts/friend.json: Ter. Hec. 4.2.16 → 592 (tuas amicas te et cognatas deserere)
+- data/concepts/girl.json: Ter. Ph. 1.2.31 → 81 (quandam nactus est puellulam)
+- data/concepts/help.json: Ter. Heaut. 5.2.39 → 992–993 (auxilio in paterna iniuria / solent esse)
+- data/concepts/help.json: Ter. And. 1.1.115 → 142 (vitae qui auxilium tulit)
+- data/concepts/i-dont-feel-well.json: Ter. Eun. 2.3.36 → 328–329 (fit mi obviam … immo enimvero infeliciter; words changed too)
+- data/concepts/is-that-how-you-treat-me.json: Ter. Eun. 1.2.19 → 99 (sicin agi', Parmeno?)
+- data/concepts/launch-bring-out.json: Ter. Eun. 1.2.54 → 134 (producit, vendit; words changed too)
+- data/concepts/make-friends.json: Ter. And. 3.3.7 → 538–539 (nostram amicitiam … quae incepta a parvis)
+- data/concepts/no-way.json: Ter. Heaut. 1.2.1 → 175 (haudquaquam etiam cessant)
+- data/concepts/obligation.json: Ter. Ad. 1.1.44 → 69 (qui suom officium facit)
+- data/concepts/pimp.json: Ter. Ad. 2.1.34 → 188 (leno sum, pernicies communis)
+- data/concepts/possible.json: Ter. Eun. 5.1.20 → 836 (conprendi iube, quantum potest)
+- data/concepts/recognize-acknowledge.json: Ter. Ad. 2.1.34 → 188 (leno sum … fateor; words changed too)
+- data/concepts/shrew.json: Ter. Eun. 5.6.23 → 1024 (quasi sorex hodie perii)
+- data/concepts/somewhere.json: Ter. Ph. 2.1.70 → 299–300 (sumeret / alicunde)
+- data/concepts/suspect-verb.json: Ter. Ad. 4.3.15 → 606, twice (evidence and comment) (suspitiosi)
+- data/concepts/thats-not-so.json: Ter. Ph. 2.1.35 → 265 (haud itast)
+- data/concepts/trick-deception.json: Ter. Eun. 4.4.51 → 718 (tam scio esse hanc technam)
+- data/concepts/walk.json: Ter. Heaut. 4.6.2 → 806 (vel me haec deambulatio)
+- data/senses/caedo.json: Heaut. 2.3.1 → 242 (dum sermones caedimus)
+- data/senses/conjuratio.json: Ter. Hec. 2.1.1 → 198 (quae haec est coniuratio)
+- data/senses/everto.json: Heaut. 2.3.131 → 372 (eversas cervices tuas)
+- data/senses/fidus.json: Donatus on Ter. Ph. 1.2.26 → Ph. 76 (seni fidelis dum sum, Donatus's lemma)
+- data/senses/hinc.json: Ter. Ad. 3.3.7 → 361 (iam hinc scibo ubi siet)
+- data/senses/monumentum.json: Ter. Eun. 4.6.16 → 753 (cistellam … cum monumentis)
+- data/senses/opto.json: Ter. Eun. 5.8.27 → 1057 (a me optato: id optatum auferes; words changed too)
+- data/senses/praebeo.json: Ter. Eun. 5.6.9 → 1010 (quos ludos praebueris intus)
+- data/senses/quoad.json: Ter. Ph. 1.2.98 → 147–148 (senem / quoad exspectatis vostrum; words changed too)
+- data/senses/simulo.json: Ter. And. 2.3.1 → 375 (quor simulat?; words changed too)
+- data/senses/uro.json: Ter. Eun. 2.2.42 → 274 (uro hominem)
+
+#### Slice 02
+
+- anger.json: Ter. Heaut. 5.1.47 → 920–921 (prae iracundia, / Menedeme, non sum apud me; Oxford has *non sum*, L&S *vix sum*: bare place, mark kept)
+- be-quiet.json: Ter. Ph. 5.8.93 → 986 (os opprime)
+- bolt-the-door.json: Ter. Eun. 3.5.55 → 603 (pessulum ostio obdo)
+- come-round.json: Ter. Ad. 5.3.8 → 794 (reprime iracundiam atque ad te redi; Parry 795)
+- escape.json: Ter. Hec. 3.4.10 → 424 (denique hercle aufugerim)
+- escape.json: Ter. Ph. 1.4.13 → 190 (hinc me conicerem protinam in pedes)
+- feel-cold.json: Ter. Ad. 1.1.11 → 36 (ne aut ille alserit; Parry 36)
+- frighten.json: Ter. Eun. 5.3.13 → 922 (hunc perterrebo sacrilegum)
+- go-to-the-devil.json: Ter. Ph. 2.3.21 → 368 (in' malam crucem? The Oxford text has the curse as a question with *in'*, not L&S's *i in malam crucem*; still the curse, so kept with its mark)
+- hey.json: Ter. And. 5.4.5 → 908 (men quaeris? eho tu, Glycerium hinc civem esse ais?)
+- im-done-for.json: Ter. And. 3.4.26 → 605 (sed eccum ipsum video: occidi)
+- im-done-for.json: Ter. Ph. 5.8.50 → 942 (Lemni habuit aliam, nullus sum); see "Evidence" below
+- judge-assess.json: Ter. Heaut. 5.2.23 → 986 (ego dicam quod mi in mentemst: tu diiudica). The record had 5.2.23, a slip for L&S's "Heaut. 5, 2, 33" (s.v. dījūdicō); Heaut. 976 (= 5.2.23) has *nil succenseo*, no *diiudico*
+- let-me-go.json: Ter. Ad. 5.2.5 → 780 (quo abis? mitte me; Parry 781)
+- mean-intend.json: Ter. Eun. 5.2.2 → 840 (quasi dedita opera domi erant)
+- nonsense.json: Ter. Heaut. 2.3.95 → 336 (fabulae!)
+- nonsense.json: Ter. And. 1.3.19 → 224 (patrem recepisse orbam parvam. fabulae!)
+- oh-dear.json: Ter. Eun. 4.4.47 → 716 (oiei); Ph. 4.3.58 → 663 (oiei). "in its numbering" dropped from that evidence line, since the numbers are now the Oxford text's
+- pity.json: Ter. Hec. 1.2.54 → 128–129 (ipsam Bacchidem, / si adesset, credo ibi eius commiseresceret)
+- promise-the-moon.json: Ter. Ph. 1.2.18 → 68 (modo non montis auri pollicens)
+- responsible-to-blame.json: Ter. And. 2.3.5 → 379 (ibi culpam in te transferet)
+- responsible-to-blame.json: Ter. Eun. 2.3.97 → 388–389 (ne post conferas / culpam in me)
+- silly.json: Ter. Ad. 5.8.11 → 934 (Ineptis; Parry 935)
+- silly.json: Ter. Ad. 4.7.31 → 749 (ut tuam ego uideo ineptiam; Parry 750)
+- spendthrift.json: Ter. Heaut. 5.4.11 → 1034 (ganeo's damnosus)
+- swear-oath.json: Ter. Eun. 2.3.39 → 331 (illum liquet mihi deierare)
+- three-days.json: Ter. And. 2.6.9 → 440 (biduist aut tridui)
+- tutor.json: Ter. Ph. 2.1.57 → 287 (bone custos, salve)
+- wasting-your-time.json: Ter. Ph. 1.4.8 → 186 (laterem lavem)
+- senses/careo.json: Ter. Heaut. 2.4.20 → 400 (praeter quam tui carendum quod erat; agrees with long-for.json, which already has Heaut. 400)
+- senses/dedo.json: Ter. And. 5.4.50 → 953 (Davo ego istuc dedam iam negoti)
+- senses/excedo.json: Ter. And. 4.4.21 → 760 (cave quoquam ex istoc excessis loco)
+- senses/flamma.json: Ter. Eun. 3.2.38 → 491 (e flamma petere te cibum)
+- senses/inopia.json: Heaut. 2.3.126 → 367 (ut illius animum cupidum inopia incenderet)
+- senses/moror.json: Eun. 1.2.104 → 184 ("aut" nil moror)
+- senses/ovis.json: Ter. Eun. 5.1.16 → 832 (ovem lupo commisisti)
+- senses/praecipito.json: Ad. 4.2.36 → 575 (istac praecipitato; Parry 575); see "Words changed"
+- senses/scio.json: Ter. Eun. 1.1.27 → 72 (prudens sciens)
+- senses/spargo.json: Heaut. 5.5.18 → 1062 (caesiam, sparso ore, adunco naso)
+- senses/uterque.json: Ter. Ph. 5.3.17 → 800 (quia uterque utrique est cordi)
+
+#### Slice 03
+
+- data/concepts/anxiety.json: Ter. Ph. 4.1.22 → 588 (istaec mihi res sollicitudinist)
+- data/concepts/better.json: Ter. Ad. 4.1.12 → 528 (Tanto nequior; Parry 528, under 609)
+- data/concepts/borrow.json: Ter. Ph. 1.1.13 → 47 (ferietur alio munere)
+- data/concepts/confectioner.json: Ter. Eun. 2.2.25 → 256 (concurrunt laeti mi obviam cuppedenarii omnes; see below on the spelling)
+- data/concepts/evil.json: Ter. Eun. 4.4.41 → 709 (o scelestum atque audacem hominem!; the words are the dictionary's and the edition's alike, so the mark stays)
+- data/concepts/fiction.json: Ter. And. 1.3.20 → 225 (atque ipsis commentum placet)
+- data/concepts/from-the-heart.json: Ter. And. 4.4.55 → 794–795 (paullum interesse censes ex animo omnia, / ut fert natura, facias an de industria?, which is L&S's quotation)
+- data/concepts/from-the-heart.json: Ter. Ad. 1.1.47 → 72 (ille quem beneficio adiungas ex animo facit; Parry 72)
+- data/concepts/great-excellent.json: Ter. Ph. 3.1.14 → 478 (eu Phormio!)
+- data/concepts/hoe.json: Ter. Heaut. 1.1.36 → 88 (at istos rastros interea tamen)
+- data/concepts/in-a-fix.json: Ter. Heaut. 4.2.2 → 669 (ita hac re in angustum oppido nunc meae coguntur copiae)
+- data/concepts/just-now.json: Ter. Eun. 2.3.52 → 342–343 (quom huc respicio ad virginem, / illa sese interea commodum huc advorterat, which is L&S's quotation)
+- data/concepts/lick.json: Ter. Eun. 5.4.14 → 936 (quae cum amatore quom cenant ligurriunt)
+- data/concepts/mistress-of-the-house.json: Ter. Heaut. 2.3.57 → 298 (signumst dominam esse extra noxiam)
+- data/concepts/not-for-nothing.json: Ter. Heaut. 4.1.7 → 620 (non temerest)
+- data/concepts/not-for-nothing.json: Ter. Eun. 2.2.59 → 291 (non temere est; et properans venit; one past the count from the scene's start, but the words are at 291)
+- data/concepts/oho.json: Ter. And. 5.4.5 → 908 (men quaeris? eho tu, Glycerium hinc civem esse ais?)
+- data/concepts/plot-conspiracy.json: the comment already gave Hec. 198 (quae haec est coniuratio!). I dropped the trailing "at Hec. 2.1.1", so it now reads "(Ter. Hec. 198, Lewis &amp; Short)"
+- data/concepts/prostitute.json: Ter. Eun. 3.1.34 → 424 (forte habui scortum)
+- data/concepts/safe.json: Ter. Heaut. 4.3.30 → 708 (nam qui ille poterit esse in tuto)
+- data/concepts/situation.json: Ter. Ad. 3.1.8 → 295 (E re nata melius fieri haud potuit; Parry 295)
+- data/concepts/spoil-child.json: Heaut. 5.2.34 → 988 (te indulgebant, tibi dabant)
+- data/concepts/take-care.json: Ter. Ad. 5.1.1 → 763 (Syrisce, te curasti molliter; Parry 764, minus one)
+- data/concepts/time-heals-all-wounds.json: Ter. Heaut. 3.1.13 → 422 (diem adimere aegritudinem hominibus; the record's phrase example already cites Heaut. 420–422)
+- data/concepts/unhappy.json: Ter. Ad. 4.5.5 → 544 (Quid hoc malum infelicitatis!; Parry 544). This was a surprise: the only infelicitas in the Adelphoe is in 4.2, not 4.5, so L&S's "4, 5, 5" is a misprint for 4, 2, 5
+- data/concepts/well-interjection.json: Ter. Eun. 3.2.6 → 459 (em alterum)
+- data/senses/clam.json: Ter. Eun. 2.3.28 → 319 (vel vi vel clam vel precario)
+- data/senses/clam.json: Hec. 4.4.35 → 657 (non clam me haberet quae celasse intellego)
+- data/senses/dispergo.json: Ter. Ad. 5.2.7 → 782 (an tibi iam mavis cerebrum dispergam hic?; Parry 783, minus one. The Latin Library reads dispergam, as the note quotes it; Parry has dispergi)
+- data/senses/dispergo.json: "3.2.19" (Ad., in the same note) → 317 (ut cerebro dispergat viam; Parry 317). This one was not in the slice list, but it stood in the same note beside the Ad. place, so I renumbered it too
+- data/senses/excludo.json: Ter. Eun. 1.2.79 → 159 (ego excludor, ille recipitur)
+- data/senses/excludo.json: Ter. Ph. 5.7.96 → 989 (vel oculum exclude)
+- data/senses/excludo.json: Eun. 1.2.18 → 98 (misera prae amore exclusti hunc foras)
+- data/senses/forum.json: Ter. Ph. 1.2.29 → 79 (scisti uti foro)
+- data/senses/intendo.json: Ter. Eun. 3.3.19 → 525 (soror, hanc se intendit esse)
+- data/senses/nescio.json: Ter. Heaut. 4.4.26 → 748 (tu nescis id quod scis, Dromo)
+- data/senses/nescio.json: Eun. 4.4.55 → 722 (quod scis nescis)
+- data/senses/peregrinus.json: Ter. And. 1.1.119 → 146 (pro uxore habere hanc peregrinam)
+- data/senses/praetereo.json: Ter. Hec. 3.4.4 → 418–419 (nescis quid mali / praeterieris, which is L&S's quotation)
+- data/senses/scribo.json: And. 1.5.48 → 283 (scripta illa dicta sunt in animo)
+- data/senses/sucus.json: Ter. Eun. 2.3.27 → 318 (corpus solidum et suci plenum)
+- data/senses/vereor.json: Ter. And. 2.1.23 → 323 (vereor dicere)
+
+#### Slice 04
+
+- data/concepts/as-soon-as.json: Ter. Hec. 3.3.13 → 373 (postquam intro adveni, extemplo ejus morbum cognovi)
+- data/concepts/big-mouth.json: Ter. Eun. 4.7.36 → 806 (meam sororem. — os durum)
+- data/concepts/care-about.json: Ter. Heaut. 4.5.45 → 793 (illuc confugies: "quid mea? …"; the edition has illuc where L&S has eo nunc, but quid mea stands)
+- data/concepts/day.json: Ter. Hec. 1.2.82 → 157 (ibatne ad Bacchidem? — cotidie)
+- data/concepts/expensive.json: Ter. Ph. 3.3.25 → 558 (triginta? hui percarast)
+- data/concepts/fisherman.json: Ter. Eun. 2.2.26 → 257 (cetarii lanii coqui fartores piscatores)
+- data/concepts/gently.json: Ter. Ph. 5.6.27 → 867 (suspenso gradu placide ire perrexi; the words "īre" kept with the mark)
+- data/concepts/greedy.json: Ter. Heaut. 5.4.10 → 1033 (gerro iners fraus helluo)
+- data/concepts/house.json: Ter. Heaut. 5.1.29 → 902 (est mihi ultimis conclave in aedibus quoddam retro)
+- data/concepts/in-a-moment.json: Ter. Eun. 4.6.26 → 765 (omitte: iam adero)
+- data/concepts/lady.json: Ter. Heaut. 2.3.57 → 298 (signumst dominam esse extra noxiam)
+- data/concepts/long-for.json: Ter. Eun. 1.2.113 → 193 (dies noctesque me ames, me desideres)
+- data/concepts/mop.json: Ter. Eun. 4.7.7 → 777 (peniculon pugnare … cogitas?)
+- data/concepts/now.json: Ter. Eun. 5.2.59 → 898 (recipere posthac?)
+- data/concepts/on-the-double.json: Ter. Heaut. 4.4.11 → 733 (curriculo percurre)
+- data/concepts/poke.json: Ter. Hec. 3.5.17 → 467 (noli fodere. iussi; see Words changed)
+- data/concepts/reaction.json: Ter. And. 2.3.23 → 397 (sed si te aequo animo ferre accipiet)
+- data/concepts/sandal.json: Ter. Eun. 5.7.4 → 1028 (utinam tibi conmitigari videam sandalio caput)
+- data/concepts/so-what.json: Ter. Eun. 4.7.23 → 793 (quid tum postea?; see Evidence)
+- data/concepts/stick-to-ones-guns.json: Ter. Eun. 2.1.18 → 224 (stat sententia)
+- data/concepts/talk.json: Ter. Hec. 1.2.107 → 182 (siquando ad eam accesserat / confabulatum, 181–182; the word is at 182)
+- data/concepts/tiny.json: Ter. And. 1.1.8 → 35 (a parvolo ut semper tibi; see Words changed)
+- data/concepts/villa.json: Ter. Heaut. 4.4.9 → 731 (quam villam demonstravit)
+- data/concepts/youre-right.json: Ter. And. 1.1.114 → 141 (honesta oratiost. — recte putas)
+- data/concepts/youre-right.json: Ter. Eun. 2.2.57, 3.1.37 → 288, 427 (facete dictum; facete lepide laute nil supra). 3.1.37 was not in the slice but stood in the same citation.
+- data/senses/colloco.json: Ter. Eun. 3.5.45 → 593 (deinde eam in lecto illae conlocarunt; the edition has in lecto where L&S has in lectum, the sense "put to bed" stands)
+- data/senses/dubius.json: Ph. 2.2.28 → 342 (cena dubia apponitur)
+- data/senses/exigo.json: Ter. Hec. 2.1.45 → 242 (vostro inpulsu easdem exigunt; uxorem in 241)
+- data/senses/fraus.json: Ter. Heaut. 5.4.10 → 1033 (gerro iners fraus helluo)
+- data/senses/intueor.json: Ter. Heaut. 2.4.23 → 403 (qui intuitur nos? — the third-conjugation form, as the note says)
+- data/senses/occido-caedo.json: Ter. Ad. 4.2.20 → 558–559 (Ctesipho me pugnis miserum … / usque occidit; Parry 558–559, below 609 so unchanged)
+- data/senses/occido-caedo.json: Ter. Ph. 4.3.67 → 672 (occidisti me tuis fallaciis; words already the edition's)
+- data/senses/placeo.json: Ter. Hec. 2.1.44 → 241 (quae vobis placitast condicio datur; see Words changed)
+- data/senses/prodo.json: Ter. Heaut. 3.1.70 → 479–480 (prius proditurum te tuam vitam et prius / pecuniam omnem)
+- data/senses/sentio.json: Ter. And. 5.3.11 → 882 (modone id demum sensti)
+- data/senses/tego.json: Heaut. 4.2.5 → 672 (triumpho si licet me latere tecto abscedere)
+- data/senses/vincio.json: Eun. 2.3.23 → 314 (demissis umeris esse, vincto pectore)
+
 ## The passages left unchecked on 2 December, and three loose ends
 
 Texts read: the local Perseus copy (/tmp/E-dl/cl/data), the local Latin Library mirror (/home/claude/lat_text_latin_library), Perseus's Tibullus through raw.githubusercontent.com, and Spencer's Loeb Celsus (1935) at LacusCurtius (penelope.uchicago.edu). Three WebFetch permission requests went unanswered and were not retried: thelatinlibrary.com/celsus/celsus2.shtml, dcc.dickinson.edu (Allen and Greenough), and en.wikisource.org (Allen and Greenough).
@@ -609,7 +851,6 @@ Pull request #173 (separate from this one): a record that takes over another's I
 
 - **For Jack: `whats-for-dinner`.** The Oxford text at Heaut. 211–212 reads *quid in cēnā siet*, not *quid cēnae siet*, and no ancient *quid cēnae* was found, so *Quid cēnae est?* is now marked `ours` and still leads, because it is the household's phrase. By the ruling that the classical word leads, *Quid in cēnā est?* would take its place.
 - **For Jack: `hard-boiled-egg`.** Whether Pliny's *dūrāta in aquā* (NH 29.45) is enough for *ōvum dūrātum* to lead.
-- About 190 citations of Terence in about 175 files still stand in Lewis & Short's act–scene–line form. They quote no words, or only a word, so the script did not take them up; each needs the passage found in the edition. To be done next.
 - The source of the ruling on the genitive plural in *-um* (Allen and Greenough) is still unread.
 - Unchecked: `first-come-first-served` (the Decretals), `dish-of-the-day` (*procul*, Hor. S. 2.6.105), and Reynolds's Oxford text at Sen. Ep. 40.11. In passing: `basket` (Tib. 2.3.15) and `sheer-fabric` (Tib. 2.3.53) cite Tibullus in Lewis & Short's numbering, which differs from Postgate's.
 - In the latinitas repository, not touched from here: `loci-terentius.md` still has Heaut. 211–12 (*quid cēnae siet*), Ad. 36–38, and And. 669–70 in Parry's wording, beside the two fixes noted on 2 December (`loci-catullus.md`, `loci-quintilianus.md`).

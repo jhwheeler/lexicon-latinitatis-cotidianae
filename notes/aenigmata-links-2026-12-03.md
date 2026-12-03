@@ -38,9 +38,10 @@ which had never been merged. Its commit is the first of this branch.
 
 ## Checks
 
-The builder refuses a word left unlinked, a head the linker does not find for the form, a choice not
-used, a choice the linker makes itself, and a choice without a `why` where the linker finds nothing; the
-unit tests try each. Before the answer a link must not give it away: no linked word's page lists the
+The builder refuses a head the linker does not find for the form, a choice not used, a choice the
+linker makes itself, and a choice without a `why` where the linker finds nothing; a word left unlinked
+is printed, and the unit tests refuse it (the build cannot: the tests build copies of the data without
+the frequency list, with which the linker chooses less). The unit tests try each case. Before the answer a link must not give it away: no linked word's page lists the
 answer's entry, and none is of the answer's family (checked by script on 3 December 2026, for all 44).
 *nexum* in riddle 55 is the noun *nexus* (a joining), which the lexicon lacks; it goes to *nectō*, as
 the linker had it.

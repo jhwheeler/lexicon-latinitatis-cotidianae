@@ -188,12 +188,18 @@ class AenigmataBuildTest(unittest.TestCase):
         own = [c for c in by_n[4].get('links', []) if c['line'] == 2]
         self.assertIn(['clausās', self.site['words']['claudō']['slug']], pieces(4, 2, own))
         cases = [
-            ('no choice', [c for c in own if c['word'] != 'clausās'], 'is not linked'),
             ('a word the form is not of', [c for c in own if c['word'] != 'clausās'] + [{'line': 2, 'word': 'clausās', 'head': 'vīvō'}], 'is no form of'),
             ('no word of the lexicon', [c for c in own if c['word'] != 'clausās'] + [{'line': 2, 'word': 'clausās', 'head': 'clausāre'}], 'no word of the lexicon'),
             ('a choice the linker makes itself', own + [{'line': 2, 'word': 'domōs', 'head': 'domus'}], 'itself'),
             ('a choice not used', own + [{'line': 2, 'word': 'nusquam', 'head': 'domus'}], 'not used'),
         ]
+        # without its choice the word stays unlinked, and is reported
+        unlinked = []
+        r = by_n[4]
+        got = builder.aenigmata_pieces(r['lines'][1], [d for d in r['scansion'] if d['line'] == 2], self.site,
+                                       [c for c in own if c['word'] != 'clausās'], 'riddle 4', unlinked)
+        self.assertIn('clausās', got)
+        self.assertEqual(unlinked, ['riddle 4: clausās'])
         for name, choices, message in cases:
             with self.subTest(case=name), self.assertRaises(ValueError) as raised:
                 pieces(4, 2, choices)

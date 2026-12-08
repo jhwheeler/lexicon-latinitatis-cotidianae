@@ -5,26 +5,65 @@
   "domain": "culina",
   "terms": [
     {
-      "latin": "magida, magidae f.",
+      "latin": "catīnus, catīnī m.",
       "status": "recommended",
-      "period": "modern",
+      "period": "classical",
       "evidence": [
-        "Traupman 383"
+        "Varro, LL 5.120: <span lang=\"la\">pultem aut jūrulentī quid</span>",
+        "Hor. S. 1.6.115",
+        "Traupman 122 (bowl)"
       ],
-      "comment": "In Varro a kind of dish (Lewis &amp; Short under <span lang=\"la\">magis</span>)."
+      "comment": "Varro describes a bowl in which porridge or food with plenty of liquid was brought to table. Horace uses one for his own supper.",
+      "notes": [
+        "gender",
+        "traupmans-magida"
+      ]
+    },
+    {
+      "latin": "catīnum, catīnī n.",
+      "status": "alternative",
+      "period": "classical",
+      "evidence": [
+        "Cato, Agr. 84.1: <span lang=\"la\">catīnum fictile</span>"
+      ],
+      "comment": "The neuter form of the same noun."
     }
   ],
+  "phrases": [
+    {
+      "latin": "catīnus ad jūsculum",
+      "english": "a bowl for soup",
+      "source": "composed"
+    }
+  ],
+  "notes": {
+    "gender": {
+      "html": "Both genders are classical. Cato’s <span lang=\"la\">catīnum fictile</span> shows the neuter through adjective agreement. The masculine and neuter have the same accusative singular, <span lang=\"la\">catīnum</span>."
+    },
+    "traupmans-magida": {
+      "html": "Traupman’s “soup bowl” (p. 383) is too specific for the ancient evidence. In Varro and Pliny, <span lang=\"la\">magida</span> is a large serving dish. Morgan records the German gloss <em>Suppenschüssel</em> under material credited to Helfer, whom Traupman cites in his bibliography. The German word generally means a vessel for serving soup at table, which may explain the gloss.",
+      "ruling": "catinus-magida"
+    }
+  },
   "related": [
+    "bowl",
     "soup",
+    "serving-dish",
     "dishes"
   ],
   "sources": [
+    "<a href=\"https://www.thelatinlibrary.com/varro.ll5.html\" rel=\"noopener noreferrer\" target=\"_blank\">Varro, <em>De lingua Latina</em> 5.120</a>.",
+    "<a href=\"https://www.mqdq.it/testo/testo/ordinata/pf509514\" rel=\"noopener noreferrer\" target=\"_blank\">Horace, <em>Satires</em> 1.6.115</a>.",
+    "<a href=\"https://penelope.uchicago.edu/thayer/l/roman/texts/Cato/De_Agricultura/E*.html#84\" rel=\"noopener noreferrer\" target=\"_blank\">Cato, <em>De agri cultura</em> 84.1</a>.",
+    "<a href=\"https://logeion.uchicago.edu/catinus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: catinus</a>.",
     "<a href=\"https://logeion.uchicago.edu/magis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: magis</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 383."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, 4th ed., pp. 122, 383, and 411.",
+    "<a href=\"https://www.culturaclasica.com/lingualatina/lexicon_latinum_morgan.pdf#page=68\" rel=\"noopener noreferrer\" target=\"_blank\">David Morgan, <em>Lexicon Latinum</em></a>, s.v. dish, plate: tureen, soup bowl.",
+    "<a href=\"https://www.duden.de/rechtschreibung/Suppenschuessel\" rel=\"noopener noreferrer\" target=\"_blank\">Duden, s.v. <em>Suppenschüssel</em></a>."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
-    "by": "Claude"
+    "date": "2026-12-08",
+    "by": "Codex"
   }
 }

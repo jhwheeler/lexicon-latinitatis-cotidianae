@@ -32,6 +32,18 @@
       "evidence": [
         "Traupman 217: piece of luggage"
       ]
+    },
+    {
+      "latin": "sarcinula, sarcinulae f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a little pack or bag, a small piece of luggage",
+      "evidence": [
+        "Plin. Ep. 4.1.2: <span lang=\"la\">sarcinulās alligāmus</span>",
+        "Gell. 19.1.14 (Lewis &amp; Short)",
+        "Traupman 217, 342"
+      ],
+      "comment": "Mostly in the plural (Lewis &amp; Short); the singular is in Gellius."
     }
   ],
   "related": [
@@ -42,8 +54,9 @@
     "luggage-rack"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/sarcina\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sarcina</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 211–217."
+    "<a href=\"https://logeion.uchicago.edu/sarcina\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sarcina</a> · <a href=\"https://logeion.uchicago.edu/sarcinula\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sarcinula</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 211–217, 342.",
+    "Pliny, <em>Letters</em> 4.1.2."
   ],
   "replaces": [
     "entry-216",
@@ -51,7 +64,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-12-11",
     "by": "Claude"
   },
   "phrases": [
@@ -69,6 +82,11 @@
       "latin": "Quās sarcinās tēcum habēs?",
       "english": "What luggage do you have with you?",
       "source": "Traupman 211"
+    },
+    {
+      "latin": "atque adeō jam sarcinulās alligāmus",
+      "english": "and indeed we are already tying up our bags",
+      "source": "Plin. Ep. 4.1.2"
     }
   ]
 }

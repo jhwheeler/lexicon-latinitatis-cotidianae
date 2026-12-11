@@ -11,7 +11,7 @@
   "domain": "natura",
   "terms": [
     {
-      "latin": "praesaepe, praesaepis n.",
+      "latin": "praesaepe (praesēpe), praesaepis n.",
       "status": "recommended",
       "period": "classical",
       "gloss": "a manger, a stall, a crib",
@@ -19,7 +19,18 @@
         "Cato Agr. 14: <span lang=\"la\">praesaepīs būbus hībernās</span> (Lewis &amp; Short)",
         "Verg. A. 7.275 (Lewis &amp; Short)"
       ],
-      "comment": "Properly an enclosure (<span lang=\"la\">praesaepiō</span>): the stall and the trough in it; of bees, a hive. Also <span lang=\"la\">praesaepēs</span>, feminine, and written <span lang=\"la\">praesēpe</span>."
+      "comment": "Properly an enclosure (<span lang=\"la\">praesaepiō</span>): the stall and the trough in it; of bees, a hive. Also <span lang=\"la\">praesaepēs</span>, feminine, and written <span lang=\"la\">praesēpe</span>. Lewis &amp; Short calls the spelling <span lang=\"la\">praesēp-</span> less correct; it is that of the Vulgate and of church Latin."
+    },
+    {
+      "latin": "praesaepium (praesēpium), praesaepiī n.",
+      "status": "alternative",
+      "period": "post-classical",
+      "gloss": "a manger, a crib",
+      "evidence": [
+        "Apul. M. 7, p. 194 (Lewis &amp; Short)",
+        "Vulg. Lc. 2.7"
+      ],
+      "comment": "The form of the Christmas Gospel (<span lang=\"la\">in praesēpiō</span>)."
     }
   ],
   "phrases": [
@@ -27,6 +38,11 @@
       "latin": "cum prīmum pāstī repetent praesēpia taurī",
       "english": "as soon as the bulls come back to their stalls from pasture",
       "source": "Verg. E. 7.39"
+    },
+    {
+      "latin": "et pannīs eum involvit, et reclīnāvit eum in praesēpiō",
+      "english": "and she wrapped him in swaddling clothes and laid him in a manger",
+      "source": "Vulg. Lc. 2.7"
     }
   ],
   "related": [
@@ -42,7 +58,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-15",
+    "date": "2026-12-11",
     "by": "Claude"
   }
 }

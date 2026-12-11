@@ -1,0 +1,55 @@
+{
+  "id": "recollect",
+  "english": "recollect",
+  "pos": "verb",
+  "also": [
+    "recall",
+    "call to mind",
+    "bring back to mind",
+    "think back"
+  ],
+  "domain": "verba",
+  "terms": [
+    {
+      "latin": "reminīscor, reminīscī",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "recall, call to mind",
+      "grammar": "+ gen. or acc.",
+      "evidence": [
+        "Caes. BG 1.13: <span lang=\"la\">reminīscerētur veteris incommodī populī Rōmānī</span> (Lewis &amp; Short)",
+        "Varr. LL 6.44 (Lewis &amp; Short)"
+      ],
+      "comment": "Fetching back to mind what it once held (Varro’s definition); <span lang=\"la\">meminī</span> is having it in mind (see remember)."
+    },
+    {
+      "latin": "recordor, recordārī, recordātus sum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "call to mind, think over",
+      "evidence": [
+        "Verg. A. 3.107: <span lang=\"la\">sī rīte audīta recordor</span>"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "tamquam equus reminīscitur viae cum ad initium ejus admōtus est",
+      "english": "as a horse remembers the road when it is brought to the start of it",
+      "source": "Sen. Ep. 124.16"
+    }
+  ],
+  "related": [
+    "remember",
+    "remind",
+    "memory-recollection"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/reminiscor\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: reminiscor</a> · <a href=\"https://logeion.uchicago.edu/recordor\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: recordor</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-11",
+    "by": "Claude"
+  }
+}

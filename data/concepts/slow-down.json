@@ -18,6 +18,18 @@
       "evidence": [
         "Traupman 218"
       ]
+    },
+    {
+      "latin": "tardō, tardāre, tardāvī, tardātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "slow down, hold back, hinder; intransitive, delay",
+      "grammar": "verb, first conjugation, mostly transitive",
+      "evidence": [
+        "Caes. BG 7.26: <span lang=\"la\">palūs Rōmānōs ad īnsequendum tardābat</span> (Lewis &amp; Short)",
+        "Cic. Fam. 7.5.1 (Lewis &amp; Short)"
+      ],
+      "comment": "From <span lang=\"la\">tardus</span>, slow."
     }
   ],
   "phrases": [
@@ -35,20 +47,25 @@
       "latin": "Circitor mihi multam imposuit ob vēlōcitātem nimiam.",
       "english": "The patrolman gave me a speeding ticket.",
       "source": "M-O s.v. ticket"
+    },
+    {
+      "latin": "Audendō virtūs crēscit, tardandō timor.",
+      "english": "Courage grows by daring, fear by delaying.",
+      "source": "Ps.-Publ. Syr. A 39"
     }
   ],
   "related": [
     "brake"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/pedetemptim\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pedetemptim</a>",
+    "<a href=\"https://logeion.uchicago.edu/pedetemptim\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pedetemptim</a> · <a href=\"https://logeion.uchicago.edu/tardo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: tardo</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 218.",
     "Terence, <em>Phormio</em> 552.",
     "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. ticket."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-23",
+    "date": "2026-12-11",
     "by": "Claude"
   }
 }

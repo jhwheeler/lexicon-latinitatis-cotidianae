@@ -1,0 +1,46 @@
+{
+  "id": "leprosy",
+  "english": "leprosy",
+  "pos": "noun",
+  "also": [
+    "leper",
+    "scaly skin disease"
+  ],
+  "domain": "corpus",
+  "terms": [
+    {
+      "latin": "lepra, leprae f.",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "leprosy; a scaly disease of the skin",
+      "grammar": "in classical prose plural, leprae; the singular is Late Latin (the Vulgate)",
+      "evidence": [
+        "Plin. NH 32.97: <span lang=\"la\">lepras sānāre</span> (Lewis &amp; Short)",
+        "Vulg. Lev. 13.9: <span lang=\"la\">plāga leprae</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Greek λέπρα. Pliny’s <span lang=\"la\">leprae</span> are scaly eruptions of the skin; the leprosy of Scripture is <span lang=\"la\">lepra</span> in the Vulgate."
+    },
+    {
+      "latin": "elephantiasis, elephantiasis f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "elephantiasis, a severe kind of leprosy",
+      "evidence": [
+        "Plin. NH 26.7 (Lewis &amp; Short)"
+      ],
+      "comment": "Lewis &amp; Short: “a very virulent kind of leprosy”."
+    }
+  ],
+  "related": [
+    "skin-body",
+    "cold-illness"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/lepra\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: lepra</a> · <a href=\"https://logeion.uchicago.edu/elephantiasis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: elephantiasis</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-11",
+    "by": "Claude"
+  }
+}

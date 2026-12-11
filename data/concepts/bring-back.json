@@ -30,6 +30,17 @@
         "Caes. BC 1.76: <span lang=\"la\">rem ad prīstinam bellī ratiōnem redēgit</span> (Lewis &amp; Short)",
         "Liv. 21.9 (Lewis &amp; Short)"
       ]
+    },
+    {
+      "latin": "reportō, reportāre, reportāvī, reportātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "carry back, bring home (things); win and bring home (a victory)",
+      "evidence": [
+        "Caes. BG 4.29: <span lang=\"la\">nāvēs, quibus reportārī possent</span> (Lewis &amp; Short)",
+        "Plin. Ep. 1.6.1: <span lang=\"la\">plēnās tamen cērās reportārem</span>"
+      ],
+      "comment": "Of things carried back, where <span lang=\"la\">redūcō</span> is of people led back."
     }
   ],
   "phrases": [
@@ -42,6 +53,11 @@
       "latin": "rem ad prīstinam bellī ratiōnem redēgit",
       "english": "he brought the campaign back to the old way of fighting",
       "source": "Caes. BC 1.76 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "ut sī manūs vacuās, plēnās tamen cērās reportārem",
+      "english": "so that, if I brought my hands back empty, I should at least bring my writing tablets back full",
+      "source": "Plin. Ep. 1.6.1"
     }
   ],
   "related": [
@@ -49,11 +65,13 @@
     "bring"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/reduco\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: reduco</a> · <a href=\"https://logeion.uchicago.edu/redigo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: redigo</a>"
+    "<a href=\"https://logeion.uchicago.edu/reduco\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: reduco</a> · <a href=\"https://logeion.uchicago.edu/redigo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: redigo</a>",
+    "<a href=\"https://logeion.uchicago.edu/reporto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: reporto</a>",
+    "Pliny, <em>Letters</em> 1.6.1."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-15",
+    "date": "2026-12-11",
     "by": "Claude"
   }
 }

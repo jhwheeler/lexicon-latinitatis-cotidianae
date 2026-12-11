@@ -29,6 +29,19 @@
         "Sall. J. 52.3: <span lang=\"la\">jam diēī vesper erat</span> (Lewis &amp; Short)",
         "Traupman 310"
       ]
+    },
+    {
+      "latin": "vespertīnus, vespertīna, vespertīnum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "of the evening, evening (as an adjective)",
+      "grammar": "adjective",
+      "evidence": [
+        "Cic. N. D. 2.52: <span lang=\"la\">vespertīna tempora</span> (Lewis &amp; Short)",
+        "Cic. Att. 13.23.1: <span lang=\"la\">litterae</span> (Lewis &amp; Short)",
+        "Traupman 80: <span lang=\"la\">vespertīnum tempus</span>"
+      ],
+      "comment": "The opposite of <span lang=\"la\">mātūtīnus</span>. Said of a person, it means “in the evening”: <span lang=\"la\">vespertīnus hospes</span>, a guest who comes in the evening."
     }
   ],
   "phrases": [
@@ -51,6 +64,11 @@
       "latin": "sub vesperum",
       "english": "toward evening",
       "source": "Traupman 310"
+    },
+    {
+      "latin": "sī vespertīnus subitō tē oppresserit hospes",
+      "english": "if a guest catches you unawares in the evening",
+      "source": "Hor. S. 2.4.17"
     }
   ],
   "related": [
@@ -59,11 +77,13 @@
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/vespera\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: vespera</a> · <a href=\"https://logeion.uchicago.edu/vesper\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: vesper</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 52, 310."
+    "<a href=\"https://logeion.uchicago.edu/vespertinus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: vespertinus</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 52, 310.",
+    "Horace, <em>Satires</em> 2.4.17."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-12-11",
     "by": "Claude"
   }
 }

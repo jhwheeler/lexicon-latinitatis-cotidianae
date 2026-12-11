@@ -6,20 +6,60 @@
   "domain": "culina",
   "terms": [
     {
-      "latin": "dactylus, dactylī m.",
+      "latin": "palmula, palmulae f.",
       "status": "recommended",
-      "period": "classical"
+      "period": "classical",
+      "gloss": "a date, the fruit of the palm",
+      "evidence": [
+        "Varr. RR 1.67 (Lewis &amp; Short)",
+        "Cels. 2.20 (Lewis &amp; Short)",
+        "Suet. Aug. 76 (Lewis &amp; Short)"
+      ],
+      "comment": "Properly a little palm of the hand, and the blade of an oar; Varro, Celsus, and Augustus in a letter use it of the fruit."
+    },
+    {
+      "latin": "palma, palmae f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a date (the palm's fruit)",
+      "evidence": [
+        "Ov. F. 1.185: <span lang=\"la\">quid volt palma sibi</span>",
+        "M-O s.v. date (Plin. NH 13.34)"
+      ],
+      "comment": "The tree's name used of its fruit."
+    },
+    {
+      "latin": "dactylus, dactylī m.",
+      "status": "alternative",
+      "period": "late",
+      "evidence": [
+        "Pall. Oct. 12.1 (Lewis &amp; Short)",
+        "Apic. 1.1 (Lewis &amp; Short)",
+        "M-O s.v. date"
+      ],
+      "comment": "The word of Palladius and Apicius, from Greek."
     }
   ],
   "related": [
-    "dried-fruit"
+    "dried-fruit",
+    "palm-tree",
+    "dried-fig"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/dactylus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dactylus</a>"
+    "<a href=\"https://logeion.uchicago.edu/palmula\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: palmula</a> · <a href=\"https://logeion.uchicago.edu/palma\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: palma</a> · <a href=\"https://logeion.uchicago.edu/dactylus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dactylus</a>",
+    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. date.",
+    "Ovid, <em>Fasti</em> 1.185; <em>Metamorphoses</em> 8.674."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-12-11",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "hīc nux, hīc mixta est rūgōsīs cārica palmīs",
+      "english": "here are nuts, here dried figs mixed with wrinkled dates",
+      "source": "Ov. M. 8.674"
+    }
+  ]
 }

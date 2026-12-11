@@ -55,6 +55,29 @@
         "Plin. NH 34.88 (Lewis &amp; Short s.v. <span lang=\"la\">digitus</span>)"
       ],
       "comment": "Ovid counts <span lang=\"la\">per digitōs</span> with <span lang=\"la\">numerāre</span> (F. 3.123, among the examples)."
+    },
+    {
+      "latin": "recēnseō, recēnsēre, recēnsuī, recēnsum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "count over, go through one by one; review (troops)",
+      "evidence": [
+        "Liv. 26.49: <span lang=\"la\">recēnsuit captīvōs, quot cujusque populī essent</span> (Lewis &amp; Short)",
+        "Verg. G. 4.436: <span lang=\"la\">numerumque recēnset</span>"
+      ],
+      "comment": "To count a number of things one by one, as a general reviews his army (<span lang=\"la\">exercitum recēnsēre</span>, Liv. 1.16); then to go over things in the mind. Not in Cicero (Lewis &amp; Short)."
+    },
+    {
+      "latin": "adnumerō (annumerō), adnumerāre, adnumerāvī, adnumerātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "count out, count over; reckon among",
+      "grammar": "money to someone (+ dat.); among others, + dat. or in + acc.",
+      "evidence": [
+        "Cic. Verr. 2.3.84 (Lewis &amp; Short)",
+        "Plin. NH 7.29: <span lang=\"la\">trecentōsque eōrum vīcōs adnumerat</span> (Lewis &amp; Short)"
+      ],
+      "comment": "To count out (money to a payee), to give the number of things, or to reckon a thing among others. Lewis &amp; Short heads it <span lang=\"la\">annumerō</span> but calls <span lang=\"la\">adn-</span> the better spelling."
     }
   ],
   "phrases": [
@@ -97,6 +120,16 @@
       "latin": "seu quia tot digitī, per quōs numerāre solēmus, … seu quod adūsque decem numerō crēscente venītur",
       "english": "either because there are that many fingers, on which we usually count, … or because the count rises all the way to ten",
       "source": "Ov. F. 3.123–125"
+    },
+    {
+      "latin": "utque recēnsērem captīvōs ōrdine piscēs, īnsuper exposuī",
+      "english": "and to count my captive fish one by one, I laid them out on top",
+      "source": "Ov. M. 13.932–933"
+    },
+    {
+      "latin": "rīpae fraxinō multā, multā pōpulō vestiuntur, quās perspicuus amnis velut mersās viridī imāgine adnumerat",
+      "english": "the banks are clothed with many ash trees and many poplars, which the clear stream counts over in its green reflection, as if they were sunk in it",
+      "source": "Plin. Ep. 8.8.4"
     }
   ],
   "related": [
@@ -106,15 +139,18 @@
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/enumero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: enumero</a>",
+    "<a href=\"https://logeion.uchicago.edu/recenseo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: recenseo</a>",
     "<a href=\"https://logeion.uchicago.edu/numero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: numero</a>",
+    "<a href=\"https://logeion.uchicago.edu/annumero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: annumero</a>",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 297.",
     "Plautus, <em>Epidicus</em> 631–632.",
-    "Ovid, <em>Fasti</em> 3.123–125."
+    "Ovid, <em>Fasti</em> 3.123–125.",
+    "Ovid, <em>Metamorphoses</em> 13.932–933; Vergil, <em>Georgics</em> 4.436."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-23",
+    "date": "2026-12-11",
     "by": "Claude"
   },
   "replaces": [

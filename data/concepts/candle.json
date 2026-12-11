@@ -17,6 +17,17 @@
       "latin": "candēla, candēlae f.",
       "status": "recommended",
       "period": "classical"
+    },
+    {
+      "latin": "cēreus, cēreī m.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a wax taper",
+      "evidence": [
+        "Cic. Off. 3.80 (Lewis &amp; Short)",
+        "Sen. Ep. 122.10 (Lewis &amp; Short)"
+      ],
+      "comment": "Clients gave them to their patrons at the Saturnalia (Festus; Mart. 5.18)."
     }
   ],
   "phrases": [
@@ -47,14 +58,17 @@
     }
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/candela\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: candela</a> · <a href=\"https://logeion.uchicago.edu/exstinguo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: exstinguo</a> · <a href=\"https://logeion.uchicago.edu/flo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: flo</a> · <a href=\"https://logeion.uchicago.edu/accendo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: accendo</a>",
+    "<a href=\"https://logeion.uchicago.edu/candela\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: candela</a> · <a href=\"https://logeion.uchicago.edu/exstinguo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: exstinguo</a> · <a href=\"https://logeion.uchicago.edu/flo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: flo</a> · <a href=\"https://logeion.uchicago.edu/accendo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: accendo</a> · <a href=\"https://logeion.uchicago.edu/cereus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cereus</a>",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
     "Phaedrus 3.19.4.",
     "The Vulgate, Luke 8.16."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-23",
+    "date": "2026-12-11",
     "by": "Claude"
-  }
+  },
+  "related": [
+    "saturnalia"
+  ]
 }

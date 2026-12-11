@@ -36,6 +36,17 @@
         "Caes. BG 3.12.1: <span lang=\"la\">minuente aestū</span> (Lewis &amp; Short s.v. <span lang=\"la\">minuō</span>)"
       ],
       "comment": "Caesar’s phrase, of the tide on the Atlantic coast; <span lang=\"la\">minuō</span> here means “grow less”."
+    },
+    {
+      "latin": "reciprocō, reciprocāre, reciprocāvī, reciprocātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "of the sea: flow back, ebb (properly, move back and forth)",
+      "grammar": "intransitive, or the passive in the same sense",
+      "evidence": [
+        "Plin. NH 2.212: <span lang=\"la\">aestūs maris accēdere ac reciprocāre</span>",
+        "Curt. 9.9.20: <span lang=\"la\">reciprocārī mare coepit</span> (Lewis &amp; Short)"
+      ]
     }
   ],
   "phrases": [
@@ -43,6 +54,11 @@
       "latin": "Aestus recessit; conchās quaerāmus.",
       "english": "The tide has gone out; let’s look for shells.",
       "source": "composed"
+    },
+    {
+      "latin": "aestūs maris accēdere ac reciprocāre maximē mīrum, plūribus quidem modīs, vērum causa in sōle lūnāque",
+      "english": "that the tides of the sea come in and go back is the greatest wonder, and in many ways; but the cause lies in the sun and the moon",
+      "source": "Plin. NH 2.212"
     }
   ],
   "related": [
@@ -53,11 +69,13 @@
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/aestus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: aestus</a>",
     "<a href=\"https://logeion.uchicago.edu/minuo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: minuo</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 137, 206, 394."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 137, 206, 394.",
+    "<a href=\"https://logeion.uchicago.edu/reciproco\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: reciproco</a>",
+    "Pliny, <em>Natural History</em> 2.212."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-12-11",
     "by": "Claude"
   }
 }

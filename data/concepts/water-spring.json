@@ -16,6 +16,18 @@
       "evidence": [
         "Traupman 206"
       ]
+    },
+    {
+      "latin": "scatebra, scatebrae f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "bubbling spring water, a gush of water",
+      "register": "vōx rāra: Verg.; Plīn.",
+      "evidence": [
+        "Verg. G. 1.110: <span lang=\"la\">scatebrīsque ārentia temperat arva</span>",
+        "Plin. NH 5.6: <span lang=\"la\">fontium</span> (Lewis &amp; Short)"
+      ],
+      "comment": "From <span lang=\"la\">scateō</span>, to bubble up (see gush)."
     }
   ],
   "related": [
@@ -23,12 +35,20 @@
     "well-water"
   ],
   "sources": [
+    "<a href=\"https://logeion.uchicago.edu/scatebra\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: scatebra</a>",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 206."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-12-11",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "illa cadēns raucum per lēvia murmur saxa ciet, scatebrīsque ārentia temperat arva",
+      "english": "falling, it stirs a hoarse murmur over the smooth stones and cools the parched fields with its bubbling water",
+      "source": "Verg. G. 1.109–110"
+    }
+  ]
 }

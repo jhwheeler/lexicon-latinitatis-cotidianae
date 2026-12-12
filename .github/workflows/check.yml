@@ -5,6 +5,10 @@ on:
   pull_request:
 permissions:
   contents: read
+# A new push to a pull request stops the check of the push before it; every push to main is checked.
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 # The checks run side by side (12 December 2026): as one job they took an hour and a half, nearly all of it
 # the builder's tests, which build the site once for every test that changes the data. The job "validate"
 # at the end stands for them all and keeps the name the one job had.

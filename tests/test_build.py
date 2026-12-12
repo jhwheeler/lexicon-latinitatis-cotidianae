@@ -1,4 +1,5 @@
-"""Run with python3 -m unittest discover -s tests -v."""
+"""Run with python3 scripts/run_tests.py (every test file, on every processor), or one after another with
+python3 -m unittest discover -s tests -v."""
 import copy
 import importlib.util
 import json
@@ -13,18 +14,29 @@ spec = importlib.util.spec_from_file_location('build', ROOT / 'scripts/build.py'
 builder = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(builder)
 
-# Building the site takes several seconds, and most tests build it from an untouched copy of the
-# data. Those builds are all the same, so the first is kept and handed out again (each caller gets
-# a dictionary of its own). A test that changes a file gets a build of its own, as before. The
-# copy is known to be untouched by a hash of every file under data/ and src/, names and bytes.
+# Building the site takes about half a minute, and many tests build it from a copy of the data that they
+# have not changed, or not yet. Those builds are all the same, so the first is kept and handed out
+# again (each caller gets a dictionary of its own). Two states are kept: the repository's own, and
+# a copy as setUp leaves it (data/ and src/ without refs/, with setUp's test card where no category
+# has a grouped card of its own). A test that changes a file gets a build of its own. A state is
+# known by a hash of every file under data/ and src/, names and bytes.
+#
+# Until 1 December 2026 the second state was "the repository's data and sources, copied", which no
+# copy had been since the last grouped card was converted to a record and setUp began to write its
+# test card, so every build of an unchanged copy was made afresh.
 import hashlib
 
 _build_site = builder.build_site
 _untouched = {}
+_fresh = set()      # the states setUp leaves a copy in: one, unless the data changes under the tests
 
 
 def _state(root):
-    digest = hashlib.blake2b(_state_of_data(root).encode(), digest_size=16)
+    digest = hashlib.blake2b(digest_size=16)
+    for folder in ('data', 'src'):
+        for path in sorted((Path(root) / folder).rglob('*')):
+            if path.is_file():
+                digest.update(str(path.relative_to(root)).encode() + b'\0' + path.read_bytes() + b'\0')
     # The builder also reads two tables under refs/ where they exist (a temporary copy has none).
     for path in sorted((Path(root) / 'refs').glob('*.tsv')) if (Path(root) / 'refs').exists() else []:
         digest.update(f'{path.name} {path.stat().st_size}\0'.encode())
@@ -33,38 +45,45 @@ def _state(root):
 
 def build_site(root=ROOT):
     state = _state(root)
-    # Two states are kept: the repository's own, and its data and sources copied without refs/,
-    # which is what a test's temporary copy is until the test changes it.
-    if state not in _untouched and len(_untouched) < 2 and _first_of_its_kind(root):
-        _untouched[state] = (_build_site(root), None)
-        _untouched[state] = (_untouched[state][0], dict(builder.LINK_TOTALS))
     if state not in _untouched:
-        return _build_site(root)
+        if Path(root) != ROOT and state not in _fresh:
+            return _build_site(root)
+        outputs = _build_site(root)
+        _untouched[state] = (outputs, dict(builder.LINK_TOTALS))
     outputs, totals = _untouched[state]
     builder.LINK_TOTALS.update(totals)
     return dict(outputs)
 
 
-def _first_of_its_kind(root):
-    """Whether this tree is the repository's data and sources, unchanged."""
-    if '' not in _pristine:
-        _pristine[''] = _state_of_data(ROOT)
-    return _state_of_data(root) == _pristine['']
-
-
-_pristine = {}
-
-
-def _state_of_data(root):
-    digest = hashlib.blake2b(digest_size=16)
-    for folder in ('data', 'src'):
-        for path in sorted((Path(root) / folder).rglob('*')):
-            if path.is_file():
-                digest.update(str(path.relative_to(root)).encode() + b'\0' + path.read_bytes() + b'\0')
-    return digest.hexdigest()
-
-
 builder.build_site = build_site
+
+
+def _copy(root):
+    """Make a copy of the data and the sources as every test begins with it, and note its state as
+    one whose build is kept. Returns the category the tests of the card format use."""
+    for path in ('data', 'src'):
+        shutil.copytree(ROOT / path, root / path)
+    # Grouped cards were converted to records, so pick a category that still has some; now that
+    # none has, the tests of the card format use a card of their own.
+    read = lambda path: json.loads((root / path).read_text(encoding='utf-8'))
+    categories = [c['id'] for c in read('data/catalog.json')['categories']]
+    category = next((c for c in categories if read(f'data/entries/{c}.json')), None)
+    if category is None:
+        category = categories[0]
+        (root / f'data/entries/{category}.json').write_text(json.dumps([{
+            'id': 'entry-90000', 'english': 'Test card', 'latin': 'probātiō, probātiōnis f.', 'tags': [],
+            'blocks': [{'type': 'paragraph', 'html': '<strong lang="la">probātiō</strong>, a test.'}]}], ensure_ascii=False), encoding='utf-8')
+    _fresh.add(_state(root))
+    return category
+
+
+def prewarm():
+    """scripts/run_tests.py calls this once before it shares the tests out among processes: the two
+    builds kept above are made here, so that every process begins with them and none makes its own."""
+    build_site(ROOT)
+    with tempfile.TemporaryDirectory() as temp:
+        _copy(Path(temp))
+        build_site(Path(temp))
 
 
 class BuildTests(unittest.TestCase):
@@ -72,17 +91,7 @@ class BuildTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
-        for path in ('data', 'src'):
-            shutil.copytree(ROOT / path, self.root / path)
-        # Grouped cards are being converted to records, so pick a category that still has some;
-        # once none has, the tests of the card format use a card of their own.
-        categories = [c['id'] for c in self.read('data/catalog.json')['categories']]
-        self.category = next((c for c in categories if self.read(f'data/entries/{c}.json')), None)
-        if self.category is None:
-            self.category = categories[0]
-            self.write(f'data/entries/{self.category}.json', [{
-                'id': 'entry-90000', 'english': 'Test card', 'latin': 'probātiō, probātiōnis f.', 'tags': [],
-                'blocks': [{'type': 'paragraph', 'html': '<strong lang="la">probātiō</strong>, a test.'}]}])
+        self.category = _copy(self.root)
         self.path = f'data/entries/{self.category}.json'
         self.card = self.read(self.path)[0]['id']
 
@@ -136,7 +145,8 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(builder.stale(self.root, builder.build_site(self.root)), [])
 
     def test_deterministic_build(self):
-        self.assertEqual(builder.build(self.root), builder.build(self.root))
+        # One of the two is made here and now: the other may be the build that is kept (see above).
+        self.assertEqual(builder.build(self.root), _build_site(self.root)['index.html'])
 
     def test_new_entry_updates_counts_and_preserves_unicode(self):
         entries = self.read(self.path)
@@ -1184,14 +1194,17 @@ class BuildTests(unittest.TestCase):
         first = named[0]
         self.assertEqual(list(first)[list(first).index('english') + 1], 'scientific')
 
-        def with_name(name):
+        def with_name(*names):
             data = json.loads(json.dumps(cards))
-            data['cards'][0]['scientific'] = name
+            for card, name in zip(data['cards'], names):
+                card['scientific'] = name
             self.write('data/chartae.json', data)
         # The anatomists' terms (Terminologia Anatomica) are written the same way: Hepar, Vesica urinaria.
-        for name in ('Quercus ilex', 'Platanus × hispanica', 'Capsella bursa-pastoris', 'Brassica oleracea subsp. capitata', 'Hepar', 'Vesica urinaria'):
-            with_name(name)
-            builder.build_site(self.root)
+        # The names that are taken go on six cards and into one build (a build for each took two minutes).
+        good = ('Quercus ilex', 'Platanus × hispanica', 'Capsella bursa-pastoris', 'Brassica oleracea subsp. capitata', 'Hepar', 'Vesica urinaria')
+        with_name(*good)
+        script = builder.build_site(self.root)['assets/chartae-data.js']
+        self.assertEqual(tuple(card['scientific'] for card in json.loads(script[script.index('{'):script.rindex('}') + 1])['cards'][:len(good)]), good)
         with_name('Canis lūpus')
         with self.assertRaisesRegex(ValueError, 'scientific name “Canis lūpus” has ū: it is written as zoology, botany, and anatomy write it'):
             builder.build_site(self.root)

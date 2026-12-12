@@ -10,7 +10,12 @@
     "keep safe",
     "is it safe?",
     "it’s safe to",
-    "safe from"
+    "safe from",
+    "it’s not safe",
+    "not safe",
+    "that’s not safe",
+    "unsafe",
+    "do you think it’s safe?"
   ],
   "domain": "verba",
   "terms": [
@@ -76,9 +81,25 @@
       "latin": "ut tūtō ab repentīnō hostium incursū etiam singulī commeāre possent",
       "english": "so that even single men could go to and fro safe from a sudden attack of the enemy",
       "source": "Caes. BG 7.36 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "Ei mihi, nōn tūtum est, quod amēs, laudāre sodālī.",
+      "english": "Alas, it isn’t safe to praise what you love to a friend.",
+      "source": "Ov. Ars 1.741"
+    },
+    {
+      "latin": "Hoc tūtum nōn est; dēscende.",
+      "english": "That’s not safe; get down.",
+      "source": "composed"
+    },
+    {
+      "latin": "Esne in tūtō?",
+      "english": "Are you somewhere safe?",
+      "source": "composed"
     }
   ],
   "related": [
+    "feel-safe",
     "security",
     "safe-unharmed",
     "protect",
@@ -93,7 +114,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-11",
+    "date": "2026-12-12",
     "by": "Claude"
   }
 }

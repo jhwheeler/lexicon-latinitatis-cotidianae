@@ -2,7 +2,7 @@
 """Run the unit tests in shares, so that they finish sooner.
 
     python3 scripts/run_tests.py                  every test, in one process (as unittest discover does)
-    python3 scripts/run_tests.py --jobs 2         every test, in two processes at once
+    python3 scripts/run_tests.py --jobs 2         every test, in two processes at once (one for each processor)
     python3 scripts/run_tests.py --shard 3/8      the third of eight shares (what each CI job runs)
 
 Most of the time goes to the tests that build the site from changed data, one build each. The
@@ -10,7 +10,7 @@ tests are sorted by name and dealt out in turn, so that tests of one kind, which
 fall to different shares. Every test is in exactly one share.
 """
 import argparse
-import subprocess
+import os
 import sys
 import unittest
 from pathlib import Path
@@ -42,14 +42,22 @@ def main():
     parser.add_argument('--jobs', type=int, default=1, help='run every test, in this many processes at once')
     parser.add_argument('-v', '--verbose', action='store_true')
     args = parser.parse_args()
+    verbosity = 2 if args.verbose else 1
     if args.jobs > 1:
-        command = [sys.executable, __file__] + (['-v'] if args.verbose else [])
-        running = [subprocess.Popen(command + ['--shard', f'{n}/{args.jobs}'], cwd=ROOT) for n in range(1, args.jobs + 1)]
-        raise SystemExit(max(process.wait() for process in running))
+        # The two builds that many tests share are made once, here, and every process begins with them.
+        shares = [share(n, args.jobs) for n in range(1, args.jobs + 1)]
+        sys.modules['test_build'].prewarm()
+        children = []
+        for suite in shares:
+            child = os.fork()
+            if child == 0:
+                os._exit(0 if unittest.TextTestRunner(verbosity=verbosity).run(suite).wasSuccessful() else 1)
+            children.append(child)
+        raise SystemExit(max(os.waitstatus_to_exitcode(os.waitpid(child, 0)[1]) for child in children))
     index, count = (int(part) for part in args.shard.split('/'))
     if not 1 <= index <= count:
         raise SystemExit(f'--shard {args.shard}: the index must be between 1 and the count')
-    result = unittest.TextTestRunner(verbosity=2 if args.verbose else 1).run(share(index, count))
+    result = unittest.TextTestRunner(verbosity=verbosity).run(share(index, count))
     raise SystemExit(0 if result.wasSuccessful() else 1)
 
 

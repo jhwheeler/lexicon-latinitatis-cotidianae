@@ -58,7 +58,9 @@ test('a round is played right, wrong, and shown, and kept after a reload', async
   // The hint: first the English headword, then the first letter.
   let card = await current();
   await page.locator('#hint-btn').click();
-  assert.match(await page.locator('#hint').textContent(), new RegExp(card.english.replace(/[()]/g, '.')));
+  // Every sign of the headword is matched as any one character: a question mark left as it stood made the
+  // letter before it optional, and the test failed whenever the first card was "when (when? (a question))".
+  assert.match(await page.locator('#hint').textContent(), new RegExp(card.english.replace(/[^\p{L}\p{N} ]/gu, '.')));
   await page.locator('#hint-btn').click();
   assert.match(await page.locator('#hint').textContent(), /…/);
   // Right, typed without the macrons and in capitals: shown with its macrons, with a tick, in lapis.

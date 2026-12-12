@@ -415,9 +415,12 @@ def service_worker(root, outputs):
     fonts and icons. The pictures of the picture cards (chartae/) are not among them: they are several megabytes, and
     are saved as they are read, like the entry pages (src/chartae.js fetches them once the page has been opened), and unlike them are never cleared away to make room. Its version is a hash of them, so a change to any of them makes the browser
     fetch them all afresh. The entry and word pages are saved as they are read."""
+    # Read the games once: asked for inside the loop, the game files were read and checked again for every
+    # page of the site, which was half of the time a build took (12 December 2026).
+    games = {game['file'] for game in gap_games(root)} | {game['id'] + '.html' for game in PAGE_GAMES}
     files = sorted(path for path in outputs
                    if path in ('index.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest')
-                   or path in {game['file'] for game in gap_games(root)} or path in {game['id'] + '.html' for game in PAGE_GAMES}
+                   or path in games
                    or path.startswith('k/') or (path.startswith('assets/') and not path.endswith(('.txt', 'legacy.js'))))
     digest = hashlib.sha256()
     for path in files:

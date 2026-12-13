@@ -586,6 +586,39 @@ test('a Latin word that answers several entries has one card, which lists them',
   assert.equal(await page.locator('.search-word').count(), 0);
 });
 
+test('a sentence quoted in several entries has one card, which lists them', async () => {
+  // Jack, 13 December 2026: "angel" found Tobit's blessing three times, once for each entry that
+  // quotes it ("Nōn decet ter eandem sententiam scrībere").
+  await page.setViewportSize({ width: 390, height: 844 });
+  await search('angel');
+  const blessing = /^Bene ambulētis, et sit Deus/;
+  assert.equal(await page.locator('.search-result h3', { hasText: blessing }).count(), 1);
+  const card = page.locator('.search-result.search-shared', { has: page.locator('h3', { hasText: blessing }) });
+  const senses = await card.locator('.search-senses li').evaluateAll(nodes => nodes.map(li => li.dataset.senseFor));
+  assert.deepEqual([...senses].sort(), ['c-safe-journey', 'c-you-plural', 'c-your']);
+  assert.equal(await card.locator('.eyebrow').textContent(), `Example or phrase · ${senses.length} entries`);
+  // The English and the place stand once.
+  assert.equal(await card.locator('.search-match').count(), 1);
+  assert.equal(await card.locator('.src').textContent(), 'Vulg. Tob. 5.21');
+  const your = card.locator('[data-sense-for="c-your"] .sense-link');
+  assert.match(await your.getAttribute('href'), /c\/your\.html$/);
+  const heights = await card.locator('.sense-link').evaluateAll(nodes => nodes.map(n => n.getBoundingClientRect().height));
+  assert.ok(heights.every(height => height >= 44), 'each entry of the card is 44px tall or more');
+  assert.equal(await overflows(), false);
+  // The count is still of entries.
+  const shown = await page.locator('#results').textContent();
+  const whole = await page.locator('#search-result-list').evaluate(list => {
+    let entries = 0;
+    for (const node of list.children) {
+      if (node.classList.contains('results-divide')) break;
+      if (node.classList.contains('search-result')) entries += node.querySelectorAll('.search-senses li').length || 1;
+    }
+    return entries;
+  });
+  assert.equal(Number(shown.match(/^(\d+) matching/)[1]), whole);
+  await page.setViewportSize({ width: 1280, height: 800 });
+});
+
 test('when nothing matches, the entries one letter off are offered', async () => {
   await page.locator('#search').fill('pyjams');
   await page.waitForFunction(() => /close spelling/.test(document.getElementById('results').textContent));

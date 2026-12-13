@@ -236,6 +236,67 @@
     return (item.w && at > -1 && item.w[at]) || fold(best.head || best.line[1]);
   }
 
+  // The sentence an entry's card leads with, when the search found the entry by one of its
+  // examples: the Latin and its place. Empty for the rest.
+  function exampleKey(item) {
+    const best = item.matches[0];
+    if (!best || best.line[0] !== 'e' || !best.line[1]) return '';
+    return 'e|' + strict(best.line[1]) + '|' + (best.line[3] || '');
+  }
+
+  // The list of the entries a shared card stands for: each with its English headword, its part
+  // of speech, its category, and (on a word's card) what the word means there.
+  function sensesList(items, query, glossed) {
+    const senses = document.createElement('ul'); senses.className = 'search-senses';
+    items.forEach(item => {
+      const li = document.createElement('li'); li.dataset.senseFor = item.id;
+      const a = document.createElement('a'); a.className = 'sense-link'; a.href = up + item.u;
+      const english = document.createElement('span'); english.className = 'sense-en'; english.textContent = item.en;
+      a.append(english);
+      if (item.pos) {
+        const pos = document.createElement('span'); pos.className = 'pos'; pos.textContent = item.pos;
+        a.append(' ', pos);
+      }
+      const where = document.createElement('span'); where.className = 'sense-cat'; where.textContent = data.categories[item.k];
+      a.append(' ', where);
+      // What the word means in this entry, where the entry says more than its headword.
+      const gloss = glossed && item.matches[0].line[2];
+      if (gloss && fold(gloss) !== fold(item.en)) {
+        const says = document.createElement('span'); says.className = 'sense-gloss'; says.textContent = gloss;
+        a.append(says);
+      }
+      highlight(a, query);
+      li.append(a); senses.append(li);
+    });
+    return senses;
+  }
+
+  // The card of a sentence that stands as an example in several entries (Jack, 13 December 2026:
+  // "angel" found Tobit's blessing three times, once for each entry that quotes it): the sentence
+  // once, with its English and its place, then the entries that quote it.
+  function exampleResult(items, query) {
+    const first = items[0], line = first.matches[0].line;
+    const card = document.createElement('article');
+    card.className = 'search-result search-example search-shared'; card.dataset.resultFor = first.id;
+    const label = document.createElement('p'); label.className = 'eyebrow';
+    label.textContent = `${KINDS.e} · ${items.length} entries`;
+    const title = document.createElement('h3'), link = document.createElement('a');
+    link.href = up + first.u; link.lang = 'la'; link.textContent = line[1];
+    title.append(link); highlight(title, query);
+    card.append(label, title);
+    if (line[2] || line[3]) {
+      const snippets = document.createElement('div'); snippets.className = 'search-snippets';
+      snippets.append(lineNode(['e', '', line[2], line[3]], query, '', ''));
+      card.append(snippets);
+    }
+    card.append(sensesList(items, query, false));
+    card.addEventListener('click', event => {
+      if (event.target.closest('a') || String(getSelection())) return;
+      location.href = up + first.u;
+    });
+    return card;
+  }
+
   // The card of a Latin word that answers several entries: the word once, then each entry with
   // its English headword, its part of speech, its category, and what the word means there.
   function wordResult(items, query, typed) {
@@ -257,28 +318,7 @@
       note.append(`“${typed}” is a form of `, head, '.');
       card.append(note);
     }
-    const senses = document.createElement('ul'); senses.className = 'search-senses';
-    items.forEach(item => {
-      const li = document.createElement('li'); li.dataset.senseFor = item.id;
-      const a = document.createElement('a'); a.className = 'sense-link'; a.href = up + item.u;
-      const english = document.createElement('span'); english.className = 'sense-en'; english.textContent = item.en;
-      a.append(english);
-      if (item.pos) {
-        const pos = document.createElement('span'); pos.className = 'pos'; pos.textContent = item.pos;
-        a.append(' ', pos);
-      }
-      const where = document.createElement('span'); where.className = 'sense-cat'; where.textContent = data.categories[item.k];
-      a.append(' ', where);
-      // What the word means in this entry, where the entry says more than its headword.
-      const gloss = item.matches[0].line[2];
-      if (gloss && fold(gloss) !== fold(item.en)) {
-        const says = document.createElement('span'); says.className = 'sense-gloss'; says.textContent = gloss;
-        a.append(says);
-      }
-      highlight(a, query);
-      li.append(a); senses.append(li);
-    });
-    card.append(senses);
+    card.append(sensesList(items, query, true));
     card.addEventListener('click', event => {
       if (event.target.closest('a') || String(getSelection())) return;
       location.href = wordHref || up + first.u;
@@ -313,7 +353,7 @@
         fragment.append(divide);
       }
       const items = cards[index].items;
-      fragment.append(items.length > 1 ? wordResult(items, query, typed) : result(items[0], query, typed));
+      fragment.append(items.length < 2 ? result(items[0], query, typed) : cards[index].example ? exampleResult(items, query) : wordResult(items, query, typed));
     }
     drawn = end;
     list.append(fragment);
@@ -415,9 +455,11 @@
     // to judge.
     const cards = [], shared = new Map();
     matching.forEach(item => {
-      const key = close ? '' : wordKey(item), card = key && shared.get(key);
+      // So too the entries found by the same sentence, quoted in each of them (Jack, 13 December
+      // 2026): they share a card that prints the sentence once.
+      const word = close ? '' : wordKey(item), key = word || (close ? '' : exampleKey(item)), card = key && shared.get(key);
       if (card) { card.items.push(item); return; }
-      const made = { items: [item] };
+      const made = { items: [item], example: !word && Boolean(key) };
       if (key) shared.set(key, made);
       cards.push(made);
     });

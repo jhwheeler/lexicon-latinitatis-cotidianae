@@ -13,6 +13,17 @@
       ]
     },
     {
+      "latin": "fīnītor, fīnītōris m.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "the bounding circle, the horizon",
+      "evidence": [
+        "Sen. Q. N. 5.17.3: <span lang=\"la\">nostrī fīnītōrem esse dīxērunt</span>",
+        "Luc. 9.496: <span lang=\"la\">ostendit Libycae fīnītor circulus ōrae</span>"
+      ],
+      "comment": "Seneca gives it as the Roman name for the circle the Greeks call the horizon; Lucan sets it beside <span lang=\"la\">circulus</span>. Its first sense is one who fixes boundaries, a surveyor (Lewis &amp; Short)."
+    },
+    {
       "latin": "horīzōn, horīzontis m.",
       "status": "alternative",
       "period": "post-classical",
@@ -20,12 +31,17 @@
     }
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/finio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: finio</a> · <a href=\"https://logeion.uchicago.edu/horizon\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: horizon</a>",
-    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. horizon."
+    "<a href=\"https://logeion.uchicago.edu/finio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: finio</a> · <a href=\"https://logeion.uchicago.edu/horizon\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: horizon</a> · <a href=\"https://logeion.uchicago.edu/finitor\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: finitor</a>",
+    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. horizon.",
+    "Seneca, <em>Naturales quaestiones</em> 5.17.3.",
+    "Lucan 9.496."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-12-13",
     "by": "Claude"
-  }
+  },
+  "related": [
+    "surveyor"
+  ]
 }

@@ -6,7 +6,10 @@
     "make friends with",
     "become friends",
     "form a friendship",
-    "make a friend"
+    "make a friend",
+    "become close friends",
+    "get close to someone",
+    "befriend"
   ],
   "domain": "sermo",
   "terms": [
@@ -37,20 +40,45 @@
       "evidence": [
         "Ter. And. 538–539 (Lewis &amp; Short s.v. <span lang=\"la\">amīcitia</span>)"
       ]
+    },
+    {
+      "latin": "in familiāritātem venīre (alicujus)",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "become close friends (with someone), come to be on close terms",
+      "grammar": "phrase: veniō with in and the accusative; the friend is in the genitive",
+      "evidence": [
+        "Cic. Fam. 7.15.2: <span lang=\"la\">in C. Matī, suāvissimī doctissimīque hominis, familiāritātem vēnistī</span>"
+      ],
+      "comment": "A closer tie than <span lang=\"la\">amīcitia</span>, and the friend stands in the genitive, not with <span lang=\"la\">cum</span>. Cicero varies the verb: <span lang=\"la\">in familiāritātem penitus intrāre</span> (Q. Fr. 1.1.15), <span lang=\"la\">sēsē dare</span> (Verr. 2.2.169), and, of worming one’s way in, <span lang=\"la\">sē īnsinuāre</span> (Caecin. 13). The one who lets a friend in says <span lang=\"la\">aliquem in familiāritātem recipere</span> (Phil. 2.78). Nepos has <span lang=\"la\">in intimam amīcitiam pervenīre</span> (Alc. 5.3) and, of the friendship once made, <span lang=\"la\">familiāritāte alicujus ūtī</span> (Att. 9.3)."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Cum vērō in C. Matī, suāvissimī doctissimīque hominis, familiāritātem vēnistī, nōn dīcī potest quam valdē gaudeam.",
+      "english": "And I can’t tell you how glad I am that you have become close friends with Gaius Matius, the most charming and learned of men.",
+      "source": "Cic. Fam. 7.15.2"
+    },
+    {
+      "latin": "hunc in familiāritātem libentissimē recipiēbat",
+      "english": "he was only too glad to take such a man into his circle of friends",
+      "source": "Cic. Phil. 2.78"
     }
   ],
   "related": [
     "friend",
     "friendship",
     "make-up-reconcile",
-    "be-on-good-terms"
+    "be-on-good-terms",
+    "relationship",
+    "associate"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/amicitia\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: amicitia</a>"
+    "<a href=\"https://logeion.uchicago.edu/amicitia\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: amicitia</a> · <a href=\"https://logeion.uchicago.edu/familiaritas\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: familiaritas</a>"
   ],
   "review": {
     "status": "draft",
-    "date": "2026-12-02",
+    "date": "2026-12-13",
     "by": "Claude"
   }
 }

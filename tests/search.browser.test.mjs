@@ -753,6 +753,21 @@ test('guidance and review notes live in the footer and remain reachable', async 
   assert.equal(await page.locator('footer details.principles').getAttribute('open') !== null, true);
 });
 
+test('the About text does not stand under search results, and its link brings it back', async () => {
+  await page.goto(url);
+  assert.equal(await page.locator('#about .about-what').isVisible(), true);
+  await search('perhaps');
+  for (const part of ['#about h2', '#about .about-what', '#about details.principles', '#about .footer-note']) {
+    assert.equal(await page.locator(part).isVisible(), false, part);
+  }
+  assert.equal(await page.locator('#about .foot-links').isVisible(), true);
+  await page.locator('.foot-links a[href="#about"]').click();
+  assert.equal(await page.locator('#about .about-what').isVisible(), true);
+  await search('');
+  await page.locator('#contents').waitFor({ state: 'visible' });
+  assert.equal(await page.locator('#about .about-what').isVisible(), true);
+});
+
 // Without scripts --------------------------------------------------------------------------
 
 test('without scripts every page still works: the contents and the lists stand in for the search', async () => {

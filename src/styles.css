@@ -280,6 +280,8 @@ mark { background:var(--mark); color:var(--ink); padding:0 .06em; border-radius:
 /* Footers -------------------------------------------------------------------------------- */
 footer { border-top:1px solid var(--rule); color:var(--soft); padding:16px 0 56px; }
 #about { scroll-margin-top:16px; }
+/* Under search results only the foot links stand; the About link shows the text again. */
+body.searching #about > .wrap > :not(.foot-links) { display:none; }
 #about h2 { margin:0 0 6px; color:var(--rubric); font:400 1.45rem var(--serif); font-variant-caps:small-caps; letter-spacing:.05em; }
 .about-what { margin:0 0 18px; }
 .about-what p { margin:.6em 0; max-width:46rem; color:var(--ink); }

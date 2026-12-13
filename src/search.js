@@ -286,10 +286,17 @@
     return card;
   }
 
+  // While results are shown, the front page's About text does not stand under them (Jack,
+  // 13 December 2026: one result, and the whole description under it); the foot links stay, and
+  // their About link brings the text back.
   function show(searching) {
     results.hidden = !searching;
     if (view) view.hidden = searching;
+    document.body.classList.toggle('searching', searching);
   }
+  document.addEventListener('click', event => {
+    if (event.target.closest('a[href="#about"]')) document.body.classList.remove('searching');
+  });
 
   // While the data is on its way, the rule under the field moves and the status line says so.
   function busy(on) { form.classList.toggle('loading', on); }

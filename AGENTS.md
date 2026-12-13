@@ -218,6 +218,7 @@ Jack's ruling (13 December 2026, on the note under yogurt: "The formerly printed
 - A note on a form gives the form, the evidence, and the authority it departs from ("Bennett's hidden long ē"), not "printed in an earlier version of this entry".
 - No "here", "in this lexicon", "the editor", "Claude", or "this record" as actors in an entry's prose.
 - `tests/test_no_history.py` refuses the wordings found that day (11 records). It is a list of phrases, not a proof: read what you write.
+- The same day the last 76 source lines that said which text a quotation was "checked against" were made citations, at Jack's word ("Volō"); the test refuses that wording too. What each line said is in `notes/sources-2026-12-13.md`. A remark on the text itself may stand as a sentence of its own ("Caesar keeps his edition's spelling *conloquium*"); how, where, or when we read it may not.
 
 ## Sources are citations
 

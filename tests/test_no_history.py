@@ -18,7 +18,9 @@ HISTORY = re.compile(
     r"|earlier (version|draft|claim|assertion|reading) "
     r"|ha(s|ve) been (removed|replaced|withdrawn|corrected)"
     r"|withdrawn on review|source audit|checked source"
-    r"|no unverified|this reading is Claude",
+    r"|no unverified|this reading is Claude"
+    # How a text was read is not a citation (Jack, 13 November and 13 December 2026).
+    r"|checked against",
     re.I,
 )
 

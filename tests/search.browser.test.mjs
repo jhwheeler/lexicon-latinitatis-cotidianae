@@ -801,6 +801,21 @@ test('the About text does not stand under search results, and its link brings it
   assert.equal(await page.locator('#about .about-what').isVisible(), true);
 });
 
+test('the footer stands at the bottom of the window on a short page', async () => {
+  for (const [width, height] of [[1280, 900], [390, 844]]) {
+    await page.setViewportSize({ width, height });
+    await page.goto(url);
+    await search('urceātim');
+    assert.ok(await page.locator('.search-result').count() < 4);
+    // On a phone the results may be longer than the window: then the footer ends the page.
+    const gap = await page.evaluate(() => Math.max(innerHeight, document.documentElement.scrollHeight)
+      - (document.querySelector('footer').getBoundingClientRect().bottom + scrollY));
+    assert.ok(Math.abs(gap) < 1, `${width}: the footer ends ${gap}px above the bottom`);
+    assert.equal(await overflows(), false);
+  }
+  await page.setViewportSize({ width: 1280, height: 900 });
+});
+
 // Without scripts --------------------------------------------------------------------------
 
 test('without scripts every page still works: the contents and the lists stand in for the search', async () => {

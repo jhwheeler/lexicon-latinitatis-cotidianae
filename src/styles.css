@@ -277,11 +277,16 @@ mark { background:var(--mark); color:var(--ink); padding:0 .06em; border-radius:
 @media (prefers-reduced-motion:reduce) { .toolbar.loading { animation:none; border-bottom-color:var(--accent); background-image:none; } }
 .search-all { min-height:44px; padding:0 4px; border:0; background:none; color:var(--ink); font:400 1rem var(--sans); cursor:pointer; text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.25em; }
 
+/* The footer stands at the bottom of the window when the page is shorter than it (Jack,
+   14 December 2026: under a single search result it stood in the middle of the screen). */
+body:is(.front, .subpage) { display:flex; flex-direction:column; min-height:100vh; min-height:100dvh; }
+body:is(.front, .subpage) > main { flex:1 0 auto; }
 /* Footers -------------------------------------------------------------------------------- */
 footer { border-top:1px solid var(--rule); color:var(--soft); padding:16px 0 56px; }
 #about { scroll-margin-top:16px; }
 /* Under search results only the foot links stand; the About link shows the text again. */
 body.searching #about > .wrap > :not(.foot-links) { display:none; }
+body.searching #about .foot-links { margin-top:0; padding-top:0; border-top:0; }
 #about h2 { margin:0 0 6px; color:var(--rubric); font:400 1.45rem var(--serif); font-variant-caps:small-caps; letter-spacing:.05em; }
 .about-what { margin:0 0 18px; }
 .about-what p { margin:.6em 0; max-width:46rem; color:var(--ink); }

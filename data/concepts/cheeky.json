@@ -17,13 +17,28 @@
     "pert",
     "don’t be cheeky",
     "don’t cheek your elders",
-    "less of your cheek"
+    "less of your cheek",
+    "cheeky monkey",
+    "you cheeky monkey!"
   ],
   "domain": "sermo",
   "terms": [
     {
-      "latin": "petulāns, petulantis",
+      "latin": "procāx, procācis",
       "status": "recommended",
+      "period": "classical",
+      "gloss": "cheeky, pert, forward; bold, impudent",
+      "evidence": [
+        "Hor. S. 2.6.66: <span lang=\"la\">vernāsque procācīs</span>",
+        "Cic. Fam. 7.13.2: <span lang=\"la\">sciō enim tē nōn esse procācem in lacessendō</span>",
+        "Sall. C. 25.5: <span lang=\"la\">sermōne ūtī vel modestō vel mollī vel procācī</span>",
+        "Laberius in Gell. 3.12.4: <span lang=\"la\">nōn mammōsa, nōn annōsa, nōn bibōsa, nōn procāx</span>"
+      ],
+      "comment": "From <span lang=\"la\">procāre</span>, to demand: one who keeps asking and does not hold back. Horace has it of the slaves born in his house, whom he feeds from his own table. Of a grown woman it often means forward, wanton, as in Cicero (<span lang=\"la\">proterva meretrīx procāxque</span>, Cael. 49). The adverb is <span lang=\"la\">procāciter</span>."
+    },
+    {
+      "latin": "petulāns, petulantis",
+      "status": "alternative",
       "period": "classical",
       "evidence": [
         "Traupman 350"
@@ -75,6 +90,21 @@
   ],
   "phrases": [
     {
+      "latin": "Quam procāx es, sīmiole!",
+      "english": "What a cheeky little monkey you are!",
+      "source": "composed"
+    },
+    {
+      "latin": "Sīmius procāx pilleum mihi dē capite rapuit.",
+      "english": "A cheeky monkey snatched the hat off my head.",
+      "source": "composed"
+    },
+    {
+      "latin": "vernāsque procācīs pāscō lībātīs dapibus",
+      "english": "and I feed the cheeky slaves born in the house from the dishes we have tasted",
+      "source": "Hor. S. 2.6.66–67"
+    },
+    {
       "latin": "Nē sīs impudēns.",
       "english": "Don’t be a wise guy.",
       "source": "Traupman 111"
@@ -87,19 +117,27 @@
   ],
   "related": [
     "naughty",
-    "rascal"
+    "rascal",
+    "shamelessness",
+    "monkey"
   ],
   "sources": [
+    "<a href=\"https://logeion.uchicago.edu/procax\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: procax</a>",
     "<a href=\"https://logeion.uchicago.edu/improbus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: improbus</a> · <a href=\"https://logeion.uchicago.edu/protervus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: protervus</a>",
     "<a href=\"https://logeion.uchicago.edu/petulans\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: petulans</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 104, 111, 157, 350, 408.",
     "<a href=\"https://logeion.uchicago.edu/impudens\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: impudens</a>",
     "<a href=\"https://logeion.uchicago.edu/audacia\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: audacia</a>",
-    "Plautus, <em>Bacchides</em> 612."
+    "Plautus, <em>Bacchides</em> 612.",
+    "Horace, <em>Satires</em> 2.6.66–67.",
+    "Cicero, <em>Ad familiares</em> 7.13.2; <em>Pro Caelio</em> 49.",
+    "Sallust, <em>Catilina</em> 25.5.",
+    "Gellius, <em>Noctes Atticae</em> 3.12.4.",
+    "Michiel de Vaan, <em>Etymological Dictionary of Latin and the other Italic Languages</em> (2008), p. 492."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-23",
+    "date": "2026-12-15",
     "by": "Claude"
   }
 }

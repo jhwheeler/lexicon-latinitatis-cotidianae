@@ -1,0 +1,89 @@
+{
+  "id": "constitution-body",
+  "english": "constitution",
+  "sense": "of the body",
+  "pos": "noun",
+  "also": [
+    "bodily constitution",
+    "physical constitution",
+    "body type",
+    "body’s nature"
+  ],
+  "domain": "corpus",
+  "terms": [
+    {
+      "latin": "nātūra corporis",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "the nature of one’s body: the constitution one has, hot or cold, damp or dry",
+      "evidence": [
+        "Cels. 1.3.13: <span lang=\"la\">nōrit quisque nātūram suī corporis</span>",
+        "Cels. 1.2.7: <span lang=\"la\">prō corporis nātūrā</span>"
+      ],
+      "comment": "Celsus sorts bodies into thin and stout, hot and cold, damp and dry, so it also suits the constitution of Chinese medicine; that use is modern, and ours."
+    },
+    {
+      "latin": "temperātūra corporis",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "the blend of qualities in the body, the bodily temperament one is born with",
+      "evidence": [
+        "Sen. Ep. 11.6: <span lang=\"la\">corporis temperātūra</span> (Lewis &amp; Short s.v. <span lang=\"la\">temperātūra</span>)"
+      ],
+      "comment": "The more technical word, from mixing in due measure; Cicero says <span lang=\"la\">temperātiō</span>."
+    },
+    {
+      "latin": "temperātiō corporis",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "the balanced blend of what the body is made of",
+      "evidence": [
+        "Cic. Tusc. 4.30: <span lang=\"la\">corporis temperātiō, cum ea congruunt inter sē ē quibus cōnstāmus, sānitās</span>"
+      ],
+      "comment": "The balance itself, which Cicero says is health, rather than a person’s type."
+    },
+    {
+      "latin": "cōnstitūtiō corporis",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "the state of the body, its condition",
+      "evidence": [
+        "Cic. Off. 3.117: <span lang=\"la\">corporis firmā cōnstitūtiōne</span>"
+      ],
+      "comment": "Cicero’s phrase, with <span lang=\"la\">firma</span>, for the Epicureans’ sound state of body (Greek εὐστάθεια)."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "ante omnia autem nōrit quisque nātūram suī corporis, quoniam aliī gracilēs, aliī obēsī sunt, aliī calidī, aliī frīgidiōrēs, aliī ūmidī, aliī siccī",
+      "english": "but before all else, each person should know the nature of his own body, since some are thin and others stout, some hot and others colder, some damp and others dry",
+      "source": "Cels. 1.3.13"
+    },
+    {
+      "latin": "tenuis vērō homō implēre sē dēbet, plēnus extenuāre, calidus refrīgerāre, frīgidus calefacere, madēns siccāre, siccus madefacere",
+      "english": "a thin person should fill himself out, a stout one slim down; a hot one cool himself, a cold one warm himself; a damp one dry himself out, a dry one moisten himself",
+      "source": "Cels. 1.3.14"
+    },
+    {
+      "latin": "Cujus nātūrae est corpus tuum? Frīgidae et ūmidae.",
+      "english": "What constitution do you have? Cold and damp.",
+      "source": "composed"
+    }
+  ],
+  "related": [
+    "physical-condition",
+    "health",
+    "weak-feeble",
+    "nature-character",
+    "constitution"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/natura\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: natura</a> · <a href=\"https://logeion.uchicago.edu/temperatura\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: temperatura</a> · <a href=\"https://logeion.uchicago.edu/temperatio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: temperatio</a> · <a href=\"https://logeion.uchicago.edu/constitutio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: constitutio</a>",
+    "Celsus, <em>De medicina</em> 1.2, 1.3, and 1.9; Cicero, <em>Tusculanae disputationes</em> 4.30 and <em>De officiis</em> 3.117."
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-17",
+    "by": "Claude"
+  }
+}

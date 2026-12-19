@@ -20,7 +20,7 @@
       "grammar": "adjective, with the noun: summa aqua, the surface of the water",
       "evidence": [
         "Plaut. Cas. 2.6.33: <span lang=\"la\">in aquā summā natāre</span> (Lewis &amp; Short)",
-        "Cic. Fin. 4.64: <span lang=\"la\">ad aquam summam appropinquāre</span> (Lewis &amp; Short)"
+        "Cic. Fin. 4.64: <span lang=\"la\">quī ad summam jam aquam adpropinquent</span>"
       ],
       "comment": "Latin says “the top water” as it says “the top of the mountain” (<span lang=\"la\">summus mōns</span>): the adjective agrees with the thing. As a noun, <span lang=\"la\">summum</span> is the top or surface (<span lang=\"la\">ā summō</span>, Cic. Fin. 3.48). Its other senses are highest, greatest, last (Lewis &amp; Short)."
     },
@@ -33,14 +33,19 @@
         "Col. 8.15.3: <span lang=\"la\">aquae</span> (Lewis &amp; Short)",
         "Plin. NH 9.35 (of a tortoise’s shell)"
       ],
-      "comment": "A post-Augustan word in this sense (Columella, Pliny): the surface of water, of a stone, a shell. In Cicero and the jurists it is a building on another man’s land (Lewis &amp; Short)."
+      "comment": "A post-Augustan word in this sense (Columella, Pliny): the surface of water, of a stone, a shell. In Cicero and the jurists it is a building as distinct from the ground it stands on (<span lang=\"la\">cum aedēs ex duābus rēbus cōnstent, ex solō et superficiē</span>, Dig. 41.3.23; Cic. Att. 4.1.7), and in Pliny a surface in geometry (Lewis &amp; Short). It is not used of a shallow mind or knowledge: for that see superficial."
     }
   ],
   "phrases": [
     {
       "latin": "quī dēmersī sunt in aquā … sī nōn longē absunt ā summō",
       "english": "those who have gone under the water, if they are not far from the surface",
-      "source": "Cic. Fin. 3.48 (Lewis &amp; Short)"
+      "source": "Cic. Fin. 3.48"
+    },
+    {
+      "latin": "Quis enim ignōrat, sī plūrēs ex altō ēmergere velint, propius fore eōs quidem ad respīrandum, quī ad summam jam aquam adpropinquent, sed nihilō magis respīrāre posse quam eōs, quī sint in profundō?",
+      "english": "For who does not know that if several people are trying to come up out of the deep, those who are already nearing the surface will be closer to breathing, but no more able to breathe than those who are still at the bottom?",
+      "source": "Cic. Fin. 4.64"
     },
     {
       "latin": "et operuerant superficiem ejus spīnae",
@@ -51,14 +56,16 @@
   "related": [
     "top-part",
     "bottom-part",
-    "rubber-surface"
+    "rubber-surface",
+    "superficial"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/summus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: summus</a> · <a href=\"https://logeion.uchicago.edu/superficies\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: superficies</a>"
+    "<a href=\"https://logeion.uchicago.edu/summus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: summus</a> · <a href=\"https://logeion.uchicago.edu/superficies\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: superficies</a>",
+    "Cicero, <em>De finibus</em> 3.48, 4.64."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-11",
+    "date": "2026-12-19",
     "by": "Claude"
   }
 }

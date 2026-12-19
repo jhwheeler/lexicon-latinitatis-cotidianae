@@ -22,11 +22,13 @@
       "latin": "profundus, profunda, profundum",
       "status": "recommended",
       "period": "classical",
-      "gloss": "deep, bottomless, vast; as a noun, profundum, the depth, the deep",
+      "gloss": "deep, bottomless, vast (of the sea, and of the sky too); as a noun, profundum, the depth, the deep",
       "evidence": [
         "Cic. Planc. 15: <span lang=\"la\">mare profundum et immēnsum</span> (Lewis &amp; Short)",
-        "Lucr. 1.1108: <span lang=\"la\">per ināne profundum</span> (Lewis &amp; Short)"
-      ]
+        "Lucr. 1.1108: <span lang=\"la\">per ināne profundum</span> (Lewis &amp; Short)",
+        "Verg. E. 4.51: <span lang=\"la\">caelumque profundum</span>"
+      ],
+      "comment": "Like <span lang=\"la\">altus</span>, it measures either way: the poets speak of the deep sky as of the deep sea (<span lang=\"la\">caelumque profundum</span>, Verg. E. 4.51 and G. 4.222)."
     }
   ],
   "phrases": [
@@ -44,20 +46,27 @@
       "latin": "eadem fretō lītorī campīs faciēs, neque discernī poterant incerta ab solidīs, brevia ā profundīs",
       "english": "sea, shore, and fields all looked alike, and unsure ground could not be told from firm, nor shallows from deep water",
       "source": "Tac. A. 1.70"
+    },
+    {
+      "latin": "terrāsque tractūsque maris caelumque profundum",
+      "english": "the lands, the stretches of the sea, and the deep sky",
+      "source": "Verg. E. 4.51"
     }
   ],
   "related": [
     "high",
     "deeply",
-    "sea"
+    "sea",
+    "superficial"
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/altus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: altus</a>",
-    "<a href=\"https://logeion.uchicago.edu/profundus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: profundus</a>"
+    "<a href=\"https://logeion.uchicago.edu/profundus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: profundus</a>",
+    "Vergil, <em>Eclogues</em> 4.51; <em>Georgics</em> 4.222."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-15",
+    "date": "2026-12-19",
     "by": "Claude"
   }
 }

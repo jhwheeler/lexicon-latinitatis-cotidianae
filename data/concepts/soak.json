@@ -7,7 +7,9 @@
     "marinate",
     "marinade",
     "leave to marinate",
-    "steep in brine"
+    "steep in brine",
+    "steep (of tea)",
+    "let the tea steep"
   ],
   "domain": "culina",
   "terms": [
@@ -61,6 +63,11 @@
       "latin": "Carnem in vīnō et oleō per noctem mācerābimus.",
       "english": "We’ll marinate the meat overnight in wine and oil.",
       "source": "composed"
+    },
+    {
+      "latin": "Amārior est quam solet. — Diūtius maduit. Mihi placet.",
+      "english": "It’s more bitter than usual. — It steeped longer. I like it.",
+      "source": "composed"
     }
   ],
   "sources": [
@@ -77,5 +84,8 @@
     "status": "draft",
     "date": "2026-11-22",
     "by": "Claude"
-  }
+  },
+  "related": [
+    "tea-bowl"
+  ]
 }

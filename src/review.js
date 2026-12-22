@@ -5,7 +5,12 @@
   // has the same. A flag is kept on the device with the revision of the record it was given on
   // (data-rev, from record_revision in the builder), so it is never applied to a text the reader
   // did not see. review.html gathers what has not been sent into one report, to share, copy or
-  // open as an issue; in the repository scripts/apply_review.py reads it. There is no server.
+  // open as an issue; in the repository scripts/apply_review.py reads it.
+  //
+  // Without an account (Jack, 16 November and 23 December 2026): where the builder names an endpoint
+  // (CORRECTIONS_ENDPOINT in scripts/build.py; the Worker is in worker/), the flag's box is a small form
+  // that sends the correction at once. It is kept on the device first and marked as sent only when the
+  // endpoint has taken it, so nothing is lost offline. With no endpoint, everything is as it was.
   //
   // The editor does not review here (Jack, 15 November 2026): he reads the drafts and marks them
   // right in a private page of his own, built by scripts/editor_review.py, which writes its
@@ -17,6 +22,10 @@
   const KEY = 'lexicon-review', LANG = 'lexicon-practice-lang';
   const REPO = 'https://github.com/jhwheeler/lexicon-latinitatis-cotidianae';
   const SITE = 'https://latinedicitur.com/';
+  // Written by the builder: '' or the address of the lexicon's own Worker (api.latinedicitur.com).
+  const ENDPOINT = '{{corrections}}';
+  const KINDS = ['wrong', 'unclear', 'missing', 'other'];
+  const NOTE_MAX = 2000, CONTACT_MAX = 200, PATIENCE = 15000;   // the Worker's limits; how long an answer is waited for
   const REASONS = ['word', 'quantity', 'meaning', 'example', 'source', 'other'];
   // A link can carry only so much: past this, a report is copied, not opened as an issue.
   const LINK_LIMIT = 6000;
@@ -51,7 +60,18 @@
       reportLabel: 'Relātiō', share: 'Commūnicā', issue: 'Per GitHub mitte',
       tooLong: 'Longior est relātiō quam ut per GitHub aperīrī possit: exscrībe et ibi glūtinā.',
       waiting: n => `${number(n)} ${n === 1 ? 'missum' : 'missa'}, nōndum in lexicō.`, resend: 'Iterum mitte',
-      pendingOk: n => `«Rēctē»: ${number(n)}`
+      pendingOk: n => `«Rēctē»: ${number(n)}`,
+      // The form that sends a correction (23 December 2026): Claude's wording, for Jack's review.
+      kinds: { wrong: 'vitiōsum', unclear: 'obscūrum', missing: 'aliquid deest', other: 'aliud' },
+      contact: 'Īnscrīptiō ēlectronica, sī respōnsum vīs', sending: 'Mittitur…', close: 'Claude',
+      thanks: 'Missum est. Grātiās agimus.',
+      kept: 'Mittī nōn potuit. In hōc nāvigātrō servātur: ut posteā mittās, «Notā» iterum tange.',
+      sends: 'Mittuntur haec pāgina, verba tua, et īnscrīptiō, sī dederis.', more: 'Quid servētur',
+      introForm: 'Sī quid in lexicō vitiōsum vidētur, in ipsā pāginā notā et mitte. Quod mittī nōn potuit in hōc nāvigātrō servātur; hinc quoque mittī potest.',
+      privacyH: 'Quid servētur',
+      privacy: ['Cum ēmendātiōnem mittis, servāmus pāginam ejusque fōrmam, verba tua, linguam, diem et hōram, et īnscrīptiōnem tuam, sī dedistī. Ratiōne nōn opus est, nec crustula (cookies) adhibentur.',
+        'Īnscrīptiō IP nōn servātur: nota ex eā facta, quae cotīdiē mūtātur et postrīdiē dēlētur, id tantum cavet, nē quis nimis multa mittat.',
+        'Verba tua in commentāriīs lexicī, quae omnibus patent, referrī possunt; īnscrīptiō tua numquam ēdētur.']
     },
     en: {
       flag: 'Flag', title: 'Review', send: 'Send', sent: 'Sent',
@@ -72,7 +92,17 @@
       reportLabel: 'The report', share: 'Share', issue: 'Open a GitHub issue',
       tooLong: 'The report is too long to open as an issue from a link: copy it and paste it there.',
       waiting: n => `${number(n)} sent, not yet on the site.`, resend: 'Send again',
-      pendingOk: n => `Marked right: ${number(n)}`
+      pendingOk: n => `Marked right: ${number(n)}`,
+      kinds: { wrong: 'something is wrong', unclear: 'unclear', missing: 'something is missing', other: 'other' },
+      contact: 'Your email address, if you want an answer', sending: 'Sending…', close: 'Close',
+      thanks: 'Sent. Thank you.',
+      kept: 'It could not be sent. It is kept on this device: tap “Flag” again to send it later.',
+      sends: 'This sends the page, your note, and your address if you give one.', more: 'What is stored',
+      introForm: 'If something in the lexicon looks wrong, flag it on its own page and send it from there. What could not be sent is kept on this device, and can be sent from here too.',
+      privacyH: 'What is stored',
+      privacy: ['When you send a correction, we store the page and its version, your note, the language you read in, the day and time, and your email address if you gave one. There is no account, and there are no cookies.',
+        'Your IP address is not stored: a mark made from it, which changes every day and is deleted the next, only keeps anyone from sending too many.',
+        'Your note may be quoted in the lexicon’s working notes, which are public; your email address is never published.']
     }
   };
   function language() {
@@ -119,7 +149,9 @@
     Object.entries(kept && kept.verdicts && typeof kept.verdicts === 'object' ? kept.verdicts : {}).forEach(([id, verdict]) => {
       if (!verdict || (verdict.v !== 'ok' && verdict.v !== 'flag') || typeof verdict.rev !== 'string' || !Number.isFinite(verdict.t)) return;
       state.verdicts[id] = { v: verdict.v, r: Array.isArray(verdict.r) ? verdict.r.filter(reason => REASONS.includes(reason)) : [],
-        n: typeof verdict.n === 'string' ? verdict.n : '', t: verdict.t, rev: verdict.rev, ...(Number.isFinite(verdict.sent) ? { sent: verdict.sent } : {}) };
+        n: typeof verdict.n === 'string' ? verdict.n : '', t: verdict.t, rev: verdict.rev, ...(Number.isFinite(verdict.sent) ? { sent: verdict.sent } : {}),
+        // Of a correction that could not be sent: its kind, and the address the reader gave.
+        ...(KINDS.includes(verdict.k) ? { k: verdict.k } : {}), ...(typeof verdict.c === 'string' && verdict.c ? { c: verdict.c } : {}) };
     });
     return state;
   }
@@ -181,13 +213,95 @@
     return form;
   }
 
+  // The form that sends a correction, where there is an endpoint: its kind, a note, an address if the
+  // reader wants an answer. "website" is a trap for machines: no reader sees it or can reach it.
+  function sendForm({ id, rev, up, done, sent }) {
+    const current = verdictOf(id), mine = current && current.v === 'flag' && current.rev === rev && !current.sent ? current : null;
+    // A flag kept from before the form has reasons and no kind.
+    let kind = mine ? mine.k || (mine.r.some(reason => reason !== 'other') ? 'wrong' : mine.r.length ? 'other' : null) : null;
+    const chips = KINDS.map(name => {
+      const chip = el('button', 'flagbox-chip', t('kinds')[name]);
+      chip.type = 'button';
+      chip.dataset.kind = name;
+      chip.setAttribute('aria-pressed', String(kind === name));
+      chip.addEventListener('click', () => {
+        kind = kind === name ? null : name;
+        chips.forEach(other => other.setAttribute('aria-pressed', String(other.dataset.kind === kind)));
+      });
+      return chip;
+    });
+    const group = el('div', 'flagbox-chips', chips);
+    group.setAttribute('role', 'group');
+    group.setAttribute('aria-label', t('ask'));
+    const field = (tag, name, most, value) => {
+      const node = el(tag, 'flagbox-note', undefined, '');
+      node.id = `flag-${name}-${id}`; node.maxLength = most; node.value = value;
+      return node;
+    };
+    const labelled = (text, node) => { const label = el('label', '', text); label.htmlFor = node.id; return [label, node]; };
+    const note = field('textarea', 'note', NOTE_MAX, mine ? mine.n : '');
+    note.rows = 3;
+    // Not type="email": anything that reaches the reader will do.
+    const contact = field('input', 'contact', CONTACT_MAX, (mine && mine.c) || '');
+    contact.type = 'text'; contact.inputMode = 'email'; contact.autocomplete = 'email'; contact.autocapitalize = 'off'; contact.spellcheck = false;
+    const trap = el('input');
+    trap.type = 'text'; trap.name = 'website'; trap.tabIndex = -1; trap.autocomplete = 'off'; trap.setAttribute('aria-label', 'Leave this empty');
+    const hidden = el('div', 'flagbox-trap', trap, 'en');
+    hidden.setAttribute('aria-hidden', 'true');
+    const button = (className, text, type = 'button') => { const b = el('button', className, text); b.type = type; return b; };
+    const send = button('flagbox-save', t('send'), 'submit'), cancel = button('flagbox-cancel', t('cancel'));
+    const withdraw = mine ? button('flagbox-withdraw', t('withdraw')) : null;
+    const more = el('a', '', t('more'));
+    more.href = `${up}review.html#privacy`;
+    const status = el('p', 'flagbox-status');
+    status.setAttribute('role', 'status');
+    const form = el('form', 'flagbox flagbox-send', [el('p', 'flagbox-ask', t('ask')), group, ...labelled(t('note'), note), ...labelled(t('contact'), contact), hidden,
+      el('div', 'flagbox-row', [send, cancel, ...(withdraw ? [withdraw] : [])]), status, el('p', 'flagbox-alt', [t('sends') + ' ', more])]);
+    let busy = false;
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (busy) return;
+      busy = true;
+      send.disabled = true;
+      status.textContent = t('sending');
+      polish(status);
+      const verdict = { v: 'flag', r: mine ? mine.r : [], n: note.value.trim(), t: Date.now(), rev, k: kind || 'other', ...(contact.value.trim() ? { c: contact.value.trim() } : {}) };
+      // On the device first: whatever happens to the request, or to the page, it is not lost.
+      give(id, verdict);
+      const taken = await post({ entry: id, revision: rev, url: location.origin + location.pathname, kind: verdict.k, note: verdict.n,
+        contact: verdict.c || '', lang: language(), website: trap.value });
+      const now = verdictOf(id);
+      if (taken && now && now.t === verdict.t) {
+        const { c, ...rest } = verdict;   // the address has no more use here
+        give(id, { ...rest, sent: Date.now() });
+      }
+      sent(taken, form);
+    });
+    cancel.addEventListener('click', () => done(false));
+    if (withdraw) withdraw.addEventListener('click', () => { give(id, null); done(true); });
+    return form;
+  }
+  // True only when the endpoint says that it has the correction. A page of GitHub's, an error, no
+  // connection, or no answer in time all mean that it has not.
+  async function post(body) {
+    const stop = new AbortController(), timer = setTimeout(() => stop.abort(), PATIENCE);
+    try {
+      const response = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
+        credentials: 'omit', redirect: 'error', cache: 'no-store', signal: stop.signal });
+      return response.ok && (await response.json()).ok === true;
+    } catch { return false; } finally { clearTimeout(timer); }
+  }
+
+  // Its kind, or its reasons, in the interface's words.
+  const said = verdict => verdict.k ? t('kinds')[verdict.k] : verdict.r.map(reason => t('reasons')[reason]).join(', ');
+
   // What a flag says of itself, on the entry's page.
   function stateLine(id, rev, up) {
     const verdict = verdictOf(id);
     if (!verdict || verdict.v !== 'flag') return null;
     const date = t('date')(new Date(verdict.t));
     if (verdict.rev !== rev) return el('p', 'verdict-state', t('stale')(date));
-    const reasons = verdict.r.map(reason => t('reasons')[reason]).join(', ');
+    const reasons = said(verdict);
     const pieces = [t('flagState')(reasons, date)];
     if (verdict.n) pieces.push(' ', el('q', '', verdict.n, ''));
     if (verdict.sent) pieces.push(' ', t('isSent'));
@@ -214,7 +328,28 @@
       draw();
       if (saved && changed) changed();
     }
-    function draw() {
+    // The endpoint has answered, or has not. If the box is still open it gives way to a line that says
+    // so: on an entry's page in the flag's own place, over a round in the sheet, which the reader closes.
+    function sent(taken, box) {
+      const text = t(taken ? 'thanks' : 'kept');
+      if (form !== box) { if (!form) draw(); return; }
+      if (sheet) {
+        const line = el('p', 'flagbox-said', text), shut = el('button', 'flagbox-save', t('close'));
+        line.setAttribute('role', 'status');
+        shut.type = 'button';
+        shut.addEventListener('click', () => finished(true));
+        box.replaceChildren(line, el('div', 'flagbox-row', shut));
+        polish(box);
+        shut.focus({ preventScroll: true });
+      } else {
+        close();
+        draw(text);
+        if (changed) changed();
+        flagButton().focus({ preventScroll: true });
+      }
+    }
+    const flagButton = () => box.querySelector('.verdict-flag');
+    function draw(news) {
       box.lang = language();
       const mine = current();
       const flag = el('button', 'verdict-flag', [icon(FLAG), el('span', '', t('flag'))]);
@@ -223,7 +358,7 @@
       flag.addEventListener('click', event => {
         event.stopPropagation();
         if (form) { finished(false); return; }
-        form = flagForm({ id, rev, english, done: finished });
+        form = ENDPOINT ? sendForm({ id, rev, up, done: finished, sent }) : flagForm({ id, rev, english, done: finished });
         if (where === 'game') {
           // Over the round, as a sheet of its own, so that the round is left as it is.
           sheet = el('dialog', 'flagsheet', form, language());
@@ -241,7 +376,7 @@
         }
       });
       if (where === 'game') { flag.setAttribute('aria-label', t('flag')); flag.title = t('flag'); }
-      const state = where === 'entry' ? stateLine(id, rev, up) : null;
+      const state = where !== 'entry' ? null : news ? el('p', 'verdict-state', news) : stateLine(id, rev, up);
       if (state) state.setAttribute('role', 'status');
       box.replaceChildren(...(state ? [state] : []), el('div', 'verdict-row', flag));
       form = null;
@@ -265,7 +400,7 @@
     if (suggest) suggest.hidden = true;
     (foot || article).append(made.box);
     polish(made.box);
-    document.addEventListener('lexicon-lang', made.draw);   // the switch behind "Aa"
+    document.addEventListener('lexicon-lang', () => made.draw());   // the switch behind "Aa"
   }
 
   // The review page ---------------------------------------------------------------------------------
@@ -292,20 +427,26 @@
       };
     }
 
+    // A flag's reasons and note as scripts/apply_review.py knows them. A correction that could not be sent
+    // has a kind instead, which goes before its note, as scripts/fetch_corrections.py puts it. The
+    // address of its reader stays out: a report may be opened as a public issue.
+    const reported = verdict => verdict.k ? { reasons: verdict.r.length ? verdict.r : ['other'], note: `[${verdict.k}] ${verdict.n.replace(/\s+/g, ' ')}`.trim() }
+      : { reasons: verdict.r, note: verdict.n };
+
     // The report: a few lines to read, then the verdicts as JSON for scripts/apply_review.py. It is
     // written in English whatever the page's language: it is read in the repository.
     function build(state) {
       const day = when => { const d = new Date(when), two = n => String(n).padStart(2, '0'); return `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}`; };
       const pairs = state.flags.concat(state.ok).sort((a, b) => a[1].t - b[1].t);
-      const verdicts = pairs.map(([id, verdict]) => ({ id, rev: verdict.rev, verdict: verdict.v, reasons: verdict.r, note: verdict.n, t: verdict.t, date: day(verdict.t) }));
+      const verdicts = pairs.map(([id, verdict]) => ({ id, rev: verdict.rev, verdict: verdict.v, ...reported(verdict), t: verdict.t, date: day(verdict.t) }));
       const today = new Date();
       const lines = [`Lexicon review report, ${today.getDate()} ${MONTHS.en[today.getMonth()]} ${today.getFullYear()}: ${state.ok.length} marked right, ${state.flags.length} flagged.`,
         'To apply it: python3 scripts/apply_review.py (see docs/review.md).', ''];
       if (state.flags.length) {
         lines.push('Flagged:');
         state.flags.forEach(([id, verdict]) => {
-          const reasons = verdict.r.map(reason => T.en.reasons[reason]).join(', ');
-          lines.push(`- ${byId.get(id).e} (c/${id}.html)${reasons ? ': ' + reasons : ''}${verdict.n ? `. “${verdict.n}”` : ''}`);
+          const { reasons: list, note } = reported(verdict), reasons = list.map(reason => T.en.reasons[reason]).join(', ');
+          lines.push(`- ${byId.get(id).e} (c/${id}.html)${reasons ? ': ' + reasons : ''}${note ? `. “${note}”` : ''}`);
         });
         lines.push('');
       }
@@ -314,11 +455,24 @@
       return { ids: pairs.map(([id]) => id), text: lines.join('\n'), title: `Review report, ${day(Date.now())}` };
     }
 
+    // Where corrections can be sent: how, and what is stored of them (Claude's wording, for Jack's review).
+    function drawPrivacy() {
+      document.querySelector('.r-intro').textContent = t('introForm');
+      let part = q('privacy');
+      if (!part) {
+        part = el('section', 'r-sec');
+        part.id = 'privacy';
+        page.append(part);
+      }
+      part.replaceChildren(el('h2', '', t('privacyH')), ...t('privacy').map(text => el('p', '', text)));
+    }
+
     function draw() {
       const lang = language(), state = standing();
       document.documentElement.lang = lang;
       document.title = `${t('title')} · Latīnē dīcitur`;
       document.querySelectorAll('[data-t]').forEach(node => { node.textContent = t(node.dataset.t); });
+      if (ENDPOINT) drawPrivacy();
       document.querySelectorAll('[data-t-label]').forEach(node => node.setAttribute('aria-label', t(node.dataset.tLabel)));
       q('r-lang').querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === lang)));
       // The counts.
@@ -336,7 +490,7 @@
         ...state.flags.map(([id, verdict]) => {
           const link = el('a', '', byId.get(id).e, 'en');
           link.href = `c/${id}.html`;
-          const reasons = verdict.r.map(reason => t('reasons')[reason]).join(', ');
+          const reasons = said(verdict);
           return el('li', '', [link, reasons ? ': ' + reasons : '', ...(verdict.n ? [' ', el('q', '', verdict.n, '')] : [])]);
         }),
         ...(state.ok.length ? [el('li', '', t('pendingOk')(state.ok.length))] : []));
@@ -398,6 +552,8 @@
     document.querySelector('.r-static')?.remove();
     page.hidden = false;
     draw();
+    // The browser looked for #privacy before it was drawn.
+    if (ENDPOINT && location.hash === '#privacy') q('privacy').scrollIntoView();
   }
 
   window.lexiconReview = { controls, verdictOf };

@@ -1,0 +1,27 @@
+{
+  // The Worker that receives readers' corrections, at api.latinedicitur.com. See README.md for the steps.
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "lexicon-corrections",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-17",
+  // A Custom Domain: Cloudflare makes its DNS record and certificate. The site's own records are not touched.
+  "routes": [{ "pattern": "api.latinedicitur.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+  // Logs are off on purpose: an invocation log can keep a reader's IP address in the header
+  // cf-connecting-ip, and the site says that no address is kept. `npx wrangler@4 tail` shows errors live.
+  "observability": { "enabled": false, "logs": { "enabled": false }, "traces": { "enabled": false } },
+  "vars": { "ALLOWED_ORIGINS": "https://latinedicitur.com,https://www.latinedicitur.com" },
+  // A deployment without these is refused.
+  "secrets": { "required": ["ADMIN_TOKEN", "IP_SALT"] },
+  // Every day at 00:10 UTC the marks of the days before are deleted (scheduled in src/index.js).
+  "triggers": { "crons": ["10 0 * * *"] },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lexicon-corrections",
+      // Put here the id that creating the database gives. It is not a secret.
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ]
+}

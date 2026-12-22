@@ -78,6 +78,8 @@ async function respond(request) {
 
 self.addEventListener('fetch', event => {
   const request = event.request;
+  // Another origin goes straight to the network and is never kept: so does api.latinedicitur.com, which
+  // takes a reader's correction (worker/).
   if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
   event.respondWith(respond(request));
 });

@@ -28,7 +28,7 @@ before(async () => {
 beforeEach(async () => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(at('praelectio.html'));
-  await page.evaluate(() => localStorage.clear());
+  await page.evaluate(() => { localStorage.clear(); localStorage.setItem('lexicon-practice-lang', 'la'); });
   await page.goto(at('praelectio.html'));
 });
 after(async () => { await browser?.close(); server?.kill(); });
@@ -52,7 +52,7 @@ const headword = latin => latin.split(/[\s,(]/)[0];
 const headwords = passage => [...new Set(passage.words.map(w => headword(w[0])))];
 const sortWords = () => page.locator('#g-words .sw').evaluateAll(nodes => nodes.map(n => n.textContent));
 
-test('the lobby lists the passages, in Latin by default and in English when chosen', async () => {
+test('the lobby lists the passages, in Latin and in English, as chosen', async () => {
   const data = await passages();
   assert.ok(data.length >= 6);
   assert.equal(await page.locator('.pitem').count(), data.length);
@@ -66,7 +66,7 @@ test('the lobby lists the passages, in Latin by default and in English when chos
   await page.reload();
   assert.match(await page.locator('#lobby').textContent(), /Ask the words I already hold or know too/);
   await page.locator('#lang button[data-lang="la"]').click();
-  assert.equal(await page.evaluate(() => localStorage.getItem('lexicon-practice-lang')), null);
+  assert.equal(await page.evaluate(() => localStorage.getItem('lexicon-practice-lang')), 'la');
 });
 
 test('the cards: Iterum brings a word round again, Redī undoes a mark, and the passage opens after them', async () => {
@@ -359,7 +359,7 @@ test('a word passed over is not listed in another passage, the switch brings it 
 test('the phone: no sideways scroll, controls tall enough, at 390 by 844 and 320 by 568, the longest list included', async () => {
   for (const [width, height] of [[390, 844], [320, 568]]) {
     await page.setViewportSize({ width, height });
-    await page.evaluate(() => localStorage.clear());       // the words sorted at 390 are not known at 320
+    await page.evaluate(() => { localStorage.clear(); localStorage.setItem('lexicon-practice-lang', 'la'); });       // the words sorted at 390 are not known at 320
     await page.goto(at('praelectio.html'));
     const check = async where => {
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, `${where} at ${width}`);

@@ -16,7 +16,7 @@
   // practice.js asks it for the flag of a card).
   const KEY = 'lexicon-review', LANG = 'lexicon-practice-lang';
   const REPO = 'https://github.com/jhwheeler/lexicon-latinitatis-cotidianae';
-  const SITE = 'https://jhwheeler.github.io/lexicon-latinitatis-cotidianae/';
+  const SITE = 'https://latinedicitur.com/';
   const REASONS = ['word', 'quantity', 'meaning', 'example', 'source', 'other'];
   // A link can carry only so much: past this, a report is copied, not opened as an issue.
   const LINK_LIMIT = 6000;
@@ -76,7 +76,7 @@
     }
   };
   function language() {
-    try { return localStorage.getItem(LANG) === 'en' ? 'en' : 'la'; } catch { return 'la'; }
+    try { return localStorage.getItem(LANG) === 'la' ? 'la' : 'en'; } catch { return 'en'; }
   }
   const t = key => T[language()][key];
   const polish = scope => window.lexiconDisplay?.render(scope);
@@ -265,6 +265,7 @@
     if (suggest) suggest.hidden = true;
     (foot || article).append(made.box);
     polish(made.box);
+    document.addEventListener('lexicon-lang', made.draw);   // the switch behind "Aa"
   }
 
   // The review page ---------------------------------------------------------------------------------
@@ -316,7 +317,7 @@
     function draw() {
       const lang = language(), state = standing();
       document.documentElement.lang = lang;
-      document.title = `${t('title')} · Lexicon Latīnitātis Cotīdiānae`;
+      document.title = `${t('title')} · Latīnē dīcitur`;
       document.querySelectorAll('[data-t]').forEach(node => { node.textContent = t(node.dataset.t); });
       document.querySelectorAll('[data-t-label]').forEach(node => node.setAttribute('aria-label', t(node.dataset.tLabel)));
       q('r-lang').querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === lang)));
@@ -359,8 +360,9 @@
     document.querySelectorAll('header.site-top, footer.site-foot').forEach(part => { part.lang = 'en'; });
     q('r-lang').querySelectorAll('button').forEach(button => button.addEventListener('click', () => {
       try { localStorage.setItem(LANG, button.dataset.lang); } catch {}
-      draw();
+      document.dispatchEvent(new CustomEvent('lexicon-lang', { detail: button.dataset.lang }));
     }));
+    document.addEventListener('lexicon-lang', draw);
     q('r-build').addEventListener('click', () => {
       report = build(standing());
       q('r-report').value = report.text;

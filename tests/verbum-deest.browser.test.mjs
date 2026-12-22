@@ -40,7 +40,7 @@ before(async () => {
 beforeEach(async () => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(pageUrl(GAME));
-  await page.evaluate(() => localStorage.clear());
+  await page.evaluate(() => { localStorage.clear(); localStorage.setItem('lexicon-practice-lang', 'la'); });
   await page.reload();
 });
 after(async () => { await browser?.close(); server?.kill(); });

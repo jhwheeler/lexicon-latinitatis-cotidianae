@@ -154,7 +154,7 @@
       more: 'Aliī lūdī:', clock: '', pictures: '', gaps: 'Lacūnae:'
     },
     en: {
-      title: 'Practice', sub: 'English to Latin: say it aloud, then check.', langLabel: 'Language',
+      title: 'Flash cards', sub: 'English to Latin: say it aloud, then check.', langLabel: 'Language',
       deck: 'Deck', kind: 'Kind', part: 'Part of speech', cat: 'Category', src: 'Source', works: 'Single works', mine: 'Mine',
       kinds: { w: 'Words', p: 'Everyday phrases', s: 'Sayings and quotations' },
       parts: { n: 'Nouns', v: 'Verbs', a: 'Adjectives', d: 'Adverbs', o: 'Other' },
@@ -195,8 +195,8 @@
       more: 'Other games:', clock: 'the clock, ', pictures: 'picture cards, ', gaps: 'Gaps to fill:'
     }
   };
-  let lang = 'la';
-  try { if (localStorage.getItem(KEY.lang) === 'en') lang = 'en'; } catch {}
+  let lang = 'en';   // on a first visit; Latin is a remembered choice (22 December 2026)
+  try { if (localStorage.getItem(KEY.lang) === 'la') lang = 'la'; } catch {}
   const t = key => T[lang][key];
 
   // A piece of text with its language. The interface's own words take the page's language; what is
@@ -343,9 +343,9 @@
     toggles = [];
     q('p-kind').replaceChildren(...KINDS.map(id => toggle('kind', id, t('kinds')[id])));
     q('p-part').replaceChildren(...PARTS.map(id => toggle('part', id, t('parts')[id])));
-    // In Latin the categories go by their Latin names alone; in English the English stands beside.
+    // In Latin the categories go by their Latin names alone; in English the English comes first.
     q('p-cat').replaceChildren(...data.categories.map(([id, latin, name]) =>
-      toggle('cat', id, el('span', 'pt-la', latin, 'la'), lang === 'en' ? el('span', 'pt-en', name, 'en') : null)));
+      lang === 'en' ? toggle('cat', id, el('span', 'pt-la', name, 'en'), el('span', 'pt-en', latin, 'la')) : toggle('cat', id, el('span', 'pt-la', latin, 'la'))));
     q('p-src').replaceChildren(...sources.filter(source => source.of === undefined).map(source => toggle('src', source.id, sourceName(source))));
     // The works stand under their author's name, apart from the authors: choosing "Vergil" already
     // takes all of his, so a work is chosen in his place, not beside him.
@@ -789,7 +789,7 @@
   document.querySelectorAll('header.site-top, footer.site-foot').forEach(part => { part.lang = 'en'; });
   function applyLanguage() {
     document.documentElement.lang = lang;
-    document.title = `${t('title')} · Lexicon Latīnitātis Cotīdiānae`;
+    document.title = `${t('title')} · Latīnē dīcitur`;
     document.querySelectorAll('[data-t]').forEach(node => { node.textContent = t(node.dataset.t); });
     document.querySelectorAll('[data-t-label]').forEach(node => node.setAttribute('aria-label', t(node.dataset.tLabel)));
     q('p-lang').querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === lang)));
@@ -800,11 +800,16 @@
     if (game.open) drawCard();
     polish(document.body);
   }
+  // The page's own switch and the one behind "Aa" (src/page.js) are one choice: each tells the other.
+  document.addEventListener('lexicon-lang', event => {
+    if (event.detail === lang) return;
+    lang = event.detail;
+    applyLanguage();
+  });
   q('p-lang').querySelectorAll('button').forEach(button => button.addEventListener('click', () => {
     if (button.dataset.lang === lang) return;
-    lang = button.dataset.lang;
-    try { localStorage.setItem(KEY.lang, lang); } catch {}
-    applyLanguage();
+    try { localStorage.setItem(KEY.lang, button.dataset.lang); } catch {}
+    document.dispatchEvent(new CustomEvent('lexicon-lang', { detail: button.dataset.lang }));
   }));
   q('p-lang').hidden = false;
 

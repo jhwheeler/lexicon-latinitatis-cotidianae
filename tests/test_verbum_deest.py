@@ -136,7 +136,7 @@ class VerbumDeestTests(unittest.TestCase):
         # The vocabulary practice's progress is read, never written.
         self.assertNotRegex(game, r'write\(KEY\.practice')
         page = self.outputs['verbum-deest.html']
-        self.assertEqual(re.findall(r'<script src="([^"]+)"', page), ['assets/verbum-deest-data.js', 'assets/verbum-deest.js'])
+        self.assertEqual(re.findall(r'<script src="([^"]+)"', page), ['assets/nav.js', 'assets/verbum-deest-data.js', 'assets/verbum-deest.js'])
         self.assertNotIn('{{', page)
 
 

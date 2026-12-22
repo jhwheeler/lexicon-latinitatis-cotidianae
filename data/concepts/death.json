@@ -1,0 +1,64 @@
+{
+  "id": "death",
+  "english": "death",
+  "pos": "noun",
+  "domain": "verba",
+  "terms": [
+    {
+      "latin": "mors, mortis f.",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "death",
+      "evidence": [
+        "Cic. Fam. 6.21.1: <span lang=\"la\">omnium rērum mors est extrēmum</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The ordinary word, for a natural death or a violent one; a violent death is also <span lang=\"la\">nex</span> (see violent death)."
+    },
+    {
+      "latin": "obitus, obitūs m.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "death, decease",
+      "evidence": [
+        "Cic. Rep. 2.52: <span lang=\"la\">post obitum vel potius excessum Rōmulī</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The gentler word, properly a going to meet one’s end, from <span lang=\"la\">obeō</span>; also of the setting of the stars."
+    },
+    {
+      "latin": "lētum, lētī n.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "death",
+      "register": "vōx plērumque poētica: Verg., Hor.",
+      "evidence": [
+        "Verg. A. 2.134: <span lang=\"la\">lētō sē ēripere</span> (Lewis &amp; Short)"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "omnium rērum mors est extrēmum",
+      "english": "death is the end of everything",
+      "source": "Cic. Fam. 6.21.1 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "mors ultima līnea rērum est",
+      "english": "death is the last line of all, where things end",
+      "source": "Hor. Ep. 1.16.79 (Lewis &amp; Short)"
+    }
+  ],
+  "related": [
+    "die",
+    "dead",
+    "natural-death",
+    "violent-death"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/mors\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: mors</a> · <a href=\"https://logeion.uchicago.edu/obitus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: obitus</a> · <a href=\"https://logeion.uchicago.edu/letum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: letum</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-23",
+    "by": "Claude"
+  }
+}

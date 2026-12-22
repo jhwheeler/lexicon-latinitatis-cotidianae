@@ -34,7 +34,7 @@ A change of form (an abbreviation, a link, a punctuation mark of our English) le
 ## F. Evidence
 
 - **916 evidence lines without a place:** 668 have one now, 2 doubled lines were dropped, and 246 are left (among them 25 “Vatican lexicon” and 6 “Mir, morning routine”).
-- **Terms with a period and no evidence line (624), and classical answers resting on a handbook alone (933):** 1,180 citations of Lewis & Short were added, each read in the article against the sense of the record. 212 terms and 162 answers are left. A word was left when the passage found was for another sense or for a word spelt alike, when the article gave no place, or when the phrase was not found in the dictionary at all. No period was changed: every one of the words left is in Lewis & Short or is made of words that are.
+- **Terms with a period and no evidence line (624), and classical answers resting on a handbook alone (933):** 1,183 of them now cite Lewis & Short. A script proposed each place from the article, by the English of the record, and each was read against the line it came from, not in the author. 212 terms and 162 answers are left. A word was left when the passage found was for another sense or for a word spelt alike, when the article gave no place, or when the phrase was not found in the dictionary at all. No period was changed among the words left.
 - Places are as Lewis & Short prints them. A few were not usable, because the number printed does not exist in the work.
 
 ## G. Findings of the sample, double entries, and narrow words

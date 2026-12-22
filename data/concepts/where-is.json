@@ -6,7 +6,9 @@
     "where is the nearest …?",
     "where is the nearest pharmacy?",
     "where’s the nearest chemist?",
-    "is there a pharmacy near here?"
+    "is there a pharmacy near here?",
+    "where are …?",
+    "where are your shoes?"
   ],
   "domain": "vectura",
   "terms": [
@@ -24,6 +26,11 @@
     {
       "latin": "Ubi est proxima medicāmentāria, quaesō?",
       "english": "Where is the nearest pharmacy, please?",
+      "source": "composed"
+    },
+    {
+      "latin": "Ubi sunt calceī tuī?",
+      "english": "Where are your shoes?",
       "source": "composed"
     }
   ],

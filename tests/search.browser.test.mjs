@@ -18,7 +18,7 @@ const resultIds = () => page.locator('.search-result').evaluateAll(nodes => node
 // Typing searches at once; only the first search waits for the data to load.
 const search = async query => {
   await page.locator('#search').fill(query);
-  if (query) await page.waitForFunction(() => /matching/.test(document.getElementById('results').textContent));
+  if (query) await page.waitForFunction(typed => document.getElementById('search-results').dataset.for === typed, query);
 };
 // The gap games (src/lacunae/, one file per game; 20 November 2026), in their order: each page's name,
 // its first round, and the prefix of its storage keys.
@@ -59,17 +59,126 @@ after(async () => { await browser?.close(); server?.kill(); });
 
 // Search ------------------------------------------------------------------------------------
 
-test('pyjama shows the matching lemma first, with the matching lines, linked to its page', async () => {
+test('pyjama shows its entry first: the English, the Latin, and nothing of the apparatus', async () => {
   await search('pyjama');
   const first = page.locator('.search-result').first();
-  assert.equal(await first.locator('h3').textContent(), 'vestis nocturna');
+  assert.equal(await first.locator('h3').textContent(), 'pyjamas');
+  assert.equal(await first.locator('.la-word [lang="la"]').first().textContent(), 'vestis nocturna');
   assert.equal(await first.getAttribute('data-result-for'), 'c-pyjamas');
-  assert.equal(await page.locator('.search-result').count(), 6);
-  assert.match(await first.locator('.search-snippets').textContent(), /pyjamas/);
   assert.equal(await first.locator('mark').count() > 0, true);
-  await first.locator('h3 a').click();
-  await page.waitForURL(/c\/pyjamas\.html$/);
-  assert.match(await page.locator('h1').textContent(), /^pyjamas/);
+  // No period, citation, label of the search's own, or category: those are on the entry's page.
+  for (const query of ['charge', 'light', 'spoon', 'apples', 'volo']) {
+    await search(query);
+    const cards = (await page.locator('.search-result:not(:has(.r-note))').allInnerTexts()).join('\n');
+    assert.doesNotMatch(cards, /Traupman|Lewis & Short|\bCic\. [A-Z]|\bdeclension|\bconjugation| · classical|Definition|alternative search term|composed/, query);
+    assert.doesNotMatch(await page.locator('#results').textContent(), /matching|definitions first|inside/);
+  }
+  // The asterisk of our own formations stays.
+  await search('charge');
+  assert.equal(await page.locator('.search-result').first().locator('.ours').first().textContent(), '*');
+});
+
+test('about five answers stand on a phone\u2019s first screen', async () => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const query of ['spoon', 'apples', 'charge']) {
+    await search(query);
+    const whole = await page.locator('.search-result').evaluateAll(nodes => nodes.filter(n => n.getBoundingClientRect().bottom <= innerHeight).length);
+    assert.ok(whole >= 4, `${query}: ${whole} whole cards on the screen`);
+    assert.equal(await overflows(), false);
+  }
+});
+
+test('an English word is found from its forms: plurals, past forms, -ing', async () => {
+  for (const [query, id] of [['apples', 'c-apple'], ['buckets', 'c-bucket'], ['berries', 'c-berry'], ['knives', 'c-knife'], ['children', 'c-child'], ['feet', 'c-foot'], ['mice', 'c-mouse'],
+                             ['ate', 'c-eat'], ['bought', 'c-buy'], ['swam', 'c-swim'], ['cried', 'c-cry-weep'], ['cooking', 'c-cook'], ['running', 'c-run']]) {
+    await search(query);
+    assert.ok((await resultIds()).slice(0, 3).includes(id), `${query}: ${(await resultIds()).slice(0, 3)}`);
+  }
+  await search('went');
+  assert.match(await page.locator('.search-result').first().locator('h3').textContent(), /^go/);
+  assert.match(await page.locator('#results').textContent(), /for “went” and “go”$/);
+  // The word as it stands comes before the word it may be a form of, and an ending is not taken
+  // off a word of another kind: news is not new.
+  await search('kids');
+  assert.equal((await resultIds())[0], 'c-children-offspring');
+  await search('left');
+  assert.match(await page.locator('.search-result').first().locator('h3').textContent(), /^left/);
+  await search('news');
+  assert.doesNotMatch(await page.locator('#results').textContent(), /“new”/);
+});
+
+test('a straight apostrophe, a curly one, and none find the same; so do quotes, hyphens, and dashes', async () => {
+  for (const spellings of [['I\u2019m hungry', "I'm hungry", 'im hungry'], ['what\u2019s your name?', "what's your name", 'whats your name'], ['T-shirt', 't shirt', 't\u2013shirt']]) {
+    const first = [];
+    for (const typed of spellings) { await search(typed); first.push((await resultIds())[0]); }
+    assert.ok(first[0]);
+    assert.deepEqual(first, first.map(() => first[0]), spellings[0]);
+    assert.doesNotMatch(await page.locator('#results').textContent(), /No entry/);
+  }
+  await search("i'm hungry");
+  assert.equal((await resultIds())[0], 'c-be-hungry');
+});
+
+test('a whole question is read for what it asks about, and a phrase for its parts', async () => {
+  await search('good morning'); const plain = await resultIds();
+  for (const asked of ['how do I say good morning', 'How do you say "good morning" in Latin?', 'what is good morning in latin', 'latin for good morning', 'what\u2019s the Latin word for good morning']) {
+    await search(asked);
+    assert.deepEqual(await resultIds(), plain, asked);
+    assert.match(await page.locator('#results').textContent(), /for “good morning”/);
+  }
+  // The lexicon has this question itself.
+  await search('how do you say it in Latin?');
+  assert.match(await page.locator('.search-result h3').first().textContent(), /^how do you say it in Latin\?/);
+  await search('charge my phone');
+  assert.equal((await resultIds())[0], 'c-charge-battery');
+  await search('where is the bathroom');
+  assert.equal(await page.locator('#results').textContent(), 'No entry for “where is the bathroom”. Showing “bathroom”.');
+  assert.ok((await resultIds()).includes('c-bathroom'));
+  await search('time to go to bed');
+  assert.equal((await resultIds())[0], 'c-go-to-bed');
+  await search('take a photo of the red car');
+  const parts = await resultIds();
+  assert.ok(['c-red', 'c-car'].every(id => parts.includes(id)), String(parts));
+  await search('the dog');
+  assert.equal((await resultIds())[0], 'c-dog');
+});
+
+test('two Latin words spelt alike are two cards: volō, velle and volō, volāre', async () => {
+  await search('volo');
+  const cards = await page.locator('.search-word').evaluateAll(nodes => nodes.map(n => [n.querySelector('h3').innerText, [...n.querySelectorAll('.search-senses li')].map(li => li.dataset.senseFor).sort()]));
+  assert.deepEqual(cards.map(([head]) => head), ['volō, velle, voluī', 'volō, volāre, volāvī, volātum']);
+  assert.ok(cards[0][1].includes('c-want') && !cards[0][1].includes('c-fly'));
+  assert.ok(cards[1][1].includes('c-fly') && !cards[1][1].includes('c-want'));
+  await search('frons');
+  assert.deepEqual((await page.locator('.search-word h3').allInnerTexts()).sort(), ['frōns, frondis f.', 'frōns, frontis f.']);
+});
+
+test('the entries of one English headword share a card, and one Latin word is printed once in it', async () => {
+  // Jack, 22 December 2026: "I'll look up a word and then the same entry in different categories comes up."
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const query of ['receive', 'light', 'leave', 'spring', 'play']) {
+    await search(query);
+    const heads = await page.locator('.search-result h3').evaluateAll(nodes => nodes.map(n => n.querySelector('.en-word')?.textContent).filter(Boolean));
+    assert.equal(heads.filter(head => head === query).length, 1, query);
+    const card = page.locator('.search-headword').first();
+    const latin = await card.locator('.la-word [lang="la"]').allTextContents();
+    assert.equal(new Set(latin).size, latin.length, `${query}: ${latin}`);
+    const targets = await card.locator('.sense-link').evaluateAll(nodes => nodes.map(n => n.getAttribute('href')));
+    assert.ok(targets.length > 1 && targets.every(href => /^c\//.test(href)));
+    assert.equal(new Set(targets).size, targets.length);
+    const heights = await card.locator('.sense-link').evaluateAll(nodes => nodes.filter(n => n.checkVisibility()).map(n => n.getBoundingClientRect().height));
+    assert.ok(heights.every(height => height >= 44), query);
+  }
+  // A long card is folded after its first lines; the rest open on request.
+  await search('leave');
+  const rest = page.locator('.search-headword .more-senses').first();
+  if (await rest.count()) { await rest.locator('summary').click(); assert.equal(await rest.locator('.sense-link').first().isVisible(), true); }
+  // No entry is shown twice.
+  for (const query of ['light', 'receive', 'run', 'volo']) {
+    await search(query);
+    const ids = await resultIds();
+    assert.equal(new Set(ids).size, ids.length, query);
+  }
 });
 
 test('an entry\u2019s other word, typed whole, finds it first: tv, telly, loo, cab', async () => {
@@ -81,24 +190,33 @@ test('an entry\u2019s other word, typed whole, finds it first: tv, telly, loo, c
   }
 });
 
-test('a tap on the Latin word of a result opens the word\u2019s page; the rest of the card opens the entry', async () => {
-  // Jack, 16 November 2026: the Latin word in a result led to the English entry.
+test('an English search leads to the entry, a Latin one to the word; the other is one plain link away', async () => {
+  // One card has one destination (22 December 2026); until then its Latin heading opened the
+  // word's page (Jack, 16 November 2026) and the rest of it the entry.
+  await page.setViewportSize({ width: 390, height: 844 });
   await search('perhaps');
   const first = page.locator('.search-result').first();
-  assert.equal(await first.getAttribute('data-result-for'), 'c-perhaps');
-  assert.equal(await first.locator('h3 a').getAttribute('href'), 'l/fortasse.html');
-  await first.locator('h3 a').click();
-  await page.waitForURL(/\/l\/[a-z]+\.html$/);
-  assert.match(await page.locator('.kind').first().textContent(), /Latin word/);
+  assert.equal(await first.locator('h3 a').getAttribute('href'), 'c/perhaps.html');
+  const word = first.locator('.word-link');
+  assert.equal(await word.getAttribute('href'), 'l/fortasse.html');
+  assert.match(await word.innerText(), /^Latin word/);
+  assert.ok((await word.boundingBox()).height >= 44);
+  await first.locator('.r-la').click();
+  await page.waitForURL(/c\/perhaps\.html$/);
   await page.goBack();
   await search('perhaps');
-  await page.locator('.search-result').first().locator('.r-en').click();
-  await page.waitForURL(/c\/perhaps\.html$/);
+  await word.click();
+  await page.waitForURL(/\/l\/fortasse\.html$/);
+  assert.match(await page.locator('.kind').first().textContent(), /Latin word/);
+  await page.goBack();
+  await search('fortasse');
+  assert.equal(await first.locator('h3 a').getAttribute('href'), 'l/fortasse.html');
+  assert.equal(await first.locator('.sense-link').first().getAttribute('href'), 'c/perhaps.html');
 });
 
 test('macrons, decomposed accents and i/j share matching and visible highlights', async () => {
   await search('synthesis dormitoria');
-  assert.equal(await page.locator('.search-result').first().locator('h3 mark').textContent(), 'synthesis dormītōria');
+  assert.equal(await page.locator('.search-result').first().locator('.la-word mark').textContent(), 'synthesis dormītōria');
   const ids = await resultIds();
   await search('synthesis dormītoria');
   assert.deepEqual(await resultIds(), ids);
@@ -116,12 +234,11 @@ test('a Latin word typed whole finds its own entry first, before the entries tha
   assert.equal(ids[0], 'c-mountain');
   const first = page.locator('.search-result').first();
   assert.equal(await first.locator('h3').textContent(), 'mōns, montis m.');
-  assert.match(await first.locator('.eyebrow').textContent(), /Definition|Latin word · \d+ entries/);
   // Then the terms with the word in them, then those that have it only in their evidence.
   const quoting = 'c-apennines';
   assert.equal(ids.indexOf('c-volcano') > 0 && ids.indexOf('c-volcano') < ids.indexOf(quoting), true);
   assert.equal(ids.indexOf('c-volcano') < ids.indexOf('c-huge'), true);
-  assert.match(await page.locator(`[data-result-for="${quoting}"] .eyebrow`).textContent(), /Evidence or grammar/);
+  assert.match(await page.locator(`[data-result-for="${quoting}"] .r-note`).textContent(), /^In the notes: .*m[oō]n/);
   // The record whose answer it is comes before a record that has it among its other words.
   await search('pluvia');
   assert.deepEqual((await resultIds()).slice(0, 2), ['c-rain', 'c-shower-bathroom']);
@@ -158,7 +275,7 @@ test('Back leads from one search to the one before it, not off the site', async 
   await page.goBack();
   await page.waitForURL(/index\.html\?q=pyjama$/);
   assert.equal(await page.locator('#search').inputValue(), 'pyjama');
-  assert.equal(await page.locator('.search-result').count(), 6);
+  assert.equal((await resultIds())[0], 'c-pyjamas');
   await page.goForward();
   await page.waitForURL(/index\.html\?q=soap$/);
   assert.equal(await page.locator('#search').inputValue(), 'soap');
@@ -200,15 +317,15 @@ test('a search can be linked to: the address keeps the query, and the category i
   await page.goto(url + '?q=pyjama');
   await page.locator('#search-results:not([hidden])').waitFor();
   assert.equal(await page.locator('#search').inputValue(), 'pyjama');
-  assert.equal(await page.locator('.search-result').count(), 6);
+  assert.equal((await resultIds())[0], 'c-pyjamas');
   assert.equal(await page.locator('#contents').isVisible(), false);
   await page.goto(url + '?q=pyjama&cat=vestitus');
   await page.locator('#search-results:not([hidden])').waitFor();
-  assert.equal(await page.locator('.search-result').count(), 3);
+  assert.ok((await resultIds()).includes('c-pyjamas'));
   assert.match(await page.locator('#results').textContent(), /in Vestītus/);
   await page.goto(pageUrl('k/vestitus.html?q=pyjama'));
   await page.locator('#search-results:not([hidden])').waitFor();
-  assert.equal(await page.locator('.search-result').count(), 3);
+  assert.ok((await resultIds()).includes('c-pyjamas'));
 });
 
 test('the search data never holds the page up: it is fetched once the page has loaded, before the first search', async () => {
@@ -228,7 +345,7 @@ test('the search data never holds the page up: it is fetched once the page has l
 
 test('a search with thousands of matches draws only the first, and more on request', async () => {
   await search('a');
-  const total = Number(/^([\d,]+) matching/.exec(await page.locator('#results').textContent())[1].replace(/,/g, ''));
+  const total = Number(/^([\d,]+) entries/.exec(await page.locator('#results').textContent())[1].replace(/,/g, ''));
   assert.ok(total > 1000);
   assert.equal(await page.locator('.search-result').count(), 30);
   const more = page.locator('#more-results');
@@ -252,7 +369,7 @@ test('while the data is on its way the search says so, and then answers', async 
   await page.waitForFunction(() => document.getElementById('results').textContent === 'Loading the lexicon…');
   assert.equal(await page.locator('form.toolbar.loading').count(), 1);
   release();
-  await page.waitForFunction(() => /matching/.test(document.getElementById('results').textContent));
+  await page.waitForFunction(() => document.getElementById('search-results').dataset.for);
   assert.equal(await page.locator('form.toolbar.loading').count(), 0);
   await page.unroute('**/assets/search-data.js');
 });
@@ -274,7 +391,7 @@ test('the lexicon is kept on the device: it opens and searches offline, as an ap
   await app.locator('#c-offline[data-state="saved"]').waitFor();
   await context.setOffline(true);
   await app.goto(pageUrl('index.html?q=pyjama'));
-  await app.waitForFunction(() => /matching/.test(document.getElementById('results').textContent));
+  await app.waitForFunction(() => document.getElementById('search-results').dataset.for);
   assert.ok(await app.locator('.search-result').count() > 0);
   await app.goto(pageUrl('k/vestitus.html'));
   assert.ok(await app.locator('#category-view a').count() > 0);
@@ -511,22 +628,20 @@ test('a saved picture is shown from the device without asking the network; a pic
   await context.close();
 });
 
-test('source notes and alternative search terms are explained', async () => {
+test('a match in the notes or in another name of the entry is shown for what it is', async () => {
   await search('short final vowel');
-  assert.match(await page.locator('[data-result-for="c-perhaps"] .eyebrow').textContent(), /Source note/);
+  assert.match(await page.locator('[data-result-for="c-perhaps"] .r-note').textContent(), /^In the notes: .*short final vowel/);
   await search('pajamas');
-  assert.match(await page.locator('[data-result-for="c-pyjamas"]').textContent(), /alternative search term/);
+  assert.equal(await page.locator('[data-result-for="c-pyjamas"] .r-also').textContent(), 'also pajamas');
   await search('hiccup');
   assert.equal(await page.locator('.search-result').first().getAttribute('data-result-for'), 'c-hiccup');
-  assert.match(await page.locator('.search-result').first().locator('.eyebrow').textContent(), /Definition/);
 });
 
-test('a record is found as a definition by its headword, which its answer line does not repeat', async () => {
+test('a record is found by its headword, with its Latin', async () => {
   await search('cooking pot');
   const first = page.locator('.search-result').first();
   assert.equal(await first.getAttribute('data-result-for'), 'c-cooking-pot');
-  assert.match(await first.locator('.eyebrow').textContent(), /Definition/);
-  assert.equal(await first.locator('h3').textContent(), 'caccabus (cacabus), caccabī m.');
+  assert.equal(await first.locator('.la-word [lang="la"]').textContent(), 'caccabus (cacabus), caccabī m.');
 });
 
 test('a Latin word is found from any of its forms, with a note naming the form', async () => {
@@ -534,7 +649,7 @@ test('a Latin word is found from any of its forms, with a note naming the form',
   const first = page.locator('.search-result').first();
   assert.equal(await first.getAttribute('data-result-for'), 'c-swimming-pool');
   // piscīna answers two entries, the swimming pool and the fish pond: one card, the note once.
-  assert.match(await first.locator('.eyebrow').textContent(), /Latin word · 2 entries/);
+  assert.equal(await first.locator('.search-senses li').count(), 2);
   assert.equal(await first.locator('.form-of').count(), 1);
   assert.equal(await first.locator('.form-of').textContent(), '“piscinam” is a form of piscīna.');
   await search('cucurrit');
@@ -548,23 +663,29 @@ test('a Latin word that answers several entries has one card, which lists them',
   // Jack, 23 November 2026: "transfer" found trānsferō four times, once for each entry it stands
   // in, each card with the same heading and another category.
   await page.setViewportSize({ width: 390, height: 844 });
-  await search('transfer');
+  await search('transferre');
   const card = page.locator('.search-result.search-word').first();
   assert.equal(await page.locator('.search-result h3', { hasText: /^trānsferō/ }).count(), 1);
   assert.equal(await card.locator('h3').textContent(), 'trānsferō, trānsferre, trānstulī, trānslātum');
   assert.match(await card.locator('h3 a').getAttribute('href'), /l\/transfero\.html$/);
   const senses = await card.locator('.search-senses li').evaluateAll(nodes => nodes.map(li => li.dataset.senseFor));
   assert.deepEqual([...senses].sort(), ['c-scan', 'c-transfer', 'c-translate', 'c-transplant']);
-  assert.equal(await card.locator('.eyebrow').textContent(), `Latin word · ${senses.length} entries`);
-  assert.equal(await card.locator('.form-of').textContent(), '“transfer” is a form of trānsferō.');
-  // Each entry gives its English headword, its part of speech, and its category, and opens the entry.
+  assert.equal(await card.locator('.form-of').textContent(), '“transferre” is a form of trānsferō.');
+  // The same four under the English word, with the Latin once.
+  await search('transfer');
+  const english = page.locator('.search-headword').first();
+  assert.equal(await english.locator('h3').textContent(), 'transfer');
+  assert.deepEqual((await english.locator('.search-senses li').evaluateAll(nodes => nodes.map(li => li.dataset.senseFor))).sort(), [...senses].sort());
+  assert.equal(await english.locator('.la-word').count(), 1);
+  await search('transferre');
+  // Each entry gives its English headword and its part of speech, and opens the entry.
   const scan = card.locator('[data-sense-for="c-scan"] .sense-link');
   assert.match(await scan.getAttribute('href'), /c\/scan\.html$/);
   assert.match(await scan.locator('.sense-en').textContent(), /^scan/);
-  assert.equal(await scan.locator('.sense-cat').textContent(), 'Ars computātrālis');
   const heights = await card.locator('.sense-link').evaluateAll(nodes => nodes.map(n => n.getBoundingClientRect().height));
   assert.ok(heights.every(height => height >= 44), 'each entry of the card is 44px tall or more');
   assert.equal(await overflows(), false);
+  await search('transfer');
   // The count is still of entries, and an entry found by another word keeps a card of its own.
   const shown = await page.locator('#results').textContent();
   const whole = await page.locator('#search-result-list').evaluate(list => {
@@ -575,8 +696,9 @@ test('a Latin word that answers several entries has one card, which lists them',
     }
     return entries;
   });
-  assert.equal(Number(shown.match(/^(\d+) matching/)[1]), whole);
+  assert.equal(Number(shown.match(/^(\d+) entr/)[1]), whole);
   assert.equal(await page.locator('.search-result[data-result-for="c-transfer-money"]').count(), 1);
+  await search('transferre');
   await scan.click();
   await page.waitForURL(/c\/scan\.html/);
   await page.goBack();
@@ -596,10 +718,9 @@ test('a sentence quoted in several entries has one card, which lists them', asyn
   const card = page.locator('.search-result.search-shared', { has: page.locator('h3', { hasText: blessing }) });
   const senses = await card.locator('.search-senses li').evaluateAll(nodes => nodes.map(li => li.dataset.senseFor));
   assert.deepEqual([...senses].sort(), ['c-safe-journey', 'c-you-plural', 'c-your']);
-  assert.equal(await card.locator('.eyebrow').textContent(), `Example or phrase · ${senses.length} entries`);
-  // The English and the place stand once.
-  assert.equal(await card.locator('.search-match').count(), 1);
-  assert.equal(await card.locator('.src').textContent(), 'Vulg. Tob. 5.21');
+  // The English stands once; the place is on the entries' pages.
+  assert.equal(await card.locator('.r-says').count(), 1);
+  assert.doesNotMatch(await card.innerText(), /Vulg/);
   const your = card.locator('[data-sense-for="c-your"] .sense-link');
   assert.match(await your.getAttribute('href'), /c\/your\.html$/);
   const heights = await card.locator('.sense-link').evaluateAll(nodes => nodes.map(n => n.getBoundingClientRect().height));
@@ -615,29 +736,39 @@ test('a sentence quoted in several entries has one card, which lists them', asyn
     }
     return entries;
   });
-  assert.equal(Number(shown.match(/^(\d+) matching/)[1]), whole);
+  assert.equal(Number(shown.match(/^(\d+) entr/)[1]), whole);
   await page.setViewportSize({ width: 1280, height: 800 });
 });
 
-test('when nothing matches, the entries one letter off are offered', async () => {
-  await page.locator('#search').fill('pyjams');
-  await page.waitForFunction(() => /close spelling/.test(document.getElementById('results').textContent));
+test('when nothing matches, near spellings are offered, and otherwise the ways to browse', async () => {
+  await search('pyjams');
+  assert.equal(await page.locator('#results').textContent(), 'No entry for “pyjams”. Close spellings:');
   assert.deepEqual(await resultIds(), ['c-pyjamas']);
-  assert.match(await page.locator('.search-result .eyebrow').first().textContent(), /Close spelling/);
   assert.equal(await page.locator('#empty').isVisible(), false);
-  await page.locator('#search').fill('piscnia');
-  await page.waitForFunction(() => document.querySelector('.search-result')?.dataset.resultFor === 'c-swimming-pool');
+  await search('piscnia');
+  assert.equal((await resultIds())[0], 'c-swimming-pool');
+  await page.setViewportSize({ width: 390, height: 844 });
   await search('qqqqqq');
-  assert.equal(await page.locator('#empty').isVisible(), true);
+  assert.equal(await page.locator('#empty-message').textContent(), 'No entry for “qqqqqq”.');
+  const links = page.locator('#empty .browse a');
+  assert.deepEqual(await links.evaluateAll(nodes => nodes.map(n => n.getAttribute('href'))), ['words.html', 'latin.html', 'index.html#contents-title']);
+  assert.ok((await links.evaluateAll(nodes => nodes.map(n => n.getBoundingClientRect().height))).every(height => height >= 44));
+  await links.nth(2).click();
+  await page.locator('#contents').waitFor({ state: 'visible' });
+  await page.goto(pageUrl('k/vestitus.html'));
+  await search('qqqqqq');
+  assert.equal(await links.first().getAttribute('href'), '../words.html');
 });
 
 test('literal input never becomes HTML and no-match state recovers', async () => {
-  await search('<img src=x onerror=alert(1)>');
+  await search('<img src=x onerror=qqq(1)>');
+  assert.equal(await page.locator('#search-results img, #empty img').count(), 0);
+  await search('<b>qqqqqq</b>');
   assert.equal(await page.locator('#empty').isVisible(), true);
-  assert.equal(await page.locator('#search-results img').count(), 0);
+  assert.equal(await page.locator('#empty b').count(), 0);
   await search('pyjama');
   assert.equal(await page.locator('#empty').isVisible(), false);
-  assert.equal(await page.locator('.search-result').count(), 6);
+  assert.equal((await resultIds())[0], 'c-pyjamas');
 });
 
 // The front page and the categories -----------------------------------------------------------
@@ -677,7 +808,7 @@ test('a search on a category page stays within it; Clear and Escape bring its li
   await page.goto(pageUrl('k/vestitus.html'));
   const entries = await page.locator('.wlist li').count();
   await search('pyjama');
-  assert.equal(await page.locator('.search-result').count(), 3);
+  assert.ok((await resultIds()).includes('c-pyjamas'));
   assert.match(await page.locator('#results').textContent(), /in Vestītus/);
   assert.equal(await page.locator('#category-view').isVisible(), false);
   await page.locator('#search').press('Escape');
@@ -694,7 +825,6 @@ test('a record listed under a second category is found there too', async () => {
   assert.equal(await page.locator('.wlist a[href="../c/soap.html"]').count(), 1);
   await search('soap');
   assert.equal((await resultIds())[0], 'c-soap', 'the headword itself comes before soap bubble and liquid soap');
-  assert.match(await page.locator('[data-result-for="c-soap"] .eyebrow').textContent(), /^Culīna et potūs/);
 });
 
 test('an empty search in a category names it and can search everything, keeping the query', async () => {
@@ -703,8 +833,8 @@ test('an empty search in a category names it and can search everything, keeping 
     await page.goto(pageUrl('k/vestitus.html'));
     await search('climb');
     assert.equal(await page.locator('.search-result').count(), 0);
-    assert.equal(await page.locator('#empty-message').textContent(), 'No matches in Vestītus.');
-    assert.match(await page.locator('#results').textContent(), /^0 matching entries in Vestītus/);
+    assert.equal(await page.locator('#empty-message').textContent(), 'No entry for “climb” in Vestītus.');
+    assert.match(await page.locator('#results').textContent(), /^0 entries in Vestītus/);
     await page.getByRole('button', { name: 'Search all categories', exact: true }).click();
     await page.waitForURL(/index\.html\?q=climb$/);
     await page.locator('#search-results:not([hidden])').waitFor();
@@ -712,7 +842,7 @@ test('an empty search in a category names it and can search everything, keeping 
     assert.equal(await page.locator('#empty').isVisible(), false);
     assert.match(await page.locator('#search-result-list').textContent(), /scandō/);
     await search('no-such-lemma-12345');
-    assert.equal(await page.locator('#empty-message').textContent(), 'No entries match that search.');
+    assert.equal(await page.locator('#empty-message').textContent(), 'No entry for “no-such-lemma-12345”.');
     assert.equal(await page.locator('#search-all').isVisible(), false);
   }
 });
@@ -872,7 +1002,7 @@ test('phone and dark layouts keep matching text usable without horizontal overfl
   await page.setViewportSize({ width: 390, height: 844 });
   await page.emulateMedia({ colorScheme: 'dark' });
   await search('pyjama');
-  assert.equal(await page.locator('.search-result').first().locator('h3').textContent(), 'vestis nocturna');
+  assert.equal(await page.locator('.search-result').first().locator('h3').textContent(), 'pyjamas');
   assert.equal(await overflows(), false);
   await page.emulateMedia({ colorScheme: 'light' });
 });
@@ -988,9 +1118,9 @@ test('the header search on a record page opens the front page with its results',
   await page.locator('#site-search').fill('pyjama');
   await page.locator('#site-search').press('Enter');
   await page.waitForURL(/index\.html\?q=pyjama$/);
-  await page.waitForFunction(() => /matching/.test(document.getElementById('results').textContent));
+  await page.waitForFunction(() => document.getElementById('search-results').dataset.for);
   assert.equal(await page.locator('#search').inputValue(), 'pyjama');
-  assert.equal(await page.locator('.search-result').first().locator('h3').textContent(), 'vestis nocturna');
+  assert.equal(await page.locator('.search-result').first().locator('h3').textContent(), 'pyjamas');
 });
 
 test('the slash key goes to the search, but not while typing', async () => {
@@ -1096,7 +1226,7 @@ test('light is the default even on a dark system; the keyboard toggle persists i
   await dark.focus(); await dark.press('Space');
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
   assert.equal(await page.locator('#search').inputValue(), 'pyjama');
-  assert.equal(await page.locator('.search-result').count(), 6);
+  assert.equal((await resultIds())[0], 'c-pyjamas');
   await settle();
   await page.reload();
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
@@ -1133,7 +1263,7 @@ test('the theme can be chosen when saving preferences is blocked', async () => {
   await page.mouse.click(4, 820);   // in the margin, away from any link
   assert.equal(await page.locator('.settings').getAttribute('open'), null, 'a tap outside closes the settings');
   await search('pyjama');
-  assert.equal(await page.locator('.search-result').count(), 6);
+  assert.equal((await resultIds())[0], 'c-pyjamas');
   assert.equal(await overflows(), false);
 });
 
@@ -1167,7 +1297,7 @@ test('display options hide macrons or write i for j on every page, and search st
   await page.getByRole('button', { name: 'Hidden', exact: true }).click();
   assert.equal(await brand(), 'Lexicon Latinitatis Cotidianae');
   await search('synthesis dormitoria');
-  assert.equal(await page.locator('.search-result').first().locator('h3').textContent(), 'synthesis dormitoria');
+  assert.equal(await page.locator('.search-result').first().locator('.la-word [lang="la"]').first().textContent(), 'synthesis dormitoria');
   await page.getByRole('button', { name: 'iam', exact: true }).click();
   await search('jam');
   assert.equal(await page.locator('.search-result').count() > 0, true);
@@ -1455,8 +1585,8 @@ test('a tap anywhere on a search result opens its entry', async () => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(pageUrl('index.html?q=soap'));
   await page.waitForSelector('.search-result');
-  // The English line, not the Latin heading.
-  await page.locator('.search-result .r-en').first().click();
+  // The Latin line, not the heading.
+  await page.locator('.search-result .r-la').first().click();
   await page.waitForURL(/\/c\/[a-z0-9-]+\.html$/);
   await page.setViewportSize({ width: 1280, height: 900 });
 });

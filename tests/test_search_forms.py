@@ -70,5 +70,38 @@ class SearchFormTests(unittest.TestCase):
             self.assertEqual(builder.search_stems({'latin': latin}), [], latin)
 
 
+class EnglishFormTests(unittest.TestCase):
+    """The irregular English forms sent with the search data (22 December 2026)."""
+    def test_the_table_is_well_formed_and_holds_the_commonest(self):
+        table = {}
+        for entry in builder.ENGLISH_FORMS.split(';'):
+            base, forms = entry.split(':')
+            self.assertRegex(base, r'^[a-z]+$')
+            self.assertNotIn(base, table, 'one entry for each base')
+            table[base] = forms.split(' ')
+            self.assertEqual(len(set(table[base])), len(table[base]), base)
+            for form in table[base]:
+                self.assertRegex(form, r'^[a-z]+$', entry)
+                self.assertNotEqual(form, base)
+        for form, base in {'went': 'go', 'ate': 'eat', 'children': 'child', 'feet': 'foot', 'left': 'leave', 'better': 'good'}.items():
+            self.assertIn(form, table[base])
+        self.assertLess(len(builder.ENGLISH_FORMS), 5000, 'the table goes to every reader: keep it small')
+
+
+class HomographTests(unittest.TestCase):
+    """The search must not take two words that share a head for one (volō, velle; volō, volāre)."""
+    def test_each_use_is_given_to_its_word(self):
+        terms = ['volō, velle, voluī', 'volō, volāre, volāvī, volātum', 'volō, velle, voluī', 'volō']
+        records = [{'id': str(n), 'english': 'x', 'terms': [{'latin': latin, 'status': 'recommended', 'period': 'classical'}]}
+                   for n, latin in enumerate(terms)]
+        site = {'words': {'volō': {'slug': 'volo', 'uses': [(r, r['terms'][0]) for r in records]},
+                          'canis': {'slug': 'canis', 'uses': []}}}
+        self.assertEqual([builder.homograph_of(r, r['terms'][0], site) for r in records], [1, 2, 1, -1])
+        # One word under a head needs no number, nor a term without a page.
+        site['words']['volō']['uses'] = [(records[0], records[0]['terms'][0])]
+        self.assertEqual(builder.homograph_of(records[0], records[0]['terms'][0], site), 0)
+        self.assertEqual(builder.homograph_of({'id': 'p'}, {'latin': 'Quid agis?'}, site), 0)
+
+
 if __name__ == '__main__':
     unittest.main()

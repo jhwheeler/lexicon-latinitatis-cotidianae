@@ -237,38 +237,52 @@ html:not(.js) :is(.toolbar, .meta, #search-results, .empty, .settings) { display
 .legacy-anchor { display:block; scroll-margin-top:var(--top); }
 .nf { font-weight:700; }
 
-/* Search results: the category and kind, the Latin to say, its English, the matching lines ---- */
+/* Search results: a card is the English, the Latin with its forms, and one short example; about
+   five to a phone's screen. The word link beside the Latin is 44px to a thumb without taking 44px. */
 #search-results { margin-top:0; }
 .results { display:grid; grid-template-columns:minmax(0,1fr); column-gap:48px; }
 @media (min-width:1280px) { .results { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 .results-divide { grid-column:1 / -1; margin:34px 0 0; padding-bottom:4px; border-bottom:1px solid var(--rule); color:var(--rubric); font:400 1.32rem/1.3 var(--serif); font-variant-caps:small-caps; letter-spacing:.05em; }
-.search-result { min-width:0; padding:16px 0 18px; border-bottom:1px solid var(--hair); }
-.search-result > .eyebrow { margin:0 0 2px; color:var(--muted); font:400 .95rem var(--sans); }
-.search-result h3 { margin:0; color:var(--ink); font:700 1.3rem/1.3 var(--serif); }
-.search-result { cursor:pointer; }
-.search-result h3 a { text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.16em; }
-.search-result h3 a:hover { text-decoration-thickness:2px; }
-.match-link { color:inherit; text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.16em; }
-.match-link:hover { text-decoration-thickness:2px; }
-.search-example h3 { font-weight:400; font-style:italic; font-size:1.12rem; }
-.r-en { margin:2px 0 0; color:var(--soft); }
-.r-en .pos { margin-left:.35em; color:var(--muted); font-style:italic; font-size:.92em; }
-.search-snippets { margin-top:6px; }
-/* A Latin word that answers several entries: one card, the entries listed under the word. */
-.search-word > .form-of { margin:6px 0 0; }
-.search-senses { list-style:none; margin:10px 0 0; padding:0; }
-.search-senses li { border-top:1px solid var(--hair); }
-.sense-link { display:block; min-height:44px; padding:10px 0; color:var(--ink); text-decoration:none; overflow-wrap:anywhere; }
-.sense-en { font-weight:700; text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.16em; }
-.sense-link:hover .sense-en { text-decoration-thickness:2px; }
-.sense-link .pos { margin-left:.2em; color:var(--muted); font-style:italic; font-size:.92em; }
-.sense-cat { margin-left:.3em; color:var(--muted); font:400 .9rem var(--sans); white-space:nowrap; }
-.sense-gloss { display:block; margin-top:2px; color:var(--soft); }
-.search-match { margin:.45em 0; overflow-wrap:anywhere; }
+.search-result { min-width:0; padding:10px 0 11px; border-bottom:1px solid var(--hair); cursor:pointer; overflow-wrap:anywhere; }
+.search-result p { margin:0; }
+.search-result h3 { margin:0; color:var(--ink); font:700 1.2rem/1.3 var(--serif); }
+.search-result .pos { margin-left:.15em; color:var(--muted); font:italic 400 .95rem var(--serif); white-space:nowrap; }
+.search-result h3 a { text-decoration:none; }
+.search-result h3 a :is(.en-word, .la-word > [lang="la"]), .search-example h3 a, .search-result .sense-en .en-word { text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.16em; }
+.search-result h3 a:hover :is(.en-word, .la-word > [lang="la"]), .search-example h3 a:hover, .sense-link:hover .en-word { text-decoration-thickness:2px; }
+.en-sense { color:var(--soft); font-weight:400; }
+.r-also, .r-under, .r-note { color:var(--muted); font-size:.95rem; line-height:1.35; }
+.r-under .en-sense { color:inherit; }
+.r-line { display:flex; align-items:baseline; gap:12px; }
+.r-la { flex:1; min-width:0; font-size:1.1rem; line-height:1.35; }
+.la-word { font-weight:700; }
+.r-gloss { color:var(--soft); font-size:1rem; }
+.word-link { flex:none; margin:-12px 0; padding:12px 0; min-height:44px; color:var(--muted); font:400 .9rem/20px var(--sans); text-decoration:underline; text-decoration-color:var(--hair); text-underline-offset:.2em; }
+.word-link:hover { color:var(--ink); text-decoration-color:var(--accent); }
+.r-ex, .r-note, .r-says, .search-example h3 { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; }
+.r-ex { color:var(--soft); font-size:1rem; line-height:1.35; }
+.search-example h3 { -webkit-line-clamp:4; font-weight:400; font-style:italic; font-size:1.1rem; }
+.r-says { -webkit-line-clamp:4; color:var(--soft); line-height:1.35; }
+.form-of { color:var(--muted); font-size:.95rem; }
+/* A card for several entries: a line to each, the whole line a link. */
+.search-senses { list-style:none; margin:6px 0 0; padding:0; }
+.search-senses li { display:flex; align-items:center; gap:12px; border-top:1px solid var(--hair); }
+.search-senses .word-link { margin:0; }
+.sense-link { flex:1; min-width:0; min-height:44px; padding:9px 0 8px; color:var(--ink); line-height:1.35; text-decoration:none; }
+.sense-link .la-word { display:block; font-size:1.1rem; }
+.sense-says { color:var(--soft); }
+.sense-link:hover .sense-says { color:var(--ink); }
+.sense-link .sense-gloss { display:block; margin-top:1px; color:var(--soft); font-size:1rem; }
+.more-senses summary { display:flex; align-items:center; min-height:44px; border-top:1px solid var(--hair); color:var(--muted); font:400 1rem var(--sans); cursor:pointer; text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.25em; list-style:none; }
+.more-senses summary::-webkit-details-marker { display:none; }
+.more-senses .search-senses { margin-top:0; }
 .ex-la { font-style:italic; }
 mark { background:var(--mark); color:var(--ink); padding:0 .06em; border-radius:2px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
-.empty { display:none; margin:48px 0; text-align:center; color:var(--muted); font:400 1.05rem var(--sans); }
-.empty > span { display:block; margin-bottom:8px; }
+.empty { display:none; margin:28px 0 48px; color:var(--soft); font:400 1.05rem var(--sans); }
+.empty p { margin:0 0 6px; }
+#empty-message { color:var(--ink); font:400 1.2rem/1.35 var(--serif); }
+.browse { list-style:none; margin:0; padding:0; }
+.browse a { display:inline-flex; align-items:center; min-height:44px; color:var(--ink); text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.25em; }
 .more-results { display:block; width:100%; min-height:48px; margin:18px 0 0; padding:0 4px; border:0; border-bottom:1px solid var(--rule); background:none; color:var(--ink); font:400 1rem var(--sans); cursor:pointer; text-align:left; text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.25em; }
 .more-results[hidden] { display:none; }
 /* While the search data loads, a stretch of the rule under the field travels along it. */

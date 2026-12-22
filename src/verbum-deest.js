@@ -66,7 +66,7 @@
       nothing: when => `Nihil hīc repetendum. Proximum verbum redībit ${when}.`, none: 'Nūlla hīc verba.',
       wait: (hours, days) => (hours < 1 ? 'intrā hōram' : hours < 24 ? (hours === 1 ? 'post hōram' : `post ${hours} hōrās`) : days === 1 ? 'post diem' : `post ${days} diēs`),
       status: { new: 'novum', due: 'repetendum', lapsed: 'ēlāpsum' },
-      check: 'Probā', show: 'Ostende', hintBtn: 'Indicium', next: 'Perge', close: 'Exī', back: 'Ad exercitātiōnem',
+      check: 'Probā', show: 'Ostende', hintBtn: 'Indicium', next: 'Perge', close: 'Exī', back: 'Omnēs lūdī',
       gap: 'Verbum quod deest', right: 'Rēctē.', wrong: 'Nōn rēctē.', shown: 'Ecce verbum.', apex: 'Fōrma rēcta est, apicēs dēsunt.',
       hintHead: 'Anglicē', hintLetter: 'Prīma littera', entry: 'In lexicō īnspice', wrote: ['Auctor scrīpsit «', '».'],
       endH: 'Cursus cōnfectus', tally: (n, m) => `Rēctē ${number(n)} ex ${number(m)}.`, missed: 'Quae nōn tenuistī:',
@@ -87,18 +87,18 @@
       nothing: when => `Nothing is due. The next word comes back ${when}.`, none: 'No words here: the choices leave none.',
       wait: (hours, days) => (hours < 1 ? 'within the hour' : hours < 24 ? (hours === 1 ? 'in an hour' : `in ${hours} hours`) : days === 1 ? 'in a day' : `in ${days} days`),
       status: { new: 'new', due: 'due', lapsed: 'lapsed' },
-      check: 'Check', show: 'Show', hintBtn: 'Hint', next: 'Next', close: 'Close', back: 'Back to practice',
+      check: 'Check', show: 'Show', hintBtn: 'Hint', next: 'Next', close: 'Close', back: 'All games',
       gap: 'The missing word', right: 'Right.', wrong: 'Not right.', shown: 'Here is the word.', apex: 'The form is right; the macrons are missing.',
       hintHead: 'English', hintLetter: 'First letter', entry: 'Open the entry', wrote: ['The author wrote ', '.'],
       endH: 'Round done', tally: (n, m) => `${number(n)} of ${number(m)} right.`, missed: 'Words missed:',
       another: 'Another round', toLobby: 'Back to the deck',
       optH: 'Options', strict: 'Require macrons', langH: 'Language', keys: 'Letters with macrons',
       saved: 'Progress is kept in this browser.', notSaved: 'Progress cannot be saved in this browser: it will last only until the page is closed.',
-      practice: 'Vocabulary practice', links: 'To the lexicon'
+      practice: 'Flash cards', links: 'To the lexicon'
     }
   };
-  let lang = 'la';
-  try { if (localStorage.getItem(KEY.lang) === 'en') lang = 'en'; } catch {}
+  let lang = 'en';   // on a first visit; Latin is a remembered choice (22 December 2026)
+  try { if (localStorage.getItem(KEY.lang) === 'la') lang = 'la'; } catch {}
   const t = key => T[lang][key];
 
   // Storage: every read and write inside try/catch; the page works for the visit if storage is blocked.
@@ -223,7 +223,7 @@
     q('mine').replaceChildren(choice('mine', 'mine', t('myWords')));
     q('authors').replaceChildren(...data.authors.map(a => choice('authors', a.id, el('span', '', a.name, 'en'))));
     q('cats').replaceChildren(...data.categories.filter(c => words.some(w => data.categories[w.k][0] === c[0]))
-      .map(([id, latin, english]) => choice('cats', id, lang === 'en' ? el('span', '', [el('span', '', latin, 'la'), ' · ', el('span', '', english, 'en')]) : el('span', '', latin, 'la'))));
+      .map(([id, latin, english]) => choice('cats', id, lang === 'en' ? el('span', '', [el('span', '', english, 'en'), ' · ', el('span', '', latin, 'la')]) : el('span', '', latin, 'la'))));
     const mineWords = words.filter(w => practised.has(w.i)).length;
     q('mine-help').textContent = mineWords ? t('mineHelp')(mineWords) : t('mineNone');
   }

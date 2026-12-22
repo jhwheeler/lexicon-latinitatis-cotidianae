@@ -2,7 +2,7 @@
 
 Every record converted from the cards or drafted since is on the site and marked *Draft*. Most need only reading. The points below need a decision first. Each names the records concerned and the pull request where the evidence is set out. Collected on 9 November 2026 from the pull requests' "For your review" sections. Settled the same day and now in the rulings: *heri*, *sēsquihōra*, and Lachmann's law (*frāctus*). Once a point is settled, delete it here; a ruling that applies across the house goes in `data/rulings.json`.
 
-Records: `https://jhwheeler.github.io/lexicon-latinitatis-cotidianae/c/<id>.html`. Pull requests: `https://github.com/jhwheeler/lexicon-latinitatis-cotidianae/pull/<n>`.
+Records: `https://latinedicitur.com/c/<id>.html`. Pull requests: `https://github.com/jhwheeler/lexicon-latinitatis-cotidianae/pull/<n>`.
 
 ## Vowel lengths that want a house ruling
 

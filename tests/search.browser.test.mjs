@@ -322,7 +322,7 @@ test('a search can be linked to: the address keeps the query, and the category i
   await page.goto(url + '?q=pyjama&cat=vestitus');
   await page.locator('#search-results:not([hidden])').waitFor();
   assert.ok((await resultIds()).includes('c-pyjamas'));
-  assert.match(await page.locator('#results').textContent(), /in Vestītus/);
+  assert.match(await page.locator('#results').textContent(), /in Clothes/);
   await page.goto(pageUrl('k/vestitus.html?q=pyjama'));
   await page.locator('#search-results:not([hidden])').waitFor();
   assert.ok((await resultIds()).includes('c-pyjamas'));
@@ -751,10 +751,10 @@ test('when nothing matches, near spellings are offered, and otherwise the ways t
   await search('qqqqqq');
   assert.equal(await page.locator('#empty-message').textContent(), 'No entry for “qqqqqq”.');
   const links = page.locator('#empty .browse a');
-  assert.deepEqual(await links.evaluateAll(nodes => nodes.map(n => n.getAttribute('href'))), ['words.html', 'latin.html', 'index.html#contents-title']);
+  assert.deepEqual(await links.evaluateAll(nodes => nodes.map(n => n.getAttribute('href'))), ['words.html', 'latin.html', 'topics.html']);
   assert.ok((await links.evaluateAll(nodes => nodes.map(n => n.getBoundingClientRect().height))).every(height => height >= 44));
   await links.nth(2).click();
-  await page.locator('#contents').waitFor({ state: 'visible' });
+  await page.waitForURL(/topics\.html$/);
   await page.goto(pageUrl('k/vestitus.html'));
   await search('qqqqqq');
   assert.equal(await links.first().getAttribute('href'), '../words.html');
@@ -775,18 +775,26 @@ test('literal input never becomes HTML and no-match state recovers', async () =>
 
 test('the front page lists the categories; each opens its own page, with the categories beside it', async () => {
   assert.equal(await page.locator('#contents').isVisible(), true);
+  // The first twelve in English on the front page, and all of them on the page of topics.
+  assert.equal(await page.locator('.topics a').count(), 12);
+  await page.locator('.rubric a[href="topics.html"]').click();
+  await page.waitForURL(/topics\.html$/);
   const categories = await page.locator('.toc a').count();
   assert.equal(categories, 20);
+  assert.equal(await page.locator('.toc a[href="k/culina.html"] .toc-name').textContent(), 'Kitchen, meals & drinks');
+  assert.equal(await page.locator('.toc a[href="k/culina.html"] [lang="la"]').textContent(), 'Culīna et potūs');
+  await page.goBack();
   assert.match(await page.locator('#results').textContent(), /^[\d,]+ entries$/);
-  await page.locator('.toc a[href="k/culina.html"]').click();
+  await page.locator('.topics a[href="k/culina.html"]').click();
   await page.waitForURL(/k\/culina\.html$/);
-  assert.equal(await page.locator('h1').textContent(), 'Culīna et potūs');
-  assert.equal(await page.locator('.cat-side a[aria-current="page"]').textContent(), 'Culīna et potūs');
+  assert.equal(await page.locator('h1').textContent(), 'Kitchen, meals & drinks');
+  assert.equal(await page.locator('.category-heading [lang="la"]').textContent(), 'Culīna et potūs');
+  assert.equal(await page.locator('.cat-side a[aria-current="page"]').textContent(), 'Kitchen');
   assert.equal(await page.locator('.cat-side ol a').count(), categories);
   await page.locator('.cat-side a[href="../k/vestitus.html"]').click();
   await page.waitForURL(/k\/vestitus\.html$/);
   await page.locator('.cat-side .cat-home').click();
-  await page.waitForURL(/index\.html$/);
+  await page.waitForURL(/topics\.html$/);
   await page.goto(pageUrl('c/cooking-pot.html'));
   await page.locator('.kind a').first().click();
   await page.waitForURL(/k\/culina\.html$/);
@@ -809,7 +817,7 @@ test('a search on a category page stays within it; Clear and Escape bring its li
   const entries = await page.locator('.wlist li').count();
   await search('pyjama');
   assert.ok((await resultIds()).includes('c-pyjamas'));
-  assert.match(await page.locator('#results').textContent(), /in Vestītus/);
+  assert.match(await page.locator('#results').textContent(), /in Clothes/);
   assert.equal(await page.locator('#category-view').isVisible(), false);
   await page.locator('#search').press('Escape');
   assert.equal(await page.locator('#search').inputValue(), '');
@@ -833,8 +841,8 @@ test('an empty search in a category names it and can search everything, keeping 
     await page.goto(pageUrl('k/vestitus.html'));
     await search('climb');
     assert.equal(await page.locator('.search-result').count(), 0);
-    assert.equal(await page.locator('#empty-message').textContent(), 'No entry for “climb” in Vestītus.');
-    assert.match(await page.locator('#results').textContent(), /^0 entries in Vestītus/);
+    assert.equal(await page.locator('#empty-message').textContent(), 'No entry for “climb” in Clothes.');
+    assert.match(await page.locator('#results').textContent(), /^0 entries in Clothes/);
     await page.getByRole('button', { name: 'Search all categories', exact: true }).click();
     await page.waitForURL(/index\.html\?q=climb$/);
     await page.locator('#search-results:not([hidden])').waitFor();
@@ -939,7 +947,7 @@ test('the footer stands at the bottom of the window on a short page', async () =
     assert.ok(await page.locator('.search-result').count() < 4);
     // On a phone the results may be longer than the window: then the footer ends the page.
     const gap = await page.evaluate(() => Math.max(innerHeight, document.documentElement.scrollHeight)
-      - (document.querySelector('footer').getBoundingClientRect().bottom + scrollY));
+      - (document.querySelector('footer').getBoundingClientRect().bottom + scrollY) - parseFloat(getComputedStyle(document.body).paddingBottom));   // the room for the bar on a phone
     assert.ok(Math.abs(gap) < 1, `${width}: the footer ends ${gap}px above the bottom`);
     assert.equal(await overflows(), false);
   }
@@ -955,7 +963,7 @@ test('without scripts every page still works: the contents and the lists stand i
   assert.equal(await plain.locator('.toolbar').isVisible(), false);
   assert.equal(await plain.locator('.settings').isVisible(), false, 'the settings need scripts');
   assert.equal(await plain.locator('.noscript-note').isVisible(), true);
-  await plain.locator('.toc a[href="k/culina.html"]').click();
+  await plain.locator('.topics a[href="k/culina.html"]').click();
   await plain.waitForURL(/k\/culina\.html$/);
   assert.equal(await plain.locator('.toolbar').isVisible(), false);
   assert.equal(await plain.locator('.cat-side').isVisible(), true);
@@ -1045,7 +1053,7 @@ test('rules that run one above the other end at the same edges', async () => {
       const box = selector => { const b = document.querySelector(selector).getBoundingClientRect(); return [Math.round(b.left), Math.round(b.right)]; };
       const column = document.querySelector('.cat-main') ? '.cat-main' : 'main';
       return { toolbar: box('.toolbar'), clear: box('.clear'), column: box(column),
-        heading: box(document.querySelector('.category-heading') ? '.category-heading' : '.home h2') };
+        heading: box(document.querySelector('.category-heading') ? '.category-heading' : '.home .rubric') };
     });
     assert.deepEqual(edges.toolbar, edges.column, `search rule at ${width}px on ${path}`);
     assert.deepEqual(edges.heading, edges.column, `heading rule at ${width}px on ${path}`);
@@ -1058,7 +1066,7 @@ test('on a phone the categories fold into a menu above the search', async () => 
   await page.goto(pageUrl('k/corpus.html'));
   assert.equal(await page.locator('.cat-side').isVisible(), false);
   assert.equal(await page.locator('.cat-menu').getAttribute('open'), null);
-  assert.equal(await page.locator('.cat-current').textContent(), 'Corpus et mōtus');
+  assert.equal(await page.locator('.cat-current').textContent(), 'The body');
   await page.locator('.cat-menu > summary').click();
   const heights = await page.locator('.cat-menu ol a').evaluateAll(nodes => nodes.map(n => n.getBoundingClientRect().height));
   assert.ok(heights.every(height => height >= 44));
@@ -1069,7 +1077,7 @@ test('on a phone the categories fold into a menu above the search', async () => 
 });
 
 test('every page is usable on a phone: no sideways scrolling, 44px controls, no zoom on search', async () => {
-  const pages = ['index.html', 'k/culina.html', 'words.html', 'latin.html', 'c/cooking-pot.html', 'c/tickle.html',
+  const pages = ['index.html', 'topics.html', 'games.html', 'k/culina.html', 'words.html', 'latin.html', 'c/cooking-pot.html', 'c/tickle.html',
                  'c/perhaps.html', 'l/fortasse.html', 'rulings.html', 'how-we-decide.html', 'how-practice-works.html', 'practice.html', 'hora.html', 'chartae.html', ...GAP_GAMES.map(game => game.file), 'review.html'];
   for (const width of [320, 375, 390]) {
     await page.setViewportSize({ width, height: 800 });
@@ -1077,7 +1085,7 @@ test('every page is usable on a phone: no sideways scrolling, 44px controls, no 
       await page.goto(pageUrl(path));
       assert.equal(await overflows(), false, `${path} overflows at ${width}px`);
       const small = await page.evaluate(() => [...document.querySelectorAll(
-        '.settings > summary, .head-search-field, .filter button, .cat-menu > summary, .cat-home, .clear, .page-contents a, .toc a, .hero h1 a, .site-name, .wlist a, .az-nav a, .az a, .suggest a, .how-sources a, '
+        '.site-nav a, .gtile, .topics a, .try a, .rubric a, .game-intro a, .settings > summary, .head-search-field, .filter button, .cat-menu > summary, .cat-home, .clear, .page-contents a, .toc a, .hero h1 a, .site-name, .wlist a, .az-nav a, .az a, .suggest a, .how-sources a, '
         + '.plist a, .practice summary, .practice button, .practice a, .verdict button, .verdict a, .icon-btn, .mode-chip, .go, #answer, .keys button, .ref summary, .links a, '
         + '.gap input, .ubtn, .tab, .opt, .seg button')]
         .filter(el => el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden')
@@ -1185,7 +1193,7 @@ test('the settings hold the display options and the theme, on a phone as on a wi
       await page.goto(pageUrl(path));
       await page.locator('.settings > summary').click();
       const buttons = page.locator('.settings-panel button');
-      assert.equal(await buttons.count(), 8);
+      assert.equal(await buttons.count(), 10);
       assert.ok((await buttons.evaluateAll(nodes => nodes.map(n => n.getBoundingClientRect().height))).every(h => h >= 44));
       assert.equal(await overflows(), false, `${path} at ${width}px with the settings open`);
       await page.keyboard.press('Escape');
@@ -1199,7 +1207,7 @@ test('the settings hold the display options and the theme, on a phone as on a wi
   await page.reload();
   await page.locator('.settings > summary').click();
   await page.locator('.settings-panel').getByRole('button', { name: 'Hidden', exact: true }).click();
-  assert.equal(await page.locator('.hero h1').textContent(), 'Lexicon Latinitatis Cotidianae');
+  assert.equal(await page.locator('.hero h1').textContent(), 'Latine dicitur');
   await page.locator('.settings-panel').getByRole('button', { name: 'Dark', exact: true }).click();
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
   assert.equal(await page.locator('.settings-panel [data-theme-choice="dark"]').getAttribute('aria-pressed'), 'true');
@@ -1292,10 +1300,10 @@ test('display options hide macrons or write i for j on every page, and search st
   await settle();
   await page.reload();
   const brand = () => page.locator('.hero h1').textContent();
-  assert.equal(await brand(), 'Lexicon Latīnitātis Cotīdiānae');
+  assert.equal(await brand(), 'Latīnē dīcitur');
   await page.locator('.settings > summary').click();
   await page.getByRole('button', { name: 'Hidden', exact: true }).click();
-  assert.equal(await brand(), 'Lexicon Latinitatis Cotidianae');
+  assert.equal(await brand(), 'Latine dicitur');
   await search('synthesis dormitoria');
   assert.equal(await page.locator('.search-result').first().locator('.la-word [lang="la"]').first().textContent(), 'synthesis dormitoria');
   await page.getByRole('button', { name: 'iam', exact: true }).click();
@@ -1314,7 +1322,7 @@ test('display options hide macrons or write i for j on every page, and search st
   assert.match(await page.locator('.ex').textContent(), /Veniētne avia\?/);
   await settle();
   await page.goto(url);
-  assert.equal(await brand(), 'Lexicon Latīnitātis Cotīdiānae');
+  assert.equal(await brand(), 'Latīnē dīcitur');
 });
 
 test('consonantal u can be written u: lower case only, combined with the other options, and restored exactly', async () => {
@@ -2322,12 +2330,12 @@ test('spacing: with no new words left a round is all repetitions, and with few n
   await forgetPractice();
 });
 
-test('the practice interface is in Latin unless English is chosen; the two marks differ by more than their words', async () => {
-  await openPractice(true, null);
+test('the practice interface is in Latin where Latin was chosen; the two marks differ by more than their words', async () => {
+  await openPractice(true, 'la');
   const lang = () => page.locator('html').getAttribute('lang');
   assert.equal(await lang(), 'la');
   assert.equal(await page.locator('h1').textContent(), 'Exercitātiō');
-  assert.equal(await page.title(), 'Exercitātiō · Lexicon Latīnitātis Cotīdiānae');
+  assert.equal(await page.title(), 'Exercitātiō · Latīnē dīcitur');
   assert.equal(await page.locator('#p-start').textContent(), 'Incipe');
   assert.match(await page.locator('#p-count').textContent(), /^[\d,]+ chartae · 0 nunc repetendae · [\d,]+ novae$/);
   assert.match(await page.locator('#p-meter-text').textContent(), /^0 nōtae · 0 discuntur · [\d,]+ novae$/);
@@ -2381,7 +2389,7 @@ test('the practice interface is in Latin unless English is chosen; the two marks
   // English on request, kept on the device.
   await page.locator('#p-lang button[data-lang="en"]').click();
   assert.equal(await lang(), 'en');
-  assert.equal(await page.locator('h1').textContent(), 'Practice');
+  assert.equal(await page.locator('h1').textContent(), 'Flash cards');
   assert.match(await page.locator('#p-count').textContent(), /^2 cards · 0 due now · 0 new$/);
   assert.equal(await page.evaluate(() => localStorage.getItem('lexicon-practice-lang')), 'en');
   await settle();
@@ -2422,7 +2430,7 @@ test('the deck: a category and a source narrow it, choices in a group add up, an
   // A category narrows; a second category adds to the first.
   await openGroup('p-cat');
   assert.equal(await page.locator('#p-cat button').count(), await page.evaluate(() => window.lexiconPractice.categories.length));
-  assert.match(await page.locator('#p-cat button[data-id="culina"]').textContent(), /^Culīna et potūsKitchen, meals & drinks[\d,]+$/);
+  assert.match(await page.locator('#p-cat button[data-id="culina"]').textContent(), /^Kitchen, meals & drinksCulīna et potūs[\d,]+$/);
   await pick('cat', 'culina');
   const [kitchen] = await deckCount();
   assert.ok(kitchen > 100 && kitchen < words);
@@ -2656,7 +2664,7 @@ test('progress is exported as text and imported, also from the hub drill; the la
   await settle();
   await openPractice(false);
   await page.locator('#p-backup > summary').click();
-  assert.equal(await give(exported), 'Importātae 2 chartae; 1 index additus.');
+  assert.equal(await give(exported), 'Imported 2 cards; 1 list added.');
   assert.equal((await kept('lexicon-lists'))[0].name, 'Kitchen');
   assert.equal((await kept('lexicon-practice')).cards.soap.b, 0);
   await forgetPractice();
@@ -2720,7 +2728,7 @@ test('practice works when nothing can be saved, and says so', async () => {
     Object.defineProperty(window, 'sessionStorage', { get() { throw new Error('Storage blocked'); } });
   });
   await blocked.goto(pageUrl('practice.html'));
-  assert.equal(await blocked.locator('#p-saved').textContent(), 'Prōgressus in hōc nāvigātrō servātur.');
+  assert.equal(await blocked.locator('#p-saved').textContent(), 'Progress is kept in this browser.');
   await blocked.locator('#p-start').click();
   await blocked.locator('#g-show').click();
   await blocked.locator('#g-got').click();
@@ -2728,10 +2736,10 @@ test('practice works when nothing can be saved, and says so', async () => {
   await blocked.locator('#g-undo').click();
   assert.equal(await blocked.locator('#g-pos').textContent(), '1 / 12');
   await blocked.locator('#g-close').click();
-  assert.equal(await blocked.locator('#p-saved').textContent(), 'Prōgressus in hōc nāvigātrō servārī nōn potest: pāginā clausā perībit.');
+  assert.equal(await blocked.locator('#p-saved').textContent(), 'Progress cannot be saved in this browser: it will last only until the page is closed.');
   // The language can still be changed for the visit.
-  await blocked.locator('#p-lang button[data-lang="en"]').click();
-  assert.equal(await blocked.locator('#p-start').textContent(), 'Continue');
+  await blocked.locator('#p-lang button[data-lang="la"]').click();
+  assert.equal(await blocked.locator('#p-start').textContent(), 'Perge');
   await blocked.goto(pageUrl('c/soap.html'));
   assert.match(await blocked.locator('h1').textContent(), /^soap/);
   await context.close();
@@ -2745,7 +2753,7 @@ test('how the practice works: one page, every source linked, nothing asked of ot
   await page.waitForLoadState('networkidle');
   page.off('request', note);
   assert.deepEqual(asked, [], 'no request to another site');
-  assert.equal(await page.title(), 'How the practice works · Lexicon Latīnitātis Cotīdiānae');
+  assert.equal(await page.title(), 'How the practice works · Latīnē dīcitur');
   assert.equal(await page.locator('h1').count(), 1);
   assert.equal(await page.locator('html').getAttribute('lang'), 'en');
   assert.deepEqual(await page.locator('main h2').allTextContents(),
@@ -2793,7 +2801,7 @@ test('how the practice works: one page, every source linked, nothing asked of ot
 });
 
 test('the practice lobby links to How the practice works, in Latin and in English', async () => {
-  await openPractice(true, null);
+  await openPractice(true, 'la');
   const link = page.locator('#practice .p-how a');
   assert.equal(await page.locator('html').getAttribute('lang'), 'la');
   assert.equal(await link.textContent(), 'Quā ratiōne repetātur');
@@ -2818,34 +2826,40 @@ test('the practice lobby links to How the practice works, in Latin and in Englis
   await forgetPractice();
 });
 
-// The three games of 29 November 2026 (PAGE_GAMES in scripts/build.py), each an item of the front page's
-// list before «Lacūnae» and a link in the practice page's line of other games.
+// The three games of 29 November 2026 (PAGE_GAMES in scripts/build.py), each a tile on the page
+// of all games and a link in the practice page's line of other games.
 const PAGE_GAMES = ['verbum-deest.html', 'aenigmata.html', 'praelectio.html'];
-test('practice is reached from the front page and from every footer, never from the header', async () => {
-  const links = page.locator('.plist a');
-  assert.deepEqual(await links.evaluateAll(nodes => nodes.map(n => n.getAttribute('href'))), ['practice.html', 'hora.html', 'chartae.html', ...PAGE_GAMES, ...GAP_GAMES.map(game => game.file)]);
-  // The gap games are one item, «Lacūnae», with the games' names as links (the coordinating session's choice).
-  assert.equal(await page.locator('.plist-group .toc-la').textContent(), 'Lacūnae');
-  assert.deepEqual(await page.locator('.plist-games a').allTextContents(), GAP_GAMES.map(game => game.name));
-  const practice = await page.locator('#practice-title').boundingBox(), contents = await page.locator('#contents-title').boundingBox();
-  assert.ok(practice.y < contents.y, 'above the list of categories');
-  await links.first().click();
-  await page.waitForURL(/practice\.html$/);
-  assert.equal(await page.locator('h1').textContent(), 'Exercitātiō');
-  assert.deepEqual(await page.locator('.p-more a').evaluateAll(nodes => nodes.map(n => n.getAttribute('href'))), ['hora.html', 'chartae.html', ...PAGE_GAMES, ...GAP_GAMES.map(game => game.file)]);
-  assert.equal(await page.locator('.p-gaps [data-t="gaps"]').textContent(), 'Lacūnae:');
-  await page.locator('.p-more a[href="hora.html"]').click();
-  await page.waitForURL(/hora\.html$/);
-  await page.goBack();
-  await page.locator('.p-more a[href="theodorus.html"]').click();
-  await page.waitForURL(/theodorus\.html$/);
-  await page.goBack();
-  await page.locator('.p-more a[href="quis-pulsat.html"]').click();
-  await page.waitForURL(/quis-pulsat\.html$/);
-  for (const [path, href] of [['index.html', 'practice.html'], ['c/kind.html', '../practice.html'], ['k/culina.html', '../practice.html'], ['practice.html', 'practice.html']]) {
+test('the games: four tiles on the front page, all of them on games.html, and every game leads back there', async () => {
+  const all = ['practice.html', 'chartae.html', ...GAP_GAMES.map(game => game.file), ...PAGE_GAMES, 'hora.html'];
+  const hrefs = locator => locator.evaluateAll(nodes => nodes.map(n => n.getAttribute('href')));
+  assert.deepEqual(await hrefs(page.locator('.gtile')), ['practice.html', 'chartae.html', 'hora.html', 'games.html#gaps']);
+  assert.deepEqual(await page.locator('.gtile-la').allTextContents(), ['Verba', 'Chartae pictae', 'Hōra cum ūnciā', 'Lacūnae']);
+  assert.equal(await page.locator('.rubric a[href="games.html"]').textContent(), `All ${all.length} games ›`);
+  await page.locator('.rubric a[href="games.html"]').click();
+  await page.waitForURL(/games\.html$/);
+  assert.deepEqual(await hrefs(page.locator('.gtile')), all);
+  assert.deepEqual(await page.locator('.games h2').allTextContents(), ['Cards', 'Gaps and grammar', 'Reading and riddles']);
+  assert.equal(await page.locator('.gtile').evaluateAll(nodes => nodes.filter(n => n.querySelector('.gtile-title').textContent && n.querySelector('.gtile-line').textContent
+    && n.querySelector('.gtile-la[lang="la"]').textContent && n.querySelector('.gtile-play').textContent === 'Play ›' && n.querySelector('.gtile-art').children.length).length), all.length);
+  for (const path of all) {
+    await page.goto(pageUrl('games.html'));
+    await page.locator(`.gtile[href="${path}"]`).click();
+    await page.waitForURL(address => address.pathname.endsWith('/' + path));
+    assert.equal(await page.locator('.site-nav [aria-current="page"]').textContent(), 'Play', path);
+    // The name in Latin has its English line under it, also when the interface is Latin.
+    await page.evaluate(() => localStorage.setItem('lexicon-practice-lang', 'la'));
+    await page.reload();
+    assert.equal(await page.locator('.game-intro[lang="en"] span').isVisible(), true, path);
+    if (path === all[0]) assert.equal(await page.locator('h1').textContent(), 'Exercitātiō');
+    await page.locator('.game-intro a').click();
+    await page.waitForURL(/games\.html$/);
+  }
+  await page.evaluate(() => localStorage.setItem('lexicon-practice-lang', 'en'));
+  for (const [path, up] of [['index.html', ''], ['c/kind.html', '../'], ['k/culina.html', '../'], ['practice.html', '']]) {
     await page.goto(pageUrl(path));
-    assert.equal(await page.locator('footer').getByRole('link', { name: 'Practice', exact: true }).getAttribute('href'), href, path);
-    assert.equal(await page.locator('header.site-top a[href*="practice"]').count(), 0, path);
+    for (const [name, href] of [['Flash cards', 'practice.html'], ['All games', 'games.html'], ['Topics', 'topics.html']]) {
+      assert.equal(await page.locator('footer').getByRole('link', { name, exact: true }).getAttribute('href'), up + href, path);
+    }
   }
   // Without scripts the page says what it needs, in English, and leads elsewhere.
   const context = await browser.newContext({ javaScriptEnabled: false });
@@ -3201,17 +3215,17 @@ test('a practice card is flagged without leaving the round or losing the step ba
   await forgetReview();
 });
 
-test('the review is in Latin unless English was chosen for practice; its page fits a phone in both', async () => {
+test('the review follows the language chosen for the practice; its page fits a phone in both', async () => {
   for (const [width, height] of [[390, 760], [320, 568]]) {
     await page.setViewportSize({ width, height });
-    for (const language of [null, 'en']) {
+    for (const language of ['la', 'en']) {
       await beginReview({ language });
       await page.goto(pageUrl('c/soap.html'));
       const rev = await revisionOf();
       await keep('lexicon-review', { verdicts: { soap: { v: 'flag', r: ['quantity'], n: 'a note long enough to wrap over the line on a narrow phone', t: Date.now(), rev } } });
       await settle();
       await openReview();
-      assert.equal(await page.locator('html').getAttribute('lang'), language || 'la');
+      assert.equal(await page.locator('html').getAttribute('lang'), language);
       await page.locator('#r-build').click();
       assert.equal(await overflows(), false, `review.html overflows at ${width}px (${language})`);
       const small = await page.evaluate(() => [...document.querySelectorAll('.review button, .review a, .review textarea')]
@@ -3220,11 +3234,11 @@ test('the review is in Latin unless English was chosen for practice; its page fi
       assert.ok(parseFloat(await page.locator('#r-report').evaluate(el => getComputedStyle(el).fontSize)) >= 16);
     }
   }
-  // Latin, the default.
-  await beginReview({ language: null });
+  // Latin.
+  await beginReview({ language: 'la' });
   await openReview();
   assert.equal(await page.locator('h1').textContent(), 'Recēnsiō');
-  assert.equal(await page.title(), 'Recēnsiō · Lexicon Latīnitātis Cotīdiānae');
+  assert.equal(await page.title(), 'Recēnsiō · Latīnē dīcitur');
   assert.equal(await page.locator('.eyebrow').textContent(), 'Nihil hīc prō certō habētur, nisi quod recēnsor lēgit et probāvit.');
   assert.equal(await page.locator('.r-intro').textContent(), 'Sī quid in lexicō vitiōsum vidētur, in ipsā pāginā notā. Notae in hōc nāvigātrō servantur, dōnec eās hinc mittās.');
   assert.deepEqual(await page.locator('#review h2').allTextContents(), ['Summa', 'Mitte']);
@@ -3294,7 +3308,7 @@ test('the clock game asks nothing of other sites, keeps its score, and leads bac
   assert.ok(requested.some(address => address.endsWith('assets/fonts/lexicon-serif-400.woff2')), 'the lexicon’s own serif');
   assert.ok(requested.some(address => address.endsWith('assets/fonts/alegreya-sans-400.woff2')), 'the lexicon’s own sans');
   assert.deepEqual(requested.filter(address => !address.startsWith(base)), []);
-  assert.equal(await clock.title(), 'Hōra cum ūnciā · Lexicon Latīnitātis Cotīdiānae');
+  assert.equal(await clock.title(), 'Hōra cum ūnciā · Latīnē dīcitur');
   assert.equal(await clock.locator('link[rel="manifest"]').getAttribute('href'), 'manifest.webmanifest');
   // Name to number, in English: a deūnx is eleven twelfths.
   const twelfths = { 'ūncia': 1, 'sextāns': 2, 'quadrāns': 3, 'triēns': 4, 'quīncūnx': 5, 'sēmis': 6, 'septūnx': 7, 'bēs': 8, 'dōdrāns': 9, 'dēxtāns': 10, 'deūnx': 11 };
@@ -3589,6 +3603,8 @@ test('the clock is set in the lexicon’s faces, from the site’s own files: no
 // The picture cards, Chartae pictae ---------------------------------------------------------------
 
 const CHARTAE_KEYS = ['lexicon-chartae', 'lexicon-chartae-deck', 'lexicon-chartae-round', 'lexicon-practice-lang'];
+// The filters are folded: a test that uses them opens them, as a reader does.
+const openChoices = () => page.locator('#c-choose').evaluate(node => { node.open = true; });
 const openChartae = async (fresh = true, language = 'en') => {
   if (fresh) {
     await page.goto(pageUrl('chartae.html'));
@@ -3598,6 +3614,7 @@ const openChartae = async (fresh = true, language = 'en') => {
   }
   await page.goto(pageUrl('chartae.html'));
   await page.locator('#chartae:not([hidden])').waitFor();
+  await openChoices();
 };
 const chartaeRound = async () => { const round = await kept('lexicon-chartae-round'); return [round.current, ...round.queue]; };
 const pictureShown = () => page.waitForFunction(() => { const picture = document.getElementById('g-picture'); return picture.complete && picture.naturalWidth === 720; });
@@ -3829,13 +3846,13 @@ test('the picture cards are spaced as the vocabulary is: a card marked Again com
   } finally { page = shared; await context.close(); }
 });
 
-test('the picture cards: Latin unless English is chosen, a deck by kind, every card in a list, and a phone’s screen', async () => {
+test('the picture cards: in Latin and in English, a deck by kind, every card in a list, and a phone’s screen', async () => {
   const data = await page.evaluate(async address => {
     const text = await (await fetch(address)).text();
     return JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
   }, pageUrl('assets/chartae-data.js'));
   const shownKinds = data.groups.filter(group => data.cards.some(card => card.group === group.id));
-  await openChartae(true, null);
+  await openChartae(true, 'la');
   assert.equal(await page.locator('h1').textContent(), 'Chartae pictae');
   assert.equal(await page.evaluate(() => document.documentElement.lang), 'la');
   assert.equal(await page.locator('#p-start').textContent(), 'Incipe');
@@ -3857,6 +3874,7 @@ test('the picture cards: Latin unless English is chosen, a deck by kind, every c
   await page.locator('#g-close').click();
   await page.reload();
   await page.locator('#chartae:not([hidden])').waitFor();
+  await openChoices();
   assert.equal(await page.locator('#c-groups button[data-group="longinqua"]').getAttribute('aria-pressed'), 'true');
   assert.equal(await page.locator('#p-start').textContent(), 'Perge');
   // English, by the practice's own switch: the kinds' names change, the Latin of a card does not.
@@ -3975,7 +3993,7 @@ test('the picture cards: a line of subjects narrows the kinds and the deck, the 
   const inKind = kind => data.cards.filter(card => card.group === kind).length;
   const pressed = selector => page.locator(`${selector} button[aria-pressed="true"]`).evaluateAll(nodes => nodes.map(n => n.dataset.subject ?? n.dataset.group));
   const offered = () => page.locator('#c-groups button').evaluateAll(nodes => nodes.map(n => n.dataset.group));
-  await openChartae(true, null);
+  await openChartae(true, 'la');
   assert.equal(await page.locator('#c-subjects-h').textContent(), 'Rēs');
   // Seven subjects since clothes and craftsmen's tools came in (21–22 November 2026, after household things and food and drink on 21 November; the body on 20 November), each with its count.
   assert.deepEqual(await page.locator('#c-subjects button > span:first-child').allTextContents(), ['Omnia', 'Animālia', 'Plantae', 'Corpus', 'Cibī', 'Rēs domesticae', 'Vestīmenta', 'Īnstrūmenta fabrīlia']);
@@ -4259,13 +4277,13 @@ test('Ubi est Theodōrus? judges the gaps, counts only the reader’s own, follo
   const requested = [];
   game.on('request', request => requested.push(request.url()));
   await game.goto(pageUrl('index.html'));
-  await game.evaluate(() => { for (const key of ['uet-hints', 'uet-strict', 'uet-done', 'lexicon-practice-lang']) localStorage.removeItem(key); });
+  await game.evaluate(() => { for (const key of ['uet-hints', 'uet-strict', 'uet-done']) localStorage.removeItem(key); localStorage.setItem('lexicon-practice-lang', 'la'); });
   await game.goto(pageUrl('theodorus.html'));
   await game.locator('#check').waitFor();
   await game.waitForLoadState('networkidle');
   assert.deepEqual(requested.filter(address => !address.startsWith(base)), []);
   assert.ok(requested.some(address => address.endsWith('assets/fonts/lexicon-serif-400.woff2')));
-  assert.equal(await game.title(), 'Ubi est Theodōrus? · Lexicon Latīnitātis Cotīdiānae');
+  assert.equal(await game.title(), 'Ubi est Theodōrus? · Latīnē dīcitur');
   assert.equal(await game.locator('html').getAttribute('lang'), 'la');
   assert.equal(await game.locator('#question').textContent(), 'Ubi est Theodōrus?');
   const style = (selector, property) => game.locator(selector).first().evaluate((node, name) => getComputedStyle(node)[name], property);
@@ -4403,10 +4421,10 @@ test('Ubi est Theodōrus? judges the gaps, counts only the reader’s own, follo
     const boxes = [...document.querySelectorAll('.gap')].map(node => node.getBoundingClientRect());
     return boxes.some((a, i) => boxes.slice(i + 1).some(b => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom));
   }), false);
-  // Back to the practice.
+  // Back to all the games.
   await game.locator('#back').click();
-  await game.waitForURL(/practice\.html$/);
-  await game.evaluate(() => { for (const key of ['uet-hints', 'uet-strict', 'uet-done', 'lexicon-practice-lang']) localStorage.removeItem(key); });
+  await game.waitForURL(/games\.html$/);
+  await game.evaluate(() => { for (const key of ['uet-hints', 'uet-strict', 'uet-done']) localStorage.removeItem(key); localStorage.setItem('lexicon-practice-lang', 'la'); });
   await context.close();
 });
 
@@ -4420,7 +4438,8 @@ test('Quis pulsat? takes i for j and gives the house spelling, takes alternative
   game.on('request', request => requested.push(request.url()));
   await game.goto(pageUrl('index.html'));
   await game.evaluate(() => {
-    for (const key of ['qp-hints', 'qp-strict', 'qp-done', 'lexicon-practice-lang']) localStorage.removeItem(key);
+    for (const key of ['qp-hints', 'qp-strict', 'qp-done']) localStorage.removeItem(key);
+    localStorage.setItem('lexicon-practice-lang', 'la');
     localStorage.setItem('uet-done', '{"ubi":true}');
     localStorage.setItem('uet-hints', 'true');
   });
@@ -4429,7 +4448,7 @@ test('Quis pulsat? takes i for j and gives the house spelling, takes alternative
   await game.locator('#check').waitFor();
   await game.waitForLoadState('networkidle');
   assert.deepEqual(requested.filter(address => !address.startsWith(base)), []);
-  assert.equal(await game.title(), 'Quis pulsat? · Lexicon Latīnitātis Cotīdiānae');
+  assert.equal(await game.title(), 'Quis pulsat? · Latīnē dīcitur');
   assert.equal(await game.locator('h1').textContent(), 'Quis pulsat?');
   assert.equal(await game.locator('.eyebrow').textContent(), 'Lūdus prōnōminum indēfīnītōrum');
   assert.equal(await game.locator('#question').textContent(), 'Cujus est hic pilleus?');
@@ -4488,7 +4507,7 @@ test('the gap games show their table of forms on request, closed at first, and i
   const second = { 'theodorus.html': ['hic', 'hīc', 'hūc', 'hinc', 'hāc'], 'quis-pulsat.html': ['aliquis', 'aliquis', 'aliquid', 'aliquem', 'alicujus', 'alicui'] };
   assert.deepEqual(GAP_GAMES.map(g => g.file).filter(file => second[file]), ['theodorus.html', 'quis-pulsat.html']);
   await game.goto(pageUrl('index.html'));
-  await game.evaluate(() => localStorage.removeItem('lexicon-practice-lang'));
+  await game.evaluate(() => localStorage.setItem('lexicon-practice-lang', 'la'));
   for (const file of Object.keys(second)) {
     await game.goto(pageUrl(file));
     await game.locator('#check').waitFor();
@@ -4546,7 +4565,7 @@ test('the gap games show their table of forms on request, closed at first, and i
   assert.deepEqual(await game.locator('#forms caption').allTextContents(), ['Dē plūribus', 'Dē duōbus']);
   assert.equal(await game.locator('html').getAttribute('lang'), 'en');
   assert.equal(await game.locator('#forms-body').getAttribute('lang'), 'la');
-  await game.evaluate(() => localStorage.removeItem('lexicon-practice-lang'));
+  await game.evaluate(() => localStorage.setItem('lexicon-practice-lang', 'la'));
   await context.close();
 });
 
@@ -4555,7 +4574,7 @@ test('Bis bīna, Heri, hodiē, crās, and Hic an ille?: the hint switch, a numer
   const context = await browser.newContext({ viewport: { width: 375, height: 760 }, serviceWorkers: 'block' });
   const game = await context.newPage();
   await game.goto(pageUrl('index.html'));
-  await game.evaluate(() => { for (const key of Object.keys(localStorage)) if (/^(bb|hc|hi)-|^lexicon-practice-lang$/.test(key)) localStorage.removeItem(key); });
+  await game.evaluate(() => { for (const key of Object.keys(localStorage)) if (/^(bb|hc|hi)-/.test(key)) localStorage.removeItem(key); localStorage.setItem('lexicon-practice-lang', 'la'); });
   // Bis bīna: the switch shows the numbers, and a gap's hint is a numeral, named as a hint for a screen reader.
   await game.goto(pageUrl('bis-bina.html'));
   await game.locator('#check').waitFor();

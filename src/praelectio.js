@@ -62,7 +62,7 @@
       noMissed: 'Nūllum verbum iterum rogātum est.',
       addList: 'Haec verba indicibus meīs adde', added: name => `Verba addita sunt indicī «${name}».`,
       notAdded: 'Indicēs servārī nōn potuērunt.', lobby: 'Ad omnēs locōs',
-      langH: 'Lingua', practice: 'Vocābulōrum exercitātiō', back: 'Ad exercitātiōnem', name: 'Nōmen'
+      langH: 'Lingua', practice: 'Vocābulōrum exercitātiō', back: 'Omnēs lūdī', name: 'Nōmen'
     },
     en: {
       lead: 'First the words of the passage, then the passage itself, to read.',
@@ -83,14 +83,14 @@
       noMissed: 'No word was marked Again.',
       addList: 'Add these words to my lists', added: name => `Added to your lists: “${name}”.`,
       notAdded: 'Your lists could not be saved.', lobby: 'All passages',
-      langH: 'Language', practice: 'Vocabulary practice', back: 'Back to the practice', name: 'Name'
+      langH: 'Language', practice: 'Flash cards', back: 'All games', name: 'Name'
     }
   };
   const q = id => document.getElementById(id);
   const read = (key, fallback) => { try { const v = JSON.parse(localStorage.getItem(key)); return v === null || v === undefined ? fallback : v; } catch (e) { return fallback; } };
   const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch (e) { return false; } };
-  let lang = 'la';
-  try { if (localStorage.getItem(KEY.lang) === 'en') lang = 'en'; } catch (e) {}
+  let lang = 'en';   // on a first visit; Latin is a remembered choice (22 December 2026)
+  try { if (localStorage.getItem(KEY.lang) === 'la') lang = 'la'; } catch (e) {}
   const t = (k, ...args) => { const v = T[lang][k]; return typeof v === 'function' ? v(...args) : v; };
   const el = (tag, cls, text, language) => {
     const node = document.createElement(tag);
@@ -643,7 +643,7 @@
     const b = event.target.closest('button');
     if (!b) return;
     lang = b.dataset.lang;
-    try { if (lang === 'en') localStorage.setItem(KEY.lang, 'en'); else localStorage.removeItem(KEY.lang); } catch (e) {}
+    try { localStorage.setItem(KEY.lang, lang); } catch (e) {}
     drawLanguage();
     drawLobby();
     if (current) drawPassage();

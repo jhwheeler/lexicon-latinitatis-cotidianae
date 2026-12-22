@@ -88,7 +88,7 @@
   const T = {
     la: {
       title: 'Chartae pictae', sub: 'Imāginem īnspice, nōmen Latīnum clārā vōce dīc, deinde respōnsum ostende.', langLabel: 'Lingua',
-      subjects: 'Rēs', groups: 'Genera', all: 'Omnia', gallery: 'Omnēs chartae', ask: 'Quid est?', prev: 'Prior', forth: 'Proxima',
+      deck: 'Fasciculus', subjects: 'Rēs', groups: 'Genera', all: 'Omnia', gallery: 'Omnēs chartae', ask: 'Quid est?', prev: 'Prior', forth: 'Proxima',
       start: 'Incipe', resume: 'Perge', early: 'Repete tamen nunc', next: 'Novus cursus',
       show: 'Respōnsum ostende', again: 'Iterum', got: 'Teneō', undo: 'Redī', close: 'Exī', card: 'Charta',
       status: { new: 'nova', due: 'repetenda', lapsed: 'ēlāpsa' },
@@ -109,7 +109,7 @@
     },
     en: {
       title: 'Picture cards', sub: 'Look at the picture, say the Latin name aloud, then show the answer.', langLabel: 'Language',
-      subjects: 'Subjects', groups: 'Kinds', all: 'All', gallery: 'All the cards', ask: 'What is it?', prev: 'Previous', forth: 'Next',
+      deck: 'Deck', subjects: 'Subjects', groups: 'Kinds', all: 'All', gallery: 'All the cards', ask: 'What is it?', prev: 'Previous', forth: 'Next',
       start: 'Start', resume: 'Continue', early: 'Practise early', next: 'Another round',
       show: 'Show the Latin', again: 'Again', got: 'Got it', undo: 'Undo', close: 'Close', card: 'Card',
       status: { new: 'new', due: 'due', lapsed: 'lapsed' },
@@ -126,11 +126,11 @@
       nothing: when => `Nothing is due. The next card comes back ${when}.`,
       none: 'No cards here.',
       wait: (hours, days) => (hours < 1 ? 'within the hour' : hours < 24 ? (hours === 1 ? 'in an hour' : `in ${hours} hours`) : days === 1 ? 'in a day' : `in ${days} days`),
-      how: 'How the practice works', more: 'Other games:', vocabulary: 'Vocabulary', clock: 'the clock, '
+      how: 'How the practice works', more: 'Other games:', vocabulary: 'Flash cards', clock: 'the clock, '
     }
   };
-  let lang = 'la';
-  try { if (localStorage.getItem(KEY.lang) === 'en') lang = 'en'; } catch {}
+  let lang = 'en';   // on a first visit; Latin is a remembered choice (22 December 2026)
+  try { if (localStorage.getItem(KEY.lang) === 'la') lang = 'la'; } catch {}
   const t = key => T[lang][key];
 
   // A piece of text with its language: the interface's own words take the page's language; what is
@@ -203,7 +203,9 @@
       ...offered.map(group => button('group', group.id, chosen.groups, nameOf(group), language, cards.filter(card => card.group === group.id).length)));
     // The deck's name in the round: the kinds chosen, else the subjects chosen, else the game's name.
     const names = chosen.groups.length ? groups.filter(group => chosen.groups.includes(group.id)) : subjects.filter(subject => chosen.subjects.includes(subject.id));
-    q('g-deck').replaceChildren(...(names.length ? names.flatMap((item, n) => [...(n ? [', '] : []), el('span', '', nameOf(item), language)]) : [t('title')]));
+    const named = names.flatMap((item, n) => [...(n ? [', '] : []), el('span', '', nameOf(item), language)]);
+    q('c-now').replaceChildren(...(named.length ? named.map(node => (node.cloneNode ? node.cloneNode(true) : node)) : [t('all')]));
+    q('g-deck').replaceChildren(...(named.length ? named : [t('title')]));
   }
   function choose(kind, id) {
     const list = chosen[kind];
@@ -256,8 +258,34 @@
     if (!met.length) return { more: false, early: false, due, fresh, text: t('none') };
     return { more: false, early: true, due, fresh, text: t('nothing')(when(Math.min(...met.map(card => rec(card.id).due)), now)) };
   }
+  // The lobby shows one picture above Start (22 December 2026: until then the page showed none before a
+  // round was begun): the card in hand, or any one of the deck, without its name. Like every picture it
+  // stands with its author and licence.
+  let face = null;
+  function credit(image) {
+    const file = el('a', '', image.author, 'en'), licence = image.licence_url ? el('a', '', image.licence, 'en') : el('span', '', image.licence, 'en');
+    file.href = image.page; file.rel = 'noopener';
+    if (image.licence_url) { licence.href = image.licence_url; licence.rel = 'license noopener'; }
+    return [t('credit') + ' ', file, ', ', licence, `, ${t('from')} `, el('span', '', 'Wikimedia Commons', 'en'), `; ${t('cropped')}.`];
+  }
+  function drawFace() {
+    const next = round.current || (face && pool.includes(face) ? face : pool[Math.floor(Math.random() * pool.length)]);
+    q('c-face').hidden = !next;
+    if (!next) return;
+    if (next !== face) {
+      const picture = q('c-face-picture');
+      picture.classList.add('waiting');
+      if (next.preview) q('c-face-preview').src = previewOf(next);
+      picture.src = next.picture;
+      if (picture.complete && picture.naturalWidth) picture.classList.remove('waiting');
+    }
+    face = next;
+    q('c-face-credit').replaceChildren(...credit(next.image));
+  }
+  q('c-face-picture').addEventListener('load', event => { event.target.classList.remove('waiting'); arrived(event.target.currentSrc); });
   function drawLobby() {
     const state = standing();
+    drawFace();
     q('p-count').textContent = `${t('cards')(pool.length)} · ${t('due')(state.due)} · ${t('fresh')(state.fresh)}`;
     const known = pool.filter(card => box(card.id) >= KNOWN).length, learning = pool.filter(card => box(card.id) >= 0 && box(card.id) < KNOWN).length;
     const total = pool.length || 1;
@@ -548,10 +576,7 @@
     q('g-entry').hidden = !card.record;
     if (card.record) q('g-entry').href = `c/${card.record}.html`;
     // The picture's author and licence, as the licences ask: both are links, and the picture is said to be cropped.
-    const image = card.image, file = el('a', '', image.author, 'en'), licence = image.licence_url ? el('a', '', image.licence, 'en') : el('span', '', image.licence, 'en');
-    file.href = image.page; file.rel = 'noopener';
-    if (image.licence_url) { licence.href = image.licence_url; licence.rel = 'license noopener'; }
-    q('g-credit').replaceChildren(t('credit') + ' ', file, ', ', licence, `, ${t('from')} `, el('span', '', 'Wikimedia Commons', 'en'), `; ${t('cropped')}.`);
+    q('g-credit').replaceChildren(...credit(card.image));
   }
   // The layer covers the whole page, which does not scroll under it.
   function openGame() {
@@ -742,7 +767,7 @@
   document.querySelectorAll('header.site-top, footer.site-foot').forEach(part => { part.lang = 'en'; });
   function applyLanguage() {
     document.documentElement.lang = lang;
-    document.title = `${t('title')} · Lexicon Latīnitātis Cotīdiānae`;
+    document.title = `${t('title')} · Latīnē dīcitur`;
     document.querySelectorAll('[data-t]').forEach(node => { node.textContent = t(node.dataset.t); });
     document.querySelectorAll('[data-t-label]').forEach(node => node.setAttribute('aria-label', t(node.dataset.tLabel)));
     q('p-lang').querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === lang)));
@@ -751,11 +776,16 @@
     if (game.open) drawCard();
     polish(document.body);
   }
+  // The page's own switch and the one behind "Aa" (src/page.js) are one choice: each tells the other.
+  document.addEventListener('lexicon-lang', event => {
+    if (event.detail === lang) return;
+    lang = event.detail;
+    applyLanguage();
+  });
   q('p-lang').querySelectorAll('button').forEach(button => button.addEventListener('click', () => {
     if (button.dataset.lang === lang) return;
-    lang = button.dataset.lang;
-    try { localStorage.setItem(KEY.lang, lang); } catch {}
-    applyLanguage();
+    try { localStorage.setItem(KEY.lang, button.dataset.lang); } catch {}
+    document.dispatchEvent(new CustomEvent('lexicon-lang', { detail: button.dataset.lang }));
   }));
   q('p-lang').hidden = false;
 

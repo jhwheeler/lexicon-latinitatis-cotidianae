@@ -5,9 +5,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Picture cards · Lexicon Latīnitātis Cotīdiānae</title>
+<title>Picture cards · Latīnē dīcitur</title>
 <meta name="description" content="{{described}} with their Latin names, a line from a Latin author, and what each animal eats: a game of spaced repetition kept on your own device. In Latin or English.">
-<link rel="canonical" href="https://jhwheeler.github.io/lexicon-latinitatis-cotidianae/chartae.html">
+<link rel="canonical" href="https://latinedicitur.com/chartae.html">
 {{theme}}
 {{app}}
 <meta name="theme-color" content="#ffffff">
@@ -19,30 +19,34 @@
 <body class="subpage">
 {{header}}
 <main class="wrap page-main practice chartae">
+{{intro}}
 <header class="category-heading plobby-head"><div><h1 id="p-title" data-t="title">Picture cards</h1>
 <p class="eyebrow" data-t="sub">Look at the picture, say the Latin name aloud, then show the answer.</p></div>
 <div class="filter p-lang" role="group" id="p-lang" data-t-label="langLabel" aria-label="Language" hidden><button type="button" data-lang="la" lang="la" aria-pressed="false">Latīnē</button><button type="button" data-lang="en" lang="en" aria-pressed="true">English</button></div></header>
 <p class="noscript-note" lang="en">The game needs JavaScript. Without it, browse <a href="k/natura.html">the words of nature</a> or <a href="index.html">the contents</a>.</p>
 <div id="chartae" hidden>
 
-<div class="pgroup-line c-deck"><span class="pg-name" id="c-subjects-h" data-t="subjects">Subjects</span><div class="filter" role="group" aria-labelledby="c-subjects-h" id="c-subjects"></div></div>
-<div class="pgroup-line c-deck"><span class="pg-name" id="c-groups-h" data-t="groups">Kinds</span><div class="filter" role="group" aria-labelledby="c-groups-h" id="c-groups"></div></div>
-<p class="c-count" id="p-count" role="status" aria-live="polite"></p>
-
-<div class="p-meter" id="p-meter"><div class="p-bar" aria-hidden="true"><span id="p-bar-known"></span><span id="p-bar-learning"></span></div>
-<p id="p-meter-text"></p></div>
+<figure class="c-face" id="c-face"><div class="ccard-frame"><img class="ccard-preview" id="c-face-preview" alt="" width="144" height="102"><img class="ccard-picture" id="c-face-picture" alt="" width="720" height="511"></div></figure>
 
 <div class="p-go">
 <p class="p-state" id="p-state" role="status"></p>
 <button type="button" class="pbtn pbtn-fill" id="p-start">Start</button>
+<p class="c-count" id="p-count" role="status" aria-live="polite"></p>
+<p class="ccard-credit" id="c-face-credit"></p>
 <p class="p-saved" id="p-saved"></p>
 <p class="p-saved" id="c-offline" role="status" hidden></p>
 <p class="p-how"><a href="how-practice-works.html" hreflang="en" data-t="how">How the practice works</a></p>
 </div>
 
+<details class="deck c-choose" id="c-choose"><summary><span class="deck-label" data-t="deck">Deck</span><span class="deck-now" id="c-now"></span></summary>
+<div class="deck-body"><div class="pgroup-line c-deck"><span class="pg-name" id="c-subjects-h" data-t="subjects">Subjects</span><div class="filter" role="group" aria-labelledby="c-subjects-h" id="c-subjects"></div></div>
+<div class="pgroup-line c-deck"><span class="pg-name" id="c-groups-h" data-t="groups">Kinds</span><div class="filter" role="group" aria-labelledby="c-groups-h" id="c-groups"></div></div></div></details>
+<div class="p-meter" id="p-meter"><div class="p-bar" aria-hidden="true"><span id="p-bar-known"></span><span id="p-bar-learning"></span></div>
+<p id="p-meter-text"></p></div>
+
 <details class="pgroup c-all" id="c-all"><summary><span class="pg-name" data-t="gallery">All the cards</span></summary>
 <div id="c-gallery"></div></details>
-<p class="p-more"><span data-t="more">Other games:</span> <a href="practice.html" data-t="vocabulary">Vocabulary</a> · <a href="hora.html"><span data-t="clock">the clock, </span><span lang="la">Hōra cum ūnciā</span></a></p>
+<p class="p-more"><span data-t="more">Other games:</span> <a href="practice.html" data-t="vocabulary">Flash cards</a> · <a href="hora.html"><span data-t="clock">the clock, </span><span lang="la">Hōra cum ūnciā</span></a></p>
 
 </div>
 </main>

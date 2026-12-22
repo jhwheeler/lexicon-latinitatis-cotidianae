@@ -160,10 +160,11 @@ class BuildTests(unittest.TestCase):
         records = [self.read(p) for p in (self.root / 'data/concepts').glob('*.json')]
         listed = sum(1 for r in records if self.category in [r['domain']] + r.get('also_under', []))
         self.assertIn(f'{cards + len(records):,} entries</span>', outputs['index.html'])
-        # The front page's contents give each category's count and link to its page.
-        latin = next(c['latin'] for c in self.read('data/catalog.json')['categories'] if c['id'] == self.category)
-        self.assertIn(f'<a href="k/{self.category}.html"><span class="toc-la" lang="la">{latin}</span>'
-                      f'<span class="toc-n">{len(entries) + listed}<span class="vh"> entries</span></span>', outputs['index.html'])
+        # The page of topics gives each category, English first, with its count and its Latin name, and links to its page.
+        category = next(c for c in self.read('data/catalog.json')['categories'] if c['id'] == self.category)
+        self.assertIn(f'<a href="k/{self.category}.html"><span class="toc-name">{builder.escape(category["english"])}</span>'
+                      f'<span class="toc-n">{len(entries) + listed:,}<span class="vh"> entries</span></span>'
+                      f'<span class="toc-la" lang="la">{category["latin"]}</span>', outputs['topics.html'])
         page = outputs[f'k/{self.category}.html']
         self.assertIn(f'{len(entries) + listed} entries</p>', page)
         self.assertIn('A &lt; B &amp; C', page)
@@ -243,14 +244,14 @@ class BuildTests(unittest.TestCase):
         self.assertIn('<aside class="side note" id="fn-perhaps-1">', page)
         self.assertIn('href="../rulings.html#r-fortasse"', page)
         self.assertIn('<a href="../k/sermo.html">', page)
-        self.assertIn('<link rel="canonical" href="https://jhwheeler.github.io/lexicon-latinitatis-cotidianae/c/perhaps.html">', page)
+        self.assertIn('<link rel="canonical" href="https://latinedicitur.com/c/perhaps.html">', page)
         rulings = outputs['rulings.html']
         self.assertIn('id="r-fortasse"', rulings)
         self.assertIn('href="rulings.html"', outputs['how-we-decide.html'])
         self.assertIn('href="how-we-decide.html"', rulings)
         self.assertIn('<a href="c/perhaps.html">perhaps</a>', rulings)
         for path in ('', 'c/perhaps.html', 'k/sermo.html', 'words.html', 'latin.html', 'rulings.html', 'l/fortasse.html'):
-            self.assertIn(f'cotidianae/{path}</loc>', outputs['sitemap.xml'])
+            self.assertIn(f'{builder.SITE_URL}{path}</loc>', outputs['sitemap.xml'])
         self.assertIn('href="../l/fortasse.html"', page)
         self.assertIn('<h1 class="hw">perhaps <span class="pos">adverb</span></h1>', page)
         word = outputs['l/fortasse.html']
@@ -260,8 +261,8 @@ class BuildTests(unittest.TestCase):
         self.assertIn('<a href="l/fortasse.html" lang="la">fortasse</a>', rulings)
         self.assertIn('<a href="l/caccabus.html"><span class="w-la" lang="la">caccabus</span>', outputs['latin.html'])
         # Every entry and word page offers a correction, filled in with its address.
-        self.assertIn('issues/new?title=Correction%3A%20perhaps&amp;body=Page%3A%20https%3A//jhwheeler.github.io/'
-                      'lexicon-latinitatis-cotidianae/c/perhaps.html', page)
+        self.assertIn('issues/new?title=Correction%3A%20perhaps&amp;body=Page%3A%20https%3A//latinedicitur.com/'
+                      'c/perhaps.html', page)
         self.assertIn('issues/new?title=Correction%3A%20fortasse', word)
         self.assertIn('url(fonts/lexicon-serif-400.woff2)', outputs['assets/lexicon.css'])
         self.assertIsInstance(outputs['assets/fonts/lexicon-serif-400.woff2'], bytes)
@@ -269,13 +270,13 @@ class BuildTests(unittest.TestCase):
     def test_how_the_practice_works_is_a_guidance_page_with_every_source_linked(self):
         outputs = builder.build_site(self.root)
         page = outputs['how-practice-works.html']
-        self.assertIn('<title>How the practice works · Lexicon Latīnitātis Cotīdiānae</title>', page)
+        self.assertIn('<title>How the practice works · Latīnē dīcitur</title>', page)
         self.assertEqual(page.count('<h1'), 1)
         self.assertIn('<h1 class="page-title">How the practice works</h1>', page)
-        self.assertIn('<link rel="canonical" href="https://jhwheeler.github.io/lexicon-latinitatis-cotidianae/how-practice-works.html">', page)
+        self.assertIn('<link rel="canonical" href="https://latinedicitur.com/how-practice-works.html">', page)
         self.assertNotIn('{{', page)
         # A guidance page like How we decide: the shell's header and footer, and no script but the page's own.
-        self.assertEqual(re.findall(r'<script src="([^"]+)"', page), ['assets/lexicon.js'])
+        self.assertEqual(re.findall(r'<script src="([^"]+)"', page), ['assets/nav.js', 'assets/lexicon.js'])
         self.assertIn('<form class="head-search" role="search" action="index.html" method="get">', page)
         # It leads back to Practice and to How we decide, and both lead to it.
         main = page[page.index('<main'):page.index('</main>')]
@@ -304,7 +305,7 @@ class BuildTests(unittest.TestCase):
                      'starting at 04:00'):
             self.assertIn(said, main)
         # In the sitemap, kept on the device by the service worker, and in the footer of every page.
-        self.assertIn('cotidianae/how-practice-works.html</loc>', outputs['sitemap.xml'])
+        self.assertIn(builder.SITE_URL + 'how-practice-works.html</loc>', outputs['sitemap.xml'])
         files = json.loads(re.search(r'const FILES = (\[.*?\]);', outputs['sw.js'])[1])
         self.assertIn('how-practice-works.html', files)
         self.assertIn('how-we-decide.html', files)
@@ -316,7 +317,7 @@ class BuildTests(unittest.TestCase):
                 self.assertNotIn('how-practice-works', outputs[path][outputs[path].index('<header class="site-top'):outputs[path].index('</header>')])
         # No request to another site: the page loads only the lexicon's own files.
         self.assertEqual(re.findall(r'(?:src|<link[^>]*href)="(https?:[^"]+)"', page.replace(
-            '<link rel="canonical" href="https://jhwheeler.github.io/lexicon-latinitatis-cotidianae/how-practice-works.html">', '')), [])
+            '<link rel="canonical" href="https://latinedicitur.com/how-practice-works.html">', '')), [])
         builder.check_links(outputs)
 
     def test_old_single_page_links_lead_to_the_new_pages(self):
@@ -347,20 +348,25 @@ class BuildTests(unittest.TestCase):
         outputs = builder.build_site(self.root)
         index = outputs['index.html']
         self.assertIn('<section id="contents" class="home"', index)
-        self.assertIn('<a href="k/culina.html"><span class="toc-la" lang="la">Culīna et potūs</span>', index)
+        self.assertIn('<li><a href="k/culina.html">Kitchen</a></li>', index)
+        topics = re.findall(r'<a href="k/([a-z-]+)\.html">', index)
+        order = [key for key in self.read('data/catalog.json')['filters'] if key != 'all']
+        self.assertEqual(topics, order[:builder.FRONT_TOPICS])
+        self.assertEqual(re.findall(r'<a href="k/([a-z-]+)\.html">', outputs['topics.html']), order)
+        self.assertIn(f'<a href="topics.html">All {len(order)} ›</a>', index)
         self.assertIn('<a href="words.html">the English words</a>', index)
         self.assertIn('data-theme="light"', index)
         self.assertIn("=== 'dark' ? 'dark' : 'light'", index)
         self.assertIn('<form class="toolbar" role="search" action="index.html" method="get">', index)
         # The header: the name, the search (except where the page searches in place), the settings.
         header = lambda html: html[html.index('<header class="site-top'):html.index('</header>')]
-        self.assertIn('<details class="settings"><summary aria-label="Display and theme"', index)
+        self.assertIn('<details class="settings"><summary aria-label="Display, language, and theme"', index)
         self.assertNotIn('head-search', index)
         self.assertNotIn('<nav', header(index))
         # The foot: three short rows, each under its name; the front page searches in place, so its
-        # first row has Practice alone.
+        # first row has no link to the search.
         self.assertIn('<nav class="foot-links" aria-label="The lexicon’s pages"><p><span class="foot-h">Use</span> <span class="foot-l">'
-                      '<a href="practice.html">Practice</a></span></p><p><span class="foot-h">How it is made</span> <span class="foot-l">'
+                      '<a href="topics.html">Topics</a> · <a href="games.html">All games</a> · <a href="practice.html">Flash cards</a></span></p><p><span class="foot-h">How it is made</span> <span class="foot-l">'
                       '<a href="#about">About</a> · <a href="how-we-decide.html">How we decide</a> · <a href="rulings.html">Rulings</a> · '
                       '<a href="how-practice-works.html">How the practice works</a> · <a href="review.html">Review</a></span></p>'
                       '<p><span class="foot-h">Project</span> ', index)
@@ -379,7 +385,7 @@ class BuildTests(unittest.TestCase):
         self.assertNotIn('head-search', page)
         self.assertIn('data-theme-choice="dark"', page)
         self.assertIn('<div class="catpage" data-category="culina"', page)
-        self.assertIn('<a href="../k/culina.html" lang="la" aria-current="page">Culīna et potūs</a>', page)
+        self.assertIn('<a href="../k/culina.html" aria-current="page">Kitchen</a>', page)
         self.assertIn('<form class="toolbar" role="search" action="../index.html" method="get">', page)
         self.assertIn('<input type="hidden" name="cat" value="culina">', page)
         self.assertIn('<a href="../c/cooking-pot.html"><span class="w-en">cooking pot <span class="w-pos">noun</span></span>'
@@ -387,7 +393,7 @@ class BuildTests(unittest.TestCase):
         self.assertIn('<script src="../assets/search.js" defer></script>', page)
         words = outputs['words.html']
         self.assertIn('<nav class="az-nav" aria-label="Letters"><a href="#letter-a">A</a>', words)
-        self.assertIn('<span class="w-cat" lang="la">Culīna et potūs</span>', words)
+        self.assertIn('<span class="w-cat">Kitchen</span>', words)
 
     def test_a_record_can_be_listed_under_other_categories(self):
         record = self.record('cooking-pot')
@@ -823,6 +829,14 @@ class BuildTests(unittest.TestCase):
         outputs = builder.build_site(self.root)
         manifest = json.loads(outputs['manifest.webmanifest'])
         self.assertEqual((manifest['display'], manifest['start_url'], manifest['scope']), ('standalone', 'index.html', './'))
+        # The site has a domain of its own (22 December 2026): nothing it writes names the folder it
+        # stood in before, except the addresses of the repository on GitHub.
+        self.assertEqual((manifest['name'], manifest['short_name']), ('Latīnē dīcitur', 'Latīnē dīcitur'))
+        self.assertEqual(builder.SITE_URL, 'https://latinedicitur.com/')
+        for path, text in outputs.items():
+            if isinstance(text, str):
+                self.assertNotIn('jhwheeler.github.io', text, path)
+                self.assertNotRegex(text.replace('github.com/jhwheeler/lexicon-latinitatis-cotidianae', ''), r'["\'(/]lexicon-latinitatis-cotidianae', path)
         for icon in manifest['icons']:
             self.assertIsInstance(outputs[icon['src']], bytes)
         for path, up in (('index.html', ''), ('k/sermo.html', '../'), ('c/perhaps.html', '../'), ('rulings.html', '')):
@@ -833,7 +847,7 @@ class BuildTests(unittest.TestCase):
         worker = outputs['sw.js']
         self.assertNotIn('{{', worker)
         files = json.loads(re.search(r'const FILES = (\[.*?\]);', worker)[1])
-        for path in ('index.html', 'k/sermo.html', 'assets/search-data.js', 'assets/search.js', 'assets/lexicon.css',
+        for path in ('index.html', 'topics.html', 'games.html', 'assets/nav.css', 'assets/nav.js', 'k/sermo.html', 'assets/search-data.js', 'assets/search.js', 'assets/lexicon.css',
                      'assets/fonts/lexicon-serif-400.woff2', 'manifest.webmanifest',
                      'practice.html', 'hora.html', 'assets/practice.js', 'assets/practice-data.js',
                      'chartae.html', 'assets/chartae.js', 'assets/chartae-data.js',
@@ -841,6 +855,7 @@ class BuildTests(unittest.TestCase):
                      *[path for game in builder.PAGE_GAMES for path in (f'{game["id"]}.html', f'assets/{game["id"]}.js', f'assets/{game["id"]}-data.js')],
                      'review.html', 'assets/review.js'):
             self.assertIn(path, files)
+        self.assertNotIn('404.html', files)
         self.assertTrue(all(path in outputs for path in files))
         self.assertFalse(any(path.startswith(('c/', 'l/')) for path in files))   # saved as they are read
         # Any change to a saved file changes the version, so the browser fetches the files afresh.
@@ -927,10 +942,10 @@ class BuildTests(unittest.TestCase):
                      'lexicon-review-skipped', 'review=1', 'Praeterī', 'Proxima'):
             self.assertNotIn(gone, script)
         self.assertNotIn('review=1', outputs['assets/practice.js'])
-        self.assertIn('cotidianae/review.html</loc>', outputs['sitemap.xml'])
+        self.assertIn(builder.SITE_URL + 'review.html</loc>', outputs['sitemap.xml'])
         for path, up in (('index.html', ''), ('c/perhaps.html', '../'), ('review.html', '')):
             page = outputs[path]
-            for link in (f'<a href="{up}practice.html">Practice</a>', f'<a href="{up}review.html">Review</a>'):
+            for link in (f'<a href="{up}practice.html">Flash cards</a>', f'<a href="{up}review.html">Review</a>'):
                 self.assertIn(link, page[page.rindex('<footer'):])
             self.assertNotIn('review.html', page[page.index('<header class="site-top'):page.index('</header>')])
         self.assertIn('<script src="assets/review.js" defer></script>\n<script src="assets/practice.js" defer></script>', outputs['practice.html'])
@@ -1024,10 +1039,10 @@ class BuildTests(unittest.TestCase):
         self.assertIn("lang: 'lexicon-practice-lang'", game)
         # The page: the site's header and footer, the two marks of the practice, and the ways to and from it.
         page = outputs['chartae.html']
-        self.assertEqual(re.findall(r'<script src="([^"]+)"', page), ['assets/lexicon.js', 'assets/chartae-data.js', 'assets/chartae.js'])
+        self.assertEqual(re.findall(r'<script src="([^"]+)"', page), ['assets/nav.js', 'assets/lexicon.js', 'assets/chartae-data.js', 'assets/chartae.js'])
         self.assertIn('<a href="how-practice-works.html" hreflang="en" data-t="how">How the practice works</a>', page)
         self.assertLess(page.index('class="pbtn pbtn-again" id="g-again"'), page.index('class="pbtn pbtn-got" id="g-got"'))
-        self.assertIn('<a href="practice.html" data-t="vocabulary">Vocabulary</a>', page)
+        self.assertIn('<a href="practice.html" data-t="vocabulary">Flash cards</a>', page)
         self.assertIn('<a href="chartae.html">', outputs['practice.html'])
         # The builder refuses a card whose entry, licence or picture is not what it says.
         cards = self.read('data/chartae.json')
@@ -1409,31 +1424,52 @@ class BuildTests(unittest.TestCase):
         self.assertEqual({names[n] for n in quoted[3]}, {'vergil', 'vergil-eclogues'})
         self.assertEqual([category[0] for category in data['categories']], [key for key in self.read('data/catalog.json')['filters'] if key != 'all'])
         # The pages: reached from the footer of every page and from the front page, never from the header.
-        self.assertIn('<a href="practice.html"><span class="toc-la">Vocabulary</span>', outputs['index.html'])
-        self.assertIn('<a href="hora.html"><span class="toc-la" lang="la">Hōra cum ūnciā</span>', outputs['index.html'])
-        # The gap games are one item of the front page's list, «Lacūnae», with every game's name as a link
-        # (the coordinating session's choice, 20 November 2026), and a line of their own on the practice page.
-        self.assertIn('<li class="plist-group"><p class="plist-head"><span class="toc-la" lang="la">Lacūnae</span>', outputs['index.html'])
+        # Four of the games stand on the front page as tiles, the gap games as one («Lacūnae»), which opens
+        # their list; the page of all games has every one, from the builder's lists (22 December 2026).
+        tiles = lambda html: re.findall(r'<a class="gtile" href="([^"]+)">', html)
+        self.assertEqual(tiles(outputs['index.html']), ['practice.html', 'chartae.html', 'hora.html', 'games.html#gaps'])
+        games = builder.all_games(self.root)
+        self.assertEqual(sorted(tiles(outputs['games.html'])), sorted(game['file'] for game in games))
+        self.assertEqual(len(games), 3 + len(builder.gap_games(self.root)) + len(builder.PAGE_GAMES))
+        self.assertIn(f'<a href="games.html">All {len(games)} games ›</a>', outputs['index.html'])
+        for game in games:
+            with self.subTest(game=game['file']):
+                for part in (game['english'], game['line'], game['name']):
+                    self.assertIn(builder.escape(part), outputs['games.html'])
+                # At the top of its own page: the way back to them all, and in English what one does there.
+                self.assertIn('<div class="game-intro" lang="en"><a href="games.html">‹ All games</a>', outputs[game['file']])
+                self.assertIn(builder.escape(game['line']), outputs[game['file']])
+        # The navigation is on every page, outside the header, one list of plain links.
+        for path in ('index.html', 'topics.html', 'games.html', '404.html', 'c/perhaps.html', 'l/fortasse.html', 'k/sermo.html', 'words.html', 'review.html', *[game['file'] for game in games]):
+            with self.subTest(navigation=path):
+                up = '../' if '/' in path else ''
+                nav = re.findall(r'<nav class="site-nav wrap".*?</nav>', outputs[path], re.S)
+                self.assertEqual(len(nav), 1)
+                self.assertEqual(re.findall(r'href="([^"]+)"', nav[0]), [up + 'index.html', up + 'topics.html', up + 'words.html', up + 'games.html',
+                                                                         '#about' if path == 'index.html' else up + 'index.html#about'])
+        for path in ('topics.html', 'games.html'):
+            self.assertIn(f'{builder.SITE_URL}{path}</loc>', outputs['sitemap.xml'])
+        # The page for an address that is not there: read from the site's root, and listed nowhere.
+        self.assertIn('<base href="/">', outputs['404.html'])
+        self.assertIn('<meta name="robots" content="noindex">', outputs['404.html'])
+        self.assertNotIn('404.html', outputs['sitemap.xml'])
         for game in builder.gap_games(self.root):
-            self.assertIn(f'<a href="{game["file"]}" lang="la">{game["name"]}</a>', outputs['index.html'])
             self.assertIn(f'<a href="{game["file"]}" lang="la">{game["name"]}</a>', outputs['practice.html'])
         for path, up in (('index.html', ''), ('c/perhaps.html', '../'), ('k/sermo.html', '../'), ('practice.html', '')):
             with self.subTest(path=path):
                 page = outputs[path]
-                self.assertIn(f'<a href="{up}practice.html">Practice</a>', page[page.rindex('<footer'):])
+                self.assertIn(f'<a href="{up}practice.html">Flash cards</a>', page[page.rindex('<footer'):])
                 self.assertNotIn('practice.html', page[page.index('<header class="site-top'):page.index('</header>')])
-        self.assertIn('<a href="chartae.html"><span class="toc-la" lang="la">Chartae pictae</span>', outputs['index.html'])
         gap_games = [game['file'] for game in builder.gap_games(self.root)]
         self.assertEqual(gap_games[:2], ['theodorus.html', 'quis-pulsat.html'])
-        # The games with a page, a script, and a data script of their own (29 November 2026): each is an
-        # item of the front page's list and a link of the practice page, and is held to the standalone rules.
+        # The games with a page, a script, and a data script of their own (29 November 2026): each is a
+        # tile of the page of all games and a link of the practice page, and is held to the standalone rules.
         page_games = [game['id'] + '.html' for game in builder.PAGE_GAMES]
         self.assertEqual(page_games, ['verbum-deest.html', 'aenigmata.html', 'praelectio.html'])
         for game in builder.PAGE_GAMES:
-            self.assertIn(f'<a href="{game["id"]}.html"><span class="toc-la" lang="la">{game["name"]}</span>', outputs['index.html'])
             self.assertIn(f'<a href="{game["id"]}.html" lang="la">{game["name"]}</a>', outputs['practice.html'])
         for path in ('practice.html', 'hora.html', 'chartae.html', *gap_games, *page_games):
-            self.assertIn(f'cotidianae/{path}</loc>', outputs['sitemap.xml'])
+            self.assertIn(f'{builder.SITE_URL}{path}</loc>', outputs['sitemap.xml'])
             self.assertIn('<link rel="manifest" href="manifest.webmanifest">', outputs[path])
         # The games that stand by themselves (the clock, and the gap games: Ubi est Theodōrus? and Quis
         # pulsat? since 20 November 2026) are held to the same rules.
@@ -1460,7 +1496,7 @@ class BuildTests(unittest.TestCase):
                         self.assertEqual({name: ours.get(name) for name in names}, {name: theirs[name] for name in names})
                         self.assertEqual(set(ours) - set(names), {'lapis', 'lapis-soft'})
                 self.assertIn(builder.THEME_INIT, hora)
-                self.assertIn('<html lang="la" data-theme="light">', hora)
+                self.assertIn('<html lang="en" data-theme="light">', hora)
                 self.assertEqual(re.findall(r'<meta name="theme-color"[^>]*>', hora), ['<meta name="theme-color" content="#f2f0eb">'])
                 dark_ground = palette(styles, ':root[data-theme="dark"] {')['ground']
                 self.assertIn(f"content = '{dark_ground}'", hora)
@@ -1504,7 +1540,7 @@ class BuildTests(unittest.TestCase):
         for game in games:
             with self.subTest(game=game['id']):
                 page = outputs[game['file']]
-                self.assertIn(f'<title>{game["name"]} · Lexicon Latīnitātis Cotīdiānae</title>', page)
+                self.assertIn(f'<title>{game["name"]} · Latīnē dīcitur</title>', page)
                 self.assertIn(f'<h1 lang="la">{game["name"]}</h1>', page)
                 self.assertIn(f'"prefix": "{game["prefix"]}"', page)
                 self.assertIn('"hints": ' + json.dumps(game['hints'], ensure_ascii=False), page)
@@ -1519,7 +1555,7 @@ class BuildTests(unittest.TestCase):
                 self.assertIn('"tabulae": ' + json.dumps(game['tabulae'], ensure_ascii=False), page)
                 # The engine reads j as i (and cunque as cumque) in what is typed and in the forms.
                 self.assertIn('.replace(/cunque/g, "cumque").replace(/j/g, "i")', page)
-        self.assertIn('<title>Quis pulsat? · Lexicon Latīnitātis Cotīdiānae</title>', outputs['quis-pulsat.html'])
+        self.assertIn('<title>Quis pulsat? · Latīnē dīcitur</title>', outputs['quis-pulsat.html'])
         self.assertIn('"prefix": "uet-"', outputs['theodorus.html'])
         self.assertEqual([(len(t['rows']), len(t['heads'])) for t in games[0]['tabulae']], [(15, 5)])
         self.assertEqual([(t.get('caption'), len(t['rows']), len(t['heads'])) for t in games[1]['tabulae']],

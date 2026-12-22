@@ -37,7 +37,7 @@
       const kept = JSON.parse(localStorage.getItem('lexicon-practice-round'));
       const age = kept && typeof kept === 'object' ? Date.now() - kept.at : -1;
       if (kept.current === here[1] && age >= 0 && age <= 12 * 3600e3) {
-        const latin = localStorage.getItem('lexicon-practice-lang') !== 'en';
+        const latin = localStorage.getItem('lexicon-practice-lang') === 'la';
         const line = document.createElement('p'), link = document.createElement('a');
         line.className = 'round-back';
         link.href = '../practice.html';
@@ -65,7 +65,7 @@
       const query = new URLSearchParams(location.search);
       const game = query.get('ex'), at = query.get('ad') || '';
       if (GAMES.includes(game)) {
-        const latin = localStorage.getItem('lexicon-practice-lang') !== 'en';
+        const latin = localStorage.getItem('lexicon-practice-lang') === 'la';
         const line = document.createElement('p'), link = document.createElement('a');
         line.className = 'round-back';
         link.href = '../' + game + '.html' + (/^[a-z0-9-]+$/.test(at) ? '#' + at : '');
@@ -92,6 +92,20 @@
   }
   choices.forEach(button => button.addEventListener('click', () => choose(button.dataset.themeChoice)));
   sync();
+
+  // The language of the games, the practice, and the flag (22 December 2026): English until Latin
+  // is chosen, one choice for all of them, kept under the practice page's key. The pages that are open
+  // hear of a change by the event, whichever switch it was made with.
+  const languages = [...document.querySelectorAll('[data-lang-choice]')];
+  let language = 'en';
+  try { if (localStorage.getItem('lexicon-practice-lang') === 'la') language = 'la'; } catch {}
+  const syncLanguage = () => languages.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.langChoice === language)));
+  languages.forEach(button => button.addEventListener('click', () => {
+    try { localStorage.setItem('lexicon-practice-lang', button.dataset.langChoice); } catch {}
+    document.dispatchEvent(new CustomEvent('lexicon-lang', { detail: button.dataset.langChoice }));
+  }));
+  document.addEventListener('lexicon-lang', event => { language = event.detail; syncLanguage(); });
+  syncLanguage();
 
   // The settings close with Escape, or with a tap outside them.
   const settingsMenu = document.querySelector('details.settings');

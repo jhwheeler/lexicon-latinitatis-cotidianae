@@ -1,0 +1,42 @@
+/* The navigation of the whole site (22 December 2026), and the line at the top of every game's
+   page: a sheet of its own, linked by app_head in scripts/build.py, because the games that stand by
+   themselves (the clock, the gap games, Verbum deest, Aenigmata, Praelēctiō) do not use styles.css. It
+   takes the colours and the faces from the page's own names (--paper, --ink, --rule, --sans …).
+   Below 700px a bar fixed to the bottom of the screen, a line glyph over a word; from 700px up a row
+   of words under the header. It is one list of plain links, so it works without scripts; src/nav.js
+   adds the way back to the last search and hides the bar while a text field has the keyboard. */
+.site-nav a { color:var(--ink); text-decoration:none; font-family:var(--sans); }
+.site-nav a[aria-current] { color:var(--accent); }
+.site-nav svg { display:block; fill:none; stroke:currentColor; stroke-width:1.6; }
+@media (max-width:699.98px) {
+  html { scroll-padding-bottom:72px; }
+  /* Room for the bar under the last line of every page. */
+  body { padding-bottom:calc(59px + env(safe-area-inset-bottom, 0px)); }
+  html .site-nav.site-nav { position:fixed; inset:auto 0 0; z-index:30; display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); width:auto; max-width:none; margin:0; padding:0 env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px); background:var(--paper); border-top:1px solid var(--rule); }
+  .site-nav a { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; min-height:58px; font-size:.875rem; line-height:1.15; -webkit-tap-highlight-color:transparent; }
+  .site-nav a.wide { display:none; }
+  .site-nav a:focus-visible { outline-offset:-3px; }
+  /* Not while the keyboard is up, and not in a round: the round's buttons stand where it would. */
+  html.typing .site-nav, html.pgame-open .site-nav, body.playing .site-nav { display:none !important; }
+  body:has(dialog[open]) .site-nav { display:none !important; }
+}
+@media (min-width:700px) {
+  .site-nav { display:flex; flex-wrap:wrap; column-gap:26px; }
+  .top ~ .site-nav { width:min(calc(100% - 32px), 600px); margin:4px auto 0; }
+  .site-nav svg { display:none; }
+  .site-nav a { display:inline-flex; align-items:center; min-height:44px; font-size:1.0625rem; }
+  .site-nav a:hover { text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.4em; }
+  .site-nav a[aria-current] { color:var(--ink); text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:2px; text-underline-offset:.4em; }
+  body.playing .site-nav { display:none; }
+}
+@media print { html .site-nav.site-nav { display:none; } }
+
+/* The top of every game's page: the way back to all the games, and in English what one does here. */
+.game-intro { display:flex; align-items:flex-start; column-gap:16px; margin:0; color:var(--muted); font:400 1rem/1.35 var(--sans); }
+.game-intro a { flex:none; display:inline-flex; align-items:center; min-height:44px; color:var(--ink); text-decoration:none; }
+.game-intro a:hover { text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.25em; }
+.game-intro b { color:var(--ink); font-weight:500; }
+.game-intro span { padding:11px 0; }
+body.playing .game-intro { display:none; }
+/* The vocabulary and the picture cards say in English what they are when their interface is English. */
+html[lang="en"] .game-intro .in-latin { display:none; }

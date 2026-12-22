@@ -1,4 +1,4 @@
-/* Lexicon Latīnitātis Cotīdiānae · Minium.
+/* Latīnē dīcitur · Lexicon Latīnitātis Cotīdiānae · Minium.
    Say the black, do the red: Latin and its English are ink; the rubrics (section heads, periods,
    note numbers, the control in use) are red. One serif with true small capitals for the text,
    a humanist sans for the controls. Rules, not boxes. Light, black and red on white, is the default.
@@ -20,6 +20,7 @@
   color-scheme:light;
   --paper:#ffffff; --ink:#141414; --soft:#3d3d3d; --muted:#666666; --hair:#dadada; --rule:#141414;
   --rubric:#b0171f; --accent:#b0171f; --mark:#fbe1dd; --ground:#f2f0eb; --card:#ffffff;
+  --lapis:#24457a; --lapis-soft:#e1e8f3;   /* the game tiles' little pictures only, here */
   --serif:"Lexicon Serif","Gentium Book Plus",Gentium,"Iowan Old Style","Palatino Linotype",Georgia,serif;
   --sans:"Alegreya Sans","Gill Sans","Segoe UI",system-ui,sans-serif;
   --top:1rem;
@@ -28,6 +29,7 @@
   color-scheme:dark;
   --paper:#1c1b19; --ink:#e4dfd6; --soft:#c7c1b6; --muted:#9e988d; --hair:#3a3733; --rule:#615c54;
   --rubric:#d8d1c4; --accent:#d4968a; --mark:#59482a; --ground:#141311; --card:#24221f;
+  --lapis:#9db4d6; --lapis-soft:#2a3345;
 }
 
 *, *::before, *::after { box-sizing:border-box; }
@@ -58,19 +60,18 @@ button { font:inherit; color:inherit; }
    field of its own. The search's rule is the header's rule: it runs under the field to the edges. */
 .vh { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
 .site-top { position:relative; display:grid; grid-template-columns:minmax(0,1fr) auto; grid-template-areas:"brand settings" "search search"; align-items:center; column-gap:24px; padding:4px 0 0; border-bottom:1px solid var(--rule); }
-.site-top > .site-name, .site-top > .brand { grid-area:brand; min-width:0; }
-.site-top .site-name { display:block; min-height:44px; padding:10px 0 0; overflow:hidden; color:var(--ink); text-decoration:none; text-overflow:ellipsis; white-space:nowrap; line-height:24px; }
+.site-top > .brand { grid-area:brand; min-width:0; }
+.site-top .site-name { display:block; min-height:44px; margin-bottom:-6px; padding:10px 0 0; overflow:hidden; color:var(--ink); text-decoration:none; text-overflow:ellipsis; white-space:nowrap; line-height:26px; }
 .site-top .site-name:hover { text-decoration:underline; text-decoration-color:var(--accent); }
-.hero h1, .site-name { margin:0; font:400 1.15rem/1.2 var(--serif); font-variant-caps:small-caps; letter-spacing:.03em; }
-.hero h1 a { display:inline-flex; align-items:center; min-height:44px; color:inherit; text-decoration:none; }
+.hero h1, .site-name { margin:0; font:400 1.4rem/1.2 var(--serif); }
+.hero h1 a { display:inline-flex; align-items:center; min-height:44px; margin-bottom:-7px; color:inherit; text-decoration:none; }
 .hero h1 a:hover { text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; }
-@media (min-width:600px) { .hero h1, .site-name { font-size:1.25rem; letter-spacing:.045em; } }
-.brand-note { display:none; margin:0; color:var(--muted); font:400 .95rem var(--sans); }
-@media (min-width:600px) { .brand-note { display:block; } }
+.brand-sub { margin:3px 0 0; font:400 1.1rem/1.3 var(--serif); font-variant-caps:small-caps; letter-spacing:.03em; }
+.brand-note { margin:0; color:var(--muted); font:400 .9375rem/1.3 var(--sans); }
 /* The front page's header has no rule: the search's rule follows it at once. */
-.hero { grid-template-areas:"brand settings"; padding:6px 0 0; border-bottom:0; }
+.hero { grid-template-areas:"brand settings"; column-gap:8px; padding:6px 0 0; border-bottom:0; }
 .hero .settings { align-self:start; }
-@media (min-width:960px) { .hero { padding:12px 0 6px; } .hero h1 { font-size:1.6rem; white-space:nowrap; } }
+@media (min-width:960px) { .hero { padding:12px 0 6px; } .hero h1 { font-size:1.9rem; white-space:nowrap; } .brand-sub { font-size:1.25rem; } }
 
 /* The header's search: the field stands on the header's rule, which turns red under it. */
 .head-search { grid-area:search; position:relative; display:flex; align-items:center; gap:8px; min-width:0; margin:0 0 -1px; border-bottom:1.5px solid var(--accent); }
@@ -83,7 +84,7 @@ button { font:inherit; color:inherit; }
 .head-search-field:focus { outline:none; }
 @media (min-width:720px) {
   .site-top { grid-template-columns:auto minmax(0,1fr) auto; grid-template-areas:"brand search settings"; align-items:end; column-gap:32px; padding-top:8px; }
-  .site-top > .site-name, .site-top > .settings { margin-bottom:2px; }
+  .site-top > .brand, .site-top > .settings { margin-bottom:4px; }
   .head-search { justify-self:center; width:100%; max-width:26rem; }
   .hero { grid-template-columns:minmax(0,1fr) auto; grid-template-areas:"brand settings"; align-items:center; }
 }
@@ -115,6 +116,7 @@ button { font:inherit; color:inherit; }
 .search:focus { outline:none; }
 .clear { flex:none; min-height:44px; padding:0 2px; border:0; background:none; color:var(--muted); font:400 1rem var(--sans); cursor:pointer; }
 .clear:hover { color:var(--ink); }
+.search:placeholder-shown ~ .clear { visibility:hidden; }   /* nothing to clear */
 .meta { display:flex; justify-content:space-between; gap:12px; margin:6px 0 0; color:var(--muted); font:400 .92rem/1.35 var(--sans); }
 .search-hint { display:none; white-space:nowrap; }
 @media (min-width:960px) { .wrap { width:min(calc(100% - 64px), 1240px); } .search-hint { display:inline; } .toolbar { padding-top:10px; } }
@@ -125,31 +127,80 @@ html:not(.js) :is(.toolbar, .meta, #search-results, .empty, .settings) { display
 .noscript-note { margin:0 0 22px; max-width:40rem; color:var(--muted); font:400 1rem/1.45 var(--sans); }
 .js .noscript-note { display:none; }
 
-/* The front page: the search, then the contents -------------------------------------------- */
-.front-main { padding-bottom:56px; }
-.home { margin:22px 0 44px; }
-.home-lead { margin:0 0 28px; max-width:40rem; color:var(--soft); font-size:1.12rem; }
-.home h2 { margin:0; padding-bottom:6px; border-bottom:1px solid var(--rule); color:var(--rubric); font:400 1.6rem/1.2 var(--serif); font-variant-caps:small-caps; letter-spacing:.04em; }
-/* The contents (.toc), and above them the ways to practise (.plist), set the same way. */
-:is(.toc, .plist) { display:grid; grid-template-columns:minmax(0,1fr); column-gap:48px; margin:0; padding:0; list-style:none; }
-@media (min-width:720px) { :is(.toc, .plist) { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-:is(.toc, .plist) li { border-bottom:1px solid var(--hair); }
-:is(.toc, .plist) a { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:12px; align-items:baseline; min-height:44px; padding:10px 0 11px; color:var(--ink); text-decoration:none; }
-.toc-la { font:400 1.25rem/1.3 var(--serif); }
-.toc-n { color:var(--muted); font:400 1rem var(--sans); font-variant-numeric:tabular-nums; }
-.toc-en { grid-column:1 / -1; margin-top:1px; color:var(--muted); font:400 1rem/1.35 var(--sans); }
-:is(.toc, .plist) a:hover .toc-la { text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.2em; }
-.plist { margin-bottom:30px; }
-/* The gap games (lacūnae), five on 20 November 2026, are one item of the list, with their names as links
-   under its line (the coordinating session's choice, for Jack to judge): written by the builder from
-   the game files (src/lacunae/). */
-.plist-head { display:grid; margin:0; padding:10px 0 0; }
-.plist-games { display:flex; flex-wrap:wrap; column-gap:20px; margin:0 0 3px; }
-.plist .plist-games a { display:inline-flex; align-items:center; min-height:44px; padding:0; color:var(--soft); font:400 1.06rem/1.3 var(--serif); text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.2em; }
-.plist .plist-games a:hover { color:var(--ink); }
-/* The A–Z lists stand above the categories, where they are found at once (Jack, 13 November 2026). */
-.az { margin:-14px 0 22px; color:var(--soft); font:400 1.05rem/1.5 var(--sans); }
+/* The front page: the search, four games, the topics, About (22 December 2026) ---------------
+   The four tiles, the bar at the bottom, and the first line of the topics fit a phone's first
+   screen. A box means a game: the tiles here and on the page of all games, and nothing else. */
+.front-main { padding-bottom:40px; }
+.home { margin:0 0 36px; }
+/* At rest the front page does not show the status line; it stays there for a screen reader. */
+.meta.at-rest { position:absolute; width:1px; height:1px; margin:0; overflow:hidden; clip-path:inset(50%); }
+.try { margin:8px 0 0; color:var(--muted); font:400 1rem/1.5 var(--sans); }
+/* 44px to a thumb, without taking 44px of the page. */
+.try a { display:inline-block; margin:-10px 0; padding:10px 0; color:var(--ink); text-underline-offset:.25em; }
+html:not(.js) .try { display:none; }
+.rubric { display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin:24px 0 0; padding-bottom:5px; border-bottom:1px solid var(--rule); scroll-margin-top:72px; }
+.rubric h2 { margin:0; color:var(--rubric); font:400 1.4rem/1.2 var(--serif); font-variant-caps:small-caps; letter-spacing:.05em; }
+.rubric a { flex:none; margin:-12px 0; padding:12px 0; color:var(--rubric); font:400 1rem/1.3 var(--sans); text-decoration:none; }
+.rubric a:hover { text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.25em; }
+.gtiles { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:12px; margin:14px 0 0; padding:0; list-style:none; }
+.gtiles li { display:grid; min-width:0; }
+.gtile { display:flex; flex-direction:column; min-width:0; overflow:hidden; border:1px solid var(--rule); border-radius:6px; background:var(--card); color:var(--ink); text-decoration:none; }
+.gtile-art { flex:none; display:flex; align-items:center; justify-content:center; height:56px; border-bottom:1px solid var(--hair); background:var(--ground); }
+.gtile-art svg { flex:none; }
+.gtile-gap { font:400 .875rem/1.3 var(--serif); font-variant-numeric:lining-nums; }
+.gtile-gap .gap { display:inline-block; width:44px; height:1em; border-bottom:2px dashed var(--accent); }
+.gtile-mark { color:var(--accent); font:400 2rem/1 var(--serif); }
+.gtile-body { flex:1; display:flex; flex-direction:column; padding:6px 10px 7px; }
+.gtile-title { font:400 1.12rem/1.25 var(--serif); }
+.gtile-line { margin:2px 0 4px; color:var(--soft); font:400 1rem/1.35 var(--sans); }
+.gtile-foot { display:flex; align-items:baseline; justify-content:space-between; gap:8px; margin-top:auto; }
+.gtile-la { min-width:0; color:var(--muted); font:italic 400 .9rem/1.3 var(--serif); }
+.gtile-play { flex:none; color:var(--rubric); font:500 1rem/1.3 var(--sans); }
+.gtile:hover .gtile-title { text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.2em; }
+/* A small phone, and one held sideways: everything a little lower. */
+@media (max-height:700px) and (max-width:699.98px) {
+  .front .toolbar { padding-top:0; }
+  .try { margin-top:2px; }
+  .front .rubric { margin-top:12px; }
+  .front .rubric + .gtiles { gap:8px; margin-top:8px; }
+  .front .gtile-art { height:42px; }
+  .front .gtile-art svg { height:36px; }
+  .front .gtile-gap { font-size:.75rem; line-height:1.2; }
+  .front .gtile-body { padding:3px 8px 4px; }
+}
+@media (min-width:700px) {
+  .front .gtiles { grid-template-columns:repeat(4, minmax(0, 1fr)); gap:18px; }
+  .front .gtile-art { height:104px; }
+  .front .gtile-art svg { transform:scale(1.5); }
+  .front .gtile-gap { font-size:1.2rem; }
+  .front .gtile-body { padding:10px 14px 11px; }
+}
+.topics { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); column-gap:20px; margin:0; padding:0; list-style:none; }
+@media (min-width:700px) { .topics { grid-template-columns:repeat(4, minmax(0, 1fr)); column-gap:32px; } }
+.topics a { display:flex; align-items:center; min-height:46px; border-bottom:1px solid var(--hair); color:var(--ink); font:400 1.12rem/1.3 var(--serif); text-decoration:none; }
+.topics a:hover { text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.2em; }
+.home-lead { margin:26px 0 0; max-width:40rem; color:var(--soft); font-size:1.12rem; }
+.az { margin:6px 0 0; color:var(--soft); font:400 1.05rem/1.5 var(--sans); }
 .az a { display:inline-flex; align-items:center; min-height:44px; }
+@media (max-width:359.98px) { .brand-sub { font-size:1rem; letter-spacing:.01em; } .front .gtile-foot { gap:4px; } .front .gtile-la { font-size:.8rem; white-space:nowrap; } .front .gtile-play { font-size:.9rem; } }
+/* The page of all games: a tile to a row on a phone, two side by side on a wide screen. */
+.games section { margin:0; }
+.games .rubric { margin-top:26px; }
+.games .lead { margin:0; }
+.games .gtile { flex-direction:row; }
+.games .gtile-art { width:104px; height:auto; min-height:92px; border-right:1px solid var(--hair); border-bottom:0; }
+.games .gtile-body { min-width:0; padding:9px 12px 10px; }
+.games .gtiles { grid-template-columns:minmax(0, 1fr); }
+@media (min-width:860px) { .games .gtiles { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:16px; } }
+/* The page of all topics. */
+.toc { display:grid; grid-template-columns:minmax(0,1fr); column-gap:48px; margin:10px 0 0; padding:0; border-top:1px solid var(--rule); list-style:none; }
+@media (min-width:720px) { .toc { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+.toc li { border-bottom:1px solid var(--hair); }
+.toc a { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:12px; align-items:baseline; min-height:44px; padding:9px 0 10px; color:var(--ink); text-decoration:none; }
+.toc-name { font:400 1.2rem/1.3 var(--serif); }
+.toc-n { color:var(--muted); font:400 1rem var(--sans); font-variant-numeric:tabular-nums; }
+.toc-la { grid-column:1 / -1; color:var(--muted); font:italic 400 1rem/1.35 var(--serif); }
+.toc a:hover .toc-name { text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.2em; }
 
 /* A category's page: the categories beside its list (on a phone, in a menu above it) ------- */
 .catpage { display:grid; grid-template-columns:minmax(0,1fr); align-items:start; }
@@ -302,6 +353,7 @@ footer { border-top:1px solid var(--rule); color:var(--soft); padding:16px 0 56p
 body.searching #about > .wrap > :not(.foot-links) { display:none; }
 body.searching #about .foot-links { margin-top:0; padding-top:0; border-top:0; }
 #about h2 { margin:0 0 6px; color:var(--rubric); font:400 1.45rem var(--serif); font-variant-caps:small-caps; letter-spacing:.05em; }
+.about-name { margin:0; color:var(--muted); font:italic 400 1rem/1.4 var(--serif); }
 .about-what { margin:0 0 18px; }
 .about-what p { margin:.6em 0; max-width:46rem; color:var(--ink); }
 footer details { border-top:1px solid var(--hair); }
@@ -620,6 +672,11 @@ html.pgame-open, html.pgame-open body { overflow:hidden; }
    kind: no boxes outside the round. */
 .c-deck .count, .c-count { color:var(--muted); font-variant-numeric:tabular-nums; }
 .c-deck .count { font-size:.88em; }
+.c-face { margin:12px 0 0; max-width:min(22rem, 37vh); }
+@media (max-height:600px) { .c-face { max-width:29vh; } }
+#c-face-credit { margin:0; }
+.c-choose { margin-top:22px; border-top:1px solid var(--hair); border-bottom-color:var(--hair); }
+.chartae .p-go { margin-top:12px; }
 .c-count { margin:10px 0 0; font:400 .95rem/1.4 var(--sans); }
 .c-all { margin-top:26px; border-top:1px solid var(--hair); }
 .chartae .c-subject { margin:26px 0 0; color:var(--rubric); font:400 1.4rem/1.3 var(--serif); font-variant-caps:small-caps; letter-spacing:.05em; }

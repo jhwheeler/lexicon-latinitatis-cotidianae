@@ -19,7 +19,7 @@ const T = {
     again: 'Iterum temptā', keys: 'Apicēs', keysLabel: 'Vōcālēs apice notātae', english: 'Anglicē', translation: 'Sententia',
     note: 'Nota', entry: 'In lexicō aperī', listH: 'Omnia aenigmata', optH: 'Optiōnēs', strict: 'Apicēs exigere',
     restart: 'Dēnuō incipe', restartSure: 'Iterum preme ut omnia dēleās', langH: 'Lingua', sources: 'Fontēs',
-    back: 'Ad exercitātiōnem', links: 'Ad lexicon', practice: 'Vocābulōrum exercitātiō',
+    back: 'Omnēs lūdī', links: 'Ad lexicon', practice: 'Vocābulōrum exercitātiō',
     eyebrow: n => 'Aenigma ' + roman(n), tally: (n, m) => `Solūta: ${n} ex ${m}`,
     right: 'Rēctē!', wrong: 'Nōndum. Iterum temptā.', apex: 'Verbum rēctum est, apicēs dēsunt.',
     shownMsg: 'Respōnsum ostēnsum est.', allDone: 'Omnia aenigmata solūta sunt.', lastOne: 'Hoc ūnum restat.', hint1: 'Prīma littera.', hint2: 'Prīma littera et numerus litterārum.',
@@ -28,7 +28,7 @@ const T = {
     again: 'Try again', keys: 'Macrons', keysLabel: 'Letters with macrons', english: 'In English', translation: 'Translation',
     note: 'Note', entry: 'Open in the lexicon', listH: 'All the riddles', optH: 'Options', strict: 'Require macrons',
     restart: 'Start over', restartSure: 'Press again to clear all your progress', langH: 'Language', sources: 'Text',
-    back: 'Back to practice', links: 'To the lexicon', practice: 'Vocabulary practice',
+    back: 'All games', links: 'To the lexicon', practice: 'Flash cards',
     eyebrow: n => 'Riddle ' + roman(n), tally: (n, m) => `Solved: ${n} of ${m}`,
     right: 'Right!', wrong: 'Not yet. Try again.', apex: 'The word is right; the macrons are missing.',
     shownMsg: 'The answer is shown.', allDone: 'Every riddle is solved.', lastOne: 'This is the only one left.', hint1: 'The first letter.', hint2: 'The first letter and the number of letters.',
@@ -75,8 +75,8 @@ function write(key, value) {
 }
 let progress = read(KEY, {});
 if (!progress || typeof progress !== 'object' || Array.isArray(progress)) progress = {};
-let lang = 'la';
-try { if (localStorage.getItem(LANG) === 'en') lang = 'en'; } catch (e) {}
+let lang = 'en';   // on a first visit; Latin is a remembered choice (22 December 2026)
+try { if (localStorage.getItem(LANG) === 'la') lang = 'la'; } catch (e) {}
 const t = k => T[lang][k];
 
 const el = id => document.getElementById(id);

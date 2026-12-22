@@ -39,7 +39,7 @@ before(async () => {
 beforeEach(async () => {
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto(pageUrl('index.html'));
-  await page.evaluate(() => localStorage.clear());
+  await page.evaluate(() => { localStorage.clear(); localStorage.setItem('lexicon-practice-lang', 'la'); });
   await page.goto(pageUrl('aenigmata.html'));
 });
 after(async () => { await browser?.close(); server?.kill(); });
@@ -165,7 +165,7 @@ test('both languages: the interface follows the practice page’s switch, the ri
 test('on a phone nothing scrolls sideways and every control is tall enough, at 390 and 320 pixels', async () => {
   for (const width of [390, 320]) {
     await page.setViewportSize({ width, height: 800 });
-    await page.evaluate(() => localStorage.clear());
+    await page.evaluate(() => { localStorage.clear(); localStorage.setItem('lexicon-practice-lang', 'la'); });
     await page.goto(pageUrl('index.html'));     // a new document, so that nothing of the last width is kept
     for (const r of RIDDLES) {
       await page.goto(pageUrl('aenigmata.html#' + r.n));

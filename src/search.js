@@ -532,6 +532,12 @@
     if (event.target.closest('a[href="#about"]')) document.body.classList.remove('searching');
   });
 
+  // The status line. On the front page at rest it is not shown: the search is followed by the games.
+  function say(text) {
+    count.textContent = text;
+    if (!page) count.parentElement.classList.toggle('at-rest', text === resting);
+  }
+
   // While the data is on its way, the rule under the field moves and the status line says so.
   function busy(on) { form.classList.toggle('loading', on); }
 
@@ -695,12 +701,12 @@
     remember(typed);
     if (!squeeze(fold(typed))) {
       rendered = null; current = null; drawn = 0; more.hidden = true; busy(false); show(false); list.replaceChildren();
-      count.textContent = resting; empty.style.display = 'none'; delete results.dataset.for;
+      say(resting); empty.style.display = 'none'; delete results.dataset.for;
       return;
     }
     if (!data) {
-      count.textContent = 'Loading the lexicon…'; busy(true);
-      load().then(apply, () => { busy(false); count.textContent = 'The search could not load. Check the connection and try again.'; loading = null; });
+      say('Loading the lexicon…'); busy(true);
+      load().then(apply, () => { busy(false); say('The search could not load. Check the connection and try again.'); loading = null; });
       return;
     }
     busy(false);
@@ -751,7 +757,7 @@
     draw();
     show(true);
     results.dataset.for = typed;
-    count.textContent = says;
+    say(says);
     emptyMessage.textContent = `No entry for “${text}”${where}.`;
     searchAll.hidden = !scope || matching.length > 0;
     empty.style.display = matching.length ? 'none' : 'block';
@@ -780,6 +786,11 @@
       looked = false;
     }
     held = typed;
+    // Where "Search" in the navigation leads back to (src/nav.js): this search, for this visit.
+    try {
+      if (typed) sessionStorage.setItem('lexicon-last-search', (page ? `k/${page.dataset.category}.html` : 'index.html') + location.search);
+      else sessionStorage.removeItem('lexicon-last-search');
+    } catch {}
     clearTimeout(looking);
     if (!looked && typed) looking = setTimeout(look, LOOKED);
   }
@@ -800,6 +811,8 @@
   // Back or Forward between two searches made on this page: show the one the address names.
   addEventListener('popstate', () => {
     const now = new URLSearchParams(location.search);
+    // The About link moves within the page: the text it leads to stays in view, not the search.
+    if (location.hash === '#about' && (now.get('q') || '') === held) return;
     clearTimeout(timer); clearTimeout(looking);
     search.value = now.get('q') || '';
     if (!page) scope = now.get('cat') || '';
@@ -826,6 +839,13 @@
     if (page) { location.href = up + 'index.html?q=' + encodeURIComponent(search.value.trim()); return; }
     scope = ''; rendered = null; apply(); search.focus();
   });
+  // The words offered under the front page's search are links that work by themselves; here they search in place.
+  document.querySelectorAll('.try a').forEach(link => link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    search.value = new URL(link.href).searchParams.get('q');
+    apply(); settle();
+  }));
   // A change of display (macrons, j or i) redraws the results.
   document.addEventListener('lexicon-display', () => { rendered = null; apply(); });
   if (params.get('q')) { search.value = params.get('q'); apply(); }

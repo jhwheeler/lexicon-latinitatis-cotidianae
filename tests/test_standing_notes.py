@@ -3,6 +3,7 @@ import importlib.util
 import json
 from pathlib import Path
 import unittest
+import unittest.mock
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('standing_notes', ROOT / 'scripts/standing_notes.py')
@@ -58,8 +59,9 @@ class StandingNotesTests(unittest.TestCase):
         self.assertIn('a public entry does not cite a working note of ours', other)
         self.assertEqual(standing.by_hand(self.record([LS, 'Lewis &amp; Short has no entry for <span lang="la">chemicum</span>.'])), [])
         # A record left for the editor is not listed again and again.
-        left = dict(self.record([quoted]), id=sorted(standing.builder.LEFT_FOR_THE_EDITOR)[0])
-        self.assertEqual(standing.by_hand(left), [])
+        left = dict(self.record([quoted]), id='left-for-him')
+        with unittest.mock.patch.object(standing.builder, 'LEFT_FOR_THE_EDITOR', frozenset({'left-for-him'})):
+            self.assertEqual(standing.by_hand(left), [])
 
     def test_the_records_carry_none(self):
         left = set()

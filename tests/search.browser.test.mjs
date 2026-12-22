@@ -907,9 +907,9 @@ test('the A–Z pages list every entry and every Latin word, by letter', async (
   await page.waitForURL(/l\/caccabus\.html$/);
 });
 
-test('guidance and review notes live in the footer and remain reachable', async () => {
+test('the guidance lives in the footer and remains reachable', async () => {
   assert.equal(await page.locator('.hero details:not(.settings)').count(), 0);
-  assert.equal(await page.locator('footer details').count(), 2);
+  assert.equal(await page.locator('footer details').count(), 1);
   await page.locator('.foot-links a[href="#about"]').click();
   assert.match(page.url(), /#about$/);
   await page.locator('footer details.principles > summary').click();

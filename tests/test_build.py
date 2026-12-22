@@ -649,7 +649,7 @@ class BuildTests(unittest.TestCase):
         for said in ('“Lewis &amp; Short” after a quotation', 'as Lewis &amp; Short’s dictionary cites them',
                      'not been checked against a modern edition', '“Composed”', 'The sentence is ours',
                      '“Traupman 103”', '“M-O s.v. sieve”', 'by printed page', 'by headword',
-                     'checked against a text of that author', 'our own collections of quotations',
+                     'checked against a text of that author', 'Perseus texts',
                      'href="https://github.com/PerseusDL/canonical-latinLit"', 'href="https://github.com/cltk/lat_text_latin_library"'):
             with self.subTest(said=said):
                 self.assertIn(said, section)

@@ -49,7 +49,7 @@ After adding or editing Latin, run `python3 scripts/consonantal_j.py --list` and
 The readers (the libellī, and the cookbook that goes with them) are Jack's own and unpublished; whether they will be published is undecided. A reader of the lexicon cannot be expected to know them as he knows Cicero, so the site never cites them (Jack, 13 November 2026):
 
 - In the data an example taken from them keeps its place as its `source`: `Libellus III, <span lang="la">Apud avum et aviam</span>`, or `<span lang="la">Culīna Theodōrī</span>` for the cookbook. The site shows it as "composed", like our other sentences, and the search does the same. A record's source line that names the readers (it begins *Theodōrus et pater*) stays in the data and is not shown.
-- Prose never leans on them: no "the word of the libellī", "as in Libellus VII", "the series spelling". Say what is true without them: "our household word", "the house spelling", "a description of ours". Do not give a libellus as a term's `evidence`.
+- Prose never leans on them: no "the word of the libellī", "as in Libellus VII", "the series spelling". Say what is true without them: "our choice", "the house spelling", "a description of ours". Do not give a libellus as a term's `evidence`.
 - In the readers *fābula* means only the tales told inside them, so it is not used for the readers themselves (Jack, 30 October 2026).
 
 Examples kept this way quote the text word for word, and the readers are still being revised, so quotations drift. Whenever the readers change, run `python3 scripts/check_libelli.py --latinitas <path to a latinitas checkout>`: it checks every such example against the current texts and each title against the reader's `@title`, and lists looser mentions to look over. Re-quote what it reports from the current text and correct the English to match. Household words follow the series bible in the latinitas repository (pyjamas are *vestis nocturna*, not Traupman's *synthesis dormītōria*).
@@ -127,7 +127,7 @@ Jack's principle (13 November 2026): a word or phrase we came up with (a term wh
 - Before marking anything `ours`, search the reference works and Lewis & Short (`scripts/lookup.py`). A coinage that says what an attested word says is not entered.
 - An ordinary combination of attested words (*crēta colōrāta*, *pīsa viridia*, *grūs lūsōria*) is not a coinage and not a term: put it among the record's `phrases` as a composed example.
 - A coinage that is needed says why in its `comment`: what was searched and found wanting.
-- Household words Jack has ruled on stay (pyjamas are *vestis nocturna*; the playground is *lūsōrium*). Never delete or replace a word a comment calls the household word or our family's own word; ask.
+- Household words Jack has ruled on stay (pyjamas are *vestis nocturna*; the playground is *lūsōrium*). Their comments say "our choice" (Jack, 22 December 2026; until then "the household word" and "our family's own word"). Never delete or replace a word a comment calls our choice; ask.
 - The builder refuses a record with a `recommended` term of period `ours` beside a `recommended` term of another period. It does not yet require a reason on every `ours` term: the pass of 13 November 2026 covered the coinages standing beside an attested term, and Jack ruled on the doubtful ones on 14 November (`notes/coinages-2026-11-13.md`); those in records with no attested term (219 records) were checked on 15 November 2026 (`notes/coinages-2026-11-15-a.md`, `-b.md`): where nothing attested answers the concept, an ordinary description stays as the record's term, still marked ours, and its comment says that it is a description and what was searched. Jack ruled on the doubtful ones on 16 November 2026; each ruling stands in those notes under its case, with what was done. A classical word used of a modern thing is labelled `classical`, with the new sense in the gloss and a comment that the use is modern, and ours (Jack, 16 November 2026, for *aestimātor*, *statiō*, *sellula*, and *cubus*, after *mendum*).
 
 See "Coinages only where needed" in `docs/records.md`.
@@ -226,6 +226,20 @@ Jack's ruling (13 December 2026, on the note under yogurt: "The formerly printed
 - No "here", "in this lexicon", "the editor", "Claude", or "this record" as actors in an entry's prose.
 - `tests/test_no_history.py` refuses the wordings found that day (11 records). It is a list of phrases, not a proof: read what you write.
 - The same day the last 76 source lines that said which text a quotation was "checked against" were made citations, at Jack's word ("Volō"); the test refuses that wording too. What each line said is in `notes/sources-2026-12-13.md`. A remark on the text itself may stand as a sentence of its own ("Caesar keeps his edition's spelling *conloquium*"); how, where, or when we read it may not.
+
+- On 22 December 2026 the wordings left over were rewritten, senses as well as records: the lexicon as an actor ("the lexicon's word for a bug"; say "*mendum* is a bug (see bug)"), what an entry once recommended, and what was not looked up ("not scanned for this entry"). The test refuses them. "Here" before a new sense in a gloss ("a manager who acts for another; here, an AI agent") is a dictionary's and stands.
+
+## Nothing private on the site
+
+Jack's rulings (22 December 2026), made so that the lexicon can be shared with anyone:
+
+- **Nothing that places the family's home**, and no relatives, by name or by what they are to one another as real people. "Baba" is not used: an example says *avia*, Grandma.
+- **Theodōrus stays as the name of a character**, in examples and in the title of a game. Nothing explains the name or says who he is, and the English of an example does not turn it into a real child's: it is "Theodorus", never "Theo" or "Theodore" (the form "Theodorus" is Claude's reading of the ruling).
+- **"Our choice", not "our household word"**, "the household word", or "in our family vocabulary"; keep the reason for the choice.
+- **No names of our own files or workings**: no "grouped card", no "loci collections" (cite the author and the place), no *Precēs*. "Not found in Lewis & Short" is enough.
+- **The owner is not named** where a reader sees it.
+- An example from the readers that is changed for one of these reasons is no longer a quotation of them, and its `source` becomes `composed`.
+- `tests/test_private.py` builds the site and refuses these words in every page and in the data of the search, the practice, and the games. It is a list of words, not a proof: read what you write. `notes/sharing-cleanup-2026-12-22.md` lists what was done and what was left for Jack.
 
 ## Sources are citations
 

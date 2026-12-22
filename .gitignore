@@ -35,3 +35,7 @@ node_modules
 /chartae/
 /assets/
 /_site/
+
+# The Worker (worker/): its local state and secrets.
+.wrangler/
+.dev.vars*

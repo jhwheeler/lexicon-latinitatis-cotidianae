@@ -49,6 +49,8 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+      - name: Test the Worker for corrections
+        run: npm run test:worker
       - run: npm ci
       # The system packages are a convenience (extra fonts); when the runner cannot reach the Ubuntu mirrors,
       # the browser alone is enough for the tests.

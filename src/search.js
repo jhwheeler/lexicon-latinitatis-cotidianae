@@ -6,8 +6,10 @@
   // page, over every category or the one named by ?cat=, and on each category's page, over that
   // category. The address keeps the query (?q=pyjama), so a search can be linked to. Without
   // scripts the search bar is hidden and the pages' own lists remain. A Latin word is found from
-  // any of its forms (piscinam finds piscīna), and when nothing matches, the entries one letter
-  // off are offered (pyjams finds pyjamas). i and j are read alike, and u and v (uideo finds videō).
+  // any of its forms (piscinam finds piscīna), and an English one from its (went finds go, apples finds
+  // apple); a question is read for the words it asks about (how do I say good morning); and when
+  // nothing matches, the entries nearest to it are offered, or the ways to browse. i and j are read
+  // alike, and u and v (uideo finds videō); so are straight and curly quotes, and hyphens and spaces.
   const search = document.getElementById('search');
   if (!search) return;
   const form = search.form, clear = document.getElementById('clear');
@@ -27,11 +29,102 @@
   const more = document.createElement('button');
   more.type = 'button'; more.id = 'more-results'; more.className = 'more-results'; more.hidden = true;
   results.append(more);
-  const fold = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/æ/g, 'ae').replace(/œ/g, 'oe').replace(/j/g, 'i').replace(/v/g, 'u');
+  // One sign for each kind of quote, and a space for a hyphen or a dash, one character for one, so
+  // that a match can be traced back to the letters as printed.
+  const SIGNS = { '“': '"', '”': '"', '„': '"', '«': '"', '»': '"', 'æ': 'ae', 'œ': 'oe' };
+  for (const sign of "‘’ʼ′`´") SIGNS[sign] = "'";
+  for (const sign of '-‐‑‒–—−') SIGNS[sign] = ' ';
+  const SIGN = new RegExp('[' + Object.keys(SIGNS).map(sign => sign === '-' ? '\\-' : sign).join('') + ']', 'g');
   // The same without reading j as i or v as u: tv is not tū, though the search finds both.
-  const strict = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/æ/g, 'ae').replace(/œ/g, 'oe');
-  const KINDS = { d: 'Definition', e: 'Example or phrase', n: 'Source note' };
+  const strict = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]+/g, '').replace(SIGN, sign => SIGNS[sign]);
+  const fold = s => strict(s).replace(/j/g, 'i').replace(/v/g, 'u');
+  const squeeze = s => s.replace(/\s+/g, ' ').trim();
+  const escaped = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const stems = new Map();
+
+  // English ------------------------------------------------------------------------------------
+  // An English name as it is compared: without what stands in brackets, punctuation, or apostrophes
+  // (I'm hungry, im hungry), and without the "to" or the article it opens with.
+  const plainWords = s => /^[a-z]+(?: [a-z]+)*$/.test(s) ? s : squeeze(strict(s).replace(/\([^)]*\)/g, ' ').replace(/'/g, '').replace(/[^a-z0-9]+/g, ' '));
+  const nameKey = s => { const key = plainWords(s); return key.replace(/^(?:to|the|a|an) (?=.)/, ''); };
+  // More loosely still, without any article or possessive: brush my teeth, brush one’s teeth.
+  const LOOSE = /(?:^| )(?:the|a|an|some|my|your|his|her|its|our|their|ones|someones|somebodys)(?= |$)/g;
+  const looseKey = key => key.replace(LOOSE, '').trim() || key;
+  const names = new Map();    // key: [{ item, own, loosely }]: own, the entry's headword; loosely, its looseKey
+  const irregular = new Map();   // went: [go]
+  const heads = new Map();    // a Latin headword, folded: the entries that have it as a term
+  // Words that say nothing of what is looked for; a question is searched for the rest.
+  const SMALL = new Set(('a an the i im you he she it we they me him her us them my your his its our their this that these those there here '
+    + 'to of in on at for with from by and or but if so as is are am was were be been being do does did done dont doesnt didnt can could will would '
+    + 'shall should may might must have has had having not no some any please what whats where wheres when who whos whom which how why '
+    + 'want need say said get got just very really too also ones').split(' '));
+  // A question about a word rather than the word: how do I say …, what is … in Latin, the Latin for ….
+  const ASKING = [
+    /^(?:please )?(?:(?:can|could|would) you )?(?:tell me |show me )?how (?:(?:do|would|can|could|should|does|might) (?:i|you|we|one|they|someone) |to )(?:say|write|translate|express|ask for|ask)(?: for)? (.+?)(?: in latin)?$/,
+    /^(?:please )?(?:(?:can|could|would) you )?(?:tell me |i want to know |i need |give me )?(?:whats|what is|what are|what was)?(?: ?the)? ?latin (?:word |words |name |term |phrase |translation )?(?:for|of) (.+)$/,
+    /^(?:whats|what is|what are) (?:the )?(?:word|words|name|term|phrase) for (.+?)(?: in latin)?$/,
+    /^(?:whats|what is|what are|what does|translate|say) (.+?)(?: mean)?(?: (?:in|into|to) latin)$/,
+    /^(?:what does|whats|what is) (.+?) mean$/, /^(?:the )?(?:meaning|definition|translation) of (.+)$/,
+    /^(?:please )?translate (.+)$/, /^(.+?) (?:in|into) latin$/ ];
+  function asked(typed) {
+    const words = plainWords(typed);
+    for (const form of ASKING) {
+      const match = form.exec(words);
+      // What was asked about, with its apostrophes and marks as typed where it can be found in it.
+      if (match) return squeeze(match[1].replace(/^(?:the )?(?:word|words|phrase) /, ''));
+    }
+    return '';
+  }
+
+  // What a word of the query may be a form of. The irregular forms come from the search data; the
+  // endings are few and simple, and a guess counts only if the lexicon has a name spelt so, of the
+  // right part of speech: apples is apple, news is not new, nor evening even.
+  const word = '(?=.*[aeiouy])[a-z]{2,}';
+  const RULES = [
+    ['noun|verb', /ies$/, 'y'], ['noun|verb', /ves$/, 'f'], ['noun|verb', /ves$/, 'fe'], ['noun|verb', /(?<=s|x|z|ch|sh|o)es$/, ''], ['noun|verb', /(?<![su])s$/, ''],
+    ['verb', /ied$/, 'y'], ['verb', /([b-df-hj-np-tv-z])\1(?:ed|ing)$/, '$1'], ['verb', /(?:ed|ing)$/, ''], ['verb', /(?:ed|ing)$/, 'e'], ['verb', /ying$/, 'ie'],
+    ['adjective|adverb', /i(?:er|est)$/, 'y'], ['adjective|adverb', /([b-df-hj-np-tv-z])\1(?:er|est)$/, '$1'], ['adjective|adverb', /(?:er|est)$/, ''], ['adjective|adverb', /(?:er|est)$/, 'e'] ];
+  const wordShaped = new RegExp('^' + word + '$');
+  function basesOf(token) {
+    const found = (irregular.get(token) || []).map(base => ({ base, kind: '' }));
+    for (const [kind, ending, instead] of RULES) {
+      if (!ending.test(token)) continue;
+      const base = token.replace(ending, instead);
+      if (base.length < 2 || !wordShaped.test(base) || (base.length < 3 && !/^(?:go|do)$/.test(base))) continue;
+      if (kind.startsWith('adjective') && names.has(token)) continue;   // number is not a kind of numb
+      if (!found.some(one => one.base === base)) found.push({ base, kind });
+    }
+    return found;
+  }
+  // The entries that have the words as a name, whole: { item: { tier, base } }. Tier 0 is the headword,
+  // 0.5 one of the entry's other words; a name reached from another form of the words adds 0.6 to it
+  // (went: go), so that a name typed as it stands comes first (kids: children, then the young goat),
+  // and base is that name.
+  function namedBy(text) {
+    const found = new Map(), key = nameKey(text);
+    if (!key) return found;
+    const take = (name, more, kind) => {
+      for (const { item, own, loosely } of names.get(name) || []) {
+        if (kind && !new RegExp(kind).test(item.pos)) continue;
+        const tier = (own ? 0 : 0.5) + more + (loosely ? 0.03 : 0);   // left before to the left
+        if (!found.has(item) || found.get(item).tier > tier) found.set(item, { tier, own, base: name === key || !more ? '' : name });
+      }
+    };
+    take(key, 0);
+    const loose = looseKey(key);
+    if (loose !== key) take(loose, 0.05);
+    const tokens = key.split(' ');
+    if (tokens.length === 1) basesOf(key).forEach(({ base, kind }) => take(base, 0.6, kind));
+    else if (tokens.length <= 8) {
+      let ways = [[]];
+      for (const token of tokens) {
+        const each = [token, ...basesOf(token).map(one => one.base)].slice(0, 4);
+        ways = ways.flatMap(way => each.map(one => [...way, one])).slice(0, 256);
+      }
+      ways.slice(1).forEach(way => { const name = way.join(' '); take(name, 0.6); if (looseKey(name) !== name) take(looseKey(name), 0.65); });
+    }
+    return found;
+  }
 
   function load() {
     if (!loading) loading = new Promise((resolve, reject) => {
@@ -39,22 +132,45 @@
       script.src = up + 'assets/search-data.js';
       script.onload = () => {
         data = window.lexiconData;
+        // go:goes went gone;child:children, as one string: small to send, quick to read.
+        (data.english || '').split(';').filter(Boolean).forEach(entry => {
+          const [base, forms] = entry.split(':');
+          forms.split(' ').forEach(form => irregular.set(form, [...(irregular.get(form) || []), base]));
+        });
         data.items.forEach((item, order) => {
           item.order = order;
           item.heading = fold(item.en);
-          // Its other English words, each as a whole (TV, telly), so that a query that is one of them
-          // ranks with the headword (Jack, 16 November 2026: "tv" found television far down the list).
-          item.alts = new Set(String(item.al || '').split(';').map(alt => fold(alt).replace(/\s*\(.*\)$/, '').trim()).filter(Boolean));
+          // The names it answers to, each as a whole: its headword, and its other English words (TV, telly),
+          // so that a query that is one of them ranks with the headword (Jack, 16 November 2026: "tv"
+          // found television far down the list).
+          const others = String(item.al || '').split(';').map(name => name.trim()).filter(Boolean);
+          item.head = nameKey(item.en);
+          const answers = (key, own, loosely) => {
+            if (!key) return;
+            const there = names.get(key);
+            if (!there) names.set(key, [{ item, own, loosely }]);
+            else if (there[there.length - 1].item !== item && !there.some(hit => hit.item === item)) there.push({ item, own, loosely });
+          };
+          const learn = (key, own) => { const loose = looseKey(key); answers(key, own); if (loose !== key) answers(loose, own, true); };
+          learn(item.head, true);
+          others.forEach(name => learn(nameKey(name), false));
+          item.others = others;
           // Each line keeps, beside its whole text, a term's own words (its Latin and its gloss, without
           // its grammar and evidence) and its headword alone (mons, of mōns, montis m.): the ranking
           // tells a word that is the term from a word quoted in its evidence.
           item.lines = item.l.map(line => ({ line, text: fold(line.slice(1).join(' ')),
             own: line[0] === 'd' ? fold(line[1] + ' ' + line[2]) : '',
             head: line[0] === 'd' ? strict(line[1]).split(/[,(]/)[0].replace(/[.!?…]+$/, '').trim() : '' }));
-          item.text = fold([item.en, item.la, item.al].join(' ')) + ' ' + item.lines.map(l => l.text).join(' ');
+          item.text = [item.heading, fold(item.la), fold(item.al)].join(' ') + ' ' + item.lines.map(l => l.text).join(' ');
           // The names a misspelling is measured against: the headword, its other English words, its Latin terms.
           item.names = [item.heading.replace(/\s*\(.*\)$/, ''), ...String(item.al || '').split(';').map(fold),
             ...item.lines.filter(l => l.line[0] === 'd').map(l => fold(l.line[1]).split(/[,(]/)[0])].map(n => n.trim()).filter(Boolean);
+          item.lines.forEach(({ head }) => {
+            if (!head) return;
+            const key = fold(head);
+            if (!heads.has(key)) heads.set(key, []);
+            if (!heads.get(key).includes(item)) heads.get(key).push(item);
+          });
           // Each term's stems, by the class of endings they take: [head, class, stem, class, stem…]
           (item.f || []).forEach(([head, ...pairs]) => {
             for (let i = 0; i < pairs.length; i += 2) {
@@ -107,18 +223,18 @@
   }
 
   // When nothing matches: the entries whose names are one letter off (two in a long word).
-  function closeTo(query, inScope) {
+  function closeTo(query) {
     if (query.length < 4) return [];
     const max = query.length >= 8 ? 2 : 1;
     return data.items.filter(inScope)
       .map(item => [Math.min(...item.names.map(name => distance(name, query, max))), item])
       .filter(([d]) => d <= max)
-      .sort((a, b) => a[0] - b[0] || a[1].order - b[1].order)
+      .sort((a, b) => a[0] - b[0] || distance(a[1].names[0], query, max) - distance(b[1].names[0], query, max) || a[1].order - b[1].order)
       .map(([, item]) => item);
   }
 
   // Map normalized matches back to original Unicode characters across inline markup.
-  function highlight(root, query) {
+  function highlight(root, queries) {
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), nodes = [];
     let text = '', node, normalized = '', offset = 0;
     while ((node = walker.nextNode())) { nodes.push({node, start: text.length}); text += node.data; }
@@ -130,9 +246,14 @@
       normalized += f; offset += ch.length;
     }
     const ranges = [];
-    for (let at = normalized.indexOf(query); at !== -1; at = normalized.indexOf(query, at + query.length)) {
-      ranges.push([starts[at], ends[at + query.length - 1]]);
+    for (const query of [].concat(queries)) {
+      if (!query) continue;
+      for (let at = normalized.indexOf(query); at !== -1; at = normalized.indexOf(query, at + query.length)) {
+        const range = [starts[at], ends[at + query.length - 1]];
+        if (!ranges.some(([from, to]) => range[0] < to && range[1] > from)) ranges.push(range);
+      }
     }
+    ranges.sort((a, b) => a[0] - b[0]);
     nodes.forEach(({node: n, start}) => {
       const fragment = document.createDocumentFragment();
       let cursor = 0;
@@ -147,182 +268,255 @@
     });
   }
 
-  function lineNode(line, query, href, wordHref) {
-    const [kind, latin, english, meta] = line;
-    const p = document.createElement('p');
-    p.className = 'search-match' + (kind === 'n' ? ' source-note' : '');
-    if (kind === 'n') {
-      p.textContent = latin;
-    } else {
-      if (latin) {
-        const strong = document.createElement('strong');
-        strong.lang = 'la'; strong.textContent = latin;
-        if (kind === 'e') strong.className = 'ex-la';
-        // Another word of the same entry (magis under “more”) leads to that entry too.
-        // A Latin word with a page of its own leads to that page.
-        if (kind === 'd' && (wordHref || href)) {
-          const a = document.createElement('a'); a.href = wordHref || href; a.className = 'match-link'; a.append(strong);
-          p.append(a);
-        } else p.append(strong);
-      }
-      if (english) p.append((latin ? ' — ' : '') + english);
-      if (meta) {
-        const span = document.createElement('span');
-        span.className = kind === 'e' ? 'src' : 'rec-meta'; span.textContent = meta;
-        p.append(' ', span);
-      }
-    }
-    highlight(p, query);
-    return p;
-  }
+  // The cards -----------------------------------------------------------------------------------
+  // A card is the answer and nothing else (22 December 2026): the English headword with its sense,
+  // the Latin with its forms, and one short example. Periods, citations, and notes are on the
+  // entry's page; the asterisk of our own formations stays. The heading of a card that answers an
+  // English word opens the entry, and so does a tap anywhere on it; the Latin word's page has a
+  // link of its own, "Latin word". The heading of a card that answers a Latin word opens the
+  // word's page. The layout and the wording are Claude's, for Jack to judge.
+  const make = (tag, name, text, lang) => {
+    const node = document.createElement(tag);
+    if (name) node.className = name;
+    if (text) node.textContent = text;
+    if (lang) node.lang = lang;
+    return node;
+  };
+  const entryHref = item => up + item.u;
+  const leadOf = item => { const best = item.matches[0]; return best && best.line[0] === 'd' ? best : item.lines.find(line => line.line[0] === 'd'); };
+  const placeOf = (item, line) => line ? item.l.indexOf(line.line) : -1;
+  const wordHref = (item, line) => { const at = placeOf(item, line); return item.w && at > -1 && item.w[at] ? up + 'l/' + item.w[at] + '.html' : ''; };
 
-  function result(item, query, typed) {
-    const card = document.createElement('article');
-    card.className = 'search-result'; card.dataset.resultFor = item.id;
-    const best = item.matches[0];
-    const label = document.createElement('p'); label.className = 'eyebrow';
-    label.textContent = data.categories[item.k] + ' · ' + (item.close ? 'Close spelling' : item.cited ? 'Evidence or grammar' : best ? KINDS[best.line[0]] : 'Related entry');
-    const lead = best && best.line[0] !== 'n' ? best.line[1]
-      : item.la || (item.l.find(line => line[0] === 'd') || [])[1] || item.en;
-    if (best && best.line[0] === 'e') card.classList.add('search-example');
-    const title = document.createElement('h3'), link = document.createElement('a');
-    // The Latin heading leads to its word's page when it has one (Jack, 16 November 2026: a tap
-    // on the Latin word opened the English entry); the rest of the card opens the entry.
-    const wordOf = line => { const at = item.l.indexOf(line); return item.w && at > -1 && item.w[at] ? up + 'l/' + item.w[at] + '.html' : ''; };
-    const leadLine = best && best.line[0] === 'd' ? best.line : (!best || best.line[0] === 'n') && !item.la ? item.l.find(line => line[0] === 'd') : null;
-    const entryHref = up + item.u;
-    link.href = (leadLine && wordOf(leadLine)) || entryHref; link.lang = 'la'; link.textContent = lead;
-    title.append(link); highlight(title, query);
-    // The whole card opens the entry, not only its Latin heading: on a phone a tap anywhere on it
-    // must work. Selecting text, or a link inside the card, is left alone.
-    card.addEventListener('click', event => {
-      if (event.target.closest('a') || String(getSelection()) ) return;
-      location.href = entryHref;
-    });
-    const english = document.createElement('p'); english.className = 'r-en'; english.textContent = item.en;
-    if (item.pos) {
-      const pos = document.createElement('span'); pos.className = 'pos'; pos.textContent = item.pos;
-      english.append(' ', pos);
-    }
-    highlight(english, query);
-    const snippets = document.createElement('div'); snippets.className = 'search-snippets';
-    if (item.form && fold(item.form) !== query) {
-      // piscinam: “piscinam” is a form of piscīna.
-      const note = document.createElement('p'); note.className = 'source-note form-of';
-      const head = document.createElement('span'); head.lang = 'la'; head.textContent = item.form;
-      note.append(`“${typed}” is a form of `, head, '.');
-      snippets.append(note);
-    }
-    item.matches.slice(0, 3).forEach((match, i) => {
-      const line = match.line.slice();
-      if (i === 0 && line[0] !== 'n' && line[1] === lead) line[1] = '';
-      if (line.slice(1).some(Boolean)) snippets.append(lineNode(line, query, entryHref, match.line[0] === 'd' ? wordOf(match.line) : ''));
-    });
-    if (!best && !item.close) {
-      const note = document.createElement('p'); note.className = 'source-note';
-      note.textContent = 'Matches ' + (item.heading.includes(query) ? 'this entry’s heading' : 'an alternative search term') + '.';
-      snippets.append(note);
-    }
-    card.append(label, title, english, snippets);
-    return card;
+  // One key for one Latin word: its page, and on a page that several words share (volō, velle and
+  // volō, volāre) which of them it is, as the builder tells them apart. A use that the builder
+  // could not give to one of them is a word by itself; a phrase, which has no page, is its text.
+  function latinKey(item, line) {
+    const at = placeOf(item, line);
+    if (at < 0) return '';
+    if (!item.w || !item.w[at]) return 'p|' + squeeze(line.line[1].toLowerCase());
+    const which = item.h ? item.h[at] : 0;
+    return 'w|' + item.w[at] + '|' + (which < 0 ? item.id : which);
   }
-
-  // The Latin word an entry's card leads with, when the search found the entry by that word:
-  // the address of the word's page, or the word itself where it has none. Empty for the rest.
-  function wordKey(item) {
-    const best = item.matches[0];
-    if (!best || best.line[0] !== 'd' || !(item.form || item.byWord)) return '';
-    const at = item.l.indexOf(best.line);
-    return (item.w && at > -1 && item.w[at]) || fold(best.head || best.line[1]);
-  }
-
   // The sentence an entry's card leads with, when the search found the entry by one of its
-  // examples: the Latin and its place. Empty for the rest.
+  // examples: the Latin, by its first six words, since one entry may quote more of it than another.
+  // Empty for the rest.
   function exampleKey(item) {
     const best = item.matches[0];
-    if (!best || best.line[0] !== 'e' || !best.line[1]) return '';
-    return 'e|' + strict(best.line[1]) + '|' + (best.line[3] || '');
+    return best && best.line[0] === 'e' && best.line[1] ? 'e|' + plainWords(best.line[1]).split(' ').slice(0, 6).join(' ') : '';
   }
 
-  // The list of the entries a shared card stands for: each with its English headword, its part
-  // of speech, its category, and (on a word's card) what the word means there.
-  function sensesList(items, query, glossed) {
-    const senses = document.createElement('ul'); senses.className = 'search-senses';
-    items.forEach(item => {
-      const li = document.createElement('li'); li.dataset.senseFor = item.id;
-      const a = document.createElement('a'); a.className = 'sense-link'; a.href = up + item.u;
-      const english = document.createElement('span'); english.className = 'sense-en'; english.textContent = item.en;
-      a.append(english);
-      if (item.pos) {
-        const pos = document.createElement('span'); pos.className = 'pos'; pos.textContent = item.pos;
-        a.append(' ', pos);
-      }
-      const where = document.createElement('span'); where.className = 'sense-cat'; where.textContent = data.categories[item.k];
-      a.append(' ', where);
-      // What the word means in this entry, where the entry says more than its headword.
-      const gloss = glossed && item.matches[0].line[2];
-      if (gloss && fold(gloss) !== fold(item.en)) {
-        const says = document.createElement('span'); says.className = 'sense-gloss'; says.textContent = gloss;
-        a.append(says);
-      }
-      highlight(a, query);
-      li.append(a); senses.append(li);
-    });
-    return senses;
+  // An entry's name: the headword, and its sense, which stands in brackets, more lightly.
+  function nameNodes(parent, item, more) {
+    const [, name, sense] = /^(.*?)(\s*\(.*\))?$/.exec(item.en);
+    parent.append(make('span', 'en-word', name || item.en));
+    if (sense) parent.append(make('span', 'en-sense', sense));
+    if (more && item.pos) parent.append(' ', make('span', 'pos', item.pos));
   }
-
-  // The card of a sentence that stands as an example in several entries (Jack, 13 December 2026:
-  // "angel" found Tobit's blessing three times, once for each entry that quotes it): the sentence
-  // once, with its English and its place, then the entries that quote it.
-  function exampleResult(items, query) {
-    const first = items[0], line = first.matches[0].line;
-    const card = document.createElement('article');
-    card.className = 'search-result search-example search-shared'; card.dataset.resultFor = first.id;
-    const label = document.createElement('p'); label.className = 'eyebrow';
-    label.textContent = `${KINDS.e} · ${items.length} entries`;
-    const title = document.createElement('h3'), link = document.createElement('a');
-    link.href = up + first.u; link.lang = 'la'; link.textContent = line[1];
-    title.append(link); highlight(title, query);
-    card.append(label, title);
-    if (line[2] || line[3]) {
-      const snippets = document.createElement('div'); snippets.className = 'search-snippets';
-      snippets.append(lineNode(['e', '', line[2], line[3]], query, '', ''));
-      card.append(snippets);
+  // The Latin of a term, as the dictionary gives it, with the asterisk if it is ours.
+  function latinNode(item, line, text) {
+    const node = make('span', 'la-word');
+    if (item.o && item.o.includes(placeOf(item, line))) {
+      const mark = make('span', 'ours', '*'); mark.title = 'Our own formation: no source has this word or phrase';
+      node.append(mark, make('span', 'vh', ' (our own formation) '));
     }
-    card.append(sensesList(items, query, false));
+    node.append(make('span', '', text || line.line[1], 'la'));
+    return node;
+  }
+  function wordLink(item, line) {
+    const href = wordHref(item, line);
+    if (!href) return '';
+    const link = make('a', 'word-link', 'Latin word'); link.href = href;
+    const head = make('span', 'vh', ': '); head.append(make('span', '', line.line[1].split(/[,(]/)[0].trim(), 'la'));
+    link.append(head);
+    return link;
+  }
+
+  // One short example of the answer: a sentence that has the word in it, the shortest first.
+  function exampleOf(item, line) {
+    const head = line && line.head;
+    if (!head || head.includes(' ')) return null;
+    const own = (item.f || []).find(([name]) => strict(name) === head);
+    const roots = own ? own.slice(1).filter((_, i) => i % 2).filter(stem => stem.length > 2) : [];
+    const has = new RegExp('(?:^|[^a-z])(?:' + [fold(head) + '(?![a-z])', ...roots.map(escaped)].join('|') + ')');
+    return item.lines.filter(one => one.line[0] === 'e' && one.line[1] && one.line[1].length + one.line[2].length <= 110 && has.test(fold(one.line[1])))
+      .sort((a, b) => (a.line[1].length + a.line[2].length) - (b.line[1].length + b.line[2].length))[0] || null;
+  }
+  function exampleNode(line) {
+    const p = make('p', 'r-ex');
+    p.append(make('span', 'ex-la', line.line[1], 'la'));
+    if (line.line[2]) p.append(' ' + line.line[2]);
+    return p;
+  }
+  // The words around a match in a note or in a term's evidence, when that is all that was found.
+  function noteNode(line, queries) {
+    const text = line.line[0] === 'n' ? line.line[1] : line.line[3], folded = fold(text);
+    const at = Math.max(0, ...queries.map(query => folded.indexOf(query)).filter(i => i > -1));
+    const from = at > 50 ? text.lastIndexOf(' ', at - 30) + 1 : 0;
+    return make('p', 'r-note', 'In the notes: ' + (from ? '… ' : '') + text.slice(from, from + 150) + (text.length > from + 150 ? ' …' : ''));
+  }
+
+  function opens(card, href) {
     card.addEventListener('click', event => {
-      if (event.target.closest('a') || String(getSelection())) return;
-      location.href = up + first.u;
+      if (event.target.closest('a, summary') || String(getSelection())) return;
+      location.href = href;
     });
+  }
+  const formNote = (item, typed) => {
+    const note = make('p', 'form-of');
+    note.append(`“${typed}” is a form of `, make('span', '', item.form, 'la'), '.');
+    return note;
+  };
+
+  // The entries of a shared card, a line to each, every line a link to its entry. After the first
+  // ones the rest are folded away.
+  const LINES = 5;
+  function linesOf(items, line) {
+    const list = make('ul', 'search-senses'), nodes = items.map(line);
+    list.append(...nodes.slice(0, nodes.length > LINES + 1 ? LINES : nodes.length));
+    if (nodes.length <= LINES + 1) return [list];
+    const more = make('details', 'more-senses'), rest = make('ul', 'search-senses');
+    more.append(make('summary', '', `${nodes.length - LINES} more`), rest);
+    rest.append(...nodes.slice(LINES));
+    return [list, more];
+  }
+  function senseLine(item) {
+    const li = document.createElement('li'); li.dataset.senseFor = item.id;
+    const link = make('a', 'sense-link'); link.href = entryHref(item);
+    li.append(link);
+    return [li, link];
+  }
+  // What the word means in an entry, where that says more than the entry's name.
+  const glossOf = (item, line) => line && line.line[2] && nameKey(line.line[2]) !== item.head ? line.line[2] : '';
+
+  // An entry that answers an English word.
+  function entryCard(item) {
+    const card = make('article', 'search-result'); card.dataset.resultFor = item.id;
+    const line = leadOf(item), best = item.matches[0];
+    const title = document.createElement('h3'), link = document.createElement('a');
+    link.href = entryHref(item); nameNodes(link, item); title.append(link);
+    if (item.pos) title.append(' ', make('span', 'pos', item.pos));
+    card.append(title);
+    if (item.also) card.append(make('p', 'r-also', 'also ' + item.also));
+    if (line) {
+      const row = make('div', 'r-line'), p = make('p', 'r-la');
+      p.append(latinNode(item, line));
+      if (item.glossed && glossOf(item, line)) p.append(make('span', 'r-gloss', ' ' + glossOf(item, line)));
+      row.append(p, wordLink(item, line)); card.append(row);
+    }
+    if (best && (best.line[0] === 'n' || item.cited)) card.append(noteNode(best, current.marks));
+    else {
+      const example = exampleOf(item, line);
+      if (example) card.append(exampleNode(example));
+    }
+    opens(card, entryHref(item));
     return card;
   }
 
-  // The card of a Latin word that answers several entries: the word once, then each entry with
-  // its English headword, its part of speech, its category, and what the word means there.
-  function wordResult(items, query, typed) {
-    const first = items[0], best = first.matches[0], at = first.l.indexOf(best.line);
-    const wordHref = first.w && at > -1 && first.w[at] ? up + 'l/' + first.w[at] + '.html' : '';
-    const card = document.createElement('article');
-    card.className = 'search-result search-word'; card.dataset.resultFor = first.id;
-    const label = document.createElement('p'); label.className = 'eyebrow';
-    label.textContent = `Latin word · ${items.length} entries`;
-    const title = document.createElement('h3'), link = document.createElement('a');
-    // The fullest dictionary form any of the entries gives (trānsferō, trānsferre, trānstulī, trānslātum).
-    const fullest = items.map(item => item.matches[0].line[1]).reduce((a, b) => b.length > a.length ? b : a);
-    link.href = wordHref || up + first.u; link.lang = 'la'; link.textContent = fullest;
-    title.append(link); highlight(title, query);
-    card.append(label, title);
-    if (first.form && fold(first.form) !== query) {
-      const note = document.createElement('p'); note.className = 'source-note form-of';
-      const head = document.createElement('span'); head.lang = 'la'; head.textContent = first.form;
-      note.append(`“${typed}” is a form of `, head, '.');
-      card.append(note);
-    }
-    card.append(sensesList(items, query, true));
-    card.addEventListener('click', event => {
-      if (event.target.closest('a') || String(getSelection())) return;
-      location.href = wordHref || up + first.u;
+  // Several entries for one English word (light: lūx, levis, accendō), or for one Latin word found by
+  // its English: the English once, then a line to each entry, with the Latin once where neighbours
+  // share it (receive a guest, receive a letter: accipiō). An entry with another English name says so.
+  function headwordCard(items) {
+    const first = items[0], card = make('article', 'search-result search-headword'); card.dataset.resultFor = first.id;
+    const name = /^(.*?)(\s*\(.*\))?$/.exec(first.en)[1] || first.en, title = document.createElement('h3');
+    title.append(make('span', 'en-word', name)); card.append(title);
+    if (first.also) card.append(make('p', 'r-also', 'also ' + first.also));
+    const byWord = new Map();
+    items.forEach(item => {
+      const key = latinKey(item, leadOf(item)) || item.id;
+      if (!byWord.has(key)) byWord.set(key, []);
+      byWord.get(key).push(item);
     });
+    const ordered = [...byWord.values()].flat();
+    let before = null;
+    card.append(...linesOf(ordered, item => {
+      const [li, link] = senseLine(item), line = leadOf(item), key = latinKey(item, line);
+      if (line && key !== before) {
+        const full = byWord.get(key).map(one => leadOf(one).line[1]).reduce((a, b) => b.length > a.length ? b : a);
+        link.append(latinNode(item, line, full));
+      }
+      const says = make('span', 'sense-says');
+      const sense = /^(.*?)(?:\s*\((.*)\))?$/.exec(item.en);
+      if (item.head === first.head) says.append(sense[2] || glossOf(item, line) || item.en);
+      else nameNodes(says, item);
+      if (item.pos) says.append(' ', make('span', 'pos', item.pos));
+      link.append(says);
+      if (key !== before) li.append(wordLink(item, line));
+      before = key;
+      return li;
+    }));
+    opens(card, entryHref(first));
+    return card;
+  }
+
+  // The card of a Latin word: the word once, in the fullest dictionary form any of its entries
+  // gives, leading to its page; then each entry with its English and what the word means there
+  // (Jack, 23 November 2026: "transfer" found trānsferō four times).
+  function wordCard(items, typed) {
+    const first = items[0], line = leadOf(first), href = wordHref(first, line) || entryHref(first);
+    const card = make('article', 'search-result search-word'); card.dataset.resultFor = first.id;
+    const full = items.map(item => leadOf(item).line[1]).reduce((a, b) => b.length > a.length ? b : a);
+    const title = document.createElement('h3'), link = document.createElement('a');
+    link.href = href; link.append(latinNode(first, line, full)); title.append(link); card.append(title);
+    if (first.form && fold(first.form) !== fold(typed)) card.append(formNote(first, typed));
+    card.append(...linesOf(items, item => {
+      const [li, sense] = senseLine(item), says = make('span', 'sense-en');
+      nameNodes(says, item); sense.append(says);
+      if (item.pos) sense.append(' ', make('span', 'pos', item.pos));
+      const gloss = glossOf(item, leadOf(item));
+      if (gloss) sense.append(make('span', 'sense-gloss', gloss));
+      return li;
+    }));
+    if (items.length === 1) { const example = exampleOf(first, line); if (example) card.append(exampleNode(example)); }
+    opens(card, href);
+    return card;
+  }
+
+  // The card of a sentence, found by its own words: the sentence once, with its English, and the
+  // entries it stands under (Jack, 13 December 2026: "angel" found Tobit's blessing three times,
+  // once for each entry that quotes it).
+  function exampleCard(items) {
+    const first = items[0], line = first.matches[0], card = make('article', 'search-result search-example');
+    card.dataset.resultFor = first.id;
+    const title = document.createElement('h3'), link = make('a', '', line.line[1], 'la');
+    link.href = entryHref(first); title.append(link); card.append(title);
+    if (line.line[2]) card.append(make('p', 'r-says', line.line[2]));
+    if (items.length === 1) {
+      const under = make('p', 'r-under', 'Example under '); nameNodes(under, first); card.append(under);
+    } else {
+      card.classList.add('search-shared');
+      card.append(make('p', 'r-under', 'Example under'), ...linesOf(items, item => {
+        const [li, sense] = senseLine(item), says = make('span', 'sense-en');
+        nameNodes(says, item); sense.append(says);
+        if (item.pos) sense.append(' ', make('span', 'pos', item.pos));
+        return li;
+      }));
+    }
+    opens(card, entryHref(first));
+    return card;
+  }
+
+  // One card for one thing. An entry found by its headword shares a card with the others of that
+  // headword (572 headwords have several entries, one to a sense: "receive" found accipiō twice);
+  // an entry that leads with a Latin word joins the card that has that word already, whichever way
+  // it was found; and the entries found by the same sentence share the sentence's card.
+  function cardsOf(matching) {
+    const cards = [], shared = new Map();
+    matching.forEach(item => {
+      const sentence = exampleKey(item), latin = sentence ? '' : item.cited || item.matches[0]?.line[0] === 'n' ? '' : latinKey(item, leadOf(item));
+      const byLatin = !item.named && (item.form || item.byWord);
+      const keys = (sentence ? [sentence] : [!byLatin && item.named && item.named.own ? 'n|' + item.head : '', latin])
+        .filter(Boolean).map(key => key + (item.whole ? '' : '|inside'));
+      let card = keys.map(key => shared.get(key)).find(Boolean);
+      if (card) card.items.push(item);
+      else cards.push(card = { items: [item], kind: sentence ? 'sentence' : byLatin ? 'latin' : 'english' });
+      keys.forEach(key => { if (!shared.has(key)) shared.set(key, card); });
+    });
+    return cards;
+  }
+  function cardNode({ items, kind }, typed) {
+    const card = kind === 'sentence' ? exampleCard(items) : kind === 'latin' ? wordCard(items, typed)
+      : items.length > 1 ? headwordCard(items) : entryCard(items[0]);
+    highlight(card, current.marks);
     return card;
   }
 
@@ -343,17 +537,12 @@
 
   // Draw the next results of the current search.
   function draw() {
-    const { cards, firstInside, inside, query, typed } = current;
+    const { cards, firstInside, inside, typed } = current;
     const fragment = document.createDocumentFragment();
     const end = Math.min(cards.length, drawn + PAGE);
     for (let index = drawn; index < end; index++) {
-      if (index === firstInside) {
-        const divide = document.createElement('h2'); divide.className = 'results-divide';
-        divide.textContent = `Inside longer words: ${inside}`;
-        fragment.append(divide);
-      }
-      const items = cards[index].items;
-      fragment.append(items.length < 2 ? result(items[0], query, typed) : cards[index].example ? exampleResult(items, query) : wordResult(items, query, typed));
+      if (index === firstInside) fragment.append(make('h2', 'results-divide', `Inside longer words: ${inside}`));
+      fragment.append(cardNode(cards[index], typed));
     }
     drawn = end;
     list.append(fragment);
@@ -363,12 +552,150 @@
     window.lexiconDisplay?.render(list);
   }
 
+  const inScope = item => !scope || item.k === scope || (item.x || []).includes(scope);
+  // An item as a result: found by a name, or offered, with its answer first.
+  function offer(item, rank, line) {
+    item.close = false; item.cited = false; item.form = null; item.byWord = false; item.glossed = false; item.whole = true;
+    item.named = null; item.also = ''; item.rank = rank;
+    const lead = line || item.lines.find(one => one.line[0] === 'd');
+    item.matches = lead ? [lead] : [];
+    return item;
+  }
+
+  // The entries that match the words as typed, or have a name of which they are a form.
+  function find(typed) {
+    const query = squeeze(fold(typed)), written = squeeze(strict(typed));
+    // A term that has the query in its own words comes before an example, and an example before a
+    // term that has it only in its grammar or evidence (Jack, 19 November 2026: mons found summus,
+    // tendō, immānis, and Appennīnus, each for a quotation with mōns in it, before mōns itself).
+    const rank = line => line.line[0] === 'd' ? (line.own.includes(query) ? 0 : 1.5) : ({ e: 1, n: 2 })[line.line[0]];
+    const forms = formsOf(query);
+    // A word typed with a long vowel is Latin.
+    const named = /[āēīōūȳ]/.test(typed.normalize('NFC').toLowerCase()) ? new Map() : namedBy(typed);
+    const bases = [...new Set([...named.values()].map(hit => hit.base).filter(Boolean))];
+    // Beside the entry found by another form of the word, those that have it in their headword: apple tree.
+    const kin = query.includes(' ') || !bases.length ? null : new RegExp('(?:^| )(?:' + bases.map(escaped).join('|') + ')(?: |$)');
+    const whole = new RegExp('(^|[^a-z0-9])' + escaped(query) + '($|[^a-z0-9])');
+    const matching = data.items.filter(item => inScope(item) && (item.text.includes(query) || forms.has(item) || named.has(item) || (kin && kin.test(item.head))));
+    matching.forEach(item => {
+      item.close = false; item.cited = false; item.also = ''; item.glossed = false;
+      item.named = named.get(item) || null;
+      // An English word that is also a Latin form (transfer) is the English word on its own entry.
+      item.form = item.named ? null : forms.get(item) || null;
+      let led = false;
+      item.matches = item.lines.filter(line => line.text.includes(query)).sort((a, b) => rank(a) - rank(b));
+      const answer = item.lines.find(line => line.line[0] === 'd');
+      const lead = line => { item.matches = [line, ...item.matches.filter(one => one !== line)]; };
+      // A form of one of the record's terms leads with that term.
+      if (item.form) {
+        const term = item.lines.find(line => line.head && line.head === strict(item.form)) || item.lines.find(line => line.line[0] === 'd' && line.text.startsWith(fold(item.form)));
+        if (term) { lead(term); led = true; }
+      }
+      const heading = item.heading.includes(query), relative = !item.text.includes(query) && !item.form;
+      // A record's answer doesn't repeat its headword; a match on the headword finds the answer.
+      // The record's own answer leads, even when another of its terms also matches (soap: sāpō
+      // before sāpōnis quadrula, "a bar of soap").
+      if ((heading || item.named || relative) && answer && !item.form) { lead(answer); led = true; }
+      // The query is the headword of one of the record's terms, whole: that term leads. It is the
+      // word as typed (tu is tū), or as typed by a reader who writes i for j and u for v (iam is
+      // jam, uideo is videō); failing those, whatever folds to the same letters (tv and tū).
+      const typedAs = line => line.head === written || (line.head && fold(line.head) === written);
+      const word = item.lines.find(typedAs) || item.lines.find(line => line.head && fold(line.head) === query);
+      if (word) { lead(word); item.form = null; }
+      item.byWord = Boolean(word);
+      const first = item.matches[0];
+      const definition = first?.line[0] === 'd' && (led || first.own.includes(query));
+      item.cited = first?.line[0] === 'd' && !definition;
+      item.rank = definition && heading ? 1 : definition ? 2 : heading ? 3 : item.matches.length ? 4 : 5;
+      // A term that has the query as a word of its own (mōns ignivomus) before one that has it only
+      // inside a longer word (monstrous, in the gloss of immānis).
+      if (item.rank === 2 && !led && !whole.test(first.own)) item.rank = 2.5;
+      // The gloss is shown where it is what was found.
+      item.glossed = definition && !heading && !item.named;
+      if (relative && !item.named) item.rank = 3.2;
+      // A name of the entry, whole: the headword (soap, or soap with a sense) before longer ones that
+      // contain it (soap bubble), its other words just after it, and a form of either after those.
+      if (item.named) {
+        // A headword without a sense in brackets is the plain word: water before water (plants).
+        item.rank = Math.min(item.rank, item.named.tier + (item.named.own && item.en.includes('(') ? 0.01 : 0));
+        if (!item.named.own) {
+          const key = item.named.base || nameKey(typed);
+          item.also = item.others.find(name => nameKey(name) === key || looseKey(nameKey(name)) === looseKey(key)) || '';
+        }
+      } else if (!heading && !item.byWord && !item.form) {
+        item.also = item.rank === 5 || (item.rank === 2 && !first.own.includes(query)) ? item.others.find(name => fold(name).includes(query)) || '' : '';
+      }
+      // A Latin form (piscinam) comes after the English headwords and before matches inside entries.
+      if (item.form && item.rank > 1) item.rank = 1.5;
+      // The Latin word itself ranks with the English headword itself: first where it is the record's
+      // answer, then where it is one of the record's other words.
+      // A word found only by reading a typed v as u (tv, tū) comes after the English word typed whole (TV).
+      if (word) item.rank = Math.min(item.rank, (word === answer ? 0 : 0.5) + (typedAs(word) ? 0 : 0.6));
+      // The word itself (ship) before the entries that only have it inside a longer word (relationship, worship).
+      item.whole = Boolean(item.form || item.named || relative) || whole.test(item.text);
+    });
+    matching.sort((a, b) => b.whole - a.whole || a.rank - b.rank || a.order - b.order);
+    return { matching, bases, query, exact: [...named.values()].some(hit => !hit.base) };
+  }
+
+  // The parts of a phrase that the lexicon has: the longest names in it first (go to bed, in "time to
+  // go to bed"), then its other telling words, each with its entries; a word it does not have is
+  // read as the nearest spelling. Small words (where is the) are passed over.
+  function partsOf(typed) {
+    const words = plainWords(typed).split(' ').filter(Boolean), parts = [], used = words.map(() => false);
+    for (let size = Math.min(6, words.length); size; size--) {
+      const here = [];
+      for (let at = 0; at + size <= words.length; at++) {
+        const some = words.slice(at, at + size);
+        if (used.slice(at, at + size).some(Boolean) || some.every(word => SMALL.has(word))) continue;
+        if (size > 1 && /^(?:to|the|a|an)$/.test(some[0])) continue;
+        let text = some.join(' '), tier = 9;
+        const byName = [...namedBy(text)].filter(([item]) => inScope(item)).sort((a, b) => a[1].tier - b[1].tier || a[0].order - b[0].order);
+        let hits = byName.map(([item]) => item);
+        if (hits.length) tier = byName[0][1].tier;
+        else if (size === 1) {
+          hits = [...new Set([...(heads.get(fold(text)) || []), ...formsOf(fold(text)).keys()])].filter(inScope);
+          if (!hits.length && ![...SMALL].some(small => small.length > 2 && distance(small, text, 1) <= 1)) {
+            hits = closeTo(fold(text)).slice(0, 3);
+            if (hits.length) text = hits[0].head;
+          }
+        }
+        if (hits.length) here.push({ text, at, size, tier, hits });
+      }
+      // Of two names that overlap, the headword: go to bed before time to go.
+      here.sort((a, b) => a.tier - b.tier || a.at - b.at).forEach(part => {
+        if (used.slice(part.at, part.at + size).some(Boolean)) return;
+        used.fill(true, part.at, part.at + size); parts.push(part);
+      });
+    }
+    return parts.sort((a, b) => b.size - a.size || a.hits.length - b.hits.length || a.at - b.at);
+  }
+  // Nothing has the whole phrase: the entries and sentences that have all its telling words, and
+  // then the entries of its parts, the first of each before the rest of any.
+  function nearest(typed) {
+    const parts = partsOf(typed), seen = new Set(), found = [];
+    const add = (item, line) => { if (!seen.has(item)) { seen.add(item); found.push(offer(item, found.length, line)); } };
+    const telling = plainWords(typed).split(' ').filter(word => !SMALL.has(word));
+    if (telling.length > 1) {
+      const tests = telling.map(word => new RegExp('(?:^|[^a-z])(?:' + [word, ...basesOf(word).map(one => one.base)].map(fold).map(escaped).join('|') + ')(?:$|[^a-z])'));
+      const all = text => tests.every(test => test.test(text));
+      const candidates = data.items.filter(item => inScope(item) && all(item.text));
+      candidates.filter(item => item.names.some(all)).slice(0, 5).forEach(item => add(item));
+      candidates.map(item => [item, item.lines.find(line => line.line[0] === 'e' && all(line.text))]).filter(([, line]) => line)
+        .slice(0, 3).forEach(([item, line]) => add(item, line));
+    }
+    for (let i = 0; i < 6; i++) parts.forEach(part => { if (part.hits[i]) add(part.hits[i]); });
+    return { found, parts };
+  }
+
+  const listed = words => words.map(word => `“${word}”`).join(', ').replace(/, (“[^“]*”)$/, words.length > 2 ? ', and $1' : ' and $1');
+
   function apply() {
-    const typed = search.value.trim(), query = fold(typed);
+    const typed = search.value.trim();
     remember(typed);
-    if (!query) {
+    if (!squeeze(fold(typed))) {
       rendered = null; current = null; drawn = 0; more.hidden = true; busy(false); show(false); list.replaceChildren();
-      count.textContent = resting; empty.style.display = 'none';
+      count.textContent = resting; empty.style.display = 'none'; delete results.dataset.for;
       return;
     }
     if (!data) {
@@ -378,102 +705,54 @@
     }
     busy(false);
     // What was typed, not only what it folds to: tu and tv are one search and two orders.
-    if (strict(typed) + '|' + scope === rendered) return;
-    rendered = strict(typed) + '|' + scope;
-    // A term that has the query in its own words comes before an example, and an example before a
-    // term that has it only in its grammar or evidence (Jack, 19 November 2026: mons found summus,
-    // tendō, immānis, and Appennīnus, each for a quotation with mōns in it, before mōns itself).
-    const rank = line => line.line[0] === 'd' ? (line.own.includes(query) ? 0 : 1.5) : ({ e: 1, n: 2 })[line.line[0]];
-    const inScope = item => !scope || item.k === scope || (item.x || []).includes(scope);
-    const forms = formsOf(query);
-    const whole = new RegExp('(^|[^a-z0-9])' + query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z0-9])');
-    const written = strict(typed);
-    let matching = data.items.filter(item => inScope(item) && (item.text.includes(query) || forms.has(item)));
-    matching.forEach(item => {
-      item.close = false; item.cited = false;
-      item.form = forms.get(item) || null;
-      let led = false;
-      item.matches = item.lines.filter(line => line.text.includes(query)).sort((a, b) => rank(a) - rank(b));
-      // A form of one of the record's terms leads with that term.
-      if (item.form) {
-        const answer = item.lines.find(line => line.line[0] === 'd' && line.text.startsWith(fold(item.form)));
-        if (answer) { item.matches = [answer, ...item.matches.filter(line => line !== answer)]; led = true; }
-      }
-      const heading = item.heading.includes(query);
-      // A record's answer doesn't repeat its headword; a match on the headword finds the answer.
-      // The record's own answer leads, even when another of its terms also matches (soap: sāpō
-      // before sāpōnis quadrula, "a bar of soap").
-      if (heading && item.id.startsWith('c-') && !item.form) {
-        const answer = item.lines.find(line => line.line[0] === 'd');
-        if (answer) { if (item.matches[0] !== answer) item.matches = [answer, ...item.matches.filter(line => line !== answer)]; led = true; }
-      }
-      // The query is the headword of one of the record's terms, whole: that term leads. It is the
-      // word as typed (tu is tū), or as typed by a reader who writes i for j and u for v (iam is
-      // jam, uideo is videō); failing those, whatever folds to the same letters (tv and tū).
-      const typedAs = line => line.head === written || (line.head && fold(line.head) === written);
-      const word = item.lines.find(typedAs) || item.lines.find(line => line.head && fold(line.head) === query);
-      if (word) { item.matches = [word, ...item.matches.filter(line => line !== word)]; item.form = null; }
-      item.byWord = Boolean(word);
-      const first = item.matches[0];
-      const definition = first?.line[0] === 'd' && (led || first.own.includes(query));
-      item.cited = first?.line[0] === 'd' && !definition;
-      // The headword itself (soap, or soap with a sense) before longer ones that contain it (soap bubble).
-      const exact = item.heading === query || item.heading.startsWith(query + ' (');
-      item.rank = definition && heading ? (exact ? 0 : 1) : definition ? 2 : heading ? 3 : item.matches.length ? 4 : 5;
-      // A term that has the query as a word of its own (mōns ignivomus) before one that has it only
-      // inside a longer word (monstrous, in the gloss of immānis).
-      if (item.rank === 2 && !led && !whole.test(first.own)) item.rank = 2.5;
-      // The query is one of the entry's other words, whole: it ranks just after the headword itself.
-      // Its card still leads with the answer and says it matched an alternative search term.
-      if (item.alts.has(query) && item.rank > 0) item.rank = 0.5;
-      // A Latin form (piscinam) comes after the English headwords and before matches inside entries.
-      if (item.form && item.rank > 1) item.rank = 1.5;
-      // The Latin word itself ranks with the English headword itself: first where it is the record's
-      // answer, then where it is one of the record's other words.
-      // A word found only by reading a typed v as u (tv, tū) comes after the English word typed whole (TV).
-      if (word) item.rank = Math.min(item.rank, (word === item.lines.find(line => line.line[0] === 'd') ? 0 : 0.5) + (typedAs(word) ? 0 : 0.6));
-    });
-    // The word itself (ship) before the entries that only have it inside a longer word (relationship, worship).
-    matching.forEach(item => { item.whole = Boolean(item.form) || whole.test(item.text); });
-    matching.sort((a, b) => b.whole - a.whole || a.rank - b.rank || a.order - b.order);
-    const inside = matching.some(item => item.whole) ? matching.filter(item => !item.whole).length : 0;
-    // Nothing matches: offer the entries one letter off (piscnia, pyjams).
-    const close = !matching.length;
-    if (close) {
-      matching = closeTo(query, inScope);
-      matching.forEach(item => {
-        item.close = true; item.form = null; item.cited = false; item.byWord = false;
-        const answer = item.lines.find(line => line.line[0] === 'd');
-        item.matches = answer ? [answer] : [];
-      });
+    if (typed + '|' + scope === rendered) return;
+    rendered = typed + '|' + scope;
+    const where = scope ? ' in ' + data.categories[scope] : '';
+    const entries = n => `${n.toLocaleString('en')} ${n === 1 ? 'entry' : 'entries'}${where}`;
+    // A question is searched for what it asks about, unless the lexicon has the question itself
+    // (how do you say it in Latin?).
+    let text = typed.replace(/[\s.,;:!?…]+$/, '') || typed, result = find(text), says = '', close = false;
+    const wanted = result.exact ? '' : asked(text);
+    if (wanted) {
+      const again = find(wanted);
+      if (again.matching.length || !result.matching.length) { result = again; text = wanted; }
     }
-    // One card for a Latin word that answers several entries (Jack, 23 November 2026: "transfer"
-    // found trānsferō four times, once for each entry it stands in, each with the same heading and
-    // another category). The entries that lead with the same Latin word, found by that word or a
-    // form of it, share a card at the place of the first of them; it lists them. Everything else
-    // keeps a card of its own. The wording and the look of the shared card are Claude's, for Jack
-    // to judge.
-    const cards = [], shared = new Map();
-    matching.forEach(item => {
-      // So too the entries found by the same sentence, quoted in each of them (Jack, 13 December
-      // 2026): they share a card that prints the sentence once.
-      const word = close ? '' : wordKey(item), key = word || (close ? '' : exampleKey(item)), card = key && shared.get(key);
-      if (card) { card.items.push(item); return; }
-      const made = { items: [item], example: !word && Boolean(key) };
-      if (key) shared.set(key, made);
-      cards.push(made);
-    });
-    const firstInside = inside ? cards.findIndex(card => !card.items[0].whole) : -1;
-    current = { cards, firstInside, inside, close, query, typed }; drawn = 0;
+    let { matching, bases } = result, marks = [result.query, ...bases.map(fold)];
+    const inside = matching.some(item => item.whole) ? matching.filter(item => !item.whole).length : 0;
+    const phrase = plainWords(text).includes(' ');
+    if (matching.length) {
+      says = entries(matching.length - inside);
+      if (bases.length && !phrase) says += ` for ${listed([text, ...bases.slice(0, 2)])}`;
+      else if (wanted) says += ` for “${text}”`;
+      // Only sentences have the phrase: the entries of its parts follow them.
+      if (phrase && !inside && matching.every(item => item.rank >= 4)) {
+        const had = new Set(matching);
+        partsOf(text).forEach(part => part.hits.slice(0, 3).forEach(item => { if (!had.has(item)) { had.add(item); matching.push(offer(item, 6)); } }));
+        says = entries(matching.length);
+      }
+    } else {
+      // Nothing matches: a slip of the pen (pyjams), or a phrase the lexicon has only in parts.
+      const near = phrase ? nearest(text) : { found: [], parts: [] };
+      const unread = phrase && near.parts.reduce((n, part) => n + part.size, 0) < plainWords(text).split(' ').filter(word => !SMALL.has(word)).length;
+      const alike = !phrase || unread || !near.found.length ? closeTo(fold(text)).map((item, i) => offer(item, i)) : [];
+      close = true;
+      if (alike.length) {
+        matching = alike; marks = [];
+        says = `No entry for “${text}”${where}. Close spellings:`;
+      } else if (near.found.length) {
+        near.found.forEach((item, i) => { item.rank = i; });
+        matching = near.found; marks = near.parts.map(part => fold(part.text));
+        says = `No entry for “${text}”${where}. Showing ${listed(near.parts.map(part => part.text))}.`;
+      } else says = entries(0);
+    }
+    const cards = cardsOf(matching);
+    current = { cards, firstInside: inside ? cards.findIndex(card => !card.items[0].whole) : -1, inside, close, typed, marks: marks.filter(mark => mark.length > 1 || marks.length === 1) }; drawn = 0;
     list.replaceChildren();
     draw();
     show(true);
-    const where = scope ? ' in ' + data.categories[scope] : '';
-    count.textContent = close && matching.length
-      ? `No exact matches${where} · ${matching.length} with a close spelling`
-      : `${matching.length - inside} matching ${matching.length - inside === 1 ? 'entry' : 'entries'}${where}`
-        + (inside ? ` · ${inside} more inside longer words` : '') + ' · definitions first';
-    emptyMessage.textContent = scope ? 'No matches' + where + '.' : 'No entries match that search.';
+    results.dataset.for = typed;
+    count.textContent = says;
+    emptyMessage.textContent = `No entry for “${text}”${where}.`;
     searchAll.hidden = !scope || matching.length > 0;
     empty.style.display = matching.length ? 'none' : 'block';
   }
@@ -506,7 +785,7 @@
   }
   function look() {
     if (!data) looking = setTimeout(look, LOOKED);
-    else if (current && !current.close && current.query === fold(held)) looked = true;
+    else if (current && !current.close && current.typed === held) looked = true;
   }
   function remember(typed) {
     clearTimeout(timer);

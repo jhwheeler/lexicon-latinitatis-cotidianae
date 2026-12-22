@@ -3110,8 +3110,12 @@ def search_block(up, category=None, total=0):
             f'<div class="meta"><span id="results" role="status" aria-live="polite">{total:,} entries</span>'
             '<span class="search-hint">Macrons optional</span></div>\n'
             '<section id="search-results" aria-label="Search results" hidden><div id="search-result-list" class="results"></div></section>\n'
-            '<p id="empty" class="empty"><span id="empty-message">No entries match that search.</span>'
-            '<button id="search-all" class="search-all" type="button" hidden>Search all categories</button></p>')
+            '<div id="empty" class="empty"><p id="empty-message">No entry for that.</p>'
+            '<button id="search-all" class="search-all" type="button" hidden>Search all categories</button>'
+            '<p>Try a shorter or a plainer word, or look through the lists:</p>'
+            f'<ul class="browse"><li><a href="{up}words.html">English words, A–Z</a></li>'
+            f'<li><a href="{up}latin.html">Latin words, A–Z</a></li>'
+            f'<li><a href="{up}index.html#contents-title">All the topics</a></li></ul></div>')
 
 
 def category_entries(key, site):
@@ -3269,6 +3273,54 @@ def line_kind(html):
     return ('d' if definition else 'e'), latin, plain(html[m.end():]).lstrip('—–- ').strip()
 
 
+# The English forms no rule gives (22 December 2026: "went", "ate", and "children" did not find go,
+# eat, and child), for the search, which takes the regular endings off by itself (src/search.js,
+# RULES). One string, base:forms;base:forms, because it goes into the search data as it stands.
+# A form may belong to two bases (found, lay, saw), and the word itself, typed whole, always comes
+# before what it may be a form of.
+ENGLISH_FORMS = """
+arise:arose arisen;awake:awoke awoken;be:am is are was were been being;bear:bore borne born;beat:beaten;
+become:became;begin:began begun beginning;bend:bent;bet:betting;bind:bound;bite:bit bitten;bleed:bled;
+blow:blew blown;break:broke broken;breed:bred;bring:brought;build:built;burn:burnt;buy:bought;
+catch:caught;choose:chose chosen;cling:clung;come:came;creep:crept;deal:dealt;die:dying;dig:dug;
+do:does did done;draw:drew drawn;dream:dreamt;drink:drank drunk;drive:drove driven;dwell:dwelt;
+eat:ate eaten;fall:fell fallen;feed:fed;feel:felt;fight:fought;find:found;flee:fled;fling:flung;
+fly:flew flown;forbid:forbade forbidden;forget:forgot forgotten;forgive:forgave forgiven;
+freeze:froze frozen;get:got gotten;give:gave given;go:goes went gone;grind:ground;grow:grew grown;
+hang:hung;have:has had;hear:heard;hide:hid hidden;hold:held;keep:kept;kneel:knelt;knit:knitted;
+know:knew known;lay:laid;lead:led;lean:leant;leap:leapt;learn:learnt;leave:left;lend:lent;
+lie:lay lain lying lied;light:lit;lose:lost;make:made;mean:meant;meet:met;mistake:mistook mistaken;
+overcome:overcame;pay:paid;prove:proven;ride:rode ridden;ring:rang rung;rise:rose risen;run:ran;
+saw:sawn;say:said;see:saw seen;seek:sought;sell:sold;send:sent;sew:sewn;shake:shook shaken;
+shave:shaven;shear:shorn;shine:shone;shoot:shot;show:shown;shrink:shrank shrunk;sing:sang sung;
+sink:sank sunk;sit:sat;sleep:slept;slide:slid;sling:slung;smell:smelt;sow:sown;speak:spoke spoken;
+speed:sped;spell:spelt;spend:spent;spill:spilt;spin:spun;spit:spat;spoil:spoilt;spring:sprang sprung;
+stand:stood;steal:stole stolen;stick:stuck;sting:stung;stink:stank stunk;strike:struck stricken;
+strive:strove striven;swear:swore sworn;sweep:swept;swell:swollen;swim:swam swum;swing:swung;
+take:took taken;teach:taught;tear:tore torn;tell:told;think:thought;throw:threw thrown;tie:tying;
+tread:trod trodden;understand:understood;wake:woke woken;wear:wore worn;weave:wove woven;weep:wept;
+win:won;wind:wound;withdraw:withdrew withdrawn;write:wrote written;
+analysis:analyses;axis:axes;cactus:cacti;calf:calves;child:children;crisis:crises;criterion:criteria;
+foot:feet;fungus:fungi;goose:geese;half:halves;hoof:hooves;leaf:leaves;loaf:loaves;louse:lice;
+man:men;mouse:mice;oasis:oases;ox:oxen;penny:pence;person:people;phenomenon:phenomena;policeman:policemen;
+scarf:scarves;self:selves;sheaf:sheaves;shelf:shelves;thief:thieves;tooth:teeth;wife:wives;wolf:wolves;
+woman:women;bad:worse worst;far:farther further farthest furthest;good:better best;little:less least;
+many:more most;much:more most
+""".replace('\n', '')
+
+
+def homograph_of(record, term, site):
+    """Which of the words that share its page a term is, counted from 1 as word_homographs sets them
+    out; 0 where the page has one word (or the term has no page), -1 where the form does not say."""
+    info = site['words'].get(term_head(term['latin']))
+    if not info:
+        return 0
+    groups = word_homographs(info['uses'])
+    if len(groups) < 2:
+        return 0
+    return next((n for n, (_, uses) in enumerate(groups, 1) if any(r is record and t is term for r, t in uses)), -1)
+
+
 def search_data(site):
     """The search index, as a script (so that search also works on pages opened from disk)."""
     items = []
@@ -3285,6 +3337,11 @@ def search_data(site):
                 # the 'd' lines: a tap on the Latin word in a result opens the word, not the English entry
                 # (Jack, 16 November 2026). Empty for a phrase, which has no page of its own.
                 word_pages = [site['words'].get(term_head(t['latin']), {}).get('slug', '') for t in ordered_terms(record)]
+                # On a page that several words share (volō, velle and volō, volāre), which of them each term
+                # is, -1 where its form does not say: the search gathers the entries of one word, and must
+                # not take two words for one. Left out where the head is one word.
+                homographs = [homograph_of(record, t, site) for t in ordered_terms(record)]
+                ours = [n for n, t in enumerate(ordered_terms(record)) if t['period'] == 'ours']
                 lines += [['e', p['latin'], p['english'], 'composed' if composed(p) else plain(p['source'])] for p in record.get('phrases', [])]
                 lines += [['n', plain(note_html(record['notes'][n]))] for n in note_numbers(record)]
                 # Each term's head and the stems its forms are built on: [head, class, stem, class, stem…]
@@ -3294,6 +3351,8 @@ def search_data(site):
                 items.append({'id': f'c-{record["id"]}', 'u': path, 'k': key, 'en': english, 'pos': pos,
                               'al': '; '.join(record.get('also', [])), 'l': lines,
                               **({'w': word_pages} if any(word_pages) else {}),
+                              **({'h': homographs} if any(homographs) else {}),
+                              **({'o': ours} if ours else {}),
                               **({'x': record['also_under']} if record.get('also_under') else {}),
                               **({'f': forms} if forms else {})})
             else:
@@ -3307,7 +3366,8 @@ def search_data(site):
                         lines.append(['n', plain(paragraph)])
                 items.append({'id': entry['id'], 'u': path, 'k': key, 'en': english, 'la': latin,
                               'al': entry.get('keywords', ''), 'l': lines})
-    data = {'categories': {key: c['latin'] for key, c in site['categories'].items()}, 'endings': {cls: [uv_fold(e) for e in endings] for cls, endings in ENDINGS.items()}, 'items': items}
+    data = {'categories': {key: c['latin'] for key, c in site['categories'].items()}, 'endings': {cls: [uv_fold(e) for e in endings] for cls, endings in ENDINGS.items()},
+            'english': ENGLISH_FORMS, 'items': items}
     return 'window.lexiconData = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n'
 
 

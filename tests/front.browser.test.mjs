@@ -247,7 +247,9 @@ test('the picture cards show a picture and Start on the first screen, with its c
     await page.waitForFunction(() => { const picture = document.getElementById('c-face-picture'); return picture.complete && picture.naturalWidth === 720 && !picture.classList.contains('waiting'); });
     const floor = (await box(bar(page))).top;
     for (const part of ['#c-face-picture', '#p-start']) assert.ok((await box(page.locator(part))).bottom <= floor, `${part} at ${width} by ${height}`);
-    assert.equal(await page.locator('#c-face-credit a').count(), 2, 'the author and the licence');
+    // Any card's picture: one in the public domain names its licence without a link.
+    assert.match(await page.locator('#c-face-credit').textContent(), /^Picture: .+, .+, from Wikimedia Commons; cropped\.$/);
+    assert.ok(await page.locator('#c-face-credit a').count() >= 1, 'the author is linked');
     assert.equal(await page.locator('#c-subjects').isVisible(), false);
     await page.locator('#c-choose > summary').click();
     await page.locator('#c-subjects button[data-subject="plantae"]').click();

@@ -754,6 +754,15 @@ html.pgame-open, html.pgame-open body { overflow:hidden; }
 .flagbox-row button { min-height:44px; padding:0; border:0; background:none; color:var(--muted); font:inherit; cursor:pointer; }
 .flagbox-row .flagbox-save { color:var(--ink); text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.25em; }
 .flagbox-alt { margin:0 !important; font-size:.95rem; }
+/* The form that sends a correction (src/review.js): the same box, with a taller note. The trap is off the
+   screen, not display:none, which some machines know to leave alone. */
+textarea.flagbox-note { min-height:92px; resize:vertical; }
+.flagbox-send .flagbox-save:disabled { opacity:.55; cursor:default; }
+.flagbox-send .flagbox-alt { color:var(--muted); }
+.flagbox-status { margin:0 !important; color:var(--soft); }
+.flagbox-status:empty { display:none; }
+.flagbox-trap { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+.flagsheet .flagbox-said { margin:6px 0 0; font-size:1.08rem; }
 .flagbox-alt a { display:inline-flex; align-items:center; min-height:44px; color:var(--muted); }
 /* A reviewed entry in a list: a small tick after its headword, drawn here, not written. */
 .wlist li.rv .w-en::after { content:""; display:inline-block; width:.28em; height:.55em; margin:0 0 .05em .5em; border:solid var(--muted); border-width:0 1.5px 1.5px 0; transform:rotate(45deg); }

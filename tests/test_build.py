@@ -906,6 +906,15 @@ class BuildTests(unittest.TestCase):
         self.assertNotIn('perhaps', senses)
         self.assertNotIn('class="senses"', outputs['c/perhaps.html'])
 
+    def test_corrections_go_to_the_lexicons_own_worker_or_nowhere(self):
+        # Until the Worker is deployed (worker/README.md) the site is built without its address.
+        self.assertEqual(builder.CORRECTIONS_ENDPOINT, '')
+        self.assertIn("const ENDPOINT = '';", builder.review_script(self.root))
+        self.assertIn("const ENDPOINT = 'https://api.latinedicitur.com/v1/corrections';", builder.review_script(self.root, builder.CORRECTIONS_API))
+        for elsewhere in ('https://example.com/corrections', 'http://api.latinedicitur.com/v1/corrections', '/v1/corrections', builder.CORRECTIONS_API + "';alert(1)//"):
+            with self.assertRaises(ValueError):
+                builder.review_script(self.root, elsewhere)
+
     def test_the_site_carries_the_revision_and_shows_what_is_reviewed(self):
         # The test counts from nought: the entries the editor has reviewed are drafts again here.
         for path in (self.root / 'data/concepts').glob('*.json'):

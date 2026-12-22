@@ -104,8 +104,8 @@ class EditorReviewTests(unittest.TestCase):
         # As the lexicon stands: a few hundred entries call for a judgement, and most have nothing of ours.
         sizes = [sum(editor.band(row[7]) == band for row in rows) for band in (3, 2, 1, 0)]
         self.assertTrue(100 < sizes[0] < 1000 < sizes[3], sizes)
-        # pear, an attested word with one sentence of ours, is in the lowest band but one.
-        self.assertEqual(editor.band(next(row for row in rows if row[0] == 'pear')[7]), 1)
+        # bounce, an attested verb with a sentence of ours, is in the lowest band but one.
+        self.assertEqual(editor.band(next(row for row in rows if row[0] == 'bounce')[7]), 1)
 
     def test_the_list_is_read_from_a_file_outside_the_repository(self):
         with tempfile.TemporaryDirectory() as folder:

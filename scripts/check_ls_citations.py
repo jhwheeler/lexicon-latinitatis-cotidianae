@@ -248,6 +248,8 @@ def check(line, latin, dictionary, quoted=''):
         found = [(name, text, c) for name, text, cs in arts for c in cs
                  if named(ref, c, text) and same(ref, c, text[c[3]:c[4]])
                  and (not ref[4] or ref[4] in key(text[max(0, c[3] - 60):c[3] + 12]))]
+        if not found and len(refs) == 1 and any(literally(line, text) for _, text, _ in arts):
+            return 'pass', '', heads[0], ''
         if not found:
             return 'fail', 'reference not in the article: ' + ' '.join([ref[0], ref[1], *ref[2]]), heads[0], context
         if number == 0 and quotes:
@@ -263,6 +265,16 @@ def check(line, latin, dictionary, quoted=''):
             found = hits
         context = context or show(found[0])
     return 'pass', '', heads[0], context
+
+
+def literally(line, text):
+    """A line that gives one reference to an author the script has no table for (Fann. de Pond. 8): the same
+    words and numbers, one after another, in the article."""
+    ref = re.sub(r'\s*\(Lewis.*', '', plain(line))
+    if ':' in ref or ';' in ref or not re.search(r'\d', ref):
+        return None
+    parts = re.findall(r'[a-z]+|\d+', fold(ref))
+    return re.search(r'\b' + r'[ ,.§]+'.join(map(re.escape, parts)) + r'\b', fold(text))
 
 
 def show(hit):

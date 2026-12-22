@@ -3074,7 +3074,7 @@ class Document(HTMLParser):
             require(attrs['id'] not in self.ids, f'Duplicate HTML ID: {attrs["id"]}')
             self.ids.add(attrs['id'])
         href = attrs.get('href') or ''
-        if href and not href.startswith(('https://', 'http://', 'mailto:')):
+        if tag != 'base' and href and not href.startswith(('https://', 'http://', 'mailto:')):
             self.links.append(href)
 
 

@@ -97,7 +97,7 @@ test('the lobby counts the entries, and Incipe opens the first still to read as 
   assert.equal(await page.locator('#lobby').isHidden(), true);
   assert.equal(await page.locator('#e-page .lemma').count() > 0, true);
   assert.equal(await page.locator('#e-page article a').count(), 0);
-  assert.match(await page.locator('.e-open a').getAttribute('href'), /^https:\/\/jhwheeler\.github\.io\/lexicon-latinitatis-cotidianae\/c\/[a-z0-9-]+\.html$/);
+  assert.match(await page.locator('.e-open a').getAttribute('href'), /^https:\/\/latinedicitur\.com\/c\/[a-z0-9-]+\.html$/);
   assert.match(await page.locator('#e-where').textContent(), /restant$/);
 });
 

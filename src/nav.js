@@ -38,6 +38,7 @@
     const here = () => mark(location.hash === '#about' ? about : search);
     here();
     addEventListener('hashchange', here);
+    about.addEventListener('click', () => mark(about));
   }
 
   // A phone's keyboard leaves little room: while a text field has the focus the bar is hidden.

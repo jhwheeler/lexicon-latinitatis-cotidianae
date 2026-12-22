@@ -198,7 +198,7 @@ ABBREVIATIONS = frozenset("""C p pp s.v s.vv ed ch chs cf fr vb vol Cic Fam Att 
 Phil Ad Men Div Rep B.G Am Aul Brut Agr Tusc Amic Most Mil Liv Fin Lael Cat S J G Th A Hec Plin D Arch Trin Amph Sest Ac Bacch Poen
 Phorm F N.D Q Capt N Gai Inst Rosc Curc Caecin Hor Cael Ann E Phaedr Fōrm P Top As Serm Clu Br Paus Cist Epid Col Leg Truc Eum Carm
 Pont Progymn Ov L Tr Rud Planc Fr Met Lig Merc Clem Ben Aug Par praef Suet Man Mart Imp Pomp M Inv Verg Catull Quint Mor Asin Tac
-Vulg Publil Publ Syr Ps Ps.-Publil Ps.-Publ Fl H Tur Cels Varr Lucr Mt Cor Sall Nep Gell Petr Juv Prop Tib Stat Curt Vitr Apic""".split())
+Vulg Publil Publ Syr Ps Ps.-Publil Ps.-Publ Fl H Tur Cels Varr Lucr Mt Cor Sall Nep Gell Petr Juv Prop Tib Stat Curt Vitr Apic R Vat Univ Calig Matt Marc Luc Johan Exod Isa Hippol Pelop Iphicr""".split())
 
 
 def source_sentences(source):
@@ -3651,7 +3651,7 @@ PRACTICE_SOURCES = (
     ('livy', 'Livy', r'Liv\.|Livy', ()),
     ('ovid', 'Ovid', r'Ov\.|Ovid', (
         ('metamorphoses', 'Metamorphoses', r'Met\.|M\.'), ('ars-amatoria', 'Ars Amatoria', r'Ars|A\. ?A\.|AA'),
-        ('tristia', 'Tristia', r'Tr\.'), ('fasti', 'Fasti', r'Fast\.|F\.'), ('remedia', 'Remedia Amoris', r'Rem\.'),
+        ('tristia', 'Tristia', r'Tr\.'), ('fasti', 'Fasti', r'Fast\.|F\.'), ('remedia', 'Remedia Amoris', r'R\. ?Am\.|Rem\.'),
         ('ex-ponto', 'Ex Ponto', r'Pont\.|P\.'))),
     ('phaedrus', 'Phaedrus', r'Phaedr\.', ()),
     ('seneca', 'Seneca', r'Sen\.|Seneca', (('letters', 'Letters', r'Ep\.'),)),
@@ -3671,9 +3671,9 @@ PRACTICE_SOURCES = (
     ('gellius', 'Gellius', r'Gell\.', ()),
     ('vitruvius', 'Vitruvius', r'Vitr\.|Vitruvius', ()),
     # The Vulgate, also where a book of the Bible is cited by itself ("Jo. 6, 20").
-    ('vulgate', 'The Vulgate', r'Vulg\.|Vulgate|(?=(?:Gen|Deut|Ps|Is|Dan|Mt|Mc|Lc|Jo)\. \d)', (
+    ('vulgate', 'The Vulgate', r'Vulg\.|Vulgate|(?=(?:Gen|Deut|Ps|Isa?|Dan|Mt|Matt|Mc|Lc|Joh?|Johan)\. \d)', (
         ('genesis', 'Genesis', r'Gen\.'), ('psalms', 'Psalms', r'Ps\.'), ('matthew', 'Matthew', r'Mt\.|Matth?\.'),
-        ('mark', 'Mark', r'Mc\.|Marc\.'), ('luke', 'Luke', r'Lc\.|Luc\.'), ('john', 'John', r'Joh?\.'))),
+        ('mark', 'Mark', r'Mc\.|Marc\.'), ('luke', 'Luke', r'Lc\.|Luc\.'), ('john', 'John', r'Joh?\.|Johan\.'))),
     ('tertullian', 'Tertullian', r'Tert\.', ()),
     ('augustine', 'Augustine', r'Aug\.', (('confessions', 'Confessions', r'Conf\.'),)),
     ('prudentius', 'Prudentius', r'Prud\.', ()),

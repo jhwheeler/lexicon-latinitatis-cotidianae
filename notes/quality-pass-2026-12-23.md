@@ -34,8 +34,17 @@ A change of form (an abbreviation, a link, a punctuation mark of our English) le
 ## F. Evidence
 
 - **916 evidence lines without a place:** 668 have one now, 2 doubled lines were dropped, and 246 are left (among them 25 “Vatican lexicon” and 6 “Mir, morning routine”).
-- **Terms with a period and no evidence line (624), and classical answers resting on a handbook alone (933):** 1,183 of them now cite Lewis & Short. A script proposed each place from the article, by the English of the record, and each was read against the line it came from, not in the author. 212 terms and 162 answers are left. A word was left when the passage found was for another sense or for a word spelt alike, when the article gave no place, or when the phrase was not found in the dictionary at all. No period was changed among the words left.
+- **Terms with a period and no evidence line (624), and classical answers resting on a handbook alone (933):** 1,181 of them now cite Lewis & Short. A script proposed each place from the article, by the English of the record; the places were then checked again, as the next section says. They were not looked up in the authors. 214 terms and 162 answers are left. A word was left when the passage found was for another sense or for a word spelt alike, when the article gave no place, or when the phrase was not found in the dictionary at all. No period was changed among the words left.
 - Places are as Lewis & Short prints them. A few were not usable, because the number printed does not exist in the work.
+
+### The citations checked against the whole article
+
+`scripts/check_ls_citations.py` looks up every evidence line marked “(Lewis & Short)” in the full article of its headword (or of the word after “s.v.”) and passes it only if the author, the work, and all the numbers stand there in that order, with the words beside them where the line quotes any. It resolves *id.* and *ib.*, and allows the chapter that our references leave out before a section. Terence, cited here by the line and there by act and scene, can be checked only for the play. `--since` and `--until` choose the lines added between two commits; it needs the Latinitas `refs/` folder.
+
+- **Class F and the classical words of class E, 1,934 lines:** 1,702 passed as written, 231 failed, and one names the article only. Of the 231, 229 are corrected and 2 removed (*seorsum* under `aside`, *prūriēns* under `itch`; both stand again as before the pass). In most the place was real but stood in the article of another word, which the line now names; others lacked a letter, a page, or “prol.”, or had a wrong place.
+- **Class C, 65 lines, 6 corrected; the twelve records of pull request 209, 22 lines, 4 corrected; classes G and H, 85 lines, 3 corrected.** The other failures there were ways of printing that the script did not know yet.
+- **Sense:** 194 of the 1,939 passing lines were drawn by lot (seed 23) and read in the article. Ten cited a place for another sense or only for a form (5%). That is above the 2% allowed, so all the others were read too, in the extract around the place, and 57 more were changed: 67 in all (3.5%). So `exam` had cited a swarm of bees for *exāmen*, and `arrest` the atoms that catch hold of one another. Where a modern sense rests on a classical word, the place shows the classical sense that the comment names.
+- **Not done:** the older lines of the lexicon, written before this pass. The script fails about 2,500 of all 17,241 lines, many because an older line does not say under which headword it stands or cites in another way. They have not been looked at.
 
 ## G. Findings of the sample, double entries, and narrow words
 

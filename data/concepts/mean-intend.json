@@ -6,8 +6,6 @@
   "also": [
     "intend",
     "mean to",
-    "on purpose",
-    "I didn’t mean to",
     "what do you mean?",
     "propose to do",
     "I intended to",
@@ -19,9 +17,8 @@
     "now you know what I mean",
     "I made up my mind not to",
     "I had in mind to",
-    "it was an accident",
-    "it was an accident, I didn’t mean to",
-    "not on purpose"
+    "plan (to do something)",
+    "have in mind"
   ],
   "domain": "verba",
   "terms": [
@@ -34,9 +31,9 @@
         "Cic. Fam. 14.11: <span lang=\"la\">nōbīs erat in animō Cicerōnem ad Caesarem mittere</span>",
         "Liv. praef. 6: <span lang=\"la\">ea nec adfirmāre nec refellere in animō est</span>",
         "Traupman 104: <span lang=\"la\">in animō habēre</span> (+ inf.)",
-        "Traupman 101",
+        "Traupman 101, 333, 360",
         "Traupman 103: I made up my mind not to hurry, <span lang=\"la\">erat in animō nihil festīnāre</span>",
-        "Traupman 333"
+        "Cic. Rosc. Am. 52: <span lang=\"la\">istum exhērēdāre in animō habēbat</span> (Lewis &amp; Short)"
       ],
       "comment": "Also <span lang=\"la\">mihi in animō est</span>, with an infinitive."
     },
@@ -62,29 +59,6 @@
         "Cato, R. R. 1.1: <span lang=\"la\">praedium quom parāre cōgitābis</span>"
       ],
       "comment": "Lewis &amp; Short: “to have something in mind, to intend, meditate, design, plan”."
-    },
-    {
-      "latin": "cōnsultō",
-      "status": "alternative",
-      "period": "classical",
-      "grammar": "adverb",
-      "gloss": "on purpose",
-      "evidence": [
-        "Cic. Off. 1.27: <span lang=\"la\">an cōnsultō et cōgitātā fīat injūria</span>"
-      ],
-      "comment": "<span lang=\"la\">Nōn cōnsultō fēcī</span>: I didn’t mean to."
-    },
-    {
-      "latin": "imprūdēns, imprūdentis",
-      "status": "alternative",
-      "period": "classical",
-      "grammar": "adjective, third declension",
-      "gloss": "without meaning to, unawares",
-      "evidence": [
-        "Ter. Hec. 880: <span lang=\"la\">fēcī inprūdēns quam sciēns</span>",
-        "Traupman 104: by mistake, <span lang=\"la\">imprūdēns</span>"
-      ],
-      "comment": "Agrees with the subject: <span lang=\"la\">imprūdēns fēcī</span>, I did it without meaning to."
     },
     {
       "latin": "optimō animō",
@@ -122,15 +96,25 @@
       ]
     },
     {
-      "latin": "dēditā operā",
+      "latin": "mihi est in animō",
       "status": "alternative",
       "period": "classical",
-      "gloss": "on purpose, deliberately",
-      "grammar": "ablative used as an adverb",
+      "gloss": "I have it in mind (+ infinitive)",
       "evidence": [
-        "Plaut. Trin. 1.2.29; Ter. Eun. 840; Cic. Att. 10.3; Liv. 2.29 (Lewis &amp; Short s.v. <span lang=\"la\">dēdō</span>)"
+        "Cic. Fam. 14.11: <span lang=\"la\">nōbīs erat in animō Cicerōnem ad Caesarem mittere</span> (Lewis &amp; Short s.v. <span lang=\"la\">animus</span>)"
+      ]
+    },
+    {
+      "latin": "intendō, intendere, intendī, intentum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "aim at, purpose",
+      "evidence": [
+        "Sall. J. 107.7: <span lang=\"la\">quō īre intenderant</span> (Lewis &amp; Short)",
+        "Liv. 36.44: <span lang=\"la\">altum petere intendit</span> (Lewis &amp; Short)",
+        "Traupman 360"
       ],
-      "comment": "“With effort given”: the phrase of comedy, Cicero’s letters, and Livy; <span lang=\"la\">cōnsultō</span> says the same."
+      "comment": "Classically “stretch, aim, direct”; with an infinitive, “intend”, in Sallust and Livy (Lewis &amp; Short)."
     }
   ],
   "phrases": [
@@ -150,11 +134,6 @@
       "source": "Ter. Eun. 797"
     },
     {
-      "latin": "Nōn cōnsultō fēcī, tata.",
-      "english": "I didn’t mean to, Daddy.",
-      "source": "composed"
-    },
-    {
       "latin": "Erat mihi in animō rēctā proficīscī domum.",
       "english": "I intended to set out straight for home.",
       "source": "Traupman 101"
@@ -168,36 +147,28 @@
       "latin": "Scīs jam quid loquar.",
       "english": "Now you know what I mean.",
       "source": "Traupman 103"
-    },
-    {
-      "latin": "Cāsū factum est, nōn cōnsultō.",
-      "english": "It was an accident; I didn’t do it on purpose.",
-      "source": "composed"
-    },
-    {
-      "latin": "quoniam nōn cōnsultō sed cāsū in eōrum mentiōnem incidī",
-      "english": "since I have come to mention them not on purpose but by accident",
-      "source": "Cic. Div. Caec. 50"
-    },
-    {
-      "latin": "mihi ut ignōscās, sīquid imprūdēns culpā peccāvī meā",
-      "english": "(I beg you) to forgive me, if I did you any wrong without meaning to, through my own fault",
-      "source": "Plaut. Ep. 729"
     }
   ],
   "related": [
     "mean-signify",
     "want",
     "think-ponder",
-    "really"
+    "really",
+    "on-purpose",
+    "plan"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/destino\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: destino</a> · <a href=\"https://logeion.uchicago.edu/dedo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dedo</a>",
-    "<a href=\"https://logeion.uchicago.edu/animus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: animus</a> · <a href=\"https://logeion.uchicago.edu/volo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: volo</a> · <a href=\"https://logeion.uchicago.edu/cogito\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cogito</a> · <a href=\"https://logeion.uchicago.edu/consulto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: consulto</a> · <a href=\"https://logeion.uchicago.edu/imprudens\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: imprudens</a>",
-    "Cic. Fam. 14.11 and Off. 1.27, Ter. Eun. 797, Hec. 880, and Ph. 19.",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 101, 103, 104, 333.",
+    "<a href=\"https://logeion.uchicago.edu/destino\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: destino</a>",
+    "<a href=\"https://logeion.uchicago.edu/animus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: animus</a> · <a href=\"https://logeion.uchicago.edu/volo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: volo</a> · <a href=\"https://logeion.uchicago.edu/cogito\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cogito</a>",
+    "Cic. Fam. 14.11, Ter. Eun. 797 and Ph. 19.",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 101, 103, 104, 333, 360.",
     "Cicero, <em>Divinatio in Caecilium</em> 50.",
-    "Plautus, <em>Epidicus</em> 729."
+    "Plautus, <em>Epidicus</em> 729.",
+    "<a href=\"https://logeion.uchicago.edu/animus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: animus</a> · <a href=\"https://logeion.uchicago.edu/intendo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: intendo</a>",
+    "Livy, preface 6."
+  ],
+  "replaces": [
+    "intend"
   ],
   "review": {
     "status": "draft",

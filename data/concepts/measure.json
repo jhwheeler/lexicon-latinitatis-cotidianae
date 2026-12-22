@@ -11,6 +11,9 @@
     "measure how long it is"
   ],
   "domain": "officina",
+  "also_under": [
+    "culina"
+  ],
   "terms": [
     {
       "latin": "mētior, mētīrī, mēnsus sum",
@@ -19,7 +22,8 @@
       "grammar": "verb, fourth conjugation, deponent",
       "evidence": [
         "Cic. Fam. 9.17.2 (Lewis &amp; Short)"
-      ]
+      ],
+      "gloss": "measure, take the measure of"
     },
     {
       "latin": "pateō, patēre, patuī",
@@ -48,16 +52,27 @@
       "latin": "Mētīre, quam longa sit tabula.",
       "english": "Measure how long the plank is.",
       "source": "composed"
+    },
+    {
+      "latin": "Aquam mētīre",
+      "english": "Measure the water",
+      "source": "composed"
     }
   ],
   "related": [
     "ruler",
-    "tape-measure"
+    "tape-measure",
+    "measure-noun",
+    "weigh",
+    "jug"
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/pateo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pateo</a>",
     "<a href=\"https://www.alatius.com/ls/index.php?l=metior\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: metior</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 344."
+  ],
+  "replaces": [
+    "measure-verb"
   ],
   "review": {
     "status": "draft",

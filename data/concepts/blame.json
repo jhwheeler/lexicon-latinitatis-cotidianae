@@ -3,13 +3,14 @@
   "english": "blame",
   "pos": "verb",
   "also": [
-    "I don't blame you",
     "reproach",
-    "to blame",
-    "I am to blame",
     "I don’t blame you",
     "put the blame on",
-    "push the blame on"
+    "push the blame on",
+    "blame someone",
+    "hold it against someone",
+    "shift the blame",
+    "blame someone for"
   ],
   "domain": "verba",
   "terms": [
@@ -32,7 +33,8 @@
       "evidence": [
         "Traupman 148",
         "Hor. S. 1.2.11: <span lang=\"la\">laudātur ab hīs, culpātur ab illīs</span> (Lewis &amp; Short)",
-        "Traupman 280"
+        "Traupman 280",
+        "Traupman 193"
       ],
       "comment": "Traupman’s word for “blame”. Lewis &amp; Short: rare, mostly post-Augustan, and not in Cicero’s time (Horace, Ovid, Quintilian); Cicero says <span lang=\"la\">reprehendere</span> or <span lang=\"la\">accūsāre</span>."
     },
@@ -42,7 +44,10 @@
       "period": "classical",
       "gloss": "blame, fault",
       "evidence": [
-        "Traupman 280"
+        "Traupman 280",
+        "Ter. Eun. 980: <span lang=\"la\">quidquid hujus factumst, culpā nōn factumst meā</span>",
+        "Traupman 193, 195",
+        "Traupman 313"
       ],
       "comment": "“I am to blame” is <span lang=\"la\">in culpā sum</span>; “put the blame on someone”, <span lang=\"la\">culpam in aliquem cōnferre</span> (Traupman) or <span lang=\"la\">trānsferre</span>."
     },
@@ -77,6 +82,60 @@
         "Cic. Att. 3.13: <span lang=\"la\">mē accūsās cum hunc cāsum tam graviter feram</span> (Lewis &amp; Short)"
       ],
       "comment": "Of everyday reproach as well as of a charge in court; “blame someone for something” is <span lang=\"la\">aliquem dē aliquā rē accūsāre</span> (Cic. Att. 1.6)."
+    },
+    {
+      "latin": "vitiō vertere (alicui aliquid)",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "blame someone for something, hold it against him",
+      "evidence": [
+        "Cic. Fam. 7.6.1: <span lang=\"la\">nē sibi vitiō verterent, quod abesset ā patriā</span> (Lewis &amp; Short s.v. <span lang=\"la\">vitium</span>)"
+      ],
+      "comment": "Literally “to turn (something) into a fault for someone”, with two datives. “I don’t blame you”: <span lang=\"la\">nōn tibi id vitiō vertō</span>."
+    },
+    {
+      "latin": "vitiō dare (alicui aliquid)",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "count something against someone as a fault, blame someone for it",
+      "evidence": [
+        "Ter. And. 8: <span lang=\"la\">nunc quam rem vitiō dent quaesō animum adtendite</span>",
+        "Cic. Off. 1.71, 2.58; Brut. 277 (Lewis &amp; Short s.v. <span lang=\"la\">dō</span>)"
+      ],
+      "comment": "With two datives, like <span lang=\"la\">vitiō vertere</span>, and the commoner of the two (Lewis &amp; Short); <span lang=\"la\">laudī dare</span> counts a thing to someone’s credit."
+    },
+    {
+      "latin": "culpam in aliquem trānsferre",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "shift the blame onto someone",
+      "evidence": [
+        "Ter. And. 379; Cic. Att. 15.28 (Lewis &amp; Short s.v. <span lang=\"la\">culpa</span>)",
+        "Traupman 94"
+      ],
+      "comment": "Traupman has <span lang=\"la\">culpam in aliquem cōnferre</span>."
+    },
+    {
+      "latin": "culpam in aliquem cōnferre",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "put the blame on someone",
+      "evidence": [
+        "Plaut. Am. 2.2.156; Ter. Eun. 388–389; Cic. Att. 9.2a.1 (Lewis &amp; Short s.v. <span lang=\"la\">cōnferō</span>)",
+        "Traupman 94, 280: push the blame on, <span lang=\"la\">culpam in (+ acc.) cōnferre</span>"
+      ]
+    },
+    {
+      "latin": "improperō, improperāre, improperāvī, improperātum",
+      "status": "alternative",
+      "period": "post-classical",
+      "gloss": "reproach, blame",
+      "register": "vōx sermōnis vulgāris: Petr.; Vulg.",
+      "evidence": [
+        "Petr. 38: <span lang=\"la\">nōn improperō illī</span> (Lewis &amp; Short)",
+        "Traupman 94"
+      ],
+      "comment": "Lewis &amp; Short: post-Augustan and very rare, found only in Petronius and the Vulgate (Rom. 15.3, Matt. 27.44). Traupman gives it for “I don’t blame you”."
     }
   ],
   "phrases": [
@@ -84,11 +143,6 @@
       "latin": "Tē nōn culpō.",
       "english": "I don’t blame you.",
       "source": "Traupman 148"
-    },
-    {
-      "latin": "In culpā sum.",
-      "english": "I am to blame.",
-      "source": "Traupman 280"
     },
     {
       "latin": "culpam in aliquem cōnferre",
@@ -104,6 +158,26 @@
       "latin": "Quid mē accūsās?",
       "english": "Why are you blaming me?",
       "source": "Plaut. As. 1.3.21 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "Atticae meae velim mē ita excūsēs ut omnem culpam in tē trānsferās",
+      "english": "please make my excuses to my Attica, and put all the blame on yourself",
+      "source": "Cic. Att. 15.28 (Lewis &amp; Short)"
+    },
+    {
+      "latin": "Tibi nōn improperō.",
+      "english": "I don’t blame you.",
+      "source": "Traupman 94"
+    },
+    {
+      "latin": "aliquem culpāre ob aliquid",
+      "english": "to blame someone for something",
+      "source": "Traupman 193"
+    },
+    {
+      "latin": "hoc vitiō datur",
+      "english": "this is counted as a fault",
+      "source": "Ter. Ad. 418 (Lewis &amp; Short)"
     }
   ],
   "related": [
@@ -116,7 +190,11 @@
     "<a href=\"https://logeion.uchicago.edu/culpo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: culpo</a> · <a href=\"https://logeion.uchicago.edu/vitupero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: vitupero</a> · <a href=\"https://logeion.uchicago.edu/accuso\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: accuso</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 148, 280.",
     "<a href=\"https://logeion.uchicago.edu/reprehendo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: reprehendo</a> · <a href=\"https://logeion.uchicago.edu/culpa\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: culpa</a> · <a href=\"https://logeion.uchicago.edu/incuso\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: incuso</a>",
-    "Plautus, <em>Aulularia</em> 326; <em>Curculio</em> 192b."
+    "Plautus, <em>Aulularia</em> 326; <em>Curculio</em> 192b.",
+    "<a href=\"https://www.alatius.com/ls/index.php?l=vitium\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: vitium</a>",
+    "<a href=\"https://www.alatius.com/ls/index.php?l=impropero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: impropero</a>",
+    "<a href=\"https://www.alatius.com/ls/index.php?l=confero\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: confero</a>",
+    "<a href=\"https://www.alatius.com/ls/index.php?l=do\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: do</a>"
   ],
   "review": {
     "status": "draft",

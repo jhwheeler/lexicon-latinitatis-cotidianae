@@ -7,23 +7,54 @@
     "fountain"
   ],
   "domain": "culina",
+  "also_under": [
+    "natura"
+  ],
   "terms": [
     {
       "latin": "fōns, fontis m.",
       "status": "recommended",
       "period": "classical",
       "evidence": [
-        "Cic. Verr. 2.4.118 (Lewis &amp; Short)"
-      ]
+        "Cic. Verr. 2.4.118 (Lewis &amp; Short)",
+        "Traupman 206"
+      ],
+      "gloss": "spring, fountain"
+    },
+    {
+      "latin": "scatebra, scatebrae f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "bubbling spring water, a gush of water",
+      "register": "vōx rāra: Verg.; Plīn.",
+      "evidence": [
+        "Verg. G. 1.110: <span lang=\"la\">scatebrīsque ārentia temperat arva</span>",
+        "Plin. NH 5.6: <span lang=\"la\">fontium</span> (Lewis &amp; Short)"
+      ],
+      "comment": "From <span lang=\"la\">scateō</span>, to bubble up (see gush)."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "illa cadēns raucum per lēvia murmur saxa ciet, scatebrīsque ārentia temperat arva",
+      "english": "falling, it stirs a hoarse murmur over the smooth stones and cools the parched fields with its bubbling water",
+      "source": "Verg. G. 1.109–110"
     }
   ],
   "related": [
     "spring-water",
     "fetch-water",
-    "draw-water"
+    "draw-water",
+    "stream",
+    "well-water"
   ],
   "sources": [
-    "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author."
+    "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
+    "<a href=\"https://logeion.uchicago.edu/scatebra\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: scatebra</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 206."
+  ],
+  "replaces": [
+    "water-spring"
   ],
   "review": {
     "status": "draft",

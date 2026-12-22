@@ -1,0 +1,70 @@
+{
+  "id": "by-accident",
+  "english": "by accident",
+  "pos": "adverb",
+  "also": [
+    "accidentally",
+    "it was an accident",
+    "it was an accident, I didn’t mean to",
+    "unintentionally",
+    "by mistake",
+    "without meaning to"
+  ],
+  "domain": "verba",
+  "terms": [
+    {
+      "latin": "cāsū",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "by chance, by accident",
+      "evidence": [
+        "Cic. Div. Caec. 50: <span lang=\"la\">nōn cōnsultō sed cāsū</span>"
+      ],
+      "comment": "The ablative of <span lang=\"la\">cāsus</span>, of what nobody meant."
+    },
+    {
+      "latin": "imprūdēns, imprūdentis",
+      "status": "alternative",
+      "period": "classical",
+      "grammar": "adjective, third declension",
+      "gloss": "without meaning to, unawares",
+      "evidence": [
+        "Ter. Hec. 880: <span lang=\"la\">fēcī inprūdēns quam sciēns</span>",
+        "Traupman 104: by mistake, <span lang=\"la\">imprūdēns</span>"
+      ],
+      "comment": "Agrees with the subject: <span lang=\"la\">imprūdēns fēcī</span>, I did it without meaning to."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Cāsū factum est, nōn cōnsultō.",
+      "english": "It was an accident; I didn’t do it on purpose.",
+      "source": "composed"
+    },
+    {
+      "latin": "quoniam nōn cōnsultō sed cāsū in eōrum mentiōnem incidī",
+      "english": "since I have come to mention them not on purpose but by accident",
+      "source": "Cic. Div. Caec. 50"
+    },
+    {
+      "latin": "mihi ut ignōscās, sīquid imprūdēns culpā peccāvī meā",
+      "english": "(I beg you) to forgive me, if I did you any wrong without meaning to, through my own fault",
+      "source": "Plaut. Ep. 729"
+    }
+  ],
+  "related": [
+    "on-purpose",
+    "chance-luck",
+    "mistake"
+  ],
+  "sources": [
+    "<a href=\"https://www.alatius.com/ls/index.php?l=casus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: casus</a>",
+    "<a href=\"https://www.alatius.com/ls/index.php?l=imprudens\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: imprudens</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 104."
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-23",
+    "by": "Claude"
+  }
+}

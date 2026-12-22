@@ -174,10 +174,9 @@ _LS = r'(?:Lewis &amp; Short|L&amp;S)'
 AS_LEWIS_AND_SHORT_QUOTES = re.compile(
     rf'\bas {_LS}(?: or [\w–-]+)? (?:quotes?|cites?) (?:him|them|it)\b|\bas (?:cited|quoted) (?:by|in|there and in) {_LS}'
     rf'|\bcitations (?:are )?from {_LS}|{_LS}’s citations are marked')
-# Four records keep such a line until the editor has looked at them: in three the line names
-# authors the record does not quote, in one two quotations could not be settled (see
-# notes/standing-notes-2026-11-15.md, "16 November 2026"). Take a record out when its line goes.
-LEFT_FOR_THE_EDITOR = frozenset({'detergent', 'fold', 'rubbish', 'twelfth'})
+# A record may keep such a line until the editor has looked at it: name it here. None does since
+# 22 December 2026, when the last four lines went (notes/sharing-cleanup-2026-12-22.md).
+LEFT_FOR_THE_EDITOR = frozenset()
 # A public entry does not cite a working note of ours (Jack, 16 November 2026): no source line
 # links to a file of this repository or of the latinitas repository, or names one.
 OUR_WORKING_NOTES = re.compile(r'jhwheeler/(?:lexicon-latinitatis-cotidianae|latinitas)\b'

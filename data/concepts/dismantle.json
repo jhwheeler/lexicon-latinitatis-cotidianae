@@ -3,7 +3,8 @@
   "english": "dismantle",
   "pos": "verb",
   "also": [
-    "take apart"
+    "take apart",
+    "loosen"
   ],
   "domain": "aedificatio",
   "terms": [
@@ -11,7 +12,7 @@
       "latin": "dissolvō, dissolvere, dissolvī, dissolūtum",
       "status": "recommended",
       "period": "classical",
-      "gloss": "take apart, dismantle",
+      "gloss": "loosen, take apart, dismantle",
       "evidence": [
         "Cic. Or. 235 (Lewis &amp; Short)"
       ],
@@ -28,10 +29,16 @@
   "related": [
     "assemble",
     "demolish",
-    "scaffold"
+    "scaffold",
+    "join",
+    "separate",
+    "build"
   ],
   "sources": [
     "<a href=\"https://www.alatius.com/ls/index.php?l=dissolvo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dissolvo</a>"
+  ],
+  "replaces": [
+    "take-apart"
   ],
   "review": {
     "status": "draft",

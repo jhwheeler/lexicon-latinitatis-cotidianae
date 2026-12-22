@@ -24,7 +24,7 @@ The doubtful examples and entries, about a dozen, are for him to judge and are n
 
 **Matters of wording:**
 
-- "Theodorus" in the English is Claude's reading of the ruling.
+- "Theodorus" in the English is Claude's reading of the ruling. (Answered 23 December 2026: he is "Theo" in English.)
 - "Here" before a new sense in a gloss ("a manager who acts for another; here, an AI agent") was left: it is a dictionary's use.
 - The rulings page still tells the history of each ruling, as it was made to do; one says that "the editor had no preference".
 - "Dad" stays in the examples as a character.

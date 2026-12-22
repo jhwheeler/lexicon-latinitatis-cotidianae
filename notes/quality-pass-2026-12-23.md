@@ -59,12 +59,14 @@ A change of form (an abbreviation, a link, a punctuation mark of our English) le
 - About 80 records: references to “the … entry” or “record” became references by headword, glosses with “here,” were rewritten, and the minor findings of the sample were put right (*ūnus* has its three genders and its genitive).
 - **Left:** remarks that no reference work has a word for a thing, where they explain a coinage or a modern use.
 
-## Questions for the editor
+## The editor's answers, 23 December 2026
 
-1. *R. R.* and *L. L.* for Cato and Varro, and *Matt., Marc., Luc., Johan.* for the Gospels, follow Lewis & Short, though most records had another form. Keep them, or make an exception as for Caesar?
-2. *jējūnus, bājulus*, and *ējulāre* keep a long mark before *j*, against the rule. Should they lose it?
-3. *ardeliō* stands beside *ārdeō*. Is the noun's vowel to be long?
-4. Should a late word used of a modern thing be labelled by its own period, as a classical one now is? (46 terms)
-5. About 1,350 other made-up sentences on nouns were outside the audit's list. Should they be judged too?
-6. May the 25 “Vatican lexicon” lines and the 6 “Mir, morning routine” lines stand without a place?
-7. Should the three overlapping pairs above be merged?
+1. *R. R., L. L., Matt., Marc., Luc.* stay as Lewis & Short has them.
+2. *jejūnus, bajulus, ejulō* and their families lose the long mark before *j*, by the house rule: 35 places in 11 files. The ruling is `short-before-j`. De Vaan prints *bāiulus* and says only that it could go back to *\*bagjelos*; that this makes the vowel short is our reading of him. *jentāculum* and *jentāre* had a short *e* already.
+3. *ardeliō* keeps its short *a*; no record had to change. The ruling is `ardelio`. Lewis & Short leaves the *a* unmarked, and derives the word from *ārdeō*; de Vaan does not have it. No source we hold derives it from Greek ἄρδαλος, so the ruling does not say so.
+4. Late words used of modern things have their own period: of the 46 left in class E, 25 are now `post-classical` or `late`, and *praesidēns* is `classical` (Tac. A. 3.40), each with its place and the note that the use is modern. The others are not late words: names, scientific names, modern formations, and chance likenesses.
+5. The other composed sentences on nouns were all judged by the rule of class E: 1,138 on nouns and 113 on words that are a noun and something else. 569 were removed from 455 records (`composed-sentences-removed-2026-12-23.tsv`), and 682 stay, because they show a verb, a phrase, or a construction. About 200 of the records now have no example.
+6. The lines of the Vatican lexicon name its Italian headword, looked up in the list on the Vatican's site: 24 lines. One line was dropped: the list has *itinerum prōcūrātrīx* (s.v. *agenzia viaggi*) and not *itinerum prōcūrātor*. “Mir, morning routine” stands.
+7. `take-apart` is merged into `dismantle` and `hand-out` into `distribute`, their addresses kept; `grab` and `grasp` stay two.
+
+The same day the character of the examples became Theo in English again (76 sentences), an example about a café (`restaurant`) and one about school next year (`pupil`) were removed, and *Bis bīna* took the English title “How many, how often?”.

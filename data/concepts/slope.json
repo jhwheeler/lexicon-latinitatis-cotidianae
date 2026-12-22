@@ -3,6 +3,9 @@
   "english": "slope",
   "pos": "noun",
   "domain": "domus-structura",
+  "also_under": [
+    "natura"
+  ],
   "terms": [
     {
       "latin": "clīvus, clīvī m.",
@@ -11,7 +14,8 @@
       "evidence": [
         "Verg. E. 9.8 (Lewis &amp; Short)",
         "Traupman 381"
-      ]
+      ],
+      "gloss": "a slope, a rise"
     },
     {
       "latin": "fastīgium, fastīgiī n.",
@@ -23,26 +27,32 @@
       ]
     }
   ],
-  "related": [
-    "sloping-down",
-    "sloping-up",
-    "ground-level",
-    "gable"
-  ],
-  "sources": [
-    "<a href=\"https://www.alatius.com/ls/index.php?l=clivus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: clivus</a> · <a href=\"https://www.alatius.com/ls/index.php?l=fastigium\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: fastigium</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 381."
-  ],
-  "review": {
-    "status": "draft",
-    "date": "2026-11-09",
-    "by": "Claude"
-  },
   "phrases": [
     {
       "latin": "arduus (lēnis) clīvus",
       "english": "a steep (gentle) slope",
       "source": "Traupman 381"
     }
-  ]
+  ],
+  "related": [
+    "sloping-down",
+    "sloping-up",
+    "ground-level",
+    "gable",
+    "hilly",
+    "steep",
+    "downhill"
+  ],
+  "sources": [
+    "<a href=\"https://www.alatius.com/ls/index.php?l=clivus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: clivus</a> · <a href=\"https://www.alatius.com/ls/index.php?l=fastigium\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: fastigium</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 381."
+  ],
+  "replaces": [
+    "slope-hill"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-11-09",
+    "by": "Claude"
+  }
 }

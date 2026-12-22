@@ -1,19 +1,23 @@
 {
   "id": "pole",
   "english": "pole",
-  "sense": "to hold on to",
   "pos": "noun",
   "domain": "vectura",
+  "also_under": [
+    "sermo"
+  ],
   "terms": [
     {
       "latin": "pertica, perticae f.",
       "status": "recommended",
       "period": "classical",
-      "gloss": "a pole or long staff: the pole to hold on to",
+      "gloss": "a pole, a long staff; also the pole to hold on to in a bus or a metro",
       "evidence": [
         "Plin. NH 15.11: <span lang=\"la\">perticīs oleās dēcutere</span> (Lewis &amp; Short)",
         "Ov. F. 3.117 (Lewis &amp; Short)",
-        "Traupman 49"
+        "Traupman 49",
+        "Plaut. As. 3.2.43 (Lewis &amp; Short)",
+        "M-O s.v. rod"
       ],
       "comment": "The classical word for a pole or a long staff (Lewis &amp; Short), and Traupman’s word for a pole (p. 49). Its use for the pole one holds on to in a bus or a metro carriage is modern, and ours: Traupman and Morgan–Owens have no word for it."
     },
@@ -33,13 +37,20 @@
     }
   ],
   "related": [
-    "metro"
+    "metro",
+    "rod",
+    "stick",
+    "curtain"
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/columna\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: columna</a>",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
     "<a href=\"https://logeion.uchicago.edu/pertica\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pertica</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 49."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 49.",
+    "<a href=\"https://neolatinlexicon.org/latin/rod/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens: rod</a>"
+  ],
+  "replaces": [
+    "pole-stick"
   ],
   "review": {
     "status": "draft",

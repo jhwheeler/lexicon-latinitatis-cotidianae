@@ -2,7 +2,11 @@
   "id": "down",
   "english": "down",
   "pos": "adverb",
-  "also": [],
+  "also": [
+    "downward",
+    "downwards",
+    "lower"
+  ],
   "domain": "sermo",
   "also_under": [
     "verba"
@@ -14,7 +18,8 @@
       "period": "classical",
       "evidence": [
         "Plaut. Aul. 4.8.8 (Lewis &amp; Short)"
-      ]
+      ],
+      "gloss": "down, downward"
     }
   ],
   "phrases": [
@@ -22,6 +27,11 @@
       "latin": "ignis sūrsum tendit, deorsum lapis",
       "english": "fire tends upward, a stone downward",
       "source": "Aug. Conf. 13.9.10"
+    },
+    {
+      "latin": "ut flōsculī sūsum, pediculī deorsum spectent",
+      "english": "so that the blossom ends face upward and the stalks downward",
+      "source": "Col. 12.47.5"
     }
   ],
   "related": [
@@ -30,7 +40,11 @@
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/deorsum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: deorsum</a>",
-    "Augustine, <em>Confessions</em> 13.9.10."
+    "Augustine, <em>Confessions</em> 13.9.10.",
+    "Columella, <em>De re rustica</em> 12.47.5."
+  ],
+  "replaces": [
+    "downward"
   ],
   "review": {
     "status": "draft",

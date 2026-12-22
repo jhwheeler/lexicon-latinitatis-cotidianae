@@ -2,7 +2,10 @@
   "id": "up",
   "english": "up",
   "pos": "adverb",
-  "also": [],
+  "also": [
+    "upward",
+    "upwards"
+  ],
   "domain": "sermo",
   "also_under": [
     "verba"
@@ -15,7 +18,19 @@
       "evidence": [
         "Plaut. Mil. 4.4.14 (Lewis &amp; Short)",
         "Traupman 400"
-      ]
+      ],
+      "gloss": "up, upward"
+    },
+    {
+      "latin": "in sublīme",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "up into the air, aloft",
+      "evidence": [
+        "Phaedr. 2.6.4: <span lang=\"la\">aquila in sublīme sustulit testūdinem</span>",
+        "Suet. Claud. 27: <span lang=\"la\">pirō per lūsum in sublīme jactātō</span> (Lewis &amp; Short s.v. <span lang=\"la\">sublīmis</span>)"
+      ],
+      "comment": "With verbs of throwing and lifting (<span lang=\"la\">in sublīme jactāre, tollere</span>): up in the air, as in a game of catch. <span lang=\"la\">Sublīme</span> is the neuter of <span lang=\"la\">sublīmis</span> used as a noun, “the height, the air”."
     }
   ],
   "phrases": [
@@ -23,16 +38,32 @@
       "latin": "Omnia ista longa varietās miscuit et sūrsum deorsum fortūna versāvit.",
       "english": "A long course of change has mixed all that together, and fortune has turned it up and down.",
       "source": "Sen. Ep. 44.4"
+    },
+    {
+      "latin": "ignis sūrsum tendit, deorsum lapis",
+      "english": "fire tends upward, a stone downward",
+      "source": "Aug. Conf. 13.9.10"
+    },
+    {
+      "latin": "pirō per lūsum in sublīme jactātō",
+      "english": "when a pear had been tossed up into the air in play",
+      "source": "Suet. Claud. 27 (Lewis &amp; Short)"
     }
   ],
   "related": [
     "down",
-    "escalator"
+    "escalator",
+    "higher"
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/sursum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sursum</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 400.",
-    "Seneca, <em>Epistulae mōrālēs</em> 44.4."
+    "Seneca, <em>Epistulae mōrālēs</em> 44.4.",
+    "<a href=\"https://logeion.uchicago.edu/sublimis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sublimis</a>",
+    "Augustine, <em>Cōnfessiōnēs</em> 13.9.10."
+  ],
+  "replaces": [
+    "upward"
   ],
   "review": {
     "status": "draft",

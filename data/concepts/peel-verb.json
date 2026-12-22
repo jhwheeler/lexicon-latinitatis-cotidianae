@@ -6,9 +6,13 @@
   "also": [
     "peel the potatoes",
     "peel potatoes",
-    "peel the apples"
+    "peel the apples",
+    "strip"
   ],
   "domain": "culina",
+  "also_under": [
+    "natura"
+  ],
   "terms": [
     {
       "latin": "dēcorticō, dēcorticāre",
@@ -19,6 +23,15 @@
         "Plin. NH 16.188 (Lewis &amp; Short)"
       ],
       "comment": "Of fruit. No perfect is attested."
+    },
+    {
+      "latin": "dēglūbō, dēglūbere",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "strip off, peel off (the husk of a grain)",
+      "evidence": [
+        "Varr. R. R. 1.48.2 (Lewis &amp; Short)"
+      ]
     },
     {
       "latin": "cutem resecāre",
@@ -41,17 +54,28 @@
       "latin": "Resecā cutem pōmōrum terrestrium; ego ea lavābō.",
       "english": "Peel the potatoes; I’ll wash them.",
       "source": "composed"
+    },
+    {
+      "latin": "Vidētur vocābulum etymum habēre ā glūbendō, quod eō folliculō dēglūbitur grānum.",
+      "english": "The word seems to come from glubere, “peel”, because the grain is peeled out of this husk.",
+      "source": "Varr. R. R. 1.48.2"
     }
   ],
   "related": [
     "peel-noun",
     "peeler",
     "skin-fruit",
-    "trim"
+    "trim",
+    "husk"
   ],
   "sources": [
     "<a href=\"https://alatius.com/ls/index.php?l=decortico\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: decortico</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 72 (<span lang=\"la\">cutem resecāre</span>)."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 72 (<span lang=\"la\">cutem resecāre</span>).",
+    "<a href=\"https://logeion.uchicago.edu/deglubo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: deglubo</a>",
+    "Varro, <em>Res rusticae</em> 1.48.2."
+  ],
+  "replaces": [
+    "peel"
   ],
   "review": {
     "status": "draft",

@@ -11,7 +11,9 @@
     "get a furlough",
     "end of leave",
     "absent without leave",
-    "AWOL"
+    "AWOL",
+    "leave (military)",
+    "be on leave"
   ],
   "domain": "res-publica",
   "audience": "adult",
@@ -23,7 +25,9 @@
       "gloss": "leave, furlough",
       "evidence": [
         "Liv. 33.29.4: <span lang=\"la\">in commeātū esse</span>, to be on furlough (Lewis &amp; Short)",
-        "Traupman 182, 187"
+        "Traupman 182, 187",
+        "Cic. Verr. 2.5.25.62: <span lang=\"la\">dare commeātum tōtīus aestātis</span> (Lewis &amp; Short)",
+        "Traupman 319"
       ],
       "comment": "Also the army’s supplies (see supply)."
     }
@@ -48,6 +52,11 @@
       "latin": "ad commeātūs diem nōn adesse",
       "english": "to be absent without leave",
       "source": "Traupman 185; cf. Quint. 7.4.14: cum mīles ad commeātūs diem nōn adfuit (Lewis &amp; Short)"
+    },
+    {
+      "latin": "in commeātū esse",
+      "english": "to be on furlough",
+      "source": "Traupman 319"
     }
   ],
   "related": [
@@ -56,7 +65,10 @@
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/commeatus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: commeatus</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 182–187."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 182–187, 319."
+  ],
+  "replaces": [
+    "furlough"
   ],
   "review": {
     "status": "draft",

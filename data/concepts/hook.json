@@ -2,6 +2,11 @@
   "id": "hook",
   "english": "hook",
   "pos": "noun",
+  "also": [
+    "fish hook",
+    "fishhook",
+    "catch with a hook"
+  ],
   "domain": "officina",
   "terms": [
     {
@@ -30,11 +35,20 @@
       "latin": "Uncum affer.",
       "english": "Bring the hook.",
       "source": "composed"
+    },
+    {
+      "latin": "Bacillō aduncō trānsversārium prehendit.",
+      "english": "He caught / hooked the crossbar with the hooked stick.",
+      "source": "composed"
+    },
+    {
+      "latin": "uncō prehendere",
+      "english": "catch with a hook",
+      "source": "composed"
     }
   ],
   "related": [
     "hook-onto",
-    "catch-with-a-hook",
     "hooked",
     "cupboard"
   ],
@@ -44,15 +58,12 @@
   ],
   "replaces": [
     "entry-159",
-    "daily-159"
+    "daily-159",
+    "catch-with-a-hook"
   ],
   "review": {
     "status": "draft",
     "date": "2026-11-12",
     "by": "Claude"
-  },
-  "also": [
-    "fish hook",
-    "fishhook"
-  ]
+  }
 }

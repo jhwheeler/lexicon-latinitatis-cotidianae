@@ -7,6 +7,9 @@
     "pharmacist"
   ],
   "domain": "corpus",
+  "also_under": [
+    "urbs"
+  ],
   "terms": [
     {
       "latin": "medicāmentārius, medicāmentāriī m.",
@@ -15,8 +18,7 @@
       "gloss": "chemist, druggist",
       "evidence": [
         "Plin. NH 19.110",
-        "Traupman 166",
-        "Traupman 307"
+        "Traupman 166, 307"
       ]
     },
     {
@@ -24,18 +26,25 @@
       "status": "avoid",
       "period": "classical",
       "gloss": "a quack",
-      "comment": "In Cicero and Horace a <span lang=\"la\">pharmacopōla</span> is a quack, so we don’t use it for the chemist.",
+      "comment": "In Cicero, Horace, and Cato (quoted by Gellius) a <span lang=\"la\">pharmacopōla</span> is a quack, so we don’t use it for the chemist.",
       "evidence": [
-        "Traupman 307"
+        "Traupman 307",
+        "Vatican lexicon",
+        "Cato ap. Gell. 1.15.9 (Lewis &amp; Short)"
       ]
     }
   ],
   "related": [
-    "pharmacy"
+    "pharmacy",
+    "doctor"
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/medicamentarius\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: medicamentarius</a> · <a href=\"https://logeion.uchicago.edu/pharmacopola\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pharmacopola</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 166, 307."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 166, 307.",
+    "<a href=\"https://www.vatican.va/roman_curia/institutions_connected/latinitas/documents/rc_latinitas_20040601_lexicon_it.html\" rel=\"noopener noreferrer\" target=\"_blank\">Vatican public lexicon</a> (selection from the Lexicon Recentis Latinitatis), as cited."
+  ],
+  "replaces": [
+    "pharmacist"
   ],
   "review": {
     "status": "draft",

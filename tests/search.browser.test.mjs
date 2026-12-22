@@ -100,7 +100,7 @@ test('an English word is found from its forms: plurals, past forms, -ing', async
   // The word as it stands comes before the word it may be a form of, and an ending is not taken
   // off a word of another kind: news is not new.
   await search('kids');
-  assert.equal((await resultIds())[0], 'c-children');
+  assert.equal((await resultIds())[0], 'c-children-offspring');
   await search('left');
   assert.match(await page.locator('.search-result').first().locator('h3').textContent(), /^left/);
   await search('news');

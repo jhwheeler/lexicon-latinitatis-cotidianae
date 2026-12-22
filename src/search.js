@@ -50,7 +50,7 @@
   // More loosely still, without any article or possessive: brush my teeth, brush one’s teeth.
   const LOOSE = /(?:^| )(?:the|a|an|some|my|your|his|her|its|our|their|ones|someones|somebodys)(?= |$)/g;
   const looseKey = key => key.replace(LOOSE, '').trim() || key;
-  const names = new Map();    // key: [{ item, own }], own where the name is the entry's headword
+  const names = new Map();    // key: [{ item, own, loosely }]: own, the entry's headword; loosely, its looseKey
   const irregular = new Map();   // went: [go]
   const heads = new Map();    // a Latin headword, folded: the entries that have it as a term
   // Words that say nothing of what is looked for; a question is searched for the rest.
@@ -104,9 +104,9 @@
     const found = new Map(), key = nameKey(text);
     if (!key) return found;
     const take = (name, more, kind) => {
-      for (const { item, own } of names.get(name) || []) {
+      for (const { item, own, loosely } of names.get(name) || []) {
         if (kind && !new RegExp(kind).test(item.pos)) continue;
-        const tier = (own ? 0 : 0.5) + more;
+        const tier = (own ? 0 : 0.5) + more + (loosely ? 0.03 : 0);   // left before to the left
         if (!found.has(item) || found.get(item).tier > tier) found.set(item, { tier, own, base: name === key || !more ? '' : name });
       }
     };
@@ -145,13 +145,13 @@
           // found television far down the list).
           const others = String(item.al || '').split(';').map(name => name.trim()).filter(Boolean);
           item.head = nameKey(item.en);
-          const answers = (key, own) => {
+          const answers = (key, own, loosely) => {
             if (!key) return;
             const there = names.get(key);
-            if (!there) names.set(key, [{ item, own }]);
-            else if (there[there.length - 1].item !== item && !there.some(hit => hit.item === item)) there.push({ item, own });
+            if (!there) names.set(key, [{ item, own, loosely }]);
+            else if (there[there.length - 1].item !== item && !there.some(hit => hit.item === item)) there.push({ item, own, loosely });
           };
-          const learn = (key, own) => { const loose = looseKey(key); answers(key, own); if (loose !== key) answers(loose, own); };
+          const learn = (key, own) => { const loose = looseKey(key); answers(key, own); if (loose !== key) answers(loose, own, true); };
           learn(item.head, true);
           others.forEach(name => learn(nameKey(name), false));
           item.others = others;

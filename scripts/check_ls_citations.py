@@ -122,6 +122,9 @@ def citations(xml):
         after = re.match(r',? ?§ ?(\d+)', plain_keep(xml[pos:pos + 40]))
         if after and pro:
             numbers = numbers + [after[1]]
+        letter = re.match(r', ?[aA], ?(\d+)', plain_keep(xml[pos:pos + 40]))
+        if letter:  # an enclosed letter, Cic. Att. 9, 2, a, 1, which the XML cuts after the 2
+            numbers = numbers + [letter[1]]
         out.append((author, w, numbers, start, len(text), pro))
     bare(plain_keep(xml[pos:]), len(text), author, work, out)
     text = join(text, xml[pos:])

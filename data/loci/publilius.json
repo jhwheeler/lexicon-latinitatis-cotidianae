@@ -1,0 +1,4267 @@
+{
+ "slug": "publilius",
+ "title": "Locī ex Pūbliliō Syrō — Sententiae",
+ "rows": 249,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, into a story, or into a diary. Cite as \"(Publ. A 22)\", \"(Ps.-Publ. A 5)\", \"(Publ. Tur. H 1)\"."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Publilius is the proverb-Latin of the household.** Publilius was a Syrian freedman who wrote and acted mimes in Rome in the 40s BC. The plays are lost; what survives is single lines cut out of them and arranged by their first letter as a school book — one line, one thought, complete in itself, in the iambic and trochaic rhythms of the stage. Seneca already treats them as common property, too good for the low stage they came from: *quam multa Pūbliliī nōn excalceātīs sed coturnātīs dīcenda sunt!* (Ep. 8, 8), and he says why such lines are given to children: *ideō puerīs et sententiās ēdiscendās damus … quia complectī illās puerīlis animus potest, quī plūs adhūc nōn capit* (Ep. 33, 7). They are the Latin counterpart of the proverbs said at the stove: short enough for a small child to repeat (*Discipulus est priōris posterior diēs*; *Ferās, nōn culpēs, quod mūtārī nōn potest*), weighty enough for a storyteller to set into a period (*ut ait Pūblilius, …*). The mime's stock subjects — the miser, the angry man, the gift, the friend, fortune, delay — fall almost exactly on the moments of family life: sharing and grabbing, temper and making up, waiting, putting things right, rain on the picnic, the crack in the wall of an old house. Love and the courtesan, which fill a good part of the collection, are left out. Seneca quotes several of the lines below (A 1 in Ep. 8, 9; A 2 in Ep. 94, 43; I 7 and I 57 in Ep. 108, 9–11; see the collection from Seneca's letters)."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every line was matched mechanically, not from memory, against the Latin Library text in the CLTK mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/syrus.txt): macrons stripped, *u/v* and *i/j* normalised, punctuation and spacing ignored, the whole line compared; a script flagged any miss, and each is resolved in the row. All 249 lines were found. The Latin Library's spellings are kept (*expectēs, adparandum, inprobē, reprendimus, benivolī, opteritur*); obvious misprints are corrected; *Iocundum* (I 10) is normalised to *jūcundum*. Macrons are spelling (hidden quantities per Lewis and Lewis & Short: *dīxeris, rēctē, cōnsilium, īnfāns, jūstus, lūx, sānctus, rēgnum*; *maximus* unmarked as in Lewis; the perfect subjunctive takes long *-erīs, -erīmus, -erītis* and the future perfect short *-eris*, after Bennett, as in the other collections; where a line could be either, as in a general condition with a timeless present, it is left short)."
+  },
+  {
+   "type": "prose",
+   "md": "**The numbering — read before citing.** The Latin Library file prints no line numbers, so the reference given is the line's position within its initial letter in the Latin Library's series (U and V counted as one letter, as in the manuscripts; bracketed lines counted): *A 22* = the twenty-second A-line in the file. In A–M, where the file runs in the traditional order with no insertions, this should agree with the standard Meyer/Duff numbering (e.g. A 22 *Amāre et sapere*, D 1 *Discipulus est priōris*, I 6 *Inopī beneficium bis dat*), but the numbers have **not** been verified against Meyer or Duff, so check them before printing a citation. From N onwards the file interleaves about a hundred **prose** sentences that are not Publilian verse (N 11–28, O 1–17, P 1–22, Q 1–24, R 1–13, S 1–20, T 1–14, V 2–18); letter numbers from N on will therefore diverge from Meyer's. The stray digits \"0\" before some lines are leftovers of the source edition's continuous line-count, which included the prose; they do not give Meyer's letter numbers. The prose sentences that are used here have their own section, marked *prōsa*. The file's two appendices are cited the same way: *Tur.* = \"Sententiae Turicēnsēs\", *Ps.-Publ.* = \"Sententiae falsō inter Pūbliliānās receptae\" (lines wrongly attributed to Publilius; some are sentences of Seneca's, e.g. Ps. P 4 = Ep. 17, 4, and Ps. S 16 = Ep. 9, 6, where Seneca gives it to Hecaton). ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Puerī, parentēs, domus — children, parents, home"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sent-a-8",
+     "cite": "Sent. A 8",
+     "cells": [
+      "Sent.",
+      "A 8",
+      "Amēs parentem, sī aequus est: sī aliter, ferās.",
+      "\"love a parent if he's fair; if not, put up with him\" — said with a smile, by a parent about himself",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-c-4",
+     "cite": "Sent. C 4",
+     "cells": [
+      "Sent.",
+      "C 4",
+      "Cui semper dederīs, ubi negēs, rapere imperēs.",
+      "\"give someone everything, and the day you refuse, you teach him to grab\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-c-9",
+     "cite": "Sent. C 9",
+     "cells": [
+      "Sent.",
+      "C 9",
+      "Casta ad virum mātrōna pārendō imperat.",
+      "\"a good wife rules her husband by obeying\" — an old-fashioned joke about marriage",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-c-22",
+     "cite": "Sent. C 22",
+     "cells": [
+      "Sent.",
+      "C 22",
+      "Cui plūs licet quam pār est, plūs vult quam licet.",
+      "\"allow more than is fair, and he'll want more than is allowed\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-e-13",
+     "cite": "Sent. E 13",
+     "cells": [
+      "Sent.",
+      "E 13",
+      "Etiam capillus ūnus habet umbram suam.",
+      "\"even one hair has its own shadow\" — shadow play on the wall",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-i-38",
+     "cite": "Sent. I 38",
+     "cells": [
+      "Sent.",
+      "I 38",
+      "Ignis suum calōrem etiam in ferrō tenet.",
+      "\"fire keeps its heat even in iron\" — \"careful, the poker is still hot!\"",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-l-16",
+     "cite": "Sent. L 16",
+     "cells": [
+      "Sent.",
+      "L 16",
+      "Lātē lūcēre ignis nihil ut ūrat, potest.",
+      "\"a fire can shine far and burn nothing\" — the candle in the window",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-m-20",
+     "cite": "Sent. M 20",
+     "cells": [
+      "Sent.",
+      "M 20",
+      "Malae nātūrae numquam doctōre indigent.",
+      "\"bad natures never need a teacher\" — the naughty word picked up at the playground",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-n-4",
+     "cite": "Sent. N 4",
+     "cells": [
+      "Sent.",
+      "N 4",
+      "Nōn cito ruīnā opteritur, quī rīmam timet.",
+      "\"he who fears the crack isn't soon crushed by the collapse\" — mend it now",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-n-31",
+     "cite": "Sent. N 31",
+     "cells": [
+      "Sent.",
+      "N 31",
+      "Numquam ubi diū fuit ignis, dēfēcit vapor.",
+      "\"where there has long been a fire, warmth never fails\" — the stove; old love",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-n-33",
+     "cite": "Sent. N 33",
+     "cells": [
+      "Sent.",
+      "N 33",
+      "Nōn corrigit sed laedit, quī invītum regit.",
+      "\"forcing someone unwilling doesn't correct him, it hurts him\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-n-38",
+     "cite": "Sent. N 38",
+     "cells": [
+      "Sent.",
+      "N 38",
+      "Nīl nōn acerbum prius quam mātūrum fuit.",
+      "\"everything was sour before it was ripe\" — the green plums; and children",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-p-26",
+     "cite": "Sent. P 26",
+     "cells": [
+      "Sent.",
+      "P 26",
+      "Pudor docērī nōn potest, nāscī potest.",
+      "\"modesty can't be taught; it can be born\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-p-39",
+     "cite": "Sent. P 39",
+     "cells": [
+      "Sent.",
+      "P 39",
+      "Parēns īrātus in sē est crūdēlissimus.",
+      "\"an angry parent is cruellest to himself\" — a parent's own reminder after shouting",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-p-54",
+     "cite": "Sent. P 54",
+     "cells": [
+      "Sent.",
+      "P 54",
+      "Perenne conjugium animus, nōn corpus facit.",
+      "\"a lasting marriage is made by the mind, not the body\"",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-q-38",
+     "cite": "Sent. Q 38",
+     "cells": [
+      "Sent.",
+      "Q 38",
+      "Quod aetās vitium posuit, aetās auferet.",
+      "\"what age put there, age will take away\" — \"he'll grow out of it\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-q-78",
+     "cite": "Sent. Q 78",
+     "cells": [
+      "Sent.",
+      "Q 78",
+      "Quod senior loquitur, omnēs cōnsilium putant.",
+      "\"what the old say, everyone takes as advice\" — when an old person has spoken",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-r-14",
+     "cite": "Sent. R 14",
+     "cells": [
+      "Sent.",
+      "R 14",
+      "Ratiōne, nōn vī vincenda adulēscentia est.",
+      "\"youth is won by reason, not force\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-r-24",
+     "cite": "Sent. R 24",
+     "cells": [
+      "Sent.",
+      "R 24",
+      "Rogantī melius quam imperantī pāreās.",
+      "\"we obey the one who asks better than the one who orders\" — ask, don't command",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-s-23",
+     "cite": "Sent. S 23",
+     "cells": [
+      "Sent.",
+      "S 23",
+      "Suādēre prīmum, dein corrigere benivolī est.",
+      "\"first persuade, then correct: that is the kind way\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-s-37",
+     "cite": "Sent. S 37",
+     "cells": [
+      "Sent.",
+      "S 37",
+      "Secundus est ā mātre nūtrīcis dolor.",
+      "\"next to the mother's grief comes the nurse's\" — of the love of someone who has brought up another's child",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-s-47",
+     "cite": "Sent. S 47",
+     "cells": [
+      "Sent.",
+      "S 47",
+      "Spīna etiam grāta est, ex quā spectātur rosa.",
+      "\"even the thorn is welcome that a rose looks out from\" — the rose bush by the gate",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-s-48",
+     "cite": "Sent. S 48",
+     "cells": [
+      "Sent.",
+      "S 48",
+      "Stultum est vīcīnum velle ulcīscī incendiō.",
+      "\"it's foolish to take revenge on a neighbour by fire\" — the fire would reach your own roof",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-v-23",
+     "cite": "Sent. V 23",
+     "cells": [
+      "Sent.",
+      "V 23",
+      "Ubi peccat aetās major, male discit minor.",
+      "\"when the elders do wrong, the young learn wrong\" — mind your language in front of a child",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-v-25",
+     "cite": "Sent. V 25",
+     "cells": [
+      "Sent.",
+      "V 25",
+      "Ubi sīs cum tuīs et absīs, patriam nōn dēsīderēs.",
+      "\"if you are with your own, though far away, you won't miss your country\" — living or travelling abroad together",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "amicitia"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Patientia, ferre, cēdere — patience, bearing, yielding wisely"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sent-b-21",
+     "cite": "Sent. B 21",
+     "cells": [
+      "Sent.",
+      "B 21",
+      "Bis vincit quī sē vincit in victōriā.",
+      "\"he wins twice who masters himself in victory\" — winning a game nicely",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-c-12",
+     "cite": "Sent. C 12",
+     "cells": [
+      "Sent.",
+      "C 12",
+      "Cuivīs dolōrī remedium est patientia.",
+      "\"for every pain, patience is the cure\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-d-7",
+     "cite": "Sent. D 7",
+     "cells": [
+      "Sent.",
+      "D 7",
+      "Dolor dēcrēscit, ubi quō crēscat nōn habet.",
+      "\"pain shrinks when it has nothing to feed on\" — let the crying run down",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-d-10",
+     "cite": "Sent. D 10",
+     "cells": [
+      "Sent.",
+      "D 10",
+      "Dēlīberandum est saepe, statuendum est semel.",
+      "\"think it over often; decide once\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-d-18",
+     "cite": "Sent. D 18",
+     "cells": [
+      "Sent.",
+      "D 18",
+      "Dēlīberandō saepe perit occāsiō.",
+      "\"while you think it over, the chance is often lost\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-d-23",
+     "cite": "Sent. D 23",
+     "cells": [
+      "Sent.",
+      "D 23",
+      "Difficile est dolōrī convenīre cum patientiā.",
+      "\"pain and patience don't easily agree\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-e-3",
+     "cite": "Sent. E 3",
+     "cells": [
+      "Sent.",
+      "E 3",
+      "Etiam celeritās in dēsīderiō mora est.",
+      "\"when you long for something, even speed is slow\" — \"are we there yet?\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-f-11",
+     "cite": "Sent. F 11",
+     "cells": [
+      "Sent.",
+      "F 11",
+      "Ferās, nōn culpēs, quod mūtārī nōn potest.",
+      "\"bear, don't blame, what can't be changed\" — rain on the picnic",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-f-13",
+     "cite": "Sent. F 13",
+     "cells": [
+      "Sent.",
+      "F 13",
+      "Furor fit laesa saepius patientia.",
+      "\"patience tried too often becomes fury\" — father's warning, said calmly",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-f-23",
+     "cite": "Sent. F 23",
+     "cells": [
+      "Sent.",
+      "F 23",
+      "Ferās facilia, ut difficilia perferās.",
+      "\"bear easy things, so as to bear hard ones\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-f-25",
+     "cite": "Sent. F 25",
+     "cells": [
+      "Sent.",
+      "F 25",
+      "Ferās quod laedit, ut quod prōdest perferās.",
+      "\"bear what hurts, to get through to what helps\" — the bitter medicine, the jab",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-i-61",
+     "cite": "Sent. I 61",
+     "cells": [
+      "Sent.",
+      "I 61",
+      "Iter est, quācumque dat prior vestīgium.",
+      "\"the path is wherever the one in front leaves a footprint\" — walking in someone's footsteps in the snow",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-m-3",
+     "cite": "Sent. M 3",
+     "cells": [
+      "Sent.",
+      "M 3",
+      "Mora omnis odiō est, sed facit sapientiam.",
+      "\"every wait is hateful, but it makes you wise\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-m-62",
+     "cite": "Sent. M 62",
+     "cells": [
+      "Sent.",
+      "M 62",
+      "Mūtāre quod nōn possīs, ut nātum est, ferās.",
+      "\"what you can't change, bear as it came\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-n-40",
+     "cite": "Sent. N 40",
+     "cells": [
+      "Sent.",
+      "N 40",
+      "Nōn vincitur, sed vincit quī cēdit suīs.",
+      "\"whoever gives way to his own isn't beaten — he wins\" — yielding to the child, the spouse",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-n-64",
+     "cite": "Sent. N 64",
+     "cells": [
+      "Sent.",
+      "N 64",
+      "Nīl nōn aut lēnit aut domat diūturnitās.",
+      "\"time softens or tames everything\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-n-76",
+     "cite": "Sent. N 76",
+     "cells": [
+      "Sent.",
+      "N 76",
+      "Necessitātem ferre, nōn flēre addecet.",
+      "\"what must be, we should bear, not cry about\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-p-29",
+     "cite": "Sent. P 29",
+     "cells": [
+      "Sent.",
+      "P 29",
+      "Patientia animī occultās dīvitiās habet.",
+      "\"a patient mind has hidden riches\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-p-37",
+     "cite": "Sent. P 37",
+     "cells": [
+      "Sent.",
+      "P 37",
+      "Patiēns et fortis sē ipsum fēlīcem facit.",
+      "\"the patient and brave make themselves happy\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-s-45",
+     "cite": "Sent. S 45",
+     "cells": [
+      "Sent.",
+      "S 45",
+      "Stultum est querī dē adversīs, ubi culpa est tua.",
+      "\"it's silly to complain of bad luck when it's your own fault\" — the knocked-over cup",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Īra — anger"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sent-a-37",
+     "cite": "Sent. A 37",
+     "cells": [
+      "Sent.",
+      "A 37",
+      "Amantium īra amōris integrātiō est.",
+      "\"lovers' quarrels renew love\" (cf. Terence, *Andria*) — and brothers' squabbles",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-b-31",
+     "cite": "Sent. B 31",
+     "cells": [
+      "Sent.",
+      "B 31",
+      "Bonum ad virum cito moritur īrācundia.",
+      "\"in a good man, anger soon dies\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-b-32",
+     "cite": "Sent. B 32",
+     "cells": [
+      "Sent.",
+      "B 32",
+      "Brevissima ipsa est memoria īrācundiae.",
+      "\"the memory of anger is the shortest of all\" — five minutes later, friends again",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-c-11",
+     "cite": "Sent. C 11",
+     "cells": [
+      "Sent.",
+      "C 11",
+      "Cōnsiliō melius vincās quam īrācundiā.",
+      "\"you'll win better by thinking than by temper\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-c-29",
+     "cite": "Sent. C 29",
+     "cells": [
+      "Sent.",
+      "C 29",
+      "Cui nōlīs saepe īrāscī, īrāscāris semel.",
+      "\"if you don't want to be angry with someone often, be angry once\"",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-e-11",
+     "cite": "Sent. E 11",
+     "cells": [
+      "Sent.",
+      "E 11",
+      "Ēripere tēlum, nōn dare īrātō decet.",
+      "\"take the weapon from an angry man; don't hand it to him\" — the stick, gently taken away",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-h-2",
+     "cite": "Sent. H 2",
+     "cells": [
+      "Sent.",
+      "H 2",
+      "Homō extrā corpus est suum, cum īrāscitur.",
+      "\"when a man is angry, he is outside his own body\" — beside himself",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-i-20",
+     "cite": "Sent. I 20",
+     "cells": [
+      "Sent.",
+      "I 20",
+      "Īrātum breviter vītēs, inimīcum diū.",
+      "\"keep away from an angry man a little while, from an enemy a long while\"",
+      ""
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-i-22",
+     "cite": "Sent. I 22",
+     "cells": [
+      "Sent.",
+      "I 22",
+      "Īrācundiam quī vincit, hostem superat maximum.",
+      "\"whoever conquers his temper defeats the greatest enemy\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-i-44",
+     "cite": "Sent. I 44",
+     "cells": [
+      "Sent.",
+      "I 44",
+      "Īrātus, cum ad sē rediit, sibi tum īrāscitur.",
+      "\"the angry man, when he comes back to himself, is angry with himself\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-m-23",
+     "cite": "Sent. M 23",
+     "cells": [
+      "Sent.",
+      "M 23",
+      "Maledictum interpretandō faciās ācrius.",
+      "\"explain an insult and you make it sharper\" — let the rude word go",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-r-15",
+     "cite": "Sent. R 15",
+     "cells": [
+      "Sent.",
+      "R 15",
+      "Reī nūllī prōdest mora nisi īrācundiae.",
+      "\"delay helps nothing except anger\" — count to ten",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-s-21",
+     "cite": "Sent. S 21",
+     "cells": [
+      "Sent.",
+      "S 21",
+      "Semper plūs īrātus sēsē posse, quam possit, putat.",
+      "\"the angry man always thinks he can do more than he can\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Discere, docēre, cōnsuētūdō — learning, teaching, habit"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sent-b-2",
+     "cite": "Sent. B 2",
+     "cells": [
+      "Sent.",
+      "B 2",
+      "Bonārum rērum cōnsuētūdō pessima est.",
+      "\"getting used to good things is the worst thing\" — the daily treat that stops being a treat",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-b-4",
+     "cite": "Sent. B 4",
+     "cells": [
+      "Sent.",
+      "B 4",
+      "Bonum est fugienda aspicere in aliēnō malō.",
+      "\"it's good to see what to avoid in someone else's trouble\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-c-27",
+     "cite": "Sent. C 27",
+     "cells": [
+      "Sent.",
+      "C 27",
+      "Cavē quicquam incipiās, quod paeniteat posteā.",
+      "\"don't start anything you'll be sorry for afterwards\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-d-1",
+     "cite": "Sent. D 1",
+     "cells": [
+      "Sent.",
+      "D 1",
+      "Discipulus est priōris posterior diēs.",
+      "\"each day is the pupil of the day before\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-d-2",
+     "cite": "Sent. D 2",
+     "cells": [
+      "Sent.",
+      "D 2",
+      "Damnāre est objūrgāre, cum auxiliō est opus.",
+      "\"scolding when help is needed is condemning\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-e-4",
+     "cite": "Sent. E 4",
+     "cells": [
+      "Sent.",
+      "E 4",
+      "Ex vitiō alius sapiēns ēmendat suum.",
+      "\"the wise man mends his own fault from another's\" — \"see what happened to him? let's not do that\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-g-8",
+     "cite": "Sent. G 8",
+     "cells": [
+      "Sent.",
+      "G 8",
+      "Gravissimum est imperium cōnsuētūdinis.",
+      "\"the hardest master is habit\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-i-9",
+     "cite": "Sent. I 9",
+     "cells": [
+      "Sent.",
+      "I 9",
+      "Invītat culpam, quī peccātum praeterit.",
+      "\"overlook a misdeed and you invite the next\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-i-10",
+     "cite": "Sent. I 10",
+     "cells": [
+      "Sent.",
+      "I 10",
+      "Jūcundum nīl est, nisi quod reficit varietās.",
+      "\"nothing is pleasant unless variety freshens it\" — change the game (the Latin Library text has *Iocundum*)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-i-25",
+     "cite": "Sent. I 25",
+     "cells": [
+      "Sent.",
+      "I 25",
+      "In vindicandō crīminōsa est celeritās.",
+      "\"in punishing, haste is itself a fault\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-i-42",
+     "cite": "Sent. I 42",
+     "cells": [
+      "Sent.",
+      "I 42",
+      "Imprūdēns peccat, quem post factī paenitet.",
+      "\"whoever is sorry afterwards did wrong without thinking\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-i-43",
+     "cite": "Sent. I 43",
+     "cells": [
+      "Sent.",
+      "I 43",
+      "Inertia indicātur, cum fugitur labor.",
+      "\"running from work shows laziness\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-i-50",
+     "cite": "Sent. I 50",
+     "cells": [
+      "Sent.",
+      "I 50",
+      "Inertia est labōris excūsātiō.",
+      "\"laziness is the excuse for not working\" — \"I'm tired\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-l-12",
+     "cite": "Sent. L 12",
+     "cells": [
+      "Sent.",
+      "L 12",
+      "Lāpsus semel fit culpa, sī iterum cecideris.",
+      "\"a slip once becomes a fault if you fall again\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-n-32",
+     "cite": "Sent. N 32",
+     "cells": [
+      "Sent.",
+      "N 32",
+      "Necesse est maximōrum minima esse initia.",
+      "\"the greatest things must have the smallest beginnings\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-n-35",
+     "cite": "Sent. N 35",
+     "cells": [
+      "Sent.",
+      "N 35",
+      "Nīl magis amat cupiditās, quam quod nōn licet.",
+      "\"desire loves nothing more than what's forbidden\" — the knife drawer",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-n-68",
+     "cite": "Sent. N 68",
+     "cells": [
+      "Sent.",
+      "N 68",
+      "Nēmō timendō ad summum pervenit locum.",
+      "\"no one ever got to the top by being afraid\" — the climbing frame",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-o-21",
+     "cite": "Sent. O 21",
+     "cells": [
+      "Sent.",
+      "O 21",
+      "Objūrgārī in calamitāte gravius est quam calamitās.",
+      "\"being scolded after a mishap is worse than the mishap\" — don't scold the child who fell",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-p-57",
+     "cite": "Sent. P 57",
+     "cells": [
+      "Sent.",
+      "P 57",
+      "Peccāre paucī nōlunt, nūllī nesciunt.",
+      "\"few don't want to do wrong; none don't know how\" — everyone makes mistakes",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-p-62",
+     "cite": "Sent. P 62",
+     "cells": [
+      "Sent.",
+      "P 62",
+      "Peccātum extenuat, quī celeriter corrigit.",
+      "\"whoever puts it right quickly makes the fault smaller\" — say sorry fast",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-q-33",
+     "cite": "Sent. Q 33",
+     "cells": [
+      "Sent.",
+      "Q 33",
+      "Quidquid cōnāris, quō perveniās cōgitēs.",
+      "\"whatever you try, think where you'll end up\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-q-35",
+     "cite": "Sent. Q 35",
+     "cells": [
+      "Sent.",
+      "Q 35",
+      "Quod semper est parātum, nōn semper juvat.",
+      "\"what is always to hand doesn't always please\" — the toys no one plays with",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-q-59",
+     "cite": "Sent. Q 59",
+     "cells": [
+      "Sent.",
+      "Q 59",
+      "Quī culpae ignōscit ūnī, suādet plūribus.",
+      "\"forgive one fault and you invite more\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-q-72",
+     "cite": "Sent. Q 72",
+     "cells": [
+      "Sent.",
+      "Q 72",
+      "Quidquid futūrum est summum, ab īmō nāscitur.",
+      "\"whatever will be highest starts from the bottom\" — the tower of blocks",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-r-17",
+     "cite": "Sent. R 17",
+     "cells": [
+      "Sent.",
+      "R 17",
+      "Rārum esse oportet, quod diū cārum velīs.",
+      "\"keep a thing rare if you want it dear for long\" — the treat box",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-s-22",
+     "cite": "Sent. S 22",
+     "cells": [
+      "Sent.",
+      "S 22",
+      "Spēs est salūtis, ubi hominem objūrgat pudor.",
+      "\"there's hope when shame scolds a man\" — the blush is a good sign",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-s-27",
+     "cite": "Sent. S 27",
+     "cells": [
+      "Sent.",
+      "S 27",
+      "Sēnsus, nōn aetās invenit sapientiam.",
+      "\"sense, not age, finds wisdom\" — a small child's wise remark",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-s-54",
+     "cite": "Sent. S 54",
+     "cells": [
+      "Sent.",
+      "S 54",
+      "Solet sequī laus, cum viam fēcit labor.",
+      "\"praise usually follows, once work has made the way\"",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-v-36",
+     "cite": "Sent. V 36",
+     "cells": [
+      "Sent.",
+      "V 36",
+      "Virtūtis spolia cum videt, gaudet labor.",
+      "\"work is glad when it sees what it has won\" — the finished tower",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "aedificatio"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dare et accipere — giving and receiving"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sent-a-2",
+     "cite": "Sent. A 2",
+     "cells": [
+      "Sent.",
+      "A 2",
+      "Ab aliō expectēs, alterī quod fēceris.",
+      "\"expect from others what you have done to others\" (quoted by Seneca, Ep. 94, 43)",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-b-1",
+     "cite": "Sent. B 1",
+     "cells": [
+      "Sent.",
+      "B 1",
+      "Bis est grātum quod opus est, ultrō sī offerās.",
+      "\"what is needed is twice welcome if you offer it unasked\" — the little helper",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-b-3",
+     "cite": "Sent. B 3",
+     "cells": [
+      "Sent.",
+      "B 3",
+      "Beneficium quī dare nescit, injūstē petit.",
+      "\"whoever can't give has no right to ask\" — share if you want shared",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-b-8",
+     "cite": "Sent. B 8",
+     "cells": [
+      "Sent.",
+      "B 8",
+      "Beneficia plūra recipit, quī scit reddere.",
+      "\"whoever knows how to give back gets more\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-b-12",
+     "cite": "Sent. B 12",
+     "cells": [
+      "Sent.",
+      "B 12",
+      "Beneficium dandō accēpit, quī dignō dedit.",
+      "\"whoever gave to the deserving received in the giving\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-b-17",
+     "cite": "Sent. B 17",
+     "cells": [
+      "Sent.",
+      "B 17",
+      "Beneficium saepe dare docēre est reddere.",
+      "\"giving often teaches others to give back\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-b-22",
+     "cite": "Sent. B 22",
+     "cells": [
+      "Sent.",
+      "B 22",
+      "Benignus etiam causam dandī cōgitat.",
+      "\"the kind man even thinks up reasons to give\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-d-4",
+     "cite": "Sent. D 4",
+     "cells": [
+      "Sent.",
+      "D 4",
+      "Dīxeris maledicta cūncta, cum ingrātum hominem dīxeris.",
+      "\"call a man ungrateful and you've called him every bad name there is\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-f-7",
+     "cite": "Sent. F 7",
+     "cells": [
+      "Sent.",
+      "F 7",
+      "Fraus est accipere, quod nōn possīs reddere.",
+      "\"it's cheating to take what you can't give back\" — borrowing toys",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-h-6",
+     "cite": "Sent. H 6",
+     "cells": [
+      "Sent.",
+      "H 6",
+      "Habet in adversīs auxilia, quī in secundīs commodat.",
+      "\"whoever lends in good times has help in bad\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-h-23",
+     "cite": "Sent. H 23",
+     "cells": [
+      "Sent.",
+      "H 23",
+      "Hūmānitātis optima est certātiō.",
+      "\"the best contest is in kindness\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-i-6",
+     "cite": "Sent. I 6",
+     "cells": [
+      "Sent.",
+      "I 6",
+      "Inopī beneficium bis dat, quī dat celeriter.",
+      "\"he gives twice who gives quickly to someone in need\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-o-26",
+     "cite": "Sent. O 26",
+     "cells": [
+      "Sent.",
+      "O 26",
+      "Optimē positum est beneficium, ubi ejus meminit quī accipit.",
+      "\"a kindness is best placed where the receiver remembers it\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-p-42",
+     "cite": "Sent. P 42",
+     "cells": [
+      "Sent.",
+      "P 42",
+      "Pars beneficī est, quod petitur sī bellē negēs.",
+      "\"a nice refusal is half a favour\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-q-54",
+     "cite": "Sent. Q 54",
+     "cells": [
+      "Sent.",
+      "Q 54",
+      "Quidquid bonō concēdās, dēs partem tibi.",
+      "\"whatever you give a good man, you partly give yourself\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-q-63",
+     "cite": "Sent. Q 63",
+     "cells": [
+      "Sent.",
+      "Q 63",
+      "Quī expectat ut rogētur, officium levat.",
+      "\"whoever waits to be asked makes his help smaller\" — help without being told",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-r-26",
+     "cite": "Sent. R 26",
+     "cells": [
+      "Sent.",
+      "R 26",
+      "Rapere est, nōn petere, quidquid invītō auferās.",
+      "\"what you take from someone unwilling is grabbing, not asking\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-s-25",
+     "cite": "Sent. S 25",
+     "cells": [
+      "Sent.",
+      "S 25",
+      "Sānctissimum est meminisse, cui tē dēbeās.",
+      "\"the holiest thing is to remember whom you owe yourself to\" — grandparents, parents",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-s-61",
+     "cite": "Sent. S 61",
+     "cells": [
+      "Sent.",
+      "S 61",
+      "Sat magna ūsūra est prō beneficiō memoria.",
+      "\"remembering a kindness is interest enough\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Amīcī, sociī, concordia — friends, companions, getting along"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sent-a-4",
+     "cite": "Sent. A 4",
+     "cells": [
+      "Sent.",
+      "A 4",
+      "Auxilia humilia firma cōnsēnsus facit.",
+      "\"agreement makes small helpers strong\" — all hands to the wheelbarrow",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-a-42",
+     "cite": "Sent. A 42",
+     "cells": [
+      "Sent.",
+      "A 42",
+      "Amīcum an nōmen habeās, aperit calamitās.",
+      "\"trouble shows whether you have a friend or just the word\"",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-c-20",
+     "cite": "Sent. C 20",
+     "cells": [
+      "Sent.",
+      "C 20",
+      "Comes fācundus in viā prō vehiculō est.",
+      "\"a good talker on the road is as good as a carriage\" — telling stories on the long walk",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-d-9",
+     "cite": "Sent. D 9",
+     "cells": [
+      "Sent.",
+      "D 9",
+      "Discordia fit cārior concordia.",
+      "\"after a quarrel, peace is dearer\" — making up",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-i-21",
+     "cite": "Sent. I 21",
+     "cells": [
+      "Sent.",
+      "I 21",
+      "Injūriārum remedium est oblīviō.",
+      "\"the cure for wrongs is forgetting\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-i-29",
+     "cite": "Sent. I 29",
+     "cells": [
+      "Sent.",
+      "I 29",
+      "Ignōscere hominum est, ubi pudet cui ignōscitur.",
+      "\"it's human to forgive when the one forgiven is ashamed\" — the sorry face",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-i-60",
+     "cite": "Sent. I 60",
+     "cells": [
+      "Sent.",
+      "I 60",
+      "Ibi semper est victōria, ubi concordia est.",
+      "\"where there's harmony, there's always victory\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-n-39",
+     "cite": "Sent. N 39",
+     "cells": [
+      "Sent.",
+      "N 39",
+      "Nocēre posse et nōlle laus amplissima est.",
+      "\"being able to hurt and not wanting to is the highest praise\" — the big child gentle with the small one",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-n-59",
+     "cite": "Sent. N 59",
+     "cells": [
+      "Sent.",
+      "N 59",
+      "Nūllō in locō male audit misericordia.",
+      "\"kindness has a good name everywhere\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-p-73",
+     "cite": "Sent. P 73",
+     "cells": [
+      "Sent.",
+      "P 73",
+      "Perpetuō vincit, quī ūtitur clēmentiā.",
+      "\"whoever is gentle wins for ever\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-q-81",
+     "cite": "Sent. Q 81",
+     "cells": [
+      "Sent.",
+      "Q 81",
+      "Quem dīligās, etiam querī dē ipsō malum est.",
+      "\"even to complain about someone you love is wrong\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-r-21",
+     "cite": "Sent. R 21",
+     "cells": [
+      "Sent.",
+      "R 21",
+      "Rubōrem amīcō excutere amīcum est perdere.",
+      "\"to make a friend blush is to lose him\" — don't laugh at him in front of others",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Tempus, mora, occāsiō — time, waiting, the moment"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sent-b-6",
+     "cite": "Sent. B 6",
+     "cells": [
+      "Sent.",
+      "B 6",
+      "Bona nēminī hōra est, ut nōn alicui sit mala.",
+      "\"no hour is good for one man that isn't bad for another\" — rain for the farmer, not for the picnic",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-c-3",
+     "cite": "Sent. C 3",
+     "cells": [
+      "Sent.",
+      "C 3",
+      "Cavendī nūlla est dīmittenda occāsiō.",
+      "\"never miss a chance to be careful\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-c-19",
+     "cite": "Sent. C 19",
+     "cells": [
+      "Sent.",
+      "C 19",
+      "Cotīdiē est dēterior posterior diēs.",
+      "\"each next day is worse than the last\" — the grumbler's version of *Discipulus est priōris posterior diēs*",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-d-3",
+     "cite": "Sent. D 3",
+     "cells": [
+      "Sent.",
+      "D 3",
+      "Diū adparandum est bellum, ut vincās celerius.",
+      "\"prepare long for a war, to win it quickly\" — packing for the trip",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-h-18",
+     "cite": "Sent. H 18",
+     "cells": [
+      "Sent.",
+      "H 18",
+      "Homō vītae commodātus, nōn dōnātus est.",
+      "\"a man is lent to life, not given\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-m-22",
+     "cite": "Sent. M 22",
+     "cells": [
+      "Sent.",
+      "M 22",
+      "Male vīvunt, quī sē semper vīctūrōs putant.",
+      "\"those who think they'll live for ever live badly\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-n-6",
+     "cite": "Sent. N 6",
+     "cells": [
+      "Sent.",
+      "N 6",
+      "Nesciās quid optēs aut quid fugiās: ita lūdit diēs.",
+      "\"you can't tell what to wish for or what to run from: so the day plays with us\" — plans changed by the weather",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-o-20",
+     "cite": "Sent. O 20",
+     "cells": [
+      "Sent.",
+      "O 20",
+      "Ō vīta miserō longa, fēlīcī brevis!",
+      "\"how long life is for the unhappy, how short for the happy!\" — \"time flies when you're having fun\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-o-31",
+     "cite": "Sent. O 31",
+     "cells": [
+      "Sent.",
+      "O 31",
+      "Occāsiō aegrē offertur, facile āmittitur.",
+      "\"a chance is hard to get and easy to lose\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-p-53",
+     "cite": "Sent. P 53",
+     "cells": [
+      "Sent.",
+      "P 53",
+      "Paucōrum est intellegere, quid dōnet diēs.",
+      "\"few understand what the day is giving\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-s-31",
+     "cite": "Sent. S 31",
+     "cells": [
+      "Sent.",
+      "S 31",
+      "Semper cōnsilium tunc deest, cum opus est maximē.",
+      "\"good ideas are always missing just when they're most needed\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-s-46",
+     "cite": "Sent. S 46",
+     "cells": [
+      "Sent.",
+      "S 46",
+      "Solet hōra, quod multī annī abstulerint, reddere.",
+      "\"an hour often gives back what many years took away\" — the reunion",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-s-62",
+     "cite": "Sent. S 62",
+     "cells": [
+      "Sent.",
+      "S 62",
+      "Sērō in perīclīs est cōnsilium quaerere.",
+      "\"it's too late to look for a plan in the middle of danger\" — pack the raincoat before it rains",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cautiō, metus, fortūna — care, fear, luck"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sent-a-3",
+     "cite": "Sent. A 3",
+     "cells": [
+      "Sent.",
+      "A 3",
+      "Animus verērī quī scit, scit tūta ingredī.",
+      "\"a mind that knows how to be wary knows how to walk safely\" — on the ice",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-a-9",
+     "cite": "Sent. A 9",
+     "cells": [
+      "Sent.",
+      "A 9",
+      "Aspicere oportet, quidquid possīs perdere.",
+      "\"keep an eye on whatever you could lose\" — the hat, the glove",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-c-8",
+     "cite": "Sent. C 8",
+     "cells": [
+      "Sent.",
+      "C 8",
+      "Citius venit perīclum cum contemnitur.",
+      "\"danger comes quicker when it's laughed at\" — the hot stove",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-c-31",
+     "cite": "Sent. C 31",
+     "cells": [
+      "Sent.",
+      "C 31",
+      "Caecī sunt oculī, cum animus aliās rēs agit.",
+      "\"the eyes are blind when the mind is busy elsewhere\" — look where you're going!",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-c-32",
+     "cite": "Sent. C 32",
+     "cells": [
+      "Sent.",
+      "C 32",
+      "Caret perīclō, quī etiam cum est tūtus cavet.",
+      "\"he is out of danger who is careful even when safe\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-c-35",
+     "cite": "Sent. C 35",
+     "cells": [
+      "Sent.",
+      "C 35",
+      "Cuivīs potest accidere, quod cuiquam potest.",
+      "\"what can happen to anyone can happen to you\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-e-16",
+     "cite": "Sent. E 16",
+     "cells": [
+      "Sent.",
+      "E 16",
+      "Excelsīs multō facilius cāsus nocet.",
+      "\"a fall hurts those up high far more\" — not so high on the tree!",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-f-24",
+     "cite": "Sent. F 24",
+     "cells": [
+      "Sent.",
+      "F 24",
+      "Fortūna vitrea est: tum cum splendet frangitur.",
+      "\"luck is glass: just when it shines, it breaks\" — careful with the glass!",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-g-6",
+     "cite": "Sent. G 6",
+     "cells": [
+      "Sent.",
+      "G 6",
+      "Gravius nocet, quodcumque inexpertum accidit.",
+      "\"whatever comes unpractised hurts more\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-h-26",
+     "cite": "Sent. H 26",
+     "cells": [
+      "Sent.",
+      "H 26",
+      "Hominem etiam frūgī flectit saepe occāsiō.",
+      "\"opportunity often bends even an honest man\" — the open biscuit tin",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-h-27",
+     "cite": "Sent. H 27",
+     "cells": [
+      "Sent.",
+      "H 27",
+      "Hominī cōnsilium tunc deest, cum multa invenit.",
+      "\"a man is stuck for a plan when he finds too many\" — too many choices at the shop",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-m-18",
+     "cite": "Sent. M 18",
+     "cells": [
+      "Sent.",
+      "M 18",
+      "Maximō perīclō custōditur, quod multīs placet.",
+      "\"what many people like is guarded at great risk\" — the last biscuit",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-n-2",
+     "cite": "Sent. N 2",
+     "cells": [
+      "Sent.",
+      "N 2",
+      "Nīl peccent oculī, sī animus oculīs imperet.",
+      "\"the eyes would do no wrong if the mind gave them orders\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-n-7",
+     "cite": "Sent. N 7",
+     "cells": [
+      "Sent.",
+      "N 7",
+      "Numquam perīclum sine perīclō vincitur.",
+      "\"no danger is ever overcome without danger\" — the big jump",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-n-8",
+     "cite": "Sent. N 8",
+     "cells": [
+      "Sent.",
+      "N 8",
+      "Nūlla tam bona est fortūna, dē quā nīl possīs querī.",
+      "\"no luck is so good you can't find something to complain about\" — the complaint at the party",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-n-50",
+     "cite": "Sent. N 50",
+     "cells": [
+      "Sent.",
+      "N 50",
+      "Nōn facile sōlus servēs, quod multīs placet.",
+      "\"you won't easily keep to yourself what many people want\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-n-73",
+     "cite": "Sent. N 73",
+     "cells": [
+      "Sent.",
+      "N 73",
+      "Nī gradus servētur, nūllī tūtus est summus locus.",
+      "\"unless you keep to the steps, no one is safe at the top\" — one step at a time on the stairs",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-p-25",
+     "cite": "Sent. P 25",
+     "cells": [
+      "Sent.",
+      "P 25",
+      "Perīcla timidus etiam quae nōn sunt videt.",
+      "\"the timid see dangers even where there are none\" — the monster under the bed",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-p-72",
+     "cite": "Sent. P 72",
+     "cells": [
+      "Sent.",
+      "P 72",
+      "Perīcla quī audet ante vincit, quam accipit.",
+      "\"whoever dares a danger beats it before it hits him\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-q-66",
+     "cite": "Sent. Q 66",
+     "cells": [
+      "Sent.",
+      "Q 66",
+      "Quī omnēs īnsidiās timet, in nūllās incidit.",
+      "\"whoever is wary of every trap falls into none\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-q-91",
+     "cite": "Sent. Q 91",
+     "cells": [
+      "Sent.",
+      "Q 91",
+      "Quod fugere crēdās, saepe solet occurrere.",
+      "\"what you think is running away often runs into you\" — hide-and-seek; the rolling ball",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-r-27",
+     "cite": "Sent. R 27",
+     "cells": [
+      "Sent.",
+      "R 27",
+      "Remedium frūstrā est contrā fulmen quaerere.",
+      "\"it's no use looking for a remedy against lightning\" — the thunderstorm: sit tight",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-s-33",
+     "cite": "Sent. S 33",
+     "cells": [
+      "Sent.",
+      "S 33",
+      "Semper plūs metuit animus ignōtum malum.",
+      "\"the mind always fears the unknown more\" — the dark cellar",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "vesper"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Lingua et silentium — speech and silence"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sent-d-11",
+     "cite": "Sent. D 11",
+     "cells": [
+      "Sent.",
+      "D 11",
+      "Difficilem habēre oportet aurem ad crīmina.",
+      "\"keep a hard ear for accusations\" — the tale-telling sibling",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-h-9",
+     "cite": "Sent. H 9",
+     "cells": [
+      "Sent.",
+      "H 9",
+      "Heu dolor quam miser est, quī in tormentō vōcem nōn habet!",
+      "\"how wretched the pain that has no voice!\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-h-12",
+     "cite": "Sent. H 12",
+     "cells": [
+      "Sent.",
+      "H 12",
+      "Habet suum venēnum blanda ōrātiō.",
+      "\"flattering talk has its own poison\"",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-l-17",
+     "cite": "Sent. L 17",
+     "cells": [
+      "Sent.",
+      "L 17",
+      "Licentiam dēs linguae, cum vērum petās.",
+      "\"give the tongue freedom when you want the truth\" — \"tell me, you won't be in trouble\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-m-6",
+     "cite": "Sent. M 6",
+     "cells": [
+      "Sent.",
+      "M 6",
+      "Miserum est tacēre cōgī, quod cupiās loquī.",
+      "\"it's hard to be made to keep quiet about what you're longing to say\" — the secret present",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-m-25",
+     "cite": "Sent. M 25",
+     "cells": [
+      "Sent.",
+      "M 25",
+      "Minus dēcipitur, cui negātur celeriter.",
+      "\"a quick no deceives less\" — don't say \"maybe\" when you mean no",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-n-58",
+     "cite": "Sent. N 58",
+     "cells": [
+      "Sent.",
+      "N 58",
+      "Nimium altercandō vēritās āmittitur.",
+      "\"too much arguing loses the truth\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-p-65",
+     "cite": "Sent. P 65",
+     "cells": [
+      "Sent.",
+      "P 65",
+      "Prūdentis vultus etiam sermōnis locō est.",
+      "\"a wise man's face speaks for him\" — one look is enough",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-q-69",
+     "cite": "Sent. Q 69",
+     "cells": [
+      "Sent.",
+      "Q 69",
+      "Quī sē ipse laudat, cito dērīsōrem invenit.",
+      "\"whoever praises himself soon finds someone to laugh at him\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-q-80",
+     "cite": "Sent. Q 80",
+     "cells": [
+      "Sent.",
+      "Q 80",
+      "Quod quisque amat, laudandō commendat sibi.",
+      "\"what we love, we make dearer by praising it\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-q-83",
+     "cite": "Sent. Q 83",
+     "cells": [
+      "Sent.",
+      "Q 83",
+      "Quis miserum scīret, verba nisi habēret dolor?",
+      "\"who would know someone was unhappy, if pain had no words?\" — \"use your words\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-s-32",
+     "cite": "Sent. S 32",
+     "cells": [
+      "Sent.",
+      "S 32",
+      "Sapiēns quod petitur ubi tacet, breviter negat.",
+      "\"when the wise man says nothing to a request, that is a short no\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-v-32",
+     "cite": "Sent. V 32",
+     "cells": [
+      "Sent.",
+      "V 32",
+      "Verbum omne refert, in quam partem intellegās.",
+      "\"every word depends on how you take it\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Satis, avāritia, cupiditās — enough, greed, wanting"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sent-a-1",
+     "cite": "Sent. A 1",
+     "cells": [
+      "Sent.",
+      "A 1",
+      "Aliēnum est omne, quicquid optandō ēvenit.",
+      "\"whatever comes by wishing isn't really yours\" (quoted by Seneca, Ep. 8, 9)",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-a-28",
+     "cite": "Sent. A 28",
+     "cells": [
+      "Sent.",
+      "A 28",
+      "Aliēna nōbīs, nostra plūs aliīs placent.",
+      "\"we like other people's things, others like ours\" — the other child's toy",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-i-7",
+     "cite": "Sent. I 7",
+     "cells": [
+      "Sent.",
+      "I 7",
+      "Inopiae dēsunt multa, avāritiae omnia.",
+      "\"poverty lacks many things, greed everything\" (quoted by Seneca, Ep. 108, 9, as *Dēsunt inopiae multa, avāritiae omnia*)",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-i-57",
+     "cite": "Sent. I 57",
+     "cells": [
+      "Sent.",
+      "I 57",
+      "Is minimō eget mortālis, quī minimum cupit.",
+      "\"the man who wants least needs least\" (Seneca, Ep. 108, 11)",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-l-11",
+     "cite": "Sent. L 11",
+     "cells": [
+      "Sent.",
+      "L 11",
+      "Longinquum est omne, quod cupiditās flāgitat.",
+      "\"everything we long for seems far away\" — the wait till Christmas",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-n-5",
+     "cite": "Sent. N 5",
+     "cells": [
+      "Sent.",
+      "N 5",
+      "Nūllus est tam tūtus quaestus, quam quod habeās parcere.",
+      "\"there is no surer profit than saving what you have\" — the piggy bank",
+      "✓"
+     ],
+     "occ": [
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-q-75",
+     "cite": "Sent. Q 75",
+     "cells": [
+      "Sent.",
+      "Q 75",
+      "Quidquid plūs quam necesse est possideās, premit.",
+      "\"whatever you own beyond what you need weighs you down\" — packing; the overflowing toy box",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-t-17",
+     "cite": "Sent. T 17",
+     "cells": [
+      "Sent.",
+      "T 17",
+      "Tam deest avārō quod habet, quam quod nōn habet.",
+      "\"the greedy man lacks what he has as much as what he hasn't\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Animus, virtūs, culpa — self-mastery, doing right, faults"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sent-a-41",
+     "cite": "Sent. A 41",
+     "cells": [
+      "Sent.",
+      "A 41",
+      "Animō imperābit sapiēns, stultus serviet.",
+      "\"the wise man will rule his mind; the fool will serve it\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-e-8",
+     "cite": "Sent. E 8",
+     "cells": [
+      "Sent.",
+      "E 8",
+      "Effugere cupiditātem rēgnum est vincere.",
+      "\"escaping desire is a kingdom won\"",
+      ""
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-h-14",
+     "cite": "Sent. H 14",
+     "cells": [
+      "Sent.",
+      "H 14",
+      "Homō saepe in aliud fertur, aliud cōgitat.",
+      "\"a man often heads one way and thinks another\" — the distracted walker",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-i-3",
+     "cite": "Sent. I 3",
+     "cells": [
+      "Sent.",
+      "I 3",
+      "Invītum cum retineās, exīre incitēs.",
+      "\"hold back someone who wants to go, and you make him keener to leave\" — the wriggling child",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-i-27",
+     "cite": "Sent. I 27",
+     "cells": [
+      "Sent.",
+      "I 27",
+      "In calamitōsō rīsus etiam injūria est.",
+      "\"laughing at someone in trouble is itself a wrong\" — don't laugh when he falls",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-i-35",
+     "cite": "Sent. I 35",
+     "cells": [
+      "Sent.",
+      "I 35",
+      "Inprobē Neptūnum accūsat, quī iterum naufragium facit.",
+      "\"whoever is shipwrecked twice has no right to blame Neptune\" — the same mistake twice",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-m-28",
+     "cite": "Sent. M 28",
+     "cells": [
+      "Sent.",
+      "M 28",
+      "Male facere quī vult, numquam nōn causam invenit.",
+      "\"whoever wants to misbehave always finds a reason\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-m-54",
+     "cite": "Sent. M 54",
+     "cells": [
+      "Sent.",
+      "M 54",
+      "Malum est cōnsilium, quod mūtārī nōn potest.",
+      "\"a plan that can't be changed is a bad plan\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-m-58",
+     "cite": "Sent. M 58",
+     "cells": [
+      "Sent.",
+      "M 58",
+      "Male vincit is, quem paenitet victōriae.",
+      "\"he wins badly who is sorry he won\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-m-65",
+     "cite": "Sent. M 65",
+     "cells": [
+      "Sent.",
+      "M 65",
+      "Mānsuēta tūtiōra sunt, sed serviunt.",
+      "\"tame creatures are safer, but they serve\" — the farm animals",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-p-24",
+     "cite": "Sent. P 24",
+     "cells": [
+      "Sent.",
+      "P 24",
+      "Prōdesse quī vult nec potest, aequē est miser.",
+      "\"wanting to help and not being able to is just as hard\" — the little helper too small for the job",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-p-28",
+     "cite": "Sent. P 28",
+     "cells": [
+      "Sent.",
+      "P 28",
+      "Pudōrem aliēnum quī ēripit, perdit suum.",
+      "\"whoever shames another loses his own good name\" — don't laugh at him",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-p-36",
+     "cite": "Sent. P 36",
+     "cells": [
+      "Sent.",
+      "P 36",
+      "Prō medicīnā est dolor, dolōrem quī necat.",
+      "\"pain that kills pain is a medicine\" — the sting of the disinfectant",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-p-58",
+     "cite": "Sent. P 58",
+     "cells": [
+      "Sent.",
+      "P 58",
+      "Paucōrum improbitās ūniversīs calamitās.",
+      "\"the naughtiness of a few is a disaster for everyone\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-p-61",
+     "cite": "Sent. P 61",
+     "cells": [
+      "Sent.",
+      "P 61",
+      "Parātae lacrimae īnsidiās, nōn flētum indicant.",
+      "\"tears on demand mean a trick, not grief\" — crocodile tears",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-q-26",
+     "cite": "Sent. Q 26",
+     "cells": [
+      "Sent.",
+      "Q 26",
+      "Quidquid nocēre didicit, meminit cum potest.",
+      "\"whatever has learned to hurt remembers when it can\" — the cat that scratched",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-q-36",
+     "cite": "Sent. Q 36",
+     "cells": [
+      "Sent.",
+      "Q 36",
+      "Quodcumque cēlēs, ipse tibi fīās timor.",
+      "\"whatever you hide, you become your own fear\" — the hidden broken cup",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-q-37",
+     "cite": "Sent. Q 37",
+     "cells": [
+      "Sent.",
+      "Q 37",
+      "Quī jūsiūrandum servat, quōvīs pervenit.",
+      "\"whoever keeps his word can go anywhere\" — a promise is a promise",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-q-40",
+     "cite": "Sent. Q 40",
+     "cells": [
+      "Sent.",
+      "Q 40",
+      "Quod periit quaerī pote, reprendī nōn potest.",
+      "\"what is lost can be looked for, but not called back\" — the lost toy",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-q-45",
+     "cite": "Sent. Q 45",
+     "cells": [
+      "Sent.",
+      "Q 45",
+      "Quod vī contingit, vix voluptātem parit.",
+      "\"what comes by force hardly gives pleasure\" — the forced kiss for the aunt",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-q-67",
+     "cite": "Sent. Q 67",
+     "cells": [
+      "Sent.",
+      "Q 67",
+      "Quam malus est, culpam quī suam alterius facit!",
+      "\"how bad is the man who makes his fault someone else's!\" — \"he did it!\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-r-19",
+     "cite": "Sent. R 19",
+     "cells": [
+      "Sent.",
+      "R 19",
+      "Rēgnat, nōn regitur, quī nīl nisi quod vult facit.",
+      "\"whoever does only what he wants rules and is not ruled\" — the toddler king",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-s-59",
+     "cite": "Sent. S 59",
+     "cells": [
+      "Sent.",
+      "S 59",
+      "Salūtis causā bene fit hominī injūria.",
+      "\"to hurt someone for his health is right\" — the splinter, the vaccination",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-t-16",
+     "cite": "Sent. T 16",
+     "cells": [
+      "Sent.",
+      "T 16",
+      "Taciturnitās stultō hominī prō sapientiā est.",
+      "\"for a fool, silence passes for wisdom\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-v-33",
+     "cite": "Sent. V 33",
+     "cells": [
+      "Sent.",
+      "V 33",
+      "Virum bonum nātūra, nōn ōrdō facit.",
+      "\"nature, not rank, makes a good man\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-v-37",
+     "cite": "Sent. V 37",
+     "cells": [
+      "Sent.",
+      "V 37",
+      "Virtūtis vultus partem habet victōriae.",
+      "\"a brave face is half the victory\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-v-38",
+     "cite": "Sent. V 38",
+     "cells": [
+      "Sent.",
+      "V 38",
+      "Virtūte quod nōn possīs, blanditiā auferās.",
+      "\"what you can't win by merit, you can get by charm\" — the child who wheedles a second biscuit",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Sententiae prōsae — prose maxims in the Latin Library's sequence (not Publilian verse)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sent-prosa-n-25",
+     "cite": "Sent. (prōsa) N 25",
+     "cells": [
+      "Sent. (prōsa)",
+      "N 25",
+      "Nēminem cito accūsāverīs, nēminem cito laudāverīs.",
+      "\"accuse no one in a hurry, praise no one in a hurry\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-prosa-n-27",
+     "cite": "Sent. (prōsa) N 27",
+     "cells": [
+      "Sent. (prōsa)",
+      "N 27",
+      "Nūlla pusilla domus, quae multōs recipit amīcōs.",
+      "\"no house is small that takes in many friends\" — a small house full of guests",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-prosa-o-4",
+     "cite": "Sent. (prōsa) O 4",
+     "cells": [
+      "Sent. (prōsa)",
+      "O 4",
+      "Omitte excūsātiōnem, nēmō peccat invītus.",
+      "\"drop the excuse: no one does wrong against his will\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-prosa-o-12",
+     "cite": "Sent. (prōsa) O 12",
+     "cells": [
+      "Sent. (prōsa)",
+      "O 12",
+      "Objūrgātiōnī semper blanditiae aliquid admiscē.",
+      "\"always mix a little sweetness into a scolding\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-prosa-q-16",
+     "cite": "Sent. (prōsa) Q 16",
+     "cells": [
+      "Sent. (prōsa)",
+      "Q 16",
+      "Quiētissimē vīverent hominēs, sī duo verba tollerentur: meum et tuum.",
+      "\"people would live in perfect peace if two words were taken away: *mine* and *yours*\" — every squabble over a toy",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-prosa-q-22-23",
+     "cite": "Sent. (prōsa) Q 22–23",
+     "cells": [
+      "Sent. (prōsa)",
+      "Q 22–23",
+      "Quid dulcius quam habēre, cum quō omnia audeās; quem sīc crēdās, ut tē; cui sīc loquāris quasi tēcum.",
+      "\"what is sweeter than having someone with whom you dare everything, whom you trust as yourself, to whom you speak as to yourself?\" (cf. Cic. Amic. 22)",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-prosa-s-7",
+     "cite": "Sent. (prōsa) S 7",
+     "cells": [
+      "Sent. (prōsa)",
+      "S 7",
+      "Semper dissēnsiō ab aliō incipiat, ā tē reconciliātiō.",
+      "\"let the quarrel always start with the other, the making-up with you\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-prosa-s-9",
+     "cite": "Sent. (prōsa) S 9",
+     "cells": [
+      "Sent. (prōsa)",
+      "S 9",
+      "Sēcrētō admonē amīcōs, palam laudā.",
+      "\"warn friends in private, praise them in public\" — correct the child quietly, praise him aloud",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-prosa-s-14",
+     "cite": "Sent. (prōsa) S 14",
+     "cells": [
+      "Sent. (prōsa)",
+      "S 14",
+      "Sī invītus pārēs, servus es; sī volēns, minister.",
+      "\"obey unwillingly and you're a slave; willingly, a helper\" — the willing helper",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sent-prosa-t-3-4",
+     "cite": "Sent. (prōsa) T 3–4",
+     "cells": [
+      "Sent. (prōsa)",
+      "T 3–4",
+      "Tenē semper vōcis et silentiī temperāmentum; tamen et in hoc incumbe, ut libentius audiās quam loquāris.",
+      "\"always keep a balance of speech and silence — but lean towards listening more than talking\"",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-prosa-t-6",
+     "cite": "Sent. (prōsa) T 6",
+     "cells": [
+      "Sent. (prōsa)",
+      "T 6",
+      "Trīstitiam, sī potes, nē admīserīs.",
+      "\"don't let sadness in, if you can help it\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sent-prosa-t-8",
+     "cite": "Sent. (prōsa) T 8",
+     "cells": [
+      "Sent. (prōsa)",
+      "T 8",
+      "Turpia nē dīxerīs: paulātim enim pudor rērum per verba discutitur.",
+      "\"don't say ugly words: little by little words knock the shame out of things\" — the rude word",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-prosa-t-13",
+     "cite": "Sent. (prōsa) T 13",
+     "cells": [
+      "Sent. (prōsa)",
+      "T 13",
+      "Tū prīmum exhibē tē bonum, et sīc quaere alterum similem tuī.",
+      "\"be good yourself first, then look for a friend like you\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-prosa-v-10",
+     "cite": "Sent. (prōsa) V 10",
+     "cells": [
+      "Sent. (prōsa)",
+      "V 10",
+      "Virīliter ferās quae necesse est; dolor enim patientiā vincitur.",
+      "\"bear bravely what must be; pain is beaten by patience\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Sententiae falsō Pūbliliānae — lines of the appendix \"wrongly received among Publilius'\""
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ps-publ-a-5",
+     "cite": "Ps.-Publ. A 5",
+     "cells": [
+      "Ps.-Publ.",
+      "A 5",
+      "Ad duo festīnāns neutrum bene perēgeris.",
+      "\"rush at two things and you'll finish neither well\" — one thing at a time",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-a-14",
+     "cite": "Ps.-Publ. A 14",
+     "cells": [
+      "Ps.-Publ.",
+      "A 14",
+      "Alius in aliīs rēbus est praestantior.",
+      "\"one is better at one thing, another at another\" — two children, two talents",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-a-23",
+     "cite": "Ps.-Publ. A 23",
+     "cells": [
+      "Ps.-Publ.",
+      "A 23",
+      "Amīcum laedere nē jocō quidem licet.",
+      "\"don't hurt a friend, not even as a joke\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-publ-a-28",
+     "cite": "Ps.-Publ. A 28",
+     "cells": [
+      "Ps.-Publ.",
+      "A 28",
+      "Angustā capitur tūtior mēnsā cibus.",
+      "\"food is safer eaten at a small table\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ps-publ-a-32",
+     "cite": "Ps.-Publ. A 32",
+     "cells": [
+      "Ps.-Publ.",
+      "A 32",
+      "Arbore dējectā ligna quīvīs colligit.",
+      "\"when a tree is down, anyone gathers the wood\" — after the storm",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-a-33",
+     "cite": "Ps.-Publ. A 33",
+     "cells": [
+      "Ps.-Publ.",
+      "A 33",
+      "Arcum intentiō frangit, animum remissiō.",
+      "\"strain breaks the bow, slackness the mind\"",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-a-39",
+     "cite": "Ps.-Publ. A 39",
+     "cells": [
+      "Ps.-Publ.",
+      "A 39",
+      "Audendō virtūs crēscit, tardandō timor.",
+      "\"courage grows by daring, fear by delaying\" — the first jump into the pool",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-publ-b-12",
+     "cite": "Ps.-Publ. B 12",
+     "cells": [
+      "Ps.-Publ.",
+      "B 12",
+      "Bonum est duābus ancorīs nītī ratem.",
+      "\"it's good for a boat to ride on two anchors\" — having a second plan, or a second language",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-c-2",
+     "cite": "Ps.-Publ. C 2",
+     "cells": [
+      "Ps.-Publ.",
+      "C 2",
+      "Camēlus cupiēns cornua aurēs perdidit.",
+      "\"the camel who wanted horns lost his ears\" — the fable at bedtime",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-c-21",
+     "cite": "Ps.-Publ. C 21",
+     "cells": [
+      "Ps.-Publ.",
+      "C 21",
+      "Crēbrō sī jaciās, aliud aliās jēcerīs.",
+      "\"throw often and you'll throw differently each time\" — practice with the ball, the dice",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ps-publ-d-5",
+     "cite": "Ps.-Publ. D 5",
+     "cells": [
+      "Ps.-Publ.",
+      "D 5",
+      "Deō favente nāvigēs vel vīmine.",
+      "\"with God's favour you could sail on a wicker basket\" — the toy boat",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ps-publ-d-7",
+     "cite": "Ps.-Publ. D 7",
+     "cells": [
+      "Ps.-Publ.",
+      "D 7",
+      "Diēs quandōque noverca, quandōque est parēns.",
+      "\"the day is sometimes a stepmother, sometimes a mother\" — weather",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-d-14",
+     "cite": "Ps.-Publ. D 14",
+     "cells": [
+      "Ps.-Publ.",
+      "D 14",
+      "Domum quī aedificat, impolītam nē sinat.",
+      "\"whoever builds a house shouldn't leave it unfinished\" — finishing what you have begun",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-e-12",
+     "cite": "Ps.-Publ. E 12",
+     "cells": [
+      "Ps.-Publ.",
+      "E 12",
+      "Etiam sānātō vulnere cicātrīx manet.",
+      "\"even when the wound has healed, the scar stays\" — the old knee scar",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-i-6",
+     "cite": "Ps.-Publ. I 6",
+     "cells": [
+      "Ps.-Publ.",
+      "I 6",
+      "Imperium habēre vīs magnum? imperā tibi.",
+      "\"want a great empire? rule yourself\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-publ-i-15",
+     "cite": "Ps.-Publ. I 15",
+     "cells": [
+      "Ps.-Publ.",
+      "I 15",
+      "In sterculīnō plūrimum gallus potest.",
+      "\"on his own dunghill the cock is all-powerful\" — the rooster in his own yard",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-l-3",
+     "cite": "Ps.-Publ. L 3",
+     "cells": [
+      "Ps.-Publ.",
+      "L 3",
+      "Leporēs duo quī īnsequitur, is neutrum capit.",
+      "\"whoever chases two hares catches neither\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-publ-n-18",
+     "cite": "Ps.-Publ. N 18",
+     "cells": [
+      "Ps.-Publ.",
+      "N 18",
+      "Nimium tendendō rumpī fūniculus solet.",
+      "\"pull too hard and the rope breaks\" — tug of war",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-n-33",
+     "cite": "Ps.-Publ. N 33",
+     "cells": [
+      "Ps.-Publ.",
+      "N 33",
+      "Nōn omnī eundem calceum indūcēs pedī.",
+      "\"you won't put the same shoe on every foot\" — each child his own way",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-n-39",
+     "cite": "Ps.-Publ. N 39",
+     "cells": [
+      "Ps.-Publ.",
+      "N 39",
+      "Nūllī impōnās, quod ipse nōn possīs patī.",
+      "\"put on no one what you couldn't bear yourself\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-o-8",
+     "cite": "Ps.-Publ. O 8",
+     "cells": [
+      "Ps.-Publ.",
+      "O 8",
+      "Omnī reī moderātiō est adhibenda.",
+      "\"moderation in everything\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-o-12",
+     "cite": "Ps.-Publ. O 12",
+     "cells": [
+      "Ps.-Publ.",
+      "O 12",
+      "Oriente sōle cōnsilium, occidente convīvium.",
+      "\"at sunrise, plans; at sunset, dinner\" — the shape of the day",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-publ-p-4",
+     "cite": "Ps.-Publ. P 4",
+     "cells": [
+      "Ps.-Publ.",
+      "P 4",
+      "Parvō famēs cōnstat, magnō fastīdium.",
+      "\"hunger costs little, fussiness a lot\" (Seneca, Ep. 17, 4)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-p-6",
+     "cite": "Ps.-Publ. P 6",
+     "cells": [
+      "Ps.-Publ.",
+      "P 6",
+      "Patria est, ubicumque bene vīxeris.",
+      "\"home is wherever you have lived well\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-p-15",
+     "cite": "Ps.-Publ. P 15",
+     "cells": [
+      "Ps.-Publ.",
+      "P 15",
+      "Pipere quī abundat, oleribus miscet piper.",
+      "\"whoever has plenty of pepper puts it in the vegetables\" — cooking",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-q-3",
+     "cite": "Ps.-Publ. Q 3",
+     "cells": [
+      "Ps.-Publ.",
+      "Q 3",
+      "Quaerendus cuneus est malus truncō malō.",
+      "\"a hard log needs a hard wedge\" — splitting wood",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-r-8",
+     "cite": "Ps.-Publ. R 8",
+     "cells": [
+      "Ps.-Publ.",
+      "R 8",
+      "Revertere unde vēnerīs nihil grave est.",
+      "\"going back where you came from is no hardship\" — coming home",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-publ-s-16",
+     "cite": "Ps.-Publ. S 16",
+     "cells": [
+      "Ps.-Publ.",
+      "S 16",
+      "Sī vīs amārī, amā.",
+      "\"if you want to be loved, love\" (Hecaton in Sen. Ep. 9, 6)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-publ-t-3",
+     "cite": "Ps.-Publ. T 3",
+     "cells": [
+      "Ps.-Publ.",
+      "T 3",
+      "Tamdiū discendum est hominī, quamdiū nesciat.",
+      "\"a man must learn as long as he doesn't know\" (cf. Sen. Ep. 76, 3)",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-publ-v-5",
+     "cite": "Ps.-Publ. V 5",
+     "cells": [
+      "Ps.-Publ.",
+      "V 5",
+      "Velle bonum fierī magna pars est bonitātis.",
+      "\"wanting to become good is a large part of goodness\" (cf. Sen. Ep. 34, 3)",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Sententiae Turicēnsēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sent-tur-h-1",
+     "cite": "Sent. Tur. H 1",
+     "cells": [
+      "Sent. Tur.",
+      "H 1",
+      "Humilis nec altē cadere, nec graviter potest.",
+      "\"the small can neither fall far nor hard\" — the toddler's tumble",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-tur-q-4",
+     "cite": "Sent. Tur. Q 4",
+     "cells": [
+      "Sent. Tur.",
+      "Q 4",
+      "Quod est ventūrum, sapiēns quasi praesēns cavet.",
+      "\"the wise man guards against what's coming as if it were here\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sent-tur-v-2",
+     "cite": "Sent. Tur. V 2",
+     "cells": [
+      "Sent. Tur.",
+      "V 2",
+      "Vīta ōtiōsa rēgnum est, et cūrae minus.",
+      "\"a life of leisure is a kingdom, and less worry\"",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The twenty most useful for daily family speech, ready to say as they stand:"
+  },
+  {
+   "type": "prose",
+   "md": "1. Discipulus est priōris posterior diēs. (Publ. D 1)\n2. Ferās, nōn culpēs, quod mūtārī nōn potest. (Publ. F 11)\n3. Nōn vincitur, sed vincit quī cēdit suīs. (Publ. N 40)\n4. Cuivīs dolōrī remedium est patientia. (Publ. C 12)\n5. Bis est grātum quod opus est, ultrō sī offerās. (Publ. B 1)\n6. Inopī beneficium bis dat, quī dat celeriter. (Publ. I 6)\n7. Ab aliō expectēs, alterī quod fēceris. (Publ. A 2)\n8. Quod aetās vitium posuit, aetās auferet. (Publ. Q 38)\n9. Nīl nōn acerbum prius quam mātūrum fuit. (Publ. N 38)\n10. Iter est, quācumque dat prior vestīgium. (Publ. I 61)\n11. Comes fācundus in viā prō vehiculō est. (Publ. C 20)\n12. Etiam celeritās in dēsīderiō mora est. (Publ. E 3)\n13. Reī nūllī prōdest mora nisi īrācundiae. (Publ. R 15)\n14. Brevissima ipsa est memoria īrācundiae. (Publ. B 32)\n15. Peccātum extenuat, quī celeriter corrigit. (Publ. P 62)\n16. Rārum esse oportet, quod diū cārum velīs. (Publ. R 17)\n17. Caecī sunt oculī, cum animus aliās rēs agit. (Publ. C 31)\n18. Nī gradus servētur, nūllī tūtus est summus locus. (Publ. N 73)\n19. Quiētissimē vīverent hominēs, sī duo verba tollerentur: meum et tuum. (Publ., prōsa Q 16)\n20. Ad duo festīnāns neutrum bene perēgeris. (Ps.-Publ. A 5)"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Narrātōrī"
+  },
+  {
+   "type": "prose",
+   "md": "Ten lines for a storyteller, to be introduced with *ut ait Pūblilius* or set into a period:"
+  },
+  {
+   "type": "prose",
+   "md": "1. Amantium īra amōris integrātiō est. (Publ. A 37)\n2. Ubi sīs cum tuīs et absīs, patriam nōn dēsīderēs. (Publ. V 25)\n3. Solet hōra, quod multī annī abstulerint, reddere. (Publ. S 46)\n4. Bona nēminī hōra est, ut nōn alicui sit mala. (Publ. B 6)\n5. Nesciās quid optēs aut quid fugiās: ita lūdit diēs. (Publ. N 6)\n6. Fortūna vitrea est: tum cum splendet frangitur. (Publ. F 24)\n7. Nōn cito ruīnā opteritur, quī rīmam timet. (Publ. N 4)\n8. Ō vīta miserō longa, fēlīcī brevis! (Publ. O 20)\n9. Inprobē Neptūnum accūsat, quī iterum naufragium facit. (Publ. I 35)\n10. Patria est, ubicumque bene vīxeris. (Ps.-Publ. P 6)"
+  }
+ ]
+}

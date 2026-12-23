@@ -1,0 +1,2741 @@
+{
+ "slug": "cicero-epistulae",
+ "title": "Locī ex epistulīs Cicerōnis — sermō cotīdiānus et epistulāris",
+ "rows": 165,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, a message, or a diary. Cite as \"(Att. XII 1, 1)\", \"(Fam. XIV 4, 3)\", \"(Q.fr. II 4, 2)\" — collection, book, letter, section."
+  },
+  {
+   "type": "prose",
+   "md": "**Why the letters are the only real Latin conversation we have.** Everything else that survives is performance: speeches, poems, dialogues composed for the page. The letters to Atticus, to the family, and to Quintus were written fast, often *ante lūcem* or *inter cēnam* dictated to Tiro, sometimes with nothing to say (*nihil erat quod scrīberem*, Att. XII 41, 1) — and Cicero says what they are: *quid, cum cōram sumus et garrīmus quicquid in buccam?* (Att. XII 1, 2); *ego tēcum tamquam mēcum loquor* (Att. VIII 14, 2); *scrībō tamen quia tēcum loquī videor* (Att. XII 53, 1). He defines the genre himself: the plain news-letter *ut certiōrēs facerēmus absentīs*, and beside it the two kinds he likes, *ūnum familiāre et jocōsum, alterum sevērum et grave* (Fam. II 4, 1). The *familiāre et jocōsum* kind is the nearest thing to a recording of a Roman talking."
+  },
+  {
+   "type": "prose",
+   "md": "**Epistolary tense.** The writer puts himself at the reader's moment: what is present to him is written as past, because by the time it is read it will be. So *haec scrīpsī nāvigāns* (Att. XVI 7, 8) = \"I'm writing this on the boat\"; *cum haec scrībēbam* = \"as I write\"; *haec inter cēnam Tīrōnī dictāvī* (Q.fr. III 1, 19) = \"I'm dictating this over dinner\"; *Pompejus erat apud mē, cum haec scrībēbam* (Fam. XVI 10, 2) = \"Pompey is here with me as I write\". Likewise *dederam litterās* = \"I sent a letter\" (past from the reader's standpoint), and *crās* / *hodiē* are from the writer's day. A diary entry written in the evening about the day is the same device: *accubueram hōrā nōnā, cum ad tē … exarāvī* (Fam. IX 26, 1)."
+  },
+  {
+   "type": "prose",
+   "md": "Text checked word by word against the Latin Library mirror (raw.githubusercontent.com/cltk/lat_text_latin_library, the files of the three collections in the folder cicero) with section numbers from the Perseus edition (Purser, OCT); *u* normalised to *v*, macrons added (hidden quantities per Lewis). The Latin Library's *coena*, *quotīdiē*, *quum*, *paullō*, *otii*, *affero*, *mehercule* are silently normalised to *cēna*, *cotīdiē*, *cum*, *paulō*, *ōtī*, *adferō*, *me hercule*; a real difference of reading is printed from the Latin Library and the Perseus reading given in the row; obvious misprints of either are passed over. Att. IV 4a and IX 10 are missing from the Latin Library file and are quoted from Perseus. ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ad Atticum"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Coll.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "att-i-1-5",
+     "cite": "Att. I 1, 5",
+     "cells": [
+      "Att.",
+      "I 1, 5",
+      "Hermathēna tua valdē mē dēlectat … multum tē amāmus",
+      "thanks for a present: \"it's lovely — thank you so much\" (substitute the gift)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-i-5-8",
+     "cite": "Att. I 5, 8",
+     "cells": [
+      "Att.",
+      "I 5, 8",
+      "Tulliola dēliciae nostrae",
+      "\"little Tullia, our darling\" (substitute the name)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-i-5-8--2",
+     "cite": "Att. I 5, 8",
+     "cells": [
+      "Att.",
+      "I 5, 8",
+      "cūrā ut valeās et nōs amēs et tibi persuādeās tē ā mē frāternē amārī",
+      "sign-off: look after yourself, love us, know you're loved",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-i-6-2",
+     "cite": "Att. I 6, 2",
+     "cells": [
+      "Att.",
+      "I 6, 2",
+      "nōs Tusculānō ita dēlectāmur ut nōbīsmet ipsīs tum dēnique cum illō vēnimus placeāmus",
+      "\"we love the house so much we only like ourselves when we're there\" — of a new house",
+      ""
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-i-8-3",
+     "cite": "Att. I 8, 3",
+     "cells": [
+      "Att.",
+      "I 8, 3",
+      "Tulliola dēliciolae nostrae tuum mūnusculum flāgitat et mē ut spōnsōrem appellat",
+      "the child is demanding the promised present and holds father to it",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-i-8-3--2",
+     "cite": "Att. I 8, 3",
+     "cells": [
+      "Att.",
+      "I 8, 3",
+      "mī autem abjūrāre certius est quam dēpendere",
+      "\"I'd sooner deny the debt than pay it\" — comic, on the promised present",
+      "✓"
+     ],
+     "occ": [
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-i-10-6",
+     "cite": "Att. I 10, 6",
+     "cells": [
+      "Att.",
+      "I 10, 6",
+      "Tulliola tibi diem dat, spōnsōrem mē appellat",
+      "\"the little one gives you a deadline and names me guarantor\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-i-12-4",
+     "cite": "Att. I 12, 4",
+     "cells": [
+      "Att.",
+      "I 12, 4",
+      "sī rem nūllam habēbis, quod in buccam vēnerit scrībitō",
+      "\"if there's no news, write whatever comes into your mouth\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "att-i-15-2",
+     "cite": "Att. I 15, 2",
+     "cells": [
+      "Att.",
+      "I 15, 2",
+      "valdē aveō scīre quid agās",
+      "\"I'm dying to know how you are\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "att-ii-2-1",
+     "cite": "Att. II 2, 1",
+     "cells": [
+      "Att.",
+      "II 2, 1",
+      "cūrā, amābō tē, Cicerōnem nostrum",
+      "\"look after our boy, please\" — to whoever is minding the child",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-ii-6-1",
+     "cite": "Att. II 6, 1",
+     "cells": [
+      "Att.",
+      "II 6, 1",
+      "aut librīs mē dēlectō … aut flūctūs numerō",
+      "on holiday: \"I read, or I count the waves\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-ii-8-1",
+     "cite": "Att. II 8, 1",
+     "cells": [
+      "Att.",
+      "II 8, 1",
+      "ecce tibi nūntius puerōs vēnisse Rōmā! vocō, quaerō ecquid litterārum. negant. quid ais? inquam, nihilne ā Pompōniō?",
+      "the post arrives and there's nothing — told as a story",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-ii-8-1--2",
+     "cite": "Att. II 8, 1",
+     "cells": [
+      "Att.",
+      "II 8, 1",
+      "nihil mē est inertius",
+      "\"nobody is lazier than me\" — a slow Sunday",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "negotium"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "att-ii-11-1",
+     "cite": "Att. II 11, 1",
+     "cells": [
+      "Att.",
+      "II 11, 1",
+      "narrō tibi, plānē relēgātus mihi videor posteā quam in Formiānō sum",
+      "\"I tell you, I feel exiled since I came out to the country\" — village life (substitute the place)",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-ii-12-1",
+     "cite": "Att. II 12, 1",
+     "cells": [
+      "Att.",
+      "II 12, 1",
+      "ō suāvīs epistulās tuās ūnō tempore mihi datās duās!",
+      "\"two lovely letters at once!\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-ii-12-2",
+     "cite": "Att. II 12, 2",
+     "cells": [
+      "Att.",
+      "II 12, 2",
+      "praesentem audīre mālō",
+      "\"I'd rather hear it from you in person\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "att-ii-23-3",
+     "cite": "Att. II 23, 3",
+     "cells": [
+      "Att.",
+      "II 23, 3",
+      "sī dormīs expergīscere, sī stās ingredere, sī ingrederis curre, sī curris advolā",
+      "wake-up call: \"if you're asleep, wake up; if standing, walk; if walking, run; if running, fly\"",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "att-iii-7-3",
+     "cite": "Att. III 7, 3",
+     "cells": [
+      "Att.",
+      "III 7, 3",
+      "vidēre tē cupiō. cūrā ut valeās.",
+      "the two-line sign-off",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "att-iv-1-4",
+     "cite": "Att. IV 1, 4",
+     "cells": [
+      "Att.",
+      "IV 1, 4",
+      "ibi mihi Tulliola mea fuit praestō nātālī suō ipsō diē",
+      "\"my little girl was there to meet me, on her very birthday\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "festa",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-iv-4-1",
+     "cite": "Att. IV 4, 1",
+     "cells": [
+      "Att.",
+      "IV 4, 1",
+      "advolā ad nōs eō animō ut nōs amēs, tē amārī sciās. cētera cōram agēmus. haec properantēs scrīpsimus.",
+      "\"fly to us; the rest in person; written in haste\" — the whole short note",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-iv-4a-1",
+     "cite": "Att. IV 4a, 1",
+     "cells": [
+      "Att.",
+      "IV 4a, 1",
+      "perbellē fēceris sī ad nōs vēneris",
+      "\"it would be lovely if you came\" — the invitation (quoted from the Perseus text)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "att-iv-8-2",
+     "cite": "Att. IV 8, 2",
+     "cells": [
+      "Att.",
+      "IV 8, 2",
+      "posteā vērō quam Tyranniō mihi librōs disposuit, mēns addita vidētur meīs aedibus",
+      "the bookshelves sorted: \"the house seems to have grown a mind\"",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-iv-10-1",
+     "cite": "Att. IV 10, 1",
+     "cells": [
+      "Att.",
+      "IV 10, 1",
+      "ego hīc pāscor bibliothēcā Faustī",
+      "\"I'm grazing on X's library\" — a weekend among someone's books",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-v-1-3",
+     "cite": "Att. V 1, 3",
+     "cells": [
+      "Att.",
+      "V 1, 3",
+      "Pompōnia, inquit, tū invītā mulierēs, ego virōs accīverō",
+      "hosting: \"you invite the women, I'll fetch the men\"",
+      ""
+     ],
+     "occ": [
+      "salutatio",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-v-1-3--2",
+     "cite": "Att. V 1, 3",
+     "cells": [
+      "Att.",
+      "V 1, 3",
+      "ego ipsa sum, inquit, hīc hospita",
+      "the sulk: \"I'm only a guest here myself\"",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-v-1-3--3",
+     "cite": "Att. V 1, 3",
+     "cells": [
+      "Att.",
+      "V 1, 3",
+      "ēn, inquit, mihi haec ego patior cotīdiē",
+      "\"see? this is what I put up with every day\" (comic)",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-v-2-2",
+     "cite": "Att. V 2, 2",
+     "cells": [
+      "Att.",
+      "V 2, 2",
+      "habuimus in Cūmānō quasi pusillam Rōmam",
+      "a full house: \"we had a little Rome at the villa\" (substitute the place)",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-v-3-3",
+     "cite": "Att. V 3, 3",
+     "cells": [
+      "Att.",
+      "V 3, 3",
+      "jam deest quod scrībam et lūcet",
+      "diary sign-off at dawn: \"I've run out of things to say, and it's getting light\"",
+      ""
+     ],
+     "occ": [
+      "mane",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-v-9-1",
+     "cite": "Att. V 9, 1",
+     "cells": [
+      "Att.",
+      "V 9, 1",
+      "Actiō māluimus iter facere pedibus quī incommodissimē nāvigāssēmus",
+      "\"after that awful crossing we preferred to walk\"",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-vi-1-12",
+     "cite": "Att. VI 1, 12",
+     "cells": [
+      "Att.",
+      "VI 1, 12",
+      "Cicerōnēs puerī amant inter sē, exercentur, sed discunt, alter … frēnīs eget, alter calcāribus",
+      "two children: \"they love each other, they are kept in training, but they learn; one needs the reins, the other the spurs\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-vi-2-2",
+     "cite": "Att. VI 2, 2",
+     "cells": [
+      "Att.",
+      "VI 2, 2",
+      "est magnum illud quidem vērum tamen multiplex puerī ingenium; quō ego regendō habeō negōtī satis",
+      "parenting: \"a great but complicated nature; steering it keeps me busy\" (the Perseus text has *in quō*)",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-vi-2-10",
+     "cite": "Att. VI 2, 10",
+     "cells": [
+      "Att.",
+      "VI 2, 10",
+      "cupiēbam etiam nunc plūra garrīre sed lūcet",
+      "\"I'd chatter on, but it's light\" — diary sign-off",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-vii-10-1",
+     "cite": "Att. VII 10, 1",
+     "cells": [
+      "Att.",
+      "VII 10, 1",
+      "tū, quaesō, crēbrō ad mē scrībe vel quod in buccam vēnerit",
+      "\"write often, even whatever comes into your mouth\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-vii-11-1",
+     "cite": "Att. VII 11, 1",
+     "cells": [
+      "Att.",
+      "VII 11, 1",
+      "quaesō, quid est hoc? aut quid agitur? mihi enim tenebrae sunt",
+      "\"what is this? what's going on? I'm in the dark\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "att-viii-14-2",
+     "cite": "Att. VIII 14, 2",
+     "cells": [
+      "Att.",
+      "VIII 14, 2",
+      "ego tēcum tamquam mēcum loquor",
+      "\"talking to you is like talking to myself\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "att-ix-7-7",
+     "cite": "Att. IX 7, 7",
+     "cells": [
+      "Att.",
+      "IX 7, 7",
+      "nam ut tibi ambulandum, ungendum, sīc mihi dormiendum. etenim litterae tuae mihi somnum attulērunt",
+      "bedtime: \"you must walk and oil yourself; I must sleep; your letter has brought sleep\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-xii-1-1",
+     "cite": "Att. XII 1, 1",
+     "cells": [
+      "Att.",
+      "XII 1, 1",
+      "hoc litterulārum exarāvī ēgrediēns ē vīllā ante lūcem",
+      "diary: \"scribbled this little note leaving the house before dawn\"",
+      ""
+     ],
+     "occ": [
+      "mane",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xii-1-1--2",
+     "cite": "Att. XII 1, 1",
+     "cells": [
+      "Att.",
+      "XII 1, 1",
+      "atque utinam continuō ad complexum meae Tulliae, ad ōsculum Atticae possim currere!",
+      "\"if only I could run straight to a hug from X and a kiss from Y\" — coming home",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xii-1-1--3",
+     "cite": "Att. XII 1, 1",
+     "cells": [
+      "Att.",
+      "XII 1, 1",
+      "sciam quid garriat",
+      "\"so I know what she's prattling\" — the small child's chatter",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xii-1-2",
+     "cite": "Att. XII 1, 2",
+     "cells": [
+      "Att.",
+      "XII 1, 2",
+      "hoc igitur habēbis, novī nihil. quid ergō opus erat epistulā?",
+      "\"so there you are: no news. why write at all, then?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xii-1-2--2",
+     "cite": "Att. XII 1, 2",
+     "cells": [
+      "Att.",
+      "XII 1, 2",
+      "quid, cum cōram sumus et garrīmus quicquid in buccam?",
+      "\"what about when we're together and chatter whatever comes into our mouths?\" — the whole point of talk",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xii-2-2",
+     "cite": "Att. XII 2, 2",
+     "cells": [
+      "Att.",
+      "XII 2, 2",
+      "quae cēnae, quae dēliciae!",
+      "\"what dinners, what treats!\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "att-xii-2-2--2",
+     "cite": "Att. XII 2, 2",
+     "cells": [
+      "Att.",
+      "XII 2, 2",
+      "jam tē vidēbō et quidem, ut spērō, dē viā rēctā ad mē",
+      "\"I'll see you soon — straight from the road to my door, I hope\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xii-9-1",
+     "cite": "Att. XII 9, 1",
+     "cells": [
+      "Att.",
+      "XII 9, 1",
+      "nec erat quod scrīberem, et somnus urgēbat",
+      "diary sign-off: \"nothing to write, and sleep was pressing\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xii-15-1",
+     "cite": "Att. XII 15, 1",
+     "cells": [
+      "Att.",
+      "XII 15, 1",
+      "cumque māne mē in silvam abstrūsī dēnsam et asperam, nōn exeō inde ante vesperum",
+      "\"I bury myself in the thick rough wood in the morning and don't come out till evening\" — a day in the forest",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xii-15-1--2",
+     "cite": "Att. XII 15, 1",
+     "cells": [
+      "Att.",
+      "XII 15, 1",
+      "in eā mihi omnis sermō est cum litterīs",
+      "\"there all my conversation is with books\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xii-24-3",
+     "cite": "Att. XII 24, 3",
+     "cells": [
+      "Att.",
+      "XII 24, 3",
+      "dē Atticā optimē",
+      "\"the little one's doing very well\" (substitute the name)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xii-37-1",
+     "cite": "Att. XII 37, 1",
+     "cells": [
+      "Att.",
+      "XII 37, 1",
+      "Pīliam et Atticam plānē bellē sē habēre",
+      "\"Pilia and Attica are perfectly well\" (Atticus's wife and daughter), reported speech cut from a longer sentence; to say it by itself, in our own words: *Pīlia et Attica plānē bellē sē habent*, with your own names",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-xii-41-1",
+     "cite": "Att. XII 41, 1",
+     "cells": [
+      "Att.",
+      "XII 41, 1",
+      "nihil erat quod scrīberem. scīre tamen volēbam ubi essēs",
+      "\"nothing to write; still, I wanted to know where you were\" — the check-in text",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xii-53-1",
+     "cite": "Att. XII 53, 1",
+     "cells": [
+      "Att.",
+      "XII 53, 1",
+      "ego etsī nihil habeō quod ad tē scrībam, scrībō tamen quia tēcum loquī videor",
+      "\"nothing to say, but I write because it feels like talking to you\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xiii-13-3",
+     "cite": "Att. XIII 13, 3",
+     "cells": [
+      "Att.",
+      "XIII 13, 3",
+      "Attica mea, obsecrō tē, quid agit?",
+      "\"how is my little one, please?\" — substitute the name",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xiii-19-1",
+     "cite": "Att. XIII 19, 1",
+     "cells": [
+      "Att.",
+      "XIII 19, 1",
+      "Attica nostra rogat tē nē trīstis sīs",
+      "\"the little one asks you not to be sad\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xiii-38-1",
+     "cite": "Att. XIII 38, 1",
+     "cells": [
+      "Att.",
+      "XIII 38, 1",
+      "cum somnō repetītō simul cum sōle experrēctus essem",
+      "diary: \"when, after going back to sleep, I woke with the sun\"",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xiii-42-3",
+     "cite": "Att. XIII 42, 3",
+     "cells": [
+      "Att.",
+      "XIII 42, 3",
+      "sed heus tū, diem meum scīs esse III Nōnās Jānuāriās; aderis igitur",
+      "\"hey — you know my birthday is the 3rd; so you'll be there\"",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xiii-49-1",
+     "cite": "Att. XIII 49, 1",
+     "cells": [
+      "Att.",
+      "XIII 49, 1",
+      "Atticae prīmum salūtem (quam equidem rūrī esse arbitror; multam igitur salūtem)",
+      "\"first, love to the little one (she's in the country, I think — so lots of love)\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-xiii-52-1",
+     "cite": "Att. XIII 52, 1",
+     "cells": [
+      "Att.",
+      "XIII 52, 1",
+      "ō hospitem mihi tam gravem ἀμεταμέλητον! fuit enim perjūcundē",
+      "after a big guest: \"such a heavy guest, and no regrets — it was great fun\"",
+      ""
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xiii-52-1--2",
+     "cite": "Att. XIII 52, 1",
+     "cells": [
+      "Att.",
+      "XIII 52, 1",
+      "ūnctus est, accubuit … itaque et ēdit et bibit ἀδεῶς et jūcundē",
+      "the guest \"was rubbed with oil, took his place at table … and so ate and drank without a care, and happily\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-xiii-52-2",
+     "cite": "Att. XIII 52, 2",
+     "cells": [
+      "Att.",
+      "XIII 52, 2",
+      "quid multa? hominēs vīsī sumus",
+      "\"in short, we came across as human beings\" — the party went fine",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xiii-52-2--2",
+     "cite": "Att. XIII 52, 2",
+     "cells": [
+      "Att.",
+      "XIII 52, 2",
+      "semel satis est",
+      "\"once is enough\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "att-xiv-2-4",
+     "cite": "Att. XIV 2, 4",
+     "cells": [
+      "Att.",
+      "XIV 2, 4",
+      "Pīliae parātum est hospitium, sed vellem Atticam",
+      "\"there's a room ready for X, but I wish you'd bring the little one\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xiv-20-5",
+     "cite": "Att. XIV 20, 5",
+     "cells": [
+      "Att.",
+      "XIV 20, 5",
+      "Atticae plūrimam salūtem",
+      "\"lots of love to the little one\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "att-xv-16a-1",
+     "cite": "Att. XV 16a, 1",
+     "cells": [
+      "Att.",
+      "XV 16a, 1",
+      "narrō tibi, haec loca venusta sunt, abdita certē et, sī quid scrībere velīs, ab arbitrīs lībera",
+      "\"I tell you, this place is lovely — hidden, and free of witnesses if you want to write\" — of a village",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xv-16a-1--2",
+     "cite": "Att. XV 16a, 1",
+     "cells": [
+      "Att.",
+      "XV 16a, 1",
+      "itaque mē referunt pedēs in Tusculānum",
+      "\"so my feet carry me back home\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xv-16a-1--3",
+     "cite": "Att. XV 16a, 1",
+     "cells": [
+      "Att.",
+      "XV 16a, 1",
+      "equidem etiam pluviās metuō",
+      "\"and I'm afraid of rain\" — weather",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xvi-6-2",
+     "cite": "Att. XVI 6, 2",
+     "cells": [
+      "Att.",
+      "XVI 6, 2",
+      "cūr ego tēcum nōn sum? cūr ocellōs Ītaliae, vīllulās meās, nōn videō?",
+      "homesick: \"why am I not with you? why can't I see my little houses, the eyes of Italy?\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xvi-6-4",
+     "cite": "Att. XVI 6, 4",
+     "cells": [
+      "Att.",
+      "XVI 6, 4",
+      "Atticae, dēliciīs atque amōribus meīs",
+      "greeting the child: \"to X, my darling and my love\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xvi-7-8",
+     "cite": "Att. XVI 7, 8",
+     "cells": [
+      "Att.",
+      "XVI 7, 8",
+      "haec scrīpsī nāvigāns",
+      "\"written on the boat\" — diary from the road",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "att-xvi-11-8",
+     "cite": "Att. XVI 11, 8",
+     "cells": [
+      "Att.",
+      "XVI 11, 8",
+      "Atticae, quoniam, quod optimum in puerīs est, hilarula est, meīs verbīs suāvium dēs volō",
+      "\"give the little one a kiss from me, since she's cheerful — the best thing in children\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ad familiārēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Coll.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "fam-ii-4-1",
+     "cite": "Fam. II 4, 1",
+     "cells": [
+      "Fam.",
+      "II 4, 1",
+      "ut certiōrēs facerēmus absentīs, sī quid esset quod eōs scīre aut nostrā aut ipsōrum interesset",
+      "why letters exist: to tell the absent what they need to know",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-ii-4-1--2",
+     "cite": "Fam. II 4, 1",
+     "cells": [
+      "Fam.",
+      "II 4, 1",
+      "ūnum familiāre et jocōsum, alterum sevērum et grave",
+      "the two kinds of letter worth writing: the chatty-funny and the serious",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-ii-15-2",
+     "cite": "Fam. II 15, 2",
+     "cells": [
+      "Fam.",
+      "II 15, 2",
+      "sed quid agās? sīc vīvitur",
+      "\"but what can you do? that's life\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fam-iii-11-2",
+     "cite": "Fam. III 11, 2",
+     "cells": [
+      "Fam.",
+      "III 11, 2",
+      "complexus igitur sum cōgitātiōne tē absentem, epistulam vērō ōsculātus",
+      "\"I hugged you in my thoughts, and kissed the letter\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-v-12-1",
+     "cite": "Fam. V 12, 1",
+     "cells": [
+      "Fam.",
+      "V 12, 1",
+      "epistula enim nōn ērubēscit",
+      "\"a letter doesn't blush\" — say it in writing",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fam-v-14-1",
+     "cite": "Fam. V 14, 1",
+     "cells": [
+      "Fam.",
+      "V 14, 1",
+      "S. V. B. E. V., sīcut soleō, paululō tamen etiam dēterius quam soleō",
+      "Lucceius: \"if you're well, good; I'm well, as usual — just a bit worse than usual\"",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-vii-1-6",
+     "cite": "Fam. VII 1, 6",
+     "cells": [
+      "Fam.",
+      "VII 1, 6",
+      "haec ad tē plūribus verbīs scrīpsī quam soleō, nōn ōtī abundantiā sed amōris ergā tē",
+      "\"a longer letter than usual — not from spare time but from affection\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-vii-5-3",
+     "cite": "Fam. VII 5, 3",
+     "cells": [
+      "Fam.",
+      "VII 5, 3",
+      "cūrā ut valeās, et mē, ut amās, amā",
+      "sign-off: \"take care, and love me as you do\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fam-vii-6-2",
+     "cite": "Fam. VII 6, 2",
+     "cells": [
+      "Fam.",
+      "VII 6, 2",
+      "sed plūra scrībēmus aliās",
+      "\"more another time\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fam-vii-9-1",
+     "cite": "Fam. VII 9, 1",
+     "cells": [
+      "Fam.",
+      "VII 9, 1",
+      "jam diū ignōrō quid agās; nihil enim scrībis",
+      "\"I've no idea how you are — you never write\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-vii-11-2",
+     "cite": "Fam. VII 11, 2",
+     "cells": [
+      "Fam.",
+      "VII 11, 2",
+      "sed heus tū! quid agis? ecquid fit?",
+      "\"hey, you! how are you? anything happening?\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fam-vii-18-2",
+     "cite": "Fam. VII 18, 2",
+     "cells": [
+      "Fam.",
+      "VII 18, 2",
+      "cētera bellē; illud mīror",
+      "\"everything else fine; one thing puzzles me\"",
+      ""
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-vii-20-3",
+     "cite": "Fam. VII 20, 3",
+     "cells": [
+      "Fam.",
+      "VII 20, 3",
+      "ventus incrēbrēscit. cūrā ut valeās.",
+      "weather sign-off: \"the wind's getting up. Take care.\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-vii-25-1",
+     "cite": "Fam. VII 25, 1",
+     "cells": [
+      "Fam.",
+      "VII 25, 1",
+      "sed heus tū, manum dē tabulā! magister adest citius quam putārāmus",
+      "\"hey — hands off the board! teacher's here sooner than we thought\" — stop that, someone's coming",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fam-vii-30-1",
+     "cite": "Fam. VII 30, 1",
+     "cells": [
+      "Fam.",
+      "VII 30, 1",
+      "ita Canīniō cōnsule scītō nēminem prandisse",
+      "the one-day consul: \"under consul X, mind, nobody had lunch\" — a very short reign",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-viii-1-1",
+     "cite": "Fam. VIII 1, 1",
+     "cells": [
+      "Fam.",
+      "VIII 1, 1",
+      "fac mē certiōrem",
+      "\"let me know\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fam-viii-12-4",
+     "cite": "Fam. VIII 12, 4",
+     "cells": [
+      "Fam.",
+      "VIII 12, 4",
+      "tē exspectō valdē et quam prīmum vidēre cupiō",
+      "\"I'm really waiting for you and want to see you as soon as possible\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-ix-3-1",
+     "cite": "Fam. IX 3, 1",
+     "cells": [
+      "Fam.",
+      "IX 3, 1",
+      "quid ergō potissimum scrībam? quod velle tē putō, cito mē ad tē esse ventūrum",
+      "\"what should I write, then? what I think you want: that I'm coming soon\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-ix-4-1",
+     "cite": "Fam. IX 4, 1",
+     "cells": [
+      "Fam.",
+      "IX 4, 1",
+      "tū sī minus ad nōs, nōs accurrēmus ad tē; sī hortum in bibliothēcā habēs, deerit nihil",
+      "\"if you can't come to us we'll run to you; if you have a garden in your library, nothing will be lacking\" (the Perseus text has *bybliothēcā*)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-ix-8-2",
+     "cite": "Fam. IX 8, 2",
+     "cells": [
+      "Fam.",
+      "IX 8, 2",
+      "sed haec cōram et saepius",
+      "\"but this in person, and often\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-ix-9-1",
+     "cite": "Fam. IX 9, 1",
+     "cells": [
+      "Fam.",
+      "IX 9, 1",
+      "Terentia minus bellē habuit, sed certum sciō jam convaluisse eam",
+      "Dolabella: \"X was a bit under the weather, but I know she's better now\"",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-ix-16-8",
+     "cite": "Fam. IX 16, 8",
+     "cells": [
+      "Fam.",
+      "IX 16, 8",
+      "temperius fīat, cētera eōdem modō",
+      "dinner: \"make it earlier; everything else the same\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-ix-20-1",
+     "cite": "Fam. IX 20, 1",
+     "cells": [
+      "Fam.",
+      "IX 20, 1",
+      "integram famem ad ōvum adferō",
+      "\"I bring a whole appetite to the first course\" — arriving hungry",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-ix-20-2",
+     "cite": "Fam. IX 20, 2",
+     "cells": [
+      "Fam.",
+      "IX 20, 2",
+      "etiam Hirtiō cēnam dedī, sine pāvōne tamen",
+      "\"I even gave X dinner — without peacock, though\" — modest hospitality",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-ix-20-3",
+     "cite": "Fam. IX 20, 3",
+     "cells": [
+      "Fam.",
+      "IX 20, 3",
+      "haec igitur est nunc vīta nostra: māne salūtāmus domī",
+      "diary: \"so this is my life now: in the morning, visitors at home\"",
+      ""
+     ],
+     "occ": [
+      "mane",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-ix-20-3--2",
+     "cite": "Fam. IX 20, 3",
+     "cells": [
+      "Fam.",
+      "IX 20, 3",
+      "ubi salūtātiō dēflūxit, litterīs mē involvō, aut scrībō aut legō",
+      "\"once the callers have drained away, I wrap myself in books: writing or reading\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-ix-20-3--3",
+     "cite": "Fam. IX 20, 3",
+     "cells": [
+      "Fam.",
+      "IX 20, 3",
+      "sed cūrā, sī mē amās, ut valeās",
+      "\"but if you love me, take care of yourself\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-ix-24-3",
+     "cite": "Fam. IX 24, 3",
+     "cells": [
+      "Fam.",
+      "IX 24, 3",
+      "cūrā ut valeās; id forīs cēnitandō facillimē cōnsequēre",
+      "\"look after yourself — easiest done by eating out a lot\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-ix-26-1",
+     "cite": "Fam. IX 26, 1",
+     "cells": [
+      "Fam.",
+      "IX 26, 1",
+      "quid potius faciam, prius quam mē dormītum cōnferam, nōn reperiō",
+      "\"I can't think of anything better to do before taking myself off to bed\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-ix-26-3",
+     "cite": "Fam. IX 26, 3",
+     "cells": [
+      "Fam.",
+      "IX 26, 3",
+      "sīc igitur vīvitur: cotīdiē aliquid legitur aut scrībitur",
+      "diary: \"so this is how we live: every day something is read or written\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-ix-26-3--2",
+     "cite": "Fam. IX 26, 3",
+     "cells": [
+      "Fam.",
+      "IX 26, 3",
+      "nōn multī cibī hospitem accipiēs, multī jocī",
+      "\"you'll be receiving a guest of little food and many jokes\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xii-16-1",
+     "cite": "Fam. XII 16, 1",
+     "cells": [
+      "Fam.",
+      "XII 16, 1",
+      "vīdī fīlium tuum dēditum optimīs studiīs summāque modestiae fāmā",
+      "Trebonius on young Marcus: \"I saw your son devoted to the best studies and of excellent reputation\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-xiii-47-1",
+     "cite": "Fam. XIII 47, 1",
+     "cells": [
+      "Fam.",
+      "XIII 47, 1",
+      "tū fac, quod facis, ut mē amēs tēque amārī ā mē sciās",
+      "sign-off: \"keep doing what you do: love me and know you're loved\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-xiv-1-6",
+     "cite": "Fam. XIV 1, 6",
+     "cells": [
+      "Fam.",
+      "XIV 1, 6",
+      "Tulliolae et Cicerōnī salūtem dīc. valēte.",
+      "\"say hello to the children. Goodbye, all.\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-2-2",
+     "cite": "Fam. XIV 2, 2",
+     "cells": [
+      "Fam.",
+      "XIV 2, 2",
+      "hem, mea lūx, meum dēsīderium",
+      "\"ah, my light, my longing\" — to the wife",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-2-3",
+     "cite": "Fam. XIV 2, 3",
+     "cells": [
+      "Fam.",
+      "XIV 2, 3",
+      "nam mihi ante oculōs diēs noctēsque versāris",
+      "\"you're before my eyes day and night\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-2-4",
+     "cite": "Fam. XIV 2, 4",
+     "cells": [
+      "Fam.",
+      "XIV 2, 4",
+      "valēte, mea dēsīderia, valēte",
+      "\"goodbye, my darlings, goodbye\" — to the family",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-3-5",
+     "cite": "Fam. XIV 3, 5",
+     "cells": [
+      "Fam.",
+      "XIV 3, 5",
+      "cūrā ut valeās et ita tibi persuādeās, mihi tē cārius nihil esse nec umquam fuisse",
+      "\"take care and be sure nothing is or ever was dearer to me than you\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-4-1",
+     "cite": "Fam. XIV 4, 1",
+     "cells": [
+      "Fam.",
+      "XIV 4, 1",
+      "ego vērō tē quam prīmum, mea vīta, cupiō vidēre",
+      "\"I want to see you as soon as possible, my life\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-4-3",
+     "cite": "Fam. XIV 4, 3",
+     "cells": [
+      "Fam.",
+      "XIV 4, 3",
+      "Cicerō meus quid aget? iste vērō sit in sinū semper et complexū meō",
+      "\"and my boy? let him be always in my lap and my arms\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-4-4",
+     "cite": "Fam. XIV 4, 4",
+     "cells": [
+      "Fam.",
+      "XIV 4, 4",
+      "nihil est quod tē moveat",
+      "\"there's nothing to worry you\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fam-xiv-5-1",
+     "cite": "Fam. XIV 5, 1",
+     "cells": [
+      "Fam.",
+      "XIV 5, 1",
+      "sī tū et Tullia, lūx nostra, valētis, ego et suāvissimus Cicerō valēmus",
+      "\"if you and X, our light, are well, I and sweetest Y are well\" — the family version of S.V.B.E.E.V.",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "valetudo",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-5-1--2",
+     "cite": "Fam. XIV 5, 1",
+     "cells": [
+      "Fam.",
+      "XIV 5, 1",
+      "quam longissimē poteris obviam nōbīs prōdeās",
+      "\"come out to meet us as far as you can\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-xiv-7-1",
+     "cite": "Fam. XIV 7, 1",
+     "cells": [
+      "Fam.",
+      "XIV 7, 1",
+      "Tulliolam, quae nōbīs nostrā vītā dulcior est",
+      "\"little X, who is sweeter to us than our life\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-7-3",
+     "cite": "Fam. XIV 7, 3",
+     "cells": [
+      "Fam.",
+      "XIV 7, 3",
+      "Cicerō bellissimus tibi salūtem plūrimam dīcit. etiam atque etiam valē.",
+      "\"the lovely boy sends his love. Goodbye again and again.\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-8-1",
+     "cite": "Fam. XIV 8, 1",
+     "cells": [
+      "Fam.",
+      "XIV 8, 1",
+      "sī valēs, bene est, ego valeō. valētūdinem tuam velim cūrēs dīligentissimē.",
+      "the formula in full, with its usual sequel",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-11-1",
+     "cite": "Fam. XIV 11, 1",
+     "cells": [
+      "Fam.",
+      "XIV 11, 1",
+      "valētūdinem tuam cūrā dīligenter. valē.",
+      "the standard close to Terentia",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-14-1",
+     "cite": "Fam. XIV 14, 1",
+     "cells": [
+      "Fam.",
+      "XIV 14, 1",
+      "sī vōs valētis, nōs valēmus",
+      "\"if you're all well, we're well\" — the plural formula",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-14-2",
+     "cite": "Fam. XIV 14, 2",
+     "cells": [
+      "Fam.",
+      "XIV 14, 2",
+      "vōs, meae cārissimae animae, quam saepissimē ad mē scrībite et vōs quid agātis et quid istīc agātur",
+      "\"my dearest souls, write as often as you can: how you are and what's happening there\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-18-2",
+     "cite": "Fam. XIV 18, 2",
+     "cells": [
+      "Fam.",
+      "XIV 18, 2",
+      "maximē autem date operam ut valeātis, sī nōs vultis valēre",
+      "\"above all take care of yourselves, if you want me to be well\"",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xiv-20-1",
+     "cite": "Fam. XIV 20, 1",
+     "cells": [
+      "Fam.",
+      "XIV 20, 1",
+      "in Tusculānum nōs ventūrōs putāmus aut Nōnīs aut postrīdiē. ibi ut sint omnia parāta",
+      "\"we expect to reach the house on the 7th or the day after. Have everything ready there\" — the text message home",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-xiv-20-1--2",
+     "cite": "Fam. XIV 20, 1",
+     "cells": [
+      "Fam.",
+      "XIV 20, 1",
+      "lābrum sī in balineō nōn est, ut sit",
+      "\"if the tub isn't in the bathroom, see that it is\"",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-xvi-2-1",
+     "cite": "Fam. XVI 2, 1",
+     "cells": [
+      "Fam.",
+      "XVI 2, 1",
+      "quantum mē dīligis, tantum fac ut valeās",
+      "\"as much as you love me, so much get well\" (the Perseus text has *is tantum*)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xvi-4-4",
+     "cite": "Fam. XVI 4, 4",
+     "cells": [
+      "Fam.",
+      "XVI 4, 4",
+      "omnia dēpōne, corporī servī",
+      "to the sick: \"drop everything, serve your body\"",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fam-xvi-4-4--2",
+     "cite": "Fam. XVI 4, 4",
+     "cells": [
+      "Fam.",
+      "XVI 4, 4",
+      "valē, mī Tīrō, valē, valē et salvē",
+      "\"goodbye, my X, goodbye, goodbye, and be well\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xvi-9-1",
+     "cite": "Fam. XVI 9, 1",
+     "cells": [
+      "Fam.",
+      "XVI 9, 1",
+      "Corcȳram bellissimē nāvigāvimus",
+      "\"we had a lovely crossing to X\"",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xvi-9-1--2",
+     "cite": "Fam. XVI 9, 1",
+     "cells": [
+      "Fam.",
+      "XVI 9, 1",
+      "tempestātibus retentī",
+      "\"held up by storms\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xvi-9-2",
+     "cite": "Fam. XVI 9, 2",
+     "cells": [
+      "Fam.",
+      "XVI 9, 2",
+      "austrō lēnissimō caelō serēnō … lūdibundī pervēnimus",
+      "\"with the gentlest south wind and a clear sky we arrived in high spirits\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xvi-9-4",
+     "cite": "Fam. XVI 9, 4",
+     "cells": [
+      "Fam.",
+      "XVI 9, 4",
+      "cautus sīs, mī Tīrō",
+      "\"be careful, my X\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fam-xvi-10-2",
+     "cite": "Fam. XVI 10, 2",
+     "cells": [
+      "Fam.",
+      "XVI 10, 2",
+      "sine tē omnia mea mūta esse",
+      "\"without you everything of mine is silent\", reported speech after *dīxī*; to say it by itself, in our own words: *sine tē omnia mea mūta sunt*",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xvi-11-1",
+     "cite": "Fam. XVI 11, 1",
+     "cells": [
+      "Fam.",
+      "XVI 11, 1",
+      "festīnāre tē nōlō",
+      "\"I don't want you to rush\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fam-xvi-18-1",
+     "cite": "Fam. XVI 18, 1",
+     "cells": [
+      "Fam.",
+      "XVI 18, 1",
+      "fac bellus revertāre",
+      "\"come back looking well\"",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xvi-18-3",
+     "cite": "Fam. XVI 18, 3",
+     "cells": [
+      "Fam.",
+      "XVI 18, 3",
+      "nunc quidem etiam nimium est aquae",
+      "weather: \"right now there's even too much water\" — after rain",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xvi-18-3--2",
+     "cite": "Fam. XVI 18, 3",
+     "cells": [
+      "Fam.",
+      "XVI 18, 3",
+      "hōrologium mittam et librōs, sī erit sūdum",
+      "\"I'll send the clock and the books if it's dry\" (a sundial or a water-clock)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-xvi-18-3--3",
+     "cite": "Fam. XVI 18, 3",
+     "cells": [
+      "Fam.",
+      "XVI 18, 3",
+      "tē quandō exspectēmus fac ut sciam. cūrā tē dīligenter. valē.",
+      "\"let me know when to expect you. Look after yourself. Bye.\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fam-xvi-21-7",
+     "cite": "Fam. XVI 21, 7",
+     "cells": [
+      "Fam.",
+      "XVI 21, 7",
+      "rūsticus Rōmānus factus es",
+      "\"you've become a Roman countryman\" — on buying a farm",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ad Quīntum frātrem"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Coll.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "q-fr-ii-3-7",
+     "cite": "Q.fr. II 3, 7",
+     "cells": [
+      "Q.fr.",
+      "II 3, 7",
+      "quid agās et ut tē oblectēs scīre cupiō maximēque tē ipsum vidēre quam prīmum. cūrā, mī frāter, ut valeās",
+      "\"I want to know how you are and how you're amusing yourself, and most of all to see you soon\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "q-fr-ii-4-2",
+     "cite": "Q.fr. II 4, 2",
+     "cells": [
+      "Q.fr.",
+      "II 4, 2",
+      "Quīntus tuus, puer optimus, ērudītur ēgregiē",
+      "\"your boy, a splendid child, is being splendidly taught\" (the Perseus text has *Quīntus fīlius tuus*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "q-fr-ii-4-2--2",
+     "cite": "Q.fr. II 4, 2",
+     "cells": [
+      "Q.fr.",
+      "II 4, 2",
+      "domus utrīusque nostrum aedificātur strēnuē",
+      "\"both our houses are being built apace\" — a building site",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "q-fr-ii-6-1",
+     "cite": "Q.fr. II 6, 1",
+     "cells": [
+      "Q.fr.",
+      "II 6, 1",
+      "valē, mī optime et optātissime frāter, et advolā. idem tē puerī nostrī rogant. illud scīlicet, cēnābis cum vēneris.",
+      "\"goodbye, best and most longed-for brother, and fly here. The children ask the same. And of course: you'll dine with us when you come.\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "q-fr-ii-8-1",
+     "cite": "Q.fr. II 8, 1",
+     "cells": [
+      "Q.fr.",
+      "II 8, 1",
+      "tū vērō ut mē et appellēs et interpellēs et obloquāre et colloquāre velim. quid enim mihi suāvius?",
+      "to the child who interrupts: \"I want you to call me, interrupt me, talk over me, talk with me. What could be sweeter?\" (the Perseus text has *conloquāre*)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "q-fr-ii-8-3",
+     "cite": "Q.fr. II 8, 3",
+     "cells": [
+      "Q.fr.",
+      "II 8, 3",
+      "nōs enim ita philologī sumus ut vel cum fabrīs habitāre possīmus",
+      "\"we're such bookworms we could live with the builders in\" — a renovation",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "q-fr-ii-11-4",
+     "cite": "Q.fr. II 11, 4",
+     "cells": [
+      "Q.fr.",
+      "II 11, 4",
+      "oblectā tē cum Cicerōne nostrō quam bellissimē",
+      "\"enjoy yourself with our boy as nicely as you can\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "q-fr-iii-1-1",
+     "cite": "Q.fr. III 1, 1",
+     "cells": [
+      "Q.fr.",
+      "III 1, 1",
+      "ego ex magnīs calōribus — nōn enim meminimus majōrēs — in Arpīnātī summā cum amoenitāte, tum salūbritāte flūminis mē refēcī",
+      "heatwave: \"after the great heat (none greater in memory) I recovered by the river at the farm\" (the Perseus text has *summā cum amoenitāte flūminis*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "q-fr-iii-1-1--2",
+     "cite": "Q.fr. III 1, 1",
+     "cells": [
+      "Q.fr.",
+      "III 1, 1",
+      "vīlla mihi valdē placuit",
+      "\"I liked the house very much\"",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "q-fr-iii-1-2",
+     "cite": "Q.fr. III 1, 2",
+     "cells": [
+      "Q.fr.",
+      "III 1, 2",
+      "aliquandō perpendiculō et līneā discet ūtī",
+      "the builder: \"some day he'll learn to use a plumb-line and a rule\"",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "q-fr-iii-1-3",
+     "cite": "Q.fr. III 1, 3",
+     "cells": [
+      "Q.fr.",
+      "III 1, 3",
+      "ego locum aestāte umbrōsiōrem vīdī numquam",
+      "\"I never saw a shadier spot in summer\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "q-fr-iii-1-6",
+     "cite": "Q.fr. III 1, 6",
+     "cells": [
+      "Q.fr.",
+      "III 1, 6",
+      "habēs ferē dē rēbus rūsticīs",
+      "\"that's about it for the country news\" — diary paragraph break",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "q-fr-iii-1-7",
+     "cite": "Q.fr. III 1, 7",
+     "cells": [
+      "Q.fr.",
+      "III 1, 7",
+      "nōn enim concēdō tibi plūs ut illum amēs quam ipse amō",
+      "\"I won't allow that you love him more than I do\" — of the child",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "q-fr-iii-1-19",
+     "cite": "Q.fr. III 1, 19",
+     "cells": [
+      "Q.fr.",
+      "III 1, 19",
+      "vēnit ad nōs Cicerō tuus ad cēnam, cum Pompōnia forīs cēnāret",
+      "\"your boy came to us for dinner, as his mother was dining out\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "q-fr-iii-1-19--2",
+     "cite": "Q.fr. III 1, 19",
+     "cells": [
+      "Q.fr.",
+      "III 1, 19",
+      "nihil puerō illō suāvius, nihil nostrī amantius",
+      "\"nothing is sweeter than that boy, nothing fonder of me\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "q-fr-iii-1-19--3",
+     "cite": "Q.fr. III 1, 19",
+     "cells": [
+      "Q.fr.",
+      "III 1, 19",
+      "haec inter cēnam Tīrōnī dictāvī, nē mīrēre aliā manū esse",
+      "\"I dictated this over dinner, so don't be surprised at the different hand\" (the Perseus text has *hoc*)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "q-fr-iii-3-4",
+     "cite": "Q.fr. III 3, 4",
+     "cells": [
+      "Q.fr.",
+      "III 3, 4",
+      "patimur illum īre nostrīs itineribus — eōdem enim perventūrum esse cōnfīdimus",
+      "parenting: \"we let him travel by the road we took ourselves; we trust he'll arrive at the same place\" (the Perseus text has *patiāmur*)",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "q-fr-iii-9-2",
+     "cite": "Q.fr. III 9, 2",
+     "cells": [
+      "Q.fr.",
+      "III 9, 2",
+      "litterae mē et studia nostra et ōtium vīllaeque dēlectant maximēque puerī nostrī",
+      "\"books, our studies, leisure, and the houses delight me — and most of all our children\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "schola",
+      "amicitia"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Exempla periodī"
+  },
+  {
+   "type": "prose",
+   "md": "Complete sentences, quoted exactly, chosen as models of Cicero's informal periodic syntax for domestic narrative: the *cum*-clause that sets the scene, the relative connection that stitches sentences, indirect statement after a verb of saying, *ut*/*nē* after *fac*/*velim*, *quod*-clauses picking up a topic, *sī*/*sīn* alternatives."
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Coll.",
+    "Locus",
+    "Sentence",
+    "Syntax",
+    "Use"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 4,
+    "child": null
+   },
+   "rows": [
+    {
+     "id": "att-ii-8-1--3",
+     "cite": "Att. II 8, 1",
+     "cells": [
+      "Att.",
+      "II 8, 1",
+      "epistulam cum ā tē avidē exspectārem ad vesperum, ut soleō, ecce tibi nūntius puerōs vēnisse Rōmā! vocō, quaerō ecquid litterārum. negant.",
+      "*cum* + impf. subj. for the setting, then *ecce tibi* + acc.-inf., then historic presents",
+      "diary: \"I was waiting for a message when — the post! I call, I ask — nothing\""
+     ],
+     "occ": [
+      "sermo",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-v-1-3--4",
+     "cite": "Att. V 1, 3",
+     "cells": [
+      "Att.",
+      "V 1, 3",
+      "ut vēnī in Arpīnās, cum ad mē frāter vēnisset, in prīmīs nōbīs sermō isque multus dē tē fuit.",
+      "*ut* temporal + *cum* pluperf. subj.; *isque multus* adding a predicate afterwards",
+      "\"when I got home and X had arrived, our first and longest talk was about you\""
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-v-1-4",
+     "cite": "Att. V 1, 4",
+     "cells": [
+      "Att.",
+      "V 1, 4",
+      "Quīntus in Arcānō remānsit et Aquīnum ad mē postrīdiē māne vēnit mihique narrāvit nec sēcum illam dormīre voluisse et cum discessūra esset fuisse ejus modī quālem ego vīdissem.",
+      "narrative perfects, then *narrāvit* + two acc.-infs. with a subordinate *cum* in ōrātiō oblīqua",
+      "reporting what someone told you the next morning"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-ix-10-1",
+     "cite": "Att. IX 10, 1",
+     "cells": [
+      "Att.",
+      "IX 10, 1",
+      "sed cum mē aegritūdō nōn sōlum somnō prīvāret vērum nē vigilāre quidem sine summō dolōre paterētur, tēcum ut quasi loquerer, in quō ūnō acquiēscō, hoc nesciō quid nūllō argūmentō prōpositō scrībere īnstituī.",
+      "causal *cum* with *nōn sōlum … vērum nē … quidem*; purpose *ut*; parenthetic relative; abl. abs.",
+      "why one writes a diary at night: \"I couldn't sleep, so to talk with you I started writing this nothing\" (quoted from the Perseus text)"
+     ],
+     "occ": [
+      "vesper",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-xii-1-2--3",
+     "cite": "Att. XII 1, 2",
+     "cells": [
+      "Att.",
+      "XII 1, 2",
+      "cum complicārem hanc epistulam, noctuābundus ad mē vēnit cum epistulā tuā tabellārius; quā lēctā dē Atticae febriculā scīlicet valdē doluī.",
+      "*cum* + impf. subj.; relative connection *quā lēctā* as abl. abs.",
+      "\"just as I was folding this, the post came in the night; having read it, I was of course upset about the child's fever\""
+     ],
+     "occ": [
+      "valetudo",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "att-xiii-38-1--2",
+     "cite": "Att. XIII 38, 1",
+     "cells": [
+      "Att.",
+      "XIII 38, 1",
+      "ante lūcem cum scrīberem contrā Epicūrēōs, dē eōdem oleō et operā exarāvī nesciō quid ad tē et ante lūcem dedī. deinde cum somnō repetītō simul cum sōle experrēctus essem, datur mī epistula ā sorōris tuae fīliō quam ipsam tibi mīsī.",
+      "two *cum*-clauses framing the morning; *nesciō quid* as object; *deinde* sequencing; historic present *datur*",
+      "a morning in the diary: wrote before dawn, slept again, woke with the sun, got a letter"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-ix-2-1",
+     "cite": "Fam. IX 2, 1",
+     "cells": [
+      "Fam.",
+      "IX 2, 1",
+      "Canīnius tuus et īdem noster cum ad mē pervesperī vēnisset et sē postrīdiē māne ad tē itūrum esse dīxisset, dīxī eī mē datūrum litterārum aliquid; māne ut peteret rogāvī. cōnscrīpsī epistulam noctū; nec ille ad mē rediit; oblītum crēdidī.",
+      "*cum* pluperf. subj. with embedded acc.-inf.; *dīxī* + acc.-inf.; *rogāvī* + *ut*; then clipped perfects",
+      "a small domestic failure told in order: he came, he said, I said, I asked, I wrote, he didn't come back (the Latin Library text leaves out *litterārum*)"
+     ],
+     "occ": [
+      "sermo",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-xiv-4-3--2",
+     "cite": "Fam. XIV 4, 3",
+     "cells": [
+      "Fam.",
+      "XIV 4, 3",
+      "sī est spēs nostrī reditūs, eam cōnfīrmēs et rem adjuvēs; sīn, ut ego metuō, trānsāctum est, quōquō modō potes ad mē fac veniās.",
+      "*sī … sīn* with jussive subjunctives in the apodosis; *fac* + subj.",
+      "\"if there's hope, build on it; if not, however you can, come to me\""
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-xiv-5-1--3",
+     "cite": "Fam. XIV 5, 1",
+     "cells": [
+      "Fam.",
+      "XIV 5, 1",
+      "pr. Īdūs Oct. Athēnās vēnimus, cum sānē adversīs ventīs ūsī essēmus tardēque et incommodē nāvigāssēmus. dē nāve exeuntibus nōbīs Acastus cum litterīs praestō fuit ūnō et vīcēsimō diē sānē strēnuē.",
+      "date first; concessive-circumstantial *cum*; dative participle *exeuntibus nōbīs* for \"as we got off\"",
+      "arrival entry: date, how the journey went, who met us with what"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-xiv-20-1--3",
+     "cite": "Fam. XIV 20, 1",
+     "cells": [
+      "Fam.",
+      "XIV 20, 1",
+      "in Tusculānum nōs ventūrōs putāmus aut Nōnīs aut postrīdiē. ibi ut sint omnia parāta (plūrēs enim fortasse nōbīscum erunt et, ut arbitror, diūtius ibi commorābimur); lābrum sī in balineō nōn est, ut sit, item cētera quae sunt ad vīctum et ad valētūdinem necessāria.",
+      "*putāmus* + acc.-inf.; bare *ut* of command (*ut sint … ut sit*) with parenthesis",
+      "the practical message home: when we arrive, what to have ready"
+     ],
+     "occ": [
+      "domus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fam-xvi-9-2--2",
+     "cite": "Fam. XVI 9, 2",
+     "cells": [
+      "Fam.",
+      "XVI 9, 2",
+      "nōs eō diē cēnātī solvimus; inde austrō lēnissimō caelō serēnō nocte illā et diē posterō in Ītaliam ad Hydrūntem lūdibundī pervēnimus eōdemque ventō postrīdiē (id erat a. d. VII K. Dec.) hōrā IIII Brundisium vēnimus.",
+      "participle *cēnātī* for \"after dinner\"; stacked ablatives of attendant circumstance; *-que* linking the stages; parenthetic date",
+      "a journey log: left after dinner, weather, arrived, next stage"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "q-fr-iii-1-7--2",
+     "cite": "Q.fr. III 1, 7",
+     "cells": [
+      "Q.fr.",
+      "III 1, 7",
+      "quod ad Pompōniam, sī tibi vidētur, scrībās velim, cum aliquō exībimus eat nōbīscum puerumque ēdūcat.",
+      "*quod* picking up the topic; *velim* + subj. without *ut*; indirect command in the bare subjunctive; future in the *cum*-clause",
+      "\"as for X, if you agree, please write that when we go out somewhere she should come with us and bring the boy\""
+     ],
+     "occ": [
+      "amicitia",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "q-fr-iii-1-19--4",
+     "cite": "Q.fr. III 1, 19",
+     "cells": [
+      "Q.fr.",
+      "III 1, 19",
+      "cum scrīpsissem haec īnfima quae sunt meā manū, vēnit ad nōs Cicerō tuus ad cēnam, cum Pompōnia forīs cēnāret. dedit mihi epistulam legendam tuam, quam paulō ante accēperat.",
+      "*cum* pluperf. subj. for \"when I'd written\"; second *cum* causal-circumstantial; gerundive *legendam*; relative clause carrying the back-story",
+      "evening entry: who turned up to dinner, why, what he brought"
+     ],
+     "occ": [
+      "vesper",
+      "mensa"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The fifteen most useful for daily family speech:"
+  },
+  {
+   "type": "prose",
+   "md": "1. sed heus tū! quid agis? ecquid fit? (Fam. VII 11, 2)\n2. dē Atticā optimē (Att. XII 24, 3)\n3. Attica mea, obsecrō tē, quid agit? (Att. XIII 13, 3)\n4. sī dormīs expergīscere, sī stās ingredere, sī ingrederis curre, sī curris advolā (Att. II 23, 3)\n5. cūrā, amābō tē, Cicerōnem nostrum (Att. II 2, 1)\n6. iste vērō sit in sinū semper et complexū meō (Fam. XIV 4, 3)\n7. nihil puerō illō suāvius, nihil nostrī amantius (Q.fr. III 1, 19)\n8. Tulliola dēliciae nostrae (Att. I 5, 8) / Atticae, dēliciīs atque amōribus meīs (Att. XVI 6, 4)\n9. sed heus tū, manum dē tabulā! (Fam. VII 25, 1)\n10. semel satis est (Att. XIII 52, 2)\n11. quid multa? hominēs vīsī sumus (Att. XIII 52, 2)\n12. cēnābis cum vēneris (Q.fr. II 6, 1)\n13. temperius fīat, cētera eōdem modō (Fam. IX 16, 8)\n14. fac bellus revertāre (Fam. XVI 18, 1)\n15. cūrā ut valeās, et mē, ut amās, amā (Fam. VII 5, 3)"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ad ephēmeridem"
+  },
+  {
+   "type": "prose",
+   "md": "The fifteen most useful for a diary:"
+  },
+  {
+   "type": "prose",
+   "md": "1. hoc litterulārum exarāvī ēgrediēns ē vīllā ante lūcem (Att. XII 1, 1)\n2. cum somnō repetītō simul cum sōle experrēctus essem (Att. XIII 38, 1)\n3. haec igitur est nunc vīta nostra: māne salūtāmus domī (Fam. IX 20, 3)\n4. sīc igitur vīvitur: cotīdiē aliquid legitur aut scrībitur (Fam. IX 26, 3)\n5. ubi salūtātiō dēflūxit, litterīs mē involvō, aut scrībō aut legō (Fam. IX 20, 3)\n6. cumque māne mē in silvam abstrūsī dēnsam et asperam, nōn exeō inde ante vesperum (Att. XII 15, 1)\n7. habuimus in Cūmānō quasi pusillam Rōmam (Att. V 2, 2)\n8. ventus incrēbrēscit (Fam. VII 20, 3) / equidem etiam pluviās metuō (Att. XV 16a, 1) / nunc quidem etiam nimium est aquae (Fam. XVI 18, 3)\n9. ego ex magnīs calōribus — nōn enim meminimus majōrēs — … mē refēcī (Q.fr. III 1, 1)\n10. domus utrīusque nostrum aedificātur strēnuē (Q.fr. II 4, 2) / aliquandō perpendiculō et līneā discet ūtī (Q.fr. III 1, 2)\n11. habēs ferē dē rēbus rūsticīs (Q.fr. III 1, 6)\n12. nihil erat quod scrīberem. scīre tamen volēbam ubi essēs (Att. XII 41, 1)\n13. ego etsī nihil habeō quod ad tē scrībam, scrībō tamen quia tēcum loquī videor (Att. XII 53, 1)\n14. nec erat quod scrīberem, et somnus urgēbat (Att. XII 9, 1)\n15. jam deest quod scrībam et lūcet (Att. V 3, 3)"
+  }
+ ]
+}

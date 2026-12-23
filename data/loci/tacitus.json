@@ -1,0 +1,2793 @@
+{
+ "slug": "tacitus",
+ "title": "Locī ex Tacitō — Agricola, Germānia, Dialogus, Annālēs, Historiae",
+ "rows": 159,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into a narrative, a remark, or daily speech. Cite as \"(Agr. 30, 7)\", \"(Germ. 20, 1)\", \"(Dial. 29, 1)\" — chapter, section — and \"(Ann. I 41)\", \"(Hist. IV 74)\" — book, chapter."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Tacitus is the model for the pointed remark.** Cicero, Pliny, and Livy give the storyteller his period; Tacitus gives him the sentence that ends it. The minor works are full of short, balanced, verbless or asyndetic judgements (*ita singulī pugnant, ūniversī vincuntur*; *caelum crēbrīs imbribus ac nebulīs foedum*; *auferre trucīdāre rapere*) that can close a paragraph about a small child with the mock-gravity of history (*jam domitī ut pāreant, nōndum ut serviant*, Agr. 13, 1). And the subject matter fits family life in the country: the *Germānia* is a book about cold, forests, timber houses, cellars under dung, warm baths on waking, curdled milk, hospitality to strangers, and children *nūdī ac sordidī* raised by their own mothers (Germ. 16–23); the *Agricola* has the northern weather, the white nights, and a son-in-law writing for posterity (*Agricola posteritātī narrātus et trāditus superstes erit*, Agr. 46, 4); the *Dialogus* has the classic Roman statement of how children should be brought up — in the mother's lap, under an older kinswoman, with care for what is said in front of them (Dial. 28–29); the *Annālēs* add little Gaius in his soldier's boots, a storm in the North Sea, travellers' tales, the phoenix, and a building code. See *Brevitās Tacitea* below for the patterns."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every phrase was verified mechanically, not from memory: macrons stripped, *u/v* and *i/j* normalised, punctuation dropped, and each stretch between ellipses searched, in order, within the cited section or chapter. *Agricola*, *Germānia*, *Dialogus*: Perseus TEI (Furneaux, Oxford 1899–1900; phi1351.phi001–003), which supplies the section numbers, cross-checked chapter by chapter against the CLTK Latin Library mirror (tacitus/tac.agri.txt, tac.ger.txt, tac.dialogus.txt); the Latin Library follows a different edition, and real differences of reading are noted as (LL: …). Furneaux divides some chapters more finely than later editions (*ubi sōlitūdinem faciunt* is Agr. 30, 7 here), so cite these by chapter if in doubt. *Annālēs*, *Historiae*: Latin Library text (tac.ann1–6, 11–16, tac.hist1–5), whose bracketed chapter markers stand before the chapters they number and give the standard chapter numbers, cross-checked against the Perseus files (Fisher, Oxford 1906, for the Annals); the Perseus *Historiae* numbering drifts from the standard (*capāx imperiī* falls in its 1.50, standard I 49; *vitia erunt* in its 4.78, standard IV 74), and neither source marks sections, so these are cited by chapter only. Two Latin Library misprints in the Annals were corrected against Perseus and are noted. Spelling is normalised silently where only orthography differs (*umor/hūmor*, *di/diī*, *adspectū/aspectū*). Macrons are spelling: natural quantities per Lewis & Short, hidden quantities per Bennett (*rēctus, intellēctus, jūnctus, mōnstrō, rūrsus, trīstis, īnfāns*); *maximus, magnus* unmarked as in the other collections; *ideō, aliquandō, alibi* likewise, and *cito* with a short *o*. ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Agricola: domus, māter, uxor, fīlia (1–9)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "agr-2-4",
+     "cite": "Agr. 2, 4",
+     "cells": [
+      "Agr.",
+      "2, 4",
+      "memoriam quoque ipsam cum vōce perdidissēmus, sī tam in nostrā potestāte esset oblīvīscī quam tacēre",
+      "\"we'd have lost memory itself along with our voice, if forgetting were as much in our power as keeping quiet\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-3-1",
+     "cite": "Agr. 3, 1",
+     "cells": [
+      "Agr.",
+      "3, 1",
+      "nunc dēmum redit animus",
+      "\"now at last our spirit returns\" — the first quiet evening after a hard week",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-3-1--2",
+     "cite": "Agr. 3, 1",
+     "cells": [
+      "Agr.",
+      "3, 1",
+      "nātūrā tamen īnfirmitātis hūmānae tardiōra sunt remedia quam mala; et ut corpora nostra lentē augēscunt, cito extinguuntur",
+      "\"cures are slower than ills: bodies grow slowly and are snuffed out fast\" — a slow recovery",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-3-1--3",
+     "cite": "Agr. 3, 1",
+     "cells": [
+      "Agr.",
+      "3, 1",
+      "invīsa prīmō dēsidia postrēmō amātur",
+      "\"idleness, loathed at first, is loved in the end\" — the second day of the holidays",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-4-2",
+     "cite": "Agr. 4, 2",
+     "cells": [
+      "Agr.",
+      "4, 2",
+      "māter Jūlia Procilla fuit, rārae castitātis. in hujus sinū indulgentiāque ēducātus per omnem honestārum artium cultum pueritiam adulēscentiamque trānsēgit",
+      "\"his mother was Julia Procilla; brought up in her lap and her tenderness, he passed childhood and youth among all the good arts\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-4-3",
+     "cite": "Agr. 4, 3",
+     "cells": [
+      "Agr.",
+      "4, 3",
+      "locum Graecā cōmitāte et prōvinciālī parsimōniā mixtum ac bene compositum",
+      "Massilia: \"a place where Greek courtesy and provincial thrift were mixed and well balanced\" — describing a town",
+      ""
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-4-4",
+     "cite": "Agr. 4, 4",
+     "cells": [
+      "Agr.",
+      "4, 4",
+      "nī prūdentia mātris incēnsum ac flagrantem animum coercuisset",
+      "\"had his mother's good sense not reined in his blazing enthusiasm\" — mother and the over-keen boy",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-4-5",
+     "cite": "Agr. 4, 5",
+     "cells": [
+      "Agr.",
+      "4, 5",
+      "retinuitque, quod est difficillimum, ex sapientiā modum",
+      "\"and he kept — the hardest thing of all — moderation in wisdom\" — enough philosophy for one evening",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-6-1",
+     "cite": "Agr. 6, 1",
+     "cells": [
+      "Agr.",
+      "6, 1",
+      "vīxēruntque mīrā concordiā, per mūtuam cāritātem et in vicem sē antepōnendō",
+      "\"they lived in wonderful harmony, through mutual affection and each putting the other first\" — anniversary card",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-6-1--2",
+     "cite": "Agr. 6, 1",
+     "cells": [
+      "Agr.",
+      "6, 1",
+      "nisi quod in bonā uxōre tantō major laus, quantō in malā plūs culpae est",
+      "\"except that a good wife deserves as much more praise as a bad one deserves blame\"",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-6-3",
+     "cite": "Agr. 6, 3",
+     "cells": [
+      "Agr.",
+      "6, 3",
+      "auctus est ibi fīliā, in subsidium simul et sōlācium",
+      "\"there he was blessed with a daughter, a support and a comfort at once\" — announcing a birth (Latin Library: *ac sōlācium*)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-9-3",
+     "cite": "Agr. 9, 3",
+     "cells": [
+      "Agr.",
+      "9, 3",
+      "jam vērō tempora cūrārum remissiōnumque dīvīsa",
+      "\"his hours of work and of relaxation kept separate\" — the office door shut at five",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-9-4",
+     "cite": "Agr. 9, 4",
+     "cells": [
+      "Agr.",
+      "9, 4",
+      "nec illī, quod est rārissimum, aut facilitās auctōritātem aut sevēritās amōrem dēminuit",
+      "\"in him — the rarest thing — neither easiness lessened authority nor strictness affection\" — the parent one hopes to be",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-9-7",
+     "cite": "Agr. 9, 7",
+     "cells": [
+      "Agr.",
+      "9, 7",
+      "haud semper errat fāma; aliquandō et ēlēgit",
+      "\"rumour isn't always wrong; sometimes it even picks right\" (Latin Library: *ēligit*)",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "sermo"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Agricola: Britannia, caelum, mare (10–13)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "agr-10-6",
+     "cite": "Agr. 10, 6",
+     "cells": [
+      "Agr.",
+      "10, 6",
+      "sed mare pigrum et grave rēmigantibus perhibent nē ventīs quidem perinde attollī",
+      "the northern sea: \"sluggish and heavy for rowers, they say, hardly raised even by the wind\"",
+      ""
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-11-2",
+     "cite": "Agr. 11, 2",
+     "cells": [
+      "Agr.",
+      "11, 2",
+      "namque rutilae Calēdoniam habitantium comae, magnī artūs Germānicam orīginem adsevērant",
+      "\"the red hair and big limbs of the Caledonians argue a German origin\" — a red-haired child on the beach",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-11-5",
+     "cite": "Agr. 11, 5",
+     "cells": [
+      "Agr.",
+      "11, 5",
+      "mox sēgnitia cum ōtiō intrāvit, āmissā virtūte pariter ac lībertāte",
+      "\"then sloth came in with leisure, and courage and freedom were lost together\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-12-2",
+     "cite": "Agr. 12, 2",
+     "cells": [
+      "Agr.",
+      "12, 2",
+      "ita singulī pugnant, ūniversī vincuntur",
+      "\"so they fight one by one and are beaten all together\" — \"let's do it together\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-12-3",
+     "cite": "Agr. 12, 3",
+     "cells": [
+      "Agr.",
+      "12, 3",
+      "caelum crēbrīs imbribus ac nebulīs foedum; asperitās frīgorum abest",
+      "Britain's weather: \"the sky foul with constant rain and fog; but no bitter cold\" — a wet November",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-12-3--2",
+     "cite": "Agr. 12, 3",
+     "cells": [
+      "Agr.",
+      "12, 3",
+      "diērum spatia ultrā nostrī orbis mēnsūram; nox clāra et extrēmā Britanniae parte brevis, ut fīnem atque initium lūcis exiguō discrīmine internōscās",
+      "\"days longer than ours; nights bright and, in the far north, so short you can hardly tell dusk from dawn\" — midsummer bedtime",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-12-4",
+     "cite": "Agr. 12, 4",
+     "cells": [
+      "Agr.",
+      "12, 4",
+      "aspicī per noctem sōlis fulgōrem, nec occidere et exsurgere, sed trānsīre adfirmant",
+      "\"they say the sun's glow is seen all night: it doesn't set and rise, it passes across\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-12-5",
+     "cite": "Agr. 12, 5",
+     "cells": [
+      "Agr.",
+      "12, 5",
+      "solum praeter oleam vītemque et cētera calidiōribus terrīs orīrī suēta patiēns frūgum, fēcundum: tardē mītēscunt, cito prōveniunt; eademque utrīusque reī causa, multus ūmor terrārum caelīque",
+      "\"the soil bears everything but olive and vine: crops come up fast and ripen slowly — both for the same reason, the wet of earth and sky\" — the garden in a wet spring (Latin Library: *patiēns frūgum pecudumque fēcundum*)",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-12-6",
+     "cite": "Agr. 12, 6",
+     "cells": [
+      "Agr.",
+      "12, 6",
+      "gignit et Ōceanus margarīta, sed subfusca ac līventia",
+      "\"the Ocean yields pearls too, but dusky and leaden\" — beach treasures",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-12-7",
+     "cite": "Agr. 12, 7",
+     "cells": [
+      "Agr.",
+      "12, 7",
+      "ego facilius crēdiderim nātūram margarītīs deesse quam nōbīs avāritiam",
+      "\"I'd sooner believe the pearls lack quality than that we lack greed\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-13-1",
+     "cite": "Agr. 13, 1",
+     "cells": [
+      "Agr.",
+      "13, 1",
+      "jam domitī ut pāreant, nōndum ut serviant",
+      "\"tamed enough to obey, not yet to be slaves\" — a small child exactly",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Agricola: mōrēs, Calgacus, fīnis (21–46)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "agr-21-1",
+     "cite": "Agr. 21, 1",
+     "cells": [
+      "Agr.",
+      "21, 1",
+      "ita honōris aemulātiō prō necessitāte erat",
+      "\"so rivalry for praise did the work of compulsion\" — praise, not orders",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-21-3",
+     "cite": "Agr. 21, 3",
+     "cells": [
+      "Agr.",
+      "21, 3",
+      "paulātimque discessum ad dēlēnīmenta vitiōrum, porticūs et balnea et convīviōrum ēlegantiam. idque apud inperītōs hūmānitās vocābātur, cum pars servitūtis esset",
+      "\"little by little they slid into the charms of vice — arcades, baths, elegant dinners; the naive called it civilisation, when it was part of their slavery\" — the resort hotel (Latin Library: *balinea*)",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-22-5",
+     "cite": "Agr. 22, 5",
+     "cells": [
+      "Agr.",
+      "22, 5",
+      "honestius putābat offendere quam ōdisse",
+      "\"he thought it more decent to give offence than to hate\" — say it, then let it go",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-30-4",
+     "cite": "Agr. 30, 4",
+     "cells": [
+      "Agr.",
+      "30, 4",
+      "atque omne ignōtum prō magnificō est",
+      "\"and everything unknown is taken for magnificent\" — the next valley, the far shore",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-30-5",
+     "cite": "Agr. 30, 5",
+     "cells": [
+      "Agr.",
+      "30, 5",
+      "nūlla jam ultrā gēns, nihil nisi flūctūs et saxa",
+      "\"no people beyond, nothing but waves and rocks\" — the end of the road at the cape (Latin Library: *ac saxa*)",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-30-6",
+     "cite": "Agr. 30, 6",
+     "cells": [
+      "Agr.",
+      "30, 6",
+      "raptōrēs orbis … sī locuplēs hostis est, avārī, sī pauper, ambitiōsī",
+      "\"robbers of the world: greedy if the enemy is rich, ambitious if he is poor\"",
+      ""
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-30-7",
+     "cite": "Agr. 30, 7",
+     "cells": [
+      "Agr.",
+      "30, 7",
+      "auferre trucīdāre rapere falsīs nōminibus imperium, atque ubi sōlitūdinem faciunt, pācem appellant",
+      "\"plunder, butchery, theft they misname empire; they make a desert and call it peace\" — after the toddler has \"tidied\" the bookshelf",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-31-1",
+     "cite": "Agr. 31, 1",
+     "cells": [
+      "Agr.",
+      "31, 1",
+      "līberōs cuique ac propinquōs suōs nātūra cārissimōs esse voluit",
+      "\"nature has willed that each man's children and kin be dearest to him\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-32-2",
+     "cite": "Agr. 32, 2",
+     "cells": [
+      "Agr.",
+      "32, 2",
+      "metus ac terror sunt īnfirma vincla cāritātis; quae ubi remōveris, quī timēre dēsierint, ōdisse incipient",
+      "\"fear and terror are weak bonds of love; remove them, and those who stop fearing start hating\" — against ruling a child by fear",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-33-4",
+     "cite": "Agr. 33, 4",
+     "cells": [
+      "Agr.",
+      "33, 4",
+      "quandō dabitur hostis, quandō aciēs?",
+      "the soldiers' impatience: \"when do we get the enemy, when the battle?\" — \"are we there yet?\" (Latin Library: *quandō in manūs veniet*)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-42-4",
+     "cite": "Agr. 42, 4",
+     "cells": [
+      "Agr.",
+      "42, 4",
+      "proprium hūmānī ingeniī est ōdisse quem laeserīs",
+      "\"it is human nature to hate the man you have hurt\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-42-5",
+     "cite": "Agr. 42, 5",
+     "cells": [
+      "Agr.",
+      "42, 5",
+      "posse etiam sub malīs prīncipibus magnōs virōs esse",
+      "\"there can be great men even under bad emperors\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-44-2",
+     "cite": "Agr. 44, 2",
+     "cells": [
+      "Agr.",
+      "44, 2",
+      "decentior quam sublīmior fuit; nihil impetūs in vultū: grātia ōris supererat. bonum virum facile crēderēs, magnum libenter",
+      "a portrait: \"more graceful than tall; no violence in his face, all charm; you'd readily think him good, gladly think him great\" — describing a grandfather",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-45-4",
+     "cite": "Agr. 45, 4",
+     "cells": [
+      "Agr.",
+      "45, 4",
+      "quod adsidēre valētūdinī, fovēre dēficientem, satiārī vultū complexūque nōn contigit",
+      "\"that we could not sit by his sickbed, comfort him as he failed, take our fill of his face and his embrace\" — living far from one's parents",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-46-1",
+     "cite": "Agr. 46, 1",
+     "cells": [
+      "Agr.",
+      "46, 1",
+      "sī quis piōrum mānibus locus, sī, ut sapientibus placet, nōn cum corpore extinguuntur magnae animae, placidē quiēscās",
+      "\"if there is a place for the shades of the good, if great souls do not die with the body, rest in peace\"",
+      ""
+     ],
+     "occ": [
+      "festa",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-46-3",
+     "cite": "Agr. 46, 3",
+     "cells": [
+      "Agr.",
+      "46, 3",
+      "ut omnia facta dictaque ejus sēcum revolvant, fōrmamque ac figūram animī magis quam corporis complectantur",
+      "\"let them turn over all his deeds and words, and hold the shape of his mind rather than of his body\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-46-3--2",
+     "cite": "Agr. 46, 3",
+     "cells": [
+      "Agr.",
+      "46, 3",
+      "ut vultūs hominum, ita simulācra vultūs inbēcilla ac mortālia sunt, fōrma mentis aeterna",
+      "\"like men's faces, likenesses of faces are frail and mortal; the form of the mind is eternal\" — about photographs",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-46-4",
+     "cite": "Agr. 46, 4",
+     "cells": [
+      "Agr.",
+      "46, 4",
+      "quidquid ex Agricolā amāvimus, quidquid mīrātī sumus, manet mānsūrumque est in animīs hominum in aeternitāte temporum, fāma rērum",
+      "\"whatever we loved in Agricola, whatever we admired, remains and will remain in men's minds for ever\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-46-4--2",
+     "cite": "Agr. 46, 4",
+     "cells": [
+      "Agr.",
+      "46, 4",
+      "Agricola posteritātī narrātus et trāditus superstes erit",
+      "\"Agricola, told and handed down to posterity, will survive\" — why a father writes stories down",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Germānia: terra, caelum, flūmina (1–5, 26, 45)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "germ-1-1",
+     "cite": "Germ. 1, 1",
+     "cells": [
+      "Germ.",
+      "1, 1",
+      "Germānia omnis ā Gallīs Raetīsque et Pannoniīs Rhēnō et Dānubiō flūminibus, ā Sarmatīs Dācīsque mūtuō metū aut montibus sēparātur",
+      "the opening: Germany bounded by Rhine and Danube, by mutual fear and mountains — over a map (Latin Library: *Dānuviō*)",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-1-3",
+     "cite": "Germ. 1, 3",
+     "cells": [
+      "Germ.",
+      "1, 3",
+      "Dānubius mollī et clēmenter ēditō montis Abnobae jugō effūsus plūrēs populōs adit, dōnec in Ponticum mare sex meātibus ērumpat",
+      "\"the Danube, pouring from a gentle ridge, visits many peoples till it bursts into the Black Sea by six mouths\" — on a bridge over the Danube (Latin Library: *Dānuvius*)",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-2-2",
+     "cite": "Germ. 2, 2",
+     "cells": [
+      "Germ.",
+      "2, 2",
+      "quis porrō, praeter perīculum horridī et ignōtī maris, Asiā aut Āfricā aut Ītaliā relictā Germāniam peteret, īnfōrmem terrīs, asperam caelō, trīstem cultū aspectūque nisi sī patria sit?",
+      "\"who would leave Asia, Africa, or Italy for Germany — shapeless land, harsh sky, grim to till and to look at — unless it were his homeland?\" — of a hard climate that is home",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-4-2",
+     "cite": "Germ. 4, 2",
+     "cells": [
+      "Germ.",
+      "4, 2",
+      "trucēs et caeruleī oculī, rutilae comae, magna corpora",
+      "\"fierce blue eyes, red hair, big bodies\"",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-4-3",
+     "cite": "Germ. 4, 3",
+     "cells": [
+      "Germ.",
+      "4, 3",
+      "minimēque sitim aestumque tolerāre, frīgora atque inediam caelō solōve adsuēvērunt",
+      "\"they can't stand thirst and heat at all; cold and hunger their sky and soil have taught them to bear\" — in hot weather",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-5-1",
+     "cite": "Germ. 5, 1",
+     "cells": [
+      "Germ.",
+      "5, 1",
+      "terra etsī aliquantō speciē differt, in ūniversum tamen aut silvīs horrida aut palūdibus foeda, hūmidior quā Galliās, ventōsior quā Nōricum ac Pannoniam aspicit",
+      "\"the land is either bristling with forest or foul with marsh; damper towards Gaul, windier towards Noricum and Pannonia\" — the walk in the woods",
+      ""
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-5-3",
+     "cite": "Germ. 5, 3",
+     "cells": [
+      "Germ.",
+      "5, 3",
+      "argentum et aurum propitiīne an īrātī diī negāverint dubitō",
+      "\"whether the gods denied them silver and gold in kindness or in anger, I can't say\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-5-3--2",
+     "cite": "Germ. 5, 3",
+     "cells": [
+      "Germ.",
+      "5, 3",
+      "quis enim scrūtātus est?",
+      "\"for who has looked?\" — to \"there's nothing in that cupboard\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "germ-26-2",
+     "cite": "Germ. 26, 2",
+     "cells": [
+      "Germ.",
+      "26, 2",
+      "arva per annōs mūtant, et superest ager",
+      "\"they change fields every year, and there's land to spare\"",
+      ""
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-26-3",
+     "cite": "Germ. 26, 3",
+     "cells": [
+      "Germ.",
+      "26, 3",
+      "hiems et vēr et aestās intellēctum ac vocābula habent, autumnī perinde nōmen ac bona ignōrantur",
+      "\"winter, spring, and summer they know and have words for; autumn's name and its gifts are unknown\" — talking of the seasons",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-45-1",
+     "cite": "Germ. 45, 1",
+     "cells": [
+      "Germ.",
+      "45, 1",
+      "trāns Suionas aliud mare, pigrum ac prope immōtum",
+      "\"beyond the Swedes another sea, sluggish and almost motionless\"",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-45-1--2",
+     "cite": "Germ. 45, 1",
+     "cells": [
+      "Germ.",
+      "45, 1",
+      "extrēmus cadentis jam sōlis fulgor in ortūs ēdūrat adeō clārus ut sīdera hebetet; sonum īnsuper ēmergentis audīrī fōrmāsque equōrum et radiōs capitis aspicī persuāsiō adjicit",
+      "\"the last glow of the setting sun lasts till sunrise, so bright it dims the stars; and they believe you can hear the sound of it rising and see its horses and the rays of its head\" — a bedtime story",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "caelum",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-45-2",
+     "cite": "Germ. 45, 2",
+     "cells": [
+      "Germ.",
+      "45, 2",
+      "illūc ūsque et fāma vēra tantum nātūra",
+      "\"that far, and only that far — and the report is true — does nature go\" — the end of the world",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-45-4-5",
+     "cite": "Germ. 45, 4–5",
+     "cells": [
+      "Germ.",
+      "45, 4–5",
+      "ac sōlī omnium sūcinum, quod ipsī glēsum vocant, inter vada atque in ipsō lītore legunt",
+      "\"alone of all peoples they gather amber — their word is *glēsum* — in the shallows and on the beach\" — beach-combing",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-45-5-6",
+     "cite": "Germ. 45, 5–6",
+     "cells": [
+      "Germ.",
+      "45, 5–6",
+      "rude legitur, īnfōrme perfertur, pretiumque mīrantēs accipiunt",
+      "\"it's picked up raw, shipped unworked, and they take the price in wonder\" (Latin Library: *prōfertur*)",
+      ""
+     ],
+     "occ": [
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-45-6",
+     "cite": "Germ. 45, 6",
+     "cells": [
+      "Germ.",
+      "45, 6",
+      "sūcum tamen arborum esse intellegās, quia terrēna quaedam atque etiam volucria animālia plērumque interlūcent",
+      "\"you can tell it's tree sap, because creeping and even flying creatures often show through it\" — the insect in the amber",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-45-8",
+     "cite": "Germ. 45, 8",
+     "cells": [
+      "Germ.",
+      "45, 8",
+      "sī nātūram sūcinī admōtō igne temptēs, in modum taedae accenditur alitque flammam pinguem et olentem",
+      "\"test amber with fire and it burns like a pine torch with a fat, smelly flame\" (Latin Library: *admōtō ignī*)",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "domus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Germānia: domus, vestis, mēnsa (16–17, 22–25)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "germ-16-1-2",
+     "cite": "Germ. 16, 1–2",
+     "cells": [
+      "Germ.",
+      "16, 1–2",
+      "nūllās Germānōrum populīs urbēs habitārī satis nōtum est, nē patī quidem inter sē jūnctās sēdēs. colunt discrētī ac dīversī, ut fōns, ut campus, ut nemus placuit",
+      "\"they live in no cities and won't even have houses joined together; they settle apart, wherever a spring, a field, or a wood took their fancy\" — a village",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-16-2",
+     "cite": "Germ. 16, 2",
+     "cells": [
+      "Germ.",
+      "16, 2",
+      "suam quisque domum spatiō circumdat",
+      "\"each man surrounds his house with open ground\" — the yard, the fence",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-16-3",
+     "cite": "Germ. 16, 3",
+     "cells": [
+      "Germ.",
+      "16, 3",
+      "nē caementōrum quidem apud illōs aut tēgulārum ūsus: māteriā ad omnia ūtuntur īnfōrmī et citrā speciem aut dēlectātiōnem",
+      "\"no mortar, no roof-tiles: they use rough timber for everything, without thought for looks\" — a building site",
+      ""
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-16-4",
+     "cite": "Germ. 16, 4",
+     "cells": [
+      "Germ.",
+      "16, 4",
+      "solent et subterrāneōs specūs aperīre eōsque multō īnsuper fimō onerant, suffugium hiemis et receptāculum frūgibus",
+      "\"they dig cellars and heap dung on top — a refuge in winter and a store for crops\" — the root cellar",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-17-1",
+     "cite": "Germ. 17, 1",
+     "cells": [
+      "Germ.",
+      "17, 1",
+      "tegumen omnibus sagum fībulā aut, sī dēsit, spīnā cōnsertum: cētera intēctī tōtōs diēs jūxtā focum atque ignem agunt",
+      "\"for clothing a cloak pinned with a brooch or, failing that, a thorn; otherwise uncovered, they spend whole days by the hearth and fire\" — a winter Sunday",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "domus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-17-2",
+     "cite": "Germ. 17, 2",
+     "cells": [
+      "Germ.",
+      "17, 2",
+      "gerunt et ferārum pellēs",
+      "\"they also wear the skins of wild beasts\" — the sheepskin coat",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-22-1",
+     "cite": "Germ. 22, 1",
+     "cells": [
+      "Germ.",
+      "22, 1",
+      "statim ē somnō, quem plērumque in diem extrahunt, lavantur, saepius calidā, ut apud quōs plūrimum hiems occupat",
+      "\"straight out of bed — they sleep late — they wash, usually in warm water, as people whose year is mostly winter\" — the morning bath",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-22-1--2",
+     "cite": "Germ. 22, 1",
+     "cells": [
+      "Germ.",
+      "22, 1",
+      "lautī cibum capiunt: sēparātae singulīs sēdēs et sua cuique mēnsa",
+      "\"washed, they eat, each in his own seat at his own table\" — \"my chair!\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-22-4",
+     "cite": "Germ. 22, 4",
+     "cells": [
+      "Germ.",
+      "22, 4",
+      "dēlīberant dum fingere nesciunt, cōnstituunt dum errāre nōn possunt",
+      "\"they deliberate when they can't pretend, and decide when they can't go wrong\" — talk it over at dinner, decide in the morning",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "germ-23-1",
+     "cite": "Germ. 23, 1",
+     "cells": [
+      "Germ.",
+      "23, 1",
+      "pōtuī hūmor ex hordeō aut frūmentō, in quandam similitūdinem vīnī corruptus",
+      "\"for drink, a liquor from barley or wheat, fermented into a sort of wine\" — beer",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-23-1--2",
+     "cite": "Germ. 23, 1",
+     "cells": [
+      "Germ.",
+      "23, 1",
+      "cibī simplicēs, agrestia pōma, recēns fera aut lac concrētum: sine apparātū, sine blandīmentīs expellunt famem",
+      "\"plain food: wild fruit, fresh game, or curdled milk; they drive out hunger without fuss or relish\" — yoghurt",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-24-2",
+     "cite": "Germ. 24, 2",
+     "cells": [
+      "Germ.",
+      "24, 2",
+      "exercitātiō artem parāvit, ars decōrem",
+      "\"practice made skill, and skill grace\" — learning to ride the bike",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "ludus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "germ-24-3",
+     "cite": "Germ. 24, 3",
+     "cells": [
+      "Germ.",
+      "24, 3",
+      "āleam, quod mīrēre, sōbriī inter sēria exercent",
+      "\"dice — surprisingly — they play sober, as serious business\" — the board game that ends in tears",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Germānia: līberī, mātrēs, nūptiae, hospitium (7, 11, 15, 18–21, 27)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "germ-7-1",
+     "cite": "Germ. 7, 1",
+     "cells": [
+      "Germ.",
+      "7, 1",
+      "rēgēs ex nōbilitāte, ducēs ex virtūte sūmunt",
+      "\"kings they choose for birth, leaders for courage\"",
+      ""
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-7-1-2",
+     "cite": "Germ. 7, 1–2",
+     "cells": [
+      "Germ.",
+      "7, 1–2",
+      "ducēs exemplō potius quam imperiō, sī prōmptī, sī cōnspicuī, sī ante aciem agant, admīrātiōne praesunt",
+      "\"leaders lead by example rather than command — by being ready, visible, in front\" — the parent who tidies first",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-7-3-4",
+     "cite": "Germ. 7, 3–4",
+     "cells": [
+      "Germ.",
+      "7, 3–4",
+      "in proximō pignora, unde fēminārum ululātūs audīrī, unde vāgītūs īnfantium",
+      "\"their dear ones close by, where they can hear the women's wailing and the crying of babies\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-7-4",
+     "cite": "Germ. 7, 4",
+     "cells": [
+      "Germ.",
+      "7, 4",
+      "ad mātrēs, ad conjugēs vulnera ferunt; nec illae numerāre et exigere plāgās pavent, cibōsque et hortāmina pugnantibus gestant",
+      "\"they bring their wounds to mothers and wives, who aren't afraid to count and inspect them, and carry food and encouragement to the fighters\" — the grazed knee (Latin Library: *aut exigere*)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-11-2-3",
+     "cite": "Germ. 11, 2–3",
+     "cells": [
+      "Germ.",
+      "11, 2–3",
+      "nec diērum numerum, ut nōs, sed noctium computant. sīc cōnstituunt, sīc condīcunt: nox dūcere diem vidētur",
+      "\"they count not days, as we do, but nights; so they fix dates and appointments: night seems to lead the day\" — \"how many sleeps till the trip?\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-11-3-4",
+     "cite": "Germ. 11, 3–4",
+     "cells": [
+      "Germ.",
+      "11, 3–4",
+      "illud ex lībertāte vitium, quod nōn simul nec ut jussī conveniunt, sed et alter et tertius diēs cūnctātiōne coeuntium absūmitur",
+      "\"the fault of their freedom: they don't assemble together or on command, but a second and third day go in waiting for them to turn up\" — getting everyone out of the door",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-15-1",
+     "cite": "Germ. 15, 1",
+     "cells": [
+      "Germ.",
+      "15, 1",
+      "dēditī somnō cibōque … mīrā dīversitāte nātūrae, cum īdem hominēs sīc ament inertiam et ōderint quiētem",
+      "\"given over to sleep and food — a strange contradiction: the same men love idleness and hate quiet\" — the toddler who won't nap",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-18-2",
+     "cite": "Germ. 18, 2",
+     "cells": [
+      "Germ.",
+      "18, 2",
+      "dōtem nōn uxor marītō, sed uxōrī marītus offert",
+      "\"the dowry is brought not by the wife to the husband but by the husband to the wife\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-19-3",
+     "cite": "Germ. 19, 3",
+     "cells": [
+      "Germ.",
+      "19, 3",
+      "nēmō enim illīc vitia rīdet, nec corrumpere et corrumpī saeculum vocātur",
+      "\"there no one laughs at vice, and corrupting and being corrupted isn't called 'the times'\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-19-5",
+     "cite": "Germ. 19, 5",
+     "cells": [
+      "Germ.",
+      "19, 5",
+      "plūsque ibi bonī mōrēs valent quam alibi bonae lēgēs",
+      "\"good customs count for more there than good laws elsewhere\" — house rules",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "germ-20-1-2",
+     "cite": "Germ. 20, 1–2",
+     "cells": [
+      "Germ.",
+      "20, 1–2",
+      "in omnī domō nūdī ac sordidī in hōs artūs, in haec corpora, quae mīrāmur, excrēscunt. sua quemque māter ūberibus alit, nec ancillīs ac nūtrīcibus dēlēgantur",
+      "\"in every house, naked and dirty, they grow into those limbs and bodies we marvel at; each is nursed by his own mother, not handed to maids and nurses\" — the muddy child after the garden",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-20-2",
+     "cite": "Germ. 20, 2",
+     "cells": [
+      "Germ.",
+      "20, 2",
+      "dominum ac servum nūllīs ēducātiōnis dēliciīs dīgnōscās: inter eadem pecora, in eādem humō dēgunt",
+      "\"you can't tell master from slave by any pampering: they live among the same flocks on the same ground\" — the village children together",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-20-4",
+     "cite": "Germ. 20, 4",
+     "cells": [
+      "Germ.",
+      "20, 4",
+      "sorōrum fīliīs idem apud avunculum quī apud patrem honor",
+      "\"a sister's sons are as dear to their uncle as to their father\" — the uncle (Latin Library: *ad patrem*)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-20-5",
+     "cite": "Germ. 20, 5",
+     "cells": [
+      "Germ.",
+      "20, 5",
+      "quantō plūs propinquōrum, quantō major adfīnium numerus, tantō grātiōsior senectūs",
+      "\"the more kin and in-laws, the more cherished old age\" — a grandmother at the head of the table",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-21-2",
+     "cite": "Germ. 21, 2",
+     "cells": [
+      "Germ.",
+      "21, 2",
+      "convīctibus et hospitiīs nōn alia gēns effūsius indulget. quemcumque mortālium arcēre tēctō nefās habētur; prō fortūnā quisque apparātīs epulīs excipit",
+      "\"no people is more lavish with feasting and hospitality; to turn anyone from your door is a sin; each receives guests with the best his means allow\" — village hospitality",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-21-2-3",
+     "cite": "Germ. 21, 2–3",
+     "cells": [
+      "Germ.",
+      "21, 2–3",
+      "cum dēfēcēre, quī modo hospes fuerat, mōnstrātor hospitiī et comes; proximam domum nōn invītātī adeunt",
+      "\"when the food runs out, the host becomes guide and companion, and they go uninvited to the next house\"",
+      ""
+     ],
+     "occ": [
+      "salutatio",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-21-3",
+     "cite": "Germ. 21, 3",
+     "cells": [
+      "Germ.",
+      "21, 3",
+      "nec interest: parī hūmānitāte accipiuntur. nōtum ignōtumque quantum ad jūs hospitis nēmō discernit",
+      "\"it makes no difference: they're received with equal kindness; as far as a guest's rights go, nobody distinguishes friend from stranger\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-21-3--2",
+     "cite": "Germ. 21, 3",
+     "cells": [
+      "Germ.",
+      "21, 3",
+      "abeuntī, sī quid poposcerit, concēdere mōris; et poscendī in vicem eadem facilitās. gaudent mūneribus, sed nec data imputant nec acceptīs obligantur",
+      "\"a departing guest gets what he asks; the host asks as freely in turn; they love gifts but neither count what they give nor feel bound by what they get\" (*obligāre*, \"to bind, put under an obligation\", gives English *obliged*)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-27-2",
+     "cite": "Germ. 27, 2",
+     "cells": [
+      "Germ.",
+      "27, 2",
+      "lāmenta ac lacrimās cito, dolōrem et trīstitiam tardē pōnunt. fēminīs lūgēre honestum est, virīs meminisse",
+      "\"tears and wailing they put off quickly, grief and sadness slowly; for women it is honourable to mourn, for men to remember\"",
+      ""
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Germānia: ultima septentriōnis (46)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "germ-46-3",
+     "cite": "Germ. 46, 3",
+     "cells": [
+      "Germ.",
+      "46, 3",
+      "Fennīs mīra feritās, foeda paupertās: nōn arma, nōn equī, nōn penātēs; vīctuī herba, vestītuī pellēs, cubīle humus",
+      "the Finns: \"wild, dirt-poor: no arms, no horses, no homes; grass to eat, skins to wear, the ground for a bed\" — camping",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "germ-46-4",
+     "cite": "Germ. 46, 4",
+     "cells": [
+      "Germ.",
+      "46, 4",
+      "nec aliud īnfantibus ferārum imbriumque suffugium quam ut in aliquō rāmōrum nexū contegantur",
+      "\"their babies' only shelter from beasts and rain is a tangle of branches\" — the tree-house",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-46-5-6",
+     "cite": "Germ. 46, 5–6",
+     "cells": [
+      "Germ.",
+      "46, 5–6",
+      "sēcūrī adversus hominēs, sēcūrī adversus deōs rem difficillimam adsecūtī sunt, ut illīs nē vōtō quidem opus esset",
+      "\"safe from men, safe from gods, they have achieved the hardest thing: they don't even need to wish\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "germ-46-6",
+     "cite": "Germ. 46, 6",
+     "cells": [
+      "Germ.",
+      "46, 6",
+      "quod ego ut incompertum in mediō relinquam",
+      "\"which, as unverified, I shall leave open\" — closing a doubtful story",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "fabulae"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dialogus: ēducātiō līberōrum (28–30, 34)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "dial-28-2",
+     "cite": "Dial. 28, 2",
+     "cells": [
+      "Dial.",
+      "28, 2",
+      "nōn inopiā hominum, sed dēsidiā juventūtis et neglegentiā parentum et īnscientiā praecipientium et oblīviōne mōris antīquī",
+      "decline explained: \"not lack of talent, but idle youth, careless parents, ignorant teachers, and forgotten custom\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "dial-28-4",
+     "cite": "Dial. 28, 4",
+     "cells": [
+      "Dial.",
+      "28, 4",
+      "nam prīdem suus cuique fīlius, ex castā parente nātus, nōn in cellulā ēmptae nūtrīcis, sed gremiō ac sinū mātris ēducābātur, cujus praecipua laus erat tuērī domum et īnservīre līberīs",
+      "\"in the old days each man's son was brought up not in the cubby of a hired nurse but in his mother's lap and arms; her chief praise was to keep the house and devote herself to the children\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "dial-28-5",
+     "cite": "Dial. 28, 5",
+     "cells": [
+      "Dial.",
+      "28, 5",
+      "ēligēbātur autem major aliqua nātū propinqua, cujus probātīs spectātīsque mōribus omnis ejusdem familiae subolēs committerētur",
+      "\"an older relative of proven character was chosen, to whom all the children of the family were entrusted\" — a grandmother or an aunt who minds the children",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "dial-28-5-6",
+     "cite": "Dial. 28, 5–6",
+     "cells": [
+      "Dial.",
+      "28, 5–6",
+      "cōram quā neque dīcere fās erat quod turpe dictū, neque facere quod inhonestum factū vidērētur",
+      "\"before whom no one might say anything shameful or do anything unseemly\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "dial-28-6",
+     "cite": "Dial. 28, 6",
+     "cells": [
+      "Dial.",
+      "28, 6",
+      "ac nōn studia modo cūrāsque, sed remissiōnēs etiam lūsūsque puerōrum sānctitāte quādam ac verēcundiā temperābat",
+      "\"she governed not only the children's lessons and duties but their play and games too, with a kind of holiness and modesty\" — a grandmother in the garden",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "dial-28-6-7",
+     "cite": "Dial. 28, 6–7",
+     "cells": [
+      "Dial.",
+      "28, 6–7",
+      "sīc Cornēliam Gracchōrum, sīc Aurēliam Caesaris, sīc Atiam Augustī mātrem praefuisse ēducātiōnibus ac prōdūxisse prīncipēs līberōs accēpimus",
+      "\"so, we are told, Cornelia, Aurelia, and Atia directed the upbringing of the Gracchi, of Caesar, of Augustus\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "dial-28-7",
+     "cite": "Dial. 28, 7",
+     "cells": [
+      "Dial.",
+      "28, 7",
+      "id sōlum ageret, id ūniversum haurīret",
+      "\"that he should do that alone, and drink it in whole\" — one thing at a time",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "dial-29-1",
+     "cite": "Dial. 29, 1",
+     "cells": [
+      "Dial.",
+      "29, 1",
+      "at nunc nātus īnfāns dēlēgātur Graeculae alicui ancillae",
+      "\"but now the newborn is handed over to some little Greek maid\" — the nanny",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "dial-29-1--2",
+     "cite": "Dial. 29, 1",
+     "cells": [
+      "Dial.",
+      "29, 1",
+      "hōrum fābulīs et errōribus et viridēs tenerī statim et rudēs animī imbuuntur; nec quisquam in tōtā domō pēnsī habet, quid cōram īnfante dominō aut dīcat aut faciat",
+      "\"young, soft, raw minds are steeped in their tales and nonsense; and no one in the house cares what he says or does in front of the little master\" — mind what you say in front of the child",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "dial-29-2",
+     "cite": "Dial. 29, 2",
+     "cells": [
+      "Dial.",
+      "29, 2",
+      "quīn etiam ipsī parentēs nōn probitātī neque modestiae parvulōs adsuēfaciunt, sed lascīviae et dicācitātī, per quae paulātim impudentia inrēpit et suī aliēnīque contemptus",
+      "\"the parents themselves train the little ones not in honesty and modesty but in silliness and cheek, through which impudence creeps in, and contempt for self and others\" — laughing at the rude word",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "dial-29-3",
+     "cite": "Dial. 29, 3",
+     "cells": [
+      "Dial.",
+      "29, 3",
+      "quotum quemque inveniēs quī domī quicquam aliud loquātur?",
+      "\"how many will you find who talk about anything else at home?\" — football, phones",
+      ""
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "dial-30-1",
+     "cite": "Dial. 30, 1",
+     "cells": [
+      "Dial.",
+      "30, 1",
+      "trānseō prīma discentium elementa, in quibus et ipsīs parum labōrātur",
+      "\"I pass over the first rudiments of learning — though even those get too little effort\" — the alphabet blocks",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "dial-30-5",
+     "cite": "Dial. 30, 5",
+     "cells": [
+      "Dial.",
+      "30, 5",
+      "ex multā ērudītiōne et plūrimīs artibus et omnium rērum scientiā exundat et exūberat illa admīrābilis ēloquentia",
+      "\"that wonderful eloquence overflows from wide learning, many arts, and knowledge of everything\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "dial-34-1",
+     "cite": "Dial. 34, 1",
+     "cells": [
+      "Dial.",
+      "34, 1",
+      "imbūtus jam domesticā disciplīnā, refertus honestīs studiīs dēdūcēbātur ā patre vel ā propinquīs ad eum ōrātōrem, quī prīncipem in cīvitāte locum obtinēbat",
+      "\"already schooled at home, he was taken by his father or relatives to the leading orator of the day\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "dial-34-2-3",
+     "cite": "Dial. 34, 2–3",
+     "cells": [
+      "Dial.",
+      "34, 2–3",
+      "hunc sectārī, hunc prōsequī, hujus omnibus dictiōnibus interesse … adsuēscēbat … utque sīc dīxerim, pugnāre in proeliō disceret",
+      "\"he got used to following him, attending him, being present at all his speeches — learning, so to speak, to fight in the battle itself\" — a child learning by going along",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "negotium"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dialogus: nemora et lūcī (1, 9, 12–13)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "dial-1-3",
+     "cite": "Dial. 1, 3",
+     "cells": [
+      "Dial.",
+      "1, 3",
+      "ita nōn ingeniō, sed memoriā et recordātiōne opus est",
+      "\"so what's needed isn't talent but memory and recollection\" — for retelling a conversation",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "dial-9-6",
+     "cite": "Dial. 9, 6",
+     "cells": [
+      "Dial.",
+      "9, 6",
+      "in nemora et lūcōs, id est in sōlitūdinem sēcēdendum est",
+      "\"one must withdraw to the woods and groves — that is, to solitude\" — leaving town for the country",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "dial-12-1",
+     "cite": "Dial. 12, 1",
+     "cells": [
+      "Dial.",
+      "12, 1",
+      "nemora vērō et lūcī et sēcrētum ipsum … tantam mihi adferunt voluptātem",
+      "\"the woods and groves and the very seclusion give me such pleasure\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "dial-12-1-2",
+     "cite": "Dial. 12, 1–2",
+     "cells": [
+      "Dial.",
+      "12, 1–2",
+      "sed sēcēdit animus in loca pūra atque innocentia fruiturque sēdibus sacrīs",
+      "\"the mind withdraws into pure and innocent places and enjoys their sacred calm\" — the morning walk",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "dial-13-5",
+     "cite": "Dial. 13, 5",
+     "cells": [
+      "Dial.",
+      "13, 5",
+      "remōtum ā sollicitūdinibus et cūrīs et necessitāte cotīdiē aliquid contrā animum faciendī",
+      "\"far from worries and cares and the need to do something against my inclination every day\" — a day free of work",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "dial-13-6",
+     "cite": "Dial. 13, 6",
+     "cells": [
+      "Dial.",
+      "13, 6",
+      "nec plūs habeam quam quod possim cui velim relinquere",
+      "\"may I have no more than I can leave to whom I choose\"",
+      ""
+     ],
+     "occ": [
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "dial-13-6--2",
+     "cite": "Dial. 13, 6",
+     "cells": [
+      "Dial.",
+      "13, 6",
+      "statuarque tumulō nōn maestus et atrōx, sed hilaris et corōnātus",
+      "\"may my statue on the tomb be not gloomy and grim but cheerful and garlanded\"",
+      ""
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Annālēs et Historiae: sententiae"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ann-i-1",
+     "cite": "Ann. I 1",
+     "cells": [
+      "Ann.",
+      "I 1",
+      "Urbem Rōmam ā prīncipiō rēgēs habuēre",
+      "the first sentence of the Annals — a model opening for any story",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ann-i-1--2",
+     "cite": "Ann. I 1",
+     "cells": [
+      "Ann.",
+      "I 1",
+      "sine īrā et studiō, quōrum causās procul habeō",
+      "\"without anger or partisanship, the causes of which I am far from\" — telling both sides of the squabble",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ann-iii-18",
+     "cite": "Ann. III 18",
+     "cells": [
+      "Ann.",
+      "III 18",
+      "mihi quantō plūra recentium seu veterum revolvō, tantō magis lūdibria rērum mortālium cūnctīs in negōtiīs obversantur",
+      "\"the more I turn over things recent and old, the more the mockery of human affairs meets me everywhere\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ann-iii-55",
+     "cite": "Ann. III 55",
+     "cells": [
+      "Ann.",
+      "III 55",
+      "nisi forte rēbus cūnctīs inest quīdam velut orbis, ut quem ad modum temporum vicēs ita mōrum vertantur",
+      "\"unless perhaps there is a kind of cycle in all things, so that manners turn like the seasons\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ann-iii-55--2",
+     "cite": "Ann. III 55",
+     "cells": [
+      "Ann.",
+      "III 55",
+      "nec omnia apud priōrēs meliōra, sed nostra quoque aetās multa laudis et artium imitanda posterīs tulit",
+      "\"not everything was better in our ancestors' day; our age too has produced much to praise and copy\" — to the grandparents",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ann-iv-18",
+     "cite": "Ann. IV 18",
+     "cells": [
+      "Ann.",
+      "IV 18",
+      "nam beneficia eō ūsque laeta sunt dum videntur exolvī posse: ubi multum antevēnēre prō grātiā odium redditur",
+      "\"favours are welcome as long as they seem repayable; once they far outrun that, hatred is returned for gratitude\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ann-iv-35",
+     "cite": "Ann. IV 35",
+     "cells": [
+      "Ann.",
+      "IV 35",
+      "suum cuique decus posteritās rependit",
+      "\"posterity pays each man the honour due to him\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ann-iv-35--2",
+     "cite": "Ann. IV 35",
+     "cells": [
+      "Ann.",
+      "IV 35",
+      "pūnītīs ingeniīs glīscit auctōritās",
+      "\"punish genius and its authority grows\" — banning the book makes everyone read it",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ann-xiii-3",
+     "cite": "Ann. XIII 3",
+     "cells": [
+      "Ann.",
+      "XIII 3",
+      "adnotābant seniōrēs, quibus ōtiōsum est vetera et praesentia contendere",
+      "\"the old men remarked — they have time to compare past and present —\" — the grandparents' commentary",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ann-xiii-19",
+     "cite": "Ann. XIII 19",
+     "cells": [
+      "Ann.",
+      "XIII 19",
+      "nihil rērum mortālium tam īnstabile ac flūxum est quam fāma potentiae nōn suā vī nīxa",
+      "\"nothing human is so unstable and fleeting as a reputation for power not resting on one's own strength\" (Latin Library *nīxa[e]*)",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "hist-i-1",
+     "cite": "Hist. I 1",
+     "cells": [
+      "Hist.",
+      "I 1",
+      "rārā temporum fēlīcitāte ubi sentīre quae velīs et quae sentiās dīcere licet",
+      "\"the rare happiness of times when you may think what you like and say what you think\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "hist-i-2",
+     "cite": "Hist. I 2",
+     "cells": [
+      "Hist.",
+      "I 2",
+      "opus adgredior opīmum cāsibus, atrōx proeliīs, discors sēditiōnibus, ipsā etiam pāce saevum",
+      "\"I take up a work rich in disasters, grim with battles, torn by mutinies, savage even in peace\" — the mock-epic opening of a day with a small child",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "hist-i-3",
+     "cite": "Hist. I 3",
+     "cells": [
+      "Hist.",
+      "I 3",
+      "nōn tamen adeō virtūtum sterile saeculum ut nōn et bona exempla prōdiderit",
+      "\"yet the age was not so barren of virtue that it produced no good examples\" — the good moments of a bad day",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "hist-i-49",
+     "cite": "Hist. I 49",
+     "cells": [
+      "Hist.",
+      "I 49",
+      "magis extrā vitia quam cum virtūtibus",
+      "\"free from vices rather than possessed of virtues\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "hist-i-49--2",
+     "cite": "Hist. I 49",
+     "cells": [
+      "Hist.",
+      "I 49",
+      "major prīvātō vīsus dum prīvātus fuit, et omnium cōnsēnsū capāx imperiī nisi imperāsset",
+      "\"he seemed greater than a private citizen while he was one, and by universal agreement fit to rule — had he never ruled\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "fabulae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "hist-ii-38",
+     "cite": "Hist. II 38",
+     "cells": [
+      "Hist.",
+      "II 38",
+      "vetus ac jam prīdem īnsita mortālibus potentiae cupīdō",
+      "\"the old, long-rooted human lust for power\" — two children, one toy",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "hist-ii-38--2",
+     "cite": "Hist. II 38",
+     "cells": [
+      "Hist.",
+      "II 38",
+      "sed mē veterum novōrumque mōrum reputātiō longius tulit: nunc ad rērum ōrdinem veniō",
+      "\"but reflecting on old and new ways has carried me too far; now back to the story\" — the Tacitean return from a digression",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "hist-iv-3",
+     "cite": "Hist. IV 3",
+     "cells": [
+      "Hist.",
+      "IV 3",
+      "tantō prōclīvius est injūriae quam beneficiō vicem exolvere, quia grātia onerī, ultiō in quaestū habētur",
+      "\"it's so much easier to repay injury than kindness: gratitude is a burden, revenge a profit\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "hist-iv-6",
+     "cite": "Hist. IV 6",
+     "cells": [
+      "Hist.",
+      "IV 6",
+      "quandō etiam sapientibus cupīdō glōriae novissima exuitur",
+      "\"since even for the wise, love of glory is the last thing shed\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "hist-iv-74",
+     "cite": "Hist. IV 74",
+     "cells": [
+      "Hist.",
+      "IV 74",
+      "quō modō sterilitātem aut nimiōs imbrīs et cētera nātūrae mala, ita luxum vel avāritiam dominantium tolerāte. vitia erunt, dōnec hominēs",
+      "\"bear the excess and greed of rulers as you bear drought, floods, and nature's other ills: there will be vices as long as there are men\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Annālēs et Historiae: puerī, mare, terrae aliēnae, domus"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ann-i-41",
+     "cite": "Ann. I 41",
+     "cells": [
+      "Ann.",
+      "I 41",
+      "quis ille flēbilis sonus? quod tam trīste?",
+      "\"what is that weeping? what's so sad?\" — the cry in the night",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ann-i-41--2",
+     "cite": "Ann. I 41",
+     "cells": [
+      "Ann.",
+      "I 41",
+      "jam īnfāns in castrīs genitus, in contuberniō legiōnum ēductus, quem mīlitārī vocābulō Caligulam appellābant, quia plērumque ad concilianda vulgī studia eō tegmine pedum induēbātur",
+      "little Gaius, \"born in camp, brought up among the legions, whom they called *Caligula*, Little Boot, because he was usually put in soldiers' boots to win the men over\" — the child in wellies",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ann-i-65",
+     "cite": "Ann. I 65",
+     "cells": [
+      "Ann.",
+      "I 65",
+      "nox per dīversa inquiēs",
+      "\"a restless night on both sides\" — teething",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ann-i-65--2",
+     "cite": "Ann. I 65",
+     "cells": [
+      "Ann.",
+      "I 65",
+      "īnsomnēs magis quam pervigilēs",
+      "\"sleepless rather than watchful\" — the parents after the night",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ann-i-69",
+     "cite": "Ann. I 69",
+     "cells": [
+      "Ann.",
+      "I 69",
+      "sed fēmina ingēns animī mūnia ducis per eōs diēs induit",
+      "\"but a woman of great spirit took on the duties of a general in those days\" — the mother in charge",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ann-i-70",
+     "cite": "Ann. I 70",
+     "cells": [
+      "Ann.",
+      "I 70",
+      "eadem fretō lītorī campīs faciēs, neque discernī poterant incerta ab solidīs, brevia ā profundīs",
+      "the tide comes in: \"sea, shore, and fields looked the same; you couldn't tell firm ground from soft, shallows from deeps\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ann-ii-23",
+     "cite": "Ann. II 23",
+     "cells": [
+      "Ann.",
+      "II 23",
+      "ac prīmō placidum aequor mīlle nāvium rēmīs strepere aut vēlīs inpellī: mox ātrō nūbium globō effūsa grandō",
+      "\"at first the calm sea roared with oars or filled the sails; then a black mass of cloud poured out hail\" — the squall on the beach",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ann-ii-24",
+     "cite": "Ann. II 24",
+     "cells": [
+      "Ann.",
+      "II 24",
+      "quantō violentior cēterō marī Ōceanus et truculentia caelī praestat Germānia",
+      "\"as the Ocean is wilder than other seas and Germany outdoes other lands in savage weather\"",
+      ""
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ann-ii-24--2",
+     "cite": "Ann. II 24",
+     "cells": [
+      "Ann.",
+      "II 24",
+      "ut quis ex longinquō revēnerat, mīrācula narrābant, vim turbinum et inaudītās volucrīs, mōnstra maris, ambiguās hominum et bēluārum fōrmās, vīsa sīve ex metū crēdita",
+      "\"whoever came back from far away told wonders: whirlwinds, unheard-of birds, sea monsters, shapes half man half beast — seen, or believed out of fear\" — the traveller's tale",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ann-ii-41",
+     "cite": "Ann. II 41",
+     "cells": [
+      "Ann.",
+      "II 41",
+      "augēbat intuentium vīsūs eximia ipsīus speciēs currusque quīnque līberīs onustus",
+      "Germanicus' triumph: \"what caught the eye was his own fine looks and the chariot loaded with his five children\" — the family car on the way to the beach",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ann-ii-59",
+     "cite": "Ann. II 59",
+     "cells": [
+      "Ann.",
+      "II 59",
+      "Germānicus Aegyptum proficīscitur cognōscendae antīquitātis",
+      "\"Germanicus sets out for Egypt to see the antiquities\" — the holiday",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ann-ii-59--2",
+     "cite": "Ann. II 59",
+     "cells": [
+      "Ann.",
+      "II 59",
+      "pedibus intēctīs et parī cum Graecīs amictū",
+      "\"bare-footed and dressed like the Greeks\" — dressing as the locals do",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ann-ii-61",
+     "cite": "Ann. II 61",
+     "cells": [
+      "Ann.",
+      "II 61",
+      "Memnonis saxea effigiēs, ubi radiīs sōlis icta est, vōcālem sonum reddēns",
+      "\"the stone statue of Memnon that gives out a voice when the sun's rays strike it\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ann-iv-67",
+     "cite": "Ann. IV 67",
+     "cells": [
+      "Ann.",
+      "IV 67",
+      "caelī temperiēs hieme mītis objectū montis quō saeva ventōrum arcentur; aestās in favōnium obversa et apertō circum pelagō peramoena",
+      "Capri: \"mild in winter, the mountain keeping off the cruel winds; in summer it faces the west wind, with open sea all round, delightful\"",
+      ""
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ann-vi-28",
+     "cite": "Ann. VI 28",
+     "cells": [
+      "Ann.",
+      "VI 28",
+      "post longum saeculōrum ambitum avis phoenīx in Aegyptum vēnit",
+      "\"after a long cycle of ages the phoenix came to Egypt\" — a bedtime story",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ann-vi-28--2",
+     "cite": "Ann. VI 28",
+     "cells": [
+      "Ann.",
+      "VI 28",
+      "sacrum Sōlī id animal et ōre ac distīnctū pinnārum ā cēterīs avibus dīversum",
+      "\"a bird sacred to the Sun, different from all others in its beak and the markings of its feathers\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ann-xiii-3--2",
+     "cite": "Ann. XIII 3",
+     "cells": [
+      "Ann.",
+      "XIII 3",
+      "Nerō puerīlibus statim annīs vīvidum animum in alia dētorsit: caelāre pingere, cantūs aut regimen equōrum exercēre",
+      "\"from boyhood Nero turned his lively mind elsewhere: engraving, painting, singing, driving horses\" — the hobbies",
+      ""
+     ],
+     "occ": [
+      "ludus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ann-xv-43",
+     "cite": "Ann. XV 43",
+     "cells": [
+      "Ann.",
+      "XV 43",
+      "aedificiaque ipsa certā suī parte sine trabibus saxō Gabīnō Albānōve solidārentur, quod is lapis ignibus impervius est",
+      "the new building code: \"part of each house to be built without beams, in Gabine or Alban stone, which fire can't get through\"",
+      ""
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ann-xv-43--2",
+     "cite": "Ann. XV 43",
+     "cells": [
+      "Ann.",
+      "XV 43",
+      "nec commūniōne parietum, sed propriīs quaeque mūrīs ambīrentur",
+      "\"no party walls: each house enclosed by its own walls\" — the detached house",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ann-xv-43--3",
+     "cite": "Ann. XV 43",
+     "cells": [
+      "Ann.",
+      "XV 43",
+      "erant tamen quī crēderent veterem illam fōrmam salūbritātī magis condūxisse … at nunc patulam lātitūdinem et nūllā umbrā dēfēnsam graviōre aestū ārdēscere",
+      "\"some thought the old narrow streets healthier; now the wide open spaces, with no shade, bake in the heat\" — why one plants trees for shade",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "caelum"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Brevitās Tacitea: how the pointed remark is built"
+  },
+  {
+   "type": "prose",
+   "md": "For closing a paragraph of Ciceronian narrative with a Tacitean edge. Every example is verified in place."
+  },
+  {
+   "type": "prose",
+   "md": "- **Antithesis in two matched members, verbs at the end:** ita singulī pugnant, ūniversī vincuntur (Agr. 12, 2);\ndēlīberant dum fingere nesciunt, cōnstituunt dum errāre nōn possunt (Germ. 22, 4).\n- **Nominal sentence, no *est*:** caelum crēbrīs imbribus ac nebulīs foedum (Agr. 12, 3);\nFennīs mīra feritās, foeda paupertās (Germ. 46, 3).\n- **Asyndetic triad:** auferre trucīdāre rapere (Agr. 30, 7).\n- **Chiasmus of pairs with the adverbs crossed:** lāmenta ac lacrimās cito, dolōrem et trīstitiam tardē pōnunt (Germ. 27, 2).\n- ***Magis … quam* correcting the obvious word:** īnsomnēs magis quam pervigilēs (Ann. I 65);\nmagis extrā vitia quam cum virtūtibus (Hist. I 49).\n- **Paradox with *nisi*:** capāx imperiī nisi imperāsset (Hist. I 49).\n- ***Quantō … tantō*:** quantō plūs propinquōrum, quantō major adfīnium numerus, tantō grātiōsior senectūs (Germ. 20, 5).\n- **The general truth as last word:** proprium hūmānī ingeniī est ōdisse quem laeserīs (Agr. 42, 4);\nvitia erunt, dōnec hominēs (Hist. IV 74).\n- ***Jam … nōndum*:** jam domitī ut pāreant, nōndum ut serviant (Agr. 13, 1).\n- **Back from a digression:** sed mē veterum novōrumque mōrum reputātiō longius tulit: nunc ad rērum ōrdinem veniō (Hist. II 38);\nquod ego ut incompertum in mediō relinquam (Germ. 46, 6)."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The twenty most useful:"
+  },
+  {
+   "type": "prose",
+   "md": "1. in omnī domō nūdī ac sordidī in hōs artūs, in haec corpora, quae mīrāmur, excrēscunt (Germ. 20, 1)\n2. nox dūcere diem vidētur (Germ. 11, 3)\n3. caelum crēbrīs imbribus ac nebulīs foedum; asperitās frīgorum abest (Agr. 12, 3)\n4. ubi sōlitūdinem faciunt, pācem appellant (Agr. 30, 7)\n5. omne ignōtum prō magnificō est (Agr. 30, 4)\n6. jam domitī ut pāreant, nōndum ut serviant (Agr. 13, 1)\n7. ita singulī pugnant, ūniversī vincuntur (Agr. 12, 2)\n8. nunc dēmum redit animus (Agr. 3, 1)\n9. invīsa prīmō dēsidia postrēmō amātur (Agr. 3, 1)\n10. nec quisquam in tōtā domō pēnsī habet, quid cōram īnfante dominō aut dīcat aut faciat (Dial. 29, 1)\n11. nōtum ignōtumque quantum ad jūs hospitis nēmō discernit (Germ. 21, 3)\n12. gaudent mūneribus, sed nec data imputant nec acceptīs obligantur (Germ. 21, 3)\n13. sēparātae singulīs sēdēs et sua cuique mēnsa (Germ. 22, 1)\n14. cum īdem hominēs sīc ament inertiam et ōderint quiētem (Germ. 15, 1)\n15. ducēs exemplō potius quam imperiō (Germ. 7, 1)\n16. plūsque ibi bonī mōrēs valent quam alibi bonae lēgēs (Germ. 19, 5)\n17. sine īrā et studiō (Ann. I 1)\n18. quis ille flēbilis sonus? quod tam trīste? (Ann. I 41)\n19. īnsomnēs magis quam pervigilēs (Ann. I 65)\n20. Agricola posteritātī narrātus et trāditus superstes erit (Agr. 46, 4)"
+  }
+ ]
+}

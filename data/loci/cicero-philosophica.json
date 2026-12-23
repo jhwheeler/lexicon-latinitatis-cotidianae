@@ -1,0 +1,4558 @@
+{
+ "slug": "cicero-philosophica",
+ "title": "Locī ex Cicerōnis philosophicīs — Catō major, Laelius, Dē officiīs, Tusculānae, Dē fīnibus",
+ "rows": 270,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, or quoted and alluded to in telling a story. Cited as \"(Sen. 24)\", \"(Amic. 64)\" — section; \"(Off. I 22)\", \"(Tusc. V 97)\", \"(Fin. V 42)\" — book, section."
+  },
+  {
+   "type": "prose",
+   "md": "**Why the dialogues are good for conversation.** The philosophical works are staged conversations, and Cicero sets them in houses and gardens: old Cato talking to two young men at home (*Catō major*), Laelius on the garden seat with his sons-in-law (*Laelius*), friends strolling through the Academy in the afternoon (*Dē fīnibus* V), a holiday at the villa (*Tusculānae*). So they are full of the things people say aloud: proverbs (*parēs cum paribus facillimē congregantur*; *multōs modiōs salis simul edendōs esse*; *ācta agimus*), short exclamations (*dī meliōra!*), anecdotes in the first person (*redeuntem ā cēnā senem saepe vidēbam puer*), and a ready store of one-line *sententiae* (*amīcus certus in rē incertā cernitur*; *nōn nōbīs sōlum nātī sumus*; *patria est, ubicumque est bene*). *Dē officiīs* is a father writing to his son and ends *habēs ā patre mūnus, Mārce fīlī*. It also has the small duties of the household: take turns in conversation (I 134), stop a game at the right moment (I 135), don't dawdle or rush in the street (I 131), return a loan with something extra (I 48), let anyone draw water and take a light from your fire (I 52). *Dē fīnibus* V has the best surviving Roman description of small children. They try to stand, want to know everyone's name, can't keep still, are carried away by a parade, cry when they lose, and long to be praised (V 42, 48, 55, 61). Few classical texts are as useful to someone bringing up a small child."
+  },
+  {
+   "type": "prose",
+   "md": "**Why they are good for a storyteller.** For stories told in the register of Cicero, Pliny, or Livy, these works offer three things. First, the anecdote told as a single period: Canius and the fishermen of Syracuse (Off. III 58–59), Archimedes' tomb found in the brambles (Tusc. V 64–65), Damocles and the sword (Tusc. V 61–62), the old man given a seat by the Spartans (Sen. 63). Second, the *sententia* that rounds off an episode (*tanta vīs admonitiōnis inest in locīs*; *quācumque enim ingredimur, in aliquā historiā vestīgium pōnimus*). Third, the seasons read as the ages of life (Sen. 70–71: spring is youth; ripe apples fall of themselves). *Catō major* is central to this collection. Its speaker is eighty-four, talks about gardening, memory, guests, and the pleasures of old age, and names Masinissa, still bareheaded in the rain at ninety (Sen. 34). It is the natural voice for writing about old age."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every phrase was checked by script, not from memory, against the Latin Library text via the CLTK mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/senectute.txt, amic.txt, off1–3.txt, tusc1–5.txt, fin1–5.txt). The script stripped macrons, normalised *u/v* and *i/j*, treated assimilation spellings as identical (*adf-/aff-*, *inm-/imm-*, *conl-/coll-*, *exs-/ex-*, *quum/cum*, *quicq-/quidq-*), and searched each stretch between ellipses in the cited book. One line from *Dē nātūrā deōrum* (ND I 97, Ennius on the ape) was checked against the Latin Library text, nd1.txt. Section numbers come from the Perseus TEI texts (canonical-latinLit phi0474.phi048, 049, 051, 052, 055), with the Latin Library's section markers as a cross-check. Where the two readings differ, the Latin Library reading is printed and a real difference is noted in the row. Misprints of the Latin Library copy (*perduxise*, *coviviis*, *voluptatam*, *accurisse*, *0 vitae*, *lnmissi*) are corrected or left out. The Latin Library lacks the verse *ō domus antīqua* at Off. I 139, so it is not quoted. Macrons are spelling: full, with hidden quantities per Lewis & Short and Bennett. Examples: *āctus, lēctus, rēctus, frūctus, jūnctus, tāctus, cōnsul, īnfāns, quīntus, quārtus, pūrgō*; *-ēscō* inchoatives (*senēscō, adulēscēns, crēscō, quiēscō*); perfect subjunctive *-erīs* is kept distinct from future perfect *-eris*. *magnus, maximus, firmus* are unmarked as in Lewis; *penus, penārius* have a short *e* as in L&S; *pōtiō* has a long *ō*. ✓ in the Parvulīs column = natural to say to or with a small child. Three rows come from outside these five works, since there is no collection for Cicero's rhetorical works or speeches: *dē Ōr.* II 22 (two rows, in the *Dē officiīs* II table beside Scipio's leisure, Off. III 1) and *Mur.* 13 (in the *convīvium* table), checked word for word against the Latin Library texts (*dē Ōrātōre* II, *prō Mūrēnā*)."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Catō major dē senectūte I — onus et levāmen (§§ 2–38)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sen-2",
+     "cite": "Sen. 2",
+     "cells": [
+      "Sen.",
+      "2",
+      "mihi quidem ita jūcunda hujus librī cōnfectiō fuit, ut nōn modo omnīs absterserit senectūtis molestiās, sed effēcerit mollem etiam et jūcundam senectūtem",
+      "\"writing this book was so pleasant it wiped away the troubles of age and made old age soft and sweet\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-4",
+     "cite": "Sen. 4",
+     "cells": [
+      "Sen.",
+      "4",
+      "quibus enim nihil est in ipsīs opis ad bene beātēque vīvendum, eīs omnis aetās gravis est",
+      "\"for those with nothing inside them to live well on, every age is heavy\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-4--2",
+     "cite": "Sen. 4",
+     "cells": [
+      "Sen.",
+      "4",
+      "quam ut adipīscantur omnēs optant, eandem accūsant adeptam",
+      "old age: \"everyone wishes to reach it, and complains once they have\" — at a birthday",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-5",
+     "cite": "Sen. 5",
+     "cells": [
+      "Sen.",
+      "5",
+      "nātūram optimam ducem tamquam deum sequimur eīque pārēmus",
+      "\"we follow nature, the best guide, as a god, and obey her\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-5--2",
+     "cite": "Sen. 5",
+     "cells": [
+      "Sen.",
+      "5",
+      "tamquam in arborum bācīs terraeque frūctibus mātūritāte tempestīvā quasi viētum et cadūcum",
+      "\"as with berries on trees and fruits of the earth: in their ripe season, wrinkled and ready to drop\" — windfalls in the orchard",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-5--3",
+     "cite": "Sen. 5",
+     "cells": [
+      "Sen.",
+      "5",
+      "quid est enim aliud Gigantum modō bellāre cum dīs nisi nātūrae repugnāre?",
+      "\"what is fighting nature but warring with the gods like the Giants?\" — on fighting sleep",
+      ""
+     ],
+     "occ": [
+      "vesper",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-6",
+     "cite": "Sen. 6",
+     "cells": [
+      "Sen.",
+      "6",
+      "tamquam longam aliquam viam cōnfēcerīs, quam nōbīs quoque ingrediundum sit, istūc, quō pervēnistī, vidēre quāle sit",
+      "\"since you've walked a long road we too must take, tell us what it's like where you've arrived\" — asking an old person",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-7",
+     "cite": "Sen. 7",
+     "cells": [
+      "Sen.",
+      "7",
+      "parēs autem vetere prōverbiō cum paribus facillimē congregantur",
+      "\"birds of a feather flock together\" — children finding playmates their own age",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-7--2",
+     "cite": "Sen. 7",
+     "cells": [
+      "Sen.",
+      "7",
+      "moderātī enim et nec difficilēs nec inhūmānī senēs tolerābilem senectūtem agunt",
+      "\"old people who are moderate, easy, and kind have a bearable old age\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-10",
+     "cite": "Sen. 10",
+     "cells": [
+      "Sen.",
+      "10",
+      "ūnus homō nōbīs cūnctandō restituit rem",
+      "Ennius on Fabius: \"one man saved the state by waiting\" — the virtue of patience",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-10--2",
+     "cite": "Sen. 10",
+     "cells": [
+      "Sen.",
+      "10",
+      "erat enim in illō virō cōmitāte condīta gravitās, nec senectūs mōrēs mūtāverat",
+      "\"in him gravity was seasoned with kindness, and age had not changed his ways\" — of an old friend",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-11",
+     "cite": "Sen. 11",
+     "cells": [
+      "Sen.",
+      "11",
+      "'certē,' inquit rīdēns, 'nam nisi tū āmīsissēs, numquam recēpissem'",
+      "Fabius, laughing: \"of course — if you hadn't lost it, I'd never have got it back\" — the lost toy found by someone else",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-13",
+     "cite": "Sen. 13",
+     "cells": [
+      "Sen.",
+      "13",
+      "'nihil habeō,' inquit, 'quod accūsem senectūtem'",
+      "Gorgias at 107: \"I have nothing to blame old age for\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-14",
+     "cite": "Sen. 14",
+     "cells": [
+      "Sen.",
+      "14",
+      "sīcut fortis equus, spatiō quī saepe suprēmō vīcit Olympia, nunc seniō cōnfectus quiēscit",
+      "Ennius: \"like a brave horse that often won at Olympia on the last lap, now rests, spent with age\" — the old horse in the field",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-17",
+     "cite": "Sen. 17",
+     "cells": [
+      "Sen.",
+      "17",
+      "similēsque sunt ut sī quī gubernātōrem in nāvigandō nihil agere dīcant, cum aliī mālōs scandant, aliī per forōs cursent, aliī sentīnam exhauriant, ille autem clāvum tenēns quiētus sedeat in puppī",
+      "\"as if one said the helmsman does nothing: others climb the masts, run along the gangways, bail the bilge, while he sits quietly at the stern holding the tiller\" — the one who directs the work (the Perseus text omits *autem*)",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-17--2",
+     "cite": "Sen. 17",
+     "cells": [
+      "Sen.",
+      "17",
+      "nōn vīribus aut vēlōcitāte aut celeritāte corporum rēs magnae geruntur, sed cōnsiliō, auctōritāte, sententiā",
+      "\"great things are done not by strength or speed, but by counsel, authority, judgement\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-20",
+     "cite": "Sen. 20",
+     "cells": [
+      "Sen.",
+      "20",
+      "temeritās est vidēlicet flōrentis aetātis, prūdentia senēscentis",
+      "\"rashness belongs to the flowering age, good sense to the ageing\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-21",
+     "cite": "Sen. 21",
+     "cells": [
+      "Sen.",
+      "21",
+      "at memoria minuitur. crēdō, nisi eam exerceās",
+      "\"but memory fades.\" — \"yes, if you don't exercise it\" — memory games",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-21--2",
+     "cite": "Sen. 21",
+     "cells": [
+      "Sen.",
+      "21",
+      "nec vērō quemquam senem audīvī oblītum quō locō thēsaurum obruisset",
+      "\"I never heard of an old man who forgot where he'd buried his treasure\" — hiding things in the garden",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-21--3",
+     "cite": "Sen. 21",
+     "cells": [
+      "Sen.",
+      "21",
+      "omnia quae cūrant meminērunt",
+      "\"they remember everything they care about\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-22",
+     "cite": "Sen. 22",
+     "cells": [
+      "Sen.",
+      "22",
+      "manent ingenia senibus, modo permaneat studium et industria",
+      "\"the old keep their wits, so long as they keep their interest and their diligence\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-24",
+     "cite": "Sen. 24",
+     "cells": [
+      "Sen.",
+      "24",
+      "nēmō enim est tam senex quī sē annum nōn putet posse vīvere",
+      "\"no one is so old he doesn't think he can live another year\" — an old person sowing for next summer",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-24--2",
+     "cite": "Sen. 24",
+     "cells": [
+      "Sen.",
+      "24",
+      "serit arborēs quae alterī saeclō prōsint",
+      "Caecilius Statius: \"he plants trees to benefit the next generation\" — planting a tree (also Tusc. I 31)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-25",
+     "cite": "Sen. 25",
+     "cells": [
+      "Sen.",
+      "25",
+      "nec vērō dubitat agricola, quamvīs sit senex, quaerentī cui serat respondēre: 'dīs immortālibus, quī mē nōn accipere modo haec ā majōribus voluērunt, sed etiam posterīs prōdere'",
+      "the old farmer, asked \"whom are you planting for?\": \"for the immortal gods, who willed that I not only receive these things from my forebears but hand them on\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-26",
+     "cite": "Sen. 26",
+     "cells": [
+      "Sen.",
+      "26",
+      "ut enim adulēscentibus bonā indole praeditīs sapientēs senēs dēlectantur … sīc adulēscentēs senum praeceptīs gaudent",
+      "\"as wise old people delight in good young ones, so the young delight in the old people's teaching\" — old and young together",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-26--2",
+     "cite": "Sen. 26",
+     "cells": [
+      "Sen.",
+      "26",
+      "senectūs nōn modo languida atque iners nōn sit, vērum etiam sit operōsa et semper agēns aliquid et mōliēns",
+      "\"old age is not sluggish or idle, but busy, always doing and building something\" — of a busy old person",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-26--3",
+     "cite": "Sen. 26",
+     "cells": [
+      "Sen.",
+      "26",
+      "quī sē cotīdiē aliquid addiscentem dīcit senem fierī",
+      "Solon \"says he grows old learning something new every day\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-26--4",
+     "cite": "Sen. 26",
+     "cells": [
+      "Sen.",
+      "26",
+      "et ego fēcī quī litterās Graecās senex didicī",
+      "\"so did I, who learned Greek as an old man\" — Latin at any age",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-27",
+     "cite": "Sen. 27",
+     "cells": [
+      "Sen.",
+      "27",
+      "quod est, eō decet ūtī et quicquid agās agere prō vīribus",
+      "\"use what you have, and whatever you do, do it as your strength allows\" (the Perseus text has *agis*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-27--2",
+     "cite": "Sen. 27",
+     "cells": [
+      "Sen.",
+      "27",
+      "'at hī quidem mortuī jam sunt'",
+      "old Milo, looking at his arms: \"but these are dead now\" (comic)",
+      ""
+     ],
+     "occ": [
+      "corpus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-28",
+     "cite": "Sen. 28",
+     "cells": [
+      "Sen.",
+      "28",
+      "est decōrus senī sermō quiētus et remissus",
+      "\"calm, relaxed talk becomes an old person\"",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-28--2",
+     "cite": "Sen. 28",
+     "cells": [
+      "Sen.",
+      "28",
+      "quid enim est jūcundius senectūte stīpātā studiīs juventūtis?",
+      "\"what is sweeter than old age surrounded by eager young people?\" — a grandparent among the children",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-31",
+     "cite": "Sen. 31",
+     "cells": [
+      "Sen.",
+      "31",
+      "ex ejus linguā melle dulcior fluēbat ōrātiō",
+      "Homer on Nestor: \"speech sweeter than honey flowed from his tongue\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-32",
+     "cite": "Sen. 32",
+     "cells": [
+      "Sen.",
+      "32",
+      "quārtum agō annum et octōgēsimum",
+      "\"I'm in my eighty-fourth year\" — saying one's age (change the ordinals to suit)",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-32--2",
+     "cite": "Sen. 32",
+     "cells": [
+      "Sen.",
+      "32",
+      "itaque nēmō adhūc convenīre mē voluit, cui fuerim occupātus",
+      "\"so far no one who wanted to see me found me busy\" — always time for a visitor",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-33",
+     "cite": "Sen. 33",
+     "cells": [
+      "Sen.",
+      "33",
+      "moderātiō modo vīrium adsit, et tantum quantum potest quisque nītātur",
+      "\"only use your strength with measure, and let each strive as much as he can\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-33--2",
+     "cite": "Sen. 33",
+     "cells": [
+      "Sen.",
+      "33",
+      "istō bonō ūtāre, dum adsit; cum absit, nē requīrās",
+      "\"enjoy it while you have it; when it's gone, don't pine for it\" — when the treat is finished",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-33--3",
+     "cite": "Sen. 33",
+     "cells": [
+      "Sen.",
+      "33",
+      "cursus est certus aetātis et ūna via nātūrae eaque simplex, suaque cuique partī aetātis tempestīvitās est data",
+      "\"life runs a fixed course on nature's one simple road, and each part of life has its own season\"",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-33--4",
+     "cite": "Sen. 33",
+     "cells": [
+      "Sen.",
+      "33",
+      "ut et īnfirmitās puerōrum et ferōcitās juvenum et gravitās jam cōnstantis aetātis et senectūtis mātūritās nātūrāle quiddam habeat, quod suō tempore percipī dēbeat",
+      "the weakness of children, the fire of youth, the gravity of middle age, the ripeness of old age — each natural, each to be gathered in its time (the Perseus text has *habet*)",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-34",
+     "cite": "Sen. 34",
+     "cells": [
+      "Sen.",
+      "34",
+      "Masinissa … hodiē nōnāgintā nātus annōs; cum ingressus iter pedibus sit, in equum omnīnō nōn ascendere; cum autem equō, ex equō nōn dēscendere; nūllō imbrī, nūllō frīgore addūcī ut capite opertō sit",
+      "Masinissa at ninety: if he sets out on foot, he won't mount; if on horseback, he won't dismount; no rain or cold makes him cover his head — of a hardy old person, out in all weathers",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-36",
+     "cite": "Sen. 36",
+     "cells": [
+      "Sen.",
+      "36",
+      "habenda ratiō valētūdinis, ūtendum exercitātiōnibus modicīs, tantum cibī et pōtiōnis adhibendum ut reficiantur vīrēs, nōn opprimantur",
+      "\"look after your health; take moderate exercise; eat and drink enough to restore strength, not to crush it\" — at table",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-36--2",
+     "cite": "Sen. 36",
+     "cells": [
+      "Sen.",
+      "36",
+      "nisi tamquam lūminī oleum īnstillēs, exstinguuntur senectūte",
+      "the mind, \"unless you drip oil into it like a lamp, goes out with age\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-37",
+     "cite": "Sen. 37",
+     "cells": [
+      "Sen.",
+      "37",
+      "quattuor rōbustōs fīliōs, quīnque fīliās, tantam domum, tantās clientēlās Appius regēbat et caecus et senex",
+      "\"four strong sons, five daughters, so great a household, so many clients — and Appius ran it all, blind and old\"",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-37--2",
+     "cite": "Sen. 37",
+     "cells": [
+      "Sen.",
+      "37",
+      "metuēbant servī, verēbantur līberī, cārum omnēs habēbant",
+      "\"the slaves feared him, the children revered him, everyone held him dear\"",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-38",
+     "cite": "Sen. 38",
+     "cells": [
+      "Sen.",
+      "38",
+      "ut enim adulēscentem in quō est senīle aliquid, sīc senem in quō est aliquid adulēscentis probō",
+      "\"I like a young man with something of the old in him, and an old man with something of the young\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-38--2",
+     "cite": "Sen. 38",
+     "cells": [
+      "Sen.",
+      "38",
+      "quod quī sequitur, corpore senex esse poterit, animō numquam erit",
+      "\"whoever follows this may be old in body, never in mind\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-38--3",
+     "cite": "Sen. 38",
+     "cells": [
+      "Sen.",
+      "38",
+      "quid quōque diē dīxerim, audierim, ēgerim, commemorō vesperī",
+      "the Pythagorean memory drill: \"each evening I go over what I said, heard, and did that day\" — the bedtime review of the day",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-38--4",
+     "cite": "Sen. 38",
+     "cells": [
+      "Sen.",
+      "38",
+      "ita sēnsim sine sēnsū aetās senēscit nec subitō frangitur, sed diūturnitāte exstinguitur",
+      "\"so life grows old little by little, unnoticed; it doesn't snap, it slowly fades out\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Catō major dē senectūte II — convīvium, hortus, auctōritās (§§ 44–66)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sen-44",
+     "cite": "Sen. 44",
+     "cells": [
+      "Sen.",
+      "44",
+      "dīvīnē enim Platō 'ēscam malōrum' appellat … quod eā vidēlicet hominēs capiantur ut piscēs",
+      "\"Plato divinely calls pleasure 'the bait of evils', because men are caught by it like fish\" — fishing",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-44--2",
+     "cite": "Sen. 44",
+     "cells": [
+      "Sen.",
+      "44",
+      "quamquam immoderātīs epulīs caret senectūs, modicīs tamen convīviīs dēlectārī potest",
+      "\"though old age goes without lavish feasts, it can enjoy modest dinners\"",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-44--3",
+     "cite": "Sen. 44",
+     "cells": [
+      "Sen.",
+      "44",
+      "C. Duellium … redeuntem ā cēnā senem saepe vidēbam puer; dēlectābātur cēreō fūnālī et tībīcine",
+      "\"as a boy I often saw old Duilius coming home from dinner; he loved his wax torch and his piper\" — the walk home by lantern",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-45",
+     "cite": "Sen. 45",
+     "cells": [
+      "Sen.",
+      "45",
+      "bene enim majōrēs accubitiōnem epulārem amīcōrum, quia vītae conjūnctiōnem habēret, convīvium nōmināvērunt",
+      "\"our ancestors rightly called friends' dining together *con-vīvium*, because it joins lives\"",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-46",
+     "cite": "Sen. 46",
+     "cells": [
+      "Sen.",
+      "46",
+      "habeōque senectūtī magnam grātiam, quae mihi sermōnis aviditātem auxit, pōtiōnis et cibī sustulit",
+      "\"I'm grateful to old age: it has increased my appetite for talk and taken away my appetite for food and drink\"",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-46--2",
+     "cite": "Sen. 46",
+     "cells": [
+      "Sen.",
+      "46",
+      "et pōcula, sīcut in Symposiō Xenophontis est, minūta atque rōrantia, et refrīgerātiō aestāte et vicissim aut sōl aut ignis hībernus",
+      "\"small cups, dewy with wine as in Xenophon's Symposium; coolness in summer, and in turn sun or a winter fire\" — the seasons of the table",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-46--3",
+     "cite": "Sen. 46",
+     "cells": [
+      "Sen.",
+      "46",
+      "convīviumque vīcīnōrum cotīdiē compleō, quod ad multam noctem quam maximē possumus variō sermōne prōdūcimus",
+      "\"every day I fill my table with neighbours, and we stretch the evening far into the night with every kind of talk\" — long evenings with neighbours",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "amicitia",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mur-13",
+     "cite": "Mur. 13",
+     "cells": [
+      "Mur.",
+      "13",
+      "Nēmō enim ferē saltat sōbrius, nisi forte īnsānit, neque in sōlitūdine neque in convīviō moderātō atque honestō",
+      "Cicero defending Murena against the charge of being a dancer: \"hardly anyone dances sober, unless he happens to be mad, neither alone nor at a decent, moderate dinner\" — of dancing, said with a smile",
+      ""
+     ],
+     "occ": [
+      "ludus",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-47",
+     "cite": "Sen. 47",
+     "cells": [
+      "Sen.",
+      "47",
+      "nihil autem est molestum quod nōn dēsīderēs",
+      "\"nothing you don't miss is a hardship\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-47--2",
+     "cite": "Sen. 47",
+     "cells": [
+      "Sen.",
+      "47",
+      "'dī meliōra!' inquit",
+      "Sophocles: \"heaven forbid!\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-49",
+     "cite": "Sen. 49",
+     "cells": [
+      "Sen.",
+      "49",
+      "sēcum esse sēcumque, ut dīcitur, vīvere",
+      "\"to be with oneself and, as they say, live with oneself\"",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-49--2",
+     "cite": "Sen. 49",
+     "cells": [
+      "Sen.",
+      "49",
+      "sī vērō habet aliquod tamquam pābulum studī atque doctrīnae, nihil est ōtiōsā senectūte jūcundius",
+      "\"if it has some fodder of study and learning, nothing is pleasanter than a leisured old age\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-49--3",
+     "cite": "Sen. 49",
+     "cells": [
+      "Sen.",
+      "49",
+      "quotiēns illum lūx noctū aliquid dēscrībere ingressum, quotiēns nox oppressit, cum māne coepisset!",
+      "Gallus: \"how often dawn surprised him at a drawing begun at night, how often night at one begun in the morning!\" — lost in work at the desk",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-49--4",
+     "cite": "Sen. 49",
+     "cells": [
+      "Sen.",
+      "49",
+      "quam dēlectābat eum dēfectiōnēs sōlis et lūnae multō ante nōbīs praedīcere!",
+      "\"how he loved to predict eclipses of sun and moon for us long before!\" — the moon, an eclipse",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-51",
+     "cite": "Sen. 51",
+     "cells": [
+      "Sen.",
+      "51",
+      "veniō nunc ad voluptātēs agricolārum, quibus ego incrēdibiliter dēlector",
+      "\"now I come to the pleasures of farmers, which I enjoy beyond belief\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-51--2",
+     "cite": "Sen. 51",
+     "cells": [
+      "Sen.",
+      "51",
+      "habent enim ratiōnem cum terrā, quae numquam recūsat imperium nec umquam sine ūsūrā reddit quod accēpit",
+      "\"they have an account with the earth, which never refuses an order and never returns what it received without interest\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-52",
+     "cite": "Sen. 52",
+     "cells": [
+      "Sen.",
+      "52",
+      "quid ego vītium ortūs, satūs, incrēmenta commemorem? satiārī dēlectātiōne nōn possum",
+      "\"why tell of the vine's rising, planting, growing? I can't get enough of it\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-52--2",
+     "cite": "Sen. 52",
+     "cells": [
+      "Sen.",
+      "52",
+      "ex fīcī tantulō grānō aut ex acinī vīnāceō … tantōs truncōs rāmōsque prōcreet",
+      "\"from so tiny a fig seed, or a grape pip … the earth brings forth such trunks and branches\" — a seed in the palm",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-52--3",
+     "cite": "Sen. 52",
+     "cells": [
+      "Sen.",
+      "52",
+      "vītis quidem, quae nātūrā cadūca est et, nisi fulta est, fertur ad terram, eadem, ut sē ērigat, clāviculīs suīs quasi manibus quicquid est nacta complectitur",
+      "\"the vine, which droops by nature and falls to the ground unless propped, hugs whatever it finds with its tendrils as with hands, to raise itself\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-53",
+     "cite": "Sen. 53",
+     "cells": [
+      "Sen.",
+      "53",
+      "ineunte vēre … ea quae gemma dīcitur, ā quā oriēns ūva sē ostendit, quae et sūcō terrae et calōre sōlis augēscēns prīmō est peracerba gustātū, deinde mātūrāta dulcēscit",
+      "\"at the start of spring the bud appears, from which the grape shows itself; growing with the earth's sap and the sun's heat, it is very sour at first, then ripens sweet\" (the Perseus text has *dein*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-54",
+     "cite": "Sen. 54",
+     "cells": [
+      "Sen.",
+      "54",
+      "nec cōnsitiōnēs modo dēlectant sed etiam īnsitiōnēs, quibus nihil invēnit agrī cultūra sollertius",
+      "\"not just planting delights me but grafting, the cleverest thing farming ever found\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-56",
+     "cite": "Sen. 56",
+     "cells": [
+      "Sen.",
+      "56",
+      "semper enim bonī assiduīque dominī referta cella vīnāria, oleāria, etiam penāria est, vīllaque tōta locuplēs est, abundat porcō, haedō, agnō, gallīnā, lacte, cāseō, melle",
+      "\"a good farmer's wine-cellar, oil-store, and pantry are always full; the whole farm is rich — pigs, kids, lambs, hens, milk, cheese, honey\"",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-56--2",
+     "cite": "Sen. 56",
+     "cells": [
+      "Sen.",
+      "56",
+      "jam hortum ipsī agricolae succīdiam alteram appellant",
+      "\"and the garden the farmers themselves call their second flitch of bacon\" — the vegetable patch as larder",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-57",
+     "cite": "Sen. 57",
+     "cells": [
+      "Sen.",
+      "57",
+      "agrō bene cultō nihil potest esse nec ūsū ūberius nec speciē ōrnātius",
+      "\"nothing can be more fruitful in use or lovelier to see than a well-kept field\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-57--2",
+     "cite": "Sen. 57",
+     "cells": [
+      "Sen.",
+      "57",
+      "ubi enim potest illa aetās aut calēscere vel aprīcātiōne melius vel ignī, aut vicissim umbrīs aquīsve refrīgerārī salūbrius?",
+      "\"where can old age better warm itself in the sun or by the fire, or cool off more healthily in shade and water?\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-58",
+     "cite": "Sen. 58",
+     "cells": [
+      "Sen.",
+      "58",
+      "sibi habeant igitur arma, sibi equōs, sibi hastās, sibi clāvam et pilam, sibi natātiōnēs atque cursūs, nōbīs senibus ex lūsiōnibus multīs tālōs relinquant et tesserās",
+      "\"let the young keep their weapons, horses, spears, bat and ball, swimming and running; of all the games let them leave us old ones the knucklebones and dice\" — games for old people",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-59",
+     "cite": "Sen. 59",
+     "cells": [
+      "Sen.",
+      "59",
+      "atquī ego ista sum omnia dīmēnsus; meī sunt ōrdinēs, mea dīscrīptiō, multae etiam istārum arborum meā manū sunt satae",
+      "Cyrus: \"I measured it all out; mine are the rows, mine the plan; many of these trees I planted with my own hand\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-60",
+     "cite": "Sen. 60",
+     "cells": [
+      "Sen.",
+      "60",
+      "M. quidem Valerium Corvīnum accēpimus ad centēsimum annum perdūxisse, cum esset ācta jam aetāte in agrīs eōsque coleret",
+      "\"we are told Valerius Corvinus lived to a hundred, spending his old age in the fields and farming them\" — of someone still gardening in great old age",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-60--2",
+     "cite": "Sen. 60",
+     "cells": [
+      "Sen.",
+      "60",
+      "apex est autem senectūtis auctōritās",
+      "\"the crown of old age is authority\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-62",
+     "cite": "Sen. 62",
+     "cells": [
+      "Sen.",
+      "62",
+      "nōn cānī nec rūgae repente auctōritātem arripere possunt",
+      "\"white hair and wrinkles can't seize respect all at once\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-63",
+     "cite": "Sen. 63",
+     "cells": [
+      "Sen.",
+      "63",
+      "haec enim ipsa sunt honōrābilia quae videntur levia atque commūnia, salūtārī, adpetī, dēcēdī, adsurgī, dēdūcī, redūcī, cōnsulī",
+      "the small marks of respect: \"to be greeted, sought out, made way for, stood up for, escorted out and home, consulted\" — manners towards old people",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-63--2",
+     "cite": "Sen. 63",
+     "cells": [
+      "Sen.",
+      "63",
+      "cōnsurrēxisse omnēs illī dīcuntur et senem sessum recēpisse",
+      "the Spartan envoys \"all stood up and gave the old man a seat\" — on the bus",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-64",
+     "cite": "Sen. 64",
+     "cells": [
+      "Sen.",
+      "64",
+      "ut quisque aetāte antecēdit, ita sententiae prīncipātum tenet",
+      "\"whoever is ahead in age speaks first\" — the eldest has the first word at table",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-65",
+     "cite": "Sen. 65",
+     "cells": [
+      "Sen.",
+      "65",
+      "at sunt mōrōsī et ānxiī et īrācundī et difficilēs senēs. sī quaerimus, etiam avārī; sed haec mōrum vitia sunt, nōn senectūtis",
+      "\"but old people are grumpy, anxious, irritable, and difficult — even stingy; but these are faults of character, not of age\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-65--2",
+     "cite": "Sen. 65",
+     "cells": [
+      "Sen.",
+      "65",
+      "ut enim nōn omne vīnum, sīc nōn omnis nātūra vetustāte coacēscit",
+      "\"not every wine turns sour with age, nor every temper\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-66",
+     "cite": "Sen. 66",
+     "cells": [
+      "Sen.",
+      "66",
+      "potest enim quicquam esse absurdius quam, quō viae minus restet, eō plūs viāticī quaerere?",
+      "\"what could be more absurd than packing more provisions the less road is left?\" — packing for the journey",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Catō major dē senectūte III — tempora annī et vītae (§§ 67–85)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sen-67",
+     "cite": "Sen. 67",
+     "cells": [
+      "Sen.",
+      "67",
+      "quis est tam stultus, quamvīs sit adulēscēns, cui sit explōrātum sē ad vesperum esse vīctūrum?",
+      "\"who is so foolish, however young, as to be sure he'll live till evening?\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-68",
+     "cite": "Sen. 68",
+     "cells": [
+      "Sen.",
+      "68",
+      "ille vult diū vīvere, hic diū vīxit",
+      "\"the young man wants to live long; the old man has lived long\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-69",
+     "cite": "Sen. 69",
+     "cells": [
+      "Sen.",
+      "69",
+      "hōrae quidem cēdunt et diēs et mēnsēs et annī, nec praeteritum tempus umquam revertitur, nec quid sequātur scīrī potest",
+      "\"hours go by, and days, months, years; time past never comes back, and what follows cannot be known\" — the calendar on the wall",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-69--2",
+     "cite": "Sen. 69",
+     "cells": [
+      "Sen.",
+      "69",
+      "quod cuique temporis ad vīvendum datur, eō dēbet esse contentus",
+      "\"whatever time each is given to live, with that he should be content\"",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-70",
+     "cite": "Sen. 70",
+     "cells": [
+      "Sen.",
+      "70",
+      "neque enim histriōnī, ut placeat, peragenda fābula est, modo, in quōcumque fuerit āctū, probētur",
+      "\"an actor needn't play to the end to please — only do well in whatever act he's in\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-70--2",
+     "cite": "Sen. 70",
+     "cells": [
+      "Sen.",
+      "70",
+      "breve enim tempus aetātis satis longum est ad bene honestēque vīvendum",
+      "\"a short span of life is long enough to live well and honourably\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sen-70--3",
+     "cite": "Sen. 70",
+     "cells": [
+      "Sen.",
+      "70",
+      "nōn magis dolendum est quam agricolae dolent praeteritā vernī temporis suāvitāte aestātem autumnumque vēnisse",
+      "\"no more to be grieved than farmers grieve that spring's sweetness is over and summer and autumn have come\" — the turn of the seasons",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-70--4",
+     "cite": "Sen. 70",
+     "cells": [
+      "Sen.",
+      "70",
+      "vēr enim tamquam adulēscentiam significat ostenditque frūctūs futūrōs, reliqua autem tempora dēmetendīs frūctibus et percipiendīs accommodāta sunt",
+      "\"spring is like youth and shows the fruit to come; the other seasons are for reaping and gathering it\" (the Perseus text has *adulēscentia*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-71",
+     "cite": "Sen. 71",
+     "cells": [
+      "Sen.",
+      "71",
+      "frūctus autem senectūtis est, ut saepe dīxī, ante partōrum bonōrum memoria et cōpia",
+      "\"the fruit of old age, as I've often said, is the memory and store of good things gathered before\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-71--2",
+     "cite": "Sen. 71",
+     "cells": [
+      "Sen.",
+      "71",
+      "et quasi pōma ex arboribus, crūda sī sunt, vix ēvelluntur, sī mātūra et cocta, dēcidunt",
+      "\"like apples on the tree: unripe, you can hardly tug them off; ripe and mellow, they fall by themselves\" — picking fruit",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-71--3",
+     "cite": "Sen. 71",
+     "cells": [
+      "Sen.",
+      "71",
+      "quasi terram vidēre videar aliquandōque in portum ex longā nāvigātiōne esse ventūrus",
+      "\"as if I could see land and, after a long voyage, were at last coming into harbour\" — at a journey's end",
+      ""
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-72",
+     "cite": "Sen. 72",
+     "cells": [
+      "Sen.",
+      "72",
+      "ut nāvem, ut aedificium īdem dēstruit facillimē quī cōnstrūxit",
+      "\"whoever built a ship or a house takes it apart most easily\" — taking apart what you built yourself",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-76",
+     "cite": "Sen. 76",
+     "cells": [
+      "Sen.",
+      "76",
+      "sunt pueritiae studia certa; num igitur ea dēsīderant adulēscentēs?",
+      "\"childhood has its own pursuits; do the young miss them?\" — outgrown toys",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-80",
+     "cite": "Sen. 80",
+     "cells": [
+      "Sen.",
+      "80",
+      "jam vērō vidētis nihil esse mortī tam simile quam somnum",
+      "\"you see that nothing is so like death as sleep\"",
+      ""
+     ],
+     "occ": [
+      "vesper",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-83",
+     "cite": "Sen. 83",
+     "cells": [
+      "Sen.",
+      "83",
+      "et sī quis deus mihi largiātur, ut ex hāc aetāte repuerāscam et in cūnīs vāgiam, valdē recūsem",
+      "\"if some god offered to make me a child again, crying in the cradle, I'd firmly refuse\" — beside the baby's cot",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-84",
+     "cite": "Sen. 84",
+     "cells": [
+      "Sen.",
+      "84",
+      "ex vītā ita discēdō tamquam ex hospitiō, nōn tamquam ē domō",
+      "\"I leave life as one leaves an inn, not one's home\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sen-84--2",
+     "cite": "Sen. 84",
+     "cells": [
+      "Sen.",
+      "84",
+      "commorandī enim nātūra dēvorsōrium nōbīs, nōn habitandī dedit",
+      "\"nature gave us an inn to stop at, not to live in\" — the hotel on a journey",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-85",
+     "cite": "Sen. 85",
+     "cells": [
+      "Sen.",
+      "85",
+      "senectūs autem aetātis est perāctiō tamquam fābulae",
+      "\"old age is the last act of life, as of a play\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Laelius dē amīcitiā"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "amic-19",
+     "cite": "Amic. 19",
+     "cells": [
+      "Amic.",
+      "19",
+      "agāmus igitur pinguī, ut ajunt, Minervā",
+      "\"let's go about it, as they say, with plain mother-wit\" — rough and ready",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-20",
+     "cite": "Amic. 20",
+     "cells": [
+      "Amic.",
+      "20",
+      "est enim amīcitia nihil aliud nisi omnium dīvīnārum hūmānārumque rērum cum benevolentiā et cāritāte cōnsēnsiō",
+      "\"friendship is nothing but agreement on all things divine and human, with goodwill and affection\"",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amic-22",
+     "cite": "Amic. 22",
+     "cells": [
+      "Amic.",
+      "22",
+      "quid dulcius quam habēre quīcum omnia audeās sīc loquī ut tēcum?",
+      "\"what is sweeter than having someone you dare tell everything, as you would yourself?\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "amic-22--2",
+     "cite": "Amic. 22",
+     "cells": [
+      "Amic.",
+      "22",
+      "quōquō tē verteris, praestō est, nūllō locō exclūditur, numquam intempestīva, numquam molesta est",
+      "\"wherever you turn, friendship is there; no place shuts it out; it is never untimely, never a nuisance\"",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amic-22--3",
+     "cite": "Amic. 22",
+     "cells": [
+      "Amic.",
+      "22",
+      "itaque nōn aquā, nōn ignī, ut ajunt, locīs plūribus ūtimur quam amīcitiā",
+      "\"we use neither water nor fire, as they say, in more places than friendship\" (the Perseus text has *plūribus locīs*)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-22--4",
+     "cite": "Amic. 22",
+     "cells": [
+      "Amic.",
+      "22",
+      "nam et secundās rēs splendidiōrēs facit amīcitia et adversās partiēns commūnicānsque leviōrēs",
+      "\"friendship makes good times brighter and bad times lighter by sharing them\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "amic-23",
+     "cite": "Amic. 23",
+     "cells": [
+      "Amic.",
+      "23",
+      "et absentēs adsunt et egentēs abundant et imbēcillī valent",
+      "\"the absent are present, the needy have plenty, the weak are strong\"",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amic-23--2",
+     "cite": "Amic. 23",
+     "cells": [
+      "Amic.",
+      "23",
+      "quae enim domus tam stabilis, quae tam firma cīvitās est, quae nōn odiīs et discidiīs funditus possit ēvertī?",
+      "\"what house is so stable, what state so firm, that hatred and quarrels can't overturn it?\" — after a squabble",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amic-26",
+     "cite": "Amic. 26",
+     "cells": [
+      "Amic.",
+      "26",
+      "amor enim, ex quō amīcitia nōmināta est, prīnceps est ad benevolentiam conjungendam",
+      "\"love, from which friendship (*amīcitia*) takes its name, leads the way to goodwill\" — right: *amor* and *amīcus* both come from *amō*",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-27",
+     "cite": "Amic. 27",
+     "cells": [
+      "Amic.",
+      "27",
+      "in bēstiīs quibusdam animadvertī potest, quae ex sē nātōs ita amant ad quoddam tempus et ab eīs ita amantur ut facile eārum sēnsus appāreat",
+      "\"you can see it in some animals: they love their young for a time and are loved by them, so their feeling is plain\" — the cow and calf, the hen and chicks",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-27--2",
+     "cite": "Amic. 27",
+     "cells": [
+      "Amic.",
+      "27",
+      "ex eā cāritāte quae est inter nātōs et parentēs, quae dirimī nisi dētestābilī scelere nōn potest",
+      "\"the love between children and parents, which only a hateful crime can break\"",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-44",
+     "cite": "Amic. 44",
+     "cells": [
+      "Amic.",
+      "44",
+      "haec igitur prīma lēx amīcitiae sanciātur, ut ab amīcīs honesta petāmus, amīcōrum causā honesta faciāmus",
+      "\"let this be the first law of friendship: ask friends only for what is right, do only what is right for their sake\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amic-44--2",
+     "cite": "Amic. 44",
+     "cells": [
+      "Amic.",
+      "44",
+      "nē exspectēmus quidem, dum rogēmur; studium semper adsit, cūnctātiō absit",
+      "\"let's not even wait to be asked; always be eager, never hang back\" — helping without being asked",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amic-47",
+     "cite": "Amic. 47",
+     "cells": [
+      "Amic.",
+      "47",
+      "sōlem enim ē mundō tollere videntur quī amīcitiam ē vītā tollunt",
+      "\"those who take friendship out of life seem to take the sun out of the sky\" (the Perseus text has *videntur eī quī*)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "amic-55",
+     "cite": "Amic. 55",
+     "cells": [
+      "Amic.",
+      "55",
+      "amīcōs nōn parāre, optimam et pulcherrimam vītae, ut ita dīcam, supellectilem",
+      "\"not to acquire friends, the best and finest furniture, so to speak, of life\" — furnishing a new house",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-62",
+     "cite": "Amic. 62",
+     "cells": [
+      "Amic.",
+      "62",
+      "caprās et ovēs quot quisque habēret, dīcere posse, amīcōs quot habēret, nōn posse dīcere",
+      "\"anyone can say how many goats and sheep he has, but not how many friends\" — counting the animals",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-64",
+     "cite": "Amic. 64",
+     "cells": [
+      "Amic.",
+      "64",
+      "amīcus certus in rē incertā cernitur",
+      "Ennius: \"a sure friend is seen in an unsure situation\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "amic-67",
+     "cite": "Amic. 67",
+     "cells": [
+      "Amic.",
+      "67",
+      "veterrima quaeque, ut ea vīna quae vetustātem ferunt, esse dēbet suāvissima",
+      "\"the oldest friendship, like wines that age well, should be the sweetest\" (the Perseus text has *dēbent*)",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amic-67--2",
+     "cite": "Amic. 67",
+     "cells": [
+      "Amic.",
+      "67",
+      "vērumque illud est quod dīcitur, multōs modiōs salis simul edendōs esse, ut amīcitiae mūnus explētum sit",
+      "\"it's true what they say: you must eat many bushels of salt together before friendship is complete\" — passing the salt",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amic-68",
+     "cite": "Amic. 68",
+     "cells": [
+      "Amic.",
+      "68",
+      "ut tamquam in herbīs nōn fallācibus frūctus appāreat",
+      "\"as when, in the young shoots that don't deceive, the harvest shows\" — new friends, new seedlings",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-68--2",
+     "cite": "Amic. 68",
+     "cells": [
+      "Amic.",
+      "68",
+      "maxima est enim vīs vetustātis et cōnsuētūdinis",
+      "\"great is the power of long acquaintance and habit\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amic-68--3",
+     "cite": "Amic. 68",
+     "cells": [
+      "Amic.",
+      "68",
+      "cum locīs ipsīs dēlectēmur, montuōsīs etiam et silvestribus, in quibus diūtius commorātī sumus",
+      "\"we grow fond of places themselves, even mountainous and wooded ones, where we've stayed a long time\" — a place you have long lived in",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-69",
+     "cite": "Amic. 69",
+     "cells": [
+      "Amic.",
+      "69",
+      "maximum est in amīcitiā parem esse īnferiōrī",
+      "\"the greatest thing in friendship is to be equal to the lesser\" — playing with a younger child (the Perseus text has *superiōrem parem esse īnferiōrī*)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amic-70",
+     "cite": "Amic. 70",
+     "cells": [
+      "Amic.",
+      "70",
+      "ut in fābulīs, quī aliquamdiū propter ignōrātiōnem stirpis et generis in famulātū fuērunt, cum cognitī sunt et aut deōrum aut rēgum fīliī inventī, retinent tamen cāritātem in pāstōrēs, quōs patrēs multōs annōs esse dūxērunt",
+      "\"as in stories: those raised as servants, not knowing their birth, when found to be sons of gods or kings still love the shepherds they took for fathers\" — a bedtime-story motif",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-71",
+     "cite": "Amic. 71",
+     "cells": [
+      "Amic.",
+      "71",
+      "odiōsum sānē genus hominum officia exprobrantium; quae meminisse dēbet is in quem conlāta sunt, nōn commemorāre quī contulit",
+      "\"a tiresome sort, those who throw their favours in your face: the receiver should remember them, the giver shouldn't mention them\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-74",
+     "cite": "Amic. 74",
+     "cells": [
+      "Amic.",
+      "74",
+      "nec sī quī ineunte aetāte vēnandī aut pilae studiōsī fuērunt, eōs habēre necessāriōs quōs tum eōdem studiō praeditōs dīlēxērunt",
+      "\"if you loved hunting or ball games as a boy, you needn't keep for life the friends you made over them\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-80",
+     "cite": "Amic. 80",
+     "cells": [
+      "Amic.",
+      "80",
+      "est enim is quī est tamquam alter īdem",
+      "\"a friend is, as it were, a second self\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "amic-81",
+     "cite": "Amic. 81",
+     "cells": [
+      "Amic.",
+      "81",
+      "in bēstiīs, volucribus, nantibus, agrestibus, cicuribus, ferīs … ut requīrant atque appetant ad quās sē applicent ejusdem generis animantīs",
+      "\"in animals — birds, swimmers, wild, tame — they seek out and make for creatures of their own kind to join\" — the animal list",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nd-i-97",
+     "cite": "ND I 97",
+     "cells": [
+      "ND",
+      "I 97",
+      "sīmia quam similis turpissuma bēstia nōbīs",
+      "Ennius, quoted by Cicero: \"how like us is the ape, ugliest of beasts!\" — at the monkeys (*turpissuma*, the old form of *turpissima*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amic-85",
+     "cite": "Amic. 85",
+     "cells": [
+      "Amic.",
+      "85",
+      "cum jūdicāris, dīligere oportet, nōn, cum dīlēxeris, jūdicāre",
+      "\"judge first and then love — don't love first and then judge\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "amic-85--2",
+     "cite": "Amic. 85",
+     "cells": [
+      "Amic.",
+      "85",
+      "et ācta agimus, quod vetāmur vetere prōverbiō",
+      "\"and we do what's already done, which the old proverb forbids\"",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amic-88",
+     "cite": "Amic. 88",
+     "cells": [
+      "Amic.",
+      "88",
+      "sī quis in caelum ascendisset nātūramque mundī et pulchritūdinem sīderum perspexisset, īnsuāvem illam admīrātiōnem eī fore; quae jūcundissima fuisset, sī aliquem cui narrāret habuisset",
+      "Archytas: \"if someone went up to heaven and saw the world and the beauty of the stars, the wonder would be joyless; it would be the sweetest thing if he had someone to tell\" — the child bursting to tell what he saw",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-88--2",
+     "cite": "Amic. 88",
+     "cells": [
+      "Amic.",
+      "88",
+      "sīc nātūra sōlitārium nihil amat",
+      "\"so nature loves nothing that is alone\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "amic-88--3",
+     "cite": "Amic. 88",
+     "cells": [
+      "Amic.",
+      "88",
+      "nam et monendī amīcī saepe sunt et objūrgandī, et haec accipienda amīcē, cum benevolē fīunt",
+      "\"friends must often be warned and scolded, and this must be taken in a friendly way when it is kindly meant\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-89",
+     "cite": "Amic. 89",
+     "cells": [
+      "Amic.",
+      "89",
+      "obsequium amīcōs, vēritās odium parit",
+      "Terence: \"going along makes friends, truth makes enemies\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "amic-101",
+     "cite": "Amic. 101",
+     "cells": [
+      "Amic.",
+      "101",
+      "ut cum aequālibus possīs, quibuscum tamquam ē carceribus ēmissus sīs, cum īsdem ad calcem, ut dīcitur, pervenīre",
+      "\"to reach the finish line with the same companions you started from the gates with\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-101--2",
+     "cite": "Amic. 101",
+     "cells": [
+      "Amic.",
+      "101",
+      "vicissim autem senēs in adulēscentium cāritāte acquiēscimus",
+      "\"we old men in turn find rest in the affection of the young\" — old and young together",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-102",
+     "cite": "Amic. 102",
+     "cells": [
+      "Amic.",
+      "102",
+      "cāritāte enim benevolentiāque sublātā omnis est ē vītā sublāta jūcunditās",
+      "\"take away affection and goodwill and every joy is taken out of life\"",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-103",
+     "cite": "Amic. 103",
+     "cells": [
+      "Amic.",
+      "103",
+      "ūna domus erat, īdem vīctus, isque commūnis, neque sōlum mīlitia, sed etiam peregrīnātiōnēs rūsticātiōnēsque commūnēs",
+      "\"one house, the same food, shared; not only service but travels and country stays together\" — travelling together",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "domus",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amic-104",
+     "cite": "Amic. 104",
+     "cells": [
+      "Amic.",
+      "104",
+      "omnia autem brevia tolerābilia esse dēbent, etiamsī magna sunt",
+      "\"everything short ought to be bearable, even if it is big\" — the injection, the long drive",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "valetudo"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dē officiīs I — domus, parentēs, līberī"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "off-i-12",
+     "cite": "Off. I 12",
+     "cells": [
+      "Off.",
+      "I 12",
+      "ingeneratque in prīmīs praecipuum quendam amōrem in eōs quī prōcreātī sunt",
+      "nature \"implants above all a special love for those one has brought into the world\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-12--2",
+     "cite": "Off. I 12",
+     "cells": [
+      "Off.",
+      "I 12",
+      "nec sibi sōlī, sed conjugī, līberīs cēterīsque, quōs cārōs habeat tuērīque dēbeat",
+      "providing \"not for himself alone but for wife, children, and the others he holds dear and must protect\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-13",
+     "cite": "Off. I 13",
+     "cells": [
+      "Off.",
+      "I 13",
+      "in prīmīsque hominis est propria vērī inquīsītiō atque investīgātiō",
+      "\"most proper to man is the search and hunt for truth\" — the 'why?' age",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-20",
+     "cite": "Off. I 20",
+     "cells": [
+      "Off.",
+      "I 20",
+      "jūstitiae prīmum mūnus est ut nē cui quis noceat nisi lacessītus injūriā",
+      "\"justice's first duty: harm no one, unless provoked by a wrong\" — the playground rule",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-22",
+     "cite": "Off. I 22",
+     "cells": [
+      "Off.",
+      "I 22",
+      "nōn nōbīs sōlum nātī sumus",
+      "\"we are not born for ourselves alone\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "off-i-23",
+     "cite": "Off. I 23",
+     "cells": [
+      "Off.",
+      "I 23",
+      "fundāmentum autem est jūstitiae fidēs, id est dictōrum conventōrumque cōnstantia et vēritās",
+      "\"the foundation of justice is good faith: keeping to what was said and agreed\" — promises to a child",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-23--2",
+     "cite": "Off. I 23",
+     "cells": [
+      "Off.",
+      "I 23",
+      "crēdāmusque, quia fīat quod dictum est, appellātam fidem",
+      "Cicero's own etymology: *fidēs*, \"because what is said is done (*fit*)\" — folk etymology; *fidēs* belongs with *fīdō* \"trust\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-30",
+     "cite": "Off. I 30",
+     "cells": [
+      "Off.",
+      "I 30",
+      "quōcircā bene praecipiunt quī vetant quicquam agere quod dubitēs aequum sit an inīquum",
+      "\"when you doubt whether a thing is fair, don't do it\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-33",
+     "cite": "Off. I 33",
+     "cells": [
+      "Off.",
+      "I 33",
+      "summum jūs summa injūria",
+      "\"the strictest law is the greatest injustice\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "off-i-48",
+     "cite": "Off. I 48",
+     "cells": [
+      "Off.",
+      "I 48",
+      "quodsī ea quae ūtenda accēperīs majōre mēnsūrā, sī modo possīs, jubet reddere Hēsiodus",
+      "\"Hesiod tells you to return what you borrowed in larger measure, if you can\" — returning the neighbour's dish full",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-48--2",
+     "cite": "Off. I 48",
+     "cells": [
+      "Off.",
+      "I 48",
+      "an imitārī agrōs fertilēs, quī multō plūs efferunt quam accēpērunt?",
+      "\"like fertile fields, which give back far more than they received\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-51",
+     "cite": "Off. I 51",
+     "cells": [
+      "Off.",
+      "I 51",
+      "homō, quī errantī cōmiter mōnstrat viam, quasi lūmen dē suō lūmine accendat, facit. nihilō minus ipsī lūcet, cum illī accenderit",
+      "Ennius: \"showing a lost man the way is like lighting his lamp from yours: yours shines no less\" — giving directions",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-i-51--2",
+     "cite": "Off. I 51",
+     "cells": [
+      "Off.",
+      "I 51",
+      "amīcōrum esse commūnia omnia",
+      "\"friends have all things in common\" — sharing toys",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "off-i-52",
+     "cite": "Off. I 52",
+     "cells": [
+      "Off.",
+      "I 52",
+      "nōn prohibēre aquā prōfluente, patī ab igne ignem capere, sī quī velit, cōnsilium fidēle dēlīberantī dare",
+      "the common decencies: \"let anyone take running water, let anyone take fire from your fire, give honest advice to one who asks\" — at a spring",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-54",
+     "cite": "Off. I 54",
+     "cells": [
+      "Off.",
+      "I 54",
+      "prīma societās in ipsō conjugiō est, proxima in līberīs, deinde ūna domus, commūnia omnia",
+      "\"the first society is marriage, the next children, then one house with all things shared\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-i-54--2",
+     "cite": "Off. I 54",
+     "cells": [
+      "Off.",
+      "I 54",
+      "id autem est prīncipium urbis et quasi sēminārium reī pūblicae",
+      "the household \"is the beginning of the city and, as it were, the seed-bed of the state\"",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-54--3",
+     "cite": "Off. I 54",
+     "cells": [
+      "Off.",
+      "I 54",
+      "quī cum ūnā domō jam capī nōn possint, in aliās domōs tamquam in colōniās exeunt",
+      "cousins \"who can no longer fit in one house go out to other houses, like colonies\" — a family that has outgrown its house",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-58",
+     "cite": "Off. I 58",
+     "cells": [
+      "Off.",
+      "I 58",
+      "prīncipēs sint patria et parentēs, quōrum beneficiīs maximīs obligātī sumus, proximī līberī tōtaque domus",
+      "\"first come country and parents, to whom we owe the greatest debts; next children and the whole household\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-118",
+     "cite": "Off. I 118",
+     "cells": [
+      "Off.",
+      "I 118",
+      "plērumque autem parentium praeceptīs imbūtī ad eōrum cōnsuētūdinem mōremque dēdūcimur",
+      "\"mostly, steeped in our parents' teaching, we are led into their habits and ways\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-122",
+     "cite": "Off. I 122",
+     "cells": [
+      "Off.",
+      "I 122",
+      "est igitur adulēscentis majōrēs nātū verērī",
+      "\"it is the part of the young to respect their elders\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-i-122--2",
+     "cite": "Off. I 122",
+     "cells": [
+      "Off.",
+      "I 122",
+      "ineuntis enim aetātis īnscītia senum cōnstituenda et regenda prūdentiā est",
+      "\"the inexperience of youth must be set straight and guided by the good sense of the old\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-123",
+     "cite": "Off. I 123",
+     "cells": [
+      "Off.",
+      "I 123",
+      "senibus autem labōrēs corporis minuendī, exercitātiōnēs animī etiam augendae videntur",
+      "\"for the old, bodily labour should be lessened and exercise of the mind increased\"",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-123--2",
+     "cite": "Off. I 123",
+     "cells": [
+      "Off.",
+      "I 123",
+      "nihil autem magis cavendum est senectūtī, quam nē languōrī sē dēsidiaeque dēdat",
+      "\"nothing must old age guard against more than giving itself up to listlessness and idleness\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-139",
+     "cite": "Off. I 139",
+     "cells": [
+      "Off.",
+      "I 139",
+      "ōrnanda enim est dignitās domō, nōn ex domō tōta quaerenda, nec domō dominus, sed dominō domus honestanda est",
+      "\"a house should set off its owner's worth, not supply it; the owner should honour the house, not the house the owner\" — a new house",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-iii-112",
+     "cite": "Off. III 112",
+     "cells": [
+      "Off.",
+      "III 112",
+      "accurrisse Rōmam et cum prīmō lūcī Pompōniī domum vēnisse dīcitur",
+      "young Manlius, hearing his father was accused, \"ran to Rome and came to Pomponius' house at first light\" (archaic *prīmō lūcī*)",
+      ""
+     ],
+     "occ": [
+      "mane",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-iii-121",
+     "cite": "Off. III 121",
+     "cells": [
+      "Off.",
+      "III 121",
+      "habēs ā patre mūnus, Mārce fīlī",
+      "\"here is your father's gift, Marcus my son\" — dedicating a book to a child",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "off-iii-121--2",
+     "cite": "Off. III 121",
+     "cells": [
+      "Off.",
+      "III 121",
+      "valē igitur, mī Cicerō, tibique persuādē esse tē quidem mihi cārissimum, sed multō fore cāriōrem, sī tālibus monumentīs praeceptīsque laetābere",
+      "\"so farewell, my boy, and be sure you are very dear to me, but will be dearer still if you take pleasure in such advice\" (the Latin Library text has *monumentīs*, the Perseus text *monitīs*)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "salutatio"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dē officiīs II — officia minōra: sermō, jocus, gressus, vīcīnī"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "off-i-90",
+     "cite": "Off. I 90",
+     "cells": [
+      "Off.",
+      "I 90",
+      "praeclāraque est aequābilitās in omnī vītā et īdem semper vultus eademque frōns",
+      "\"a fine thing is evenness through all of life: always the same face, the same brow\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-i-90--2",
+     "cite": "Off. I 90",
+     "cells": [
+      "Off.",
+      "I 90",
+      "ut, quantō superiōrēs sīmus, tantō nōs gerāmus summissius",
+      "\"the higher we stand, the more humbly we should behave\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-i-101",
+     "cite": "Off. I 101",
+     "cells": [
+      "Off.",
+      "I 101",
+      "ita fit, ut ratiō praesit, appetītus obtemperet",
+      "\"so reason leads and appetite obeys\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-101--2",
+     "cite": "Off. I 101",
+     "cells": [
+      "Off.",
+      "I 101",
+      "nec vērō agere quicquam, cujus nōn possit causam probābilem reddere",
+      "\"and do nothing you can't give a good reason for\" — \"why did you do that?\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-102",
+     "cite": "Off. I 102",
+     "cells": [
+      "Off.",
+      "I 102",
+      "licet ōra ipsa cernere īrātōrum",
+      "\"just look at the faces of angry people\" — the mirror after a tantrum",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-i-103",
+     "cite": "Off. I 103",
+     "cells": [
+      "Off.",
+      "I 103",
+      "neque enim ita generātī ā nātūrā sumus, ut ad lūdum et jocum factī esse videāmur, ad sevēritātem potius et ad quaedam studia graviōra atque majōra",
+      "\"nature didn't make us for play and jokes, but for seriousness and weightier pursuits\"",
+      ""
+     ],
+     "occ": [
+      "ludus",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-103--2",
+     "cite": "Off. I 103",
+     "cells": [
+      "Off.",
+      "I 103",
+      "lūdō autem et jocō ūtī illō quidem licet, sed sīcut somnō et quiētibus cēterīs tum, cum gravibus sēriīsque rēbus satis fēcerimus",
+      "\"play and jokes are allowed — like sleep and other rest — once we've done what's serious\" — work first, then play",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-i-104",
+     "cite": "Off. I 104",
+     "cells": [
+      "Off.",
+      "I 104",
+      "lūdendī etiam est quīdam modus retinendus",
+      "\"even in play there's a limit to keep\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "off-i-105",
+     "cite": "Off. I 105",
+     "cells": [
+      "Off.",
+      "I 105",
+      "hominis autem mēns discendō alitur et cōgitandō",
+      "\"the human mind is fed by learning and thinking\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "off-i-118--2",
+     "cite": "Off. I 118",
+     "cells": [
+      "Off.",
+      "I 118",
+      "Herculem Prodicus dīcit … exīsse in sōlitūdinem atque ibi sedentem diū sēcum multumque dubitāsse, cum duās cerneret viās, ūnam Voluptātis, alteram Virtūtis, utram ingredī melius esset",
+      "Hercules at the crossroads: \"he went out to a lonely place and sat long in doubt, seeing two roads, Pleasure's and Virtue's, which it were better to take\" — the fork in the path",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-131",
+     "cite": "Off. I 131",
+     "cells": [
+      "Off.",
+      "I 131",
+      "cavendum autem est, nē aut tarditātibus ūtāmur in ingressū mollioribus, ut pompārum ferculīs similēs esse videāmur, aut in festīnātiōnibus suscipiāmus nimiās celeritātēs",
+      "\"don't dawdle like a float in a procession, nor, when hurrying, go at too great a speed\" — walking pace in town",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-134",
+     "cite": "Off. I 134",
+     "cells": [
+      "Off.",
+      "I 134",
+      "nec vērō, tamquam in possessiōnem suam vēnerit, exclūdat aliōs, sed cum reliquīs in rēbus, tum in sermōne commūnī vicissitūdinem nōn inīquam putet",
+      "\"don't shut others out of the talk as if it were your property; in conversation, as in everything, think taking turns fair\" — taking turns",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-134--2",
+     "cite": "Off. I 134",
+     "cells": [
+      "Off.",
+      "I 134",
+      "sī sēriīs, sevēritātem adhibeat, sī jocōsīs, lepōrem",
+      "\"for serious things gravity, for playful things charm\"",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-135",
+     "cite": "Off. I 135",
+     "cells": [
+      "Off.",
+      "I 135",
+      "ut incipiendī ratiō fuerit, ita sit dēsinendī modus",
+      "\"as there was a reason to begin, so let there be a measure in stopping\" — ending the game or the story",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-i-136",
+     "cite": "Off. I 136",
+     "cells": [
+      "Off.",
+      "I 136",
+      "sed tamen īra procul absit, cum quā nihil rēctē fierī, nihil cōnsīderātē potest",
+      "\"but keep anger far away: with it nothing can be done rightly or thoughtfully\" — before scolding",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-i-144",
+     "cite": "Off. I 144",
+     "cells": [
+      "Off.",
+      "I 144",
+      "tanta vīs est et locī et temporis",
+      "\"such is the force of place and time\" — the right thing at the right moment",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-i-145",
+     "cite": "Off. I 145",
+     "cells": [
+      "Off.",
+      "I 145",
+      "ut in fidibus aut tībiīs, quamvīs paulum discrepent, tamen id ā sciente animadvertī solet, sīc videndum est in vītā nē forte quid discrepet",
+      "\"as a lyre or pipe a little out of tune is noticed by the expert, so take care that nothing in your life is out of tune\" — duty in small things",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-145--2",
+     "cite": "Off. I 145",
+     "cells": [
+      "Off.",
+      "I 145",
+      "quae autem parva videntur esse dēlicta neque ā multīs intellegī possunt, ab iīs est dīligentius dēclīnandum",
+      "\"the faults that seem small and few people notice — those are to be avoided more carefully\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-i-151",
+     "cite": "Off. I 151",
+     "cells": [
+      "Off.",
+      "I 151",
+      "omnium autem rērum ex quibus aliquid adquīritur, nihil est agrī cultūrā melius, nihil ūberius, nihil dulcius, nihil homine līberō dignius",
+      "\"of all ways of earning, nothing is better than farming, nothing more fruitful, sweeter, or worthier of a free man\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-i-157",
+     "cite": "Off. I 157",
+     "cells": [
+      "Off.",
+      "I 157",
+      "atque ut apium exāmina nōn fingendōrum favōrum causā congregantur, sed, cum congregābilia nātūrā sint, fingunt favōs",
+      "\"swarms of bees don't gather to make honeycomb; they make honeycomb because they are gregarious by nature\" — at the hive",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-ii-43",
+     "cite": "Off. II 43",
+     "cells": [
+      "Off.",
+      "II 43",
+      "vēra glōria rādīcēs agit atque etiam prōpāgātur, ficta omnia celeriter tamquam flōsculī dēcidunt",
+      "\"true glory puts down roots and spreads; everything fake drops quickly, like little blossoms\" — in the garden",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-ii-64",
+     "cite": "Off. II 64",
+     "cells": [
+      "Off.",
+      "II 64",
+      "in omnīque rē contrahendā, vēndundō ēmendō, condūcendō locandō, vīcīnitātibus et cōnfīniīs, aequum, facilem, multa multīs dē suō jūre cēdentem",
+      "the good neighbour: \"in every deal — selling, buying, renting, letting, with neighbours and at boundaries — fair, easy, often yielding his rights\" — yielding wisely",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-ii-64--2",
+     "cite": "Off. II 64",
+     "cells": [
+      "Off.",
+      "II 64",
+      "est enim nōn modo līberāle paulum nōn numquam dē suō jūre dēcēdere, sed interdum etiam frūctuōsum",
+      "\"to give up a little of one's right now and then is not only generous but sometimes profitable\" — yielding wisely",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-iii-1",
+     "cite": "Off. III 1",
+     "cells": [
+      "Off.",
+      "III 1",
+      "numquam sē minus ōtiōsum esse quam cum ōtiōsus, nec minus sōlum quam cum sōlus esset",
+      "Scipio: \"never less idle than at leisure, never less alone than when alone\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "de-or-ii-22",
+     "cite": "dē Ōr. II 22",
+     "cells": [
+      "dē Ōr.",
+      "II 22",
+      "eōsque incrēdibiliter repuerāscere esse solitōs, cum rūs ex urbe tamquam ē vinclīs ēvolāvissent",
+      "Crassus on Laelius and Scipio: \"they used to become boys again, unbelievably, when they had flown from the city to the country as if from chains\" — grown-ups at play on holiday",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "de-or-ii-22--2",
+     "cite": "dē Ōr. II 22",
+     "cells": [
+      "dē Ōr.",
+      "II 22",
+      "conchās eōs et umbilīcōs ad Cajētam et ad Laurentum legere cōnsuēsse et ad omnem animī remissiōnem lūdumque dēscendere",
+      "Scaevola's story: the two great men \"used to gather shells and sea-snails at Caieta and Laurentum, and stoop to every kind of relaxation and play\" — collecting shells on the beach",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-iii-42",
+     "cite": "Off. III 42",
+     "cells": [
+      "Off.",
+      "III 42",
+      "quī stadium, inquit, currit, ēnītī et contendere dēbet quam maximē possit, ut vincat, supplantāre eum, quīcum certet, aut manū dēpellere nūllō modō dēbet",
+      "Chrysippus: \"a runner should strain every nerve to win, but must never trip or shove the one he races\" — the rules of a race",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-iii-77",
+     "cite": "Off. III 77",
+     "cells": [
+      "Off.",
+      "III 77",
+      "dignum esse dīcunt quīcum in tenebrīs micēs",
+      "\"a man you could play *morra* with in the dark\" — utterly honest",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "ludus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dē officiīs III — fābulae: Canius et piscātōrēs, Catō"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "off-iii-58",
+     "cite": "Off. III 58",
+     "cells": [
+      "Off.",
+      "III 58",
+      "dictitābat sē hortulōs aliquōs emere velle, quō invītāre amīcōs et ubi sē oblectāre sine interpellātōribus posset",
+      "Canius at Syracuse \"kept saying he wanted to buy a little garden to invite friends to and enjoy himself undisturbed\"",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-iii-58--2",
+     "cite": "Off. III 58",
+     "cells": [
+      "Off.",
+      "III 58",
+      "piscātōrēs ad sē convocāvit et ab iīs petīvit, ut ante suōs hortulōs postrīdiē piscārentur",
+      "the banker \"called the fishermen and asked them to fish in front of his gardens next day\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-iii-58--3",
+     "cite": "Off. III 58",
+     "cells": [
+      "Off.",
+      "III 58",
+      "prō sē quisque, quod cēperat, adferēbat, ante pedēs Pȳthiī piscēs abjiciēbantur",
+      "\"each man brought what he had caught, and fish were thrown down at Pythius' feet\" (the Latin Library text has *Pythii*, the Perseus text *Pythi*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-iii-59",
+     "cite": "Off. III 59",
+     "cells": [
+      "Off.",
+      "III 59",
+      "quaesō, inquit, quid est hoc, Pȳthī? tantumne piscium? tantumne cumbārum?",
+      "\"please, what's this, Pythius? all these fish? all these boats?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-iii-59--2",
+     "cite": "Off. III 59",
+     "cells": [
+      "Off.",
+      "III 59",
+      "scalmum nūllum videt; quaerit ex proximō vīcīnō, num fēriae quaedam piscātōrum essent, quod eōs nūllōs vidēret",
+      "next day \"he sees not an oar; he asks the nearest neighbour whether it's some fishermen's holiday, since he sees none\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-iii-59--3",
+     "cite": "Off. III 59",
+     "cells": [
+      "Off.",
+      "III 59",
+      "'nūllae, quod sciam,' ille, 'sed hīc piscārī nūllī solent'",
+      "\"none that I know of — but nobody fishes here\" (the Perseus text has *inquit*)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "off-ii-89",
+     "cite": "Off. II 89",
+     "cells": [
+      "Off.",
+      "II 89",
+      "ā quō cum quaererētur, quid maximē in rē familiārī expedīret, respondit: 'bene pāscere'; quid secundum: 'satis bene pāscere'; quid tertium: 'male pāscere'; quid quārtum: 'arāre'",
+      "Cato's ranking of farm profit: \"graze well; graze fairly well; graze badly; plough\" — a counting game",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-ii-89--2",
+     "cite": "Off. II 89",
+     "cells": [
+      "Off.",
+      "II 89",
+      "et cum ille, quī quaesierat, dīxisset: 'quid faenerārī?', tum Catō: 'quid hominem,' inquit, 'occīdere?'",
+      "\"and money-lending?\" — \"and murder?\"",
+      ""
+     ],
+     "occ": [
+      "negotium"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Tusculānae disputātiōnēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "tusc-i-4",
+     "cite": "Tusc. I 4",
+     "cells": [
+      "Tusc.",
+      "I 4",
+      "honōs alit artēs, omnēsque incenduntur ad studia glōriā",
+      "\"praise feeds the arts; all are fired to effort by glory\" — praising the drawing",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tusc-i-31",
+     "cite": "Tusc. I 31",
+     "cells": [
+      "Tusc.",
+      "I 31",
+      "ergō arborēs seret dīligēns agricola, quārum aspiciet bācam ipse numquam",
+      "\"the careful farmer will plant trees whose fruit he will never see\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tusc-i-62",
+     "cite": "Tusc. I 62",
+     "cells": [
+      "Tusc.",
+      "I 62",
+      "quī sonōs vōcis, quī īnfīnītī vidēbantur, paucīs litterārum notīs termināvit",
+      "\"whoever bounded the sounds of the voice, which seemed endless, in a few letters\" — learning the alphabet",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-i-68",
+     "cite": "Tusc. I 68",
+     "cells": [
+      "Tusc.",
+      "I 68",
+      "vicissitūdinēs diērum ac noctium commūtātiōnēsque temporum quadrupertītās ad mātūritātem frūgum et ad temperātiōnem corporum aptās",
+      "\"the alternation of day and night, the fourfold change of seasons, fitted to ripen crops and temper our bodies\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-i-68--2",
+     "cite": "Tusc. I 68",
+     "cells": [
+      "Tusc.",
+      "I 68",
+      "lūnamque adcrētiōne et dēminūtiōne lūminis quasi fāstōrum notantem et significantem diēs",
+      "\"the moon, by waxing and waning, marking the days like a calendar\" — looking at the moon",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-i-69",
+     "cite": "Tusc. I 69",
+     "cells": [
+      "Tusc.",
+      "I 69",
+      "caelum nitēscere, arborēs frondēscere, vītēs laetificae pampinīs pūbēscere, rāmī bācārum ūbertāte incurvēscere, segetēs largīrī frūgēs, flōrēre omnia, fontēs scatēre, herbīs prāta convestīrier",
+      "the poet's spring: \"sky brightens, trees leaf, glad vines sprout tendrils, boughs bend with berries, fields give grain, all things flower, springs gush, meadows dress in grass\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tusc-i-92",
+     "cite": "Tusc. I 92",
+     "cells": [
+      "Tusc.",
+      "I 92",
+      "Endymiōn vērō, sī fābulās audīre volumus, ut nesciō quandō in Latmō obdormīvit … nōndum, opīnor, est experrēctus",
+      "\"Endymion, if we believe the stories, fell asleep on Mount Latmus long ago and hasn't woken up yet, I think\" — to a late sleeper",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tusc-ii-13",
+     "cite": "Tusc. II 13",
+     "cells": [
+      "Tusc.",
+      "II 13",
+      "ut ager quamvīs fertilis sine cultūrā frūctuōsus esse nōn potest, sīc sine doctrīnā animus",
+      "\"a field, however fertile, bears nothing without tilling; nor does a mind without teaching\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "tusc-ii-34",
+     "cite": "Tusc. II 34",
+     "cells": [
+      "Tusc.",
+      "II 34",
+      "hoc puerī possunt, virī nōn poterunt?",
+      "\"children can do it, and men can't?\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "tusc-ii-35",
+     "cite": "Tusc. II 35",
+     "cells": [
+      "Tusc.",
+      "II 35",
+      "cōnsuētūdō enim labōrum perpessiōnem dolōrum efficit faciliōrem",
+      "\"getting used to hard work makes pain easier to bear\"",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-ii-40",
+     "cite": "Tusc. II 40",
+     "cells": [
+      "Tusc.",
+      "II 40",
+      "aniculae saepe inediam bīduum aut trīduum ferunt",
+      "\"little old women often go without food for two or three days\" — of a strict fast",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-ii-40--2",
+     "cite": "Tusc. II 40",
+     "cells": [
+      "Tusc.",
+      "II 40",
+      "cōnsuētūdinis magna vīs est: pernoctant vēnātōrēs in nive in montibus",
+      "\"habit is a great force: hunters spend the night in the snow in the mountains\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tusc-iii-2",
+     "cite": "Tusc. III 2",
+     "cells": [
+      "Tusc.",
+      "III 2",
+      "sunt enim ingeniīs nostrīs sēmina innāta virtūtum, quae sī adolēscere licēret, ipsa nōs ad beātam vītam nātūra perdūceret",
+      "\"seeds of virtue are born in us; if they were let grow, nature herself would lead us to a happy life\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-iii-2--2",
+     "cite": "Tusc. III 2",
+     "cells": [
+      "Tusc.",
+      "III 2",
+      "ut paene cum lacte nūtrīcis errōrem sūxisse videāmur",
+      "\"so that we seem to have sucked in error with our nurse's milk\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-iv-78",
+     "cite": "Tusc. IV 78",
+     "cells": [
+      "Tusc.",
+      "IV 78",
+      "quō tē modō, inquit, accēpissem, nisi īrātus essem!",
+      "Archytas to his farm-manager: \"how I'd have dealt with you, if I weren't angry!\" — counting to ten",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "tusc-iv-78--2",
+     "cite": "Tusc. IV 78",
+     "cells": [
+      "Tusc.",
+      "IV 78",
+      "dum dēfervēscat īra",
+      "\"until the anger cools down\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "tusc-v-5",
+     "cite": "Tusc. V 5",
+     "cells": [
+      "Tusc.",
+      "V 5",
+      "ō vītae philosophia dux, ō virtūtis indāgātrīx expultrīxque vitiōrum!",
+      "\"O philosophy, guide of life, tracker of virtue, expeller of vices!\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tusc-v-61",
+     "cite": "Tusc. V 61",
+     "cells": [
+      "Tusc.",
+      "V 61",
+      "vīsne igitur, inquit, ō Damocle, quoniam tē haec vīta dēlectat, ipse eam dēgustāre et fortūnam experīrī meam?",
+      "Dionysius: \"since you like this life so much, Damocles, would you like to taste it and try my fortune yourself?\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-v-62",
+     "cite": "Tusc. V 62",
+     "cells": [
+      "Tusc.",
+      "V 62",
+      "fulgentem gladium ē lacūnārī saetā equīnā aptum dēmittī jussit",
+      "\"he had a gleaming sword let down from the ceiling, hanging by a single horsehair\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tusc-v-64",
+     "cite": "Tusc. V 64",
+     "cells": [
+      "Tusc.",
+      "V 64",
+      "saeptum undique et vestītum vepribus et dūmētīs indāgāvī sepulcrum",
+      "Cicero finds Archimedes' tomb \"hedged all round and clothed in brambles and thickets\" — exploring an overgrown plot",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-v-65",
+     "cite": "Tusc. V 65",
+     "cells": [
+      "Tusc.",
+      "V 65",
+      "inmissī cum falcibus multī pūrgārunt et aperuērunt locum",
+      "\"many men sent in with sickles cleared and opened up the spot\" — clearing a garden",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-v-97",
+     "cite": "Tusc. V 97",
+     "cells": [
+      "Tusc.",
+      "V 97",
+      "nec ēsuriēns Ptolomaeus ēderat; cui cum peragrantī Aegyptum comitibus nōn cōnsecūtīs cibārius in casā pānis datus esset, nihil vīsum est illō pāne jūcundius",
+      "\"Ptolemy had never eaten hungry; when, crossing Egypt ahead of his escort, he was given coarse bread in a hut, nothing ever tasted better\" — bread after a long walk",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-v-97--2",
+     "cite": "Tusc. V 97",
+     "cells": [
+      "Tusc.",
+      "V 97",
+      "Sōcratēn ferunt, cum ūsque ad vesperum contentius ambulāret quaesītumque esset ex eō quārē id faceret, respondisse sē, quō melius cēnāret, obsōnāre ambulandō famem",
+      "\"Socrates, asked why he walked so hard till evening, said he was shopping for hunger by walking, to enjoy his dinner more\" — the walk before supper",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tusc-v-98",
+     "cite": "Tusc. V 98",
+     "cells": [
+      "Tusc.",
+      "V 98",
+      "condīmenta enim dēfuērunt … labor in vēnātū, sūdor, cursus ad Eurōtam, famēs, sitis",
+      "the Spartan cook: \"the seasoning was missing — hunting, sweat, running by the river, hunger, thirst\"",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-v-100",
+     "cite": "Tusc. V 100",
+     "cells": [
+      "Tusc.",
+      "V 100",
+      "jūcunditātemque vīctūs esse in dēsīderiō, nōn in satietāte",
+      "\"the pleasure of food lies in wanting it, not in being full\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tusc-v-100--2",
+     "cite": "Tusc. V 100",
+     "cells": [
+      "Tusc.",
+      "V 100",
+      "vestrae quidem cēnae nōn sōlum in praesentiā, sed etiam posterō diē jūcundae sunt",
+      "Timotheus to Plato: \"your dinners are pleasant not only on the day but the day after too\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tusc-v-108",
+     "cite": "Tusc. V 108",
+     "cells": [
+      "Tusc.",
+      "V 108",
+      "patria est, ubicumque est bene",
+      "Teucer: \"home is wherever one is well\" — travelling",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "tusc-v-108--2",
+     "cite": "Tusc. V 108",
+     "cells": [
+      "Tusc.",
+      "V 108",
+      "Sōcratēs quidem cum rogārētur cujātem sē esse dīceret, 'mundānum' inquit",
+      "Socrates, asked where he was from: \"the world\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tusc-v-118",
+     "cite": "Tusc. V 118",
+     "cells": [
+      "Tusc.",
+      "V 118",
+      "aut bibat, inquit, aut abeat",
+      "the Greek drinking rule: \"drink or go\" — \"eat it or leave the table\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "mores"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dē fīnibus bonōrum et malōrum"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "fin-ii-90",
+     "cite": "Fin. II 90",
+     "cells": [
+      "Fin.",
+      "II 90",
+      "cibī condīmentum esse famem, pōtiōnis sitim",
+      "Socrates: \"hunger is the sauce of food, thirst of drink\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fin-ii-105",
+     "cite": "Fin. II 105",
+     "cells": [
+      "Fin.",
+      "II 105",
+      "jūcundī āctī labōrēs",
+      "proverb: \"work done is pleasant\"",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fin-ii-105--2",
+     "cite": "Fin. II 105",
+     "cells": [
+      "Fin.",
+      "II 105",
+      "suāvis labōrum est praeteritōrum memoria",
+      "Euripides in Cicero's Latin: \"sweet is the memory of labours past\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fin-iii-62",
+     "cite": "Fin. III 62",
+     "cells": [
+      "Fin.",
+      "III 62",
+      "nātūrā fierī ut līberī ā parentibus amentur",
+      "\"it is nature's doing that children are loved by their parents\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fin-iii-62--2",
+     "cite": "Fin. III 62",
+     "cells": [
+      "Fin.",
+      "III 62",
+      "neque vērō haec inter sē congruere possent, ut nātūra et prōcreārī vellet et dīligī prōcreātōs nōn cūrāret",
+      "\"it wouldn't make sense for nature to want children born and not care that they be loved\"",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-iii-62--3",
+     "cite": "Fin. III 62",
+     "cells": [
+      "Fin.",
+      "III 62",
+      "quārum in fētū et in ēducātiōne labōrem cum cernimus, nātūrae ipsīus vōcem vidēmur audīre",
+      "\"when we see animals labour over their young, we seem to hear the voice of nature itself\" — birds feeding their nestlings",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-iii-63",
+     "cite": "Fin. III 63",
+     "cells": [
+      "Fin.",
+      "III 63",
+      "itemque formīcae, apēs, cicōniae aliōrum etiam causā quaedam faciunt",
+      "\"ants, bees, and storks also do some things for others' sake\" — watching storks, bees, or ants",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-v-2",
+     "cite": "Fin. V 2",
+     "cells": [
+      "Fin.",
+      "V 2",
+      "tanta vīs admonitiōnis inest in locīs",
+      "\"such power to remind us lies in places\"",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fin-v-2--2",
+     "cite": "Fin. V 2",
+     "cells": [
+      "Fin.",
+      "V 2",
+      "cujus etiam illī hortulī propinquī nōn memoriam sōlum mihi adferunt, sed ipsum videntur in cōnspectū meō pōnere",
+      "of Plato: \"those little gardens nearby not only remind me of him but seem to set him before my eyes\"",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-v-5",
+     "cite": "Fin. V 5",
+     "cells": [
+      "Fin.",
+      "V 5",
+      "suō enim quisque studiō maximē dūcitur",
+      "\"each person is drawn most by his own interest\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fin-v-5--2",
+     "cite": "Fin. V 5",
+     "cells": [
+      "Fin.",
+      "V 5",
+      "quācumque enim ingredimur, in aliquā historiā vestīgium pōnimus",
+      "\"wherever we walk here, we set foot on some history\" — walking in an old city",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fin-v-42",
+     "cite": "Fin. V 42",
+     "cells": [
+      "Fin.",
+      "V 42",
+      "serpere anguiculōs, nāre anaticulās, ēvolāre merulās, cornibus ūtī vidēmus bovēs, nepās acūleīs",
+      "\"we see little snakes crawl, ducklings swim, blackbirds fly off, oxen use their horns, scorpions their stings\" — the animal list",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-v-42--2",
+     "cite": "Fin. V 42",
+     "cells": [
+      "Fin.",
+      "V 42",
+      "parvī enim prīmō ortū sīc jacent, tamquam omnīnō sine animō sint",
+      "\"newborns at first lie as if they had no mind at all\" — looking at a baby",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-v-42--3",
+     "cite": "Fin. V 42",
+     "cells": [
+      "Fin.",
+      "V 42",
+      "cum autem paulum firmitātis accessit, et animō ūtuntur et sēnsibus cōnītunturque, ut sēsē ērigant, et manibus ūtuntur et eōs agnōscunt, ā quibus ēducantur",
+      "\"when they gain a little strength they use mind and senses, try to stand up, use their hands, and know those who bring them up\"",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-v-42--4",
+     "cite": "Fin. V 42",
+     "cells": [
+      "Fin.",
+      "V 42",
+      "deinde aequālibus dēlectantur libenterque sē cum iīs congregant dantque sē ad lūdendum fābellārumque audītiōne dūcuntur",
+      "\"then they enjoy children their own age, gladly join them, give themselves to play, and are drawn by hearing stories\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-v-42--5",
+     "cite": "Fin. V 42",
+     "cells": [
+      "Fin.",
+      "V 42",
+      "dēque eō, quod ipsīs superat, aliīs grātificārī volunt",
+      "\"and they want to give others some of what they have to spare\" — sharing",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-v-42--6",
+     "cite": "Fin. V 42",
+     "cells": [
+      "Fin.",
+      "V 42",
+      "animadvertuntque ea, quae domī fīunt, cūriōsius incipiuntque commentārī aliquid et discere et eōrum, quōs vident, volunt nōn ignōrāre nōmina",
+      "\"they watch what goes on at home closely, begin to make things up and learn, and want to know the names of everyone they see\" — the naming age",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-v-42--7",
+     "cite": "Fin. V 42",
+     "cells": [
+      "Fin.",
+      "V 42",
+      "sī vīcērunt, efferunt sē laetitiā, victī dēbilitantur animōsque dēmittunt",
+      "\"if they win they are beside themselves with joy; if they lose they wilt and lose heart\" — losing at a game",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fin-v-43",
+     "cite": "Fin. V 43",
+     "cells": [
+      "Fin.",
+      "V 43",
+      "in puerīs virtūtum quasi scintillās vidēmus",
+      "\"in children we see sparks, as it were, of the virtues\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fin-v-48",
+     "cite": "Fin. V 48",
+     "cells": [
+      "Fin.",
+      "V 48",
+      "vidēmusne ut puerī nē verberibus quidem ā contemplandīs rēbus perquīrendīsque dēterreantur? ut pulsī recurrant? ut aliquid scīre sē gaudeant? ut id aliīs narrāre gestiant?",
+      "\"don't we see how children can't be kept from looking into things even by blows? how, pushed away, they run back? how they love knowing something, and itch to tell others?\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-v-48--2",
+     "cite": "Fin. V 48",
+     "cells": [
+      "Fin.",
+      "V 48",
+      "ut pompā, lūdīs atque ejus modī spectāculīs teneantur ob eamque rem vel famem et sitim perferant",
+      "\"how they are held by a parade, games, and such shows, and will put up with hunger and thirst for them\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-v-55",
+     "cite": "Fin. V 55",
+     "cells": [
+      "Fin.",
+      "V 55",
+      "vidēmus igitur ut conquiēscere nē īnfantēs quidem possint",
+      "\"we see that not even babies can keep still\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fin-v-55--2",
+     "cite": "Fin. V 55",
+     "cells": [
+      "Fin.",
+      "V 55",
+      "cum vērō paulum prōcessērunt, lūsiōnibus vel labōriōsīs dēlectantur",
+      "\"once they're a bit older they enjoy games, even tiring ones\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fin-v-61",
+     "cite": "Fin. V 61",
+     "cells": [
+      "Fin.",
+      "V 61",
+      "indicant puerī, in quibus ut in speculīs nātūra cernitur",
+      "\"children show it: in them, as in mirrors, nature is seen\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-v-61--2",
+     "cite": "Fin. V 61",
+     "cells": [
+      "Fin.",
+      "V 61",
+      "quanta studia dēcertantium sunt! quanta ipsa certāmina! ut illī efferuntur laetitiā, cum vīcērunt! ut pudet victōs! ut sē accūsārī nōlunt! quam cupiunt laudārī!",
+      "\"how keen they are to compete! what contests! how they exult when they win! how ashamed when they lose! how they hate being blamed! how they long for praise!\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Exempla periodī"
+  },
+  {
+   "type": "prose",
+   "md": "Complete sentences, quoted exactly, chosen as models of Cicero's narrative period for the narrator of a story: the remembered scene (*meminī* + inf.), the anecdote told by hearsay (*ferunt*, *memoriae prōditum est*), the *cum*-clause that sets the scene, the relative connection, the historic present for the punchline."
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Sentence",
+    "Syntax",
+    "Use"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 4,
+    "child": null
+   },
+   "rows": [
+    {
+     "id": "amic-2",
+     "cite": "Amic. 2",
+     "cells": [
+      "Amic.",
+      "2",
+      "cum saepe multa, tum meminī domī in hēmicycliō sedentem, ut solēbat, cum et ego essem ūnā et paucī admodum familiārēs, in eum sermōnem illum incidere quī tum forte multīs erat in ōre.",
+      "*meminī* + acc. + present inf. for a remembered scene; *ut solēbat* parenthesis; *cum* + impf. subj. for who was present; relative clause to name the topic",
+      "opening a remembered evening: \"I remember him sitting at home in the garden seat, as he used to, with me and a few friends there, when talk turned to …\""
+     ],
+     "occ": [
+      "fabulae",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-44--4",
+     "cite": "Sen. 44",
+     "cells": [
+      "Sen.",
+      "44",
+      "C. Duellium M. f., quī Poenōs classe prīmus dēvīcerat, redeuntem ā cēnā senem saepe vidēbam puer; dēlectābātur cēreō fūnālī et tībīcine, quae sibi nūllō exemplō prīvātus sūmpserat; tantum licentiae dabat glōria.",
+      "object first with a relative clause of back-story; participle *redeuntem*; predicate *puer* (\"as a boy\"); imperfects of habit; closing *sententia* with partitive gen.",
+      "\"as a boy I often saw Gaius Duellius, son of Marcus, the first man to beat the Carthaginians at sea, coming home from dinner in his old age; he loved his wax torch and his piper, which he had taken for himself without precedent, though a private citizen: so much licence did his glory give him\" — a childhood memory of an old neighbour, ending in a one-line moral"
+     ],
+     "occ": [
+      "fabulae",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sen-63--3",
+     "cite": "Sen. 63",
+     "cells": [
+      "Sen.",
+      "63",
+      "quīn etiam memoriae prōditum est, cum Athēnīs lūdīs quīdam in theātrum grandis nātū vēnisset, magnō cōnsessū locum nusquam eī datum ā suīs cīvibus; cum autem ad Lacedaemoniōs accessisset, quī lēgātī cum essent, certō in locō cōnsēderant, cōnsurrēxisse omnēs illī dīcuntur et senem sessum recēpisse.",
+      "*memoriae prōditum est* + acc.-inf.; two balanced *cum* + pluperf. subj. clauses (*cum … ; cum autem …*); personal *dīcuntur* + inf.; supine *sessum*",
+      "\"it is even handed down that when a man of great age came into the theatre at Athens during the games, nowhere in that great crowd did his own citizens give him a place; but when he came to the Spartans, who as envoys had their own fixed seats, they all, it is said, stood up and gave the old man a seat\" — a story told as tradition, with a contrast in two halves: what the Athenians did, what the Spartans did"
+     ],
+     "occ": [
+      "fabulae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-iii-58--4",
+     "cite": "Off. III 58",
+     "cells": [
+      "Off.",
+      "III 58",
+      "ad cēnam temporī vēnit Canius; opipārē ā Pȳthiō adparātum convīvium, cumbārum ante oculōs multitūdō, prō sē quisque, quod cēperat, adferēbat; ante pedēs Pȳthiī piscēs abjiciēbantur.",
+      "perfect for the event, then verbless clauses (*adparātum convīvium*, *multitūdō*), and imperfects for the scene; *prō sē quisque*",
+      "\"Canius came to dinner on time; Pythius had laid on a splendid feast, a crowd of boats was before their eyes, each man brought what he had caught, and the fish were thrown down at Pythius' feet\" — arrival at a dinner, the scene sketched in quick strokes"
+     ],
+     "occ": [
+      "fabulae",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-iii-59--4",
+     "cite": "Off. III 59",
+     "cells": [
+      "Off.",
+      "III 59",
+      "invītat Canius postrīdiē familiārēs suōs, venit ipse mātūrē, scalmum nūllum videt. quaerit ex proximō vīcīnō, num fēriae quaedam piscātōrum essent, quod eōs nūllōs vidēret.",
+      "run of historic presents without connectives; indirect question with *num*; *quod* + subj. giving the speaker's reason",
+      "\"next day Canius invites his friends and comes early himself; he sees not an oar. He asks the nearest neighbour whether it is some fishermen's holiday, since he sees none of them\" — the punchline told fast: next day, nothing there, a question to the neighbour"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "off-iii-112--2",
+     "cite": "Off. III 112",
+     "cells": [
+      "Off.",
+      "III 112",
+      "cui cum esset nūntiātum, quī illum īrātum allātūrum ad sē aliquid contrā patrem arbitrārētur, surrēxit ē lectulō remōtīsque arbitrīs ad sē adulēscentem jussit venīre.",
+      "relative connection *cui*; causal *quī* + subj.; future participle in acc.-inf.; abl. abs. *remōtīs arbitrīs*; *jussit* + acc.-inf.",
+      "\"when this was reported to him, he thought the angry young man would be bringing him something against his father; he got up from his bed, sent everyone else away, and had the young man come in to him\" — someone arrives early in the morning: who was told, what he expected, what he did"
+     ],
+     "occ": [
+      "fabulae",
+      "mane"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-v-64--2",
+     "cite": "Tusc. V 64",
+     "cells": [
+      "Tusc.",
+      "V 64",
+      "cujus ego quaestor ignōrātum ab Syrācūsānīs, cum esse omnīnō negārent, saeptum undique et vestītum vepribus et dūmētīs indāgāvī sepulcrum.",
+      "relative connection; object *sepulcrum* held to the end with three participles hung on it; concessive *cum*",
+      "\"when I was quaestor I tracked down his tomb, unknown to the Syracusans, who said it did not exist at all, hedged round on every side and clothed in brambles and thickets\" — a storyteller's own discovery: something everyone had forgotten, found overgrown"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-v-65--2",
+     "cite": "Tusc. V 65",
+     "cells": [
+      "Tusc.",
+      "V 65",
+      "ego autem cum omnia conlūstrārem oculīs — est enim ad portās Agragantīnās magna frequentia sepulcrōrum —, animum advertī columellam nōn multum ē dūmīs ēminentem, in quā inerat sphaerae figūra et cylindrī.",
+      "*cum* + impf. subj.; explanatory parenthesis with *enim*; *animum advertī* + acc. with participle; relative clause for the detail",
+      "searching a place and spotting the thing: \"as I was looking over everything (for there is a great crowd of tombs at the Agrigentine gate), I noticed a little column standing out a little from the brambles, with the figure of a sphere and a cylinder on it\""
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-v-97--3",
+     "cite": "Tusc. V 97",
+     "cells": [
+      "Tusc.",
+      "V 97",
+      "Sōcratēn ferunt, cum ūsque ad vesperum contentius ambulāret quaesītumque esset ex eō quārē id faceret, respondisse sē, quō melius cēnāret, obsōnāre ambulandō famem.",
+      "*ferunt* + acc.-inf.; *cum* clause with two verbs (impf. + pluperf. pass. impersonal); indirect question; purpose *quō* + comparative; gerund *ambulandō*",
+      "\"they say that Socrates, when he was walking rather hard until evening and was asked why he did it, answered that he was shopping for hunger by walking, so as to dine the better\" — an anecdote told by hearsay, ending in the hero's witty reply"
+     ],
+     "occ": [
+      "fabulae",
+      "mensa",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fin-v-4",
+     "cite": "Fin. V 4",
+     "cells": [
+      "Fin.",
+      "V 4",
+      "scīs enim mē quōdam tempore Metapontum vēnisse tēcum neque ad hospitem ante dēvertisse, quam Pȳthagorae ipsum illum locum, ubi vītam ēdiderat, sēdemque vīderim.",
+      "*scīs* + acc.-inf.; *ante … quam* split round the clause, with perf. subj.; relative *ubi* with pluperf.",
+      "\"you know that I once came to Metapontum with you, and did not turn in at my host's until I had seen the very place where Pythagoras ended his life, and his seat\" — arriving in a town and visiting the famous place before even going to the hotel"
+     ],
+     "occ": [
+      "iter",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tusc-v-61--2",
+     "cite": "Tusc. V 61",
+     "cells": [
+      "Tusc.",
+      "V 61",
+      "nam cum quīdam ex ejus adsentātōribus, Damoclēs, commemorāret in sermōne cōpiās ejus, opēs, majestātem dominātūs, rērum abundantiam, magnificentiam aedium rēgiārum negāretque umquam beātiōrem quemquam fuisse, 'vīsne igitur,' inquit, 'ō Damocle, quoniam tē haec vīta dēlectat, ipse eam dēgustāre et fortūnam experīrī meam?'",
+      "long *cum* clause with an asyndetic list and a second verb joined by *-que*; then direct speech breaking in with *inquit*",
+      "\"when one of his flatterers, Damocles, was going over in talk his forces, his wealth, the majesty of his rule, the abundance of his goods, and the splendour of the royal palace, and was saying that no one had ever been happier, he said: 'Then, Damocles, since this life delights you, would you like to taste it yourself and try my fortune?'\" — a story-teller's build-up to a question: the flatterer lists the riches, then the king's offer"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The twenty most useful for daily family speech:"
+  },
+  {
+   "type": "prose",
+   "md": "1. quod est, eō decet ūtī et quicquid agās agere prō vīribus (Sen. 27)\n2. istō bonō ūtāre, dum adsit; cum absit, nē requīrās (Sen. 33)\n3. at memoria minuitur. crēdō, nisi eam exerceās (Sen. 21)\n4. serit arborēs quae alterī saeclō prōsint (Sen. 24)\n5. nēmō enim est tam senex quī sē annum nōn putet posse vīvere (Sen. 24)\n6. quid quōque diē dīxerim, audierim, ēgerim, commemorō vesperī (Sen. 38) — the bedtime review\n7. quasi pōma ex arboribus, crūda sī sunt, vix ēvelluntur, sī mātūra et cocta, dēcidunt (Sen. 71)\n8. dī meliōra! (Sen. 47)\n9. parēs … cum paribus facillimē congregantur (Sen. 7)\n10. amīcus certus in rē incertā cernitur (Amic. 64)\n11. multōs modiōs salis simul edendōs esse (Amic. 67)\n12. amīcōrum esse commūnia omnia (Off. I 51)\n13. nōn nōbīs sōlum nātī sumus (Off. I 22)\n14. lūdendī etiam est quīdam modus retinendus (Off. I 104)\n15. ut incipiendī ratiō fuerit, ita sit dēsinendī modus (Off. I 135)\n16. nōn prohibēre aquā prōfluente, patī ab igne ignem capere (Off. I 52)\n17. cibī condīmentum esse famem, pōtiōnis sitim (Fin. II 90)\n18. patria est, ubicumque est bene (Tusc. V 108)\n19. dum dēfervēscat īra (Tusc. IV 78)\n20. jūcundī āctī labōrēs (Fin. II 105)"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dē senectūte"
+  },
+  {
+   "type": "prose",
+   "md": "For speaking of old age, or with an old person (*Catō major* above all):"
+  },
+  {
+   "type": "prose",
+   "md": "1. Masinissa … hodiē nōnāgintā nātus annōs … nūllō imbrī, nūllō frīgore addūcī ut capite opertō sit (Sen. 34)\n2. senectūs … sit operōsa et semper agēns aliquid et mōliēns (Sen. 26)\n3. quid enim est jūcundius senectūte stīpātā studiīs juventūtis? (Sen. 28)\n4. M. … Valerium Corvīnum accēpimus ad centēsimum annum perdūxisse, cum esset ācta jam aetāte in agrīs eōsque coleret (Sen. 60)\n5. dīs immortālibus, quī mē nōn accipere modo haec ā majōribus voluērunt, sed etiam posterīs prōdere (Sen. 25)\n6. salūtārī, adpetī, dēcēdī, adsurgī, dēdūcī, redūcī, cōnsulī (Sen. 63)\n7. convīviumque vīcīnōrum cotīdiē compleō (Sen. 46)\n8. vicissim autem senēs in adulēscentium cāritāte acquiēscimus (Amic. 101)\n9. ubi enim potest illa aetās aut calēscere vel aprīcātiōne melius vel ignī …? (Sen. 57)\n10. nōbīs senibus ex lūsiōnibus multīs tālōs relinquant et tesserās (Sen. 58)"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ad narrātōrem"
+  },
+  {
+   "type": "prose",
+   "md": "Ten lines for a storyteller to quote or allude to:"
+  },
+  {
+   "type": "prose",
+   "md": "1. habēs ā patre mūnus, Mārce fīlī (Off. III 121)\n2. quācumque enim ingredimur, in aliquā historiā vestīgium pōnimus (Fin. V 5)\n3. tanta vīs admonitiōnis inest in locīs (Fin. V 2)\n4. hōrae quidem cēdunt et diēs et mēnsēs et annī, nec praeteritum tempus umquam revertitur (Sen. 69)\n5. vēr enim tamquam adulēscentiam significat ostenditque frūctūs futūrōs (Sen. 70)\n6. ita sēnsim sine sēnsū aetās senēscit (Sen. 38)\n7. quasi terram vidēre videar aliquandōque in portum ex longā nāvigātiōne esse ventūrus (Sen. 71)\n8. ex vītā ita discēdō tamquam ex hospitiō, nōn tamquam ē domō (Sen. 84)\n9. sīc nātūra sōlitārium nihil amat (Amic. 88)\n10. indicant puerī, in quibus ut in speculīs nātūra cernitur (Fin. V 61)"
+  }
+ ]
+}

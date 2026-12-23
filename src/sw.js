@@ -3,7 +3,7 @@
 // version is a hash of the files below, so any change to them replaces the saved copies.
 const VERSION = '{{version}}';
 const CORE = 'lexicon-core-' + VERSION;   // the pages and files every visit needs, saved when the worker installs
-const PAGES = 'lexicon-pages';            // entry and word pages, and the picture cards' pictures, saved as they are read
+const PAGES = 'lexicon-pages';            // entry and word pages, the quotations' pages, and the picture cards' pictures, saved as they are read
 const PAGES_MAX = 600;
 const FILES = {{files}};
 
@@ -25,9 +25,12 @@ self.addEventListener('activate', event => {
 // (hundreds, and more with every subject added), but they are what the cards need offline; they are
 // fetched by src/chartae.js, the round's first, and it removes those of cards that are gone. Until a
 // picture is here, the card shows the small preview carried in assets/chartae-data.js.
+// The pages of the quotations (loci/) are kept too, once read: they are few, some fifty, and long, and
+// a reader who has opened one means to use it (Claude's choice).
 const PICTURE = /\/chartae\/[^/]+$/;
+const KEPT = /\/(?:chartae|loci)\/[^/]+$/;
 async function trim(cache) {
-  const keys = (await cache.keys()).filter(key => !PICTURE.test(new URL(key.url).pathname));
+  const keys = (await cache.keys()).filter(key => !KEPT.test(new URL(key.url).pathname));
   await Promise.all(keys.slice(0, Math.max(0, keys.length - PAGES_MAX)).map(key => cache.delete(key)));
 }
 

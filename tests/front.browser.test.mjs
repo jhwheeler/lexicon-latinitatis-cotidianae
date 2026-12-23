@@ -30,7 +30,7 @@ const box = locator => locator.evaluate(node => { const { top, bottom, left, rig
 const sideways = page => page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
 const bar = page => page.locator('.site-nav');
 const GAP = 'theodorus.html';
-const PAGES = ['index.html', 'topics.html', 'games.html', 'words.html', 'latin.html', 'k/culina.html', 'c/soap.html', 'l/caccabus.html', 'rulings.html', 'review.html',
+const PAGES = ['index.html', 'topics.html', 'games.html', 'words.html', 'latin.html', 'k/culina.html', 'c/soap.html', 'l/caccabus.html', 'rulings.html', 'review.html', 'loci.html', 'loci/plautus.html',
   'practice.html', 'chartae.html', 'hora.html', GAP, 'verbum-deest.html', 'aenigmata.html', 'praelectio.html'];
 
 test('the first screen of a phone: what it is, the search, four games, the topics, and the bar', async () => {
@@ -98,12 +98,12 @@ test('the bar is on every page of a phone, 48px or more, over nothing; from 700p
         const last = await page.evaluate(() => Math.max(...[...document.querySelectorAll('main, footer')].map(n => n.getBoundingClientRect().bottom)));
         assert.ok(last <= nav.top + 1, `${at}: the page ends at ${last}, the bar begins at ${nav.top}`);
       } else {
-        assert.deepEqual(shown.map(([name]) => name), ['Search', 'Topics', 'A–Z', 'Play', 'About'], at);
+        assert.deepEqual(shown.map(([name]) => name), ['Search', 'Topics', 'A–Z', 'Quotations', 'Play', 'About'], at);
         assert.ok(nav.top < 140 && shown.every(([, tall]) => tall >= 44), at);
       }
     }
   }
-  for (const [path, name] of [['index.html', 'Search'], ['topics.html', 'Topics'], ['k/culina.html', 'Topics'], ['words.html', 'A–Z'], ['games.html', 'Play'], ['hora.html', 'Play']]) {
+  for (const [path, name] of [['index.html', 'Search'], ['topics.html', 'Topics'], ['k/culina.html', 'Topics'], ['words.html', 'A–Z'], ['loci.html', 'Quotations'], ['loci/plautus.html', 'Quotations'], ['games.html', 'Play'], ['hora.html', 'Play']]) {
     await page.goto(base + path);
     assert.deepEqual(await page.locator('.site-nav [aria-current="page"]').allTextContents(), [name], path);
   }

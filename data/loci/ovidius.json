@@ -1,0 +1,4022 @@
+{
+ "slug": "ovidius",
+ "title": "Locī ex Ovidiō — Ars, Remedia, Metamorphōsēs, Fāstī, Tristia, Ex Pontō",
+ "rows": 230,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, or quoted and alluded to in a story. Cited as \"(Ars II 197)\", \"(Rem. 91)\", \"(Met. VIII 208)\", \"(Fast. IV 87)\" — book, line; \"(Trist. IV 10, 3)\", \"(Pont. IV 10, 5)\" — book, poem, line."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Ovid is the conversational poet.** Ovid writes the way a quick-witted person talks, and his elegiac couplet is a ready-made saying: two lines, one thought, closed. The *Ars* and *Remedia* are mock-didactic advice in the second person. They are full of imperatives and *fac … ut* that work just as well with a toddler as with a lover. Examples: *cēde repugnantī: cēdendō victor abībis*, *perfer et obdūrā*, *dum furor in cursū est, currentī cēde furōrī*, *fac tibi cōnsuēscat*, *prīncipiīs obstā*, *rēs age, tūtus eris*. Ovid is also the poet of gradual growth: the drop that hollows the stone (Ars I 476; Pont. IV 10, 5), the twig that becomes a shade tree (Rem. 85–88), the river that grows as it goes (Ars II 343), the calf you once stroked that is now a bull (Ars II 341). The *Metamorphōsēs* is the family storybook: Icarus playing with the feathers at his father's elbow, the boy Perdix who invented the saw from a fish's backbone, Midas's golden bread, the Lycian frogs still cursing *sub aquā, sub aquā*, the raven that was once white, the silent house of Sleep. The *Fāstī* is the calendar, and the right book for the seasons with a child: why April opens, May belongs to the old and June to the young, Janus with two faces, New Year sweets, the first swallow, beans and bacon on 1 June, the Pleiades (*Vergiliae*) rising in May, Flora's garden, Proserpina picking flowers, old Celeus coming home with acorns and blackberries. The *Tristia* and *Ex Pontō* are written from Tomis, on the Black Sea coast of modern Romania. They give homesickness and homecoming, and a Danube winter: a frozen beard, wine in chunks, walking on the ice, then violets, swallows, ball, and hoop when spring comes (Trist. III 10, III 12)."
+  },
+  {
+   "type": "prose",
+   "md": "**Why he is good for a storyteller.** The hexameter set pieces can stand in a story as a quoted verse block. Examples: the four seasons standing in the Sun's palace (Met. II 25–30); the year as a human life (Met. XV 199–213); the Flood with a fish in the top of an elm (Met. I 293–308); Pythagoras on time flowing like a river (Met. XV 177–185). The storyteller can also borrow the elegist's closing *sententia*: *omnia mūtantur, nihil interit*; *tempus edāx rērum*; *tempora lābuntur, tacitīsque senēscimus annīs*; *nesciō quā nātāle solum dulcēdine cūnctōs dūcit*."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every phrase was checked by script, not from memory, against the Latin Library text via the CLTK mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/ovid/ovid.artis1–3.txt, ovid.rem.txt, ovid.met1–15.txt, ovid.fasti1–6.txt, ovid.tristia1–5.txt, ovid.ponto1–4.txt). The script stripped macrons, normalised *u/v* and *i/j*, treated assimilation spellings as identical (*adsp-/asp-*, *inr-/irr-*, *conl-/coll-*, *volt/vult*), and searched each stretch between ellipses in the cited book. Line numbers come from the Perseus TEI texts (canonical-latinLit phi0959.phi004–009), checked against the Latin Library's own markers (which follow the line they number). That cross-check matters because the Latin Library files run several lines together in *Remedia* and *Fāstī* V, and their numbering drifts in places. Couplets are cited first line–last line. Where the Latin Library reading differs from Perseus, the Latin Library reading is printed and the Perseus reading noted beside it, for example Met. II 91 *pignora*, Met. XIV 630 *virgam*, Fast. IV 399 *nōta*, Fast. IV 440 *rhoean*. Macrons are spelling: full, with hidden quantities per Lewis & Short and Bennett. Examples: *āctus, tāctus, frūctus, jūnctus, vīnctus, lēctus, ustus, fōns, mōns, īnfāns, cōnsuēscō*; *-ēscō* inchoatives; *ānulus, vōmer, āles, ambōrum, ipsīus*. Verse quantities that differ from prose are printed as Ovid scans them (*ipsius* at Fast. I 40). *magnus, maximus, firmus* are unmarked as in Lewis. ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cēde repugnantī — obsequium, patientia, lēnitās"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ars-ii-197",
+     "cite": "Ars II 197",
+     "cells": [
+      "Ars",
+      "II 197",
+      "cēde repugnantī: cēdendō victor abībis",
+      "\"give way to the one who resists: by yielding you'll come away the winner\" — the toddler's 'no!'",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ars-ii-198-200",
+     "cite": "Ars II 198–200",
+     "cells": [
+      "Ars",
+      "II 198–200",
+      "fac modo, quās partēs illa jubēbit, agās. arguet, arguitō; quicquid probat illa, probātō; quod dīcet, dīcās; quod negat illa, negēs",
+      "\"just play whatever part she gives you: if she objects, object; what she approves, approve; say what she says, deny what she denies\" — playing along in a child's game",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ars-ii-177-178",
+     "cite": "Ars II 177–178",
+     "cells": [
+      "Ars",
+      "II 177–178",
+      "perfer et obdūrā: postmodo mītis erit",
+      "\"bear it and hold out: soon he'll be gentle\" — waiting out a tantrum",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-ii-179-180",
+     "cite": "Ars II 179–180",
+     "cells": [
+      "Ars",
+      "II 179–180",
+      "flectitur obsequiō curvātus ab arbore rāmus: frangis, sī vīrēs experiēre tuās",
+      "\"a branch bends if you go with it; try your strength on it and you'll break it\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-ii-181-182",
+     "cite": "Ars II 181–182",
+     "cells": [
+      "Ars",
+      "II 181–182",
+      "obsequiō trānantur aquae: nec vincere possīs flūmina, sī contrā, quam rapit unda, natēs",
+      "\"you swim across water by going with it; you can't beat a river by swimming against the current\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-ii-183-184",
+     "cite": "Ars II 183–184",
+     "cells": [
+      "Ars",
+      "II 183–184",
+      "obsequium tigrēsque domat Numidāsque leōnēs; rūstica paulātim taurus arātra subit",
+      "\"patience tames tigers and African lions; little by little the bull goes under the plough\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-119-120",
+     "cite": "Rem. 119–120",
+     "cells": [
+      "Rem.",
+      "119–120",
+      "dum furor in cursū est, currentī cēde furōrī; difficilēs aditūs impetus omnis habet",
+      "\"while the rage is running, give way to it as it runs; every outburst is hard to approach\" — the tantrum",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-121-122",
+     "cite": "Rem. 121–122",
+     "cells": [
+      "Rem.",
+      "121–122",
+      "stultus, ab oblīquō quī cum dēscendere possit, pugnat in adversās īre natātor aquās",
+      "\"foolish the swimmer who, when he could come down slantwise, fights to swim straight against the stream\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rem-123-126",
+     "cite": "Rem. 123–126",
+     "cells": [
+      "Rem.",
+      "123–126",
+      "impatiēns animus nec adhūc tractābilis artem respuit, atque odiō verba monentis habet. adgrediar melius tum, cum sua vulnera tangī jam sinet, et vērīs vōcibus aptus erit",
+      "\"a mind still raw and unmanageable spits out advice and hates the adviser's words; I'll approach better when it lets the sore be touched and is ready for the truth\" — talking it over after the storm",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rem-131-132",
+     "cite": "Rem. 131–132",
+     "cells": [
+      "Rem.",
+      "131–132",
+      "temporis ars medicīna ferē est: data tempore prōsunt, et data nōn aptō tempore vīna nocent",
+      "\"medicine is mostly the art of timing: given at the right time things help; wine given at the wrong time harms\"",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-ii-145-146",
+     "cite": "Ars II 145–146",
+     "cells": [
+      "Ars",
+      "II 145–146",
+      "dextera praecipuē capit indulgentia mentēs; asperitās odium saevaque bella movet",
+      "\"kindly indulgence wins hearts best; harshness stirs up hatred and fierce wars\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-ii-151-152",
+     "cite": "Ars II 151–152",
+     "cells": [
+      "Ars",
+      "II 151–152",
+      "este procul, lītēs et amārae proelia linguae: dulcibus est verbīs mollis alendus amor",
+      "\"away with quarrels and bitter tongue-battles: gentle love must be fed with sweet words\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-144",
+     "cite": "Rem. 144",
+     "cells": [
+      "Rem.",
+      "144",
+      "cēdit amor rēbus: rēs age, tūtus eris",
+      "\"love gives way to business: keep busy and you'll be safe\" — distraction as cure",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "negotium"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Paulātim — cōnsuētūdō, tempus, gutta cavat lapidem"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "pont-iv-10-5-6",
+     "cite": "Pont. IV 10, 5–6",
+     "cells": [
+      "Pont.",
+      "IV 10, 5–6",
+      "gutta cavat lapidem, cōnsūmitur ānulus ūsū, atteritur pressā vōmer aduncus humō",
+      "\"a drop hollows the stone, a ring wears thin with use, the curved ploughshare is worn by the pressing earth\" — the dripping tap, the worn step (Heinsius: *et teritur*)",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "pont-iv-10-7",
+     "cite": "Pont. IV 10, 7",
+     "cells": [
+      "Pont.",
+      "IV 10, 7",
+      "tempus edāx igitur praeter nōs omnia perdet",
+      "\"so devouring time will destroy everything — except me\"",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-i-471-472",
+     "cite": "Ars I 471–472",
+     "cells": [
+      "Ars",
+      "I 471–472",
+      "tempore difficilēs veniunt ad arātra juvencī, tempore lenta patī frēna docentur equī",
+      "\"in time stubborn bullocks come to the plough; in time horses learn to bear the pliant bit\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-i-473-476",
+     "cite": "Ars I 473–476",
+     "cells": [
+      "Ars",
+      "I 473–476",
+      "ferreus adsiduō cōnsūmitur ānulus ūsū, interit adsiduā vōmer aduncus humō. quid magis est saxō dūrum, quid mollius undā? dūra tamen mollī saxa cavantur aquā",
+      "\"an iron ring wears away with constant use; the curved ploughshare dies in the constant soil. What is harder than stone, softer than water? Yet hard stones are hollowed by soft water\" — at the stream",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-ii-341-342",
+     "cite": "Ars II 341–342",
+     "cells": [
+      "Ars",
+      "II 341–342",
+      "quem taurum metuis, vitulum mulcēre solēbās: sub quā nunc recubās arbore, virga fuit",
+      "\"the bull you fear you used to stroke as a calf; the tree you lie under was once a twig\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-ii-343-344",
+     "cite": "Ars II 343–344",
+     "cells": [
+      "Ars",
+      "II 343–344",
+      "nāscitur exiguus, sed opēs adquīrit eundō, quāque venit, multās accipit amnis aquās",
+      "\"a river is born small, but gains strength as it goes, and takes in many waters along its way\" — following the stream to the river",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-ii-345",
+     "cite": "Ars II 345",
+     "cells": [
+      "Ars",
+      "II 345",
+      "fac tibi cōnsuēscat: nīl adsuētūdine majus",
+      "\"get him used to you: nothing is stronger than habit\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ars-ii-351-352",
+     "cite": "Ars II 351–352",
+     "cells": [
+      "Ars",
+      "II 351–352",
+      "dā requiem: requiētus ager bene crēdita reddit, terraque caelestēs ārida sorbet aquās",
+      "\"give it a rest: a field left fallow repays the seed well, and dry earth drinks in the rain\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-ii-647-648",
+     "cite": "Ars II 647–648",
+     "cells": [
+      "Ars",
+      "II 647–648",
+      "quod male fers, adsuēsce, ferēs bene; multa vetustus lēniet",
+      "\"what you bear badly, get used to: you'll bear it well; age will soften much\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-ii-649-652",
+     "cite": "Ars II 649–652",
+     "cells": [
+      "Ars",
+      "II 649–652",
+      "dum novus in viridī coalēscit cortice rāmus, concutiat tenerum quaelibet aura, cadet: mox eadem ventīs, spatiō dūrāta, resistet, firmaque adoptīvās arbor habēbit opēs",
+      "\"while a new graft is knitting into the green bark, any breeze can shake it off; later, hardened by time, it will stand up to the winds, and the tree will be strong with its adopted wealth\" — the grafted apple tree",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rem-81-82",
+     "cite": "Rem. 81–82",
+     "cells": [
+      "Rem.",
+      "81–82",
+      "opprime, dum nova sunt, subitī mala sēmina morbī, et tuus incipiēns īre resistat equus",
+      "\"crush the bad seeds of a sudden illness while they're new; rein your horse in as it starts to bolt\"",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-83-84",
+     "cite": "Rem. 83–84",
+     "cells": [
+      "Rem.",
+      "83–84",
+      "nam mora dat vīrēs, tenerās mora percoquit ūvās, et validās segetēs quae fuit herba, facit",
+      "\"time gives strength: time ripens the tender grapes, and turns what was grass into strong corn\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-85-88",
+     "cite": "Rem. 85–88",
+     "cells": [
+      "Rem.",
+      "85–88",
+      "quae praebet lātās arbor spatiantibus umbrās, quō posita est prīmum tempore virga fuit; tum poterat manibus summā tellūre revellī: nunc stat in immēnsum vīribus aucta suīs",
+      "\"the tree that gives wide shade to walkers was a twig when first planted; then you could pull it out of the soil by hand; now it stands, grown huge by its own strength\" — an old walnut tree",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-91-92",
+     "cite": "Rem. 91–92",
+     "cells": [
+      "Rem.",
+      "91–92",
+      "prīncipiīs obstā; sērō medicīna parātur, cum mala per longās convaluēre morās",
+      "\"resist the beginnings: medicine comes too late when the illness has grown strong through long delay\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rem-93-94",
+     "cite": "Rem. 93–94",
+     "cells": [
+      "Rem.",
+      "93–94",
+      "sed properā, nec tē ventūrās differ in hōrās; quī nōn est hodiē, crās minus aptus erit",
+      "\"hurry, don't put yourself off to the hours to come: who isn't ready today will be less so tomorrow\" — tidying up now",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rem-97-98",
+     "cite": "Rem. 97–98",
+     "cells": [
+      "Rem.",
+      "97–98",
+      "flūmina pauca vidēs dē magnīs fontibus orta: plūrima collēctīs multiplicantur aquīs",
+      "\"few rivers spring from great sources; most grow by gathering waters\" — streams joining",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-104",
+     "cite": "Rem. 104",
+     "cells": [
+      "Rem.",
+      "104",
+      "dīcimus adsiduē 'crās quoque fīet idem'",
+      "\"we keep saying, 'it'll be the same tomorrow too'\" — putting things off",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-420",
+     "cite": "Rem. 420",
+     "cells": [
+      "Rem.",
+      "420",
+      "sed, quae nōn prōsunt singula, multa juvant",
+      "\"things that do no good one at a time help when there are many\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-421-422",
+     "cite": "Rem. 421–422",
+     "cells": [
+      "Rem.",
+      "421–422",
+      "parva necat morsū spatiōsum vīpera taurum: ā cane nōn magnō saepe tenētur aper",
+      "\"a small viper kills a huge bull with its bite; a boar is often held by a small dog\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-424",
+     "cite": "Rem. 424",
+     "cells": [
+      "Rem.",
+      "424",
+      "dē multīs grandis acervus erit",
+      "\"out of many small things a big heap will grow\" — the piggy bank, the woodpile",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "trist-iv-6-1-4",
+     "cite": "Trist. IV 6, 1–4",
+     "cells": [
+      "Trist.",
+      "IV 6, 1–4",
+      "tempore rūricolae patiēns fit taurus arātrī, praebet et incurvō colla premenda jugō; tempore pāret equus lentīs animōsus habēnīs, et placidō dūrōs accipit ōre lupōs",
+      "\"with time the bull grows patient of the farmer's plough and offers his neck to the curved yoke; with time the spirited horse obeys the reins and takes the hard bit in a calm mouth\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "trist-iv-6-9-12",
+     "cite": "Trist. IV 6, 9–12",
+     "cells": [
+      "Trist.",
+      "IV 6, 9–12",
+      "tempus ut extēnsīs tumeat facit ūva racēmīs, vixque merum capiant grāna quod intus habent; tempus et in cānās sēmen prōdūcit aristās, et nē sint trīstī pōma sapōre cavet",
+      "\"time makes the grape swell on the stretched cluster till the berries can hardly hold their juice; time brings the seed to white ears of corn, and sees that fruit isn't sour\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iv-6-13-14",
+     "cite": "Trist. IV 6, 13–14",
+     "cells": [
+      "Trist.",
+      "IV 6, 13–14",
+      "hoc tenuat dentem terrās renovantis arātrī, hoc rigidās silicēs, hoc adamanta terit",
+      "\"time thins the tooth of the plough that turns the earth; it wears down hard flint, and even adamant\"",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "pont-i-5-5-6",
+     "cite": "Pont. I 5, 5–6",
+     "cells": [
+      "Pont.",
+      "I 5, 5–6",
+      "cernis ut ignāvum corrumpant ōtia corpus, ut capiant vitium, nī moveantur, aquae",
+      "\"you see how idleness spoils a lazy body, as water goes bad if it doesn't move\" — get up and walk",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "pont-i-4-11-14",
+     "cite": "Pont. I 4, 11–14",
+     "cells": [
+      "Pont.",
+      "I 4, 11–14",
+      "cernis ut in dūrīs — et quid bove firmius? — arvīs fortia taurōrum corpora frangat opus. quae numquam vacuō solita est cessāre novālī, frūctibus assiduīs lassa senēscit humus",
+      "\"you see how work in hard fields breaks the strong bodies of bulls — and what is sturdier than an ox? Earth that is never let rest fallow grows tired and old from constant harvests\"",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "pont-i-4-21",
+     "cite": "Pont. I 4, 21",
+     "cells": [
+      "Pont.",
+      "I 4, 21",
+      "ōtia corpus alunt, animus quoque pāscitur illīs",
+      "\"rest feeds the body, and the mind grazes on it too\" — the afternoon nap",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "valetudo"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Parentēs et līberī"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "met-viii-195-200",
+     "cite": "Met. VIII 195–200",
+     "cells": [
+      "Met.",
+      "VIII 195–200",
+      "puer Īcarus ūnā stābat et, ignārus sua sē tractāre perīcla, ōre renīdentī modo, quās vaga mōverat aura, captābat plūmās, flāvam modo pollice cēram mollībat lūsūque suō mīrābile patris impediēbat opus",
+      "\"the boy Icarus stood by, not knowing he was handling his own danger; with a beaming face he chased the feathers the wandering breeze had blown, or softened the yellow wax with his thumb, and by his play got in the way of his father's wonderful work\" — the child 'helping' at the workbench",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-viii-203-206",
+     "cite": "Met. VIII 203–206",
+     "cells": [
+      "Met.",
+      "VIII 203–206",
+      "īnstruit et nātum 'mediō'que 'ut līmite currās, Īcare,' ait 'moneō, nē, sī dēmissior ībis, unda gravet pennās, sī celsior, ignis adūrat. inter utrumque volā'",
+      "\"he instructs his son: 'Icarus, keep to the middle way: too low, the sea will weigh down your wings; too high, the sun will burn them. Fly between'\" — staying in the middle of the path",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-viii-208",
+     "cite": "Met. VIII 208",
+     "cells": [
+      "Met.",
+      "VIII 208",
+      "mē duce carpe viam",
+      "\"follow me, take the road with me leading\" — setting off on a walk",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "met-viii-213-215",
+     "cite": "Met. VIII 213–215",
+     "cells": [
+      "Met.",
+      "VIII 213–215",
+      "velut āles, ab altō quae teneram prōlem prōdūxit in āëra nīdō, hortāturque sequī",
+      "\"like a bird that has led her tender young out of the high nest into the air, and urges them to follow\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-viii-217-220",
+     "cite": "Met. VIII 217–220",
+     "cells": [
+      "Met.",
+      "VIII 217–220",
+      "hōs aliquis tremulā dum captat harundine piscēs, aut pāstor baculō stīvāve innīxus arātor vīdit et obstipuit, quīque aethera carpere possent crēdidit esse deōs",
+      "\"some angler with his trembling rod, a shepherd leaning on his crook, a ploughman on his plough-handle saw them and stood amazed, and thought they must be gods to travel the sky\" — an aeroplane overhead",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-viii-231-232",
+     "cite": "Met. VIII 231–232",
+     "cells": [
+      "Met.",
+      "VIII 231–232",
+      "'Īcare,' dīxit, 'Īcare,' dīxit 'ubi es? quā tē regiōne requīram?'",
+      "\"'Icarus,' he said, 'Icarus, where are you? where shall I look for you?'\" — calling for a child out of sight (said lightly; the original is a lament)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-viii-244-246",
+     "cite": "Met. VIII 244–246",
+     "cells": [
+      "Met.",
+      "VIII 244–246",
+      "ille etiam mediō spīnās in pisce notātās trāxit in exemplum ferrōque incīdit acūtō perpetuōs dentēs et serrae repperit ūsum",
+      "Perdix, a boy of twelve, \"took the backbone he noticed in a fish as his model, cut a row of teeth in sharp iron, and invented the saw\" — at the building site",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-viii-247-249",
+     "cite": "Met. VIII 247–249",
+     "cells": [
+      "Met.",
+      "VIII 247–249",
+      "prīmus et ex ūnō duo ferrea bracchia nōdō vīnxit, ut aequālī spatiō distantibus illīs altera pars stāret, pars altera dūceret orbem",
+      "\"he first joined two iron arms at one knot, so that, held apart, one leg stood still and the other drew a circle\" — the compass",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-ii-89",
+     "cite": "Met. II 89",
+     "cells": [
+      "Met.",
+      "II 89",
+      "nāte, cavē, dum rēsque sinit, tua corrige vōta",
+      "the Sun to Phaethon: \"careful, my son — change your wish while you still can\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-ii-91-92",
+     "cite": "Met. II 91–92",
+     "cells": [
+      "Met.",
+      "II 91–92",
+      "pignora certa petis? dō pignora certa timendō et patriō pater esse metū probor",
+      "\"you want sure proof? I give sure proof by fearing: my fatherly fear proves I am your father\" (the Perseus text has *pignera*)",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-ii-92-94",
+     "cite": "Met. II 92–94",
+     "cells": [
+      "Met.",
+      "II 92–94",
+      "aspice vultūs ecce meōs; utinamque oculōs in pectora possēs īnserere et patriās intus dēprēndere cūrās!",
+      "\"look at my face; if only you could put your eyes into my heart and catch a father's worries inside!\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-ii-102",
+     "cite": "Met. II 102",
+     "cells": [
+      "Met.",
+      "II 102",
+      "sed tū sapientius optā",
+      "\"but you — wish more wisely\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-ii-127-128",
+     "cite": "Met. II 127–128",
+     "cells": [
+      "Met.",
+      "II 127–128",
+      "parce, puer, stimulīs et fortius ūtere lōrīs: sponte suā properant; labor est inhibēre volentēs",
+      "\"spare the whip, boy, and use the reins more firmly: they hurry by themselves; the work is holding them back\" — the bike on a downhill",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-ii-133",
+     "cite": "Met. II 133",
+     "cells": [
+      "Met.",
+      "II 133",
+      "hāc sit iter: manifesta rotae vestīgia cernēs",
+      "\"go this way: you'll see the wheel-ruts clearly\" — following tracks on the path",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-ii-137",
+     "cite": "Met. II 137",
+     "cells": [
+      "Met.",
+      "II 137",
+      "mediō tūtissimus ībis",
+      "\"you'll go safest in the middle\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "trist-iv-10-21-22",
+     "cite": "Trist. IV 10, 21–22",
+     "cells": [
+      "Trist.",
+      "IV 10, 21–22",
+      "saepe pater dīxit 'studium quid inūtile temptās? Maeonidēs nūllās ipse relīquit opēs'",
+      "\"often my father said, 'why try such a useless pursuit? Homer himself left no money'\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iv-10-25-26",
+     "cite": "Trist. IV 10, 25–26",
+     "cells": [
+      "Trist.",
+      "IV 10, 25–26",
+      "sponte suā carmen numerōs veniēbat ad aptōs, et quod temptābam scrībere versus erat",
+      "\"of its own accord my song fell into the right rhythm, and whatever I tried to write came out as verse\" — a child who talks in rhyme",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iv-10-9-12",
+     "cite": "Trist. IV 10, 9–12",
+     "cells": [
+      "Trist.",
+      "IV 10, 9–12",
+      "nec stirps prīma fuī; genitō sum frātre creātus, quī tribus ante quater mēnsibus ortus erat. Lūcifer ambōrum nātālibus adfuit īdem: ūna celebrāta est per duo lība diēs",
+      "\"I wasn't the first-born: my brother came a year before me, to the day. The same morning star stood at both our births; one day was kept with two birthday cakes\" — shared birthdays",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "trist-iv-10-15-16",
+     "cite": "Trist. IV 10, 15–16",
+     "cells": [
+      "Trist.",
+      "IV 10, 15–16",
+      "prōtinus excolimur tenerī cūrāque parentis īmus ad īnsignēs urbis ab arte virōs",
+      "\"from a tender age we were schooled, and by our father's care went to the city's famous teachers\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xv-221-224",
+     "cite": "Met. XV 221–224",
+     "cells": [
+      "Met.",
+      "XV 221–224",
+      "ēditus in lūcem jacuit sine vīribus īnfāns; mox quadrupēs rītūque tulit sua membra ferārum, paulātimque tremēns et nōndum poplite firmō cōnstitit adjūtīs aliquō cōnāmine nervīs",
+      "\"born into the light, the baby lay without strength; soon on all fours he moved his limbs like an animal, and little by little, wobbling, his knees not yet firm, he stood up, his muscles helped by some effort\" — crawling, then the first steps",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-iii-586-591",
+     "cite": "Met. III 586–591",
+     "cells": [
+      "Met.",
+      "III 586–591",
+      "pauper et ipse fuit, līnōque solēbat et hāmīs dēcipere et calamō salientīs dūcere piscēs. ars illī sua cēnsus erat. cum trāderet artem, 'accipe quās habeō, studiī successor et hērēs,' dīxit 'opēs.' moriēnsque mihi nīl ille relīquit praeter aquās: ūnum hoc possum appellāre paternum",
+      "Acoetes: \"my father was poor himself; he used to trick leaping fish with line and hooks and rod; his craft was his wealth. Handing it on, he said, 'take what riches I have, heir and successor of my trade.' He left me nothing but the waters: that alone I can call my inheritance\" — fishing with father",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "amicitia",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-iv-509-512",
+     "cite": "Fast. IV 509–512",
+     "cells": [
+      "Fast.",
+      "IV 509–512",
+      "ille domum glandēs excussaque mōra rubētīs portat et ārsūrīs ārida ligna focīs. fīlia parva duās redigēbat monte capellās, et tener in cūnīs fīlius aeger erat",
+      "old Celeus \"was carrying home acorns, blackberries shaken from the brambles, and dry wood for the fire; his little daughter was driving two goats down from the hill, and his baby son lay sick in the cradle\" — coming home from the woods",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-iv-543-546",
+     "cite": "Fast. IV 543–546",
+     "cells": [
+      "Fast.",
+      "IV 543–546",
+      "tōta domus laeta est, hoc est māterque paterque nātaque: trēs illī tōta fuēre domus. mox epulās pōnunt, liquefacta coāgula lacte pōmaque et in cērīs aurea mella suīs",
+      "\"the whole house was glad — that is, mother, father, and daughter: those three were the whole house. Soon they set out a meal: curds in their whey, apples, and golden honey in its wax\" — the family of three at table",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-iv-547-548",
+     "cite": "Fast. IV 547–548",
+     "cells": [
+      "Fast.",
+      "IV 547–548",
+      "abstinet alma Cerēs somnīque papāvera causās dat tibi cum tepidō lacte bibenda, puer",
+      "\"kind Ceres abstains, and gives you, child, poppies to drink with warm milk, to make you sleep\" — the bedtime warm milk",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-iv-555-556",
+     "cite": "Fast. IV 555–556",
+     "cells": [
+      "Fast.",
+      "IV 555–556",
+      "excutitur somnō stultē pia māter et āmēns 'quid facis?' exclāmat membraque ab igne rapit",
+      "\"the mother, foolishly loving, starts out of sleep, beside herself: 'what are you doing?' she cries, and snatches the child from the fire\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mores"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Senectūs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "fast-v-57-58",
+     "cite": "Fast. V 57–58",
+     "cells": [
+      "Fast.",
+      "V 57–58",
+      "magna fuit quondam capitis reverentia cānī, inque suō pretiō rūga senīlis erat",
+      "\"once there was great respect for white hair, and an old person's wrinkles were held in honour\" — of the oldest person in the family",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-v-69-70",
+     "cite": "Fast. V 69–70",
+     "cells": [
+      "Fast.",
+      "V 69–70",
+      "verba quis audēret cōram sene digna rubōre dīcere? cēnsūram longa senecta dabat",
+      "\"who would have dared say a shameful word in front of an old man? Long age gave the right to correct\"",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-v-499-502",
+     "cite": "Fast. V 499–502",
+     "cells": [
+      "Fast.",
+      "V 499–502",
+      "forte senex Hyrieus, angustī cultor agellī, hōs videt, exiguam stābat ut ante casam; atque ita 'longa via est, nec tempora longa supersunt,' dīxit 'et hospitibus jānua nostra patet'",
+      "\"by chance old Hyrieus, who farmed a little plot, saw them as he stood before his small cottage, and said: 'the road is long and the day is short — our door is open to guests'\" — hospitality",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-v-505-510",
+     "cite": "Fast. V 505–510",
+     "cells": [
+      "Fast.",
+      "V 505–510",
+      "tēcta senis subeunt nigrō dēfōrmia fūmō; ignis in hesternō stīpite parvus erat. ipse genū nīxus flammās exsuscitat aurā et prōmit quassās comminuitque facēs. stant calicēs; minor inde fabās, holus alter habēbat, et spūmat testō pressus uterque suō",
+      "\"they go under the old man's roof, black with smoke; a small fire glowed in yesterday's log. On his knees he blows the flame awake, brings out split kindling, and breaks it up. Two pots stand there, the smaller with beans, the other with greens, and each bubbles under its lid\" — lighting the stove, cooking supper",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ars-ii-669-670",
+     "cite": "Ars II 669–670",
+     "cells": [
+      "Ars",
+      "II 669–670",
+      "dum vīrēs annīque sinunt, tolerāte labōrēs: jam veniet tacitō curva senecta pede",
+      "\"while strength and years allow, take on the work: soon bent old age will come on silent feet\"",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-iii-61-64",
+     "cite": "Ars III 61–64",
+     "cells": [
+      "Ars",
+      "III 61–64",
+      "dum licet, et vernōs etiamnum ēdūcitis annōs, lūdite: eunt annī mōre fluentis aquae; nec quae praeteriit, iterum revocābitur unda, nec quae praeteriit, hōra redīre potest",
+      "\"while you may, while you're still in the spring of your years, play: the years go like flowing water; the wave that has passed won't be called back, nor can the hour that has passed return\" — go and play while it's light",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-iii-65-66",
+     "cite": "Ars III 65–66",
+     "cells": [
+      "Ars",
+      "III 65–66",
+      "ūtendum est aetāte: citō pede lābitur aetās, nec bona tam sequitur, quam bona prīma fuit",
+      "\"make use of youth: it slips away on swift feet, and what follows is not so good as what came first\"",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-iii-77-78",
+     "cite": "Ars III 77–78",
+     "cells": [
+      "Ars",
+      "III 77–78",
+      "anguibus exuitur tenuī cum pelle vetustās, nec faciunt cervōs cornua jacta senēs",
+      "\"snakes shed old age with their thin skin, and stags don't grow old by casting their antlers\" — a sloughed snakeskin, a shed antler in the woods",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iv-8-1-2",
+     "cite": "Trist. IV 8, 1–2",
+     "cells": [
+      "Trist.",
+      "IV 8, 1–2",
+      "jam mea cycnēās imitantur tempora plūmās, īnficit et nigrās alba senecta comās",
+      "\"now my temples are like swan's feathers, and white old age stains my dark hair\"",
+      ""
+     ],
+     "occ": [
+      "corpus",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iv-8-9-12",
+     "cite": "Trist. IV 8, 9–12",
+     "cells": [
+      "Trist.",
+      "IV 8, 9–12",
+      "et parvam celebrāre domum veterēsque Penātēs et quae nunc dominō rūra paterna carent, inque sinū dominae cārīsque sodālibus inque sēcūrus patriā cōnsenuisse meā",
+      "\"to fill a small house and the old household gods, and my father's fields, and in my wife's arms, among dear friends, safe in my own country, to grow old\" — the hoped-for old age at home",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "trist-iv-8-19-20",
+     "cite": "Trist. IV 8, 19–20",
+     "cells": [
+      "Trist.",
+      "IV 8, 19–20",
+      "nē cadat et multās palmās inhonestet adeptus, languidus in prātīs grāmina carpit equus",
+      "\"lest he fall and disgrace the many prizes he has won, the tired horse crops the grass in the meadows\" — the old horse in the field (cf. Cic. Sen. 14)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "pont-i-4-1-4",
+     "cite": "Pont. I 4, 1–4",
+     "cells": [
+      "Pont.",
+      "I 4, 1–4",
+      "jam mihi dēterior cānīs aspergitur aetās, jamque meōs vultūs rūga senīlis arat. jam vigor et quassō languent in corpore vīrēs, nec, juvenī lūsūs quī placuēre, juvant",
+      "\"now my age, the worse for it, is sprinkled with white, and old wrinkles plough my face; vigour and strength flag in my shaken body, and the games I loved as a young man don't please me\"",
+      ""
+     ],
+     "occ": [
+      "corpus",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xiv-654-660",
+     "cite": "Met. XIV 654–660",
+     "cells": [
+      "Met.",
+      "XIV 654–660",
+      "ille etiam pictā redimītus tempora mitrā, innītēns baculō, positīs per tempora cānīs, adsimulāvit anum cultōsque intrāvit in hortōs … glaebāque incurva resēdit suspiciēns pandōs autumnī pondere rāmōs",
+      "Vertumnus disguised: \"his head bound with a painted cap, leaning on a stick, grey hair at his temples, he played an old woman and went into the tended garden … and sat, bent, on a clod, gazing up at branches bowed with autumn's weight\" — an old woman among the apple trees",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-viii-631-634",
+     "cite": "Met. VIII 631–634",
+     "cells": [
+      "Met.",
+      "VIII 631–634",
+      "sed pia Baucis anus parilīque aetāte Philēmōn illā sunt annīs jūnctī juvenālibus, illā cōnsenuēre casā paupertātemque fatendō effēcēre levem nec inīquā mente ferendō",
+      "\"but good old Baucis and Philemon, of equal age, were married in that cottage in their youth and grew old in it; they made poverty light by admitting it and bearing it without complaint\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-viii-636",
+     "cite": "Met. VIII 636",
+     "cells": [
+      "Met.",
+      "VIII 636",
+      "tōta domus duo sunt, īdem pārentque jubentque",
+      "\"the whole household is two; the same two give orders and obey them\"",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-vi-771-772",
+     "cite": "Fast. VI 771–772",
+     "cells": [
+      "Fast.",
+      "VI 771–772",
+      "tempora lābuntur, tacitīsque senēscimus annīs, et fugiunt frēnō nōn remorante diēs",
+      "\"time glides by; we grow old with the silent years, and the days run off with no bridle to hold them\"",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Annus, mēnsēs, sīdera"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "fast-i-1-2",
+     "cite": "Fast. I 1–2",
+     "cells": [
+      "Fast.",
+      "I 1–2",
+      "tempora cum causīs Latium dīgesta per annum lāpsaque sub terrās ortaque signa canam",
+      "\"I shall sing the seasons, set out through the Latin year with their causes, and the stars that set below the earth and rise\" — opening a year's calendar",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-i-27-28",
+     "cite": "Fast. I 27–28",
+     "cells": [
+      "Fast.",
+      "I 27–28",
+      "tempora dīgereret cum conditor urbis, in annō cōnstituit mēnsēs quīnque bis esse suō",
+      "\"when the city's founder was ordering the calendar, he made his year ten months\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-i-39-42",
+     "cite": "Fast. I 39–42",
+     "cells": [
+      "Fast.",
+      "I 39–42",
+      "Mārtis erat prīmus mēnsis, Venerisque secundus: haec generis prīnceps, ipsius ille pater; tertius ā senibus, juvenum dē nōmine quārtus, quae sequitur, numerō turba notāta fuit",
+      "\"the first month was Mars's, the second Venus's — she the founder of the line, he Romulus' own father; the third was named from the old (*Majus*), the fourth from the young (*Jūnius*); the crowd that follows was marked by number\" — the month names; *Majus* does share the root of *major* \"greater\", and *Jūnius* may come from the root of *juvenis* \"young\", as *Jūnō* does",
+      "✓"
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-i-43-44",
+     "cite": "Fast. I 43–44",
+     "cells": [
+      "Fast.",
+      "I 43–44",
+      "at Numa nec Jānum nec avītās praeterit umbrās, mēnsibus antīquīs praeposuitque duōs",
+      "\"but Numa didn't forget Janus or the ancestral shades, and put two months before the old ones\" — January and February",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-i-65-66",
+     "cite": "Fast. I 65–66",
+     "cells": [
+      "Fast.",
+      "I 65–66",
+      "Jāne biceps, annī tacitē lābentis orīgō, sōlus dē superīs quī tua terga vidēs",
+      "\"two-faced Janus, beginning of the silently gliding year, the only god who can see his own back\" — New Year's Day",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-i-71-72",
+     "cite": "Fast. I 71–72",
+     "cells": [
+      "Fast.",
+      "I 71–72",
+      "prospera lūx oritur: linguīs animīsque favēte! nunc dīcenda bonā sunt bona verba diē",
+      "\"a lucky day dawns: guard your tongues and thoughts! On a good day, say good words\" — the first morning of the year",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fast-i-149-156",
+     "cite": "Fast. I 149–156",
+     "cells": [
+      "Fast.",
+      "I 149–156",
+      "dīc, age, frīgoribus quārē novus incipit annus, quī melius per vēr incipiendus erat? omnia tunc flōrent, tunc est nova temporis aetās, et nova dē gravidō palmite gemma tumet, et modo fōrmātīs operītur frondibus arbor, prōdit et in summum sēminis herba solum, et tepidum volucrēs concentibus āëra mulcent, lūdit et in prātīs luxuriatque pecus",
+      "\"tell me, why does the New Year begin in the cold, when it would be better begun in spring? Then everything flowers, the season is young, the bud swells new on the vine, the tree is clothed in fresh leaves, the blade comes up from the seed, birds charm the warm air with song, the flocks play and frisk in the meadows\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-i-157-159",
+     "cite": "Fast. I 157–159",
+     "cells": [
+      "Fast.",
+      "I 157–159",
+      "tum blandī sōlēs, ignōtaque prōdit hirundō et luteum celsā sub trabe fīgit opus: tum patitur cultūs ager et renovātur arātrō",
+      "\"then the suns are mild, the swallow appears from who knows where and fixes her mud nest under the high beam; then the field accepts tilling and is turned again by the plough\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-i-163-164",
+     "cite": "Fast. I 163–164",
+     "cells": [
+      "Fast.",
+      "I 163–164",
+      "brūma novī prīma est veterisque novissima sōlis: prīncipium capiunt Phoebus et annus īdem",
+      "\"midwinter is the first day of the new sun and the last of the old: sun and year begin together\"",
+      ""
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-i-185-188",
+     "cite": "Fast. I 185–188",
+     "cells": [
+      "Fast.",
+      "I 185–188",
+      "'quid volt palma sibi rūgōsaque cārica,' dīxī 'et data sub niveō candida mella cadō?' 'ōmen' ait 'causa est, ut rēs sapor ille sequātur, et peragat coeptum dulcis ut annus iter'",
+      "\"'what do the date and the wrinkled fig mean, and the white honey given in a snowy jar?' 'It's an omen,' he said, 'so that the taste goes with things, and the year runs sweet the whole way'\" — New Year sweets",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-ii-853-854",
+     "cite": "Fast. II 853–854",
+     "cells": [
+      "Fast.",
+      "II 853–854",
+      "fallimur, an vēris praenūntia vēnit hirundō, nec metuit, nē qua versa recurrat hiems?",
+      "\"am I wrong, or has the swallow come, herald of spring, unafraid that winter may turn and run back?\" — the first swallow",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fast-iii-235-238",
+     "cite": "Fast. III 235–238",
+     "cells": [
+      "Fast.",
+      "III 235–238",
+      "quid, quod hiems adoperta gelū tum dēnique cēdit, et pereunt lāpsae sōle tepente nivēs, arboribus redeunt dētōnsae frīgore frondēs, ūvidaque in tenerō palmite gemma tumet",
+      "\"and then winter, wrapped in frost, at last gives way, and the snows melt and slip off in the warm sun; the leaves the cold stripped come back to the trees, and the moist bud swells on the tender vine\" — the thaw in March",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-iii-241-242",
+     "cite": "Fast. III 241–242",
+     "cells": [
+      "Fast.",
+      "III 241–242",
+      "nunc fēcundus ager, pecoris nunc hōra creandī, nunc avis in rāmō tēcta laremque parat",
+      "\"now the field is fertile, now is the hour for the flock to bear young, now the bird builds her house and home on the branch\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-iv-87-89",
+     "cite": "Fast. IV 87–89",
+     "cells": [
+      "Fast.",
+      "IV 87–89",
+      "nam quia vēr aperit tunc omnia, dēnsaque cēdit frīgoris asperitās, fētaque terra patet, Aprīlem memorant ab apertō tempore dictum",
+      "\"because spring opens everything then, the hard frost gives way and the fruitful earth lies open, they say April is named from the opening season\" — the month name; its origin is uncertain (see the Varro collection, *Dē linguā Latīnā* VI 33)",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-v-73-74",
+     "cite": "Fast. V 73–74",
+     "cells": [
+      "Fast.",
+      "V 73–74",
+      "hinc sua majōrēs tribuisse vocābula Majō tangor, et aetātī cōnsuluisse suae",
+      "\"so I'm persuaded the elders (*majōrēs*) gave May its name, looking after their own age\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-v-77-78",
+     "cite": "Fast. V 77–78",
+     "cells": [
+      "Fast.",
+      "V 77–78",
+      "nec leve prōpositī pignus successor honōris Jūnius, ā juvenum nōmine dictus, habet",
+      "\"and June, which follows, named from the young (*juvenēs*), holds no small pledge of the honour set before them\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-v-427",
+     "cite": "Fast. V 427",
+     "cells": [
+      "Fast.",
+      "V 427",
+      "mēnsis erat Majus, majōrum nōmine dictus",
+      "\"it was the month of May, named after the elders\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-iv-169-170",
+     "cite": "Fast. IV 169–170",
+     "cells": [
+      "Fast.",
+      "IV 169–170",
+      "Plīades incipient umerōs relevāre paternōs, quae septem dīcī, sex tamen esse solent",
+      "\"the Pleiades will begin to lift off their father's shoulders — said to be seven, but usually six\" — counting the stars",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-v-599-602",
+     "cite": "Fast. V 599–602",
+     "cells": [
+      "Fast.",
+      "V 599–602",
+      "Plīadas aspiciēs omnēs tōtumque sorōrum agmen, ubi ante Īdūs nox erit ūna super: tum mihi nōn dubiīs auctōribus incipit aestās, et tepidī fīnem tempora vēris habent",
+      "\"you'll see all the Pleiades, the whole band of sisters, when one night is left before the Ides; then, on sure authority, summer begins, and warm spring comes to an end\" — the Vergiliae rising in May",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-ii-25-30",
+     "cite": "Met. II 25–30",
+     "cells": [
+      "Met.",
+      "II 25–30",
+      "ā dextrā laevāque Diēs et Mēnsis et Annus Saeculaque et positae spatiīs aequālibus Hōrae; Vērque novum stābat cīnctum flōrente corōnā, stābat nūda Aestās et spīcea serta gerēbat, stābat et Autumnus calcātīs sordidus ūvīs et glaciālis Hiems cānōs hirsūta capillōs",
+      "in the Sun's palace: \"to right and left stood Day, Month, and Year, the Ages and the Hours set at equal distances; young Spring stood crowned with flowers, naked Summer with a garland of corn-ears, Autumn stained with trodden grapes, and icy Winter, shaggy with white hair\" — the four seasons as people",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-i-116-118",
+     "cite": "Met. I 116–118",
+     "cells": [
+      "Met.",
+      "I 116–118",
+      "Juppiter antīquī contrāxit tempora vēris perque hiemēs aestūsque et inaequālīs autumnōs et breve vēr spatiīs exēgit quattuor annum",
+      "\"Jupiter shortened the old eternal spring and divided the year into four parts: winters, summers, uneven autumns, and a short spring\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-i-119-120",
+     "cite": "Met. I 119–120",
+     "cells": [
+      "Met.",
+      "I 119–120",
+      "tum prīmum siccīs āēr fervōribus ustus canduit, et ventīs glaciēs adstricta pependit",
+      "\"then for the first time the air glowed, scorched by dry heat, and ice hung frozen by the winds\" — icicles from the roof",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-i-121-122",
+     "cite": "Met. I 121–122",
+     "cells": [
+      "Met.",
+      "I 121–122",
+      "tum prīmum subiēre domōs; domus antra fuērunt et dēnsī fruticēs et vīnctae cortice virgae",
+      "\"then for the first time men went into houses — and the houses were caves, thick bushes, and twigs tied with bark\" — building a den",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "domus",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-i-123-124",
+     "cite": "Met. I 123–124",
+     "cells": [
+      "Met.",
+      "I 123–124",
+      "sēmina tum prīmum longīs Cereālia sulcīs obruta sunt, pressīque jugō gemuēre juvencī",
+      "\"then first the seeds of corn were buried in long furrows, and bullocks groaned under the yoke\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xv-199-205",
+     "cite": "Met. XV 199–205",
+     "cells": [
+      "Met.",
+      "XV 199–205",
+      "quid? nōn in speciēs succēdere quattuor annum aspicis, aetātis peragentem imitāmina nostrae? nam tener et lactēns puerīque simillimus aevō vēre novō est: tunc herba recēns et rōboris expers turget et īnsolida est et spē dēlectat agrestēs. omnia tunc flōrent, flōrumque colōribus almus lūdit ager, neque adhūc virtūs in frondibus ūlla est",
+      "\"don't you see the year passing through four forms, acting out our own life? In early spring it is tender and milky, like a child: the shoots are fresh and weak, swelling but soft, and please the farmers with hope; everything flowers, the kind field plays in colours, and the leaves have no strength yet\" — spring = childhood (the Perseus text has *ac lactēns … nitēns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xv-206-208",
+     "cite": "Met. XV 206–208",
+     "cells": [
+      "Met.",
+      "XV 206–208",
+      "trānsit in aestātem post vēr rōbustior annus fitque valēns juvenis: neque enim rōbustior aetās ūlla nec ūberior, nec quae magis ārdeat, ūlla est",
+      "\"after spring the year, stronger now, passes into summer and becomes a sturdy young man: no age is stronger, richer, or burns more\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xv-209-211",
+     "cite": "Met. XV 209–211",
+     "cells": [
+      "Met.",
+      "XV 209–211",
+      "excipit autumnus, positō fervōre juventae mātūrus mītisque, inter juvenemque senemque temperiē medius, sparsus quoque tempora cānīs",
+      "\"autumn follows, the heat of youth laid by, ripe and mellow, between young and old in temper, his temples flecked with grey\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xv-212-213",
+     "cite": "Met. XV 212–213",
+     "cells": [
+      "Met.",
+      "XV 212–213",
+      "inde senīlis hiems tremulō venit horrida passū, aut spoliāta suōs, aut quōs habet, alba capillōs",
+      "\"then comes old winter, shivering, with trembling step, stripped of her hair or white with what she has left\" — winter = old age",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-187-188",
+     "cite": "Rem. 187–188",
+     "cells": [
+      "Rem.",
+      "187–188",
+      "pōma dat autumnus: fōrmōsa est messibus aestās: vēr praebet flōrēs: igne levātur hiems",
+      "\"autumn gives fruit; summer is lovely with harvests; spring offers flowers; winter is eased by the fire\" — the four seasons in a line",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rem-189-192",
+     "cite": "Rem. 189–192",
+     "cells": [
+      "Rem.",
+      "189–192",
+      "temporibus certīs mātūram rūsticus ūvam dēligit, et nūdō sub pede musta fluunt; temporibus certīs dēsectās alligat herbās, et tōnsam rārō pectine verrit humum",
+      "\"at the set times the farmer picks the ripe grape and the juice runs under bare feet; at the set times he ties up the cut hay and rakes the mown ground with a wide-toothed rake\" — vintage and haymaking",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Caelum et tempestās"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "met-i-264-269",
+     "cite": "Met. I 264–269",
+     "cells": [
+      "Met.",
+      "I 264–269",
+      "madidīs Notus ēvolat ālīs, terribilem piceā tēctus cālīgine vultum: barba gravis nimbīs, cānīs fluit unda capillīs; fronte sedent nebulae, rōrant pennaeque sinūsque. utque manū lātā pendentia nūbila pressit, fit fragor: hinc dēnsī funduntur ab aethere nimbī",
+      "\"the South Wind flies out on dripping wings, his terrible face veiled in pitch-black gloom: his beard heavy with rain-clouds, water streaming from his white hair, mists sitting on his brow, wings and robe dripping; and as he squeezed the wide-hanging clouds in his hand, there was a crash, and thick rain poured down from the sky\" — a thunderstorm (the Perseus text has *lātē*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-i-270-271",
+     "cite": "Met. I 270–271",
+     "cells": [
+      "Met.",
+      "I 270–271",
+      "nūntia Jūnōnis variōs induta colōrēs concipit Īris aquās alimentaque nūbibus adfert",
+      "\"Juno's messenger Iris, dressed in many colours, draws up water and feeds it to the clouds\" — the rainbow",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iii-10-13-14",
+     "cite": "Trist. III 10, 13–14",
+     "cells": [
+      "Trist.",
+      "III 10, 13–14",
+      "nix jacet, et jactam nē sōl pluviaeque resolvant, indūrat Boreās perpetuamque facit",
+      "\"snow lies, and once it has fallen neither sun nor rain melts it; the north wind hardens it and makes it last\" — winter at Tomis, on the Black Sea",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iii-10-21-22",
+     "cite": "Trist. III 10, 21–22",
+     "cells": [
+      "Trist.",
+      "III 10, 21–22",
+      "saepe sonant mōtī glaciē pendente capillī, et nitet indūctō candida barba gelū",
+      "\"often their hair tinkles with hanging ice when they move, and a white beard shines with a coat of frost\" — a frozen beard",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iii-10-23-24",
+     "cite": "Trist. III 10, 23–24",
+     "cells": [
+      "Trist.",
+      "III 10, 23–24",
+      "nūdaque cōnsistunt, fōrmam servantia testae, vīna, nec hausta merī, sed data frusta bibunt",
+      "\"the wine freezes and stands without its jar, keeping the jar's shape; they don't drink it in draughts but in chunks handed round\" — an ice-lolly",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "trist-iii-10-25-26",
+     "cite": "Trist. III 10, 25–26",
+     "cells": [
+      "Trist.",
+      "III 10, 25–26",
+      "quid loquar, ut vīnctī concrēscant frīgore rīvī, dēque lacū fragilēs effodiantur aquae?",
+      "\"why tell how the streams freeze hard in the cold, and brittle water is dug out of the pond?\" — the frozen stream",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "trist-iii-10-31-32",
+     "cite": "Trist. III 10, 31–32",
+     "cells": [
+      "Trist.",
+      "III 10, 31–32",
+      "quāque ratēs ierant, pedibus nunc ītur, et undās frīgore concrētās ungula pulsat equī",
+      "\"where boats used to go, now people walk, and the horse's hoof beats on waves frozen hard\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "trist-iii-10-37-40",
+     "cite": "Trist. III 10, 37–40",
+     "cells": [
+      "Trist.",
+      "III 10, 37–40",
+      "vīdimus ingentem glaciē cōnsistere pontum, lūbricaque immōtās testa premēbat aquās. nec vīdisse sat est; dūrum calcāvimus aequor, undaque nōn ūdō sub pede summa fuit",
+      "\"we saw the vast sea stand still with ice, a slippery crust pressing on motionless water; and not only saw — we trod on the hard sea, and the surface was under a foot that stayed dry\" — walking on ice",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "trist-v-10-1-2",
+     "cite": "Trist. V 10, 1–2",
+     "cells": [
+      "Trist.",
+      "V 10, 1–2",
+      "ut sumus in Pontō, ter frīgore cōnstitit Hister, facta est Euxīnī dūra ter unda maris",
+      "\"since I've been on the Black Sea, the Danube has frozen three times, and three times the Euxine's water has turned hard\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "trist-iii-12-1-2",
+     "cite": "Trist. III 12, 1–2",
+     "cells": [
+      "Trist.",
+      "III 12, 1–2",
+      "frīgora jam Zephyrī minuunt, annōque perāctō longior antīquīs vīsa Maeōtis hiems",
+      "\"now the west winds soften the cold; the year is done, and winter on the Sea of Azov seemed longer than ever\" — the end of winter",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iii-12-5-8",
+     "cite": "Trist. III 12, 5–8",
+     "cells": [
+      "Trist.",
+      "III 12, 5–8",
+      "jam violam puerīque legunt hilarēsque puellae, rūstica quae nūllō nāta serente venit; prātaque pūbēscunt variōrum flōre colōrum, indocilīque loquāx gutture vernat avis",
+      "\"now boys and laughing girls pick violets that grow wild with no one sowing them; the meadows bloom with flowers of every colour, and the chattering bird sings in spring with untaught throat\" — picking violets",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iii-12-9-10",
+     "cite": "Trist. III 12, 9–10",
+     "cells": [
+      "Trist.",
+      "III 12, 9–10",
+      "utque malae mātris crīmen dēpōnat hirundō sub trabibus cūnās tēctaque parva facit",
+      "\"and to lay aside the crime of a bad mother, the swallow builds a cradle and a little house under the beams\" — the swallows' nest under the eaves",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iii-12-11-12",
+     "cite": "Trist. III 12, 11–12",
+     "cells": [
+      "Trist.",
+      "III 12, 11–12",
+      "herbaque, quae latuit Cereālibus obruta sulcīs, exit et expandit molle cacūmen humō",
+      "\"and the shoot that lay hidden, buried in the corn-furrows, comes up and opens its soft tip out of the soil\" — seedlings in the vegetable bed",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iii-12-13",
+     "cite": "Trist. III 12, 13",
+     "cells": [
+      "Trist.",
+      "III 12, 13",
+      "quōque locō est vītis, dē palmite gemma movētur",
+      "\"and wherever there is a vine, the bud stirs on the shoot\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iii-12-19-20",
+     "cite": "Trist. III 12, 19–20",
+     "cells": [
+      "Trist.",
+      "III 12, 19–20",
+      "ūsus equī nunc est, levibus nunc lūditur armīs, nunc pila, nunc celerī volvitur orbe trochus",
+      "\"now is the time for riding, now for playing with light weapons, now ball, now the hoop whirls on its swift round\" — spring games: ball and hoop",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "met-xi-745-748",
+     "cite": "Met. XI 745–748",
+     "cells": [
+      "Met.",
+      "XI 745–748",
+      "perque diēs placidōs hībernō tempore septem incubat Alcyonē pendentibus aequore nīdīs. tunc jacet unda maris: ventōs custōdit et arcet Aeolus ēgressū praestatque nepōtibus aequor",
+      "\"for seven calm days in winter Alcyone broods on her nest floating on the sea; then the sea lies still: Aeolus keeps the winds in and makes the water calm for his grandchildren\" — the halcyon days",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "caelum",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "trist-i-2-19-20",
+     "cite": "Trist. I 2, 19–20",
+     "cells": [
+      "Trist.",
+      "I 2, 19–20",
+      "mē miserum, quantī montēs volvuntur aquārum! jam jam tāctūrōs sīdera summa putēs",
+      "\"oh dear, what mountains of water roll by! you'd think they'll touch the highest stars\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "trist-i-2-23-24",
+     "cite": "Trist. I 2, 23–24",
+     "cells": [
+      "Trist.",
+      "I 2, 23–24",
+      "quōcumque aspiciō, nihil est, nisi pontus et āēr, flūctibus hic tumidus, nūbibus ille mināx",
+      "\"wherever I look there's nothing but sea and air — the one swollen with waves, the other threatening with clouds\" — at sea, or above the clouds in the plane",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-i-2-49-50",
+     "cite": "Trist. I 2, 49–50",
+     "cells": [
+      "Trist.",
+      "I 2, 49–50",
+      "quī venit hic flūctus, flūctūs superēminet omnēs: posterior nōnō est ūndecimōque prior",
+      "\"this wave that is coming towers over all the waves: it comes after the ninth and before the eleventh\" — the tenth wave, thought the biggest; counting waves from a cliff or on the beach",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-xv-186-187",
+     "cite": "Met. XV 186–187",
+     "cells": [
+      "Met.",
+      "XV 186–187",
+      "cernis et ēmēnsās in lūcem tendere noctēs, et jubar hoc nitidum nigrae succēdere noctī",
+      "\"you see nights that have run their course reach towards daylight, and this bright radiance follow the black night\" — dawn",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xv-192-194",
+     "cite": "Met. XV 192–194",
+     "cells": [
+      "Met.",
+      "XV 192–194",
+      "ipse deī clipeus, terrā cum tollitur īmā, māne rubet, terrāque rubet cum conditur īmā, candidus in summō est",
+      "\"the god's shield itself is red in the morning as it rises from the depths of the earth, red as it sinks into the earth again, white at the top of the sky\" — sunrise, noon, sunset",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "mane"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-xv-196-198",
+     "cite": "Met. XV 196–198",
+     "cells": [
+      "Met.",
+      "XV 196–198",
+      "nec pār aut eadem nocturnae fōrma Diānae esse potest umquam, semperque hodierna sequente, sī crēscit, minor est, major, sī contrahit orbem",
+      "\"the night goddess's shape can never be the same: today's is always smaller than tomorrow's if she's waxing, bigger if she's shrinking\" — the moon's phases",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "vesper"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mare et piscēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "met-i-293-296",
+     "cite": "Met. I 293–296",
+     "cells": [
+      "Met.",
+      "I 293–296",
+      "occupat hic collem, cumbā sedet alter aduncā et dūcit rēmōs illīc, ubi nūper arābat; ille suprā segetēs aut mersae culmina vīllae nāvigat, hic summā piscem dēprēndit in ulmō",
+      "the Flood: \"one man takes to a hill, another sits in a curved boat rowing where he lately ploughed; one sails over cornfields or the roof of his drowned farm, another catches a fish in the top of an elm\" (the Perseus text has *arārat*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-i-299-300",
+     "cite": "Met. I 299–300",
+     "cells": [
+      "Met.",
+      "I 299–300",
+      "et, modo quā graciles grāmen carpsēre capellae, nunc ibi dēfōrmēs pōnunt sua corpora phōcae",
+      "\"where slender goats just now cropped the grass, ugly seals now sprawl\" — the seals at the aquarium",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-i-304",
+     "cite": "Met. I 304",
+     "cells": [
+      "Met.",
+      "I 304",
+      "nat lupus inter ovēs, fulvōs vehit unda leōnēs",
+      "\"the wolf swims among the sheep; the water carries tawny lions\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-i-308",
+     "cite": "Met. I 308",
+     "cells": [
+      "Met.",
+      "I 308",
+      "in mare lassātīs volucris vaga dēcidit ālīs",
+      "\"the wandering bird, wings worn out, drops into the sea\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ars-i-763-764",
+     "cite": "Ars I 763–764",
+     "cells": [
+      "Ars",
+      "I 763–764",
+      "hī jaculō piscēs, illī capiuntur ab hāmīs: hōs cava contentō rētia fūne trahunt",
+      "\"some fish are caught with a spear, others with hooks; these the hollow nets haul in on a taut rope\" — at the fish market",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ars-iii-425-426",
+     "cite": "Ars III 425–426",
+     "cells": [
+      "Ars",
+      "III 425–426",
+      "cāsus ubīque valet; semper tibi pendeat hāmus: quō minimē crēdās gurgite, piscis erit",
+      "\"chance rules everywhere; keep your hook always hanging: where you least expect it, there'll be a fish\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rem-207-210",
+     "cite": "Rem. 207–210",
+     "cells": [
+      "Rem.",
+      "207–210",
+      "lēnius est studium, studium tamen, ālite captā aut līnō aut calamīs praemia parva sequī, vel, quae piscis edāx avidō male dēvoret ōre, abdere sub parvīs aera recurva cibīs",
+      "\"a gentler pastime, but a pastime still, to chase small prizes, catching birds with net or limed reed, or to hide the curved bronze hook under a little bait for the greedy fish to gulp down\" — fishing",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xiii-930-934",
+     "cite": "Met. XIII 930–934",
+     "cells": [
+      "Met.",
+      "XIII 930–934",
+      "ego prīmus in illō caespite cōnsēdī, dum līna madentia siccō, utque recēnsērem captīvōs ōrdine piscēs, īnsuper exposuī, quōs aut in rētia cāsus aut sua crēdulitās in aduncōs ēgerat hāmōs",
+      "Glaucus: \"I was the first to sit on that turf, drying my wet lines, and to count my catch I laid the fish out in a row — those that chance had driven into the nets or their own trust onto the hooks\" — counting the catch on the grass",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xiii-936-939",
+     "cite": "Met. XIII 936–939",
+     "cells": [
+      "Met.",
+      "XIII 936–939",
+      "grāmine contāctō coepit mea praeda movērī et mūtāre latus terrāque, ut in aequore, nītī. dumque moror mīrorque simul, fugit omnis in undās turba suās dominumque novum lītusque relinquunt",
+      "\"as soon as they touched the grass my catch began to move, to flip over, to swim on land as in the sea; and while I stood amazed, the whole shoal escaped into their waves, leaving their new master and the shore\" — the fish that flopped back into the water",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xv-99-101",
+     "cite": "Met. XV 99–101",
+     "cells": [
+      "Met.",
+      "XV 99–101",
+      "tunc et avēs tūtae mōvēre per āëra pennās, et lepus impavidus mediīs errāvit in arvīs, nec sua crēdulitās piscem suspenderat hāmō",
+      "\"then birds flew safe through the air, the hare wandered unafraid in the open fields, and no fish was hung on a hook by its own trust\" — the Golden Age, when no one hunted",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-vi-173-174",
+     "cite": "Fast. VI 173–174",
+     "cells": [
+      "Fast.",
+      "VI 173–174",
+      "piscis adhūc illī populō sine fraude natābat, ostreaque in conchīs tūta fuēre suīs",
+      "\"in those days the fish still swam without fear of tricks, and oysters were safe in their shells\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Avēs et animālia"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "met-ii-535-539",
+     "cite": "Met. II 535–539",
+     "cells": [
+      "Met.",
+      "II 535–539",
+      "corve loquāx, subitō nigrantīs versus in ālās. nam fuit haec quondam niveīs argentea pennīs āles, ut aequāret tōtās sine lābe columbās, nec servātūrīs vigilī Capitōlia vōce cēderet ānseribus nec amantī flūmina cycnō",
+      "\"chattering raven, suddenly turned to black wings: for once that bird was silver with snowy feathers, the equal of spotless doves, no less white than the geese whose watchful cackle would save the Capitol, or the swan that loves rivers\" — why the crow is black",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-ii-540-541",
+     "cite": "Met. II 540–541",
+     "cells": [
+      "Met.",
+      "II 540–541",
+      "lingua fuit damnō; linguā faciente loquācī quī color albus erat, nunc est contrārius albō",
+      "\"his tongue was his undoing: thanks to his chattering tongue, the colour that was white is now the opposite of white\" — on telling tales",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-ii-547-550",
+     "cite": "Met. II 547–550",
+     "cells": [
+      "Met.",
+      "II 547–550",
+      "quem garrula mōtīs cōnsequitur pennīs, scītētur ut omnia, cornīx, audītāque viae causā 'nōn ūtile carpis' inquit 'iter: nē sperne meae praesāgia linguae'",
+      "\"the chattering crow flew after him, flapping, to find out everything, and when she heard why he was going: 'that's no good road you're taking,' she said; 'don't scorn what my tongue foretells'\" — a crow in a tree",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-vi-349-351",
+     "cite": "Met. VI 349–351",
+     "cells": [
+      "Met.",
+      "VI 349–351",
+      "quid prohibētis aquīs? ūsus commūnis aquārum est. nec sōlem proprium nātūra nec āëra fēcit nec tenuēs undās: ad pūblica mūnera vēnī",
+      "Latona to the peasants at the pond: \"why keep me from the water? water is for everyone's use. Nature made neither sun nor air nor clear water anyone's own: I've come to a common gift\" — sharing a spring or a tap",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-vi-354-356",
+     "cite": "Met. VI 354–356",
+     "cells": [
+      "Met.",
+      "VI 354–356",
+      "caret ōs ūmōre loquentis et faucēs ārent, vixque est via vōcis in illīs. haustus aquae mihi nectar erit",
+      "\"my mouth is dry as I speak, my throat parched, there's hardly a way through for my voice; a drink of water will be nectar to me\" — thirsty after the walk",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-vi-370-374",
+     "cite": "Met. VI 370–374",
+     "cells": [
+      "Met.",
+      "VI 370–374",
+      "ēveniunt optāta deae: juvat esse sub undīs et modo tōta cavā submergere membra palūde, nunc prōferre caput, summō modo gurgite nāre, saepe super rīpam stāgnī cōnsistere, saepe in gelidōs resilīre lacūs",
+      "\"the goddess's wish came true: they love being underwater, now plunging their whole bodies into the deep marsh, now putting their heads out, now swimming on the surface, often sitting on the bank of the pond, often jumping back into the cold water\" — the frogs, or a child in the bath",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-vi-376",
+     "cite": "Met. VI 376",
+     "cells": [
+      "Met.",
+      "VI 376",
+      "quamvīs sint sub aquā, sub aquā maledīcere temptant",
+      "\"though they're under water, under water they still try to curse\" — *sub aquā, sub aquā*: the frogs' croak",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "met-vi-377-381",
+     "cite": "Met. VI 377–381",
+     "cells": [
+      "Met.",
+      "VI 377–381",
+      "vōx quoque jam rauca est, īnflātaque colla tumēscunt, ipsaque dīlātant patulōs convīcia rictūs … līmōsōque novae saliunt in gurgite rānae",
+      "\"their voices are hoarse now, their puffed throats swell, their insults stretch their gaping mouths wide …, and new frogs leap in the muddy pool\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-viii-237-238",
+     "cite": "Met. VIII 237–238",
+     "cells": [
+      "Met.",
+      "VIII 237–238",
+      "garrula līmōsō prōspexit ab ēlice perdīx et plausit pennīs testātaque gaudia cantū est",
+      "\"a chattering partridge looked out from a muddy ditch, clapped its wings, and showed its joy in song\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xi-597-599",
+     "cite": "Met. XI 597–599",
+     "cells": [
+      "Met.",
+      "XI 597–599",
+      "nōn vigil āles ibi cristātī cantibus ōris ēvocat aurōram, nec vōce silentia rumpunt sollicitīve canēs canibusve sagācior ānser",
+      "in the house of Sleep \"no wakeful crested cock calls up the dawn, no anxious dogs break the silence, nor the goose, a better watchman than dogs\" — the quiet night",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ars-ii-147-150",
+     "cite": "Ars II 147–150",
+     "cells": [
+      "Ars",
+      "II 147–150",
+      "ōdimus accipitrem, quia vīvit semper in armīs, et pavidum solitōs in pecus īre lupōs. at caret īnsidiīs hominum, quia mītis, hirundō, quāsque colat turrēs, Chāonis āles habet",
+      "\"we hate the hawk because it lives always armed, and wolves that go for the timid flock; but the swallow, being gentle, is safe from men's traps, and the dove has towers to live in\" — why we love swallows and doves",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rem-179-184",
+     "cite": "Rem. 179–184",
+     "cells": [
+      "Rem.",
+      "179–184",
+      "ecce, petunt rūpēs praeruptaque saxa capellae: jam referent haedīs ūbera plēna suīs; pāstor inaequālī modulātur harundine carmen, nec dēsunt comitēs, sēdula turba, canēs; parte sonant aliā silvae mūgītibus altae, et queritur vitulum māter abesse suum",
+      "\"look, the goats make for the crags and steep rocks: soon they'll bring full udders back to their kids; the shepherd plays a tune on his uneven pipes, and his companions are with him, a busy crowd of dogs; elsewhere the tall woods echo with lowing, and a mother cow complains her calf is away\" — farm animals seen on a walk",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rem-185-186",
+     "cite": "Rem. 185–186",
+     "cells": [
+      "Rem.",
+      "185–186",
+      "quid, cum suppositōs fugiunt exāmina fūmōs, ut relevent dēmptī vīmina curva favī?",
+      "\"and when the swarms flee the smoke set under them, so that the honeycombs taken out lighten the curved wicker hives?\" — the beekeeper",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "pont-i-3-39-40",
+     "cite": "Pont. I 3, 39–40",
+     "cells": [
+      "Pont.",
+      "I 3, 39–40",
+      "cum bene sit clausae caveā Pandīone nātae, nītitur in silvās illa redīre suās",
+      "\"though Pandion's daughter is well off shut in her cage, she strains to get back to her woods\" — the caged bird; homesickness",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "domus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Arborēs, hortus, pōma"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rem-169-170",
+     "cite": "Rem. 169–170",
+     "cells": [
+      "Rem.",
+      "169–170",
+      "rūra quoque oblectant animōs studiumque colendī: quaelibet huic cūrae cēdere cūra potest",
+      "\"the countryside delights the mind too, and the love of gardening: any care at all gives way to this one\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-173-174",
+     "cite": "Rem. 173–174",
+     "cells": [
+      "Rem.",
+      "173–174",
+      "obrue versātā Ceriālia sēmina terrā, quae tibi cum multō faenore reddat ager",
+      "\"bury the seed-corn in the turned earth, for the field to pay you back with interest\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-175-178",
+     "cite": "Rem. 175–178",
+     "cells": [
+      "Rem.",
+      "175–178",
+      "aspice curvātōs pōmōrum pondere rāmōs, ut sua, quod peperit, vix ferat arbor onus; aspice lābentēs jūcundō murmure rīvōs; aspice tondentēs fertile grāmen ovēs",
+      "\"look at the branches bent with the weight of fruit, the tree hardly able to bear the load it has borne; look at the streams sliding by with a pleasant murmur; look at the sheep cropping the rich grass\" — a walk in the orchard",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-193-196",
+     "cite": "Rem. 193–196",
+     "cells": [
+      "Rem.",
+      "193–196",
+      "ipse potes riguīs plantam dēpōnere in hortīs, ipse potes rīvōs dūcere lēnis aquae. vēnerit īnsitiō; fac rāmum rāmus adoptet, stetque peregrīnīs arbor operta comīs",
+      "\"you yourself can set a seedling in the watered garden, you yourself can lead channels of gentle water; when grafting time comes, make branch adopt branch, and let the tree stand dressed in foreign leaves\" — planting and grafting in the garden",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-xiv-623-627",
+     "cite": "Met. XIV 623–627",
+     "cells": [
+      "Met.",
+      "XIV 623–627",
+      "rēge sub hōc Pōmōna fuit, quā nūlla Latīnās inter hamadryadas coluit sollertius hortōs nec fuit arboreī studiōsior altera fētūs. unde tenet nōmen: nōn silvās illa nec amnēs, rūs amat et rāmōs fēlīcia pōma ferentēs",
+      "\"in his reign lived Pomona: no wood-nymph of Latium tended gardens more skilfully or loved the fruit of trees more; hence her name. Not woods, not rivers — she loved farmland and boughs bearing good fruit\" — the patron of the orchard",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xiv-628-633",
+     "cite": "Met. XIV 628–633",
+     "cells": [
+      "Met.",
+      "XIV 628–633",
+      "nec jaculō gravis est, sed aduncā dextera falce, quā modo luxuriem premit et spatiantia passim bracchia compescit, fissō modo cortice virgam īnserit et sūcōs aliēnō praestat alumnō; nec sentīre sitim patitur bibulaeque recurvās rādīcis fībrās lābentibus inrigat undīs",
+      "\"her hand carries not a spear but a curved pruning-knife, with which she checks the rank growth and cuts back branches straying everywhere, or splits the bark and sets in a graft, giving sap to an adopted nursling; nor does she let them feel thirst, but waters the curling fibres of the thirsty root with running water\" — pruning, grafting, watering",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xiv-661-664",
+     "cite": "Met. XIV 661–664",
+     "cells": [
+      "Met.",
+      "XIV 661–664",
+      "ulmus erat contrā speciōsa nitentibus ūvīs: quam socia postquam pariter cum vīte probāvit, 'at sī stāret' ait 'caelebs sine palmite truncus, nīl praeter frondēs, quārē peterētur, habēret'",
+      "\"opposite stood an elm, lovely with shining grapes; praising it together with its partner vine: 'if the trunk stood single, without the vine,' she said, 'it would have nothing but leaves to make anyone seek it out'\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xiv-665-666",
+     "cite": "Met. XIV 665–666",
+     "cells": [
+      "Met.",
+      "XIV 665–666",
+      "haec quoque, quae jūncta est, vītis requiēscit in ulmō: sī nōn nūpta foret, terrae acclīnāta jacēret",
+      "\"and this vine, joined to it, rests on the elm; unmarried, it would lie sprawling on the ground\" — tying up the beans to their poles (the Perseus text has *in illō*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-x-90-96",
+     "cite": "Met. X 90–96",
+     "cells": [
+      "Met.",
+      "X 90–96",
+      "nōn Chāonis āfuit arbor, nōn nemus Hēliadum, nōn frondibus aesculus altīs, nec tiliae mollēs, nec fāgus et innuba laurus, et corylī fragilēs et fraxinus ūtilis hastīs ēnōdisque abiēs curvātaque glandibus īlex et platanus geniālis acerque colōribus impār amnicolaeque simul salicēs et aquātica lōtos",
+      "the trees that came to hear Orpheus: \"the oak of Chaonia, the poplars, the high-leaved durmast, soft limes, the beech, the maiden laurel, brittle hazels, ash good for spears, knotless fir, the holm-oak bowed with acorns, the plane, the many-coloured maple, river-dwelling willows, and the water-lotus\" — naming the trees on the walk",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-x-99-102",
+     "cite": "Met. X 99–102",
+     "cells": [
+      "Met.",
+      "X 99–102",
+      "vōs quoque, flexipedēs hederae, vēnistis et ūnā pampineae vītēs et amictae vītibus ulmī ornīque et piceae pōmōque onerāta rubentī arbutus",
+      "\"you came too, creeping ivy, and with you leafy vines, elms dressed in vines, mountain-ash, spruce, and the arbutus loaded with red fruit\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xiii-810-814",
+     "cite": "Met. XIII 810–814",
+     "cells": [
+      "Met.",
+      "XIII 810–814",
+      "sunt mihi, pars montis, vīvō pendentia saxō antra, quibus nec sōl mediō sentītur in aestū nec sentītur hiems; sunt pōma gravantia rāmōs, sunt aurō similēs longīs in vītibus ūvae, sunt et purpureae: tibi et hās servāmus et illās",
+      "Polyphemus: \"I have caves in the living rock of the mountain, where you feel neither the midsummer sun nor the winter; I have fruit weighing down the branches, grapes like gold on long vines, and purple ones too: I keep both kinds for you\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xiii-815-820",
+     "cite": "Met. XIII 815–820",
+     "cells": [
+      "Met.",
+      "XIII 815–820",
+      "ipsa tuīs manibus silvestrī nāta sub umbrā mollia frāga legēs, ipsa autumnālia corna prūnaque, nōn sōlum nigrō līventia sūcō, vērum etiam generōsa novāsque imitantia cērās. nec tibi castaneae mē conjuge, nec tibi deerunt arbuteī fētūs: omnis tibi serviet arbor",
+      "\"with your own hands you'll pick soft strawberries grown in the woodland shade, autumn cornels, and plums — not only the dark purple ones, but the fine sort, yellow as new wax; you'll not lack chestnuts or arbutus berries: every tree will serve you\" — picking fruit in the woods",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-xiii-821-824",
+     "cite": "Met. XIII 821–824",
+     "cells": [
+      "Met.",
+      "XIII 821–824",
+      "hoc pecus omne meum est, multae quoque vallibus errant, multās silva tegit, multae stabulantur in antrīs. nec, sī forte rogēs, possim tibi dīcere, quot sint: pauperis est numerāre pecus!",
+      "\"this flock is all mine, and many more wander in the valleys, many are hidden in the woods, many are penned in caves; if you asked I couldn't tell you how many: it's poor men who count their sheep!\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "tempus",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-xiii-829-830",
+     "cite": "Met. XIII 829–830",
+     "cells": [
+      "Met.",
+      "XIII 829–830",
+      "lac mihi semper adest niveum: pars inde bibenda servātur, partem liquefacta coāgula dūrant",
+      "\"I always have snow-white milk: part is kept for drinking, part the rennet sets into cheese\" — milk and cheese",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-iv-89-90",
+     "cite": "Met. IV 89–90",
+     "cells": [
+      "Met.",
+      "IV 89–90",
+      "arbor ibi, niveīs ūberrima pōmīs, ardua mōrus, erat, gelidō contermina fontī",
+      "\"there stood a tree, a tall mulberry thick with snow-white fruit, close by a cold spring\" — the mulberry tree",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-iv-125-127",
+     "cite": "Met. IV 125–127",
+     "cells": [
+      "Met.",
+      "IV 125–127",
+      "arboreī fētūs aspergine caedis in ātram vertuntur faciem, madefactaque sanguine rādīx purpureō tinguit pendentia mōra colōre",
+      "\"the tree's fruit, spattered with the blood, turns dark, and the root, soaked with blood, dyes the hanging mulberries purple\" — why mulberries are dark",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-iv-165",
+     "cite": "Met. IV 165",
+     "cells": [
+      "Met.",
+      "IV 165",
+      "nam color in pōmō est, ubi permātūruit, āter",
+      "\"for the fruit, once fully ripe, is black\" — testing whether the blackberries are ready",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-i-107-112",
+     "cite": "Met. I 107–112",
+     "cells": [
+      "Met.",
+      "I 107–112",
+      "vēr erat aeternum, placidīque tepentibus aurīs mulcēbant zephyrī nātōs sine sēmine flōrēs. mox etiam frūgēs tellūs inarāta ferēbat, nec renovātus ager gravidīs cānēbat aristīs; flūmina jam lactis, jam flūmina nectaris ībant, flāvaque dē viridī stillābant īlice mella",
+      "the Golden Age: \"spring was everlasting; gentle west winds stroked with warm breath flowers born without seed; soon the unploughed earth bore crops; rivers of milk, rivers of nectar flowed, and golden honey dripped from the green oak\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xi-108-114",
+     "cite": "Met. XI 108–114",
+     "cells": [
+      "Met.",
+      "XI 108–114",
+      "vixque sibi crēdēns nōn altā fronde virentem īlice dētrāxit virgam: virga aurea facta est. tollit humō saxum: saxum quoque palluit aurō. contigit et glaebam: contāctū glaeba potentī massa fit. ārentīs Cereris dēcerpsit aristās: aurea messis erat. dēmptum tenet arbore pōmum: Hesperidās dōnāsse putēs",
+      "Midas: \"hardly believing it, he broke a green twig off a low oak: the twig turned gold. He picked up a stone: it went pale with gold. He touched a clod: it became a lump of gold. He plucked dry ears of corn: a golden harvest. He held an apple picked from the tree: you'd think the Hesperides had given it\" — a game: \"everything I touch turns to …\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-iv-395-402",
+     "cite": "Fast. IV 395–402",
+     "cells": [
+      "Fast.",
+      "IV 395–402",
+      "pānis erat prīmīs viridēs mortālibus herbae, quās tellūs nūllō sollicitante dabat … postmodo glāns nōta est: bene erat jam glande repertā, dūraque magnificās quercus habēbat opēs. prīma Cerēs homine ad meliōra alimenta vocātō mūtāvit glandēs ūtiliōre cibō",
+      "\"the first men's bread was green plants the earth gave unasked … then the acorn appeared: life was good once acorns were found, and the hard oak held splendid wealth. Ceres first called man to better food and changed acorns for a more useful diet\" — gathering acorns (the Perseus text has *nāta*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-v-207-210",
+     "cite": "Fast. V 207–210",
+     "cells": [
+      "Fast.",
+      "V 207–210",
+      "vēre fruor semper: semper nitidissimus annus, arbor habet frondēs, pābula semper humus. est mihi fēcundus dōtālibus hortus in agrīs: aura fovet, liquidae fonte rigātur aquae",
+      "Flora: \"I enjoy spring always: the year is always at its brightest, the tree always in leaf, the ground always green. I have a fertile garden in the fields of my dowry: the breeze warms it, a spring of clear water waters it\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-v-263-264",
+     "cite": "Fast. V 263–264",
+     "cells": [
+      "Fast.",
+      "V 263–264",
+      "sī bene flōruerint segetēs, erit ārea dīves; sī bene flōruerit vīnea, Bacchus erit",
+      "\"if the corn flowers well, the threshing-floor will be rich; if the vineyard flowers well, there'll be wine\" — blossom time in the garden",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-iv-435-438",
+     "cite": "Fast. IV 435–438",
+     "cells": [
+      "Fast.",
+      "IV 435–438",
+      "haec implet lentō calathōs ē vīmine nexōs, haec gremium, laxōs dēgravat illa sinūs: illa legit calthās, huic sunt violāria cūrae, illa papāvereās subsecat ungue comās",
+      "Proserpina's friends: \"one fills baskets woven of pliant willow, another her lap, another weighs down her loose dress; one picks marigolds, one goes for the violet beds, one nips off poppy heads with her nail\" — picking flowers",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-iv-439-442",
+     "cite": "Fast. IV 439–442",
+     "cells": [
+      "Fast.",
+      "IV 439–442",
+      "hās, hyacinthe, tenēs; illās, amarante, morāris: pars thyma, pars rhoean et melilōton amat. plūrima lēcta rosa est, sunt et sine nōmine flōrēs; ipsa crocōs tenuēs līliaque alba legit",
+      "\"some you hold, hyacinth; some, amaranth, you keep back; some love thyme, some field-poppy and clover. Many roses are picked, and flowers with no name; she herself gathers slender crocuses and white lilies\" — naming flowers (the Perseus text has *pars rōrem, pars melilōton*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ars-ii-115-116",
+     "cite": "Ars II 115–116",
+     "cells": [
+      "Ars",
+      "II 115–116",
+      "nec violae semper nec hiantia līlia flōrent, et riget āmissā spīna relicta rosā",
+      "\"violets and open lilies don't bloom for ever, and when the rose is gone the thorn is left stiff\" — deadheading the roses",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-i-757-758",
+     "cite": "Ars I 757–758",
+     "cells": [
+      "Ars",
+      "I 757–758",
+      "nec tellūs eadem parit omnia; vītibus illa convenit, haec oleīs; hāc bene farra virent",
+      "\"the same soil doesn't bear everything: one suits vines, another olives; here the wheat grows green\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cibus et mēnsa"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "met-xi-119-124",
+     "cite": "Met. XI 119–124",
+     "cells": [
+      "Met.",
+      "XI 119–124",
+      "gaudentī mēnsās posuēre ministrī exstrūctās dapibus nec tostae frūgis egentēs. tum vērō, sīve ille suā Cereālia dextrā mūnera contigerat, Cereālia dōna rigēbant, sīve dapēs avidō convellere dente parābat, lammina fulva dapēs admōtō dente premēbat",
+      "Midas at table: \"his servants set out tables piled with food and bread; but whenever he touched Ceres' gifts with his hand, the bread went stiff; whenever he tried to tear the meat with greedy teeth, a gold plate met his teeth\" — the golden-touch story at dinner",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xi-127-129",
+     "cite": "Met. XI 127–129",
+     "cells": [
+      "Met.",
+      "XI 127–129",
+      "attonitus novitāte malī, dīvesque miserque, effugere optat opēs et, quae modo vōverat, ōdit. cōpia nūlla famem relevat",
+      "\"stunned by this new trouble, rich and wretched, he wants to escape his wealth and hates what he'd just prayed for; no plenty relieves his hunger\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xv-75-80",
+     "cite": "Met. XV 75–80",
+     "cells": [
+      "Met.",
+      "XV 75–80",
+      "parcite, mortālēs, dapibus temerāre nefandīs corpora! sunt frūgēs, sunt dēdūcentia rāmōs pondere pōma suō tumidaeque in vītibus ūvae, sunt herbae dulcēs, sunt quae mītēscere flammā mollīrīque queant; nec vōbīs lacteus ūmor ēripitur, nec mella thymī redolentia flōre",
+      "Pythagoras: \"there is corn, there are apples pulling the branches down with their weight, swelling grapes on the vines, sweet herbs, and those that can be softened and mellowed by fire; you're not denied the milky liquid, nor honey smelling of thyme flowers\" — the vegetarian menu",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-vi-169-170",
+     "cite": "Fast. VI 169–170",
+     "cells": [
+      "Fast.",
+      "VI 169–170",
+      "pinguia cūr illīs gustentur lārda Kalendīs, mixtaque cum calidō sit faba farre, rogās?",
+      "\"you ask why fat bacon is eaten on these Kalends, and beans mixed with hot spelt?\" — the 1st of June",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-vi-180-182",
+     "cite": "Fast. VI 180–182",
+     "cells": [
+      "Fast.",
+      "VI 180–182",
+      "terra fabās tantum dūraque farra dabat. quae duo mixta simul sextīs quīcumque Kalendīs ēderit, huic laedī vīscera posse negant",
+      "\"the earth gave only beans and hard spelt. Whoever eats the two mixed together on the Kalends of the sixth month, they say, can't get a stomach-ache\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "fast-iii-525-526",
+     "cite": "Fast. III 525–526",
+     "cells": [
+      "Fast.",
+      "III 525–526",
+      "plēbs venit ac viridēs passim disjecta per herbās pōtat, et accumbit cum pare quisque suā",
+      "Anna Perenna's day: \"the people come and, scattered over the green grass, drink, and each lies down with his partner\" — a picnic by the river",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-viii-664-668",
+     "cite": "Met. VIII 664–668",
+     "cells": [
+      "Met.",
+      "VIII 664–668",
+      "pōnitur hīc bicolor sincērae bāca Minervae conditaque in liquidā corna autumnālia faece intibaque et rādīx et lactis massa coāctī ōvaque nōn ācrī leviter versāta favillā, omnia fictilibus",
+      "Baucis' starter: \"here are set the two-coloured olives of chaste Minerva, autumn cornels pickled in brine, endive and radish, a lump of curdled milk, eggs lightly turned in the gentle embers — all on earthenware\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-viii-674-678",
+     "cite": "Met. VIII 674–678",
+     "cells": [
+      "Met.",
+      "VIII 674–678",
+      "hīc nux, hīc mixta est rūgōsīs cārica palmīs prūnaque et in patulīs redolentia māla canistrīs et dē purpureīs collēctae vītibus ūvae. candidus in mediō favus est. super omnia vultūs accessēre bonī nec iners pauperque voluntās",
+      "the dessert: \"nuts, figs with wrinkled dates, plums, sweet-smelling apples in wide baskets, grapes gathered from purple vines, and in the middle a white honeycomb; and on top of it all, kind faces and a goodwill neither lazy nor poor\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Somnus et nox"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "met-viii-655-656",
+     "cite": "Met. VIII 655–656",
+     "cells": [
+      "Met.",
+      "VIII 655–656",
+      "concutiuntque torum dē mollī flūminis ulvā impositum lectō spondā pedibusque salignīs",
+      "Baucis and Philemon make up the bed for their guests: \"they shake out the mattress of soft river sedge, laid on a couch with frame and feet of willow\"; *sponda*, the bed frame (checked against L&S s.v. *torus*, which quotes 655, and s.v. *sponda*)",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xi-592-596",
+     "cite": "Met. XI 592–596",
+     "cells": [
+      "Met.",
+      "XI 592–596",
+      "est prope Cimmeriōs longō spēlunca recessū, mōns cavus, ignāvī domus et penetrālia Somnī, quō numquam radiīs oriēns mediusve cadēnsve Phoebus adīre potest: nebulae cālīgine mixtae exhālantur humō dubiaeque crepuscula lūcis",
+      "\"near the Cimmerians is a cave deep in a hollow mountain, the home and inner chamber of lazy Sleep, where the sun can never reach with his rays, rising, at noon, or setting; mists mixed with gloom breathe out of the ground, and the twilight of a doubtful light\" — the bedtime story of Sleep's house",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xi-602-604",
+     "cite": "Met. XI 602–604",
+     "cells": [
+      "Met.",
+      "XI 602–604",
+      "mūta quiēs habitat; saxō tamen exit ab īmō rīvus aquae Lēthēs, per quem cum murmure lābēns invītat somnōs crepitantibus unda lapillīs",
+      "\"silent rest lives there; yet from the bottom of the rock flows a stream of Lethe's water, and gliding over it with a murmur the water invites sleep with its pattering pebbles\" — the white-noise of the stream",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-xi-605-607",
+     "cite": "Met. XI 605–607",
+     "cells": [
+      "Met.",
+      "XI 605–607",
+      "ante forēs antrī fēcunda papāvera flōrent innumeraeque herbae, quārum dē lacte sopōrem nox legit et spargit per opācās ūmida terrās",
+      "\"before the cave door flower fruitful poppies and countless herbs, from whose milk dewy Night gathers sleep and scatters it over the darkened lands\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xi-608-609",
+     "cite": "Met. XI 608–609",
+     "cells": [
+      "Met.",
+      "XI 608–609",
+      "jānua nē versō strīdōrēs cardine reddat, nūlla domō tōtā est; custōs in līmine nūllus",
+      "\"there's no door in the whole house, so no hinge can creak as it turns; no guard on the threshold\" — tiptoeing out of the bedroom (so the Latin Library text; the Perseus text has *jānua nec versō strīdōrēs cardine reddit: nūlla domō tōtā*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-xi-618-621",
+     "cite": "Met. XI 618–621",
+     "cells": [
+      "Met.",
+      "XI 618–621",
+      "tardāque deus gravitāte jacentēs vix oculōs tollēns iterumque iterumque relābēns summaque percutiēns nūtantī pectora mentō excussit tandem sibi sē; cubitōque levātus …",
+      "\"the god, hardly raising his eyes, heavy and slow, sinking back again and again, his nodding chin bumping his chest, at last shook himself free of himself and, propped on his elbow …\" — waking a sleepy child",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-xi-623-625",
+     "cite": "Met. XI 623–625",
+     "cells": [
+      "Met.",
+      "XI 623–625",
+      "Somne, quiēs rērum, placidissime, Somne, deōrum, pāx animī, quem cūra fugit, quī corpora dūrīs fessa ministeriīs mulcēs reparāsque labōrī",
+      "\"Sleep, rest of all things, gentlest of the gods, peace of the mind, from whom care flees, who soothe bodies worn out with hard work and restore them for labour\" — a lullaby",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "fast-v-429-430",
+     "cite": "Fast. V 429–430",
+     "cells": [
+      "Fast.",
+      "V 429–430",
+      "nox ubi jam media est somnōque silentia praebet, et canis et variae conticuistis avēs",
+      "\"when it's midnight and night offers silence for sleep, and you, dog, and you, many-coloured birds, have fallen silent\" — when all is quiet",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "fast-iv-549",
+     "cite": "Fast. IV 549",
+     "cells": [
+      "Fast.",
+      "IV 549",
+      "noctis erat medium placidīque silentia somnī",
+      "\"it was the middle of the night and the silence of peaceful sleep\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-205-206",
+     "cite": "Rem. 205–206",
+     "cells": [
+      "Rem.",
+      "205–206",
+      "nocte fatīgātum somnus … excipit et pinguī membra quiēte levat",
+      "\"at night sleep takes the tired man and eases his limbs in rich rest\" — after a day outdoors",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Iter et reditus"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "trist-i-1-1-2",
+     "cite": "Trist. I 1, 1–2",
+     "cells": [
+      "Trist.",
+      "I 1, 1–2",
+      "parve — nec invideō — sine mē, liber, ībis in urbem: ei mihi, quod dominō nōn licet īre tuō!",
+      "\"little book, you'll go to the city without me — I don't begrudge it; alas that your master may not go!\" — sending off a little book",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-i-3-1-4",
+     "cite": "Trist. I 3, 1–4",
+     "cells": [
+      "Trist.",
+      "I 3, 1–4",
+      "cum subit illīus trīstissima noctis imāgō, quae mihi suprēmum tempus in urbe fuit, cum repetō noctem, quā tot mihi cāra relīquī, lābitur ex oculīs nunc quoque gutta meīs",
+      "\"when the picture of that saddest night comes back, my last in the city, when I recall the night I left so much I loved, even now a tear slips from my eyes\" — the last night before leaving (the Perseus text has *quā*)",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "pont-i-3-33-34",
+     "cite": "Pont. I 3, 33–34",
+     "cells": [
+      "Pont.",
+      "I 3, 33–34",
+      "nōn dubia est Ithacī prūdentia, sed tamen optat fūmum dē patriīs posse vidēre focīs",
+      "\"no one doubts the wisdom of the man from Ithaca, yet he longs to see the smoke from his own home's hearth\" — coming home",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "pont-i-3-35-36",
+     "cite": "Pont. I 3, 35–36",
+     "cells": [
+      "Pont.",
+      "I 3, 35–36",
+      "nesciō quā nātāle solum dulcēdine cūnctōs dūcit et immemorēs nōn sinit esse suī",
+      "\"by some sweetness or other our native soil draws us all and won't let us forget it\"",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "pont-i-3-37",
+     "cite": "Pont. I 3, 37",
+     "cells": [
+      "Pont.",
+      "I 3, 37",
+      "quid melius Rōmā? Scythicō quid frīgore pejus?",
+      "\"what's better than Rome? what's worse than the Scythian cold?\" — substitute the places",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trist-iv-10-3",
+     "cite": "Trist. IV 10, 3",
+     "cells": [
+      "Trist.",
+      "IV 10, 3",
+      "Sulmō mihi patria est, gelidīs ūberrimus undīs",
+      "\"Sulmo is my home town, rich in cold streams\" — put in the name of your own town: *… mihi patria est*",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "trist-i-9-5-6",
+     "cite": "Trist. I 9, 5–6",
+     "cells": [
+      "Trist.",
+      "I 9, 5–6",
+      "dōnec eris sōspes, multōs numerābis amīcōs: tempora sī fuerint nūbila, sōlus eris",
+      "\"while you're doing well you'll count many friends; if the skies cloud over, you'll be alone\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "trist-iii-4-25-26",
+     "cite": "Trist. III 4, 25–26",
+     "cells": [
+      "Trist.",
+      "III 4, 25–26",
+      "crēde mihi, bene quī latuit bene vīxit, et intrā fortūnam dēbet quisque manēre suam",
+      "\"believe me, he lives well who hides well; each should stay within his own lot\" — the quiet life",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-viii-185-187",
+     "cite": "Met. VIII 185–187",
+     "cells": [
+      "Met.",
+      "VIII 185–187",
+      "'terrās licet' inquit 'et undās obstruat: et caelum certē patet; ībimus illāc. omnia possideat, nōn possidet āëra Mīnōs'",
+      "Daedalus: \"he may block land and sea, but the sky is open: that's the way we'll go. Minos may own everything, but he doesn't own the air\" — boarding the plane (the Perseus text has *at caelum*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rem-213-214",
+     "cite": "Rem. 213–214",
+     "cells": [
+      "Rem.",
+      "213–214",
+      "tū tantum quamvīs firmīs retinēbere vinclīs, ī procul, et longās carpere perge viās",
+      "\"even if strong ties hold you back, go far away and set off on long roads\"",
+      ""
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-xi-139",
+     "cite": "Met. XI 139",
+     "cells": [
+      "Met.",
+      "XI 139",
+      "carpe viam, dōnec veniās ad flūminis ortūs",
+      "\"take the road until you reach the river's source\" — walking upstream to the spring",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-ii-9-10",
+     "cite": "Ars II 9–10",
+     "cells": [
+      "Ars",
+      "II 9–10",
+      "quid properās, juvenis? mediīs tua pīnus in undīs nāvigat, et longē quem petō portus abest",
+      "\"why the hurry, young man? your ship is in mid-sea, and the harbour I'm making for is far off\" — \"are we there yet?\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sermo"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Sententiae"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "met-i-84-86",
+     "cite": "Met. I 84–86",
+     "cells": [
+      "Met.",
+      "I 84–86",
+      "prōnaque cum spectent animālia cētera terram, ōs hominī sublīme dedit, caelumque vidēre jussit et ērēctōs ad sīdera tollere vultūs",
+      "\"while other animals look down at the earth, he gave man an upturned face and told him to look at the sky and raise his eyes to the stars\" — stargazing",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-vii-20-21",
+     "cite": "Met. VII 20–21",
+     "cells": [
+      "Met.",
+      "VII 20–21",
+      "videō meliōra probōque, dēteriōra sequor",
+      "Medea: \"I see the better and approve it; I follow the worse\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "met-iii-135-137",
+     "cite": "Met. III 135–137",
+     "cells": [
+      "Met.",
+      "III 135–137",
+      "ultima semper exspectanda diēs hominis, dīcīque beātus ante obitum nēmō suprēmaque fūnera dēbet",
+      "\"a man must always wait for his last day: no one should be called happy before his death and funeral\" (the Perseus text has *hominī est*)",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xv-165",
+     "cite": "Met. XV 165",
+     "cells": [
+      "Met.",
+      "XV 165",
+      "omnia mūtantur, nihil interit",
+      "\"everything changes, nothing perishes\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "met-xv-177-181",
+     "cite": "Met. XV 177–181",
+     "cells": [
+      "Met.",
+      "XV 177–181",
+      "nihil est tōtō, quod perstet, in orbe. cūncta fluunt, omnisque vagāns fōrmātur imāgō; ipsa quoque adsiduō lābuntur tempora mōtū, nōn secus ac flūmen",
+      "\"nothing in the whole world stays the same; everything flows, every shape is formed to wander; time itself glides on in constant motion, just like a river\"",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xv-181-185",
+     "cite": "Met. XV 181–185",
+     "cells": [
+      "Met.",
+      "XV 181–185",
+      "sed ut unda impellitur undā urgēturque prior veniente urgetque priōrem, tempora sīc fugiunt pariter pariterque sequuntur et nova sunt semper; nam quod fuit ante, relictum est, fitque quod haut fuerat, mōmentaque cūncta novantur",
+      "\"as wave is driven by wave, the earlier pressed by the one coming as it presses the one before, so the times flee and follow together and are always new\" — watching the stream (the Perseus text has *urgēturque eadem*)",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "met-xv-234-236",
+     "cite": "Met. XV 234–236",
+     "cells": [
+      "Met.",
+      "XV 234–236",
+      "tempus edāx rērum, tūque, invidiōsa vetustās, omnia dēstruitis vitiātaque dentibus aevī paulātim lentā cōnsūmitis omnia morte",
+      "\"time, devourer of things, and you, envious age, destroy everything, and slowly eat it all away with the teeth of years\" — a ruin, an old house before it is rebuilt",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-xv-871-872",
+     "cite": "Met. XV 871–872",
+     "cells": [
+      "Met.",
+      "XV 871–872",
+      "jamque opus exēgī, quod nec Jovis īra nec ignis nec poterit ferrum nec edāx abolēre vetustās",
+      "\"and now I have finished a work that neither Jupiter's anger nor fire nor sword nor devouring age can destroy\" — finishing a book",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "met-iv-428",
+     "cite": "Met. IV 428",
+     "cells": [
+      "Met.",
+      "IV 428",
+      "fās est et ab hoste docērī",
+      "\"it's right to learn even from an enemy\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ars-ii-13",
+     "cite": "Ars II 13",
+     "cells": [
+      "Ars",
+      "II 13",
+      "nec minor est virtūs, quam quaerere, parta tuērī",
+      "\"keeping what you've got takes no less skill than getting it\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ars-ii-43",
+     "cite": "Ars II 43",
+     "cells": [
+      "Ars",
+      "II 43",
+      "ingenium mala saepe movent",
+      "\"trouble often stirs up cleverness\" — necessity, mother of invention",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "aedificatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ars-ii-107",
+     "cite": "Ars II 107",
+     "cells": [
+      "Ars",
+      "II 107",
+      "ut amēris, amābilis estō",
+      "\"to be loved, be lovable\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ars-ii-113-114",
+     "cite": "Ars II 113–114",
+     "cells": [
+      "Ars",
+      "II 113–114",
+      "fōrma bonum fragile est, quantumque accēdit ad annōs fit minor, et spatiō carpitur ipsa suō",
+      "\"beauty is a fragile good: the more years are added, the less it becomes, and it is worn away by its own span\"",
+      ""
+     ],
+     "occ": [
+      "corpus",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ars-iii-121-122",
+     "cite": "Ars III 121–122",
+     "cells": [
+      "Ars",
+      "III 121–122",
+      "prīsca juvent aliōs: ego mē nunc dēnique nātum grātulor: haec aetās mōribus apta meīs",
+      "\"let the old days please others: I'm glad I was born now; this age suits my ways\"",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "pont-iii-4-79",
+     "cite": "Pont. III 4, 79",
+     "cells": [
+      "Pont.",
+      "III 4, 79",
+      "ut dēsint vīrēs, tamen est laudanda voluntās",
+      "\"though strength may fail, the will is to be praised\" — praising a child's effort",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "pont-ii-9-47-48",
+     "cite": "Pont. II 9, 47–48",
+     "cells": [
+      "Pont.",
+      "II 9, 47–48",
+      "adde quod ingenuās didicisse fidēliter artēs ēmollit mōrēs nec sinit esse ferōs",
+      "\"besides, a faithful study of the liberal arts softens manners and doesn't let them be wild\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "pont-iv-3-35",
+     "cite": "Pont. IV 3, 35",
+     "cells": [
+      "Pont.",
+      "IV 3, 35",
+      "omnia sunt hominum tenuī pendentia fīlō",
+      "\"all human things hang by a slender thread\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The twenty most useful for daily family speech:"
+  },
+  {
+   "type": "prose",
+   "md": "1. cēde repugnantī: cēdendō victor abībis (Ars II 197)\n2. perfer et obdūrā: postmodo mītis erit (Ars II 178)\n3. dum furor in cursū est, currentī cēde furōrī (Rem. 119)\n4. gutta cavat lapidem (Pont. IV 10, 5)\n5. dūra tamen mollī saxa cavantur aquā (Ars I 476)\n6. sub quā nunc recubās arbore, virga fuit (Ars II 342)\n7. fac tibi cōnsuēscat: nīl adsuētūdine majus (Ars II 345)\n8. quī nōn est hodiē, crās minus aptus erit (Rem. 94)\n9. dē multīs grandis acervus erit (Rem. 424)\n10. mē duce carpe viam (Met. VIII 208)\n11. mediō tūtissimus ībis (Met. II 137)\n12. sed tū sapientius optā (Met. II 102)\n13. Īcare … ubi es? quā tē regiōne requīram? (Met. VIII 232)\n14. pōma dat autumnus: fōrmōsa est messibus aestās: vēr praebet flōrēs: igne levātur hiems (Rem. 187–188)\n15. fallimur, an vēris praenūntia vēnit hirundō? (Fast. II 853)\n16. nam color in pōmō est, ubi permātūruit, āter (Met. IV 165)\n17. quamvīs sint sub aquā, sub aquā maledīcere temptant (Met. VI 376)\n18. haustus aquae mihi nectar erit (Met. VI 356)\n19. ut dēsint vīrēs, tamen est laudanda voluntās (Pont. III 4, 79)\n20. ut amēris, amābilis estō (Ars II 107)"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dē mēnsibus et sīderibus"
+  },
+  {
+   "type": "prose",
+   "md": "The calendar in Ovid's words, for the month names and the sky through the year:"
+  },
+  {
+   "type": "prose",
+   "md": "- Jāne biceps, annī tacitē lābentis orīgō (Fast. I 65) — January\n- at Numa nec Jānum nec avītās praeterit umbrās, mēnsibus antīquīs praeposuitque duōs (Fast. I 43–44) — January and February added\n- Mārtis erat prīmus mēnsis, Venerisque secundus … tertius ā senibus, juvenum dē nōmine quārtus (Fast. I 39–41) — the old year from March\n- fallimur, an vēris praenūntia vēnit hirundō (Fast. II 853) — end of February\n- nunc fēcundus ager, pecoris nunc hōra creandī, nunc avis in rāmō tēcta laremque parat (Fast. III 241–242) — March\n- Aprīlem memorant ab apertō tempore dictum (Fast. IV 89) — April\n- Plīades incipient umerōs relevāre paternōs, quae septem dīcī, sex tamen esse solent (Fast. IV 169–170) — the Pleiades in April\n- mēnsis erat Majus, majōrum nōmine dictus (Fast. V 427); hinc sua majōrēs tribuisse vocābula Majō (Fast. V 73) — May\n- Plīadas aspiciēs omnēs tōtumque sorōrum agmen (Fast. V 599–600) … tum mihi nōn dubiīs auctōribus incipit aestās (Fast. V 601) — the Vergiliae and the start of summer, mid-May\n- Jūnius, ā juvenum nōmine dictus (Fast. V 78); pinguia cūr illīs gustentur lārda Kalendīs (Fast. VI 169) — June\n- brūma novī prīma est veterisque novissima sōlis (Fast. I 163) — midwinter\n- pōma dat autumnus: fōrmōsa est messibus aestās: vēr praebet flōrēs: igne levātur hiems (Rem. 187–188) — the four seasons in one couplet\n- perque diēs placidōs hībernō tempore septem incubat Alcyonē (Met. XI 745–746) — the halcyon days"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ad narrātōrem — lines for telling a story"
+  },
+  {
+   "type": "prose",
+   "md": "Ten to quote or allude to when you tell a story:"
+  },
+  {
+   "type": "prose",
+   "md": "1. tempora cum causīs Latium dīgesta per annum lāpsaque sub terrās ortaque signa canam (Fast. I 1–2)\n2. omnia mūtantur, nihil interit (Met. XV 165)\n3. tempora sīc fugiunt pariter pariterque sequuntur et nova sunt semper (Met. XV 183–184)\n4. tempus edāx rērum (Met. XV 234)\n5. tempora lābuntur, tacitīsque senēscimus annīs (Fast. VI 771)\n6. nesciō quā nātāle solum dulcēdine cūnctōs dūcit et immemorēs nōn sinit esse suī (Pont. I 3, 35–36)\n7. nōn dubia est Ithacī prūdentia, sed tamen optat fūmum dē patriīs posse vidēre focīs (Pont. I 3, 33–34)\n8. ut sumus in Pontō, ter frīgore cōnstitit Hister (Trist. V 10, 1)\n9. jamque opus exēgī, quod nec Jovis īra nec ignis nec poterit ferrum nec edāx abolēre vetustās (Met. XV 871–872)\n10. parve — nec invideō — sine mē, liber, ībis in urbem (Trist. I 1, 1)"
+  }
+ ]
+}

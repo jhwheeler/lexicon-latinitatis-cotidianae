@@ -1,0 +1,3652 @@
+{
+ "slug": "phaedrus",
+ "title": "Locī ex Phaedrō — Fābulae Aesōpiae",
+ "rows": 210,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: verses that can be read aloud at story time, retold at bedtime, or dropped verbatim into daily speech. Cited as \"(Phaedr. I 1, 1–3)\" (book, fable, line), \"(Phaedr. III prol. 33–37)\", \"(Phaedr. IV epil. 7)\" and, for the Appendix Perottīna, \"(App. Per. 12)\" or \"(App. Per. 12, 15)\"."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Phaedrus is the bedtime fabulist.** Phaedrus, a freedman of Augustus, put Aesop into Latin iambic verse, and his five books are the only ancient Latin collection of the fables a child still hears today: the wolf and the lamb at the stream (*superior stābat lupus*), the frogs who asked Jupiter for a king and got a log, then a water-snake, the dog who dropped his meat for its reflection, the lion's four shares, the crow with the cheese, the fox and the stork with the narrow jar, the frog who puffed herself up to the size of an ox, the fox and the grapes (*nōndum mātūra est*), the mountain in labour that gave birth to a mouse, the fly on the mule's pole, the bald man who slapped his own head. His fables are short (four to fifteen lines is normal), and the plot is usually in the first lines and the moral at one end or the other, so a parent can read the verses after telling the story in simple Latin. He also has many lines that work as household sayings: *nōn semper ea sunt quae videntur*, *nōn est quod timeās*, *dīc sōdēs*, *quid multa?*, *facit parentēs bonitās, nōn necessitās*, and his prologues and epilogues say why fables exist and why they should be short. Hence the two halves below: (a) *Fābulae*, one or more rows per fable, book by book, with the title as editions print it, the verses to read aloud, and in the Use column a one-line plot a parent can retell, and the moral; (b) *Sermō cotīdiānus*, the prologues and epilogues, the morals as sayings, and the lines for daily speech."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every phrase was checked mechanically, not from memory. Macrons were stripped, *u/v* and *i/j* normalised, and punctuation dropped, and each stretch between ellipses was searched, in order, in two texts: (1) the Perseus text of Lucian Müller's Teubner (Leipzig 1876; PerseusDL *canonical-latinLit*, phi0975.phi001.perseus-lat2), searched within the cited lines, and (2) the Latin Library text (from the GitHub mirror *cltk/lat_text_latin_library*), searched within the whole fable, because the Latin Library prints the fables as prose without line numbers. The two texts usually agree. Where they differ, the phrase follows one of them and the other is given in the Use column as (Müll.: …) or (LL: …). Fable numbers follow the usual modern numbering, that of the Latin Library. In book IV Müller does not count *Sīmius tyrannus* (IV 13), so his IV 13–25 are IV 14–26 here. In the Appendix he joins and drops some pieces, so his 5–30 are App. 7–32 here, and App. 2 is his closing *Epilogus*. Line numbers follow Müller. *u* is normalised to *v* and consonantal *i* to *j*, and full macrons are added: natural quantities per Lewis & Short, hidden quantities per Lewis & Short and Bennett, as in the other collections (*tāctus, cūnctus, rēctē, tēctum, sēnsim, ēlāpsus*). Words that Lewis & Short leave unmarked stay unmarked (*signum, dignus, doctus, pactum, magnus, maximus*), and no macron is written before intervocalic *j* (*ejus, major, pejor*), though a long prefix keeps its mark (*dējectus*). The house spelling is used throughout (*cotīdiē*; *terrāneola* follows *subterrāneus*). The editions' unassimilated prefixes (*adpetit, adnatant, inmiscuit, adtingere*) are kept as printed. No line in the collection is unverified."
+  },
+  {
+   "type": "prose",
+   "md": "✓ in the Parvulīs column = suitable to tell a small child. Where a fable ends badly for the hero (eaten, killed, starved), the Use column says so, and the ✓ is given only where the ending can be softened or stopped early without spoiling the moral."
+  },
+  {
+   "type": "prose",
+   "md": "# (a) Fābulae — story time"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber I"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "phaedr-i-1-1-3",
+     "cite": "Phaedr. I 1, 1–3",
+     "cells": [
+      "Phaedr.",
+      "I 1, 1–3",
+      "ad rīvum eundem lupus et agnus vēnerant sitī compulsī; superior stābat lupus longēque īnferior agnus",
+      "*Lupus et agnus.* A wolf and a lamb come to the same stream to drink, the wolf upstream, the lamb far below. The most famous opening in fable",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-i-1-5-8",
+     "cite": "Phaedr. I 1, 5–8",
+     "cells": [
+      "Phaedr.",
+      "I 1, 5–8",
+      "cūr, inquit, turbulentam fēcistī mihi aquam bibentī? … quī possum, quaesō, facere quod quereris, lupe? ā tē dēcurrit ad meōs haustūs liquor",
+      "\"Why have you muddied my water?\" — \"How can I? It flows from you down to me.\" The wolf looks for an excuse to pick a quarrel",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-1-10-15",
+     "cite": "Phaedr. I 1, 10–15",
+     "cells": [
+      "Phaedr.",
+      "I 1, 10–15",
+      "ante hōs sex mēnsēs male, ait, dīxistī mihi. respondit agnus: equidem nātus nōn eram. … haec propter illōs scrīpta est hominēs fābula quī fictīs causīs innocentēs opprimunt",
+      "\"Six months ago you insulted me.\" — \"I wasn't even born.\" Moral: written for those who crush the innocent on made-up charges. Grim ending (the wolf eats the lamb, 13): stop at *nātus nōn eram*, or let the lamb run home",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-2-10-15",
+     "cite": "Phaedr. I 2, 10–15",
+     "cells": [
+      "Phaedr.",
+      "I 2, 10–15",
+      "rānae vagantēs līberīs palūdibus clāmōre magnō rēgem petiēre ab Jove … pater deōrum rīsit atque illīs dedit parvum tigillum, missum quod subitō vadī mōtū sonōque terruit pavidum genus",
+      "*Rānae rēgem petiērunt.* The frogs, free in their marsh, croak for a king; Jupiter laughs and drops in a little log, whose splash frightens them all (Müll.: *ā Jove*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-2-17-20",
+     "cite": "Phaedr. I 2, 17–20",
+     "cells": [
+      "Phaedr.",
+      "I 2, 17–20",
+      "forte ūna tacitē prōfert ē stāgnō caput et explōrātō rēge cūnctās ēvocat. illae timōre positō certātim adnatant lignumque suprā turba petulāns īnsilit",
+      "one frog peeps out, sees the king lie still, calls the rest; they swim up and jump all over the log (Müll.: *supera*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-2-24-31",
+     "cite": "Phaedr. I 2, 24–31",
+     "cells": [
+      "Phaedr.",
+      "I 2, 24–31",
+      "tum mīsit illīs hydrum, quī dente asperō corripere coepit singulās … quia nōluistis vestrum ferre, inquit, bonum, malum perferte. vōs quoque, ō cīvēs, ait, hoc sustinēte, majus nē veniat malum",
+      "they ask for a better king and get a water-snake that eats them one by one. Moral: \"you would not bear your good, now bear your bad\"; put up with what you have, or worse may come. Grim ending: the snake can just chase them under the lily pads",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-3-4-7",
+     "cite": "Phaedr. I 3, 4–7",
+     "cells": [
+      "Phaedr.",
+      "I 3, 4–7",
+      "tumēns inānī grāculus superbiā pennās pāvōnī quae dēciderant sustulit sēque exōrnāvit. deinde contemnēns suōs sē inmiscuit pāvōnum formōsō gregī",
+      "*Grāculus superbus et pāvō.* A jackdaw dresses up in fallen peacock feathers and struts among the peacocks; they pluck him and peck him away (Latin Library: *pinnās*; *immiscet sē ut*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-3-13-14",
+     "cite": "Phaedr. I 3, 13–14",
+     "cells": [
+      "Phaedr.",
+      "I 3, 13–14",
+      "contentus nostrīs sī fuissēs sēdibus et quod nātūra dederat voluissēs patī",
+      "his own kind turn him away too: \"if you had been happy with our home and with what nature gave you…\" Moral (1): don't boast of what is not yours",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-4-1-7",
+     "cite": "Phaedr. I 4, 1–7",
+     "cells": [
+      "Phaedr.",
+      "I 4, 1–7",
+      "āmittit meritō proprium quī aliēnum adpetit. canis per flūmen carnem cum ferret natāns lymphārum in speculō vīdit simulācrum suum, aliamque praedam ab alterō ferrī putāns ēripere voluit; vērum dēcepta aviditās et quem tenēbat ōre dīmīsit cibum nec quem petēbat potuit adeō adtingere",
+      "*Canis per fluvium carnem ferēns.* A dog swimming across a river with a piece of meat sees his reflection, snaps at the \"other\" dog's meat, and loses his own. Moral: who grabs at what is another's rightly loses his own (Latin Library: *per fluvium*; *adeō potuit tangere*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-5-1",
+     "cite": "Phaedr. I 5, 1",
+     "cells": [
+      "Phaedr.",
+      "I 5, 1",
+      "numquam est fidēlis cum potente societās",
+      "*Vacca, capella, ovis et leō.* Moral first: a partnership with the powerful is never to be trusted",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-5-3-5",
+     "cite": "Phaedr. I 5, 3–5",
+     "cells": [
+      "Phaedr.",
+      "I 5, 3–5",
+      "vacca et capella et patiēns ovis injūriae sociī fuēre cum leōne in saltibus. hī cum cēpissent cervum vāstī corporis",
+      "a cow, a goat, and a patient sheep go hunting with a lion and catch a huge stag",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-5-7-11",
+     "cite": "Phaedr. I 5, 7–11",
+     "cells": [
+      "Phaedr.",
+      "I 5, 7–11",
+      "ego prīmam tollō, nōminor quia leō; secundam, quia sum fortis, tribuētis mihi; tum, quia plūs valeō, mē sequētur tertia; malō afficiētur sī quis quārtam tetigerit. sīc tōtam praedam sōla improbitās abstulit",
+      "the lion's share: \"the first quarter is mine because I'm called lion, the second because I'm strong, the third because I'm stronger, and woe to anyone who touches the fourth.\" Count the four shares on the fingers at dinner. Müller marks *nōminor* as corrupt (Latin Library: *nōmine hoc quia rēx cluō; secundam, quia sum cōnsors*; *adficiētur*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-6-3-4-9",
+     "cite": "Phaedr. I 6, 3–4, 9",
+     "cells": [
+      "Phaedr.",
+      "I 6, 3–4, 9",
+      "uxōrem quondam Sōl cum vellet dūcere, clāmōrem rānae sustulēre ad sīdera … quidnam futūrum est, sī creārit līberōs?",
+      "*Rānae ad sōlem.* When the Sun wanted to marry, the frogs croaked to the stars: \"one sun already dries up our ponds; what if he has children?\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-7-1-2",
+     "cite": "Phaedr. I 7, 1–2",
+     "cells": [
+      "Phaedr.",
+      "I 7, 1–2",
+      "persōnam tragicam forte vulpēs vīderat: ō quanta speciēs, inquit, cerebrum nōn habet!",
+      "*Vulpis ad persōnam tragicam.* A fox finds an actor's mask: \"What a handsome face, and no brain!\" Moral (3–4): for those with honour and no sense. Try it with a carnival mask (Latin Library adds after 1: *quam postquam hūc illūc semel atque iterum verterat*)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "fabulae",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-i-8-4-7-9",
+     "cite": "Phaedr. I 8, 4, 7–9",
+     "cells": [
+      "Phaedr.",
+      "I 8, 4, 7–9",
+      "os dēvorātum fauce cum haerēret lupī … tandem persuāsa est jūre jūrandō gruis, gulaeque crēdēns collī longitūdinem perīculōsam fēcit medicīnam lupō",
+      "*Lupus et gruis.* A wolf with a bone stuck in his throat promises a reward; a crane puts her long neck down his throat and pulls it out (Latin Library: *gulae quae crēdēns*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-8-11-12",
+     "cite": "Phaedr. I 8, 11–12",
+     "cells": [
+      "Phaedr.",
+      "I 8, 11–12",
+      "ingrāta es, inquit, ōre quae nostrō caput incolume abstulerīs et mercēdem postulēs",
+      "\"Ungrateful! You got your head out of my mouth safe and now you want paying?\" Moral (1–3): who expects thanks from the wicked does wrong twice",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-9-1-2-4-5",
+     "cite": "Phaedr. I 9, 1–2, 4–5",
+     "cells": [
+      "Phaedr.",
+      "I 9, 1–2, 4–5",
+      "sibi nōn cavēre et aliīs cōnsilium dare stultum esse paucīs ostendēmus versibus … ubi pernīcitās nōta, inquit, illa est? quid ita cessārunt pedēs?",
+      "*Passer ad leporem cōnsiliātor.* A sparrow mocks a hare caught by an eagle (\"where's your famous speed?\") and is caught by a hawk. Moral: foolish to advise others and not look out for yourself. Grim ending (both die) (Latin Library: *ostendāmus*)",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-10-1-2",
+     "cite": "Phaedr. I 10, 1–2",
+     "cells": [
+      "Phaedr.",
+      "I 10, 1–2",
+      "quīcumque turpī fraude semel innōtuit, etiam sī vērum dīcit, āmittit fidem",
+      "*Lupus et vulpēs jūdice sīmiō.* Moral: once caught in a lie, you are not believed even when you tell the truth. The moral of the boy who cried wolf, which is not in Phaedrus",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-i-10-4-6-9-10",
+     "cite": "Phaedr. I 10, 4–6, 9–10",
+     "cells": [
+      "Phaedr.",
+      "I 10, 4–6, 9–10",
+      "lupus arguēbat vulpem fūrtī crīmine; negābat illa sē esse culpae proximam. tunc jūdex inter illōs sēdit sīmius … tū nōn vidēris perdidisse quod petis; tē crēdō surripuisse quod pulchrē negās",
+      "a wolf accuses a fox of theft, a monkey judges: \"you don't seem to have lost what you claim; and I believe you stole what you so prettily deny.\" Both are liars, both lose (Latin Library: *quōs petis*; *subripuisse*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-11-3-7",
+     "cite": "Phaedr. I 11, 3–7",
+     "cells": [
+      "Phaedr.",
+      "I 11, 3–7",
+      "vēnārī asellō comite cum vellet leō, contēxit illum frutice et admonuit simul ut īnsuētā vōce terrēret ferās, fugientēs ipse exciperet. hic aurītulus clāmōrem subitō tōtīs tollit vīribus",
+      "*Asinus et leō vēnantēs.* The lion hides the donkey in a bush to bray and scare the animals out; the donkey brays with all his might",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-11-13-15",
+     "cite": "Phaedr. I 11, 13–15",
+     "cells": [
+      "Phaedr.",
+      "I 11, 13–15",
+      "quālis vidētur opera tibi vōcis meae? — īnsignis, inquit, sīc ut, nisi nōssem tuum animum genusque, similī fūgissem metū",
+      "\"How did you like my voice?\" — \"Remarkable: if I didn't know you were a donkey, I'd have run away too.\" Moral (1–2): the boaster fools strangers and is laughed at by those who know him. A child can bray",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-12-3-6",
+     "cite": "Phaedr. I 12, 3–6",
+     "cells": [
+      "Phaedr.",
+      "I 12, 3–6",
+      "ad fontem cervus, cum bibisset, restitit et in liquōre vīdit effigiem suam. ibi dum rāmōsa mīrāns laudat cornua crūrumque nimiam tenuitātem vituperat",
+      "*Cervus ad fontem.* A stag admires his branching antlers in the spring and despises his thin legs; the legs carry him from the hounds, the antlers catch in the wood",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-12-1-2-13-14",
+     "cite": "Phaedr. I 12, 1–2, 13–14",
+     "cells": [
+      "Phaedr.",
+      "I 12, 1–2, 13–14",
+      "laudātīs ūtiliōra quae contempserīs saepe invenīrī … ō mē īnfēlīcem! quī nunc dēmum intellegō ūtilia mihi quam fuerint quae dēspexeram",
+      "Moral: what you scorn often proves more useful than what you praise. Grim ending (the hounds kill him); soften: he pulls free and goes home thankful for his legs",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-13-3-5",
+     "cite": "Phaedr. I 13, 3–5",
+     "cells": [
+      "Phaedr.",
+      "I 13, 3–5",
+      "cum dē fenestrā corvus raptum cāseum comēsse vellet, celsā residēns arbore, vulpēs hunc vīdit, deinde sīc coepit loquī",
+      "*Vulpēs et corvus.* A crow sits high in a tree with cheese stolen from a window; a fox sees him and begins to speak (Latin Library: *vulpēs invīdit*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-i-13-6-8",
+     "cite": "Phaedr. I 13, 6–8",
+     "cells": [
+      "Phaedr.",
+      "I 13, 6–8",
+      "ō quī tuārum, corve, pennārum est nitor! quantum decōris corpore et vultū geris! sī vōcem habērēs, nūlla prior āles foret",
+      "\"O crow, how your feathers shine! What beauty of body and face! If you had a voice, no bird would be finer.\" Read it in the fox's sweetest voice (Latin Library: *pinnārum*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-i-13-9-12",
+     "cite": "Phaedr. I 13, 9–12",
+     "cells": [
+      "Phaedr.",
+      "I 13, 9–12",
+      "at ille stultus, dum vult vōcem ostendere, ēmīsit ōre cāseum, quem celeriter dolōsa vulpēs avidīs rapuit dentibus. tunc dēmum ingemuit corvī dēceptus stupor",
+      "the crow caws, drops the cheese, and the fox snaps it up. Moral (1–2): who loves flattery pays for it with shame. A way into the story: any crow that caws on a walk (Latin Library: *at ille, dum etiam vōcem vult ostendere, lātō ōre ēmīsit cāseum*; *tum dēmum*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-14-1-3-15-16",
+     "cite": "Phaedr. I 14, 1–3, 15–16",
+     "cells": [
+      "Phaedr.",
+      "I 14, 1–3, 15–16",
+      "malus cum sūtor inopiā dēperditus medicīnam ignōtō facere coepisset locō et vēnditāret falsō antidotum nōmine … quī capita vestra nōn dubitātis crēdere, cui calceandōs nēmō commīsit pedēs",
+      "*Ex sūtōre medicus.* A bankrupt cobbler sells fake antidote as a doctor; the king tests him with a cup of water he pretends is poisoned, and he confesses. \"You trust your heads to a man nobody would trust with their feet\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-15-4-10",
+     "cite": "Phaedr. I 15, 4–10",
+     "cells": [
+      "Phaedr.",
+      "I 15, 4–10",
+      "asellum in prātō timidus pāscēbat senex … quaesō, num bīnās mihi clītellās impositūrum victōrem putās? senex negāvit. ergō quid rēfert meā cui serviam, clītellās cum portem meās?",
+      "*Asinus ad senem pāstōrem.* An old man grazing his donkey hears the enemy and begs it to run: \"Will the winner put two pack-saddles on me? No? Then what does it matter whose saddle I carry?\" Moral (1–2): when rulers change, the poor change only their master (Latin Library: *dum portem ūnicās*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-19-3-5-9-10",
+     "cite": "Phaedr. I 19, 3–5, 9–10",
+     "cells": [
+      "Phaedr.",
+      "I 19, 3–5, 9–10",
+      "canis parturiēns cum rogāsset alteram ut fētum in ejus tuguriō dēpōneret, facile impetrāvit … sī mihi et turbae meae pār, inquit, esse potueris, cēdam locō",
+      "*Canis parturiēns.* A dog about to have puppies borrows another's kennel, then begs for more time, then refuses to leave: \"If you can beat me and my pack, I'll give it back.\" Moral (1): the bad man's charm hides a trap",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-20-3-6",
+     "cite": "Phaedr. I 20, 3–6",
+     "cells": [
+      "Phaedr.",
+      "I 20, 3–6",
+      "corium dēpressum in fluviō vīdērunt canēs. id ut comēsse extractum possent facilius, aquam coepēre ēbibere: sed ruptī prius periēre quam quod petierant contingerent",
+      "*Canēs famēlicī.* Hungry dogs try to drink the river dry to reach a hide on the bottom, and burst. Moral (1–2): a foolish plan not only fails but destroys. Grim ending",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-21-3-4-10-12",
+     "cite": "Phaedr. I 21, 3–4, 10–12",
+     "cells": [
+      "Phaedr.",
+      "I 21, 3–4, 10–12",
+      "dēfectus annīs et dēsertus vīribus leō cum jacēret spīritum extrēmum trahēns … fortīs indignē tulī mihi īnsultāre: tē, nātūrae dēdecus, quod ferre certē cōgor bis videor morī",
+      "*Leō senex, aper, taurus et asinus.* The dying lion is gored by a boar and a bull, then kicked by a donkey: \"to be insulted by the brave was hard; by you, I die twice.\" Moral (1–2): who loses his rank is mocked even by cowards. Grim",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-22-1-3-6-8",
+     "cite": "Phaedr. I 22, 1–3, 6–8",
+     "cells": [
+      "Phaedr.",
+      "I 22, 1–3, 6–8",
+      "mustēla ab homine prensa cum īnstantem necem effugere vellet: parce, quaesō, inquit, mihi, quae tibi molestīs mūribus pūrgō domum … nōlī imputāre vānum beneficium mihi",
+      "*Mustēla et homō.* A caught weasel pleads that she keeps the house clear of mice; the man answers that she does it for her own dinner. Moral (10–12): for those who serve themselves and boast of a kindness. Grim ending (he kills her)",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-23-3-6",
+     "cite": "Phaedr. I 23, 3–6",
+     "cells": [
+      "Phaedr.",
+      "I 23, 3–6",
+      "nocturnus cum fūr pānem mīsisset canī, objectō temptāns an cibō posset capī: heus, inquit, linguam vīs meam praeclūdere, nē lātrem prō rē dominī? multum falleris",
+      "*Canis fidēlis.* A burglar throws bread to the watchdog; the dog: \"So you want to stop my mouth, so I won't bark for my master? You're very wrong.\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-23-7-8",
+     "cite": "Phaedr. I 23, 7–8",
+     "cells": [
+      "Phaedr.",
+      "I 23, 7–8",
+      "namque ista subita mē jubet benignitās vigilāre, faciās nē meā culpā lucrum",
+      "\"This sudden kindness tells me to stay awake.\" Moral (1–2): sudden generosity fools only fools",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-24-1-5",
+     "cite": "Phaedr. I 24, 1–5",
+     "cells": [
+      "Phaedr.",
+      "I 24, 1–5",
+      "inops, potentem dum vult imitārī, perit. in prātō quondam rāna cōnspexit bovem et tācta invidiā tantae magnitūdinis rūgōsam īnflāvit pellem; tum nātōs suōs interrogāvit an bove esset lātior",
+      "*Rāna rupta et bōs.* A frog in a meadow sees an ox, puffs up her wrinkly skin, and asks her children: \"Am I wider than the ox?\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-i-24-6-10",
+     "cite": "Phaedr. I 24, 6–10",
+     "cells": [
+      "Phaedr.",
+      "I 24, 6–10",
+      "illī negārunt. rūrsus intendit cutem majōre nīsū et similī quaesīvit modō quis major esset. illī dīxērunt bovem. novissimē indignāta, dum vult validius īnflāre sēsē, ruptō jacuit corpore",
+      "\"No.\" She puffs harder: \"Who is bigger now?\" \"The ox.\" At last, puffing too hard, she bursts. Moral (1): the small man who apes the mighty comes to grief. For a small child: she goes *pop* and shrinks back to a little frog; puff out the cheeks together",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-25-3-8",
+     "cite": "Phaedr. I 25, 3–8",
+     "cells": [
+      "Phaedr.",
+      "I 25, 3–8",
+      "canēs currentēs bibere in Nīlō flūmine, ā corcodīlīs nē rapiantur, trāditum est … quamlibet lambe ōtiō; nōlī verērī. at ille: facerem mehercule, nisi esse scīrem carnis tē cupidum meae",
+      "*Canēs et corcodīlī.* Dogs drink from the Nile on the run, so the crocodiles can't catch them. A crocodile: \"Lap as long as you like, don't be afraid.\" — \"I would, if I didn't know you wanted my meat.\" Moral (1–2): bad advice to the wary is wasted. Drinking on the run: lapping water at the fountain",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-26-1-2",
+     "cite": "Phaedr. I 26, 1–2",
+     "cells": [
+      "Phaedr.",
+      "I 26, 1–2",
+      "nūllī nocendum; sī quis vērō laeserit, multandum similī jūre fābella admonet",
+      "*Vulpēs et cicōnia.* Moral first: harm no one; but if someone harms you, the fable says, pay him back in kind",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-26-3-6",
+     "cite": "Phaedr. I 26, 3–6",
+     "cells": [
+      "Phaedr.",
+      "I 26, 3–6",
+      "vulpēs ad cēnam dīcitur cicōniam prior invītāsse et illī in patinā līquidam posuisse sorbitiōnem, quam nūllō modō gustāre ēsuriēns potuerit cicōnia",
+      "the fox asks the stork to dinner and serves soup on a flat plate, which the hungry stork cannot taste with her long beak (Latin Library: *ad cēnam vulpēs … et liquidam in patulō marmore posuisse*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-26-7-12",
+     "cite": "Phaedr. I 26, 7–12",
+     "cells": [
+      "Phaedr.",
+      "I 26, 7–12",
+      "quae vulpem cum revocāsset, intrītō cibō plēnam lagōnam posuit: huic rōstrum īnserēns satiātur ipsa et torquet convīvam famē. quae cum lagōnae collum frūstrā lamberet, peregrīnam sīc locūtam volucrem accēpimus: sua quisque exempla dēbet aequō animō patī",
+      "the stork invites the fox back and serves mince in a narrow-necked jar; she eats her fill with her beak, the fox licks the neck in vain. \"Everyone must bear calmly the example he set.\" Act it at dinner with a plate and a bottle",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-27-3-4-7-8",
+     "cite": "Phaedr. I 27, 3–4, 7–8",
+     "cells": [
+      "Phaedr.",
+      "I 27, 3–4, 7–8",
+      "hūmāna effodiēns ossa thēsaurum canis invēnit … itaque, aurum dum custōdit oblītus cibī, famē est cōnsūmptus",
+      "*Canis et thēsaurus et vulturius.* A dog digging finds treasure, guards it, forgets to eat, and starves; a vulture mocks him. Moral (1–2): for misers and upstarts. Grim",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-28-3-4",
+     "cite": "Phaedr. I 28, 3–4",
+     "cells": [
+      "Phaedr.",
+      "I 28, 3–4",
+      "vulpīnōs catulōs aquila quondam sustulit nīdōque posuit pullīs, ēscam ut carperent",
+      "*Vulpēs et aquila.* An eagle carries off a fox's cubs to her nest to feed her chicks",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-28-8-9-11-12",
+     "cite": "Phaedr. I 28, 8–9, 11–12",
+     "cells": [
+      "Phaedr.",
+      "I 28, 8–9, 11–12",
+      "vulpēs ab ārā rapuit ārdentem facem tōtamque flammīs arborem circumdedit … aquila, ut perīclō mortis ēriperet suōs, incolumēs nātōs supplex vulpī trādidit",
+      "the mother fox takes a torch from an altar and rings the tree with fire; the eagle, to save her own chicks, gives the cubs back unharmed. Moral (1–2): the great should fear the small, for cleverness finds revenge. Happy ending for the cubs (Latin Library: *reddidit*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-i-30-1-3",
+     "cite": "Phaedr. I 30, 1–3",
+     "cells": [
+      "Phaedr.",
+      "I 30, 1–3",
+      "humilēs labōrant ubi potentēs dissident. rāna in palūde pugnam taurōrum intuēns: heu, quanta nōbīs īnstat perniciēs! ait",
+      "*Rānae metuentēs taurōrum proelia.* A frog watching two bulls fight in the marsh: \"What ruin is coming to us!\" The loser will flee into the reeds and trample the frogs. Moral: the little suffer when the great quarrel; when the big ones fight, the little ones get out of the way (Latin Library: *ē palūde*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-31-7-9-13",
+     "cite": "Phaedr. I 31, 7–9, 13",
+     "cells": [
+      "Phaedr.",
+      "I 31, 7–9, 13",
+      "quārē sollicitum potius aevum dūcitis quam rēgem mē creātis ictō foedere, quī vōs ab omnī tūtās praestem injūriā? … tunc dē reliquīs ūna: meritō plectimur",
+      "*Milvus et columbae.* A kite offers to be the doves' king and protector; once king, he eats them one by one. \"We deserve it.\" Moral (1–2): who trusts a wicked protector finds ruin. Grim",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber II"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "phaedr-ii-1-1-4",
+     "cite": "Phaedr. II 1, 1–4",
+     "cells": [
+      "Phaedr.",
+      "II 1, 1–4",
+      "super juvencum stābat dējectum leō. praedātor intervēnit partem postulāns. darem, inquit, nisi solērēs per tē sūmere; et improbum rejēcit",
+      "*Juvencus, leō et praedātor.* A lion stands over a felled bullock; a robber asks for a share: \"I'd give it, if you weren't used to helping yourself.\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-ii-1-4-9",
+     "cite": "Phaedr. II 1, 4–9",
+     "cells": [
+      "Phaedr.",
+      "II 1, 4–9",
+      "forte innoxius viātor est dēductus in eundem locum … cui placidus ille: nōn est quod timeās, ait; et, quae dēbētur pars tuae modestiae, audācter tolle",
+      "an honest traveller steps back in fright; the lion: \"There's nothing to fear; take boldly the share your modesty deserves,\" and leaves him half. Moral (12): greed is rich and modesty poor, but here modesty wins",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-ii-2-3-10",
+     "cite": "Phaedr. II 2, 3–10",
+     "cells": [
+      "Phaedr.",
+      "II 2, 3–10",
+      "aetātis mediae quendam mulier nōn rudis tenēbat … ambae, vidērī dum volunt illī parēs, capillōs hominī legere coepēre invicem. … calvus repente factus est; nam funditus cānōs puella, nigrōs anus ēvellerat",
+      "*Anus dīligēns juvenem, item puella.* A grey-haired man has two sweethearts, one old, one young; each pulls out the hairs that don't match her, the young one the grey, the old one the black, and he ends up bald. A good story for haircut day",
+      ""
+     ],
+     "occ": [
+      "corpus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-ii-4-1-3",
+     "cite": "Phaedr. II 4, 1–3",
+     "cells": [
+      "Phaedr.",
+      "II 4, 1–3",
+      "aquila in sublīmī quercū nīdum fēcerat; fēlēs cavernam nancta in mediā pepererat; sūs nemoris cultrīx fētum ad īmam posuerat",
+      "*Aquila, fēlēs et aper.* An eagle nests at the top of an oak, a cat in a hollow in the middle, a wild sow at the roots. The cat frightens each about the other, so none goes out, and eagle and sow starve. Moral (25–26): what a two-tongued person can do. Grim; the three-storey tree is good for \"above / middle / below\"",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-ii-4-18",
+     "cite": "Phaedr. II 4, 18",
+     "cells": [
+      "Phaedr.",
+      "II 4, 18",
+      "inde ēvagāta noctū suspēnsō pede",
+      "the cat slips out at night \"on tiptoe\": *suspēnsō pede* for creeping past a sleeper",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-ii-6-4-6",
+     "cite": "Phaedr. II 6, 4–6",
+     "cells": [
+      "Phaedr.",
+      "II 6, 4–6",
+      "aquila in sublīme sustulit testūdinem. quae cum abdidisset cornea corpus domō nec ūllō pactō laedī posset condita",
+      "*Aquila et cornīx.* An eagle carries off a tortoise safe in her horny house; a crow advises dropping it on a rock. Moral (1–3): no one is safe from the powerful with a wicked adviser. Grim",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-ii-7-1-6",
+     "cite": "Phaedr. II 7, 1–6",
+     "cells": [
+      "Phaedr.",
+      "II 7, 1–6",
+      "mūlī gravātī sarcinīs ībant duo: ūnus ferēbat fiscōs cum pecūniā, alter tumentēs multō saccōs hordeō. ille onere dīves celsā cervīce ēminēns clārumque collō jactāns tintinnābulum, comes quiētō sequitur et placidō gradū",
+      "*Mūlī duo et latrōnēs.* Two mules: one proud with money-bags and a bell, one plodding with sacks of barley",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-ii-7-7-14",
+     "cite": "Phaedr. II 7, 7–14",
+     "cells": [
+      "Phaedr.",
+      "II 7, 7–14",
+      "subitō latrōnēs ex īnsidiīs advolant … dīripiunt nummōs, neglegunt vīle hordeum. … equidem, inquit alter, mē contemptum gaudeō; nam nīl āmīsī nec sum laesus vulnere. hōc argūmentō tūta est hominum tenuitās; magnae perīclō sunt opēs obnoxiae",
+      "robbers wound the rich mule and take the money, ignoring the barley: \"I'm glad to be despised: I lost nothing and got no wound.\" Moral: small means are safe, great wealth is exposed to danger",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-ii-8-1-4",
+     "cite": "Phaedr. II 8, 1–4",
+     "cells": [
+      "Phaedr.",
+      "II 8, 1–4",
+      "cervus nemorōsīs excitātus latibulīs, ut vēnātōrum effugeret īnstantem necem, caecō timōre proximam vīllam petit et opportūnō sē bovīlī condidit",
+      "*Cervus ad bovēs.* A stag chased by hunters hides in a farm's cowshed; the oxen hide him (Latin Library: *ut opportūnō*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-ii-8-17-19-22-24-27-28",
+     "cite": "Phaedr. II 8, 17–19, 22–24, 27–28",
+     "cells": [
+      "Phaedr.",
+      "II 8, 17–19, 22–24, 27–28",
+      "salvum tē cupimus quidem; sed ille, quī oculōs centum habet, sī vēnerit … cūr frondis parum est, strāmenta dēsunt? tollere haec arānea quantum est labōris? … haec significat fābula dominum vidēre plūrimum in rēbus suīs",
+      "the herdsmen pass and see nothing, but \"the one with a hundred eyes\", the master, checks the stalls (\"why so little fodder, no straw? how hard is it to sweep these cobwebs?\") and finds the antlers. Moral: the master sees most in his own house. Grim ending (the stag is killed): good for tidying up",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "fabulae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber III"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "phaedr-iii-1-1-6",
+     "cite": "Phaedr. III 1, 1–6",
+     "cells": [
+      "Phaedr.",
+      "III 1, 1–6",
+      "anus jacēre vīdit ēpōtam amphoram … odōrem quae jūcundum lātē spargeret. hunc postquam tōtīs avida trāxit nāribus: ō suāvis anima! quāle tē dīcam bonum antehāc fuisse, tālēs cum sint reliquiae?",
+      "*Anus ad amphoram.* An old woman sniffs an empty wine jar: \"O sweet breath! How good you must have been, if your leftovers are like this!\" For the empty jam jar, or the smell of a finished cake tin (Latin Library: *quāle in tē dīcam bonum*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-2-2-6",
+     "cite": "Phaedr. III 2, 2–6",
+     "cells": [
+      "Phaedr.",
+      "III 2, 2–6",
+      "panthēra imprūdēns ōlim in foveam dēcidit. vīdēre agrestēs: aliī fūstēs congerunt, aliī onerant saxīs; quīdam contrā miseritī … mīsēre pānem ut sustinēret spīritum",
+      "*Panthēra et pāstōrēs.* A panther falls into a pit; some herdsmen throw sticks and stones, others, in pity, throw bread",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iii-2-7-17-19",
+     "cite": "Phaedr. III 2, 7, 17–19",
+     "cells": [
+      "Phaedr.",
+      "III 2, 7, 17–19",
+      "nox īnsecūta est: abeunt sēcūrī domum … meminī quī mē saxō petierit, quī pānem dederit; vōs timēre absistite; illīs revertor hostis quī mē laesērunt",
+      "she escapes in the night and takes revenge on the flock, but tells the kind ones: \"I remember who threw a stone and who gave me bread; you need not fear.\" Moral (1): the despised repay in kind. Grim in the middle (she kills shepherds); keep it to the kind ones being spared (Latin Library: *quis … quis*)",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iii-6-1-3",
+     "cite": "Phaedr. III 6, 1–3",
+     "cells": [
+      "Phaedr.",
+      "III 6, 1–3",
+      "musca in tēmōne sēdit et mūlam increpāns: quam tarda es! inquit; nōn vīs citius prōgredī? vidē nē dolōne collum compungam tibi",
+      "*Musca et mūla.* A fly sits on the cart pole and scolds the mule: \"How slow you are! Won't you go faster? Mind I don't sting your neck.\" Say it, mock-crossly, on the walk home",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-6-4-9",
+     "cite": "Phaedr. III 6, 4–9",
+     "cells": [
+      "Phaedr.",
+      "III 6, 4–9",
+      "respondit illa: verbīs nōn moveor tuīs; sed istum timeō sellā quī prīmā sedēns jugum flagellō temperat lentō meum … nam et ubi trīcandum et ubi sit currendum sciō",
+      "the mule: \"Your words don't move me; I fear the man in the front seat with the whip. I know when to dawdle and when to run.\" Moral (10–11): for those who make empty threats (Latin Library: *cursum* for *jugum*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iii-7-1-6",
+     "cite": "Phaedr. III 7, 1–6",
+     "cells": [
+      "Phaedr.",
+      "III 7, 1–6",
+      "quam dulcis sit lībertās, breviter prōloquar. canī perpāstō maciē cōnfectus lupus forte occurrit … unde sīc, quaesō, nitēs? aut quō cibō fēcistī tantum corporis? ego, quī sum longē fortior, pereō famē",
+      "*Lupus ad canem.* How sweet freedom is: a starving wolf meets a well-fed dog. \"Why do you shine so? What food made you so big? I'm much stronger, and I'm starving.\" (Müll.: *occucurrit*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-7-9-14",
+     "cite": "Phaedr. III 7, 9–14",
+     "cells": [
+      "Phaedr.",
+      "III 7, 9–14",
+      "custōs ut sīs līminis, ā fūribus tueāris et noctū domum. — ego vērō sum parātus: nunc patior nivēs imbrēsque in silvīs asperam vītam trahēns: quantō est facilius mihi sub tēctō vīvere et ōtiōsum largō satiārī cibō?",
+      "the dog: \"Just guard the door and keep off thieves at night.\" The wolf: \"Gladly! I put up with snow and rain in the woods; how much easier to live under a roof and eat my fill.\" (Latin Library puts 11–14 after the dog's account of his meals, 21–24)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iii-7-15-20",
+     "cite": "Phaedr. III 7, 15–20",
+     "cells": [
+      "Phaedr.",
+      "III 7, 15–20",
+      "venī ergō mēcum. dum prōcēdunt, aspicit lupus ā catēnā collum dētrītum canī. unde hoc, amīce? — nihil est. — dīc sōdēs tamen. — quia videor ācer, alligant mē interdiū",
+      "on the way the wolf sees the dog's neck worn by the chain. \"What's this, friend?\" — \"Nothing.\" — \"Tell me anyway.\" — \"They tie me up by day because I'm fierce.\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-7-25-27",
+     "cite": "Phaedr. III 7, 25–27",
+     "cells": [
+      "Phaedr.",
+      "III 7, 25–27",
+      "age, sī quō abīre est animus, est licentia? — nōn plānē est, inquit. — fruere quae laudās, canis: rēgnāre nōlō, līber ut nōn sim mihi",
+      "\"And if you want to go somewhere, may you?\" — \"Not really.\" — \"Enjoy what you praise, dog; I wouldn't be a king if I couldn't be free.\" The wolf goes back to the woods. For the family dog, or dogs kept on chains (Latin Library: *age, abīre sī quō est animus*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-8-2-5",
+     "cite": "Phaedr. III 8, 2–5",
+     "cells": [
+      "Phaedr.",
+      "III 8, 2–5",
+      "habēbat quīdam fīliam turpissimam īdemque īnsignem pulchrā faciē fīlium. hī speculum, in cathedrā mātris ut positum fuit, puerīliter lūdentēs forte īnspexērunt",
+      "*Soror ad frātrem.* A plain sister and a handsome brother find their mother's mirror; he boasts, she runs to tell their father",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iii-8-12-16",
+     "cite": "Phaedr. III 8, 12–16",
+     "cells": [
+      "Phaedr.",
+      "III 8, 12–16",
+      "amplexus ille utrumque et carpēns ōscula dulcemque in ambōs cāritātem partiēns: cotīdiē, inquit, speculō vōs ūtī volō: tū fōrmam nē corrumpās nēquitiae malīs; tū faciem ut istam mōribus vincās bonīs",
+      "the father hugs both and kisses them: \"Look in the mirror every day: you, so as not to spoil your looks by bad behaviour; you, to outdo your face with good manners.\" Moral (1): look at yourself often. The father who loves both children equally",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-9-2-6-7",
+     "cite": "Phaedr. III 9, 2, 6–7",
+     "cells": [
+      "Phaedr.",
+      "III 9, 2, 6–7",
+      "cum parvās aedēs sibi fundāsset Sōcratēs … quaesō, tam angustam tālis vir pōnis domum? — utinam, inquit, vērīs hanc amīcīs impleam!",
+      "*Sōcratēs ad amīcōs.* Socrates builds a small house; someone asks why such a great man builds so small a house: \"I only hope I can fill it with true friends!\" Moral (1): the name of friend is common, true friendship rare. For a house being built",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-12-1-5",
+     "cite": "Phaedr. III 12, 1–5",
+     "cells": [
+      "Phaedr.",
+      "III 12, 1–5",
+      "in sterquilīnō pullus gallīnāceus dum quaerit ēscam, margarītam repperit. jacēs indignō quanta rēs, inquit, locō! hoc sī quis pretiī cupidus vīdisset tuī, ōlim redīssēs ad splendōrem prīstinum",
+      "*Pullus ad margarītam.* A cockerel scratching on the dung heap finds a pearl: \"What a fine thing to be lying in so poor a place! If someone who knew your value had found you…\" Line 3 is for a toy left on the floor",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-12-6-8",
+     "cite": "Phaedr. III 12, 6–8",
+     "cells": [
+      "Phaedr.",
+      "III 12, 6–8",
+      "ego quod tē invēnī, potior cui multō est cibus, nec tibi prōdesse nec mihi quicquam potest. hoc illīs narrō quī mē nōn intellegunt",
+      "\"But I, who would much rather have food, can do nothing for you, nor you for me.\" Moral: for those who don't understand me (Phaedrus about his readers)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iii-13-1-5",
+     "cite": "Phaedr. III 13, 1–5",
+     "cells": [
+      "Phaedr.",
+      "III 13, 1–5",
+      "apēs in altā fēcerant quercū favōs: hōs fūcī inertēs esse dīcēbant suōs. līs ad forum dēducta est, vespā jūdice. quae genus utrumque nōsset cum pulcherrimē, lēgem duābus hanc prōposuit partibus",
+      "*Apēs et fūcī vespā jūdice.* Bees make honeycombs in a tall oak; lazy drones claim them. A wasp judges: \"Both of you take hives and make honey; we'll see whose comb is like this.\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iii-13-12-15",
+     "cite": "Phaedr. III 13, 12–15",
+     "cells": [
+      "Phaedr.",
+      "III 13, 12–15",
+      "fūcī recūsant: apibus condiciō placet. tunc illa tālem prōtulit sententiam: apertum est quis nōn possit et quis fēcerit. quāpropter apibus frūctum restituō suum",
+      "the drones refuse, the bees agree: \"It is clear who can't and who did. I give the bees their harvest.\" For \"who built this tower?\" when two children both claim it (Latin Library: *rettulit*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "ludus",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-14-1-6",
+     "cite": "Phaedr. III 14, 1–6",
+     "cells": [
+      "Phaedr.",
+      "III 14, 1–6",
+      "puerōrum in turbā quīdam lūdentem Atticus Aesōpum nucibus cum vīdisset, restitit et quasi dēlīrum rīsit … arcum retēnsum posuit in mediā viā: heus! inquit, sapiēns, expedī quid fēcerim",
+      "*Dē lūsū et sevēritāte.* An Athenian laughs at Aesop playing nuts with the children; Aesop puts down an unstrung bow and says, \"Well, wise man, explain what I've done.\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-14-10-13",
+     "cite": "Phaedr. III 14, 10–13",
+     "cells": [
+      "Phaedr.",
+      "III 14, 10–13",
+      "cito rumpēs arcum semper sī tēnsum habueris; at sī laxāris, cum volēs erit ūtilis. sīc lūsūs animō dēbent aliquandō darī, ad cōgitandum melior ut redeat tibi",
+      "\"Keep a bow always strung and it will soon break; unstring it, and it will be useful when you need it. So the mind must sometimes be given play, to come back better for thinking.\" Aesop, the wise man who plays on the floor with children: a good defence for any parent caught playing",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-iii-15-1-3-18",
+     "cite": "Phaedr. III 15, 1–3, 18",
+     "cells": [
+      "Phaedr.",
+      "III 15, 1–3, 18",
+      "inter capellās agnō bālantī canis: stulte, inquit, errās; nōn est hīc māter tua; ovēsque sēgregātās ostendit procul … facit parentēs bonitās, nōn necessitās",
+      "*Canis ad agnum.* A lamb bleats among the goats; a dog: \"Silly, your mother isn't here,\" and points to the sheep. The lamb answers that the goat who feeds him is his mother. Moral: kindness, not necessity, makes parents. The butcher is mentioned (14) (Latin Library: *agnō palantī*, \"a straying lamb\")",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-16-3-5",
+     "cite": "Phaedr. III 16, 3–5",
+     "cells": [
+      "Phaedr.",
+      "III 16, 3–5",
+      "cicāda acerbum noctuae convīcium faciēbat, solitae vīctum in tenebrīs quaerere cavōque rāmō capere somnum interdiū",
+      "*Cicāda et noctua.* A cicada keeps shrilling at an owl who hunts by night and sleeps by day in a hollow branch",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iii-16-11-15-19",
+     "cite": "Phaedr. III 16, 11–15, 19",
+     "cells": [
+      "Phaedr.",
+      "III 16, 11–15, 19",
+      "dormīre quia mē nōn sinunt cantūs tuī … sī nōn fastīdīs, venī; ūnā bibāmus … sīc vīva quod negārat tribuit mortua",
+      "the owl flatters her singing and invites her to drink nectar; the cicada flies up and is caught. \"What she refused alive she gave dead\": the silence. Moral (1–2): who will not be civil pays for his pride. Grim ending; good for noise at nap time",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iii-17-1-4",
+     "cite": "Phaedr. III 17, 1–4",
+     "cells": [
+      "Phaedr.",
+      "III 17, 1–4",
+      "ōlim quās vellent esse in tūtēlā suā dīvī lēgērunt arborēs. quercus Jovī et myrtus Venerī placuit, Phoebō laurea, pīnus Cybēbae, pōpulus celsa Herculī",
+      "*Arborēs in deōrum tūtēlā.* The gods each chose a tree: oak for Jupiter, myrtle for Venus, laurel for Apollo, pine for Cybele, tall poplar for Hercules. Minerva asks why they chose trees without fruit (Latin Library: *at myrtus*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-17-7-9-12-13",
+     "cite": "Phaedr. III 17, 7–9, 12–13",
+     "cells": [
+      "Phaedr.",
+      "III 17, 7–9, 12–13",
+      "honōrem frūctū nē videāmur vēndere. — at mehercules narrābit quod quis voluerit, olīva nōbīs propter frūctum est grātior … nisi ūtile est quod facimus, stulta est glōria. nihil agere quod nōn prōsit fābella admonet",
+      "\"So we don't seem to sell honour for fruit,\" says Jupiter. Minerva: \"Say what you like, I love the olive for its fruit.\" Jupiter: \"Unless what we do is useful, glory is foolish.\" For planting the garden, or for olive trees",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-18-1-4",
+     "cite": "Phaedr. III 18, 1–4",
+     "cells": [
+      "Phaedr.",
+      "III 18, 1–4",
+      "pāvō ad Jūnōnem vēnit, indignē ferēns cantūs lusciniī quod sibi nōn tribuerit; illum esse cūnctīs avibus admīrābilem, sē dērīdērī simul ac vōcem mīserit",
+      "*Pāvō ad Jūnōnem dē vōce suā.* The peacock complains to Juno that the nightingale sings and everyone laughs at his own voice (Latin Library: *cūnctīs auribus mīrābilem*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iii-18-6-8",
+     "cite": "Phaedr. III 18, 6–8",
+     "cells": [
+      "Phaedr.",
+      "III 18, 6–8",
+      "sed formā vincis, vincis magnitūdine; nitor smaragdī collō praefulget tuō pictīsque plūmīs gemmeam caudam explicās",
+      "Juno: \"But you win in beauty, you win in size; your neck shines like an emerald and you spread a tail full of jewels.\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-18-10-14",
+     "cite": "Phaedr. III 18, 10–14",
+     "cells": [
+      "Phaedr.",
+      "III 18, 10–14",
+      "fātōrum arbitriō partēs sunt vōbīs datae: tibi fōrma, vīrēs aquilae, lusciniō melos, augurium corvō, laeva cornīcī ōmina, omnēsque propriīs sunt contentae dōtibus. nōlī affectāre quod tibi nōn est datum",
+      "\"Each has his share: beauty to you, strength to the eagle, song to the nightingale, omens to the raven and crow; all are content with their gifts. Don't reach for what isn't given you.\" Every child is good at something",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-19-1-4-8-9",
+     "cite": "Phaedr. III 19, 1–4, 8–9",
+     "cells": [
+      "Phaedr.",
+      "III 19, 1–4, 8–9",
+      "Aesōpus dominō sōlus cum esset familia, parāre cēnam jussus est mātūrius. ignem ergō quaerēns aliquot lūstrāvit domūs … Aesōpe, mediō sōle quid cum lūmine? — hominem, inquit, quaerō",
+      "*Aesōpus respondet garrulō.* Sent to cook dinner early, Aesop goes from house to house for a light and walks back across the forum with a lamp. A joker: \"Aesop, a lamp at midday?\" — \"I'm looking for a man.\" (Latin Library: *quid tū lūmine?*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "culina"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber IV"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "phaedr-iv-2-10-15",
+     "cite": "Phaedr. IV 2, 10–15",
+     "cells": [
+      "Phaedr.",
+      "IV 2, 10–15",
+      "mustēla cum annīs et senectā dēbilis mūrēs vēlōcēs nōn valēret assequī, involvit sē farīnā et obscūrō locō abjēcit neglegenter. mūs ēscam putāns assiluit et compressus occubuit necī. alter similiter, deinde perit et tertius",
+      "*Poēta (mustēla et mūrēs).* An old weasel too slow to catch mice rolls in flour and lies in a dark corner; the mice take her for food and are caught, one, two, three (Latin Library: *adsequī*, *adsiluit*, *comprensus*)",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iv-2-16-19",
+     "cite": "Phaedr. IV 2, 16–19",
+     "cells": [
+      "Phaedr.",
+      "IV 2, 16–19",
+      "mox venit aliquot saeculīs retorridus, quī saepe laqueōs et muscipula effūgerat; proculque īnsidiās cernēns hostis callidī: sīc valeās, inquit, ut farīna es, quae jacēs!",
+      "then comes a wrinkled old mouse who has escaped many traps: seeing the trick from afar, \"Good health to you, as surely as you're flour lying there!\" For a small child, tell only the wise old mouse",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-3-1-4",
+     "cite": "Phaedr. IV 3, 1–4",
+     "cells": [
+      "Phaedr.",
+      "IV 3, 1–4",
+      "famē coācta vulpēs altā in vīneā ūvam appetēbat summīs saliēns vīribus; quam tangere ut nōn potuit, discēdēns ait: nōndum mātūra est; nōlō acerbam sūmere",
+      "*Dē vulpe et ūvā.* A hungry fox jumps with all her strength for grapes high on the vine; when she can't reach them she walks off saying, \"They're not ripe yet; I don't want them sour.\" For anything just out of reach, and for a fox seen on the road (Latin Library: *nōndum mātūra es*, said to the grapes)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-iv-3-5-6",
+     "cite": "Phaedr. IV 3, 5–6",
+     "cells": [
+      "Phaedr.",
+      "IV 3, 5–6",
+      "quī facere quae nōn possunt verbīs ēlevant, adscrībere hoc dēbēbunt exemplum sibi",
+      "Moral: those who belittle what they cannot do should take this example to themselves (Müll.: *ascrībere*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-4-1-5",
+     "cite": "Phaedr. IV 4, 1–5",
+     "cells": [
+      "Phaedr.",
+      "IV 4, 1–5",
+      "equus sēdāre solitus quō fuerat sitim, dum sēsē aper volūtat, turbāvit vadum. hinc orta līs est. sonipēs īrātus ferō auxilium petiit hominis, quem dorsō levāns rediit ad hostem",
+      "*Equus et aper.* A boar wallows in the horse's drinking pool and muddies it; the horse, angry, asks a man to help and carries him on his back against the boar",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iv-4-7-11",
+     "cite": "Phaedr. IV 4, 7–11",
+     "cells": [
+      "Phaedr.",
+      "IV 4, 7–11",
+      "laetor tulisse auxilium mē precibus tuīs, nam praedam cēpī et didicī quam sīs ūtilis. atque ita coēgit frēnōs invītum patī. tum maestus ille: parvae vindictam reī dum quaerō dēmēns, servitūtem repperī",
+      "the rider kills the boar and keeps the horse: \"I've learned how useful you are,\" and bridles him. \"Seeking revenge for a small thing, I found slavery.\" Moral (12–13): better to be hurt and let it go than give yourself to another",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iv-6-1-8",
+     "cite": "Phaedr. IV 6, 1–8",
+     "cells": [
+      "Phaedr.",
+      "IV 6, 1–8",
+      "cum victī mūrēs mustēlārum exercitū … fugerent et artōs circum trepidārent cavōs … ducēs eōrum, quī capitibus cornua suīs ligārant, ut cōnspicuum in proeliō habērent signum quod sequerentur mīlitēs, haesēre in portīs suntque captī ab hostibus",
+      "*Pugna mūrium et mustēlārum.* The mice lose a war with the weasels; the common mice slip into their narrow holes, but the generals, who had tied horns on their heads to be seen, stick in the doorways and are caught. Moral (11–13): in defeat the great are in danger, the little hide easily. Grim, but the horns stuck in the hole are funny",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iv-8-3-7",
+     "cite": "Phaedr. IV 8, 3–7",
+     "cells": [
+      "Phaedr.",
+      "IV 8, 3–7",
+      "in officīnam fabrī vēnit vīpera. haec cum temptāret sī qua rēs esset cibī, līmam momordit. illa contrā contumāx: quid mē, inquit, stulta, dente captās laedere, omne assuēvī ferrum quae corrōdere?",
+      "*Serpēns ad fabrum ferrārium.* A viper in a smithy looks for food and bites a file: \"Silly, why try to hurt me with your tooth, when I'm used to gnawing all iron?\" Moral (1–2): who bites the harder biter. For the tools on a building site (Latin Library: *adsuēvī … conrōdere*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-9-3-9",
+     "cite": "Phaedr. IV 9, 3–9",
+     "cells": [
+      "Phaedr.",
+      "IV 9, 3–9",
+      "cum dēcidisset vulpēs in puteum īnscia et altiōre clauderētur margine, dēvēnit hircus sitiēns in eundem locum … dēscende, amīce; tanta bonitās est aquae, voluptās ut satiārī nōn possit mea",
+      "*Vulpēs et caper.* A fox falls into a well and can't climb out; a thirsty billy goat asks if the water is good: \"Come down, friend; it's so good I can't drink enough.\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-9-10-12",
+     "cite": "Phaedr. IV 9, 10–12",
+     "cells": [
+      "Phaedr.",
+      "IV 9, 10–12",
+      "immīsit sē barbātus. tum vulpēcula ēvāsit puteō nīxa celsīs cornibus hircumque clausō līquit haerentem vadō",
+      "the bearded goat jumps in; the fox climbs out on his tall horns and leaves him stuck. Moral (1–2): a cunning man in danger escapes at another's cost. Ending sad, not grim: someone comes with a rope",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iv-10-1-3",
+     "cite": "Phaedr. IV 10, 1–3",
+     "cells": [
+      "Phaedr.",
+      "IV 10, 1–3",
+      "pērās imposuit Juppiter nōbīs duās: propriīs replētam vitiīs post tergum dedit, aliēnīs ante pectus suspendit gravem",
+      "*Dē vitiīs hominum.* Jupiter gave us two bags: the one full of our own faults hangs on our back, the heavy one with other people's faults hangs in front. Act it with two shopping bags",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-iv-17-1-6",
+     "cite": "Phaedr. IV 17, 1–6",
+     "cells": [
+      "Phaedr.",
+      "IV 17, 1–6",
+      "barbam capellae cum impetrāssent ab Jove, hircī maerentēs indignārī coepērunt quod dignitātem fēminae aequāssent suam. sinite, inquit, illās glōriā vānā fruī et ūsurpāre vestrī ōrnātum mūneris, parēs dum nōn sint vestrae fortitūdinis",
+      "*Dē caprīs barbātīs.* The she-goats get beards from Jupiter; the billy goats are furious. Jupiter: \"Let them enjoy the empty glory and wear your ornament, as long as they're not your equal in strength.\" Moral (7–8): let others look like you, if they are not your equal in worth. For beards, and for goats seen on a walk (Latin Library: *fortitūdinī*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iv-18-3-8",
+     "cite": "Phaedr. IV 18, 3–8",
+     "cells": [
+      "Phaedr.",
+      "IV 18, 3–8",
+      "vexāta saevīs nāvis tempestātibus inter vectōrum lacrimās et mortis metum faciem ad serēnam subitō ut mūtātur diēs, ferrī secundīs tūta coepit flātibus nimiāque nautās hilaritāte extollere. factus perīclīs tum gubernātor sophus",
+      "*Dē fortūnīs hominum.* A storm-tossed ship: the passengers weep; the sky suddenly clears and the sailors are wild with joy; the pilot, made wise by danger, speaks. Moral (9–10): rejoice sparingly and complain slowly (Latin Library: *ut subitō*; *perīclō sīc*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "iter",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iv-20-2-6",
+     "cite": "Phaedr. IV 20, 2–6",
+     "cells": [
+      "Phaedr.",
+      "IV 20, 2–6",
+      "gelū rigentem quīdam colubram sustulit sinūque fōvit contrā sē ipse misericors: namque ut refecta est necuit hominem prōtinus … respondit: nē quis discat prōdesse improbīs",
+      "*Serpēns. Misericordia nocīva.* A man warms a frozen snake in his bosom; revived, it kills him. \"So that no one learns to help the wicked.\" Moral (1): who helps the wicked is sorry later. Grim",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iv-21-1-4",
+     "cite": "Phaedr. IV 21, 1–4",
+     "cells": [
+      "Phaedr.",
+      "IV 21, 1–4",
+      "vulpēs, cubīle fodiēns, dum terram ēruit agitque plūrīs altius cunīculōs, pervēnit ad dracōnis spēluncam ultimam, custōdiēbat quī thēsaurōs abditōs",
+      "*Vulpēs et dracō.* A fox digging her den tunnels deeper and deeper and comes into the cave of a dragon guarding hidden treasure. For a child who wants to see a real dragon (Latin Library: *plūrēs*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-21-8-13",
+     "cite": "Phaedr. IV 21, 8–13",
+     "cells": [
+      "Phaedr.",
+      "IV 21, 8–13",
+      "quem frūctum capis hoc ex labōre, quodve tantum est praemium, ut careās somnō et aevum in tenebrīs exigās? — nūllum, inquit ille, vērum hoc ab summō mihi Jove attribūtum est. — ergō nec sūmis tibi nec ūllī dōnās quicquam? — sīc fātīs placet",
+      "\"What do you get from this, to go without sleep and live in the dark?\" — \"Nothing; Jupiter gave me the job.\" — \"So you take nothing for yourself and give nothing to anyone?\" — \"So the fates will it.\" Moral (14–26): the miser. A friendly, sleepless dragon",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iv-23-9-14",
+     "cite": "Phaedr. IV 23, 9–14",
+     "cells": [
+      "Phaedr.",
+      "IV 23, 9–14",
+      "ascendit nāvem, quam tempestās horrida simul et vetustās mediō dissolvit marī. hī zōnās, illī rēs pretiōsās colligunt, subsidium vītae. quīdam cūriōsior: Simōnide, tū ex opibus nīl sūmis tuīs? — mēcum, inquit, mea sunt cūncta",
+      "*Dē Simōnide.* The poet Simonides is shipwrecked; everyone grabs money belts and valuables. \"Simonides, aren't you taking anything?\" — \"All I have is with me.\" Ashore he is welcomed for his poems; the rest are robbed. Moral (1): a learned man has his wealth in himself",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "schola",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-24-1-4",
+     "cite": "Phaedr. IV 24, 1–4",
+     "cells": [
+      "Phaedr.",
+      "IV 24, 1–4",
+      "mōns parturībat, gemitūs immānēs ciēns, eratque in terrīs maxima exspectātiō. at ille mūrem peperit. hoc scrīptum est tibi, quī, magna cum mināris, extrīcās nihil",
+      "*Mōns parturiēns.* A mountain was in labour, groaning hugely, and the whole world waited. It gave birth to a mouse. Moral: for you who threaten great things and produce nothing. Groan and rumble, then squeak",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-iv-25-1-3-5-9",
+     "cite": "Phaedr. IV 25, 1–3, 5–9",
+     "cells": [
+      "Phaedr.",
+      "IV 25, 1–3, 5–9",
+      "formīca et musca contendēbant ācriter quae plūris esset. musca sīc coepit prior: cōnferre nostrīs tū potes tē laudibus? … in capite rēgis sedeō cum vīsum est mihi … labōrō nihil atque optimīs rēbus fruor",
+      "*Formīca et musca.* The ant and the fly argue who is worth more. The fly: \"I taste the sacrifices, sit on the king's head, kiss the ladies; I work at nothing and enjoy the best.\" The nearest thing in Phaedrus to the ant and the grasshopper",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iv-25-16-21",
+     "cite": "Phaedr. IV 25, 16–21",
+     "cells": [
+      "Phaedr.",
+      "IV 25, 16–21",
+      "nihil labōrās? ideō, cum opus est, nīl habēs. ego grānum in hiemem cum studiōsē congerō, tē circā mūrum pāscī videō stercore. aestāte mē lacessis; cum brūma est silēs. morī contractam cum tē cōgunt frīgora, mē cōpiōsa recipit incolumem domus",
+      "the ant: \"You work at nothing? So when you need something, you have nothing. While I store grain for winter, I see you feeding on dung by the wall. You tease me in summer, you're quiet in winter; when the cold kills you, my well-stocked house keeps me safe.\" Moral (23–25): false boasting and solid worth (Latin Library: *grāna*; order of 19 and 20–21 reversed)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "negotium",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-26-20-24-28-30",
+     "cite": "Phaedr. IV 26, 20–24, 28–30",
+     "cells": [
+      "Phaedr.",
+      "IV 26, 20–24, 28–30",
+      "splendēbat hilare pōculīs convīvium, magnō apparātū laeta resonābat domus, repente duo cum juvenēs sparsī pulvere, sūdōre multō diffluentēs corpora, hūmānam suprā fōrmam … ūnum prōmōrat vix pedem trīclīniō, ruīna camerae subitō oppressit cēterōs",
+      "*Poēta (Simōnidēs et Dioscūrī).* At a feast two dusty young men, taller than human, call Simonides outside; the moment he steps out the ceiling falls on the rest. They were Castor and Pollux, whom he had praised in a poem, saving his life as his fee. Lines 20–21 are a party: a birthday, Thanksgiving. Grim (the guests die) (Latin Library: *corpore*)",
+      ""
+     ],
+     "occ": [
+      "festa",
+      "fabulae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber V"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "phaedr-v-2-1-7",
+     "cite": "Phaedr. V 2, 1–7",
+     "cells": [
+      "Phaedr.",
+      "V 2, 1–7",
+      "duo cum incidissent in latrōnem mīlitēs, ūnus profūgit, alter autem restitit et vindicāvit sēsē fortī dexterā. latrōne excīsō timidus accurrit comes stringitque gladium … cedo, inquit, illum; jam cūrābō sentiat quōs attentārit",
+      "*Viātōrēs et latrō.* Two soldiers meet a robber; one runs, one fights and kills him. The runaway comes back drawing his sword: \"Let me at him! I'll show him who he's taken on!\" Moral (14–15): brave in good times, a runaway in danger (Latin Library: *excussō*, *attemptārit*)",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-v-3-1-5",
+     "cite": "Phaedr. V 3, 1–5",
+     "cells": [
+      "Phaedr.",
+      "V 3, 1–5",
+      "calvī momordit musca nūdātum caput; quam opprimere captāns alapam sibi dūxit gravem. tunc illa irrīdēns: pūnctum volucris parvulae voluistī morte ulcīscī; quid faciēs tibi, injūriae quī addiderīs contumēliam?",
+      "*Calvus et musca.* A fly bites a bald man's head; trying to swat it he gives himself a hard slap. The fly laughs: \"You wanted to kill me for a little sting; what will you do to yourself, who added insult to injury?\" Slap your own head (gently)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-v-3-6-10",
+     "cite": "Phaedr. V 3, 6–10",
+     "cells": [
+      "Phaedr.",
+      "V 3, 6–10",
+      "mēcum facile redeō in grātiam, quia nōn fuisse mentem laedendī sciō. sed tē, contemptī generis animal improbum, quae dēlectāris bibere hūmānum sanguinem, optem necāre vel majōre incommodō",
+      "\"I make peace with myself easily, because I know I didn't mean to hurt. But you, nasty creature that likes to drink human blood, I'd kill even at greater cost.\" Moral (11–13): forgive the accident, not the intent (Latin Library: *optem carēre*)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-v-4-1-6",
+     "cite": "Phaedr. V 4, 1–6",
+     "cells": [
+      "Phaedr.",
+      "V 4, 1–6",
+      "quīdam immolāsset verrem cum sānctō Herculī … asellō jussit reliquiās pōnī hordeī. quās aspernātus ille sīc locūtus est: libenter istum prōrsus appeterem cibum, nisi, quī nūtrītus illō est, jugulātus foret",
+      "*Asinus et porcellus.* A man sacrifices a boar and gives the donkey the leftover barley: \"I'd gladly eat it, if the one who was fattened on it hadn't been killed.\" Moral (12): rashness pays off for few",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-v-5-4-10",
+     "cite": "Phaedr. V 5, 4–10",
+     "cells": [
+      "Phaedr.",
+      "V 5, 4–10",
+      "factūrus lūdōs dīves quīdam nōbilis prōpositō cūnctōs invītāvit praemiō quam quisque posset ut novitātem ostenderet … quōs inter scurra, nōtus urbānō sale, habēre dīxit sē genus spectāculī quod in theātrō numquam prōlātum foret",
+      "*Scurra et rūsticus.* A rich man offers a prize for the best new act; a famous clown promises something never seen in the theatre",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-v-5-16-21",
+     "cite": "Phaedr. V 5, 16–21",
+     "cells": [
+      "Phaedr.",
+      "V 5, 16–21",
+      "ille in sinum repente dēmīsit caput et sīc porcellī vōcem est imitātus suā, vērum ut subesse palliō contenderent et excutī jubērent. quō factō simul nihil est repertum, multīs onerant laudibus hominemque plausū prōsequuntur maximō",
+      "he ducks his head into his cloak and squeals like a piglet so well that the crowd demands he shake out his cloak; nothing there, and they cheer him (Müll.: *lancibus*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-v-5-32-38",
+     "cite": "Phaedr. V 5, 32–38",
+     "cells": [
+      "Phaedr.",
+      "V 5, 32–38",
+      "pervellit aurem vērō quem cēlāverat, et cum dolōre vōcem nātūrae exprimit. acclāmat populus scurram multō similius imitātum … at ille prōfert ipsum porcellum ē sinū … ēn hic dēclārat quālēs sītis jūdicēs!",
+      "the next day a farmer hides a real piglet under his cloak and pinches its ear; the crowd shouts that the clown's squeal was better; the farmer pulls out the piglet: \"Here's what kind of judges you are!\" Moral (1–3): prejudice. A child can squeal both ways",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-v-6-1-6",
+     "cite": "Phaedr. V 6, 1–6",
+     "cells": [
+      "Phaedr.",
+      "V 6, 1–6",
+      "invēnit calvus forte in triviō pectinem. accessit alter aequē dēfectus pilīs: heja, inquit, in commūne quodcumque est lucrī! ostendit ille praedam et adjēcit simul: superum voluntās fāvit; sed fātō invidō carbōnem, ut ajunt, prō thēsaurō invēnimus",
+      "*Calvus et quīdam aequē pilīs dēfectus.* A bald man finds a comb at the crossroads; another bald man: \"Hey, halves on whatever it is!\" He shows him: \"The gods were kind, but fate was jealous: we've found coal instead of treasure, as they say.\" Moral (7): who is cheated by hope may complain. For the comb in the morning",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-v-9-1-5",
+     "cite": "Phaedr. V 9, 1–5",
+     "cells": [
+      "Phaedr.",
+      "V 9, 1–5",
+      "angustō in aditū taurus luctāns cornibus cum vix intrāre posset ad praesēpia, mōnstrābat vitulus quō sē pactō plecteret. tacē, inquit, ante hoc nōvī quam tū nātus es. quī doctiōrem ēmendat sibi dīcī putet",
+      "*Taurus et vitulus.* A bull struggles to get his horns through the narrow stable door; a calf shows him how to twist. \"Quiet: I knew that before you were born.\" Moral: let whoever corrects his elder take this to himself. For a child explaining to a parent how to do it (Latin Library: *flecteret*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-v-10-1-9",
+     "cite": "Phaedr. V 10, 1–9",
+     "cells": [
+      "Phaedr.",
+      "V 10, 1–9",
+      "adversus omnēs fortis vēlōcēs ferās canis cum dominō semper fēcisset satis, languēre coepit annīs ingravantibus … nōn tē dēstituit animus, sed vīrēs meae. quod fuimus laudās, sī jam damnās quod sumus",
+      "*Canis et sūs et vēnātor.* An old hunting dog seizes a boar by the ear but his worn teeth let go; the hunter scolds him: \"My courage didn't fail you, my strength did. You praise what we were, if you now condemn what we are.\" For grandparents and old dogs (Latin Library: *fortis et vēlōx*; *laudā*)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Appendix Perottīna"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "app-per-1-1-4",
+     "cite": "App. Per. 1, 1–4",
+     "cells": [
+      "App. Per.",
+      "1, 1–4",
+      "vulpem rogābat partem caudae sīmius, contegere honestē posset ut nūdās natēs; cui sīc maligna: longior fīat licet, tamen illam citius per lutum et spīnās traham",
+      "*Sīmius et vulpēs.* A monkey asks the fox for a bit of her tail to cover his bare bottom: \"Even if it were longer, I'd rather drag it through mud and thorns.\" Moral: the greedy won't give even what they have too much of. A small child will laugh at *nūdās natēs*",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "app-per-5-1-3",
+     "cite": "App. Per. 5, 1–3",
+     "cells": [
+      "App. Per.",
+      "5, 1–3",
+      "ōlim Promētheus saeculī figulus novī cūrā subtīlī Vēritātem fēcerat, ut jūra posset inter hominēs reddere",
+      "*Promētheus et Dolus.* Prometheus, the potter of the new age, models Truth in clay; called away by Jupiter, he leaves his apprentice Trickery (Dolus) in the workshop",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-5-7-11",
+     "cite": "App. Per. 5, 7–11",
+     "cells": [
+      "App. Per.",
+      "5, 7–11",
+      "hic studiō accēnsus, faciē simulācrum parī, ūnā statūrā, simile et membrīs omnibus, dum tempus habuit, callidā fīnxit manū. quod prope jam tōtum mīrē cum positum foret, lutum ad faciendōs illī dēfēcit pedēs",
+      "Dolus makes a copy, the same face, the same height, but runs out of clay for the feet",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-5-16-22",
+     "cite": "App. Per. 5, 16–22",
+     "cells": [
+      "App. Per.",
+      "5, 16–22",
+      "igitur fornācī pariter duo signa intulit … modestō gressū sāncta incessit Vēritās; at trunca speciēs haesit in vestīgiō. tunc falsa imāgō atque operis fūrtīvī labor Mendācium appellātum est; quod negantibus pedēs habēre facile et ipse adsentiō",
+      "both are fired and given life: holy Truth walks off with a modest step, the footless copy stays stuck to the spot, and is called Lie. \"When people say lies have no feet, I agree.\" For \"a lie can't walk far\" (Müll.: *assentiō*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "app-per-11-4-9",
+     "cite": "App. Per. 11, 4–9",
+     "cells": [
+      "App. Per.",
+      "11, 4–9",
+      "interrogāsse sīc gallīnam dīcitur: dīc sōdēs quantō possīs satiārī cibō. respondit illa: quicquid dederis, satis erit, sīc ut concēdās pedibus aliquid scalpere. — nē scalpās, inquit, satis est modius trīticī? — plānē, immō nimium est; sed permittēs scalpere?",
+      "*Jūnō, Venus et gallīna.* Venus asks a hen how much food would satisfy her: \"Whatever you give, as long as I may scratch.\" — \"If you don't scratch, is a peck of wheat enough?\" — \"Plenty, too much; but will you let me scratch?\" At last she admits (12): *licet horreum mī pateat, ego scalpam tamen* (Latin Library: *permitte*). The goddesses' joke about women (13–14) can be dropped: it is simply the hen who must scratch",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-11-12",
+     "cite": "App. Per. 11, 12",
+     "cells": [
+      "App. Per.",
+      "11, 12",
+      "licet horreum mī pateat, ego scalpam tamen",
+      "\"Even if the whole granary is open to me, I'll still scratch.\" For hens, and for a child who must touch everything",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "app-per-12-1-5",
+     "cite": "App. Per. 12, 1–5",
+     "cells": [
+      "App. Per.",
+      "12, 1–5",
+      "paterfamiliās saevum habēbat fīlium. hic ē cōnspectū cum patris recesserat, verberibus servōs afficiēbat plūrimīs et exercēbat fervidam adulēscentiam. Aesōpus ergō narrat hoc breviter senī",
+      "*Paterfamiliās et Aesōpus.* A father's son is cruel to the slaves when his father is away; Aesop tells the father a story",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-12-6-11",
+     "cite": "App. Per. 12, 6–11",
+     "cells": [
+      "App. Per.",
+      "12, 6–11",
+      "quīdam juvencō vetulum adjungēbat bovem. is cum refugiēns imparī collō jugum aetātis excūsāret vīrēs languidās: nōn est quod timeās, inquit illī rūsticus; nōn ut labōrēs dīcō, sed ut istum domēs, quī calce et cornū multōs reddit dēbilēs",
+      "a farmer yokes an old ox to a young bullock; the ox pleads his age: \"Don't worry; I don't mean you to work, but to tame this one, who has hurt many with heel and horn.\" Keep the boy by you and tame him with gentleness. Moral (15): gentleness is the cure for fierceness (Latin Library: *nōn ut labōrēs faciō*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-13-1-7",
+     "cite": "App. Per. 13, 1–7",
+     "cells": [
+      "App. Per.",
+      "13, 1–7",
+      "victōrem forte gymnicī certāminis jactantiōrem cum vīdisset Phryx sophus, interrogāvit an plūs adversārius valuisset ejus. ille: nē istud dīxerīs; multō fuēre vīrēs majōrēs meae. — quod, inquit, ergō, stulte, meruistī decus, minus valentem sī vīcistī fortior?",
+      "*Aesōpus et victor gymnicus.* Aesop asks a boastful winner whether his opponent was stronger. \"Not at all, I was much stronger.\" — \"Then what honour did you earn, beating a weaker man?\" For winning at races with a small brother or sister (Latin Library: *Phryx cum vīdisset sophus … valuisset nervīs*)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "mores",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "app-per-14-1-7",
+     "cite": "App. Per. 14, 1–7",
+     "cells": [
+      "App. Per.",
+      "14, 1–7",
+      "asinus jacentem vīdit in prātō lyram. accessit et temptāvit chordās ungulā; sonuēre tāctae. bella rēs, sed mehercules male cessit, inquit, artis quia sum nescius … sīc saepe ingenia calamitāte intercidunt",
+      "*Asinus ad lyram.* A donkey finds a lyre in a meadow, tries the strings with his hoof; they sound. \"A lovely thing, but it's come out badly, because I don't know the art.\" Moral: so talent is often lost through bad luck. For the piano, or a child's first guitar",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "fabulae",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "app-per-16-11-12-15-22",
+     "cite": "App. Per. 16, 11–12, 15–22",
+     "cells": [
+      "App. Per.",
+      "16, 11–12, 15–22",
+      "asellus autem, quī solēbat pauperī quaestum referre, stābat portae in līmine … repente caelum … ventīs movētur, intonat mundī fragor … asellus nōtum proximum tēctum subit et vōce magnā sēsē vēnisse indicat",
+      "*Duo procī.* A rich and a poor suitor; the poor man's donkey is borrowed to carry the bride; a storm scatters the procession, and the donkey trots home to the poor man's house and brays to say he's there. The bride marries the poor man. Lines 15–18 are a summer thunderstorm (Latin Library: *quaestum dēferre*; *tēctum subit proximē*)",
+      ""
+     ],
+     "occ": [
+      "caelum",
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-19-1-6",
+     "cite": "App. Per. 19, 1–6",
+     "cells": [
+      "App. Per.",
+      "19, 1–6",
+      "premente partū scrōfa cum gemeret jacēns, accurrit lupus et obstetrīcis partibus sē posse fungī dīxit, prōmittēns opem. quae vērō nōsset pectoris fraudem improbī, suspectum officium repudiāvit maleficī et: satis est, inquit, sī recēdis longius",
+      "*Scrōfa parturiēns et lupus.* A sow is having piglets; a wolf offers to be her midwife; she knows him: \"It's help enough if you go further away.\" Moral: test a man before you trust him",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-21-1-9",
+     "cite": "App. Per. 21, 1–9",
+     "cells": [
+      "App. Per.",
+      "21, 1–9",
+      "equum ex quadrīgā multīs palmīs nōbilem abēgit quīdam et in pistrīnum vēndidit … lacrimīs obortīs: īte fēlīcēs, ait; celebrāte sine mē cursū sollemnem diem",
+      "*Equus circēnsis.* A famous racehorse is stolen and sold to a mill; led out to drink, he sees his old team going to the races and weeps: \"Go, lucky ones, and keep the holiday with your running without me.\" Moral: bear what befalls. Sad",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "animalia",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-22-1-7",
+     "cite": "App. Per. 22, 1–7",
+     "cells": [
+      "App. Per.",
+      "22, 1–7",
+      "sī quandō in silvīs ursō dēsunt cōpiae, scopulōsum ad lītus currit et prendēns petram pilōsa crūra sēnsim dēmittit vadō; quōrum inter villōs simul haesērunt cancerēs, in terram abripiēns excutit praedam maris escāque fruitur passim collēctā vafer. ergō etiam stultīs acuit ingenium famēs",
+      "*Ursus ēsuriēns.* When a bear has no food in the forest he goes to the rocky shore, holds onto a rock, and dangles his hairy legs in the water; when crabs cling to the fur he flicks them onto the sand and eats. Hunger sharpens the wits even of fools. For crabs at the beach (Müll.: *littus*; Latin Library: *haesērunt cancrī simul, in terram adsiliēns*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "iter",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-23-1-6",
+     "cite": "App. Per. 23, 1–6",
+     "cells": [
+      "App. Per.",
+      "23, 1–6",
+      "quīdam per agrōs dēvium carpēns iter avē exaudīvit et morātus paululum, adesse ut vīdit nēminem, cēpit gradum. iterum salūtat īdem ex occultō sonus. vōce hospitālī cōnfirmātus restitit, ut quisquis esset pār officium reciperet",
+      "*Viātor et corvus.* A man walking off the road hears \"Hello!\", stops, sees no one, walks on; \"Hello!\" again; he waits to return the greeting (Latin Library: *vīdit nūllum, corripuit gradum*)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "iter",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "app-per-23-7-12",
+     "cite": "App. Per. 23, 7–12",
+     "cells": [
+      "App. Per.",
+      "23, 7–12",
+      "cum circumspectāns errōre haesisset diū … ostendit sēsē corvus et supervolāns avē ūsque ingessit. tum sē lūsum intellegēns: at male tibi sit, inquit, āles pessime, quī festīnantis sīc dētinuistī pedēs",
+      "at last a crow shows himself, flying overhead and calling \"hello!\" over and over. \"Bad luck to you, you wicked bird, for holding up a man in a hurry!\" Moral: words often fool people. A crow that says *avē*: copy it on the walk",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "app-per-24-1-4",
+     "cite": "App. Per. 24, 1–4",
+     "cells": [
+      "App. Per.",
+      "24, 1–4",
+      "pāstor capellae cornū baculō frēgerat: rogāre coepit nē sē dominō prōderet. — quamvīs indignē laesa, reticēbō tamen; sed rēs clāmābit ipsa quid dēlīquerīs",
+      "*Pāstor et capella.* A shepherd breaks a goat's horn with his stick and begs her not to tell the master: \"Though I was badly hurt, I'll keep quiet; but the thing itself will shout what you did.\" Moral: nothing stays hidden. For a broken toy or cup",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "app-per-25-1-6",
+     "cite": "App. Per. 25, 1–6",
+     "cells": [
+      "App. Per.",
+      "25, 1–6",
+      "serpēns lacertam forte āversam prenderat; quam dēvorāre patulā cum vellet gulā, arripuit illa prope jacentem surculum, et pertinācī morsū trānsversum tenēns avidum sollertī rictum frēnāvit morā. praedam dīmīsit ōre serpēns irritam",
+      "*Serpēns et lacerta.* A snake catches a lizard from behind; as it opens its jaws, the lizard grabs a twig crosswise in her mouth and the snake can't swallow her. Moral: where the lion's skin is too short, sew on the fox's: use wit when strength fails. For lizards on the wall in summer",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-26-1-7",
+     "cite": "App. Per. 26, 1–7",
+     "cells": [
+      "App. Per.",
+      "26, 1–7",
+      "odiōsa cornīx super ovem cōnsēderat; quam dorsō cum tulisset invīta et diū: hoc, inquit, sī dentātō fēcissēs canī, poenās dedissēs. illa contrā pessima: dēspiciō inermēs, eadem cēdō fortibus; sciō quem lacessam, cui dolōsa blandiar",
+      "*Cornīx et ovis.* A nasty crow sits on a sheep's back. \"If you did that to a dog with teeth, you'd pay.\" — \"I despise the defenceless and give way to the strong; I know whom to tease and whom to flatter.\" Moral: the bully. For the playground",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-28-1-6",
+     "cite": "App. Per. 28, 1–6",
+     "cells": [
+      "App. Per.",
+      "28, 1–6",
+      "cum vēnātōrem celerī pede fugeret lepus et ā bubulcō vīsus veprem irrēperet: per superōs ōrō perque spēs omnēs tuās, nē mē indicēs, bubulce; nihil umquam malī huic agrō fēcī. et rūsticus: nē timuerīs; latē sēcūrus",
+      "*Lepus et bubulcus.* A hare fleeing the hunter creeps into a thornbush, seen by the ploughman: \"Please don't tell!\" — \"Don't be afraid; hide safely.\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "app-per-28-7-10",
+     "cite": "App. Per. 28, 7–10",
+     "cells": [
+      "App. Per.",
+      "28, 7–10",
+      "quaesō, bubulce, numquid hūc vēnit lepus? — vēnit, sed abiit hāc ad laevam; et dexteram dēmōnstrat nūtū partem. vēnātor citus nōn intellēxit sēque ē cōnspectū abstulit",
+      "the hunter: \"Has a hare come this way?\" — \"Yes, but he went off to the left,\" signalling to the right with a nod; the hunter doesn't understand and runs off. The hare: \"thanks to your tongue, but I wish you no eyes.\" Moral: smooth words, faithless heart. For left and right",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-32-1-7",
+     "cite": "App. Per. 32, 1–7",
+     "cells": [
+      "App. Per.",
+      "32, 1–7",
+      "avis quam dīcunt terrāneolam rūsticī, in terrā nīdum quia compōnit scīlicet, forte occucurrit improbae vulpēculae; quā vīsā, pennīs altius sē sustulit. salvē, inquit illa; cūr mē fūgistī, obsecrō? quasi nōn abundē sit mihi in prātō cibus, grillī, scarabaeī, locustārum cōpia",
+      "*Terrāneola et vulpēs.* A lark that nests on the ground meets a fox and flies up. \"Hello! Why did you run away? As if I hadn't plenty to eat in the meadow: crickets, beetles, lots of grasshoppers.\" The lark stays up in the sky. Moral: don't trust the wicked. For the meadow insects",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "md": "# (b) Sermō cotīdiānus — sayable lines"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dē fābulīs: prologī et epilogī"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "phaedr-i-prol-1-2",
+     "cite": "Phaedr. I prol. 1–2",
+     "cells": [
+      "Phaedr.",
+      "I prol. 1–2",
+      "Aesōpus auctor quam māteriam repperit, hanc ego polīvī versibus sēnāriīs",
+      "\"the material Aesop found, I have polished in iambic verse\": the poet's whole programme in two lines",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-prol-3-4",
+     "cite": "Phaedr. I prol. 3–4",
+     "cells": [
+      "Phaedr.",
+      "I prol. 3–4",
+      "duplex libellī dōs est: quod rīsum movet et quod prūdentī vītam cōnsiliō monet",
+      "\"the book's gift is double: it makes you laugh, and it guides your life with wise advice\": what a bedtime story is for",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-i-prol-5-7",
+     "cite": "Phaedr. I prol. 5–7",
+     "cells": [
+      "Phaedr.",
+      "I prol. 5–7",
+      "calumniārī sī quis autem voluerit, quod arborēs loquantur, nōn tantum ferae, fictīs jocārī nōs meminerit fābulīs",
+      "\"if anyone objects that trees talk, not just animals, let him remember that we are joking in made-up stories\": for \"Can trees really talk?\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-ii-prol-1-4",
+     "cite": "Phaedr. II prol. 1–4",
+     "cells": [
+      "Phaedr.",
+      "II prol. 1–4",
+      "exemplīs continētur Aesōpī genus; nec aliud quicquam per fābellās quaeritur quam corrigātur error ut mortālium acuatque sēsē dīligēns industria",
+      "\"Aesop's kind of writing is made of examples; the fables seek nothing else than to correct our mistakes and sharpen careful effort\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-ii-prol-5-7",
+     "cite": "Phaedr. II prol. 5–7",
+     "cells": [
+      "Phaedr.",
+      "II prol. 5–7",
+      "quīcumque fuerit ergō narrandī jocus, dum capiat aurem et servet prōpositum suum, rē commendātur, nōn auctōris nōmine",
+      "\"whatever the story's joke, as long as it catches the ear and keeps to its point, it is valued for itself, not for the author's name\": inventing your own fables",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-ii-prol-12",
+     "cite": "Phaedr. II prol. 12",
+     "cells": [
+      "Phaedr.",
+      "II prol. 12",
+      "ita sī rependet illī brevitās grātiam",
+      "\"if brevity repays him in thanks\": Phaedrus asks to be thanked for being short",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-ii-epil-1-4",
+     "cite": "Phaedr. II epil. 1–4",
+     "cells": [
+      "Phaedr.",
+      "II epil. 1–4",
+      "Aesōpī ingeniō statuam posuēre Atticī servumque collocārunt aeternā in basī, patēre honōris scīrent ut cūnctī viam nec generī tribuī, sed virtūtī glōriam",
+      "\"the Athenians set up a statue to Aesop's genius, a slave on an everlasting base, so that all might know the road to honour is open, and glory is given to merit, not birth\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iii-prol-1-3",
+     "cite": "Phaedr. III prol. 1–3",
+     "cells": [
+      "Phaedr.",
+      "III prol. 1–3",
+      "Phaedrī libellōs legere sī dēsīderās, vacēs oportet, Eutyche, ā negōtiīs, ut līber animus sentiat vim carminis",
+      "\"if you want to read Phaedrus, Eutychus, you must be free of business, so the mind can feel the force of the verse\": phones away at bedtime",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-prol-12-13",
+     "cite": "Phaedr. III prol. 12–13",
+     "cells": [
+      "Phaedr.",
+      "III prol. 12–13",
+      "reddās amīcīs tempora, uxōrī vacēs, animum relaxēs, ōtium dēs corporī",
+      "\"give time back to your friends, be free for your wife, relax your mind, give your body a rest\": said at the start of the holidays",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "tempus",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-prol-31-32",
+     "cite": "Phaedr. III prol. 31–32",
+     "cells": [
+      "Phaedr.",
+      "III prol. 31–32",
+      "quem sī legēs, laetābor; sīn autem minus, habēbunt certē quō sē oblectent posterī",
+      "\"if you read it, I'll be glad; if not, those who come after will have something to enjoy\": writing for one's grandchildren",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-prol-33-37",
+     "cite": "Phaedr. III prol. 33–37",
+     "cells": [
+      "Phaedr.",
+      "III prol. 33–37",
+      "nunc fābulārum cūr sit inventum genus, brevī docēbō. servitūs obnoxia, quia quae volēbat nōn audēbat dīcere, affectūs propriōs in fābellās trānstulit calumniamque fictīs ēlūsit jocīs",
+      "\"now I'll briefly show why fables were invented: the slave, who did not dare say what he wanted, put his feelings into little stories and dodged blame with made-up jokes\": the origin of fable",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iii-prol-38",
+     "cite": "Phaedr. III prol. 38",
+     "cells": [
+      "Phaedr.",
+      "III prol. 38",
+      "ego porrō illīus sēmitā fēcī viam",
+      "\"I have made a road out of his footpath\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-prol-49-50",
+     "cite": "Phaedr. III prol. 49–50",
+     "cells": [
+      "Phaedr.",
+      "III prol. 49–50",
+      "neque enim notāre singulōs mēns est mihi, vērum ipsam vītam et mōrēs hominum ostendere",
+      "\"I don't mean to brand individuals, but to show life itself and people's ways\": \"is that fox me?\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-10-59-60",
+     "cite": "Phaedr. III 10, 59–60",
+     "cells": [
+      "Phaedr.",
+      "III 10, 59–60",
+      "haec exsecūtus sum proptereā plūribus brevitāte nimiā quoniam quōsdam offendimus",
+      "\"I've told this at greater length because my brevity has annoyed some people\": when a story runs long",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iii-epil-1",
+     "cite": "Phaedr. III epil. 1",
+     "cells": [
+      "Phaedr.",
+      "III epil. 1",
+      "supersunt mihi quae scrībam, sed parcō sciēns",
+      "\"I have more left to write, but I stop on purpose\": \"more tomorrow\", the end of the bedtime story",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-epil-6-7",
+     "cite": "Phaedr. III epil. 6–7",
+     "cells": [
+      "Phaedr.",
+      "III epil. 6–7",
+      "quamvīs māteriae tanta abundet cōpia, labōrī faber ut dēsit, nōn fabrō labor",
+      "\"though there is so much material that the craftsman would run out before the work did\": for a house or a garden, where the work never ends",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-epil-13-14",
+     "cite": "Phaedr. III epil. 13–14",
+     "cells": [
+      "Phaedr.",
+      "III epil. 13–14",
+      "sī cito rem perāgēs, ūsus fīet longior: fruar diūtius, sī celerius coeperō",
+      "\"if you do it quickly, the use will last longer; I'll enjoy it longer if I start sooner\": getting dressed to go out and play",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-prol-10-13",
+     "cite": "Phaedr. IV prol. 10–13",
+     "cells": [
+      "Phaedr.",
+      "IV prol. 10–13",
+      "quārē, Particulō, quoniam caperis fābulīs (quās Aesōpiās, nōn Aesōpī, nōminō, quia paucās ille ostendit, ego plūrēs serō, ūsus vetustō genere sed rēbus novīs)",
+      "\"since you love fables, Particulo (which I call Aesopic, not Aesop's, because he showed few and I sow more, using the old form but new matter)\": a father's own fables (Müll.: *ferō*)",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iv-2-1-4",
+     "cite": "Phaedr. IV 2, 1–4",
+     "cells": [
+      "Phaedr.",
+      "IV 2, 1–4",
+      "joculāre tibi vidētur, et sānē levī, dum nihil habēmus majus, calamō lūdimus. sed dīligenter intuēre hās nēniās: quantam sub titulīs ūtilitātem reperiēs!",
+      "\"it seems a joke to you, and yes, having nothing greater, we play with a light pen; but look closely at these trifles: how much use you'll find under the titles!\" (Latin Library: *vidēmur … nīl … quantum in pusillīs*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iv-7-21-22",
+     "cite": "Phaedr. IV 7, 21–22",
+     "cells": [
+      "Phaedr.",
+      "IV 7, 21–22",
+      "quid ergō possum facere tibi, lēctor Catō, sī nec fābellae tē juvant nec fābulae?",
+      "\"what can I do for you, Mr Serious Reader, if neither fables nor plays please you?\" (the lines before are a mock tragedy): when a child refuses every story",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-22-7-8",
+     "cite": "Phaedr. IV 22, 7–8",
+     "cells": [
+      "Phaedr.",
+      "IV 22, 7–8",
+      "sīve hoc ineptum sīve laudandum est opus, invēnit ille, nostra perfēcit manus",
+      "\"whether this work is silly or praiseworthy: he invented it, my hand finished it\"",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-epil-1-4",
+     "cite": "Phaedr. IV epil. 1–4",
+     "cells": [
+      "Phaedr.",
+      "IV epil. 1–4",
+      "adhūc supersunt multa quae possim loquī, et cōpiōsa abundat rērum varietās; sed temperātae suāvēs sunt argūtiae, immodicae offendunt",
+      "\"there is still much I could say, and plenty of variety; but wit in moderation is sweet, too much annoys\": the last story of the night",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-iv-epil-7",
+     "cite": "Phaedr. IV epil. 7",
+     "cells": [
+      "Phaedr.",
+      "IV epil. 7",
+      "sī nōn ingenium, certē brevitātem approbā",
+      "\"if not my talent, at least approve my brevity\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-v-prol-1-3",
+     "cite": "Phaedr. V prol. 1–3",
+     "cells": [
+      "Phaedr.",
+      "V prol. 1–3",
+      "Aesōpī nōmen sīcubi interposuerō, cui reddidī jam prīdem quicquid dēbuī, auctōritātis esse scītō grātiā",
+      "\"if I put in Aesop's name anywhere, though I've long since paid him all I owed, know that it is for the sake of authority\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-v-prol-10",
+     "cite": "Phaedr. V prol. 10",
+     "cells": [
+      "Phaedr.",
+      "V prol. 10",
+      "sed jam ad fābellam tālis exemplī feror",
+      "\"but now I come to a little story of this kind\": \"and now the story\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "app-per-2-1-3",
+     "cite": "App. Per. 2, 1–3",
+     "cells": [
+      "App. Per.",
+      "2, 1–3",
+      "hoc quālecumque est Mūsa quod lūdit mea, nēquitia pariter laudat et frūgālitās, sed haec simpliciter; illa tacitē īrāscitur",
+      "\"whatever this is that my Muse plays at, both wickedness and virtue praise it; but virtue openly, while wickedness is secretly angry\" (Müller prints it as the Appendix *Epilogus*)",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-7-17-18",
+     "cite": "App. Per. 7, 17–18",
+     "cells": [
+      "App. Per.",
+      "7, 17–18",
+      "cōnsultō involvit vēritātem antīquitās, ut sapiēns intellegeret, errāret rudis",
+      "\"antiquity wrapped up the truth on purpose, so that the wise would understand and the ignorant go astray\": why myths are told in pictures",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "fabulae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Sententiae et morālia"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "phaedr-i-13-1-2",
+     "cite": "Phaedr. I 13, 1–2",
+     "cells": [
+      "Phaedr.",
+      "I 13, 1–2",
+      "quī sē laudārī gaudet verbīs subdolīs, ferē dat poenās turpī paenitentiā",
+      "\"who loves to be praised with crafty words usually pays with shameful regret\" (Latin Library: *gaudent … sērae dant poenās*)",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-30-1",
+     "cite": "Phaedr. I 30, 1",
+     "cells": [
+      "Phaedr.",
+      "I 30, 1",
+      "humilēs labōrant ubi potentēs dissident",
+      "\"when the great quarrel, the little suffer\": parents' disagreements, kept away from the children",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-ii-1-12",
+     "cite": "Phaedr. II 1, 12",
+     "cells": [
+      "Phaedr.",
+      "II 1, 12",
+      "vērum est aviditās dīves et pauper pudor",
+      "\"but greed is rich and modesty poor\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-ii-3-7",
+     "cite": "Phaedr. II 3, 7",
+     "cells": [
+      "Phaedr.",
+      "II 3, 7",
+      "successus improbōrum plūrēs allicit",
+      "\"the success of the wicked lures more to wickedness\": why a tantrum doesn't get the sweet",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-ii-5-1-4",
+     "cite": "Phaedr. II 5, 1–4",
+     "cells": [
+      "Phaedr.",
+      "II 5, 1–4",
+      "est ardaliōnum quaedam Rōmae nātiō, trepidē concursāns, occupāta in ōtiō, grātīs anhēlāns, multa agendō nihil agēns, sibi molesta et aliīs odiōsissima",
+      "\"there is a tribe of busybodies in Rome, rushing about, busy doing nothing, out of breath for no reason, doing much and achieving nothing, a nuisance to themselves and hateful to others\": *multa agendō nihil agēns* for running round the house",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-ii-5-6",
+     "cite": "Phaedr. II 5, 6",
+     "cells": [
+      "Phaedr.",
+      "II 5, 6",
+      "pretium est operae attendere",
+      "\"it's worth your while to pay attention\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-iii-4-6-7",
+     "cite": "Phaedr. III 4, 6–7",
+     "cells": [
+      "Phaedr.",
+      "III 4, 6–7",
+      "et formōsōs saepe invēnī pessimōs, et turpī faciē multōs cognōvī optimōs",
+      "\"I've often found the handsome very bad, and known many plain-faced people to be very good\": don't judge by looks",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-9-1",
+     "cite": "Phaedr. III 9, 1",
+     "cells": [
+      "Phaedr.",
+      "III 9, 1",
+      "vulgāre amīcī nōmen, sed rāra est fidēs",
+      "\"the name of friend is common, but loyalty is rare\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-iii-10-1",
+     "cite": "Phaedr. III 10, 1",
+     "cells": [
+      "Phaedr.",
+      "III 10, 1",
+      "perīculōsum est crēdere et nōn crēdere",
+      "\"it is dangerous both to believe and not to believe\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-iii-10-51",
+     "cite": "Phaedr. III 10, 51",
+     "cells": [
+      "Phaedr.",
+      "III 10, 51",
+      "nīl spernat auris, nec tamen crēdat statim",
+      "\"let the ear scorn nothing, yet believe nothing at once\": hearing a tale about a sibling",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-18-14-15",
+     "cite": "Phaedr. III 18, 14–15",
+     "cells": [
+      "Phaedr.",
+      "III 18, 14–15",
+      "nōlī affectāre quod tibi nōn est datum, dēlūsa nē spēs ad querēlam reccidat",
+      "\"don't reach for what wasn't given you, or your disappointed hope will fall back into complaint\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-iv-2-5-7",
+     "cite": "Phaedr. IV 2, 5–7",
+     "cells": [
+      "Phaedr.",
+      "IV 2, 5–7",
+      "nōn semper ea sunt quae videntur; dēcipit frōns prīma multōs; rāra mēns intellegit quod interiōre condidit cūra angulō",
+      "\"things are not always what they seem; first appearances fool many; few minds see what care has hidden in an inner corner\": a wrapped present, a closed box, the floury weasel",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-iv-5-1",
+     "cite": "Phaedr. IV 5, 1",
+     "cells": [
+      "Phaedr.",
+      "IV 5, 1",
+      "plūs esse in ūnō saepe quam in turbā bonī",
+      "\"there is often more good in one person than in a crowd\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-10-4-5",
+     "cite": "Phaedr. IV 10, 4–5",
+     "cells": [
+      "Phaedr.",
+      "IV 10, 4–5",
+      "hāc rē vidēre nostra mala nōn possumus; aliī simul dēlinquunt, cēnsōrēs sumus",
+      "\"that's why we can't see our own faults, and as soon as others go wrong, we're the censors\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-13-1",
+     "cite": "Phaedr. IV 13, 1",
+     "cells": [
+      "Phaedr.",
+      "IV 13, 1",
+      "ūtilius hominī nihil est quam rēctē loquī",
+      "\"nothing is more useful to a man than to speak rightly\": the start of *Sīmius tyrannus*, of which only three verses survive (Latin Library: *nīl*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-iv-18-9-10",
+     "cite": "Phaedr. IV 18, 9–10",
+     "cells": [
+      "Phaedr.",
+      "IV 18, 9–10",
+      "parce gaudēre oportet et sēnsim querī; tōtam aequē vītam miscet dolor et gaudium",
+      "the pilot after the storm: \"we should rejoice sparingly and complain slowly; pain and joy mix evenly through all of life\" (Latin Library: *tōtam quia vītam*)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-23-1",
+     "cite": "Phaedr. IV 23, 1",
+     "cells": [
+      "Phaedr.",
+      "IV 23, 1",
+      "homō doctus in sē semper dīvitiās habet",
+      "\"a learned man always carries his wealth in himself\": what languages are for",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-v-2-15",
+     "cite": "Phaedr. V 2, 15",
+     "cells": [
+      "Phaedr.",
+      "V 2, 15",
+      "quī rē secundā fortis est, dubiā fugāx",
+      "\"brave when things go well, a runaway when they're in doubt\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "phaedr-v-3-11-13",
+     "cite": "Phaedr. V 3, 11–13",
+     "cells": [
+      "Phaedr.",
+      "V 3, 11–13",
+      "hoc argūmentum veniam eī darī docet quī cāsū peccat; nam quī cōnsiliō est nocēns, illum esse quamvīs dignum poenā jūdicō",
+      "\"this story teaches that the one who does wrong by accident should be forgiven; but the one who does harm on purpose deserves any punishment\": spilled milk vs. thrown milk. Müller marks the line as corrupt (Latin Library: *hōc argūmentō venia dōnārī decet quī cāsū peccat*; *quāvīs*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-v-4-12",
+     "cite": "Phaedr. V 4, 12",
+     "cells": [
+      "Phaedr.",
+      "V 4, 12",
+      "paucīs temeritās est bonō, multīs malō",
+      "\"rashness turns out well for a few, badly for many\": climbing the wall",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-v-6-7",
+     "cite": "Phaedr. V 6, 7",
+     "cells": [
+      "Phaedr.",
+      "V 6, 7",
+      "quem spēs dēlūsit, huic querēla convenit",
+      "\"the one hope has cheated has a right to complain\": the empty biscuit tin",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-v-8-1-5",
+     "cite": "Phaedr. V 8, 1–5",
+     "cells": [
+      "Phaedr.",
+      "V 8, 1–5",
+      "cursū volucrī, pendēns in novāculā, calvus, comōsā fronte, nūdō corpore, quem sī occupāris, teneās, ēlāpsum semel nōn ipse possit Juppiter reprehendere, occāsiōnem rērum significat brevem",
+      "*Tempus.* \"Running swiftly, balanced on a razor's edge, bald, with hair on his forehead and naked body (grab him and you hold him; once he slips by not Jupiter himself can catch him), he is the picture of fleeting opportunity\": grab the chance by the forelock",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "app-per-3-1-2-14",
+     "cite": "App. Per. 3, 1–2, 14",
+     "cells": [
+      "App. Per.",
+      "3, 1–2, 14",
+      "arbitriō sī nātūra fīnxisset meō genus mortāle, longē foret īnstrūctius … nec plūs cōnēmur quam sinit mortālitās",
+      "\"if nature had made mankind to my design, it would be much better equipped … let us not try for more than mortality allows\" (5–7: the elephant's strength, the lion's charge, the crow's long life) (Latin Library: *fīxisset*)",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "app-per-8-8-12",
+     "cite": "App. Per. 8, 8–12",
+     "cells": [
+      "App. Per.",
+      "8, 8–12",
+      "pietātem colite; vōta superīs reddite; patriam, parentēs, nātōs, castās conjugēs dēfendite armīs, hostem ferrō pellite; amīcōs sublevāte; miserīs parcite; bonīs favēte, subdolīs īte obviam",
+      "Apollo's oracle: \"honour duty; pay your vows to the gods; defend your country, parents, children, and wives; help your friends; spare the wretched; favour the good, oppose the deceitful\": a family motto (the first line of the poem: *ūtilius nōbīs quid sit dīc, Phoebe, obsecrō*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "festa",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "app-per-8-15",
+     "cite": "App. Per. 8, 15",
+     "cells": [
+      "App. Per.",
+      "8, 15",
+      "malōs cavēte; nūllī nimium crēdite",
+      "\"beware the wicked; trust no one too much\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "app-per-12-15",
+     "cite": "App. Per. 12, 15",
+     "cells": [
+      "App. Per.",
+      "12, 15",
+      "atrōcitātī mānsuētūdō est remedium",
+      "\"gentleness is the cure for fierceness\": for a tantrum, and for the parent",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "app-per-31-10",
+     "cite": "App. Per. 31, 10",
+     "cells": [
+      "App. Per.",
+      "31, 10",
+      "nōn quī fuerīmus, sed quī nunc sīmus vidē",
+      "the wasp to the butterfly who boasts of a former life: \"look not at who we were, but at who we are now\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Imperia, quaestiōnēs, salūtātiōnēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "phaedr-i-1-5-6",
+     "cite": "Phaedr. I 1, 5–6",
+     "cells": [
+      "Phaedr.",
+      "I 1, 5–6",
+      "cūr, inquit, turbulentam fēcistī mihi aquam bibentī?",
+      "\"why have you muddied my water while I'm drinking?\": splashing in the bath (in the wolf's voice)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "ludus",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-i-22-2",
+     "cite": "Phaedr. I 22, 2",
+     "cells": [
+      "Phaedr.",
+      "I 22, 2",
+      "parce, quaesō",
+      "\"spare me, please!\": tickling",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-i-25-6-7",
+     "cite": "Phaedr. I 25, 6–7",
+     "cells": [
+      "Phaedr.",
+      "I 25, 6–7",
+      "quamlibet lambe ōtiō; nōlī verērī",
+      "\"lap as much as you like at your leisure; don't be afraid\": the crocodile's offer, for a slow drink",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-i-29-5",
+     "cite": "Phaedr. I 29, 5",
+     "cells": [
+      "Phaedr.",
+      "I 29, 5",
+      "salvē, inquit, frāter",
+      "\"hello, brother!\" (the donkey to the boar; the rest of that fable is not for children)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-ii-1-7-9",
+     "cite": "Phaedr. II 1, 7–9",
+     "cells": [
+      "Phaedr.",
+      "II 1, 7–9",
+      "nōn est quod timeās, ait; et, quae dēbētur pars tuae modestiae, audācter tolle",
+      "\"there's nothing to fear; take boldly the share your good manners have earned\": giving the last piece",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-ii-4-23",
+     "cite": "Phaedr. II 4, 23",
+     "cells": [
+      "Phaedr.",
+      "II 4, 23",
+      "quid multa?",
+      "\"what more need I say?\": to cut a story short",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-ii-8-8-9",
+     "cite": "Phaedr. II 8, 8–9",
+     "cells": [
+      "Phaedr.",
+      "II 8, 8–9",
+      "vōs modo, inquit, parcite; occāsiōne rūrsus ērumpam datā",
+      "\"just keep quiet for me; I'll slip out when I get the chance\": hide-and-seek",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-ii-8-22-24",
+     "cite": "Phaedr. II 8, 22–24",
+     "cells": [
+      "Phaedr.",
+      "II 8, 22–24",
+      "cūr frondis parum est, strāmenta dēsunt? tollere haec arānea quantum est labōris?",
+      "\"why is there so little fodder, no straw? how much work is it to clear away these cobwebs?\": tidying the room",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-7-15",
+     "cite": "Phaedr. III 7, 15",
+     "cells": [
+      "Phaedr.",
+      "III 7, 15",
+      "venī ergō mēcum",
+      "\"come with me, then\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-iii-7-17",
+     "cite": "Phaedr. III 7, 17",
+     "cells": [
+      "Phaedr.",
+      "III 7, 17",
+      "unde hoc, amīce? — nihil est. — dīc sōdēs tamen",
+      "\"where did you get that, friend?\" — \"It's nothing.\" — \"Tell me anyway\": a scratch or a bruise",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-iii-12-3",
+     "cite": "Phaedr. III 12, 3",
+     "cells": [
+      "Phaedr.",
+      "III 12, 3",
+      "jacēs indignō quanta rēs, inquit, locō!",
+      "\"what a fine thing to be lying in so poor a place!\": a toy on the floor, a book under the bed",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iii-14-6",
+     "cite": "Phaedr. III 14, 6",
+     "cells": [
+      "Phaedr.",
+      "III 14, 6",
+      "heus! inquit, sapiēns, expedī quid fēcerim",
+      "\"well, wise man, explain what I've done\": a riddle game",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-9-8",
+     "cite": "Phaedr. IV 9, 8",
+     "cells": [
+      "Phaedr.",
+      "IV 9, 8",
+      "dēscende, amīce",
+      "\"come down, friend!\": from the tree, the table, the wall",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "ludus",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-iv-21-5-6",
+     "cite": "Phaedr. IV 21, 5–6",
+     "cells": [
+      "Phaedr.",
+      "IV 21, 5–6",
+      "ōrō ut imprūdentiae dēs prīmum veniam",
+      "\"first, please forgive my blundering in\": coming into the study",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phaedr-iv-21-14",
+     "cite": "Phaedr. IV 21, 14",
+     "cells": [
+      "Phaedr.",
+      "IV 21, 14",
+      "nōlō īrāscāris, līberē sī dīxerō",
+      "\"don't be cross if I speak frankly\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-v-6-3",
+     "cite": "Phaedr. V 6, 3",
+     "cells": [
+      "Phaedr.",
+      "V 6, 3",
+      "heja, inquit, in commūne quodcumque est lucrī!",
+      "\"hey, we share whatever we've found!\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phaedr-v-9-4",
+     "cite": "Phaedr. V 9, 4",
+     "cells": [
+      "Phaedr.",
+      "V 9, 4",
+      "tacē, inquit, ante hoc nōvī quam tū nātus es",
+      "\"hush; I knew that before you were born\": a father, half joking",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "app-per-17-5",
+     "cite": "App. Per. 17, 5",
+     "cells": [
+      "App. Per.",
+      "17, 5",
+      "licetne paucīs? inquit. — dīcās",
+      "\"may I say a few words?\" — \"Go on.\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "app-per-19-6",
+     "cite": "App. Per. 19, 6",
+     "cells": [
+      "App. Per.",
+      "19, 6",
+      "satis est, inquit, sī recēdis longius",
+      "\"it's enough if you stand further back\": the hot oven, the open fire",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "app-per-21-6",
+     "cite": "App. Per. 21, 6",
+     "cells": [
+      "App. Per.",
+      "21, 6",
+      "īte fēlīcēs",
+      "\"go, and good luck to you\": seeing off guests",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "app-per-32-5",
+     "cite": "App. Per. 32, 5",
+     "cells": [
+      "App. Per.",
+      "32, 5",
+      "salvē, inquit illa; cūr mē fūgistī, obsecrō?",
+      "\"hello! why did you run away from me, please?\": when a child hides",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "salutatio"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "Twenty for daily family speech and story time:"
+  },
+  {
+   "type": "prose",
+   "md": "1. superior stābat lupus longēque īnferior agnus (I 1, 2–3)\n2. nōndum mātūra est; nōlō acerbam sūmere (IV 3, 4)\n3. mōns parturībat … at ille mūrem peperit (IV 24, 1, 3)\n4. nōn semper ea sunt quae videntur (IV 2, 5)\n5. sua quisque exempla dēbet aequō animō patī (I 26, 12)\n6. āmittit meritō proprium quī aliēnum adpetit (I 4, 1)\n7. ō quanta speciēs … cerebrum nōn habet! (I 7, 2)\n8. quam tarda es! … nōn vīs citius prōgredī? (III 6, 2)\n9. nōn est quod timeās (II 1, 7)\n10. dīc sōdēs tamen (III 7, 17)\n11. quid multa? (II 4, 23)\n12. venī ergō mēcum (III 7, 15)\n13. sīc lūsūs animō dēbent aliquandō darī (III 14, 12)\n14. facit parentēs bonitās, nōn necessitās (III 15, 18)\n15. nisi ūtile est quod facimus, stulta est glōria (III 17, 12)\n16. tacē … ante hoc nōvī quam tū nātus es (V 9, 4)\n17. veniam eī darī … quī cāsū peccat (V 3, 11–12)\n18. duplex libellī dōs est: quod rīsum movet (I prol. 3)\n19. supersunt mihi quae scrībam, sed parcō sciēns (III epil. 1)\n20. atrōcitātī mānsuētūdō est remedium (App. Per. 12, 15)"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Notae"
+  },
+  {
+   "type": "prose",
+   "md": "**Reading the iambic senarius aloud.** Phaedrus writes in the iambic senarius of Roman comedy: six feet, basically ∪ —. In the first five feet a spondee (— —), dactyl (— ∪ ∪), anapaest (∪ ∪ —), or tribrach (∪ ∪ ∪) may stand for the iamb, and Phaedrus uses spondees freely, so most lines feel like weighty, walking speech. Only the sixth foot must be an iamb, and the fifth is usually heavy, so nearly every line closes — | ∪ ×. The first fable shows the pattern: *ad rī | v(um) eun | dem lupus | et ag | nus vē | nerant* (— — | ∪ — | — ∪ ∪ | ∪ — | — — | ∪ ×). The fox's line is almost all heavy syllables until the end: *nōndum | mātū | ra (e)st nō | l(ō) acer | bam sū | mere* (— — | — — | — — | ∪ — | — — | ∪ ×), the sound of the fox walking off with her nose in the air. Read for the sense, as a story, and let the last two feet fall clearly. Elisions are common (*quem tenēbat ōr(e) dīmīsit cibum*), and reading them as the Romans did, running the words together like speech, makes the lines easier to say, not harder. The sense usually ends with the line, so a small child can repeat one line at a time."
+  },
+  {
+   "type": "prose",
+   "md": "**Phaedrus on brevity and on fables.** Phaedrus returns again and again to two points. Fables are for laughing and for living (*duplex libellī dōs est*, I prol. 3–4); they were invented by slaves who could not speak openly and hid their meaning in animal stories (III prol. 33–37); they show life and manners, not particular people (III prol. 49–50); trees may talk because it is all a joke (I prol. 5–7). And they must be short: he asks to be thanked for his brevity (II prol. 12; IV epil. 7), stops on purpose though he has more to say (III epil. 1; IV epil. 1–4), and apologises when a story runs long (III 10, 59–60). The five books are a guide to telling stories at bedtime: tell the story plainly, put the moral at the start or the end, and stop before the child is tired. The moral is often at the start (*prōmythium*, I 4, 1; I 24, 1; I 26, 1–2) and sometimes at the end (*epimythium*, I 1, 14–15; IV 3, 5–6). For a small child, leave the moral out or say it in one line: the story teaches by itself."
+  },
+  {
+   "type": "prose",
+   "md": "**Famous \"Aesop\" fables that are not in Phaedrus.** Many of the best-known fables come from Greek collections, from Avianus (Latin elegiacs, c. 400 AD), or from Babrius (Greek choliambics, 2nd c. AD), not from Phaedrus. For these, look elsewhere:\n- The tortoise and the hare: in the Greek prose Aesop (Perry 226); not in Phaedrus or Avianus.\n- The North Wind and the Sun: Avianus 4 and Babrius 18.\n- The town mouse and the country mouse: Horace, *Serm.* II 6, 79–117; Babrius 108.\n- The ant and the grasshopper (cicada): Avianus 34 and Babrius 140. The nearest thing in Phaedrus is the ant and the fly (IV 25).\n- The lion and the mouse: Babrius 107. It is also in the medieval Latin prose *Rōmulus*, which paraphrases Phaedrus, so it may come from a lost poem of his, but it is not in the surviving verse. The nearest thing in Phaedrus is the wolf and the crane (I 8), where the help is not repaid.\n- The boy who cried wolf: Aesop (Perry 210); Phaedrus gives only its moral, *quīcumque turpī fraude semel innōtuit* (I 10, 1–2).\n- The goose that laid the golden eggs: Avianus 33 (*ānser*) and Babrius 123.\n- The fox and the crow is in both Phaedrus (I 13) and Babrius 77. The crow who drops pebbles into a pitcher is Avianus 27. The oak and the reed is Avianus 16 and Babrius 36. The milkmaid and her pail is late and medieval.\n- The frogs who asked for a king (I 2), the dog and his reflection (I 4), the lion's share (I 5), the fox and the stork (I 26), the frog and the ox (I 24), the fox and the grapes (IV 3), and the mountain in labour (IV 24) are all in Phaedrus; for the frog and the ox see also Horace, *Serm.* II 3, 314–320, and for the mountain Horace, *Ars* 139 (*parturient montēs, nāscētur rīdiculus mūs*)."
+  },
+  {
+   "type": "prose",
+   "md": "**The Appendix Perottīna.** Thirty-two poems that are not in the manuscripts of the five books were copied by Niccolò Perotti, archbishop of Siponto, into his own notebook in the 1470s (the Naples manuscript, with a partial copy in the Vatican). Most scholars accept them as Phaedrus. Several are among his best for children: the lie with no feet (App. 5), the hen who must scratch (App. 11), the bear fishing for crabs (App. 22), the crow who says *avē* (App. 23), the lizard with the twig (App. 25), the hare and the ploughman (App. 28)."
+  },
+  {
+   "type": "prose",
+   "md": "**Orthography of the text.** Müller and the Latin Library both keep a few unassimilated prefixes (*adpetit, adnatant*), and Müller has *assequī, assiluit, assuēvī* where the Latin Library has *ad-*, while the Latin Library is fonder of *ad-, in-, con-* generally (*adfectāre, inprūdēns, conrōdere*); such spelling differences are not noted, and the phrase keeps the spelling of the text it follows. Müller's title to I 7 uses the old nominative *vulpis* (the text has *vulpēs*), and Phaedrus has *gruis* for *grūs* (I 8, 7), the contracted *parturībat* (IV 24, 1), and *reccidat* (III 18, 15); these are kept. The accusative plural in *-īs* is kept where Müller prints it (*fortīs*, I 21, 10; *plūrīs*, IV 21, 2). In compounds of *jaciō* our spelling has *j* and keeps the long prefix vowel (*dējectum*, *objectō*, *abjēcit*, *adjēcit*). Phaedrus's *perīclum* (for *perīculum*) is kept where he has it."
+  }
+ ]
+}

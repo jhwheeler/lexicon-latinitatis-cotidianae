@@ -1,0 +1,2683 @@
+{
+ "slug": "martialis",
+ "title": "Locī ex Mārtiāle — sermō cotīdiānus",
+ "rows": 148,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin. Cite as \"(Mart. V 78, 9–10)\", \"(Mart. XIII 30)\", \"(Mart. XIV 223, 1)\"."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Martial is the kitchen-table Latin.** Martial (c. 40–104) wrote the first books of gift-tags: *Xenia* (XIII, food and drink sent as presents) and *Apophoreta* (XIV, \"take-aways\" drawn by lot at the Saturnalia dinner, rich and poor gifts alternating). Each object gets a title (*lemma*) and one elegiac couplet: a caption and a punchline, the two-line meme in its original form, as he says himself: *versibus explicitumst omne duobus opus* (XIV 2, 2), *addita per titulōs sua nōmina rēbus habēbis* (XIII 3, 7). The same eye for cheese, leeks, lamps, and spoons runs through the dinner invitations (V 78, X 48, XI 52) and the country-house poems (III 58, X 47, XII 57). So you can label the pantry, the toy box, and the dinner table in his words."
+  },
+  {
+   "type": "prose",
+   "md": "Text checked mechanically against the Latin Library text in the CLTK plain-text mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/martial/, files mart1–mart14.txt), not quoted from memory. The method: a script parsed each book into numbered epigrams and lines, then stripped macrons, normalised *u/v* and *i/j*, removed punctuation, and searched for every phrase below (and every item in the two lists at the end) in the cited epigram, with segments separated by \"…\" found in order. It also checked that the matched span falls within the cited lines, and checked each Xenia/Apophoreta lemma against the title in the text. All rows pass except three places, where the Latin Library has a misprint and the standard reading is given (V 78, 6 *digitīs*; XII 28, 1 *Pontice*; lemma XIV 163). Numbering follows the Latin Library (= Lindsay's OCT). Where it diverges from other editions, the alternative is given as (al. …). Book XIV is badly line-wrapped in the mirror, so its couplets were re-split at the verse-initial capitals. Macrons are added throughout (hidden quantities per Lewis); *u* is normalised to *v*, and Latin Library spellings such as *inprobe*, *adtulit*, *spongea*, *laxast* are kept. Nothing obscene is included: whole epigrams were skipped, and only tender lines are taken from the Erotion poems (V 34, V 37), Martial's laments for a little slave girl who died just before her sixth birthday. ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber I"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "i-15-11-12",
+     "cite": "Mart. I 15, 11–12",
+     "cells": [
+      "I",
+      "15, 11–12",
+      "nōn est, crēde mihi, sapientis dīcere \"vīvam\": sēra nimis vīta est crāstina: vīve hodiē",
+      "\"don't say 'tomorrow I'll live' — live today\": the free-afternoon motto; *vīve hodiē!* on its own",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "i-16-1-2",
+     "cite": "Mart. I 16, 1–2",
+     "cells": [
+      "I",
+      "16, 1–2",
+      "sunt bona, sunt quaedam mediōcria, sunt mala plūra quae legis hīc: aliter nōn fit, Avīte, liber",
+      "reviewing anything mixed (a meal, a holiday, a toy box): \"some good, some so-so, more bad; that's how a book gets made\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "i-19-1-2",
+     "cite": "Mart. I 19, 1–2",
+     "cells": [
+      "I",
+      "19, 1–2",
+      "sī meminī, fuerant tibi quattuor, Aelia, dentēs: expulit ūna duōs tussis et ūna duōs",
+      "a subtraction game with teeth or biscuits: \"if I remember, you had four… one cough knocked out two, another two\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "i-20-1-2",
+     "cite": "Mart. I 20, 1–2",
+     "cells": [
+      "I",
+      "20, 1–2",
+      "dīc mihi, quis furor est? … sōlus bōlētōs, Caeciliāne, vorās",
+      "\"what madness is this? gobbling the mushrooms all by yourself!\" — the child who won't share (substitute food and name)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "i-32-1-2",
+     "cite": "Mart. I 32, 1–2",
+     "cells": [
+      "I",
+      "32, 1–2",
+      "nōn amō tē, Sabidī, nec possum dīcere quārē: hoc tantum possum dīcere, nōn amō tē",
+      "the famous dislike: of a food, a chore, the bath (*nōn amō tē, brassica…*)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "i-55-9-10",
+     "cite": "Mart. I 55, 9–10",
+     "cells": [
+      "I",
+      "55, 9–10",
+      "et piscem tremulā salientem dūcere saetā flāvaque dē rubrō prōmere mella cadō",
+      "the good life: landing a leaping fish on a quivering line, fetching golden honey from the red jar",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "i-55-12",
+     "cite": "Mart. I 55, 12",
+     "cells": [
+      "I",
+      "55, 12",
+      "et sua nōn ēmptus praeparat ōva cinis",
+      "\"and the ash, which nobody bought, cooks its own eggs\" — eggs in the embers at the hearth or a picnic",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "i-109-1-4",
+     "cite": "Mart. I 109, 1–4",
+     "cells": [
+      "I",
+      "109, 1–4",
+      "Issa est passere nēquior Catullī, Issa est pūrior ōsculō columbae, Issa est blandior omnibus puellīs, Issa est cārior Indicīs lapillīs",
+      "praise-litany for a pet — or a child (substitute the name)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "i-109-7-8",
+     "cite": "Mart. I 109, 7–8",
+     "cells": [
+      "I",
+      "109, 7–8",
+      "sentit trīstitiamque gaudiumque. collō nīxa cubat capitque somnōs",
+      "the lapdog \"feels sadness and joy… sleeps leaning on my neck\" — a child asleep on your shoulder",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "i-117-6-7",
+     "cite": "Mart. I 117, 6–7",
+     "cells": [
+      "I",
+      "117, 6–7",
+      "longum est, sī velit ad Pirum venīre, et scālīs habitō tribus, sed altīs",
+      "\"it's a long way to come to the Pear Tree, and I live up three flights — tall ones\" — climbing the stairs",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "iter"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber II"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ii-7-7-8",
+     "cite": "Mart. II 7, 7–8",
+     "cells": [
+      "II",
+      "7, 7–8",
+      "nīl bene cum faciās, faciās tamen omnia bellē. vīs dīcam quid sīs? magnus es ardaliō",
+      "teasing a busy little one: \"you do nothing well, but everything prettily — shall I tell you what you are? a great fusspot\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ii-90-7-8",
+     "cite": "Mart. II 90, 7–8",
+     "cells": [
+      "II",
+      "90, 7–8",
+      "mē focus et nigrōs nōn indignantia fūmōs tēcta juvant et fōns vīvus et herba rudis",
+      "the country-lover's creed: a hearth, a roof that doesn't mind black smoke, a living spring, rough grass",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ii-90-10",
+     "cite": "Mart. II 90, 10",
+     "cells": [
+      "II",
+      "90, 10",
+      "sit nox cum somnō, sit sine līte diēs",
+      "bedtime wish: \"a night with sleep, a day without quarrels\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "animus"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber III"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "iii-45-5-6",
+     "cite": "Mart. III 45, 5–6",
+     "cells": [
+      "III",
+      "45, 5–6",
+      "nōlō mihi pōnās rhombōs mullumve bilībrem nec volō bōlētōs, ostrea nōlō: tacē",
+      "refusing the whole menu: \"no turbot, no two-pound mullet, no mushrooms, no oysters — just be quiet\" (the host was reciting)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "iii-58-10-11",
+     "cite": "Mart. III 58, 10–11",
+     "cells": [
+      "III",
+      "58, 10–11",
+      "trucēs in altā valle mūgiunt taurī vitulusque inermī fronte prūrit in pugnam",
+      "on a farm visit: bulls lowing in the valley, the hornless calf itching to butt — of a butting toddler",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "iii-58-12-13",
+     "cite": "Mart. III 58, 12–13",
+     "cells": [
+      "III",
+      "58, 12–13",
+      "vagātur omnis turba sordidae chortis, argūtus ānser gemmeīque pāvōnēs",
+      "the whole grubby farmyard wanders about: honking goose, jewelled peacocks",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "iii-58-22",
+     "cite": "Mart. III 58, 22",
+     "cells": [
+      "III",
+      "58, 22",
+      "cingunt serēnum lacteī focum vernae",
+      "milk-white home-born children ring the bright hearth",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "iii-58-33-35",
+     "cite": "Mart. III 58, 33–35",
+     "cells": [
+      "III",
+      "58, 33–35",
+      "nec venit inānis rūsticus salūtātor: fert ille cērīs cāna cum suīs mella mētamque lactis Sassināte dē silvā",
+      "the neighbour never calls empty-handed: white honey in its comb, a cone of cheese",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "iii-58-41",
+     "cite": "Mart. III 58, 41",
+     "cells": [
+      "III",
+      "58, 41",
+      "factō vocātur laetus opere vīcīnus",
+      "\"when the work is done, the neighbour is invited, happy\": for a meal with neighbours when a job is finished",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "iii-58-50",
+     "cite": "Mart. III 58, 50",
+     "cells": [
+      "III",
+      "58, 50",
+      "holus, ōva, pullōs, pōma, cāseum, mustum",
+      "the market list: greens, eggs, chickens, fruit, cheese, new wine",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "iii-60-9-10",
+     "cite": "Mart. III 60, 9–10",
+     "cells": [
+      "III",
+      "60, 9–10",
+      "cūr sine tē cēnō cum tēcum, Pontice, cēnem? … edāmus idem",
+      "\"why am I dining without you when I'm dining with you? let's eat the same\" — the child who wants what's on your plate",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "iii-61-1-2",
+     "cite": "Mart. III 61, 1–2",
+     "cells": [
+      "III",
+      "61, 1–2",
+      "esse nihil dīcis quidquid petis, inprobe Cinna: sī nīl, Cinna, petis, nīl tibi, Cinna, negō",
+      "\"'it's nothing,' you say of what you ask for — if it's nothing, I refuse you nothing\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber IV"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "iv-3-1-2",
+     "cite": "Mart. IV 3, 1–2",
+     "cells": [
+      "IV",
+      "3, 1–2",
+      "aspice quam dēnsum tacitārum vellus aquārum dēfluat",
+      "first snow: \"look how thick the fleece of silent waters falls\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "iv-10-5",
+     "cite": "Mart. IV 10, 5",
+     "cells": [
+      "IV",
+      "10, 5",
+      "curre, sed īnstrūctus",
+      "\"run — but take your things\" (here, a sponge to go with the book)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "iv-32-1-2",
+     "cite": "Mart. IV 32, 1–2",
+     "cells": [
+      "IV",
+      "32, 1–2",
+      "et latet et lūcet Phaethontide condita guttā, ut videātur apis nectare clūsa suō",
+      "a bee in amber: \"it hides and it shines, as if shut in its own nectar\" — museum or souvenir shop",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "iv-49-10",
+     "cite": "Mart. IV 49, 10",
+     "cells": [
+      "IV",
+      "49, 10",
+      "cōnfiteor: laudant illa, sed ista legunt",
+      "\"they praise those, but they read these\" — the book everyone actually reads",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "iv-89-1",
+     "cite": "Mart. IV 89, 1",
+     "cells": [
+      "IV",
+      "89, 1",
+      "ōhē, jam satis est, ōhē, libelle",
+      "\"whoa, that's enough now, little book!\" — end of story-time",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "vesper"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber V"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "v-20-1-2",
+     "cite": "Mart. V 20, 1–2",
+     "cells": [
+      "V",
+      "20, 1–2",
+      "sī tēcum mihi, cāre Mārtiālis, sēcūrīs liceat fruī diēbus",
+      "\"if I could enjoy carefree days with you, dear friend\" (substitute the name)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "v-20-8-10",
+     "cite": "Mart. V 20, 8–10",
+     "cells": [
+      "V",
+      "20, 8–10",
+      "sed gestātiō, fābulae, libellī, campus, porticus, umbra, Virgō, thermae, haec essent loca semper, hī labōrēs",
+      "the ideal day as a list: a drive, stories, books, the park, the arcade, shade, the Aqua Virgo pool, the baths",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "v-20-14",
+     "cite": "Mart. V 20, 14",
+     "cells": [
+      "V",
+      "20, 14",
+      "quisquam vīvere cum sciat, morātur?",
+      "\"who that knows how to live would hang about?\" — let's go now",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "v-34-2",
+     "cite": "Mart. V 34, 2",
+     "cells": [
+      "V",
+      "34, 2",
+      "ōscula … dēliciāsque meās",
+      "\"my kisses and my darling\": from the epitaph for the little girl Erotion, as Martial commends her to the dead; to a living child, in our own words: *ōscula dēliciaeque meae!*",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "v-34-7-8",
+     "cite": "Mart. V 34, 7–8",
+     "cells": [
+      "V",
+      "34, 7–8",
+      "lūdat lascīva … et nōmen blaesō garriat ōre meum",
+      "\"let her play, frisky, and prattle my name with lisping mouth\": from the epitaph for the little girl Erotion, a prayer that she may play among the dead",
+      ""
+     ],
+     "occ": [
+      "ludus",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "v-37-1-3",
+     "cite": "Mart. V 37, 1–3",
+     "cells": [
+      "V",
+      "37, 1–3",
+      "puella senibus dulcior mihi cycnīs, agnō Galaesī mollior Phalantīnī, conchā Lucrīnī dēlicātior stāgnī",
+      "\"sweeter to me than old swans, softer than a lamb of Galaesus, daintier than a Lucrine shell\": from Martial's lament for the little girl Erotion, who died at five (*puer … dulcior* to a boy)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "v-37-9-10",
+     "cite": "Mart. V 37, 9–10",
+     "cells": [
+      "V",
+      "37, 9–10",
+      "frāgrāvit ōre quod rosārium Paestī, quod Atticārum prīma mella cērārum",
+      "the child's breath \"smelt of a rose garden of Paestum, of the first honey from Attic combs\": from Martial's lament for the little girl Erotion, who died at five",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "v-37-17",
+     "cite": "Mart. V 37, 17",
+     "cells": [
+      "V",
+      "37, 17",
+      "nostrōs amōrēs gaudiumque lūsūsque",
+      "\"my love, my joy, my playmate\": from Martial's lament for the little girl Erotion, who died at five",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "v-58-1-2",
+     "cite": "Mart. V 58, 1–2",
+     "cells": [
+      "V",
+      "58, 1–2",
+      "crās tē vīctūrum, crās dīcis, Postume, semper: dīc mihi, crās istud, Postume, quandō venit?",
+      "answering *crās!*: \"'tomorrow,' you always say — tell me, when does this tomorrow come?\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "v-78-1-2",
+     "cite": "Mart. V 78, 1–2",
+     "cells": [
+      "V",
+      "78, 1–2",
+      "sī trīstī domicēniō labōrās, Torānī, potes ēsurīre mēcum",
+      "the invitation: \"if you dread a gloomy dinner at home, come and go hungry with me\"",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "v-78-4-5",
+     "cite": "Mart. V 78, 4–5",
+     "cells": [
+      "V",
+      "78, 4–5",
+      "vīlēs Cappadocae gravēsque porrī, dīvīsīs cybium latēbit ōvīs",
+      "starters: cheap Cappadocian lettuce, strong leeks, tuna hidden under sliced eggs",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "v-78-6-8",
+     "cite": "Mart. V 78, 6–8",
+     "cells": [
+      "V",
+      "78, 6–8",
+      "pōnētur digitīs tenendus ūnctīs nigrā cōliculus virēns patellā, algentem modo quī relīquit hortum",
+      "finger food: \"a green cabbage sprout on a black dish, held in oily fingers, just come from the frosty garden\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "v-78-9-10",
+     "cite": "Mart. V 78, 9–10",
+     "cells": [
+      "V",
+      "78, 9–10",
+      "et pultem niveam premēns botellus, et pallēns faba cum rubente lārdō",
+      "sausage on snow-white polenta, pale beans with red bacon",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "v-78-11-15",
+     "cite": "Mart. V 78, 11–15",
+     "cells": [
+      "V",
+      "78, 11–15",
+      "mēnsae mūnera sī volēs secundae, marcentēs tibi porrigentur ūvae et nōmen pira quae ferunt Syrōrum, et quās docta Neāpolis creāvit, lentō castaneae vapōre tostae",
+      "dessert: raisins, \"Syrian\" pears, and chestnuts slow-roasted the Naples way",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "v-78-19-21",
+     "cite": "Mart. V 78, 19–21",
+     "cells": [
+      "V",
+      "78, 19–21",
+      "succurrent tibi nōbilēs olīvae, Pīcēnī modo quās tulēre rāmī, et fervēns cicer et tepēns lupīnus",
+      "snacks: fine olives just off the branch, hot chickpeas, warm lupins",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "v-78-22",
+     "cite": "Mart. V 78, 22",
+     "cells": [
+      "V",
+      "78, 22",
+      "parva est cēnula — quis potest negāre?",
+      "\"it's a little supper — who can deny it?\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "v-84-1-2",
+     "cite": "Mart. V 84, 1–2",
+     "cells": [
+      "V",
+      "84, 1–2",
+      "jam trīstis nucibus puer relictīs clāmōsō revocātur ā magistrō",
+      "holidays over: \"the sad boy leaves his nuts and is called back by the shouting teacher\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber VI"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "vi-15-1-2",
+     "cite": "Mart. VI 15, 1–2",
+     "cells": [
+      "VI",
+      "15, 1–2",
+      "dum Phaethontēa formīca vagātur in umbrā, inplicuit tenuem sūcina gutta feram",
+      "an ant in amber: \"while it wandered in the poplar shade, a drop of amber caught the tiny beast\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "vi-30-2",
+     "cite": "Mart. VI 30, 2",
+     "cells": [
+      "VI",
+      "30, 2",
+      "sūme, tolle, dōnō",
+      "handing over a present: \"take it, it's yours, I'm giving it\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "vi-70-15",
+     "cite": "Mart. VI 70, 15",
+     "cells": [
+      "VI",
+      "70, 15",
+      "nōn est vīvere, sed valēre vīta est",
+      "\"life is not being alive but being well\". This is the actual line; the popular *vīta nōn est vīvere sed valēre* is a rearrangement. For get-well wishes",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber VII"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "vii-31-1-5",
+     "cite": "Mart. VII 31, 1–5",
+     "cells": [
+      "VII",
+      "31, 1–5",
+      "raucae chortis avēs et ōva mātrum et flāvās mediō vapōre Chīās et fētum querulae rudem capellae nec jam frīgoribus parēs olīvās et cānum gelidīs holus pruīnīs",
+      "a basket from the farm: hens and their eggs, golden figs, a bleating kid, olives, greens white with frost",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "vii-33-4",
+     "cite": "Mart. VII 33, 4",
+     "cells": [
+      "VII",
+      "33, 4",
+      "collige, Cinna, togam; calceus ecce perit",
+      "\"hitch up your clothes — look, your shoe's getting ruined!\" (substitute the name) — puddles",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "vii-36-5-6",
+     "cite": "Mart. VII 36, 5–6",
+     "cells": [
+      "VII",
+      "36, 5–6",
+      "horridus, ecce, sonat Boreae strīdōre December: Stella, tegis vīllam, nōn tegis agricolam",
+      "the north wind howls: \"you've roofed the house, but not the farmer\" — tiles on, now a coat",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "vii-91-1-2",
+     "cite": "Mart. VII 91, 1–2",
+     "cells": [
+      "VII",
+      "91, 1–2",
+      "dē nostrō, fācunde, tibi, Juvenālis, agellō Sāturnāliciās mittimus, ecce, nucēs",
+      "sending nuts from our own plot (substitute the name)",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "hortus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber VIII"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "viii-67-5-6",
+     "cite": "Mart. VIII 67, 5–6",
+     "cells": [
+      "VIII",
+      "67, 5–6",
+      "curre, age, et inlōtōs revocā, Calliste, ministrōs; sternantur lectī: Caeciliāne, sedē",
+      "guests at the door: \"run, quick, call the helpers back unwashed; lay the couches; do sit down!\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "viii-67-7-8",
+     "cite": "Mart. VIII 67, 7–8",
+     "cells": [
+      "VIII",
+      "67, 7–8",
+      "caldam poscis aquam: nōndum mihi frīgida vēnit; alget adhūc nūdō clūsa culīna focō",
+      "\"you want hot water? the cold hasn't even come; the kitchen's still shut and cold, the fire not laid\"",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "viii-67-9-10",
+     "cite": "Mart. VIII 67, 9–10",
+     "cells": [
+      "VIII",
+      "67, 9–10",
+      "māne venī potius; … ut jantēs, sērō, Caeciliāne, venīs",
+      "\"come in the morning instead: for breakfast you're late\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "mane"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber IX"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ix-68-3",
+     "cite": "Mart. IX 68, 3",
+     "cells": [
+      "IX",
+      "68, 3",
+      "nōndum cristātī rūpēre silentia gallī",
+      "\"the crested cocks haven't yet broken the silence\" — too early to get up",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "animalia"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber X"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "x-23-7-8",
+     "cite": "Mart. X 23, 7–8",
+     "cells": [
+      "X",
+      "23, 7–8",
+      "ampliat aetātis spatium sibi vir bonus: hoc est vīvere bis, vītā posse priōre fruī",
+      "looking at trip photos: \"to enjoy the life you've had is to live twice\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "x-37-4",
+     "cite": "Mart. X 37, 4",
+     "cells": [
+      "X",
+      "37, 4",
+      "Callaicum mandās sīquid ad Ōceanum",
+      "before a journey to the Atlantic coast: \"anything you want taken to the Galician Ocean?\" (Maternus is off to north-west Iberia)",
+      ""
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "x-37-17-19",
+     "cite": "Mart. X 37, 17–19",
+     "cells": [
+      "X",
+      "37, 17–19",
+      "dum loquor, ecce redit sportā piscātor inānī, vēnātor captā maele superbus adest: omnis ab urbānō venit ad mare cēna macellō",
+      "at the seaside: \"as I speak, the fisherman's back with an empty basket… the whole seaside dinner comes from the town market\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "x-47-1-2",
+     "cite": "Mart. X 47, 1–2",
+     "cells": [
+      "X",
+      "47, 1–2",
+      "vītam quae faciant beātiōrem, jūcundissime Mārtiālis, haec sunt:",
+      "the creed opens: \"the things that make life happier, dearest friend, are these:\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "x-47-3-4",
+     "cite": "Mart. X 47, 3–4",
+     "cells": [
+      "X",
+      "47, 3–4",
+      "rēs nōn parta labōre, sed relicta; nōn ingrātus ager, focus perennis",
+      "means inherited, not toiled for; land that repays you; a hearth always lit (*focus perennis* for a new house)",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "x-47-5-6",
+     "cite": "Mart. X 47, 5–6",
+     "cells": [
+      "X",
+      "47, 5–6",
+      "līs numquam, toga rāra, mēns quiēta; vīrēs ingenuae, salūbre corpus",
+      "no lawsuits, few formal clothes, a quiet mind; natural strength, a healthy body",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "x-47-7-8",
+     "cite": "Mart. X 47, 7–8",
+     "cells": [
+      "X",
+      "47, 7–8",
+      "prūdēns simplicitās, parēs amīcī; convīctus facilis, sine arte mēnsa",
+      "wise simplicity, friends of your own kind; easy company, a table without fuss",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "x-47-9-10",
+     "cite": "Mart. X 47, 9–10",
+     "cells": [
+      "X",
+      "47, 9–10",
+      "nox nōn ēbria, sed solūta cūrīs; nōn trīstis torus, et tamen pudīcus",
+      "a night not drunk but free of cares; a cheerful, chaste marriage-bed",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "x-47-11",
+     "cite": "Mart. X 47, 11",
+     "cells": [
+      "X",
+      "47, 11",
+      "somnus, quī faciat brevēs tenebrās",
+      "goodnight: \"sleep that makes the dark short\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "x-47-12-13",
+     "cite": "Mart. X 47, 12–13",
+     "cells": [
+      "X",
+      "47, 12–13",
+      "quod sīs, esse velīs nihilque mālīs; summum nec metuās diem nec optēs",
+      "\"want to be what you are and prefer nothing else; neither fear your last day nor long for it\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "x-48-5-6",
+     "cite": "Mart. X 48, 5–6",
+     "cells": [
+      "X",
+      "48, 5–6",
+      "Stella, Nepōs, Canī, Ceriālis, Flacce, venītis? septem sigma capit, sex sumus, adde Lupum",
+      "counting guests: \"are you all coming? the couch takes seven, we're six — add Lupus\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "x-48-7-9",
+     "cite": "Mart. X 48, 7–9",
+     "cells": [
+      "X",
+      "48, 7–9",
+      "exonerātūrās ventrem mihi vīlica malvās adtulit et variās, quās habet hortus, opēs, in quibus est lactūca sedēns et tōnsile porrum",
+      "from the garden: mallows (good for the bowels), all its riches, squat lettuce, and cut leeks",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "x-48-11-12",
+     "cite": "Mart. X 48, 11–12",
+     "cells": [
+      "X",
+      "48, 11–12",
+      "secta corōnābunt rūtātōs ōva lacertōs, et madidum thynnī dē sale sūmen erit",
+      "sliced eggs will crown mackerel dressed with rue; there'll be tuna belly from the brine",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "x-48-13-18",
+     "cite": "Mart. X 48, 13–18",
+     "cells": [
+      "X",
+      "48, 13–18",
+      "gustus in hīs; ūna pōnētur cēnula mēnsā, haedus, … et quae nōn egeant ferrō strūctōris ofellae, et faba fabrōrum prōtotomīque rudēs; pullus ad haec cēnīsque tribus jam perna superstes addētur. saturīs mītia pōma dabō",
+      "main course on one table: kid, meatballs that need no carver's knife, workman's beans, fresh sprouts, a chicken, a ham that has survived three dinners; soft fruit for the full",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "x-48-21-22",
+     "cite": "Mart. X 48, 21–22",
+     "cells": [
+      "X",
+      "48, 21–22",
+      "accēdent sine felle jocī nec māne timenda lībertās et nīl quod tacuisse velīs",
+      "\"jokes without bile, nothing to fear in the morning, nothing you'll wish unsaid\"",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "x-51-3",
+     "cite": "Mart. X 51, 3",
+     "cells": [
+      "X",
+      "51, 3",
+      "rīdet ager, vestītur humus, vestītur et arbor",
+      "spring: \"the field laughs, the ground puts on clothes, and the tree too\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "x-51-16",
+     "cite": "Mart. X 51, 16",
+     "cells": [
+      "X",
+      "51, 16",
+      "quae tua sunt, tibi habē: quae mea, redde mihi",
+      "sharing toys: \"keep what's yours; give me back what's mine\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "x-62-12",
+     "cite": "Mart. X 62, 12",
+     "cells": [
+      "X",
+      "62, 12",
+      "aestāte puerī sī valent, satis discunt",
+      "the holiday rule: \"in summer, if children are healthy, they've learned enough\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "x-94-3-6",
+     "cite": "Mart. X 94, 3–6",
+     "cells": [
+      "X",
+      "94, 3–6",
+      "sed Nōmentānā sēcūrus germinat hortus arbore, nec fūrem plumbea māla timent. … mittimus autumnī cērea pōma meī",
+      "apples as a gift: \"my garden grows without fear, my leaden apples fear no thief… I send you the waxen fruit of my autumn\" (he bought them in town)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber XI"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "xi-18-1-2",
+     "cite": "Mart. XI 18, 1–2",
+     "cells": [
+      "XI",
+      "18, 1–2",
+      "dōnāstī, Lupe, rūs sub urbe nōbīs; sed rūs est mihi majus in fenestrā",
+      "the tiny gift-farm: \"you gave me a farm outside town — but I've a bigger farm in my window-box\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xi-18-25-27",
+     "cite": "Mart. XI 18, 25–27",
+     "cells": [
+      "XI",
+      "18, 25–27",
+      "errāstī, Lupe, littera sed ūnā: nam quō tempore praedium dedistī, māllem tū mihi prandium dedissēs",
+      "the pun *praedium/prandium*: \"one letter wrong — I'd rather you'd given me lunch\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xi-31-1-11",
+     "cite": "Mart. XI 31, 1 + 11",
+     "cells": [
+      "XI",
+      "31, 1 + 11",
+      "Atreus Caecilius cucurbitārum … hinc exit varium cocō minūtal",
+      "the gourd-butcher who makes every course out of one courgette: \"from it the cook makes a mixed hash\"",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xi-35-4",
+     "cite": "Mart. XI 35, 4",
+     "cells": [
+      "XI",
+      "35, 4",
+      "sōlus cēnō, Fabulle, nōn libenter",
+      "\"I don't like eating alone\" — come and sit with me",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "xi-39-1-2",
+     "cite": "Mart. XI 39, 1–2",
+     "cells": [
+      "XI",
+      "39, 1–2",
+      "cūnārum fuerās mōtor, Charidēme, meārum et puerī custōs assiduusque comes",
+      "to a nanny or grandfather: \"you rocked my cradle, guarded the boy, were always at his side\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xi-52-1-3",
+     "cite": "Mart. XI 52, 1–3",
+     "cells": [
+      "XI",
+      "52, 1–3",
+      "cēnābis bellē, Jūlī Ceriālis, apud mē; condiciō est melior sī tibi nūlla, venī. octāvam poteris servāre; lavābimur ūnā",
+      "the invitation: \"you'll dine nicely at mine; if you've no better offer, come. Be there at the eighth hour; we'll bathe together\"",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xi-52-5-6",
+     "cite": "Mart. XI 52, 5–6",
+     "cells": [
+      "XI",
+      "52, 5–6",
+      "prīma tibi dabitur ventrī lactūca movendō ūtilis, et porrīs fīla resecta suīs",
+      "first course: lettuce, good for the bowels, and leek-threads cut from the heads",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xi-52-7-8",
+     "cite": "Mart. XI 52, 7–8",
+     "cells": [
+      "XI",
+      "52, 7–8",
+      "mox vetus et tenuī major cordȳla lacertō, sed quam cum rūtae frondibus ōva tegant",
+      "then young tuna bigger than a small mackerel, covered with eggs and rue",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xi-52-9-11",
+     "cite": "Mart. XI 52, 9–11",
+     "cells": [
+      "XI",
+      "52, 9–11",
+      "altera nōn deerunt lēnī versāta favillā, et Vēlābrēnsī massa coācta focō, et quae Pīcēnum sēnsērunt frīgus olīvae",
+      "more eggs, turned in gentle embers; cheese smoked on a Velabrum hearth; olives that felt the Picene frost",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xi-52-12",
+     "cite": "Mart. XI 52, 12",
+     "cells": [
+      "XI",
+      "52, 12",
+      "haec satis in gustū. cētera nōsse cupis?",
+      "the menu-tease: \"that's enough for starters. Want to know the rest?\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xi-52-16",
+     "cite": "Mart. XI 52, 16",
+     "cells": [
+      "XI",
+      "52, 16",
+      "plūs ego polliceor: nīl recitābō tibi",
+      "\"I promise more: I won't read you a thing\"",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "schola"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber XII"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "xii-18-13-14",
+     "cite": "Mart. XII 18, 13–14",
+     "cells": [
+      "XII",
+      "18, 13–14",
+      "ingentī fruor inprobōque somnō, quem nec tertia saepe rumpit hōra",
+      "a lie-in: \"I enjoy a huge, shameless sleep that often not even the third hour breaks\"",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xii-28-1",
+     "cite": "Mart. XII 28, 1",
+     "cells": [
+      "XII",
+      "28, 1",
+      "Hermogenēs tantus mappārum … fūr est",
+      "the napkin thief: \"Hermogenes is such a thief of napkins…\" (al. 29)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xii-31-9-10",
+     "cite": "Mart. XII 31, 9–10",
+     "cells": [
+      "XII",
+      "31, 9–10",
+      "sī mihi Nausicaa patriōs concēderet hortōs, Alcinoō possem dīcere \"mālō meōs\"",
+      "one's own garden: \"if Nausicaa offered me her father's gardens, I could tell Alcinous: 'I prefer mine'\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xii-46-1-2",
+     "cite": "Mart. XII 46, 1–2",
+     "cells": [
+      "XII",
+      "46, 1–2",
+      "difficilis facilis, jūcundus acerbus es īdem: nec tēcum possum vīvere, nec sine tē",
+      "to a toddler: \"difficult and easy, sweet and sour all at once: I can't live with you, or without you\" (al. 47)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "xii-57-21",
+     "cite": "Mart. XII 57, 21",
+     "cells": [
+      "XII",
+      "57, 21",
+      "et rūs in urbe est",
+      "\"a country house in the city\" — the tag",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "xii-57-28",
+     "cite": "Mart. XII 57, 28",
+     "cells": [
+      "XII",
+      "57, 28",
+      "dormīre quotiēns libuit, īmus ad vīllam",
+      "\"whenever we want to sleep, we go to the country house\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xii-92-4",
+     "cite": "Mart. XII 92, 4",
+     "cells": [
+      "XII",
+      "92, 4",
+      "dīc mihi, sī fīās tū leō, quālis eris?",
+      "the game: \"tell me, if you turned into a lion, what kind would you be?\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animalia"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber XIII — Xenia"
+  },
+  {
+   "type": "prose",
+   "md": "Each tag is given with its lemma (in bold in the Use column), which is the vocabulary word."
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "xiii-3-8",
+     "cite": "Mart. XIII 3, 8",
+     "cells": [
+      "XIII",
+      "3, 8",
+      "praetereās, sī quid nōn facit ad stomachum",
+      "from the preface: \"skip anything that doesn't suit your stomach\" — the picky eater's licence",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "xiii-5-1-2",
+     "cite": "Mart. XIII 5, 1–2",
+     "cells": [
+      "XIII",
+      "5, 1–2",
+      "cērea quae patulō lūcet fīcēdula lumbō, cum tibi sorte datur, sī sapis, adde piper",
+      "**Piper.** \"if you've any sense, add pepper\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-14-1-2",
+     "cite": "Mart. XIII 14, 1–2",
+     "cells": [
+      "XIII",
+      "14, 1–2",
+      "clūdere quae cēnās lactūca solēbat avōrum, dīc mihi, cūr nostrās inchoat illa dapēs?",
+      "**Lactūcae.** salad first or last? \"lettuce used to end our grandfathers' dinners — why does it start ours?\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiii-17-1-2",
+     "cite": "Mart. XIII 17, 1–2",
+     "cells": [
+      "XIII",
+      "17, 1–2",
+      "nē tibi pallentēs moveant fastīdia caulēs, nitrāta viridis brassica fīat aquā",
+      "**Fascis cōliculī.** a kitchen tip: \"so pale stalks don't put you off, make the cabbage green in soda water\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-18-1-2",
+     "cite": "Mart. XIII 18, 1–2",
+     "cells": [
+      "XIII",
+      "18, 1–2",
+      "fīla Tarentīnī graviter redolentia porrī ēdistī quotiēns, ōscula clūsa datō",
+      "**Porrī sectīvī.** \"whenever you've eaten strong-smelling leeks, give kisses with your mouth shut\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiii-22-1-2",
+     "cite": "Mart. XIII 22, 1–2",
+     "cells": [
+      "XIII",
+      "22, 1–2",
+      "nōn habilis cyathīs et inūtilis ūva Lyaeō, sed nōn pōtantī mē tibi nectar erō",
+      "**Ūvae dūracinae.** eating grapes: \"no use for wine, but to someone who doesn't drink, I'll be nectar\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-23-1-2",
+     "cite": "Mart. XIII 23, 1–2",
+     "cells": [
+      "XIII",
+      "23, 1–2",
+      "Chīa senī similis Bacchō, quem Sētia mīsit, ipsa merum sēcum portat et ipsa salem",
+      "**Fīcūs Chīae.** figs: \"she brings her own wine and her own salt\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-24-1-2",
+     "cite": "Mart. XIII 24, 1–2",
+     "cells": [
+      "XIII",
+      "24, 1–2",
+      "sī tibi Cecropiō saturāta Cydōnea melle pōnentur, dīcās: \"haec melimēla placent\"",
+      "**Cydōnea.** quinces soaked in honey: \"you'll say, 'these honey-apples are lovely'\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-25-1-2",
+     "cite": "Mart. XIII 25, 1–2",
+     "cells": [
+      "XIII",
+      "25, 1–2",
+      "pōma sumus Cybelēs: procul hinc discēde, viātor, nē cadat in miserum nostra ruīna caput",
+      "**Nucēs pīneae.** under the pines: \"we're Cybele's fruit — keep away, traveller, or we'll fall on your poor head\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiii-30-1-2",
+     "cite": "Mart. XIII 30, 1–2",
+     "cells": [
+      "XIII",
+      "30, 1–2",
+      "cāseus Etruscae signātus imāgine Lūnae praestābit puerīs prandia mīlle tuīs",
+      "**Cāseus Lūnēnsis.** a big wheel of cheese \"stamped with the moon, a thousand lunches for your children\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-31-1-2",
+     "cite": "Mart. XIII 31, 1–2",
+     "cells": [
+      "XIII",
+      "31, 1–2",
+      "sī sine carne volēs jentācula sūmere frūgī, haec tibi Vestīnō dē grege massa venit",
+      "**Cāseus Vestīnus.** breakfast: \"if you want a plain breakfast without meat, here's a cheese from a Vestine flock\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "mane"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-35-1-2",
+     "cite": "Mart. XIII 35, 1–2",
+     "cells": [
+      "XIII",
+      "35, 1–2",
+      "fīlia Pīcēnae veniō Lūcānica porcae: pultibus hinc niveīs grāta corōna datur",
+      "**Lūcānicae.** sausage: \"a daughter of a Picene sow: from me a welcome ring for snow-white polenta\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-36-1-2",
+     "cite": "Mart. XIII 36, 1–2",
+     "cells": [
+      "XIII",
+      "36, 1–2",
+      "haec quae Pīcēnīs venit subducta trapētīs inchoat atque eadem fīnit olīva dapēs",
+      "**Cistella olīvārum.** \"the olive starts the meal, and the same olive ends it\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiii-40-1-2",
+     "cite": "Mart. XIII 40, 1–2",
+     "cells": [
+      "XIII",
+      "40, 1–2",
+      "candida sī croceōs circumfluit unda vitellōs, Hesperius scombrī temperet ōva liquor",
+      "**Ōva.** cooking eggs: \"when the white flows round the saffron yolks, season with fish sauce\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-47-1-2",
+     "cite": "Mart. XIII 47, 1–2",
+     "cells": [
+      "XIII",
+      "47, 1–2",
+      "Pīcentīna Cerēs niveō sīc nectare crēscit ut levis acceptā spongea turget aquā",
+      "**Pānēs Pīcentīnī.** bread dipped in milk \"swells like a light sponge that's taken in water\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-52-1-2",
+     "cite": "Mart. XIII 52, 1–2",
+     "cells": [
+      "XIII",
+      "52, 1–2",
+      "tōta quidem pōnātur anas, sed pectore tantum et cervīce sapit: cētera redde cocō",
+      "**Anatēs.** carving: \"serve the whole duck, but only breast and neck taste good: give the rest back to the cook\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-53-1-2",
+     "cite": "Mart. XIII 53, 1–2",
+     "cells": [
+      "XIII",
+      "53, 1–2",
+      "cum pinguis mihi turtur erit, lactūca, valēbis; et cocleās tibi habē. perdere nōlō famem",
+      "**Turturēs.** \"when I've a fat dove, goodbye lettuce; keep your snails. I won't waste my appetite\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-55-1",
+     "cite": "Mart. XIII 55, 1",
+     "cells": [
+      "XIII",
+      "55, 1",
+      "musteus est: properā, cārōs nec differ amīcōs",
+      "**Petasō.** \"it's fresh — hurry, don't keep your friends waiting\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiii-58-1-2",
+     "cite": "Mart. XIII 58, 1–2",
+     "cells": [
+      "XIII",
+      "58, 1–2",
+      "aspice quam tumeat magnō jecur ānsere majus! mīrātus dīcēs: \"hoc, rogō, crēvit ubi?\"",
+      "**Jecur ānserīnum.** \"look how it swells, bigger than a big goose! You'll gasp: 'where, I ask you, did this grow?'\" — any giant vegetable",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-59-1-2",
+     "cite": "Mart. XIII 59, 1–2",
+     "cells": [
+      "XIII",
+      "59, 1–2",
+      "tōta mihi dormītur hiems et pinguior illō tempore sum quō mē nīl nisi somnus alit",
+      "**Glīrēs.** the dormouse, at bedtime: \"I sleep all winter, and I'm fattest when only sleep feeds me\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiii-79-1-2",
+     "cite": "Mart. XIII 79, 1–2",
+     "cells": [
+      "XIII",
+      "79, 1–2",
+      "spīrat in advectō, sed jam piger, aequore mullus; languēscit. vīvum dā mare: fortis erit",
+      "**Mullī vīvī.** at the fish market or aquarium: \"the mullet is flagging — give it live sea and it'll be strong\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-81-1-2",
+     "cite": "Mart. XIII 81, 1–2",
+     "cells": [
+      "XIII",
+      "81, 1–2",
+      "quamvīs lāta gerat patella rhombum, rhombus lātior est tamen patellā",
+      "**Rhombī.** \"however wide the dish, the turbot's wider\" — any food too big for its plate",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiii-86-1-2",
+     "cite": "Mart. XIII 86, 1–2",
+     "cells": [
+      "XIII",
+      "86, 1–2",
+      "iste licet digitōs testūdine pungat acūtā, cortice dēpositā mollis echīnus erit",
+      "**Echīnī.** at the beach: \"it pricks your fingers with its sharp shell, but once the shell is off, the urchin's soft\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-98-1-2",
+     "cite": "Mart. XIII 98, 1–2",
+     "cells": [
+      "XIII",
+      "98, 1–2",
+      "pendentem summā capream dē rūpe vidēbis: cāsūram spērēs; dēspicit illa canēs",
+      "**Caprea.** on the mountain: \"you'll see the goat hanging from the top of a cliff; you'd expect it to fall — it looks down on the dogs\" (al. 99)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiii-99-1",
+     "cite": "Mart. XIII 99, 1",
+     "cells": [
+      "XIII",
+      "99, 1",
+      "dēlicium parvō dōnābis dorcada nātō",
+      "**Dorcas.** \"you'll give a gazelle to your little son as his pet\" (al. 98)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiii-104-1-2",
+     "cite": "Mart. XIII 104, 1–2",
+     "cells": [
+      "XIII",
+      "104, 1–2",
+      "hoc tibi Thēsēī populātrīx mīsit Hymēttī Pallados ā silvīs nōbile nectar apis",
+      "**Mel Atticum.** honey: \"the bee that raids Hymettus sent you this noble nectar from Athena's woods\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "animalia"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber XIV — Apophoreta"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Lib.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "xiv-7-1-2",
+     "cite": "Mart. XIV 7, 1–2",
+     "cells": [
+      "XIV",
+      "7, 1–2",
+      "esse putā cērās, licet haec membrāna vocētur: dēlēbis, quotiēns scrīpta novāre volēs",
+      "**Pugillārēs membrāneī.** the wipe-clean board: \"think of it as wax, though it's called parchment: rub out whenever you want to write anew\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-17-1-2",
+     "cite": "Mart. XIV 17, 1–2",
+     "cells": [
+      "XIV",
+      "17, 1–2",
+      "hāc mihi bis sēnō numerātur tessera pūnctō; calculus hāc geminō discolor hoste perit",
+      "**Tabula lūsōria.** board games: \"here the die counts to twice six; here a counter dies between two enemies\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-19-1-2",
+     "cite": "Mart. XIV 19, 1–2",
+     "cells": [
+      "XIV",
+      "19, 1–2",
+      "ālea parva nucēs et nōn damnōsa vidētur; saepe tamen puerīs abstulit illa natīs",
+      "**Nucēs.** playing with nuts: \"a small, harmless game, you'd think — yet it has often cost boys their bottoms\" (i.e. a spanking; *natīs* = *natēs*)",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiv-21-1-2",
+     "cite": "Mart. XIV 21, 1–2",
+     "cells": [
+      "XIV",
+      "21, 1–2",
+      "haec tibi erunt armāta suō graphiāria ferrō: sī puerō dōnēs, nōn leve mūnus erit",
+      "**Graphiārium.** a pencil case: \"give it to a boy and it's no small present\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-31-2",
+     "cite": "Mart. XIV 31, 2",
+     "cells": [
+      "XIV",
+      "31, 2",
+      "hic brevis ingentem comminus ībit aprum",
+      "**Culter vēnātōrius.** a child's knife at a big vegetable: \"this short one will tackle a huge boar up close\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-42-1-2",
+     "cite": "Mart. XIV 42, 1–2",
+     "cells": [
+      "XIV",
+      "42, 1–2",
+      "hic tibi nocturnōs praestābit cēreus ignēs: subducta est puerō namque lucerna tuō",
+      "**Cēreus.** a candle at night: \"for your slave has had his lamp taken away\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-44-1-2",
+     "cite": "Mart. XIV 44, 1–2",
+     "cells": [
+      "XIV",
+      "44, 1–2",
+      "esse vidēs lignum; servās nisi lūmina, fīet dē candēlābrō magna lucerna tibi",
+      "**Candēlābrum ligneum.** fire safety: \"it's wood, you see; watch the flame or your candlestick becomes one big lamp\"",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-46-1-2",
+     "cite": "Mart. XIV 46, 1–2",
+     "cells": [
+      "XIV",
+      "46, 1–2",
+      "sī mē nōbilibus scīs expulsāre sinistrīs, sum tua. tū nescīs? rūstice, redde pilam",
+      "**Pila trigōnālis.** \"if you can hit me with a fine left hand, I'm yours. You can't? Give the ball back, bumpkin!\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiv-47-1-2",
+     "cite": "Mart. XIV 47, 1–2",
+     "cells": [
+      "XIV",
+      "47, 1–2",
+      "īte procul, juvenēs: mītis mihi convenit aetās: folle decet puerōs lūdere, folle senēs",
+      "**Follis.** the soft ball: \"off you go, young men: I suit a gentle age — boys play with the soft ball, and grandfathers\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiv-54-1-2",
+     "cite": "Mart. XIV 54, 1–2",
+     "cells": [
+      "XIV",
+      "54, 1–2",
+      "sī quis plōrātor collō tibi vernula pendet, haec quatiat tenerā garrula sīstra manū",
+      "**Crepitacillum.** a rattle: \"if a little crier hangs on your neck, let him shake this chattering rattle in his soft hand\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiv-65-1-2",
+     "cite": "Mart. XIV 65, 1–2",
+     "cells": [
+      "XIV",
+      "65, 1–2",
+      "dēfuerit sī forte puer soleāsque libēbit sūmere, prō puerō pēs erit ipse sibi",
+      "**Soleae lānātae.** woolly slippers: \"if your slave (*puer*) happens to be away and you want your slippers, your foot will be its own slave\"",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-73-1-2",
+     "cite": "Mart. XIV 73, 1–2",
+     "cells": [
+      "XIV",
+      "73, 1–2",
+      "psittacus ā vōbīs aliōrum nōmina discam: hoc didicī per mē dīcere \"Caesar, havē\"",
+      "**Psittacus.** the parrot: \"I'll learn others' names from you; this I learned by myself: 'Hail, Caesar'\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiv-76-1-2",
+     "cite": "Mart. XIV 76, 1–2",
+     "cells": [
+      "XIV",
+      "76, 1–2",
+      "pīca loquāx certā dominum tē vōce salūtō: sī mē nōn videās, esse negābis avem",
+      "**Pīca.** the magpie: \"if you didn't see me, you'd say I wasn't a bird\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiv-105-1-2",
+     "cite": "Mart. XIV 105, 1–2",
+     "cells": [
+      "XIV",
+      "105, 1–2",
+      "frīgida nōn deerit, nōn deerit calda petentī. sed tū mōrōsa lūdere parce sitī",
+      "**Urceolī ministrātōriī.** the water jugs: \"cold won't be lacking, nor hot, if you ask; but don't play games with a fussy thirst\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-111-1-2",
+     "cite": "Mart. XIV 111, 1–2",
+     "cells": [
+      "XIV",
+      "111, 1–2",
+      "frangere dum metuis, frangēs crystallina: peccant sēcūrae nimium sollicitaeque manūs",
+      "**Crystallina.** glassware: \"fearing to break it, you'll break it: too-careless hands slip, and too-anxious ones\"",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiv-121-1-2",
+     "cite": "Mart. XIV 121, 1–2",
+     "cells": [
+      "XIV",
+      "121, 1–2",
+      "sum cocleīs habilis, sed nec minus ūtilis ōvīs. numquid scīs, potius cūr cocleāre vocer?",
+      "**Coclearia.** the spoon: \"good for snails, just as useful for eggs — do you know why I'm called a *cocleāre* instead?\" (from *coclea*, \"snail\")",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiv-139-1-2",
+     "cite": "Mart. XIV 139, 1–2",
+     "cells": [
+      "XIV",
+      "139, 1–2",
+      "nōbilius villōsa tegant tibi lintea citrum: orbibus in nostrīs circulus esse potest",
+      "**Mantēle.** napkin/tablecloth: \"let fluffy linen cover your fine citron-wood; on my tables a ring can stay\" (al. 138)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-144-1-2",
+     "cite": "Mart. XIV 144, 1–2",
+     "cells": [
+      "XIV",
+      "144, 1–2",
+      "haec tibi sorte datur tergendīs spongia mēnsīs ūtilis, expressō cum levis imbre tumet",
+      "**Spongia.** wiping the table: \"a sponge, useful for tables, when squeezed out it swells light\"",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-146-1-2",
+     "cite": "Mart. XIV 146, 1–2",
+     "cells": [
+      "XIV",
+      "146, 1–2",
+      "tingue caput Cosmī foliō, cervīcal olēbit: perdidit unguentum cum coma, plūma tenet",
+      "**Cervīcal.** the pillow: \"the hair has lost the scent, the feathers keep it\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-161-1-2",
+     "cite": "Mart. XIV 161, 1–2",
+     "cells": [
+      "XIV",
+      "161, 1–2",
+      "lassus Amyclaeā poteris requiēscere plūmā, interior cycnī quam tibi lāna dedit",
+      "**Plūma.** bedtime: \"tired, you can rest on swan's down\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiv-163-1",
+     "cite": "Mart. XIV 163, 1",
+     "cells": [
+      "XIV",
+      "163, 1",
+      "redde pilam: sonat aes thermārum. lūdere pergis?",
+      "**Tintinnābulum.** \"give back the ball: the bath bell's ringing. Still playing?\" — time for the bath",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "xiv-168-1-2",
+     "cite": "Mart. XIV 168, 1–2",
+     "cells": [
+      "XIV",
+      "168, 1–2",
+      "indūcenda rota est: dās nōbīs ūtile mūnus: iste trochus puerīs, at mihi cantus erit",
+      "**Trochus.** the hoop: \"the wheel needs a tyre: a hoop for boys, and a rim for me\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-172-1-2",
+     "cite": "Mart. XIV 172, 1–2",
+     "cells": [
+      "XIV",
+      "172, 1–2",
+      "ad tē reptantī, puer īnsidiōse, lacertae parce: cupit digitīs illa perīre tuīs",
+      "**Sauroctonos Corinthius.** \"spare the lizard crawling towards you, sneaky boy\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiv-176-2",
+     "cite": "Mart. XIV 176, 2",
+     "cells": [
+      "XIV",
+      "176, 2",
+      "quae tū dērīdēs, haec timet ōra puer",
+      "**Persōna Germāna.** the mask: \"the face you laugh at, a child fears\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiv-198-1-2",
+     "cite": "Mart. XIV 198, 1–2",
+     "cells": [
+      "XIV",
+      "198, 1–2",
+      "dēliciās parvae sī vīs audīre catellae, narrantī brevis est pāgina tōta mihi",
+      "**Catella Gallicāna.** the puppy: \"a whole page is too short for me to tell her tricks\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-218-1-2",
+     "cite": "Mart. XIV 218, 1–2",
+     "cells": [
+      "XIV",
+      "218, 1–2",
+      "dīc quotus et quantī cupiās cēnāre, nec ūnum addiderīs verbum: cēna parāta tibi est",
+      "**Obsōnātor.** the caterer: \"say how many and how much — not a word more: dinner's ready\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-220-1-2",
+     "cite": "Mart. XIV 220, 1–2",
+     "cells": [
+      "XIV",
+      "220, 1–2",
+      "nōn satis est ars sōla cocō: servīre palātum nōlō: cocus dominī dēbet habēre gulam",
+      "**Cocus.** tasting while cooking: \"skill isn't enough: a cook must have his master's palate\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiv-221-1-2",
+     "cite": "Mart. XIV 221, 1–2",
+     "cells": [
+      "XIV",
+      "221, 1–2",
+      "rāra tibi curvā crāticula sūdet ofellā; spūmeus in longā cuspide fūmet aper",
+      "**Crāticula cum veribus.** the grill: \"let the gridiron sizzle with a few chops; let the boar smoke on the long spit\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "xiv-222-1-2",
+     "cite": "Mart. XIV 222, 1–2",
+     "cells": [
+      "XIV",
+      "222, 1–2",
+      "mīlle tibi dulcēs operum manus ista figūrās extruet: huic ūnī parca labōrat apis",
+      "**Pistor dulciārius.** baking biscuits: \"this hand will build you a thousand sweet shapes; for him alone the thrifty bee works\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "xiv-223-1-2",
+     "cite": "Mart. XIV 223, 1–2",
+     "cells": [
+      "XIV",
+      "223, 1–2",
+      "surgite: jam vēndit puerīs jentācula pistor cristātaeque sonant undique lūcis avēs",
+      "**Adipāta.** waking up: \"get up! the baker's already selling the boys breakfast, and the crested birds of dawn are crowing everywhere\"",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The fifteen most useful for daily family speech:"
+  },
+  {
+   "type": "prose",
+   "md": "1. nōn amō tē, Sabidī, nec possum dīcere quārē (I 32, 1)\n2. ōhē, jam satis est, ōhē, libelle (IV 89, 1)\n3. quae tua sunt, tibi habē: quae mea, redde mihi (X 51, 16)\n4. rūstice, redde pilam (XIV 46, 2)\n5. redde pilam: sonat aes thermārum. lūdere pergis? (XIV 163, 1)\n6. surgite: jam vēndit puerīs jentācula pistor (XIV 223, 1)\n7. sūme, tolle, dōnō (VI 30, 2)\n8. curre, age (VIII 67, 5)\n9. māne venī potius (VIII 67, 9)\n10. dīc mihi, crās istud, Postume, quandō venit? (V 58, 2)\n11. dīc mihi, sī fīās tū leō, quālis eris? (XII 92, 4)\n12. nec tēcum possum vīvere, nec sine tē (XII 46, 2)\n13. haec satis in gustū. cētera nōsse cupis? (XI 52, 12)\n14. perdere nōlō famem (XIII 53, 2)\n15. vīve hodiē (I 15, 12)"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dē cibō"
+  },
+  {
+   "type": "prose",
+   "md": "The best twenty-five food tags:"
+  },
+  {
+   "type": "prose",
+   "md": "- cāseus Etruscae signātus imāgine Lūnae praestābit puerīs prandia mīlle tuīs (XIII 30)\n- sī sine carne volēs jentācula sūmere frūgī (XIII 31, 1) — breakfast\n- Pīcentīna Cerēs niveō sīc nectare crēscit ut levis acceptā spongea turget aquā (XIII 47) — bread in milk\n- candida sī croceōs circumfluit unda vitellōs (XIII 40, 1) — a fried egg\n- inchoat atque eadem fīnit olīva dapēs (XIII 36, 2)\n- clūdere quae cēnās lactūca solēbat avōrum, dīc mihi, cūr nostrās inchoat illa dapēs? (XIII 14)\n- nitrāta viridis brassica fīat aquā (XIII 17, 2) — keep the cabbage green\n- ēdistī quotiēns, ōscula clūsa datō (XIII 18, 2) — after leeks\n- sed nōn pōtantī mē tibi nectar erō (XIII 22, 2) — grapes\n- ipsa merum sēcum portat et ipsa salem (XIII 23, 2) — figs\n- haec melimēla placent (XIII 24, 2) — quinces in honey\n- pōma sumus Cybelēs: procul hinc discēde, viātor (XIII 25, 1) — pine nuts\n- pultibus hinc niveīs grāta corōna datur (XIII 35, 2) — sausage on polenta\n- cētera redde cocō (XIII 52, 2)\n- cum pinguis mihi turtur erit, lactūca, valēbis (XIII 53, 1)\n- musteus est: properā, cārōs nec differ amīcōs (XIII 55, 1) — \"come and eat, it's fresh\"\n- hoc, rogō, crēvit ubi? (XIII 58, 2)\n- vīvum dā mare: fortis erit (XIII 79, 2)\n- rhombus lātior est tamen patellā (XIII 81, 2)\n- cortice dēpositā mollis echīnus erit (XIII 86, 2)\n- Pallados ā silvīs nōbile nectar apis (XIII 104, 2) — honey\n- sī sapis, adde piper (XIII 5, 2)\n- sum cocleīs habilis, sed nec minus ūtilis ōvīs (XIV 121, 1) — the spoon\n- rāra tibi curvā crāticula sūdet ofellā (XIV 221, 1) — the grill\n- mīlle tibi dulcēs operum manus ista figūrās extruet (XIV 222, 1–2) — biscuit shapes"
+  }
+ ]
+}

@@ -1,0 +1,4006 @@
+{
+ "slug": "quintilianus",
+ "title": "Locī ex Quīntiliānō — Īnstitūtiō ōrātōria",
+ "rows": 217,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*, like the other collections, but with a different purpose. Most of these lines are not things to say to a child. They are things for a parent to know, to quote to himself, or to act on in the nursery and on walks. Cite as \"(Quīnt. I 1, 4)\" (book, chapter, section) and \"(Quīnt. I pr. 5)\", \"(Quīnt. VI pr. 8)\" for the prefaces."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Quintilian is the theorist of a bilingual house.** The *Īnstitūtiō* is the only full treatise on education that survives from Rome, and it starts where every parent starts: *nātō fīliō pater* (I 1, 1). Quintilian had taught for twenty years. He wrote the work for a friend's small son (*Getae tuō*, I pr. 6) and also, as he says in the preface to Book VI, for his own boy, who died aged nine (VI pr. 1–13). Book I is a handbook for the first years of a bilingual child. It covers the nurses' speech and the parents' speech (I 1, 4–7), the second language started early and the home language allowed to catch up (*neutra alterī officiat*, I 1, 12–14), memory as the gift of the first years, play and praise and a rival to beat (*lūsus hic sit*, I 1, 20), ivory letters to handle, tablets with grooves for the stylus, and a firm rule against beating (I 3, 14–17). It also has the Roman grammarian's view of letters, spelling, and quantity (I 4–7), including the *apex*, Quintilian's word for the long mark (I 7, 2–3), and Cicero's *aiio, Maiia* with double *i* (I 4, 11). Book II has the teacher who takes on a parent's heart. Book X has the reading list, with the judgments every classicist quotes (*lactea ūbertās*, *Sallustiāna brevitās*, *satura quidem tōta nostra est*). Book XI has the art of memory and the remark that a night's sleep fixes what was learned. Book XII has the *vir bonus dīcendī perītus*. Hence the weighting below: Book I at most length, Books II, X, XI, and XII in large part, and from Books III–IX only a selection of quotable lines and anecdotes, among them the son's death (VI pr.), the jokes of VI 3, and the hexameter that opens Livy's preface (IX 4, 74)."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every phrase was checked mechanically, not from memory. Macrons were stripped, *u/v* and *i/j* normalised, and punctuation dropped. Each stretch between ellipses was then searched, in order, within the cited sections of H. E. Butler's Loeb text (PerseusDL *canonical-latinLit*, phi1002.phi001.perseus-lat2) and within the whole book in the Latin Library text (CLTK mirror of thelatinlibrary.com/quintilian, which follows Radermacher's Teubner). Section numbers follow Butler. The Perseus encoding of Butler has OCR errors in places (*nos ut luos* for *uos ut tuos* in I 4, 10; *ira* for *in* in VI 1; *ilia* for *illa* in V 11 and X 1, 32; *prinum* for *prīmum* in XI 3, 33; *ad* for *a* and *in* in XII 11). Where these occur the reading of the Latin Library text is printed, and the line counts as verified because that text and the sense agree. The Latin Library file of Book V lacks chapters 11–14, so the one line from V 11 rests on Butler alone. Differences of spelling only (the Latin Library's *adsiduus, inpotenter, adponere, umor, optinuerit, locuntur, conicit, adicere*, its transliterated Greek, its bracketed deletions) are not noted. Real differences of reading between the two texts are noted as (LL: …). Butler's spellings *quanquam, tanquam, unquam, nunquam, nonnunquam, -cunque, utrinque, intelligo, negligo, adolescens, epistola* are given in the house forms *quamquam, tamquam, umquam, numquam, nōnnumquam, -cumque, utrimque, intellegō, neglegō, adulēscēns, epistula*. Everything else follows Butler, including assimilated and unassimilated prefixes (*assuēscat* but *adsuēverat*, *adflīgit*, *adfectus*) and *hūmor*. *u* is normalised to *v* and consonantal *i* to *j* (*jam, ejus, cujus, major, adjiciātur, jūcundus*). Full macrons are added: natural quantities per Lewis & Short, hidden quantities per Lewis & Short and Bennett, as in the other collections (*rēctē, lēctiō, āctus, sānctus, īnstīnctus, prōmptus, trīstis, crēscō, flūctus*). *maximus, magnus* are unmarked, as in the other collections, and no macron is written before intervocalic *j* (*ejus, major, pejus*). A few words follow the house spelling (*cotīdiē, trīclīnium, jūcundus, paulātim*). **Where Quintilian is himself discussing letters and spelling, the words under discussion are printed as he spells them, in italics and without macrons** (*aiio, Maiiam, seruus, uulgus, optimum … opimum, here, caussae, iussi, quotidie, malus, palus*): adding marks or regularising *u* and *i* there would destroy the point. No line in the collection is unverified. His remark on the start of Livy's preface (IX 4, 74) and *lactea ūbertās* (X 1, 32) are also discussed in the Notae of the Livy collection. ✓ in the Parvulīs column = directly applicable to raising or teaching a small child. The Use column says how."
+  },
+  {
+   "type": "prose",
+   "md": "# Liber I — ā cūnīs"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prooemium (I pr.)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-i-pr-4",
+     "cite": "Quīnt. I pr. 4",
+     "cells": [
+      "Quīnt.",
+      "I pr. 4",
+      "ut operum fastīgia spectantur, latent fundāmenta",
+      "\"people look at the tops of buildings; the foundations stay hidden\": why the first years matter (and a house being built)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-pr-5",
+     "cite": "Quīnt. I pr. 5",
+     "cells": [
+      "Quīnt.",
+      "I pr. 5",
+      "nec aliter, quam sī mihi trādātur ēducandus ōrātor, studia ejus fōrmāre ab īnfantiā incipiam",
+      "\"just as if an orator were handed to me to bring up, I shall begin shaping his studies from infancy\": the programme of the book",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-pr-6",
+     "cite": "Quīnt. I pr. 6",
+     "cells": [
+      "Quīnt.",
+      "I pr. 6",
+      "ērudiendō Getae tuō, cujus prīma aetās manifestum jam ingeniī lūmen ostendit",
+      "the work is also meant for the son of the friend it is dedicated to, \"whose early years already show a clear light of talent\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "amicitia"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Nūtrīcēs, parentēs, paedagōgī (I 1, 1–11)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-i-1-1",
+     "cite": "Quīnt. I 1, 1",
+     "cells": [
+      "Quīnt.",
+      "I 1, 1",
+      "nātō fīliō pater spem dē illō prīmum quam optimam capiat: ita dīligentior ā prīncipiīs fīet",
+      "\"when a son is born, let the father first form the highest hopes of him; so he will take more care from the start\": the first sentence of the method",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-1-1--2",
+     "cite": "Quīnt. I 1, 1",
+     "cells": [
+      "Quīnt.",
+      "I 1, 1",
+      "sīcut avēs ad volātum, equī ad cursum, ad saevitiam ferae gignuntur, ita nōbīs propria est mentis agitātiō atque sollertia",
+      "\"as birds are born to fly, horses to run, wild beasts to be fierce, so quickness of mind is our own\": a line a child can say himself (*avēs ad volātum, equī ad cursum*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-1-2",
+     "cite": "Quīnt. I 1, 2",
+     "cells": [
+      "Quīnt.",
+      "I 1, 2",
+      "nōn nātūram dēfēcisse sed cūram",
+      "when a promising child fades, \"it is not nature that failed, but care\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-1-4",
+     "cite": "Quīnt. I 1, 4",
+     "cells": [
+      "Quīnt.",
+      "I 1, 4",
+      "ante omnia nē sit vitiōsus sermō nūtrīcibus",
+      "\"above all, let the nurses' speech be free of faults\": choose with care whose language surrounds the child (sitters, playgroups, screens)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-5",
+     "cite": "Quīnt. I 1, 5",
+     "cells": [
+      "Quīnt.",
+      "I 1, 5",
+      "hās prīmum audiet puer, hārum verba effingere imitandō cōnābitur",
+      "\"these he will hear first, and their words he will try to copy\": the first voices are the model",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-5--2",
+     "cite": "Quīnt. I 1, 5",
+     "cells": [
+      "Quīnt.",
+      "I 1, 5",
+      "nātūrā tenācissimī sumus eōrum, quae rudibus animīs percēpimus",
+      "\"by nature we hold most tightly what we took in when our minds were new\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-1-5--3",
+     "cite": "Quīnt. I 1, 5",
+     "cells": [
+      "Quīnt.",
+      "I 1, 5",
+      "ut sapor, quō nova imbuās, dūrat, nec lānārum colōrēs, quibus simplex ille candor mūtātus est, ēluī possunt",
+      "\"as a new jar keeps the taste of what first filled it, and dyed wool cannot be washed white again\": first habits of speech last",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-5--4",
+     "cite": "Quīnt. I 1, 5",
+     "cells": [
+      "Quīnt.",
+      "I 1, 5",
+      "nōn assuēscat ergō, nē dum īnfāns quidem est, sermōnī quī dēdiscendus sit",
+      "\"so let him not grow used, even as a baby, to speech he will have to unlearn\": the case for correct Latin from the start, even in baby talk",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-6",
+     "cite": "Quīnt. I 1, 6",
+     "cells": [
+      "Quīnt.",
+      "I 1, 6",
+      "in parentibus vērō quam plūrimum esse ērudītiōnis optāverim, nec dē patribus tantum loquor",
+      "\"I would wish the parents to be as learned as possible, and I do not mean fathers only\": Cornelia, Laelia, Hortensia follow",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-7",
+     "cite": "Quīnt. I 1, 7",
+     "cells": [
+      "Quīnt.",
+      "I 1, 7",
+      "nec tamen iī, quibus discere ipsīs nōn contigit, minōrem cūram docendī līberōs habeant",
+      "\"parents who never had the chance to learn should take no less care over teaching their children\": for grandparents, sitters, and anyone else who helps",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-11",
+     "cite": "Quīnt. I 1, 11",
+     "cells": [
+      "Quīnt.",
+      "I 1, 11",
+      "at ūnus certē sit assiduus loquendī nōn imperītus, quī, sī qua erunt ab hīs praesente alumnō dicta vitiōsē, corrigat prōtinus nec īnsīdere illī sinat",
+      "\"at least let there be one person always at hand who speaks well, to correct at once any mistake the others make in the child's hearing, and not let it settle in him\": a parent's job in a household that speaks other languages (Latin Library: *ab iīs praesentī*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Sermō Graecus — lingua altera (I 1, 12–14)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-i-1-12",
+     "cite": "Quīnt. I 1, 12",
+     "cells": [
+      "Quīnt.",
+      "I 1, 12",
+      "ā sermōne Graecō puerum incipere mālō, quia Latīnum, quī plūribus in ūsū est, vel nōbīs nōlentibus perbibet",
+      "\"I prefer the boy to begin with Greek, because he will soak up Latin, which more people around him use, whether we like it or not\": start with the language the environment will not give him (today, Latin)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-13",
+     "cite": "Quīnt. I 1, 13",
+     "cells": [
+      "Quīnt.",
+      "I 1, 13",
+      "nōn tamen hoc adeō superstitiōsē fierī velim, ut diū tantum Graecē loquātur aut discat, sīcut plērīsque mōris est",
+      "\"but I would not have this done so rigidly that he speaks or learns only Greek for a long time, as most people do\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-13--2",
+     "cite": "Quīnt. I 1, 13",
+     "cells": [
+      "Quīnt.",
+      "I 1, 13",
+      "et ōris plūrima vitia in peregrīnum sonum corruptī et sermōnis",
+      "the risk of a one-language start: \"many faults of pronunciation, twisted into a foreign sound, and of idiom\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-14",
+     "cite": "Quīnt. I 1, 14",
+     "cells": [
+      "Quīnt.",
+      "I 1, 14",
+      "nōn longē itaque Latīna subsequī dēbent et cito pariter īre",
+      "\"so Latin should follow not far behind, and soon the two should go side by side\": for a child learning Latin at home, the other home languages after Latin",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-14--2",
+     "cite": "Quīnt. I 1, 14",
+     "cells": [
+      "Quīnt.",
+      "I 1, 14",
+      "ita fīet, ut, cum aequālī cūrā linguam utramque tuērī coeperīmus, neutra alterī officiat",
+      "\"so, once we begin to look after both languages with equal care, neither will get in the way of the other\": the classical text on raising a bilingual child",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīma aetās et memoria (I 1, 15–24)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-i-1-16",
+     "cite": "Quīnt. I 1, 16",
+     "cells": [
+      "Quīnt.",
+      "I 1, 16",
+      "quamvīs nūtrīcibus triennium dederit, tamen ab illīs quoque jam fōrmandam quam optimīs īnstitūtīs mentem īnfantium jūdicat",
+      "Chrysippus \"gave the nurses the first three years, but held that even they should shape the child's mind with the best teaching\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-19",
+     "cite": "Quīnt. I 1, 19",
+     "cells": [
+      "Quīnt.",
+      "I 1, 19",
+      "quantum in īnfantiā praesūmptum est temporis, adulēscentiae adquīritur",
+      "\"whatever time is taken in advance in infancy is gained for youth\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-1-19--2",
+     "cite": "Quīnt. I 1, 19",
+     "cells": [
+      "Quīnt.",
+      "I 1, 19",
+      "initia litterārum sōlā memoriā cōnstant, quae nōn modo jam est in parvīs sed tum etiam tenācissima est",
+      "\"the beginnings of letters rest on memory alone, which little ones already have, and have at its strongest\": the age for rhymes, songs, and loci",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-20",
+     "cite": "Quīnt. I 1, 20",
+     "cells": [
+      "Quīnt.",
+      "I 1, 20",
+      "id in prīmīs cavēre oportēbit, nē studia, quī amāre nōndum potest, ōderit",
+      "\"above all, take care that a child who cannot yet love his studies does not come to hate them\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-i-1-20--2",
+     "cite": "Quīnt. I 1, 20",
+     "cells": [
+      "Quīnt.",
+      "I 1, 20",
+      "lūsus hic sit; et rogētur et laudētur et numquam nōn fēcisse sē gaudeat",
+      "\"let it be a game; let him be asked, and praised, and always glad to have done it\": the motto for Latin with a small child",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-i-1-20--3",
+     "cite": "Quīnt. I 1, 20",
+     "cells": [
+      "Quīnt.",
+      "I 1, 20",
+      "aliquandō ipsō nōlente doceātur alius, cui invideat; contendat interim et saepius vincere sē putet",
+      "\"sometimes, when he won't, teach someone else, so he gets jealous; let him compete, and let him think he wins more often than not\": teach the teddy bear, lose the race on purpose",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-1-20--4",
+     "cite": "Quīnt. I 1, 20",
+     "cells": [
+      "Quīnt.",
+      "I 1, 20",
+      "praemiīs etiam, quae capit illa aetās, ēvocētur",
+      "\"coax him on with rewards that suit his age\": stickers, a story, a turn on the swing",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-21",
+     "cite": "Quīnt. I 1, 21",
+     "cells": [
+      "Quīnt.",
+      "I 1, 21",
+      "est sua etiam studiīs īnfantia",
+      "\"studies too have their infancy\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-1-21--2",
+     "cite": "Quīnt. I 1, 21",
+     "cells": [
+      "Quīnt.",
+      "I 1, 21",
+      "ita futūrus ēloquentissimus ēdidit aliquandō vāgītum et loquī prīmum incertā vōce temptāvit et haesit circā fōrmās litterārum",
+      "\"the greatest orator once cried like a baby, tried to talk with an unsteady voice, and got stuck on the shapes of letters\": patience with first words",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-24",
+     "cite": "Quīnt. I 1, 24",
+     "cells": [
+      "Quīnt.",
+      "I 1, 24",
+      "quamquam suus cuique dignus est",
+      "\"though every parent's own child is worthy of it\": every child is an Alexander to his father",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Litterae: formae eburneae, tabellae, syllabae, lēctiō (I 1, 24–37)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-i-1-24--2",
+     "cite": "Quīnt. I 1, 24",
+     "cells": [
+      "Quīnt.",
+      "I 1, 24",
+      "neque enim mihi illud saltem placet, quod fierī in plūrimīs videō, ut litterārum nōmina et contextum prius quam fōrmās parvulī discant",
+      "against reciting the alphabet before knowing the letters: \"I don't like little ones learning the names and the order of the letters before their shapes\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-25",
+     "cite": "Quīnt. I 1, 25",
+     "cells": [
+      "Quīnt.",
+      "I 1, 25",
+      "optimē sīcut hominum pariter et habitūs et nōmina ēdocēbuntur",
+      "\"best taught like people: the look and the name together\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-26",
+     "cite": "Quīnt. I 1, 26",
+     "cells": [
+      "Quīnt.",
+      "I 1, 26",
+      "nōn exclūdō autem, id quod est inventum irrītandae ad discendum īnfantiae grātiā, eburneās etiam litterārum fōrmās in lūsum offerre",
+      "\"I don't rule out what was invented to tempt children to learn: giving them ivory letters to play with\": wooden or magnetic letters on the fridge (Latin Library: *nōtum* for *inventum*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-27",
+     "cite": "Quīnt. I 1, 27",
+     "cells": [
+      "Quīnt.",
+      "I 1, 27",
+      "nōn inūtile erit eās tabellae quam optimē īnsculpī, ut per illōs velut sulcōs dūcātur stilus",
+      "\"it will help to cut the letters deep into a board, so the stylus is led along them as in furrows\": tracing letters cut in wood, sand trays (Latin Library: *eōs*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-27--2",
+     "cite": "Quīnt. I 1, 27",
+     "cells": [
+      "Quīnt.",
+      "I 1, 27",
+      "neque egēbit adjūtōriō manum suam manū superimpositā regentis",
+      "\"and he will not need someone guiding his hand with a hand laid over it\": the grooves teach, not the adult",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-32",
+     "cite": "Quīnt. I 1, 32",
+     "cells": [
+      "Quīnt.",
+      "I 1, 32",
+      "incrēdibile est, quantum morae lēctiōnī festīnātiōne adjiciātur",
+      "\"you would not believe how much hurrying slows reading down\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-1-33",
+     "cite": "Quīnt. I 1, 33",
+     "cells": [
+      "Quīnt.",
+      "I 1, 33",
+      "certa sit ergō in prīmīs lēctiō, deinde conjūncta et diū lentior, dōnec exercitātiōne contingat ēmendāta vēlōcitās",
+      "\"let reading first be sure, then joined up, and for a long time slow, until practice gives speed without mistakes\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-1-35",
+     "cite": "Quīnt. I 1, 35",
+     "cells": [
+      "Quīnt.",
+      "I 1, 35",
+      "versūs, quī ad imitātiōnem scrībendī prōpōnentur, nōn ōtiōsās velim sententiās habeant sed honestum aliquid monentēs",
+      "\"the lines set for copying should not be idle sentences but give some good advice\": choose copy-lines from these collections",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-1-36",
+     "cite": "Quīnt. I 1, 36",
+     "cells": [
+      "Quīnt.",
+      "I 1, 36",
+      "etiam dicta clārōrum virōrum et ēlēctōs ex poētīs maximē … locōs ēdiscere inter lūsum licet",
+      "\"even sayings of famous men and passages chosen mostly from the poets can be learned by heart while playing\": the reason for these collections",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-1-37",
+     "cite": "Quīnt. I 1, 37",
+     "cells": [
+      "Quīnt.",
+      "I 1, 37",
+      "ut nōmina quaedam versūsque adfectātae difficultātis … quam citātissimē volvant; χαλινοί Graecē vocantur",
+      "tongue-twisters, \"names and lines made hard on purpose, rattled off as fast as possible; the Greeks call them 'bridles'\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Domī an in scholā (I 2)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-i-2-1",
+     "cite": "Quīnt. I 2, 1",
+     "cells": [
+      "Quīnt.",
+      "I 2, 1",
+      "ūtiliusne sit domī atque intrā prīvātōs parietēs studentem continēre an frequentiae scholārum et velut pūblicīs praeceptōribus trādere",
+      "the question: \"is it better to keep the learner at home within private walls, or hand him over to busy schools and public teachers?\" (Latin Library: *pūblicātīs*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-2-6",
+     "cite": "Quīnt. I 2, 6",
+     "cells": [
+      "Quīnt.",
+      "I 2, 6",
+      "utinam līberōrum nostrōrum mōrēs nōn ipsī perderēmus. īnfantiam statim dēliciīs solvimus",
+      "\"if only we did not spoil our children's characters ourselves! We soften their infancy with treats from the start\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-2-6--2",
+     "cite": "Quīnt. I 2, 6",
+     "cells": [
+      "Quīnt.",
+      "I 2, 6",
+      "nōndum prīma verba exprimit, jam coccum intellegit, jam conchȳlium poscit. ante palātum eōrum quam ōs īnstituimus",
+      "\"he can't say his first words yet, but he knows scarlet and asks for purple; we train their palates before their mouths\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-2-7",
+     "cite": "Quīnt. I 2, 7",
+     "cells": [
+      "Quīnt.",
+      "I 2, 7",
+      "in lectīcīs crēscunt; sī terram attigerint, ē manibus utrimque sustinentium pendent",
+      "\"they grow up in litters; if they touch the ground, they hang from the hands of people holding them on both sides\": let him walk (Latin Library: *attigērunt*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-2-7--2",
+     "cite": "Quīnt. I 2, 7",
+     "cells": [
+      "Quīnt.",
+      "I 2, 7",
+      "nec mīrum: nōs docuimus, ex nōbīs audiunt",
+      "when a child says something rude, \"no wonder: we taught them, they hear it from us\" (Latin Library: *audiērunt*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-i-2-8",
+     "cite": "Quīnt. I 2, 8",
+     "cells": [
+      "Quīnt.",
+      "I 2, 8",
+      "fit ex hīs cōnsuētūdō, inde nātūra",
+      "\"from these comes habit, and from habit, nature\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-i-2-15",
+     "cite": "Quīnt. I 2, 15",
+     "cells": [
+      "Quīnt.",
+      "I 2, 15",
+      "ut is omnī modō fīat nōbīs familiāriter amīcus, nec officium in docendō spectet sed adfectum",
+      "choose a teacher who becomes a friend of the family, \"who teaches from affection, not duty\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-2-22",
+     "cite": "Quīnt. I 2, 22",
+     "cells": [
+      "Quīnt.",
+      "I 2, 22",
+      "turpe dūcet cēdere parī, pulchrum superāsse majōrēs",
+      "\"he will think it shameful to lose to an equal, and fine to beat the older ones\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-2-26",
+     "cite": "Quīnt. I 2, 26",
+     "cells": [
+      "Quīnt.",
+      "I 2, 26",
+      "ut vītēs arboribus applicitae īnferiōrēs prius apprehendendō rāmōs in cacūmina ēvādunt",
+      "little ones copy children just older than themselves, \"as vines trained on trees climb to the top by first gripping the lower branches\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-2-28",
+     "cite": "Quīnt. I 2, 28",
+     "cells": [
+      "Quīnt.",
+      "I 2, 28",
+      "ut vāscula ōris angustī superfūsam hūmōris cōpiam respuunt, sēnsim autem īnfluentibus vel etiam īnstillātīs complentur, sīc animī puerōrum quantum excipere possint videndum est",
+      "\"narrow-necked jars spill a flood poured over them but fill when it runs in slowly or drop by drop; so see how much a child's mind can take\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ingenium, lūsus, nōn caedendum (I 3)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-i-3-1",
+     "cite": "Quīnt. I 3, 1",
+     "cells": [
+      "Quīnt.",
+      "I 3, 1",
+      "ingeniī signum in parvīs praecipuum memoria est. ejus duplex virtūs, facile percipere et fidēliter continēre",
+      "\"in little ones the chief sign of talent is memory; it has two strengths: to take in easily and to keep faithfully\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-3-3",
+     "cite": "Quīnt. I 3, 3",
+     "cells": [
+      "Quīnt.",
+      "I 3, 3",
+      "hic meus quae trādentur nōn difficulter accipiet, quaedam etiam interrogābit, sequētur tamen magis quam praecurret",
+      "the boy Quintilian wants: \"he will take in what is taught without trouble, will even ask some questions, but will follow rather than run ahead\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-3-6",
+     "cite": "Quīnt. I 3, 6",
+     "cells": [
+      "Quīnt.",
+      "I 3, 6",
+      "sunt quīdam, nisi īnstiteris, remissī, quīdam imperia indignantur. quōsdam continet metus, quōsdam dēbilitat",
+      "\"some go slack unless you press them, some resent orders; fear holds some in check and cripples others\": learn which your child is",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-3-7",
+     "cite": "Quīnt. I 3, 7",
+     "cells": [
+      "Quīnt.",
+      "I 3, 7",
+      "mihi ille dētur puer, quem laus excitet, quem glōria juvet, quī victus fleat",
+      "\"give me the boy whom praise spurs on, who loves glory, who cries when he loses\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-3-8",
+     "cite": "Quīnt. I 3, 8",
+     "cells": [
+      "Quīnt.",
+      "I 3, 8",
+      "studium discendī voluntāte, quae cōgī nōn potest, cōnstat",
+      "\"the wish to learn depends on willingness, and willingness cannot be forced\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-3-11",
+     "cite": "Quīnt. I 3, 11",
+     "cells": [
+      "Quīnt.",
+      "I 3, 11",
+      "sunt etiam nōnnūllī acuendīs puerōrum ingeniīs nōn inūtilēs lūsūs, cum positīs invicem cujusque generis quaestiunculīs aemulantur",
+      "riddle games: \"some games sharpen children's wits, when they compete by asking each other little questions of every kind\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-3-12",
+     "cite": "Quīnt. I 3, 12",
+     "cells": [
+      "Quīnt.",
+      "I 3, 12",
+      "mōrēs quoque sē inter lūdendum simplicius dētegunt",
+      "\"character shows itself more openly in play\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-i-3-13",
+     "cite": "Quīnt. I 3, 13",
+     "cells": [
+      "Quīnt.",
+      "I 3, 13",
+      "prōtinus ergō, nē quid cupidē, nē quid improbē, nē quid impotenter faciat, monendus est puer",
+      "\"so from the start the boy must be warned not to do anything greedily, rudely, or without self-control\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-3-13--2",
+     "cite": "Quīnt. I 3, 13",
+     "cells": [
+      "Quīnt.",
+      "I 3, 13",
+      "habendumque in animō semper illud Vergiliānum: adeō in tenerīs cōnsuēscere multum est",
+      "\"and always keep in mind that line of Vergil: so much does habit count in the young\" (Georg. II 272)",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-i-3-13--3",
+     "cite": "Quīnt. I 3, 13",
+     "cells": [
+      "Quīnt.",
+      "I 3, 13",
+      "caedī vērō discentēs, quamlibet et receptum sit et Chrȳsippus nōn improbet, minimē velim",
+      "\"but beating learners, however accepted, and though Chrysippus does not object, I would not have at all\" (Latin Library: *id receptum*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-3-14",
+     "cite": "Quīnt. I 3, 14",
+     "cells": [
+      "Quīnt.",
+      "I 3, 14",
+      "quod nē opus erit quidem hāc castīgātiōne, sī assiduus studiōrum exāctor astiterit",
+      "\"there will be no need of punishment at all if someone steady stands by to see the work is done\": presence instead of punishment",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-3-15",
+     "cite": "Quīnt. I 3, 15",
+     "cells": [
+      "Quīnt.",
+      "I 3, 15",
+      "ut puerī nōn facere, quae rēcta sunt, cōgantur sed cūr nōn fēcerint pūniantur",
+      "the lazy method: \"children are not made to do what is right, but punished for not having done it\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-3-15--2",
+     "cite": "Quīnt. I 3, 15",
+     "cells": [
+      "Quīnt.",
+      "I 3, 15",
+      "cum parvulum verberibus coēgeris, quid juvenī faciās, cui nec adhibērī potest hic metus et majōra discenda sunt?",
+      "\"if you have forced a little one with blows, what will you do with a young man, who cannot be frightened like that and has bigger things to learn?\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Grammatica (I 4)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-i-4-5",
+     "cite": "Quīnt. I 4, 5",
+     "cells": [
+      "Quīnt.",
+      "I 4, 5",
+      "necessāria puerīs, jūcunda senibus, dulcis sēcrētōrum comes",
+      "grammar is \"necessary for boys, delightful for old men, a sweet companion when we are alone\": for anyone at a desk at night",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-4-8",
+     "cite": "Quīnt. I 4, 8",
+     "cells": [
+      "Quīnt.",
+      "I 4, 8",
+      "in Latīnīs, ut in hīs *seruus* et *uulgus* Aeolicum digammon dēsīderātur",
+      "Latin \"lacks the Aeolic digamma\" for the consonant in *seruus, uulgus*: the reason Latin had no letter *v*",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-4-8--2",
+     "cite": "Quīnt. I 4, 8",
+     "cells": [
+      "Quīnt.",
+      "I 4, 8",
+      "et medius est quīdam V et I litterae sonus; nōn enim sīc *optimum* dīcimus ut *opimum*, et in *here* neque E plānē neque I audītur",
+      "the \"sound between *u* and *i*\" (the *sonus medius* of *optimus/optumus*), and *here/heri*, where \"you hear neither a clear *e* nor a clear *i*\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-4-10",
+     "cite": "Quīnt. I 4, 10",
+     "cells": [
+      "Quīnt.",
+      "I 4, 10",
+      "quia *iam* sīcut *etiam* scrībitur et *uos* ut *tuos*",
+      "consonantal *i* and *u* were written with the vowel letters: \"*iam* is written like *etiam*, *uos* like *tuos*\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-4-10--2",
+     "cite": "Quīnt. I 4, 10",
+     "cells": [
+      "Quīnt.",
+      "I 4, 10",
+      "aut ūnam longam faciunt, ut veterēs scrīpsērunt, quī geminātiōne eārum velut apice ūtēbantur",
+      "two vowels together either make one long vowel, \"as the ancients wrote, who used doubling instead of an *apex*\": the ancestor of the macron",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-4-11",
+     "cite": "Quīnt. I 4, 11",
+     "cells": [
+      "Quīnt.",
+      "I 4, 11",
+      "atquī littera I sibi īnsīdit, *coniicit* enim est ab illō *iacit*",
+      "\"the letter *i* can sit upon itself: *coniicit* comes from *iacit*\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-4-11--2",
+     "cite": "Quīnt. I 4, 11",
+     "cells": [
+      "Quīnt.",
+      "I 4, 11",
+      "sciat etiam Cicerōnī placuisse *aiio Maiiam*que geminātā I scrībere; quod sī est, etiam jungētur ut cōnsonāns",
+      "\"he should know too that Cicero liked to write *aiio* and *Maiia* with a double *i*; if so, one *i* will be joined as a consonant\": the evidence for the geminate *j* behind *ejus, major* (see Notae)",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-4-12",
+     "cite": "Quīnt. I 4, 12",
+     "cells": [
+      "Quīnt.",
+      "I 4, 12",
+      "quārē discat puer, quid in litterīs proprium, quid commūne, quae cum quibus cognātiō",
+      "\"so let the boy learn what belongs to each letter, what letters share, which are related to which\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-4-22",
+     "cite": "Quīnt. I 4, 22",
+     "cells": [
+      "Quīnt.",
+      "I 4, 22",
+      "nōmina dēclīnāre et verba in prīmīs puerī sciant",
+      "\"let boys first of all know how to decline nouns and conjugate verbs\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Barbarismus, accentus, ὀρθοέπεια (I 5)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-i-5-18",
+     "cite": "Quīnt. I 5, 18",
+     "cells": [
+      "Quīnt.",
+      "I 5, 18",
+      "sīve cum syllaba correpta prōdūcitur, ut *Italiam fato profugus*",
+      "faults of quantity: \"when a short syllable is lengthened, as in *Italiam fato profugus*\" (Aen. I 2). For Quintilian the *I-* is short by nature (Greek Ἰταλία); Vergil's long *Ī-* became the standard form, the one Lewis & Short gives and this collection writes",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-5-31",
+     "cite": "Quīnt. I 5, 31",
+     "cells": [
+      "Quīnt.",
+      "I 5, 31",
+      "est autem in omnī vōce utique acūta sed numquam plūs ūnā nec umquam ultima ideōque in disyllabīs prior",
+      "the Latin accent rule: \"every word has one acute, never more than one, never on the last syllable, and so on the first in two-syllable words\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-5-33",
+     "cite": "Quīnt. I 5, 33",
+     "cells": [
+      "Quīnt.",
+      "I 5, 33",
+      "ὀρθοέπεια, id est ēmendāta cum suāvitāte vōcum explānātiō",
+      "\"orthoepy: correct and pleasant pronunciation of words\": the aim for a child's spoken Latin",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-5-36",
+     "cite": "Quīnt. I 5, 36",
+     "cells": [
+      "Quīnt.",
+      "I 5, 36",
+      "sī ūnum quis ad sē vocāns dīcat *venīte*, aut sī plūrēs ā sē dīmittēns ita loquātur *abī* aut *discēde*",
+      "a solecism in one word: \"calling one person with *venīte*, or sending several away with *abī* or *discēde*\": singular and plural commands",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-5-36--2",
+     "cite": "Quīnt. I 5, 36",
+     "cells": [
+      "Quīnt.",
+      "I 5, 36",
+      "nec nōn cum respōnsum ab interrogante dissentit, ut sī dīcentī *quem videō?* ita occurrās *ego*",
+      "\"or when the answer does not fit the question, as if someone asks *whom do I see?* and you answer *I*\": the right case in answers (*mē!*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-5-50",
+     "cite": "Quīnt. I 5, 50",
+     "cells": [
+      "Quīnt.",
+      "I 5, 50",
+      "quī tamen dīcat prō illō *nē fēcerīs* *nōn fēcerīs*, in idem incidat vitium, quia alterum negandī est alterum vetandī",
+      "\"saying *nōn fēcerīs* for *nē fēcerīs* is the same fault, since one denies and the other forbids\": *nē* for prohibitions",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-5-58",
+     "cite": "Quīnt. I 5, 58",
+     "cells": [
+      "Quīnt.",
+      "I 5, 58",
+      "cōnfessīs quoque Graecīs ūtimur verbīs, ubi nostra dēsunt, sīcut illī ā nōbīs nōnnumquam mūtuantur",
+      "\"we use plain Greek words where ours are lacking, as they sometimes borrow from us\": loanwords in a bilingual house",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-5-72",
+     "cite": "Quīnt. I 5, 72",
+     "cells": [
+      "Quīnt.",
+      "I 5, 72",
+      "audendum tamen; namque, ut Cicerō ait, etiam quae prīmō dūra vīsa sunt, ūsū molliuntur",
+      "\"still, we must dare; for, as Cicero says, even words that seemed harsh at first are softened by use\": for modern coinages",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ratiō, vetustās, cōnsuētūdō (I 6)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-i-6-19",
+     "cite": "Quīnt. I 6, 19",
+     "cells": [
+      "Quīnt.",
+      "I 6, 19",
+      "quod is *calidum* dīcere quam *caldum* mālit, nōn quia id nōn sit Latīnum sed quia sit odiōsum",
+      "Augustus corrected Gaius for saying *calidum* instead of *caldum*, \"not because it isn't Latin but because it is fussy\": everyday Latin was not always the textbook form",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-6-21",
+     "cite": "Quīnt. I 6, 21",
+     "cells": [
+      "Quīnt.",
+      "I 6, 21",
+      "quī sine aspīrātiōne et prōductā secundā syllabā salūtārit (*avere* est enim)",
+      "the pedant \"who greets without the *h* and with the second syllable long, since the verb is *avēre*\": the debate behind *avē* / *havē*",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-6-27",
+     "cite": "Quīnt. I 6, 27",
+     "cells": [
+      "Quīnt.",
+      "I 6, 27",
+      "aliud esse Latīnē aliud grammaticē loquī",
+      "\"speaking Latin is one thing, speaking grammar another\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-i-6-34",
+     "cite": "Quīnt. I 6, 34",
+     "cells": [
+      "Quīnt.",
+      "I 6, 34",
+      "ut *lūcus*, quia umbrā opācus parum lūceat, et *lūdus*, quia sit longissimē ā lūsū",
+      "joke etymologies \"from opposites\": a grove (*lūcus*) because it has little light, a school (*lūdus*) because it is furthest from play (in fact *lūcus* is from the root of *lūx*, \"a light place\", a clearing, and *lūdus* and *lūsus* are one family)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-6-38",
+     "cite": "Quīnt. I 6, 38",
+     "cells": [
+      "Quīnt.",
+      "I 6, 38",
+      "ut *merula*, quia sōla volat, quasi *mera volāns* nōminārētur",
+      "\"the blackbird, *merula*, because it flies alone, as if *mera volāns*\": a game to play with bird names (folk etymology; see the Varro collection, LL V 76)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-6-43",
+     "cite": "Quīnt. I 6, 43",
+     "cells": [
+      "Quīnt.",
+      "I 6, 43",
+      "fuerit paene rīdiculum mālle sermōnem, quō locūtī sint hominēs, quam quō loquantur",
+      "\"it would be almost absurd to prefer the language people used to speak to the language they speak now\": the case for living Latin",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Orthographia (I 7)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-i-7-1",
+     "cite": "Quīnt. I 7, 1",
+     "cells": [
+      "Quīnt.",
+      "I 7, 1",
+      "quod Graecī ὀρθογραφίαν vocant; hoc nōs rēctē scrībendī scientiam nōminēmus",
+      "\"what the Greeks call orthography; let us call it the science of writing correctly\" (Latin Library om. *hoc*)",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-7-2",
+     "cite": "Quīnt. I 7, 2",
+     "cells": [
+      "Quīnt.",
+      "I 7, 2",
+      "ut longīs syllabīs omnibus appōnere apicem ineptissimum est, quia plūrimae nātūrā ipsā verbī quod scrībitur patent, sed interim necessārium, cum eadem littera alium atque alium intellēctum, prout correpta vel prōducta est, facit",
+      "\"putting an *apex* on every long syllable is quite silly, since most are clear from the word itself; but sometimes it is needed, when the same letter makes a different sense as it is short or long\": Quintilian against full marking, and for it where it decides meaning (see Notae)",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-7-2--2",
+     "cite": "Quīnt. I 7, 2",
+     "cells": [
+      "Quīnt.",
+      "I 7, 2",
+      "ut *malus* arborem significat an hominem nōn bonum apice distinguitur",
+      "\"whether *malus* means a tree or a bad man is shown by the *apex*\": *mālus* apple tree, *malus* bad (Latin Library: *significet*)",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-7-3",
+     "cite": "Quīnt. I 7, 3",
+     "cells": [
+      "Quīnt.",
+      "I 7, 3",
+      "cum eadem littera nōminātīvō cāsū brevis, ablātīvō longa est, utrum sequāmur, plērumque hāc notā monendī sumus",
+      "\"when the same letter is short in the nominative and long in the ablative, this mark usually has to tell us which we mean\": *mēnsa* / *mēnsā*, a very common macron",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-7-6",
+     "cite": "Quīnt. I 7, 6",
+     "cells": [
+      "Quīnt.",
+      "I 7, 6",
+      "et *quotidie* nōn *cotidie*, ut sit *quot diebus*. vērum haec jam etiam inter ipsās ineptiās ēvānuērunt",
+      "some wrote *quotidie*, \"so that it should mean *quot diēbus*; but these things have vanished even among the follies\": why we write *cotīdiē*",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-7-14",
+     "cite": "Quīnt. I 7, 14",
+     "cells": [
+      "Quīnt.",
+      "I 7, 14",
+      "sēmivocālēs gemināre diū nōn fuit ūsitātissimī mōris, atque ē contrāriō ūsque ad Accium et ultrā porrēctās syllabās geminīs, ut dīxī, vōcālibus scrīpsērunt",
+      "\"for a long time it was not the custom to double consonants; on the other hand, down to Accius and later, they wrote long syllables with double vowels\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-7-20",
+     "cite": "Quīnt. I 7, 20",
+     "cells": [
+      "Quīnt.",
+      "I 7, 20",
+      "ut *caussae, cassus, divissiones*? quōmodo et ipsum et Vergilium quoque scrīpsisse manūs eōrum docent",
+      "in Cicero's day *s* after a long vowel was doubled, *caussae*: \"their own handwriting shows that he and Vergil wrote so\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-7-21",
+     "cite": "Quīnt. I 7, 21",
+     "cells": [
+      "Quīnt.",
+      "I 7, 21",
+      "quod nōs geminā dīcimus *iussi*, ūnā dīxērunt",
+      "\"what we say with a double *s*, *iussi*, they said with one\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-7-26",
+     "cite": "Quīnt. I 7, 26",
+     "cells": [
+      "Quīnt.",
+      "I 7, 26",
+      "nostrī praeceptōrēs *seruum ceruum*que V et O litterīs scrīpsērunt … nunc V geminā scrībuntur",
+      "\"my teachers wrote *seruom, ceruom* with *u* and *o*; now they are written with double *u*\" (*seruum*): the uncertainty that the letter *v* resolves",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-7-26--2",
+     "cite": "Quīnt. I 7, 26",
+     "cells": [
+      "Quīnt.",
+      "I 7, 26",
+      "nec inūtiliter Claudius Aeolicam illam ad hōs ūsūs litteram adjēcerat",
+      "\"and Claudius did well to add the Aeolic letter for this use\" (Ⅎ, the inverted digamma for consonantal *u*)",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-7-30",
+     "cite": "Quīnt. I 7, 30",
+     "cells": [
+      "Quīnt.",
+      "I 7, 30",
+      "ego (nisi quod cōnsuētūdō obtinuerit) sīc scrībendum quidque jūdicō, quōmodo sonat",
+      "\"I think each word should be written as it sounds, unless usage has fixed it otherwise\": the principle behind marking length",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-7-31",
+     "cite": "Quīnt. I 7, 31",
+     "cells": [
+      "Quīnt.",
+      "I 7, 31",
+      "hic enim est ūsus litterārum, ut custōdiant vōcēs et velut dēpositum reddant legentibus",
+      "\"the use of letters is to keep sounds safe and hand them back to readers like a deposit\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-7-34",
+     "cite": "Quīnt. I 7, 34",
+     "cells": [
+      "Quīnt.",
+      "I 7, 34",
+      "an ideō minor est M. Tullius ōrātor, quod idem artis hujus dīligentissimus fuit et in fīliō (ut epistulīs appāret) rēctē loquendī asper quoque exāctor?",
+      "Cicero was the most careful of grammarians \"and, as his letters show, a strict enforcer of correct speech in his son\": a father correcting his son's Latin",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "amicitia"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Lēctiō, fābellae, mūsica, sonī, multa simul (I 8–12)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-i-8-1",
+     "cite": "Quīnt. I 8, 1",
+     "cells": [
+      "Quīnt.",
+      "I 8, 1",
+      "ubi suspendere spīritum dēbeat, quō locō versum distinguere, ubi claudātur sēnsus, unde incipiat, quandō attollenda vel summittenda sit vōx",
+      "reading aloud: \"where to hold one's breath, where to pause in a line, where the sense ends and begins, when to raise or lower the voice\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-8-2",
+     "cite": "Quīnt. I 8, 2",
+     "cells": [
+      "Quīnt.",
+      "I 8, 2",
+      "sī cantās, male cantās; sī legis, cantās",
+      "young Caesar to a sing-song reader: \"if you are singing, you sing badly; if you are reading, you are singing\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-8-5",
+     "cite": "Quīnt. I 8, 5",
+     "cells": [
+      "Quīnt.",
+      "I 8, 5",
+      "optimē īnstitūtum est, ut ab Homērō atque Vergiliō lēctiō inciperet",
+      "\"it is an excellent custom that reading should begin with Homer and Vergil\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-8-5--2",
+     "cite": "Quīnt. I 8, 5",
+     "cells": [
+      "Quīnt.",
+      "I 8, 5",
+      "neque enim semel legentur",
+      "\"for they will not be read only once\": the same story every night",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-8-21",
+     "cite": "Quīnt. I 8, 21",
+     "cells": [
+      "Quīnt.",
+      "I 8, 21",
+      "ex quō mihi inter virtūtēs grammaticī habēbitur aliqua nescīre",
+      "\"so I shall count it among a grammarian's virtues not to know some things\": \"I don't know\" is a fine answer to \"why?\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-i-9-2",
+     "cite": "Quīnt. I 9, 2",
+     "cells": [
+      "Quīnt.",
+      "I 9, 2",
+      "igitur Aesōpī fābellās, quae fābulīs nūtrīculārum proximē succēdunt, narrāre sermōne pūrō",
+      "\"Aesop's fables, which come next after nursery tales, should be told in plain language\": the next stage after nursery rhymes",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-9-5",
+     "cite": "Quīnt. I 9, 5",
+     "cells": [
+      "Quīnt.",
+      "I 9, 5",
+      "ut Cratēs, cum indoctum puerum vīdisset, paedagōgum ejus percussit",
+      "\"when Crates saw an ignorant boy, he struck the boy's tutor\": blame the teacher, not the child",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-9-5--2",
+     "cite": "Quīnt. I 9, 5",
+     "cells": [
+      "Quīnt.",
+      "I 9, 5",
+      "ut Milō, quem vitulum adsuēverat ferre, taurum ferēbat",
+      "\"Milo carried as a bull the calf he had got used to carrying\": a story for a child, and the method (a little every day)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-10-16",
+     "cite": "Quīnt. I 10, 16",
+     "cells": [
+      "Quīnt.",
+      "I 10, 16",
+      "sī quidem et rēmigem cantus hortātur; … sed etiam singulōrum fatīgātiō quamlibet sē rudī modulātiōne sōlātur",
+      "\"song spurs on the rower; and even one person's tiredness consoles itself with a rough tune\": singing while tidying up",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-10-32",
+     "cite": "Quīnt. I 10, 32",
+     "cells": [
+      "Quīnt.",
+      "I 10, 32",
+      "et Chrȳsippus etiam nūtrīcum illī, quae adhibētur īnfantibus, adlectātiōnī suum quoddam carmen assignat",
+      "\"Chrysippus even gives a special song to the nurses' coaxing of babies\": lullabies are part of education",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-11-3",
+     "cite": "Quīnt. I 11, 3",
+     "cells": [
+      "Quīnt.",
+      "I 11, 3",
+      "nam frequēns imitātiō trānsit in mōrēs",
+      "\"frequent imitation passes into character\": what the child acts out, he becomes",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-i-11-4",
+     "cite": "Quīnt. I 11, 4",
+     "cells": [
+      "Quīnt.",
+      "I 11, 4",
+      "ut expressa sint verba, ut suīs quaeque litterae sonīs ēnūntientur",
+      "the speech teacher sees \"that words are spoken clearly and every letter is pronounced with its own sound\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-11-5",
+     "cite": "Quīnt. I 11, 5",
+     "cells": [
+      "Quīnt.",
+      "I 11, 5",
+      "quippe et Rhō litterae, quā Dēmosthenēs quoque labōrāvit, Labda succēdit",
+      "\"*l* replaces *r*, which even Demosthenes had trouble with\": the toddler's *l* for *r*",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-11-5--2",
+     "cite": "Quīnt. I 11, 5",
+     "cells": [
+      "Quīnt.",
+      "I 11, 5",
+      "et cum C ac similiter G nōn ēvaluērunt, in T ac D molliuntur",
+      "\"and when *c* and *g* are not strong enough, they soften into *t* and *d*\": *tat* for *cat*",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-12-7",
+     "cite": "Quīnt. I 12, 7",
+     "cells": [
+      "Quīnt.",
+      "I 12, 7",
+      "adeō facilius est multa facere quam diū",
+      "\"so much easier is it to do many things than to do one for long\"",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-12-9",
+     "cite": "Quīnt. I 12, 9",
+     "cells": [
+      "Quīnt.",
+      "I 12, 9",
+      "nam et dociliōra sunt ingenia, priusquam obdūruērunt",
+      "\"minds are more teachable before they have hardened\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-i-12-9--2",
+     "cite": "Quīnt. I 12, 9",
+     "cells": [
+      "Quīnt.",
+      "I 12, 9",
+      "intrā biennium, quam verba rēctē fōrmāre potuērunt, quamvīs nūllō īnstante, omnia ferē loquuntur; at novīciīs nostrīs per quot annōs sermō Latīnus repugnat",
+      "\"within two years of being able to form words properly, children say nearly everything without anyone pushing them, while our newly bought slaves struggle with Latin for years\": the child's advantage in language",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-i-12-10",
+     "cite": "Quīnt. I 12, 10",
+     "cells": [
+      "Quīnt.",
+      "I 12, 10",
+      "ut corpora īnfantium nec cāsus, quō in terram totiēns dēferuntur, tam graviter adflīgit nec illa per manūs et genua rēptātiō",
+      "\"babies are not hurt much by their many falls to the ground, nor by all that crawling on hands and knees\": nor are their minds by many lessons",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "corpus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "md": "# Liber II — praeceptor parēns"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-ii-2-5",
+     "cite": "Quīnt. II 2, 5",
+     "cells": [
+      "Quīnt.",
+      "II 2, 5",
+      "sūmat igitur ante omnia parentis ergā discipulōs suōs animum, ac succēdere sē in eōrum locum, ā quibus sibi līberī trādantur, exīstimet",
+      "\"let the teacher first of all take on a parent's heart towards his pupils, and think of himself as standing in the place of those who hand their children to him\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-ii-2-5--2",
+     "cite": "Quīnt. II 2, 5",
+     "cells": [
+      "Quīnt.",
+      "II 2, 5",
+      "ipse nec habeat vitia nec ferat. nōn austēritās ejus trīstis, nōn dissolūta sit cōmitās",
+      "\"let him have no faults and put up with none; let his strictness not be gloomy nor his friendliness slack\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-ii-2-5--3",
+     "cite": "Quīnt. II 2, 5",
+     "cells": [
+      "Quīnt.",
+      "II 2, 5",
+      "plūrimus eī dē honestō ac bonō sermō sit; nam quō saepius monuerit, hōc rārius castīgābit",
+      "\"let him talk a great deal about what is right and good; the more often he advises, the less often he will have to punish\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-ii-2-5-6",
+     "cite": "Quīnt. II 2, 5–6",
+     "cells": [
+      "Quīnt.",
+      "II 2, 5–6",
+      "minimē īrācundus, nec tamen eōrum, quae ēmendanda erunt, dissimulātor, simplex in docendō, patiēns labōris, assiduus potius quam immodicus",
+      "\"not quick to anger, yet not ignoring what must be corrected; plain in teaching, patient of work, steady rather than excessive\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-ii-2-6",
+     "cite": "Quīnt. II 2, 6",
+     "cells": [
+      "Quīnt.",
+      "II 2, 6",
+      "interrogantibus libenter respondeat, nōn interrogantēs percontētur ultrō",
+      "\"let him gladly answer those who ask, and question those who don't\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-ii-2-8",
+     "cite": "Quīnt. II 2, 8",
+     "cells": [
+      "Quīnt.",
+      "II 2, 8",
+      "vīva illa, ut dīcitur, vōx alit plēnius",
+      "\"the living voice, as they say, nourishes more fully\" than any book",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-ii-3-7",
+     "cite": "Quīnt. II 3, 7",
+     "cells": [
+      "Quīnt.",
+      "II 3, 7",
+      "ut vēlōcissimus quoque, sī forte iter cum parvulō faciat, det manum et gradum suum minuat nec prōcēdat ultrā quam comes possit",
+      "\"as even the fastest walker, if he happens to be travelling with a little child, gives him his hand, shortens his step, and does not go faster than his companion can\": the picture of teaching a small child",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-ii-4-5",
+     "cite": "Quīnt. II 4, 5",
+     "cells": [
+      "Quīnt.",
+      "II 4, 5",
+      "ut tenerās adhūc mentēs mōre nūtrīcum mollius alant et satiārī velut quōdam jūcundiōris disciplīnae lacte patiantur",
+      "teachers should \"feed young minds gently, as nurses do, and let them have their fill of the milk, so to speak, of a pleasanter teaching\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-ii-4-6-7",
+     "cite": "Quīnt. II 4, 6–7",
+     "cells": [
+      "Quīnt.",
+      "II 4, 6–7",
+      "facile remedium est ūbertātī; sterilia nūllō labōre vincuntur",
+      "\"too much is easily cured; barrenness is beaten by no effort\": let the child say too much (Latin Library: *ūbertātis*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-ii-4-10",
+     "cite": "Quīnt. II 4, 10",
+     "cells": [
+      "Quīnt.",
+      "II 4, 10",
+      "nam et dēspērant et dolent et novissimē ōdērunt et, quod maximē nocet, dum omnia timent, nihil cōnantur",
+      "over-correction: \"they lose hope, they are hurt, at last they hate it, and worst of all, fearing everything, they try nothing\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-ii-4-11",
+     "cite": "Quīnt. II 4, 11",
+     "cells": [
+      "Quīnt.",
+      "II 4, 11",
+      "quod etiam rūsticīs nōtum est, quī frondibus tenerīs nōn putant adhibendam esse falcem",
+      "\"even farmers know this: they don't put the pruning knife to young shoots\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-ii-4-14",
+     "cite": "Quīnt. II 4, 14",
+     "cells": [
+      "Quīnt.",
+      "II 4, 14",
+      "solēbam ego dīcere puerīs aliquid ausīs licentius aut laetius, laudāre illud mē adhūc, ventūrum tempus, quō idem nōn permitterem",
+      "\"when boys tried something too free or too florid, I used to tell them I praised it for now, but the time would come when I would not allow it\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-ii-4-15",
+     "cite": "Quīnt. II 4, 15",
+     "cells": [
+      "Quīnt.",
+      "II 4, 15",
+      "dīcere quae audierint ūtile est puerīs ad loquendī facultātem, ideōque et retrō agere expositiōnem et ā mediā in utramque partem discurrere",
+      "\"retelling what they have heard is good for children's speech; so let them tell the story backwards, and run from the middle in both directions\": bedtime game with yesterday's story",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-ii-5-19",
+     "cite": "Quīnt. II 5, 19",
+     "cells": [
+      "Quīnt.",
+      "II 5, 19",
+      "ut Līvium ā puerīs magis quam Sallustium, etsī hic historiae major est auctor",
+      "for beginners, \"Livy rather than Sallust, though Sallust is the greater historian\": why Livy is the story-time historian (Latin Library: *et* for *etsī*)",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-ii-8-1",
+     "cite": "Quīnt. II 8, 1",
+     "cells": [
+      "Quīnt.",
+      "II 8, 1",
+      "nec pauciōrēs animōrum paene quam corporum fōrmae",
+      "\"there are almost as many shapes of mind as of body\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-ii-8-11",
+     "cite": "Quīnt. II 8, 11",
+     "cells": [
+      "Quīnt.",
+      "II 8, 11",
+      "ut alterī frēnīs alterī calcāribus opus esse dīceret",
+      "Isocrates on two pupils: \"one needed the bridle, the other the spur\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-ii-9-1",
+     "cite": "Quīnt. II 9, 1",
+     "cells": [
+      "Quīnt.",
+      "II 9, 1",
+      "ut praeceptōrēs suōs nōn minus quam ipsa studia ament, et parentēs esse nōn quidem corporum sed mentium crēdant",
+      "pupils should \"love their teachers no less than their studies, and think of them as parents, not of their bodies, but of their minds\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-ii-9-3",
+     "cite": "Quīnt. II 9, 3",
+     "cells": [
+      "Quīnt.",
+      "II 9, 3",
+      "nam ut illōrum officium est docēre, sīc hōrum praebēre sē docilēs; aliōquī neutrum sine alterō sufficit",
+      "\"as it is the teachers' duty to teach, so it is the pupils' to make themselves teachable; neither is enough without the other\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "md": "# Librī III–IX — selēcta"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Fābulae, narrātiō, laudēs (III–V)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-iv-2-31",
+     "cite": "Quīnt. IV 2, 31",
+     "cells": [
+      "Quīnt.",
+      "IV 2, 31",
+      "eam plērīque scrīptōrēs, maximē quī sunt ab Isocrate, volunt esse lūcidam, brevem, vērīsimilem",
+      "the three rules for telling a story: \"clear, short, believable\": bedtime stories (Latin Library: *maximēque*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-v-11-19",
+     "cite": "Quīnt. V 11, 19",
+     "cells": [
+      "Quīnt.",
+      "V 11, 19",
+      "Menēnius Agrippa plēbem cum patribus in grātiam trāditur redūxisse nōtā illā dē membrīs hūmānīs adversus ventrem discordantibus fābulā",
+      "the belly and the limbs (Liv. II 32): a fable that reconciled Rome",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Fīlius āmissus (VI pr.)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-vi-pr-1",
+     "cite": "Quīnt. VI pr. 1",
+     "cells": [
+      "Quīnt.",
+      "VI pr. 1",
+      "ut, sī mē … fāta intercēpissent, praeceptōre tamen patre ūterētur",
+      "he wrote the work for his son, \"so that if fate took me first, he would still have his father as his teacher\": why a father writes books for his son",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-vi-pr-7",
+     "cite": "Quīnt. VI pr. 7",
+     "cells": [
+      "Quīnt.",
+      "VI pr. 7",
+      "quid ille grātiae in vultū, quid jūcunditātis in sermōne, quōs ingeniī igniculōs … ostenderit",
+      "\"what grace in his face, what charm in his talk, what sparks of talent he showed\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-vi-pr-8",
+     "cite": "Quīnt. VI pr. 8",
+     "cells": [
+      "Quīnt.",
+      "VI pr. 8",
+      "ut ille mihi blandissimus mē suīs nūtrīcibus, mē aviae ēducantī, mē omnibus … anteferret",
+      "\"that he, the most loving of boys, preferred me to his nurses, to his grandmother who was bringing him up, to everyone\": a little boy and his father",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-vi-pr-11",
+     "cite": "Quīnt. VI pr. 11",
+     "cells": [
+      "Quīnt.",
+      "VI pr. 11",
+      "in utracumque linguā, tamquam ad eam dēmum nātus esset, expressa proprietās omnium litterārum",
+      "of his elder son, aged nine: \"in both languages, as if born for that one alone, every letter given its exact sound\": the bilingual child Quintilian had (Butler: *utracunque*)",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-vi-pr-14",
+     "cite": "Quīnt. VI pr. 14",
+     "cells": [
+      "Quīnt.",
+      "VI pr. 14",
+      "nēmō nisi suā culpā diū dolet. sed vīvimus, et aliqua vīvendī ratiō quaerenda est",
+      "\"no one grieves long except by his own fault. But we are alive, and some way of living must be found\"",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Rīsus et jocī (VI 1–3)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-vi-1-41",
+     "cite": "Quīnt. VI 1, 41",
+     "cells": [
+      "Quīnt.",
+      "VI 1, 41",
+      "huic puer, quem is prōductum quid flēret interrogābat, ā paedagōgō sē vellicārī respondit",
+      "the lawyer asked the child he had brought into court why he was crying; \"the boy answered that his tutor was pinching him\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-vi-1-46",
+     "cite": "Quīnt. VI 1, 46",
+     "cells": [
+      "Quīnt.",
+      "VI 1, 46",
+      "date puerō pānem, nē plōret",
+      "\"give the boy some bread, so he doesn't cry\": a joke in court, and a line for any car journey",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-vi-1-47",
+     "cite": "Quīnt. VI 1, 47",
+     "cells": [
+      "Quīnt.",
+      "VI 1, 47",
+      "quī puerīs in epilogum prōductīs tālōs jēcit in medium, quōs illī dīripere coepērunt",
+      "the orator who \"threw dice into the middle for the children brought in for his closing appeal, and they began to scramble for them\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-vi-2-26",
+     "cite": "Quīnt. VI 2, 26",
+     "cells": [
+      "Quīnt.",
+      "VI 2, 26",
+      "circā movendōs adfectūs in hoc posita est, ut moveāmur ipsī",
+      "the key to moving others \"is to be moved ourselves\": read stories as if they matter",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-vi-3-9",
+     "cite": "Quīnt. VI 3, 9",
+     "cells": [
+      "Quīnt.",
+      "VI 3, 9",
+      "nec vultūs modo ac vōcis exprimit cōnfessiōnem, sed tōtum corpus vī suā concutit",
+      "laughter \"forces out a confession not only from face and voice but shakes the whole body\": a child laughing",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-vi-3-28",
+     "cite": "Quīnt. VI 3, 28",
+     "cells": [
+      "Quīnt.",
+      "VI 3, 28",
+      "laedere numquam velīmus, longēque absit prōpositum illud potius amīcum quam dictum perdendī",
+      "\"let us never want to wound, and far from us be the rule 'better lose a friend than a joke'\": the rule for teasing (Latin Library: *absit illud prōpositum*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-vi-3-59",
+     "cite": "Quīnt. VI 3, 59",
+     "cells": [
+      "Quīnt.",
+      "VI 3, 59",
+      "nōlī, inquit, tamquam assem elephantō dēs",
+      "Augustus to a soldier holding out a petition timidly: \"don't do it as if you were giving a penny to an elephant\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-vi-3-66",
+     "cite": "Quīnt. VI 3, 66",
+     "cells": [
+      "Quīnt.",
+      "VI 3, 66",
+      "nōn pluit, nōn opus est tibi; sī pluit, ipse ūtar",
+      "Galba, asked to lend his cloak: \"if it isn't raining, you don't need it; if it is, I'll wear it myself\" (Latin Library: *pluet*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-vi-3-67",
+     "cite": "Quīnt. VI 3, 67",
+     "cells": [
+      "Quīnt.",
+      "VI 3, 67",
+      "caput eum ad fornicem Fabium offendisse",
+      "Cicero on a very tall man: \"he bumped his head on the Arch of Fabius\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-vi-3-71",
+     "cite": "Quīnt. VI 3, 71",
+     "cells": [
+      "Quīnt.",
+      "VI 3, 71",
+      "nōn, sed in orchēstrā pilā lūsī",
+      "asked as he left the theatre whether he had been watching the play: \"no, I was playing ball in the orchestra\": silly question, silly answer",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-vi-3-80",
+     "cite": "Quīnt. VI 3, 80",
+     "cells": [
+      "Quīnt.",
+      "VI 3, 80",
+      "nihil, inquit, mīrum; nam ibi tam longae nāscuntur, ut iīs piscātōrēs prō restibus cingantur",
+      "told of a five-foot lamprey bought in Sicily, Galba: \"no wonder; they grow so long there that fishermen use them as belts\": a tall tale for a tall tale",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-vi-3-90",
+     "cite": "Quīnt. VI 3, 90",
+     "cells": [
+      "Quīnt.",
+      "VI 3, 90",
+      "quid? tū, inquit, mē Hippocentaurum putās?",
+      "Juba, when someone complained his horse had splashed him: \"what, do you think I'm a centaur?\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-vi-3-93",
+     "cite": "Quīnt. VI 3, 93",
+     "cells": [
+      "Quīnt.",
+      "VI 3, 93",
+      "nōn comēdī; pāne et aquā vīvō, passer, redde quod dēbēs",
+      "a steward kept saying \"I've eaten nothing; I live on bread and water\"; Afer: \"sparrow, pay what you owe\"",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "mensa"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ēlocūtiō (VIII–IX)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-viii-pr-20",
+     "cite": "Quīnt. VIII pr. 20",
+     "cells": [
+      "Quīnt.",
+      "VIII pr. 20",
+      "cūram ergō verbōrum, rērum volō esse sollicitūdinem",
+      "\"I want care for words, but anxiety for things\": sense before style",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-viii-1-2",
+     "cite": "Quīnt. VIII 1, 2",
+     "cells": [
+      "Quīnt.",
+      "VIII 1, 2",
+      "quōmodo et illa Attica anus Theophrastum, hominem aliōquī disertissimum, adnotātā ūnīus adfectātiōne verbī, hospitem dīxit",
+      "the old woman in Athens who \"noticed one word said too carefully and called Theophrastus, otherwise the most eloquent of men, a foreigner\", and said she knew it only because he spoke too Attic: the near-native speaker gives himself away by being too correct",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-viii-2-24",
+     "cite": "Quīnt. VIII 2, 24",
+     "cells": [
+      "Quīnt.",
+      "VIII 2, 24",
+      "quārē nōn, ut intellegere possit, sed, nē omnīnō possit nōn intellegere, cūrandum",
+      "\"so we must take care not that he can understand, but that he cannot possibly fail to understand\": speaking Latin to a child",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-viii-3-71",
+     "cite": "Quīnt. VIII 3, 71",
+     "cells": [
+      "Quīnt.",
+      "VIII 3, 71",
+      "ad sē refert quisque quae audit, et id facillimē accipiunt animī, quod agnōscunt",
+      "\"everyone relates what he hears to himself, and minds take in most easily what they recognise\": stories made from the child's own life",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-ix-4-74",
+     "cite": "Quīnt. IX 4, 74",
+     "cells": [
+      "Quīnt.",
+      "IX 4, 74",
+      "ut T. Līvius hexametrī exōrdiō coepit: factūrusne operae pretium sim (nam ita ēdidit, estque melius, quam quō modo ēmendātur)",
+      "\"Livy began with the opening of a hexameter, *factūrusne operae pretium sim*; for so he published it, and it is better than the way it is being corrected\" (Latin Library: *ita ēditum est, [quod] melius*; see the Notae of the Livy collection)",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "md": "# Liber X — legere, imitārī, scrībere"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Lēctiō (X 1, 1–36)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-x-1-10",
+     "cite": "Quīnt. X 1, 10",
+     "cells": [
+      "Quīnt.",
+      "X 1, 10",
+      "cum omnem sermōnem auribus prīmum accipiāmus",
+      "\"since all speech comes to us first through the ears\": talk to him before he reads",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-1-10-11",
+     "cite": "Quīnt. X 1, 10–11",
+     "cells": [
+      "Quīnt.",
+      "X 1, 10–11",
+      "īnfantēs ā mūtīs nūtrīcibus jussū rēgum in sōlitūdine ēducātī, etiamsī verba quaedam ēmīsisse trāduntur, tamen loquendī facultāte caruērunt",
+      "\"babies brought up in solitude by mute nurses on the orders of kings, though they are said to have uttered some words, still could not speak\" (Psammetichus, Hdt. II 2): language needs input",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-1-19",
+     "cite": "Quīnt. X 1, 19",
+     "cells": [
+      "Quīnt.",
+      "X 1, 19",
+      "lēctiō lībera est nec āctiōnis impetū trānscurrit; sed repetere saepius licet",
+      "\"reading is free and does not rush past like a speech; you may go back over it again and again\" (Latin Library: *nec ut āctiōnis impetus*)",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-x-1-19--2",
+     "cite": "Quīnt. X 1, 19",
+     "cells": [
+      "Quīnt.",
+      "X 1, 19",
+      "ut cibōs mānsōs ac prope liquefactōs dēmittimus, quō facilius dīgerantur, ita lēctiō nōn crūda, sed multā iterātiōne mollīta et velut cōnfecta, memoriae imitātiōnīque trādātur",
+      "\"as we swallow food chewed and almost liquid so it digests more easily, so reading should be handed to memory and imitation not raw, but softened by much repetition\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-1-32",
+     "cite": "Quīnt. X 1, 32",
+     "cells": [
+      "Quīnt.",
+      "X 1, 32",
+      "neque illa Sallustiāna brevitās, quā nihil apud aurēs vacuās atque ērudītās potest esse perfectius",
+      "\"that Sallustian brevity, than which nothing could be more perfect for leisured and learned ears\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-1-32--2",
+     "cite": "Quīnt. X 1, 32",
+     "cells": [
+      "Quīnt.",
+      "X 1, 32",
+      "neque illa Līviī lactea ūbertās satis docēbit eum, quī nōn speciem expositiōnis, sed fidem quaerit",
+      "\"Livy's milky richness\": too rich for a judge who wants proof, perfect for story time",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "fabulae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Catalogus auctōrum (X 1, 46–131)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-x-1-46",
+     "cite": "Quīnt. X 1, 46",
+     "cells": [
+      "Quīnt.",
+      "X 1, 46",
+      "ut Arātus ab Jove incipiendum putat, ita nōs rīte coeptūrī ab Homērō vidēmur",
+      "\"as Aratus thinks one should begin with Jupiter, so we shall begin properly with Homer\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-1-86",
+     "cite": "Quīnt. X 1, 86",
+     "cells": [
+      "Quīnt.",
+      "X 1, 86",
+      "secundus, inquit, est Vergilius, propior tamen prīmō quam tertiō",
+      "Domitius Afer, asked who came nearest Homer: \"Vergil is second, but nearer the first than the third\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-x-1-88",
+     "cite": "Quīnt. X 1, 88",
+     "cells": [
+      "Quīnt.",
+      "X 1, 88",
+      "Ennium sīcut sacrōs vetustāte lūcōs adōrēmus, in quibus grandia et antīqua rōbora jam nōn tantam habent speciem quantam religiōnem",
+      "\"let us revere Ennius like groves made holy by age, whose great old oaks have less beauty now than sanctity\": walks in an old oak wood",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-1-88--2",
+     "cite": "Quīnt. X 1, 88",
+     "cells": [
+      "Quīnt.",
+      "X 1, 88",
+      "lascīvus quidem in hērōīs quoque Ovidius et nimium amātor ingeniī suī, laudandus tamen in partibus",
+      "\"Ovid is playful even in epic, too much in love with his own cleverness, but to be praised in parts\" (Latin Library: *tamen partibus*)",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-1-93",
+     "cite": "Quīnt. X 1, 93",
+     "cells": [
+      "Quīnt.",
+      "X 1, 93",
+      "elegīā quoque Graecōs prōvocāmus, cujus mihi tersus atque ēlegāns maximē vidētur auctor Tibullus. sunt quī Propertium mālint",
+      "\"in elegy too we challenge the Greeks; its most polished and elegant author seems to me Tibullus. Some prefer Propertius\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-1-93--2",
+     "cite": "Quīnt. X 1, 93",
+     "cells": [
+      "Quīnt.",
+      "X 1, 93",
+      "satura quidem tōta nostra est",
+      "\"satire at least is entirely ours\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-x-1-94",
+     "cite": "Quīnt. X 1, 94",
+     "cells": [
+      "Quīnt.",
+      "X 1, 94",
+      "multum est tersior ac pūrus magis Horātius et, nisi labor ejus amōre, praecipuus",
+      "\"Horace is much more polished and pure, and, unless love for him misleads me, the best\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-1-96",
+     "cite": "Quīnt. X 1, 96",
+     "cells": [
+      "Quīnt.",
+      "X 1, 96",
+      "at Lyricōrum idem Horātius ferē sōlus legī dignus. nam et īnsurgit aliquandō et plēnus est jūcunditātis et grātiae et varius figūrīs et verbīs fēlīcissimē audāx",
+      "\"of the lyric poets Horace is almost the only one worth reading: he soars at times, is full of charm and grace, varied in figures, and most happily bold in words\" (cf. *callida jūnctūra*)",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-1-101",
+     "cite": "Quīnt. X 1, 101",
+     "cells": [
+      "Quīnt.",
+      "X 1, 101",
+      "T. Līvium, cum in narrandō mīrae jūcunditātis clārissimīque candōris",
+      "\"Livy, of wonderful charm and the clearest openness in storytelling\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-1-112",
+     "cite": "Quīnt. X 1, 112",
+     "cells": [
+      "Quīnt.",
+      "X 1, 112",
+      "ille sē prōfēcisse sciat, cui Cicerō valdē placēbit",
+      "\"let a man know he has made progress when he takes great delight in Cicero\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-x-1-129",
+     "cite": "Quīnt. X 1, 129",
+     "cells": [
+      "Quīnt.",
+      "X 1, 129",
+      "multae in eō clāraeque sententiae, multa etiam mōrum grātiā legenda; sed in ēloquendō corrupta plēraque atque eō perniciōsissima, quod abundant dulcibus vitiīs",
+      "Seneca: \"many brilliant sayings, much to be read for its morals; but his style is mostly corrupt, and the more dangerous because it is full of sweet faults\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Imitātiō (X 2)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-x-2-1",
+     "cite": "Quīnt. X 2, 1",
+     "cells": [
+      "Quīnt.",
+      "X 2, 1",
+      "neque enim dubitārī potest, quīn artis pars magna contineātur imitātiōne",
+      "\"there is no doubt that a great part of any art lies in imitation\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-x-2-2",
+     "cite": "Quīnt. X 2, 2",
+     "cells": [
+      "Quīnt.",
+      "X 2, 2",
+      "sīc litterārum ductūs, ut scrībendī fīat ūsus, puerī sequuntur, sīc mūsicī vōcem docentium",
+      "\"so children trace the strokes of letters to learn to write, so musicians follow their teachers' voices\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-2-7",
+     "cite": "Quīnt. X 2, 7",
+     "cells": [
+      "Quīnt.",
+      "X 2, 7",
+      "ratibus adhūc nāvigārēmus",
+      "without inventors \"we would still be sailing on rafts\"",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-2-10",
+     "cite": "Quīnt. X 2, 10",
+     "cells": [
+      "Quīnt.",
+      "X 2, 10",
+      "necesse est enim semper sit posterior quī sequitur",
+      "\"whoever follows must always be behind\"",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Stilus (X 3, 5, 7)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-x-3-4",
+     "cite": "Quīnt. X 3, 4",
+     "cells": [
+      "Quīnt.",
+      "X 3, 4",
+      "nihil enim rērum ipsa nātūra voluit magnum efficī cito",
+      "\"nature herself wanted nothing great to be done quickly\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-x-3-10",
+     "cite": "Quīnt. X 3, 10",
+     "cells": [
+      "Quīnt.",
+      "X 3, 10",
+      "cito scrībendō nōn fit, ut bene scrībātur; bene scrībendō fit, ut cito",
+      "\"writing fast does not make you write well; writing well makes you write fast\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-x-3-14",
+     "cite": "Quīnt. X 3, 14",
+     "cells": [
+      "Quīnt.",
+      "X 3, 14",
+      "numquid tū, inquit, melius dīcere vīs quam potes?",
+      "Florus to his nephew, who had spent three days looking for an opening: \"do you want to speak better than you can?\"",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-x-3-15",
+     "cite": "Quīnt. X 3, 15",
+     "cells": [
+      "Quīnt.",
+      "X 3, 15",
+      "ad prōfectum enim opus est studiō nōn indignātiōne",
+      "\"progress needs effort, not anger\": for a frustrated child (or parent)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-x-3-30",
+     "cite": "Quīnt. X 3, 30",
+     "cells": [
+      "Quīnt.",
+      "X 3, 30",
+      "in lītore, in quō sē maximō cum sonō flūctus illīderet, meditāns cōnsuēscēbat cōntiōnum fremitūs nōn expavēscere",
+      "Demosthenes practised \"on the shore, where the waves broke with a great roar, to get used to not fearing the noise of crowds\": by the sea",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-3-31",
+     "cite": "Quīnt. X 3, 31",
+     "cells": [
+      "Quīnt.",
+      "X 3, 31",
+      "sed nihil in studiīs parvum est",
+      "\"but nothing in study is small\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-x-3-31--2",
+     "cite": "Quīnt. X 3, 31",
+     "cells": [
+      "Quīnt.",
+      "X 3, 31",
+      "scrībī optimē cērīs, in quibus facillima est ratiō dēlendī",
+      "\"it is best to write on wax, where rubbing out is easiest\": the wipe-clean board",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-x-7-15",
+     "cite": "Quīnt. X 7, 15",
+     "cells": [
+      "Quīnt.",
+      "X 7, 15",
+      "pectus est enim, quod disertōs facit, et vīs mentis",
+      "\"it is the heart that makes men eloquent, and the force of the mind\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-x-7-25",
+     "cite": "Quīnt. X 7, 25",
+     "cells": [
+      "Quīnt.",
+      "X 7, 25",
+      "vel sōlī tamen dīcāmus potius quam omnīnō nōn dīcāmus",
+      "\"let us speak even alone rather than not speak at all\": talking Latin to oneself on the way to the shop (Latin Library: *nōn omnīnō*)",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-x-7-28",
+     "cite": "Quīnt. X 7, 28",
+     "cells": [
+      "Quīnt.",
+      "X 7, 28",
+      "nūllum nostrum usquam neglegentem esse sermōnem; quidquid loquēmur ubicumque, sit prō suā scīlicet portiōne perfectum",
+      "Cicero's rule: \"our talk should never be careless; whatever we say, wherever, should be perfect in its own measure\": daily speech as practice",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "md": "# Liber XI — memoria et vōx"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-xi-2-1",
+     "cite": "Quīnt. XI 2, 1",
+     "cells": [
+      "Quīnt.",
+      "XI 2, 1",
+      "frūstrāque docēmur, sī quidquid audīmus praeterfluat",
+      "\"we are taught in vain if whatever we hear flows past us\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-xi-2-13",
+     "cite": "Quīnt. XI 2, 13",
+     "cells": [
+      "Quīnt.",
+      "XI 2, 13",
+      "nam vix eō ultrā līmen ēgressō, trīclīnium illud suprā convīvās corruit",
+      "Simonides: \"hardly had he stepped over the threshold when the dining room fell in on the guests\"",
+      ""
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-xi-2-17",
+     "cite": "Quīnt. XI 2, 17",
+     "cells": [
+      "Quīnt.",
+      "XI 2, 17",
+      "nam cum in loca aliqua post tempus reversī sumus, nōn ipsa agnōscimus tantum, sed etiam, quae in hīs fēcerīmus, reminīscimur",
+      "\"when we go back to a place after a while, we not only recognise it but remember what we did there\": back in a place you used to know (Latin Library: *in iīs*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-xi-2-20",
+     "cite": "Quīnt. XI 2, 20",
+     "cells": [
+      "Quīnt.",
+      "XI 2, 20",
+      "prīmum sēnsum vestibulō quasi adsignant, secundum, puta, ātriō",
+      "the memory palace: \"they put the first idea in the entrance, the second, say, in the hall\": the rooms of the house as a memory game",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-xi-2-33",
+     "cite": "Quīnt. XI 2, 33",
+     "cells": [
+      "Quīnt.",
+      "XI 2, 33",
+      "excitandus est vōce, ut duplicī mōtū juvētur memoria dīcendī et audiendī",
+      "learn aloud, \"so memory is helped by two movements, speaking and hearing\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-xi-2-40",
+     "cite": "Quīnt. XI 2, 40",
+     "cells": [
+      "Quīnt.",
+      "XI 2, 40",
+      "sī quis tamen ūnam maximamque ā mē artem memoriae quaerat, exercitātiō est et labor; multa ēdiscere, multa cōgitāre, et sī fierī potest cotīdiē",
+      "\"if anyone asks me for the one great art of memory: practice and work; learn much by heart, think much, and if possible every day\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-xi-2-41",
+     "cite": "Quīnt. XI 2, 41",
+     "cells": [
+      "Quīnt.",
+      "XI 2, 41",
+      "quārē et puerī statim, ut praecēpī, quam plūrima ēdiscant",
+      "\"so let children, as I said, learn as much as possible by heart from the start\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-xi-2-41--2",
+     "cite": "Quīnt. XI 2, 41",
+     "cells": [
+      "Quīnt.",
+      "XI 2, 41",
+      "tum cotīdiē adjicere singulōs versūs, quōrum accessiō labōrī sēnsum incrēmentī nōn adferat",
+      "\"then add one line a day, an increase too small to feel as more work\": a line a day of Vergil at breakfast",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-xi-2-43",
+     "cite": "Quīnt. XI 2, 43",
+     "cells": [
+      "Quīnt.",
+      "XI 2, 43",
+      "mīrum dictū est nec in prōmptū ratiō, quantum nox interposita adferat firmitātis",
+      "\"it is wonderful, and the reason is not obvious, how much strength one night in between gives to memory\": what was learned at bedtime is there in the morning",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-xi-2-50",
+     "cite": "Quīnt. XI 2, 50",
+     "cells": [
+      "Quīnt.",
+      "XI 2, 50",
+      "vel Mithridātēs, cui duās et vīgintī linguās, quot nātiōnibus imperābat, trāditur nōtās fuisse",
+      "\"or Mithridates, who is said to have known twenty-two languages, one for each nation he ruled\"",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-xi-3-18",
+     "cite": "Quīnt. XI 3, 18",
+     "cells": [
+      "Quīnt.",
+      "XI 3, 18",
+      "propria cuique est, et nōn haec minus auribus quam oculīs illa dīnōscitur",
+      "\"each person's voice is his own, and is known by the ear as a face by the eye\": guess who is speaking",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-xi-3-30",
+     "cite": "Quīnt. XI 3, 30",
+     "cells": [
+      "Quīnt.",
+      "XI 3, 30",
+      "sī fuerit ōs facile, explānātum, jūcundum, urbānum, id est, in quō nūlla neque rūsticitās neque peregrīnitās resonet",
+      "good delivery is \"easy, clear, pleasant, refined, with no sound of the country or of foreign parts\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-xi-3-33",
+     "cite": "Quīnt. XI 3, 33",
+     "cells": [
+      "Quīnt.",
+      "XI 3, 33",
+      "dīlūcida vērō erit prōnūntiātiō prīmum, sī verba tōta exierint, quōrum pars dēvorārī, pars dēstituī solet, plērīsque extrēmās syllabās nōn perferentibus",
+      "\"speech will be clear if words come out whole; people usually swallow some of them and drop others, not carrying through the final syllables\": say the endings",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-xi-3-54",
+     "cite": "Quīnt. XI 3, 54",
+     "cells": [
+      "Quīnt.",
+      "XI 3, 54",
+      "idem, quō facilius verba ōre līberō exprimeret, calculōs linguā volvēns dīcere domī solēbat",
+      "Demosthenes, \"to speak more freely, used to practise at home rolling pebbles on his tongue\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "md": "# Liber XII — vir bonus"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "quint-xii-pr-4",
+     "cite": "Quīnt. XII pr. 4",
+     "cells": [
+      "Quīnt.",
+      "XII pr. 4",
+      "nunc caelum undique et undique pontus",
+      "out at sea, \"now sky all round and sea all round\" (Aen. III 193): a line for the ferry",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-xii-1-1",
+     "cite": "Quīnt. XII 1, 1",
+     "cells": [
+      "Quīnt.",
+      "XII 1, 1",
+      "sit ergō nōbīs ōrātor, quem cōnstituimus, is, quī ā M. Catōne fīnītur, vir bonus dīcendī perītus",
+      "\"let our orator be the one Cato defined: a good man skilled in speaking\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-xii-1-31",
+     "cite": "Quīnt. XII 1, 31",
+     "cells": [
+      "Quīnt.",
+      "XII 1, 31",
+      "neque enim rēctae voluntātī sērum est tempus ūllum",
+      "\"no time is too late for a good will\": never too late to start Latin, or anything",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-xii-5-2",
+     "cite": "Quīnt. XII 5, 2",
+     "cells": [
+      "Quīnt.",
+      "XII 5, 2",
+      "ipsam verēcundiam, vitium quidem, sed amābile et quae virtūtēs facillimē generet",
+      "\"shyness itself, a fault indeed, but a lovable one, and one that most easily breeds virtues\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-xii-10-29",
+     "cite": "Quīnt. XII 10, 29",
+     "cells": [
+      "Quīnt.",
+      "XII 10, 29",
+      "paene nōn hūmānā vōce vel omnīnō nōn vōce potius inter discrīmina dentium efflanda est",
+      "the Latin *f*, \"to be blown out between the gaps of the teeth with a sound hardly human, or rather not a voice at all\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-xii-10-30",
+     "cite": "Quīnt. XII 10, 30",
+     "cells": [
+      "Quīnt.",
+      "XII 10, 30",
+      "quod plēraque nōs illā quasi mūgiente M litterā clūdimus",
+      "\"we end most words with that *m*, which is like a cow mooing\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-xii-10-36",
+     "cite": "Quīnt. XII 10, 36",
+     "cells": [
+      "Quīnt.",
+      "XII 10, 36",
+      "nōn possumus esse tam graciles: sīmus fortiōrēs. subtīlitāte vincimur: valeāmus pondere",
+      "Latin against Greek: \"we cannot be so slender: let us be stronger. We lose in subtlety: let us win by weight\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-xii-11-6",
+     "cite": "Quīnt. XII 11, 6",
+     "cells": [
+      "Quīnt.",
+      "XII 11, 6",
+      "quid porrō est honestius quam docēre quod optimē sciās?",
+      "\"what is more honourable than to teach what you know best?\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "quint-xii-11-8",
+     "cite": "Quīnt. XII 11, 8",
+     "cells": [
+      "Quīnt.",
+      "XII 11, 8",
+      "atque id virō bonō satis est, docuisse quod scierit",
+      "\"and for a good man it is enough to have taught what he knew\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-xii-11-12",
+     "cite": "Quīnt. XII 11, 12",
+     "cells": [
+      "Quīnt.",
+      "XII 11, 12",
+      "nātūra enim nōs ad mentem optimam genuit, adeōque discere meliōra volentibus prōmptum est",
+      "\"nature made us for the best of minds, and learning better things comes easily to those who want to\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-xii-11-13",
+     "cite": "Quīnt. XII 11, 13",
+     "cells": [
+      "Quīnt.",
+      "XII 11, 13",
+      "ut aqua piscibus, ut sicca terrēnīs, circumfūsus nōbīs spīritus volucribus convenit",
+      "\"as water suits fish, dry land the creatures of the earth, the air around us the birds\": a line for a child to finish (*aqua piscibus …*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "quint-xii-11-23",
+     "cite": "Quīnt. XII 11, 23",
+     "cells": [
+      "Quīnt.",
+      "XII 11, 23",
+      "litterās Graecās aetāte jam dēclīnātā didicit, ut esset hominibus documentō ea quoque percipī posse quae senēs concupīssent",
+      "Cato \"learned Greek when he was already old, to show people that even what one wants to learn as an old man can be learned\"",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "quint-xii-11-26",
+     "cite": "Quīnt. XII 11, 26",
+     "cells": [
+      "Quīnt.",
+      "XII 11, 26",
+      "tamen est, ut Cicerō ait, pulchrum in secundīs tertiīsque cōnsistere",
+      "\"still, as Cicero says, it is a fine thing to stand in second or third place\"",
+      ""
+     ],
+     "occ": [
+      "ludus",
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "md": "# Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "Twenty for a parent to have by heart, and some for a child:"
+  },
+  {
+   "type": "prose",
+   "md": "1. nātō fīliō pater spem dē illō prīmum quam optimam capiat (I 1, 1)\n2. ante omnia nē sit vitiōsus sermō nūtrīcibus (I 1, 4)\n3. hās prīmum audiet puer, hārum verba effingere imitandō cōnābitur (I 1, 5)\n4. neutra alterī officiat (I 1, 14)\n5. initia litterārum sōlā memoriā cōnstant (I 1, 19)\n6. lūsus hic sit; et rogētur et laudētur (I 1, 20)\n7. est sua etiam studiīs īnfantia (I 1, 21)\n8. quamquam suus cuique dignus est (I 1, 24)\n9. nōs docuimus, ex nōbīs audiunt (I 2, 7)\n10. fit ex hīs cōnsuētūdō, inde nātūra (I 2, 8)\n11. mihi ille dētur puer, quem laus excitet (I 3, 7)\n12. adeō in tenerīs cōnsuēscere multum est (I 3, 13)\n13. adeō facilius est multa facere quam diū (I 12, 7)\n14. det manum et gradum suum minuat (II 3, 7)\n15. facile remedium est ūbertātī (II 4, 6)\n16. dum omnia timent, nihil cōnantur (II 4, 10)\n17. date puerō pānem, nē plōret (VI 1, 46)\n18. cito scrībendō nōn fit, ut bene scrībātur; bene scrībendō fit, ut cito (X 3, 10)\n19. quantum nox interposita adferat firmitātis (XI 2, 43)\n20. vir bonus dīcendī perītus (XII 1, 1)"
+  },
+  {
+   "type": "prose",
+   "md": "# Notae"
+  },
+  {
+   "type": "prose",
+   "md": "**Book I and a bilingual child today.** Quintilian's situation is that of a child learning Latin at home today, turned around. A Roman boy of good family heard Latin from everyone and Greek only from the people chosen to speak it to him. So Quintilian starts him on Greek, the language the household had to supply, because Latin \"will soak in whether we like it or not\" (*vel nōbīs nōlentibus perbibet*, I 1, 12). For a child learning Latin at home, the supplied language is Latin, from a parent, and the other languages come from everywhere else. Quintilian's advice carries over unchanged. Start with the minority language, and start early, because the first years are the years of memory (I 1, 19) and of easy speech (*intrā biennium … omnia ferē loquuntur*, I 12, 9). Do not overdo it: he warns against speaking only Greek for a long time \"superstitiously\" (*superstitiōsē*, I 1, 13), since the child then carries a foreign accent and foreign idiom into his main language. Then let the other language follow \"not far behind\" until the two run side by side (I 1, 14). His standard is *aequālī cūrā linguam utramque tuērī*, equal care for both, and the promise is that then *neutra alterī officiat*. Two more things in Book I are the modern advice in Roman form. The first is that speech comes from what the child hears around him. So choose the voices (I 1, 4–11), have one adult always at hand to correct mistakes gently and at once (*corrigat prōtinus*, I 1, 11), and remember X 1, 10–11: the children raised by mute nurses never learned to speak. The second is that the method is play. That means *lūsus hic sit*, praise, a rival the child can beat (I 1, 20), ivory letters to handle (I 1, 26), riddle games (I 3, 11), never fear or blows (I 3, 13–17), and breaks kept in measure (I 3, 8–11). His dead son, who preferred his father to his nurses and grandmother (VI pr. 8) and whose elder brother spoke both languages with every letter exact (VI pr. 11), show what that upbringing produced in his own house."
+  },
+  {
+   "type": "prose",
+   "md": "**Quintilian on pronunciation and quantity.** For Quintilian length is part of the word, and a speaker who gets it wrong commits a barbarism \"in time\" (*spatiō*, I 5, 18). That is the view taken here too: macrons as spelling. He uses Vergil's *Italiam* (Aen. I 2) as his example of a short syllable lengthened by licence. The poets' long *Ī-* then became the standard quantity, and it is the one L&S gives and we write (*Ītalia*): a case where usage overruled the grammarian, as Quintilian himself allows (*nisi quod cōnsuētūdō obtinuerit*, I 7, 30). His accent rule (I 5, 31) is the one taught today: one acute per word, never on the last syllable, and the penult decides. Those are the rules a child hears when a parent reads *Arma virumque canō* aloud. For daily speech he asks three things. Every letter should have its own sound (I 11, 4). The ends of words should not be swallowed (*extrēmās syllabās nōn perferentibus*, XI 3, 33), which matters most for the case endings a child must hear: *mēnsā* against *mēnsa*, *venī* against *venīte*. And a child's *l* for *r*, or *t* for *c*, should be corrected early, as with Demosthenes (I 11, 5). He describes *f* as hardly a human sound (XII 10, 29) and the final *m* as a moo (XII 10, 30). Both remarks are evidence for how Latin sounded."
+  },
+  {
+   "type": "prose",
+   "md": "**The *apex*, or why these collections mark every long vowel.** Quintilian himself would not mark every long vowel: it is *ineptissimum* to put an *apex* on every long syllable, since the word itself usually shows its quantity. He keeps it for cases where length decides the sense, such as *malus* and *mālus*, *pālus* and *palūs*, and above all the ablative in *-ā* (I 7, 2–3). He wrote for native speakers. A small child learning Latin as a second home language, and a parent who learned it from books, are in the position of Quintilian's *novīciī*, for whom *sermō Latīnus repugnat* (I 12, 9). For them nothing is clear from the word itself, so every length is marked. The older Roman habit he records, writing long vowels double (*geminātiōne … velut apice*, I 4, 10, and I 7, 14), shows that Romans also felt length was part of spelling."
+  },
+  {
+   "type": "prose",
+   "md": "**Quintilian on *i* and *j*.** I 4, 10–11 is the ancient evidence for our rules on *j*. First, the letters *i* and *u* also stood for consonants: *iam* is written like *etiam* and *uos* like *tuos*. Latin had no separate letter, which is why Claudius tried to add one for *u* (I 7, 26), and *j* and *v* are a later convenience. Second, *i* \"sits upon itself\" (*sibi īnsīdit*): *coniicit* from *iacit* was written with a double *i*. Third, Cicero wrote *aiio* and *Maiia* with *ii*, and Quintilian concludes that one of the two then \"is joined as a consonant\" (*etiam jungētur ut cōnsonāns*). Between vowels, then, the consonant was double, [jj]. That is the house rule. *ajō, Maja, ejus, major, pejus* have a heavy first syllable because the consonant is geminate, not because the vowel is long. So no macron is written before intervocalic *j*, except where a prefix is long by morphology (*dējectus, prōjēcit*). In compounds of *jaciō*, I 4, 11 and I 1, 32 (*adiiciatur* in Butler) show the double *i* that we write as *-jic-* (*adjiciātur, adjicere, injicit*). For *u*, Quintilian's teachers wrote *seruom* and later *seruum* (I 7, 26), and he notes that \"neither way gives the sound we hear\" (*neutrō sānē modō vōx, quam sentīmus, efficitur*). That is the best ancient argument for printing *servus* with a *v*."
+  }
+ ]
+}

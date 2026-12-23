@@ -1,0 +1,3823 @@
+{
+ "slug": "cato",
+ "title": "Locī ex Catōne — *Dē agrī cultūrā*: the kitchen, the garden, the building site",
+ "rows": 217,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin — here above all the recipe and instruction language. Cite as \"(Agr. 76, 3)\", \"(Agr. praef. 4)\"; appendix as \"(Varrō RR I 55, 1)\", \"(Col. XII 47, 5)\"."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Cato is the kitchen Latin.** The *Dē agrī cultūrā* (c. 160 BC) is the oldest surviving Latin prose and the only Roman cookbook before Apicius: chapters 74–89 are real recipes (bread, cheesecake, layered honey-cake, doughnuts, porridge), 104–127 are wines and digestives, 156–158 the cabbage chapters, 162 how to salt a ham. Around them sit the farm (1–9), the building contracts (14–15, 18), the olive harvest (64–69, 144–145), the housekeeper (143), prayers and charms (132–141, 160). Cato does not describe; he commands. The whole book is in the **future imperative** — *facitō, inditō, additō, coquitō, cavētō, scītō* — the \"rule-book\" imperative (\"you shall …\") that classical prose kept for laws, recipes, and wills. It is exactly the register of a parent giving instructions at the counter or in the flower-bed: *farīnam inditō, aquae paulātim additō, ubi bene subēgeris, dēfingitō.* The recurrent frame is *ubi … erit / cum … fēceris, … -tō*: \"when it has dried, put it in\"; \"when you have kneaded it well, shape it.\" Pattern it once and every recipe in the house can be given in Cato's words."
+  },
+  {
+   "type": "prose",
+   "md": "**Archaic forms (keep them, they are the charm).** *siet, sient* = *sit, sint*; *quom* = *cum*; *utī* = *ut*; *fuat* does not occur but *face* = *fac* (5, 7; 32, 1); *-tō / -tōte* future imperatives = *fac, facite* in casual speech; *conmiscētō, inpōnitō, conpōnitō* unassimilated spellings = *commiscētō, impōnitō, compōnitō*; *posīveris* = *posueris*; *jussitur* = *jubētur*; *familiās* archaic genitive in *pater familiās*; *caldus* = *calidus*; *ahēnum* = *aēnum* (bronze pot); *fīnī* \"up to\" with ablative. The classical equivalent is given in the *use* column where it matters. *ēstō, comēstō* \"eat!\" (156, 1) are future imperatives of *edō*, not of *sum* — long *ē* distinguishes them."
+  },
+  {
+   "type": "prose",
+   "md": "Text checked chapter by chapter against the Latin Library text (cltk mirror of thelatinlibrary.com/cato/cato.agri); *u/v* normalised, macrons added, hidden quantities per Lewis. Where its reading differs from the standard text and the difference matters, the row says so; plain misprints are passed over. Chapter numbers are those of the Latin Library / Goetz; section numbers follow the Loeb (Hooper–Ash) division, and where the section is uncertain only the chapter is given. *Fronte capillāta, post est occāsiō calva* is not Cato (Dist. Catōnis II 26) and is omitted. ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Sententiae et pater familiās (praef., 1–5, 61)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "agr-praef-1",
+     "cite": "Agr. praef. 1",
+     "cells": [
+      "Agr.",
+      "praef. 1",
+      "est interdum praestāre mercātūrīs rem quaerere, nisi tam perīculōsum sit, et item faenerārī, sī tam honestum",
+      "weighing a job offer: \"trade would be better, if it weren't so risky\" (the Latin Library text spells it *foenerari*)",
+      ""
+     ],
+     "occ": [
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-praef-2",
+     "cite": "Agr. praef. 2",
+     "cells": [
+      "Agr.",
+      "praef. 2",
+      "virum bonum quom laudābant, ita laudābant: bonum agricolam bonumque colōnum",
+      "the highest praise: \"a good farmer and a good husbandman\" — of a grandfather, a neighbour (*quom* = *cum*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-praef-4",
+     "cite": "Agr. praef. 4",
+     "cells": [
+      "Agr.",
+      "praef. 4",
+      "at ex agricolīs et virī fortissimī et mīlitēs strēnuissimī gignuntur, maximēque pius quaestus stabilissimusque cōnsequitur minimēque invidiōsus",
+      "the praise of farmers; a motto for a garden gate",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-praef-4--2",
+     "cite": "Agr. praef. 4",
+     "cells": [
+      "Agr.",
+      "praef. 4",
+      "nunc, ut ad rem redeam",
+      "\"now, back to the point\" — after a digression",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-1-1",
+     "cite": "Agr. 1, 1",
+     "cells": [
+      "Agr.",
+      "1, 1",
+      "praedium quom parāre cōgitābis, sīc in animō habētō: utī nē cupidē emās nēve operā tuā parcās vīsere et nē satis habeās semel circumīre; quotiēns ībis, totiēns magis placēbit quod bonum erit",
+      "house- or land-hunting: don't buy in a hurry, go and look, more than once (*habētō* = *habē*; *utī nē* = *ut nē*)",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-1-2",
+     "cite": "Agr. 1, 2",
+     "cells": [
+      "Agr.",
+      "1, 2",
+      "vīcīnī quō pactō niteant, id animum advertitō",
+      "look how the neighbours' places are kept",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-1-2--2",
+     "cite": "Agr. 1, 2",
+     "cells": [
+      "Agr.",
+      "1, 2",
+      "utī eō introeās et circumspiciās, utī inde exīre possīs",
+      "\"go in and look around — so that you can get out again\": any commitment you may want to leave",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-1-3",
+     "cite": "Agr. 1, 3",
+     "cells": [
+      "Agr.",
+      "1, 3",
+      "sī poteris, sub rādīce montis siet, in merīdiem spectet, locō salūbrī",
+      "the ideal site: foot of the mountain, facing south, healthy spot (*siet* = *sit*)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-1-4",
+     "cite": "Agr. 1, 4",
+     "cells": [
+      "Agr.",
+      "1, 4",
+      "cavētō aliēnam disciplīnam temere contemnās",
+      "don't rashly scorn someone else's way of doing things (*cavētō* = *cavē*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-1-5",
+     "cite": "Agr. 1, 5",
+     "cells": [
+      "Agr.",
+      "1, 5",
+      "dē dominō bonō bonōque aedificātōre melius emētur",
+      "buy from a good owner and a good builder",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-1-5--2",
+     "cite": "Agr. 1, 5",
+     "cells": [
+      "Agr.",
+      "1, 5",
+      "ad vīllam cum veniēs, vidētō vāsa torcula et dōlia multane sient",
+      "when you get to the house, check the presses and jars — count the equipment before you believe the sales pitch",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-1-6",
+     "cite": "Agr. 1, 6",
+     "cells": [
+      "Agr.",
+      "1, 6",
+      "scītō idem agrum quod hominem, quamvīs quaestuōsus siet, sī sūmptuōsus erit, relinquī nōn multum",
+      "a farm is like a man: high earner, high spender, nothing left (*scītō* = \"know that\")",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-1-7",
+     "cite": "Agr. 1, 7",
+     "cells": [
+      "Agr.",
+      "1, 7",
+      "sī mē rogābis, sīc dīcam",
+      "\"if you ask me, I'd say …\" — then your ranking",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-2-1",
+     "cite": "Agr. 2, 1",
+     "cells": [
+      "Agr.",
+      "2, 1",
+      "pater familiās, ubi ad vīllam vēnit, ubi larem familiārem salūtāvit, fundum eōdem diē, sī potest, circumeat; sī nōn eōdem diē, at postrīdiē",
+      "coming home: greet the hearth, then walk the whole plot — today, or at latest tomorrow",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-2-1--2",
+     "cite": "Agr. 2, 1",
+     "cells": [
+      "Agr.",
+      "2, 1",
+      "vīlicum vocet, roget quid operis siet factum, quid restet, satisne temperī opera sient cōnfecta, possitne quae reliqua sient cōnficere, et quid factum vīnī, frūmentī aliārumque rērum omnium",
+      "the inspection questions, Cato's actual words: *quid factum? quid restat? satisne temperī?* — asking a child what got done while you were out (*temperī* = *tempore*, \"in time\")",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-2-2",
+     "cite": "Agr. 2, 2",
+     "cells": [
+      "Agr.",
+      "2, 2",
+      "dīcit vīlicus sēdulō sē fēcisse, servōs nōn valuisse, tempestātēs malās fuisse, servōs aufūgisse, opus pūblicum effēcisse",
+      "the catalogue of excuses: \"I tried hard; the slaves were ill; the weather was bad; slaves ran away; I had public work to do\"",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-2-2--2",
+     "cite": "Agr. 2, 2",
+     "cells": [
+      "Agr.",
+      "2, 2",
+      "ubi eās aliāsque causās multās dīxit, ad ratiōnem operum operārumque revocā",
+      "when the excuses are over, back to the account of what was done",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-2-3",
+     "cite": "Agr. 2, 3",
+     "cells": [
+      "Agr.",
+      "2, 3",
+      "cum tempestātēs pluviae fuerint, quae opera per imbrem fierī potuerint: dōlia lavārī, picārī, vīllam pūrgārī, frūmentum trānsferrī, stercus forās efferrī … fūnēs sarcīrī, novōs fierī",
+      "rainy-day jobs: wash the jars, clean the house, carry the compost out, mend the ropes",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-2-4",
+     "cite": "Agr. 2, 4",
+     "cells": [
+      "Agr.",
+      "2, 4",
+      "ubi cognita aequō animō sient quae reliqua opera sient, cūrārī utī perficiantur",
+      "once you calmly know what is left, see that it gets finished",
+      ""
+     ],
+     "occ": [
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-2-7",
+     "cite": "Agr. 2, 7",
+     "cells": [
+      "Agr.",
+      "2, 7",
+      "patrem familiās vēndācem, nōn ēmācem esse oportet",
+      "the father of the house should be a seller, not a buyer — said at the till",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-3-1",
+     "cite": "Agr. 3, 1",
+     "cells": [
+      "Agr.",
+      "3, 1",
+      "aedificāre diū cōgitāre oportet, cōnserere cōgitāre nōn oportet, sed facere oportet",
+      "think long before building; don't think about planting, just plant",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-3-1--2",
+     "cite": "Agr. 3, 1",
+     "cells": [
+      "Agr.",
+      "3, 1",
+      "ita aedificēs, nē vīlla fundum quaerat nec fundus vīllam",
+      "build so that the house doesn't outgrow the land nor the land the house (the Latin Library text, followed here, has *nec*; the Loeb text has *nēve*)",
+      ""
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-3-2",
+     "cite": "Agr. 3, 2",
+     "cells": [
+      "Agr.",
+      "3, 2",
+      "utī lubeat cāritātem exspectāre: et reī et virtūtī et glōriae erit",
+      "a full cellar lets you wait for a good price (*lubeat* = *libeat*)",
+      ""
+     ],
+     "occ": [
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-3-3",
+     "cite": "Agr. 3, 3",
+     "cells": [
+      "Agr.",
+      "3, 3",
+      "cōgitātō quotannīs tempestātēs magnās venīre et oleam dējicere solēre. sī cito sustuleris et vāsa parāta erunt, damnī nihil erit ex tempestāte",
+      "expect the autumn storm every year; be ready and no harm done (*cōgitātō* = *cōgitā*)",
+      ""
+     ],
+     "occ": [
+      "caelum",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-4",
+     "cite": "Agr. 4",
+     "cells": [
+      "Agr.",
+      "4",
+      "vīllam urbānam prō cōpiā aedificātō",
+      "build the house according to your means",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-4--2",
+     "cite": "Agr. 4",
+     "cells": [
+      "Agr.",
+      "4",
+      "in bonō praediō sī bene aedificāveris, bene posīveris, rūrī sī rēctē habitāveris, libentius et saepius veniēs … frōns occipitiō prior est",
+      "build well and you'll come more often; \"the face is before the back of the head\" — the owner's eye matters most (*posīveris* = *posueris*)",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-4--3",
+     "cite": "Agr. 4",
+     "cells": [
+      "Agr.",
+      "4",
+      "vīcīnīs bonus estō; familiam nē sīverīs peccāre",
+      "be good to the neighbours; don't let your household misbehave",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-4--4",
+     "cite": "Agr. 4",
+     "cells": [
+      "Agr.",
+      "4",
+      "sī aedificābis, operīs, jūmentīs, māteriē adjuvābunt",
+      "if you build, the neighbours will help with labour, animals, timber",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-5-1",
+     "cite": "Agr. 5, 1",
+     "cells": [
+      "Agr.",
+      "5, 1",
+      "disciplīnā bonā ūtātur. fēriae serventur. aliēnō manum abstineat, sua servet dīligenter",
+      "house rules: discipline, keep the holidays, hands off other people's things, look after your own",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-5-1--2",
+     "cite": "Agr. 5, 1",
+     "cells": [
+      "Agr.",
+      "5, 1",
+      "familiae male nē sit, nē algeat, nē ēsuriat",
+      "let the household not be badly off, nor cold, nor hungry",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-5-2",
+     "cite": "Agr. 5, 2",
+     "cells": [
+      "Agr.",
+      "5, 2",
+      "vīlicus nē sit ambulātor, sōbrius siet semper, ad cēnam nēquō eat",
+      "the manager shouldn't wander, should stay sober, shouldn't go out to dinner (*nēquō* = *nē quō*)",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-5-2--2",
+     "cite": "Agr. 5, 2",
+     "cells": [
+      "Agr.",
+      "5, 2",
+      "nē plūs cēnseat sapere sē quam dominum",
+      "\"don't think you know better than the master\" — comic, to a small child",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-5-4",
+     "cite": "Agr. 5, 4",
+     "cells": [
+      "Agr.",
+      "5, 4",
+      "opus rūsticum omne cūret utī sciat facere, et id faciat saepe, dum nē lassus fīat",
+      "know how to do every job yourself, and do it often — but not till you're worn out",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-5-5",
+     "cite": "Agr. 5, 5",
+     "cells": [
+      "Agr.",
+      "5, 5",
+      "prīmus cubitū surgat, postrēmus cubitum eat. prius vīllam videat clausa utī siet, et utī suō quisque locō cubet",
+      "first up, last to bed; check the house is locked and everyone in his own bed — bedtime round",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-5-6",
+     "cite": "Agr. 5, 6",
+     "cells": [
+      "Agr.",
+      "5, 6",
+      "arātra vōmerēsque facitō utī bonōs habeās",
+      "keep your tools good (*facitō utī* = \"see to it that\")",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-5-7",
+     "cite": "Agr. 5, 7",
+     "cells": [
+      "Agr.",
+      "5, 7",
+      "opera omnia mātūrē cōnficiās face. nam rēs rūstica sīc est, sī ūnam rem sērō fēceris, omnia opera sērō faciēs",
+      "do everything in good time: one job late, every job late (*face* = *fac*)",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-5-8",
+     "cite": "Agr. 5, 8",
+     "cells": [
+      "Agr.",
+      "5, 8",
+      "stercilīnum magnum studē ut habeās. stercus sēdulō cōnservā",
+      "have a big compost heap; save the muck carefully",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-39-2",
+     "cite": "Agr. 39, 2",
+     "cells": [
+      "Agr.",
+      "39, 2",
+      "per imbrem in vīllā quaeritō quid fierī possit. nē cessētur, munditiās facitō. cōgitātō, sī nihil fīet, nihilō minus sūmptum futūrum",
+      "when it rains, find something to do indoors; no idling — clean. Nothing done still costs",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-37",
+     "cite": "Agr. 37",
+     "cells": [
+      "Agr.",
+      "37",
+      "per hiemem lūcubrātiōne haec facitō",
+      "winter-evening jobs by lamplight",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-54",
+     "cite": "Agr. 54",
+     "cells": [
+      "Agr.",
+      "54",
+      "nihil est quod magis expediat, quam bovēs bene cūrāre",
+      "nothing pays better than looking after the animals",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-61-1",
+     "cite": "Agr. 61, 1",
+     "cells": [
+      "Agr.",
+      "61, 1",
+      "quid est agrum bene colere? bene arāre. quid secundum? arāre. quid tertium? stercorāre",
+      "the catechism, as question and answer with a child",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-73",
+     "cite": "Agr. 73",
+     "cells": [
+      "Agr.",
+      "73",
+      "pellem anguīnam ubi vīderis, tollitō et conditō, nē quaerās cum opus siet",
+      "\"when you see a snake-skin, pick it up and keep it\" — the forest find",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-134-2",
+     "cite": "Agr. 134, 2",
+     "cells": [
+      "Agr.",
+      "134, 2",
+      "utī siēs volēns propitius mihi līberīsque meīs domō familiaeque meae",
+      "the family blessing from the harvest prayer (to Janus): \"be gracious to me, my children, my house, and household\" (*siēs* = *sīs*)",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-141-2",
+     "cite": "Agr. 141, 2",
+     "cells": [
+      "Agr.",
+      "141, 2",
+      "Mārs pater, tē precor quaesōque utī siēs volēns propitius mihi domō familiaeque nostrae",
+      "the *lustrātiō* prayer — to be said walking the boundary of the plot",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-160",
+     "cite": "Agr. 160",
+     "cells": [
+      "Agr.",
+      "160",
+      "luxum sīquod est, hāc cantiōne sānum fīet … \"huat haut haut istasis tarsis ardannabou dannaustra\"",
+      "the magic words for a sprain — say them over a bumped knee",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "ludus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Aedificātiō (14–15, 18, 20–22, 38, 128, 155)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "agr-14-1",
+     "cite": "Agr. 14, 1",
+     "cells": [
+      "Agr.",
+      "14, 1",
+      "vīllam aedificandam sī locābis novam ab solō, faber haec faciat oportet. parietēs omnēs, utī jussitur, calce et caementīs, pīlās ex lapide angulārī, tigna omnia, quae opus sunt, līmina, postēs, jugūmenta, asserēs, fulmentās",
+      "the building contract: \"if you let the building of a new house from the ground up, the builder is to do this: all the walls, as ordered, in lime and rubble …\" — the scope of works (*jussitur* = *jubētur*)",
+      ""
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-14",
+     "cite": "Agr. 14",
+     "cells": [
+      "Agr.",
+      "14",
+      "focum, jānuam maximam et alternam quam volet dominus, fenestrās, clatrōs in fenestrās",
+      "hearth, main door and a second one where the owner wants, windows, window bars — the spec list",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-14--2",
+     "cite": "Agr. 14",
+     "cells": [
+      "Agr.",
+      "14",
+      "hae reī māteriem et quae opus sunt dominus praebēbit … lapidem, calcem, harēnam, aquam, paleās, terram unde lutum fīat",
+      "the owner supplies the materials: stone, lime, sand, water, straw, earth for mud",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-14-3",
+     "cite": "Agr. 14, 3",
+     "cells": [
+      "Agr.",
+      "14, 3",
+      "sī dē caelō vīlla tācta siet, dē eā rē verba utī fīant",
+      "the lightning clause: \"if the house is struck from heaven, let the words for it be said\", that is, a prayer of expiation",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-14--3",
+     "cite": "Agr. 14",
+     "cells": [
+      "Agr.",
+      "14",
+      "nummōs fidē bonā solvat",
+      "pay in good faith — paying the builder",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-14-4",
+     "cite": "Agr. 14, 4",
+     "cells": [
+      "Agr.",
+      "14, 4",
+      "tēctum sīc numerābitur: tēgula integra quae erit, unde quārta pars abierit, duae prō ūnā",
+      "counting tiles: a whole tile counts; one missing a quarter counts two for one",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-14-5",
+     "cite": "Agr. 14, 5",
+     "cells": [
+      "Agr.",
+      "14, 5",
+      "vīlla lapide calce. fundāmenta suprā terram pede, cēterōs parietēs ex latere, jugūmenta et antepāgmenta quae opus erunt inditō",
+      "the stone house: foundations a foot above ground, the rest in brick, lintels and door-frames as needed (*inditō* = *inde*, \"put in\")",
+      ""
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-14-5--2",
+     "cite": "Agr. 14, 5",
+     "cells": [
+      "Agr.",
+      "14, 5",
+      "locō pestilentī, ubi aestāte fierī nōn potest, bonō dominō pars quārta pretī accēdat",
+      "an unhealthy site, where no work can be done in summer, adds a quarter to the price",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-15",
+     "cite": "Agr. 15",
+     "cells": [
+      "Agr.",
+      "15",
+      "māceriās ex calce caementīs silice … altam P. V et columen P. I, crassam P. I S, longam P. XIV",
+      "the boundary wall: lime, rubble, flint; five feet high plus a one-foot cap, a foot and a half thick",
+      ""
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-15--2",
+     "cite": "Agr. 15",
+     "cells": [
+      "Agr.",
+      "15",
+      "calcis in P. singulōs in longitūdinem modium ūnum, harēnae modiōs duōs",
+      "the mortar ratio: one measure of lime to two of sand per foot of wall — say it while mixing",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-18",
+     "cite": "Agr. 18",
+     "cells": [
+      "Agr.",
+      "18",
+      "fundāmenta bona facitō alta P. V, inibi lapidēs silicēs",
+      "make good foundations five feet deep, with flint in them",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-18--2",
+     "cite": "Agr. 18",
+     "cells": [
+      "Agr.",
+      "18",
+      "fundāmenta prīmum festūcātō, posteā caementīs minūtīs et calce harēnātō sēmipedem ūnum quodque corium struitō",
+      "ram the foundations first, then build each course half a foot of small rubble and lime-mortar",
+      ""
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-18--3",
+     "cite": "Agr. 18",
+     "cells": [
+      "Agr.",
+      "18",
+      "pavīmenta ad hunc modum facitō: ubi lībrāveris, dē glāreā et calce harēnātō prīmum corium facitō, id pīlīs subigitō, idem alterum corium facitō … ubi strūctum erit, pavītō fricātōque, utī pavīmentum bonum siet",
+      "the floor screed: level it, lay gravel and mortar, pound it, second layer, then beat and rub it smooth (*subigitō* — the same verb as kneading dough)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-18--4",
+     "cite": "Agr. 18",
+     "cells": [
+      "Agr.",
+      "18",
+      "orbem ex ulmō aut ex corylō facitō: sī utrumque habēbis, alternās inditō",
+      "elm or hazel; if you have both, alternate them — choosing timber",
+      ""
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-20-1",
+     "cite": "Agr. 20, 1",
+     "cells": [
+      "Agr.",
+      "20, 1",
+      "sī movēbitur, eximitō; dēnuō eōdem modō facitō, nē sē moveat",
+      "\"if it wobbles, take it out and do it again the same way so it doesn't move\" — any fixing job",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-22",
+     "cite": "Agr. 22",
+     "cells": [
+      "Agr.",
+      "22",
+      "domī melius concinnātur et accommodātur",
+      "it's better set up and adjusted at home — DIY beats buying ready-made",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-38-2",
+     "cite": "Agr. 38, 2",
+     "cells": [
+      "Agr.",
+      "38, 2",
+      "ignem cavētō nē intermittās quīn semper siet",
+      "keep the fire going without a break — the stove in winter",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-38",
+     "cite": "Agr. 38",
+     "cells": [
+      "Agr.",
+      "38",
+      "hoc signī erit, ubi calx cocta erit",
+      "\"this will be the sign that it's done\" — the doneness test, for lime or for bread",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-128",
+     "cite": "Agr. 128",
+     "cells": [
+      "Agr.",
+      "128",
+      "habitātiōnem dēlutāre … ita neque aspergō nocēbit, neque mūrēs cava facient, neque herba nāscētur",
+      "plastering the house with mud and straw: no damp, no mouse-holes, no weeds",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-155",
+     "cite": "Agr. 155",
+     "cells": [
+      "Agr.",
+      "155",
+      "in vīllā, cum pluet, circumīre oportet, sīcubi perpluat, et signāre carbōne, cum dēsierit pluere, utī tēgula mūtētur",
+      "when it rains, walk round inside and mark the leaks with charcoal, so the tile can be changed when it stops",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "domus",
+      "aedificatio"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Hortus et pōmārium (6–8, 28, 40–53, 131, 161)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "agr-6-1",
+     "cite": "Agr. 6, 1",
+     "cells": [
+      "Agr.",
+      "6, 1",
+      "ubi ager crassus et laetus est sine arboribus, eum agrum frūmentārium esse oportet",
+      "rich open ground is for grain — deciding what goes where",
+      ""
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-6",
+     "cite": "Agr. 6",
+     "cells": [
+      "Agr.",
+      "6",
+      "ibi corrūdam seritō, unde asparagī fīant",
+      "plant wild asparagus there (*seritō* = *sere*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-7-3",
+     "cite": "Agr. 7, 3",
+     "cells": [
+      "Agr.",
+      "7, 3",
+      "pōma, māla strutea, cotōnea Scantiāna, Quiriniāna, item alia conditīva, māla mustea et Pūnica … pira volaema, Aniciāna sēmentīva (haec conditīva in sapā bona erunt), Tarentīna, mustea, cucurbitīva, item alia genera quam plūrima seritō aut īnseritō",
+      "the orchard list: apples (sparrow-apples, quinces, keepers, must-apples, pomegranates), pears (the big ones, the autumn ones, Tarentine, gourd-pears) — \"plant or graft as many kinds as you can\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-7-4",
+     "cite": "Agr. 7, 4",
+     "cells": [
+      "Agr.",
+      "7, 4",
+      "sorba in sapā condere vel siccāre; ārida faciās. item pira faciās",
+      "sorbs in must or dried; dry them — do the same with pears",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-8-2",
+     "cite": "Agr. 8, 2",
+     "cells": [
+      "Agr.",
+      "8, 2",
+      "sub urbe hortum omne genus, corōnāmenta omne genus … nucēs calvās, Abellānās, Praenestīnās, Graecās, haec facitō utī serantur",
+      "the town garden: every vegetable, every flower, walnuts, hazels, Praeneste nuts, almonds",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-8-2--2",
+     "cite": "Agr. 8, 2",
+     "cells": [
+      "Agr.",
+      "8, 2",
+      "ita paret itaque cōnserat, utī quam sollertissimum habeat",
+      "plant it so it's as clever as can be — the small plot that does everything",
+      ""
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-28-1",
+     "cite": "Agr. 28, 1",
+     "cells": [
+      "Agr.",
+      "28, 1",
+      "cum serēs, bene cum rādīcibus eximitō cum terrā suā quam plūrimā circumligātōque, utī ferre possīs",
+      "transplanting: lift with the roots and as much of its own soil as possible, tie it up so you can carry it",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-28-1--2",
+     "cite": "Agr. 28, 1",
+     "cells": [
+      "Agr.",
+      "28, 1",
+      "cavētō, quom ventus siet aut imber, effodiās aut ferās",
+      "don't dig up or carry a tree in wind or rain",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-28-2",
+     "cite": "Agr. 28, 2",
+     "cells": [
+      "Agr.",
+      "28, 2",
+      "in scrobe quom pōnēs, summam terram subditō; posteā operītō terrā rādīcibus fīnī, deinde calcātō pedibus bene",
+      "planting a tree with a child: topsoil in the hole first, cover to the top of the roots, then tread it in well (*calcātō* = *calcā*; *rādīcibus fīnī* \"up to the roots\")",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-40-1",
+     "cite": "Agr. 40, 1",
+     "cells": [
+      "Agr.",
+      "40, 1",
+      "fīcōs, olea, māla, pira, vītēs īnserī oportet lūnā silentī post merīdiem sine ventō austrō",
+      "grafting figs, olives, apples, pears, vines: new moon, afternoon, no south wind",
+      ""
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-40",
+     "cite": "Agr. 40",
+     "cells": [
+      "Agr.",
+      "40",
+      "argillam vel crētam coadditō, harēnae paululum et fimum bubulum, haec ūnā bene condepsitō, quam maximē utī lentum fīat",
+      "grafting clay: clay, a little sand, cow-dung, knead it all together till it's sticky — the same verb as bread; mud pies",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-40--2",
+     "cite": "Agr. 40",
+     "cells": [
+      "Agr.",
+      "40",
+      "quot genera volēs, tot inditō",
+      "as many kinds as you like, put them in — one tree, several grafts",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-41-1",
+     "cite": "Agr. 41, 1",
+     "cells": [
+      "Agr.",
+      "41, 1",
+      "pirōrum ac mālōrum īnsitiō per vēr et per sōlstitium diēs L et per vīndēmiam",
+      "when to graft pears and apples: spring, fifty days round midsummer, and at vintage",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-45-1",
+     "cite": "Agr. 45, 1",
+     "cells": [
+      "Agr.",
+      "45, 1",
+      "cum tāleam dēmittēs, pede tāleam opprimitō. sī parum dēscendet, malleō aut mateolā adigitō",
+      "push the cutting in with your foot; if it won't go, drive it with a mallet",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-46",
+     "cite": "Agr. 46",
+     "cells": [
+      "Agr.",
+      "46",
+      "signumque aput tāleam adpōnitō crēbrōque sarītō, sī volēs cito sēmina crēscant",
+      "put a label by the cutting and hoe often if you want the seedlings to grow fast (*aput* = *apud*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-48-1",
+     "cite": "Agr. 48, 1",
+     "cells": [
+      "Agr.",
+      "48, 1",
+      "tum sēmen seritō crēbrum tamquam līnum, eō terram crībrō incernitō altam digitum trānsversum",
+      "sow the seed thick like flax, then sift a finger's depth of soil over it — sowing with a child",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-48-2",
+     "cite": "Agr. 48, 2",
+     "cells": [
+      "Agr.",
+      "48, 2",
+      "crēbrō runcātō. simul herbae incēperint nāscī, eximitō",
+      "weed often; as soon as the weeds appear, pull them",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-51",
+     "cite": "Agr. 51",
+     "cells": [
+      "Agr.",
+      "51",
+      "ab arbore abs terrā pullī quī nāscentur, eōs in terram dēprimitō extollitōque prīmōrem partem, utī rādīcem capiat; inde bienniō post effoditō seritōque",
+      "layering the apple tree's suckers: bend them down, tip up, let them root; dig up and plant two years later",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-53",
+     "cite": "Agr. 53",
+     "cells": [
+      "Agr.",
+      "53",
+      "faenum, ubi tempus erit, secātō cavētōque nē sērō secēs",
+      "cut the hay when it's time, and don't be late",
+      ""
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-131",
+     "cite": "Agr. 131",
+     "cells": [
+      "Agr.",
+      "131",
+      "pirō flōrente dapem prō būbus facitō. posteā vernō arāre incipitō",
+      "when the pear blossoms, make the offering; then start the spring work — the calendar by the tree",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-161-2",
+     "cite": "Agr. 161, 2",
+     "cells": [
+      "Agr.",
+      "161, 2",
+      "cavētōque nē asparagus ūnā cum herbā vellātur",
+      "mind you don't pull the asparagus up with the weeds",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-161-3",
+     "cite": "Agr. 161, 3",
+     "cells": [
+      "Agr.",
+      "161, 3",
+      "nam sī dēfringēs, stirpēs fīent et intermorientur",
+      "if you snap them off they'll go to stumps and die — pull, don't break",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Olīvētum et oleum (3, 7, 31, 64–69, 117–119, 144) — for the olive harvest"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "agr-3-2--2",
+     "cite": "Agr. 3, 2",
+     "cells": [
+      "Agr.",
+      "3, 2",
+      "olea ubi lēcta siet, oleum fīat continuō, nē corrumpātur",
+      "once the olives are picked, press at once",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-3-4",
+     "cite": "Agr. 3, 4",
+     "cells": [
+      "Agr.",
+      "3, 4",
+      "ex quāvīs oleā oleum viridius et bonum fierī potest, sī temperī faciēs",
+      "any olive gives green good oil, if you press in time",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-7-4--2",
+     "cite": "Agr. 7, 4",
+     "cells": [
+      "Agr.",
+      "7, 4",
+      "oleās orcītēs, posiās; eae optimē conduntur vel viridēs in muriā vel in lentiscō contūsae, vel orcītēs ubi nigrae erunt et siccae, sale cōnfriātō diēs V; posteā salem excutitō, in sōle pōnitō bīduum, vel sine sale in dēfrutum conditō",
+      "table olives: green in brine or crushed with mastic; black ones rubbed with salt five days, salt shaken off, two days in the sun, or in boiled must",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-31-1",
+     "cite": "Agr. 31, 1",
+     "cells": [
+      "Agr.",
+      "31, 1",
+      "ad oleam cōgendam quae opus erunt parentur",
+      "get ready what the harvest needs — the day before",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-64-1",
+     "cite": "Agr. 64, 1",
+     "cells": [
+      "Agr.",
+      "64, 1",
+      "olea ubi mātūra erit, quam prīmum cōgī oportet, quam minimum in terrā et in tabulātō esse oportet. in terrā et in tabulātō pūtēscit",
+      "gather as soon as ripe; as little time as possible on the ground or the floor — it rots",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-64-1--2",
+     "cite": "Agr. 64, 1",
+     "cells": [
+      "Agr.",
+      "64, 1",
+      "nōlītō crēdere oleum in tabulātō posse crēscere",
+      "\"don't believe the oil grows while it waits on the floor\" (*nōlītō* = *nōlī*)",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-64-2",
+     "cite": "Agr. 64, 2",
+     "cells": [
+      "Agr.",
+      "64, 2",
+      "quam citissimē cōnficiēs, tam maximē expediet",
+      "the faster you finish, the better it pays",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-64-2--2",
+     "cite": "Agr. 64, 2",
+     "cells": [
+      "Agr.",
+      "64, 2",
+      "oleum, sī poteris, bis in diē dēplētō",
+      "draw off the oil twice a day if you can",
+      ""
+     ],
+     "occ": [
+      "culina",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-65-1",
+     "cite": "Agr. 65, 1",
+     "cells": [
+      "Agr.",
+      "65, 1",
+      "oleum viride sīc facitō. oleam quam prīmum ex terrā tollitō. sī inquināta erit, lavātō ā foliīs et stercore pūrgātō",
+      "green oil: pick the olives up off the ground at once; if dirty, wash and clean off leaves and muck — the sorting table",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-65-1--2",
+     "cite": "Agr. 65, 1",
+     "cells": [
+      "Agr.",
+      "65, 1",
+      "olea ubi nigra erit, stringitō. quam acerbissimā oleā oleum faciēs, tam oleum optimum erit",
+      "strip when black; the sharper the olive, the better the oil (*stringitō* = *stringe*, \"strip the branch\")",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-65-2",
+     "cite": "Agr. 65, 2",
+     "cells": [
+      "Agr.",
+      "65, 2",
+      "sī gelicidia erunt, cum oleam cōgēs, trīduum atque quatriduum post oleum facitō. eam oleam, sī volēs, sale spargitō. quam calidissimum torculārium et cellam habētō",
+      "after frost, wait three or four days; salt them if you like; keep the press-room warm",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-66",
+     "cite": "Agr. 66",
+     "cells": [
+      "Agr.",
+      "66",
+      "quam mundissimē pūrissimēque fīat",
+      "as clean and pure as possible — the rule for anything that touches oil",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-66--2",
+     "cite": "Agr. 66",
+     "cells": [
+      "Agr.",
+      "66",
+      "amurcam caveat nē tollat",
+      "don't let the lees in",
+      ""
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-67",
+     "cite": "Agr. 67",
+     "cells": [
+      "Agr.",
+      "67",
+      "fracēs cotīdiē rēiciat",
+      "throw out the pressings every day",
+      ""
+     ],
+     "occ": [
+      "culina",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-68",
+     "cite": "Agr. 68",
+     "cells": [
+      "Agr.",
+      "68",
+      "ubi vīndēmia et olētās facta erit, prēla extollitō … omnia quīs ūsus erit, in suō quidque locō repōnitō",
+      "harvest over: raise the beams, hang the ropes, put every single thing back in its place (*quīs* = *quibus*)",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-117",
+     "cite": "Agr. 117",
+     "cells": [
+      "Agr.",
+      "117",
+      "oleae albae quō modō condiantur. antequam nigrae fīant, contundantur et in aquam dējiciantur. crēbrō aquam mūtet",
+      "curing green olives: crush before they blacken, into water, change the water often",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-117--2",
+     "cite": "Agr. 117",
+     "cells": [
+      "Agr.",
+      "117",
+      "manibus siccīs, cum ūtī volēs, sūmitō",
+      "take them out with dry hands — the jar rule",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-119",
+     "cite": "Agr. 119",
+     "cells": [
+      "Agr.",
+      "119",
+      "epitȳrum album nigrum variumque sīc facitō. ex oleīs albīs nigrīs variīsque nucleōs ējicitō. sīc conditō. concīditō ipsās, additō oleum, acētum coriandrum, cumīnum fēniculum rūtam, mentam. in orculam conditō, oleum suprā siet. ita ūtitō",
+      "the tapenade: stone the olives, chop, add oil, vinegar, coriander, cumin, fennel, rue, mint; into a jar with oil on top",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-144-1",
+     "cite": "Agr. 144, 1",
+     "cells": [
+      "Agr.",
+      "144, 1",
+      "oleam nē stringitō nēve verberātō injussū dominī aut custōdis",
+      "don't strip or beat the olives without the owner's say-so — to the small helper with the stick",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-144",
+     "cite": "Agr. 144",
+     "cells": [
+      "Agr.",
+      "144",
+      "scālae ita utī datae erunt, ita redditō, nisi quae vetustāte frāctae erunt",
+      "return the ladders as you got them, unless they broke of old age",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "mores"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Culīna: the recipes (74–89, 121, 156–158, 162)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "agr-74",
+     "cite": "Agr. 74",
+     "cells": [
+      "Agr.",
+      "74",
+      "pānem depstīcium sīc facitō. manūs mortāriumque bene lavātō. farīnam in mortārium inditō, aquae paulātim additō subigitōque pulchrē. ubi bene subēgeris, dēfingitō coquitōque sub testū",
+      "kneaded bread, entire: wash hands and bowl; flour in, water little by little, knead it nicely; when well kneaded, shape and bake under the crock (= in a covered pot / Dutch oven). The template for every bread day",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-75",
+     "cite": "Agr. 75",
+     "cells": [
+      "Agr.",
+      "75",
+      "lībum hōc modō facitō. cāseī P. II bene disterat in mortāriō. ubi bene distrīverit, farīnae silīgineae lībram aut, sī volēs tenerius esse, sēlībram similāginis eōdem inditō permiscētōque cum cāseō bene. ōvum ūnum additō et ūnā permiscētō bene. inde pānem facitō, folia subditō, in focō caldō sub testū coquitō lēniter",
+      "cheese-bread, entire: two pounds of cheese crushed; a pound of flour (or half a pound of fine flour for a softer one); one egg; shape a loaf, bay leaves under it, bake slowly under the crock",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-76",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "placentam sīc facitō. farīnae silīgineae L. II, unde solum faciās, in tracta farīnae L. IIII et alicae prīmae L. II",
+      "the layered honey-cake: 2 lb flour for the base, 4 lb flour + 2 lb best groats for the sheets",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76--2",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "alicam in aquam īnfunditō. ubi bene mollis erit, in mortārium pūrum inditō siccātōque bene. deinde manibus depsitō. ubi bene subāctum erit, farīnae L. IIII paulātim additō. id utrumque tracta facitō",
+      "soak the groats; when soft, into a clean bowl, dry well, knead by hand; when well worked, add the flour little by little; make sheets of both",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76--3",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "in quālō, ubi ārēscant, conpōnitō. ubi ārēbunt, conpōnitō pūriter",
+      "lay the sheets in a basket to dry; when dry, stack them cleanly — pasta sheets on the rack",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76--4",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "cum faciēs singula tracta, ubi depsueris, pannō oleō ūnctō tangitō et circumtergētō unguitōque",
+      "each sheet, once kneaded: touch with an oiled cloth, wipe round, and oil it",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76--5",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "ubi tracta erunt, focum, ubi coquās, calfacitō bene et testum",
+      "when the sheets are ready, heat the hearth and the crock well — preheat the oven (*calfacitō* = *calefacitō*)",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-76--6",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "posteā farīnae L. II cōnspargitō condepsitōque. inde facitō solum tenue",
+      "then wet the 2 lb of flour and knead it; make a thin base",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76--7",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "cāseī ovillī P. XIIII nē acidum et bene recēns in aquam inditō. ibi mācerātō, aquam ter mūtātō",
+      "14 lb fresh, not sour, sheep's cheese into water; soak, change the water three times",
+      ""
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76--8",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "inde eximitō siccātōque bene paulātim manibus, siccum bene in mortārium inpōnitō. ubi omne cāseum bene siccāveris, in mortārium pūrum manibus condepsitō conminuitōque quam maximē",
+      "take it out, squeeze dry by hand, into the bowl; when all the cheese is dry, knead and break it up as fine as you can",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76--9",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "deinde crībrum farīnārium pūrum sūmitō cāseumque per crībrum facitō trānseat in mortārium",
+      "push the cheese through a clean flour-sieve into the bowl",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76--10",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "posteā inditō mellis bonī P. IIII S. id ūnā bene conmiscētō cum cāseō",
+      "then 4½ lb good honey; mix it well with the cheese",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76--11",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "posteā in tabulā pūrā, quae pateat P. I, ibi balteum pōnitō, folia laurea ūncta suppōnitō, placentam fingitō",
+      "on a clean board a foot wide set the ring, oiled bay leaves underneath, shape the cake — the cake tin",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76--12",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "tracta singula in tōtum solum prīmum pōnitō, deinde dē mortāriō tracta linitō, tracta additō singulātim, item linitō ūsque adeō, dōnec omne cāseum cum melle abūsus eris",
+      "one sheet over the whole base; spread filling from the bowl; add sheets one at a time, spreading each, until all the cheese and honey is used up — lasagne logic",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76--13",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "in summum tracta singula inditō, posteā solum contrahitō ōrnātōque, focum temperātōque, tunc placentam inpōnitō, testō caldō operītō, prūnā īnsuper et circum operītō",
+      "single sheets on top; draw up the base and tidy it; get the hearth right; set the cake on, cover with the hot crock, embers over and around (the words *de ve primo*, corrupt in the manuscripts, are left out after *focum*)",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76--14",
+     "cite": "Agr. 76",
+     "cells": [
+      "Agr.",
+      "76",
+      "aperītō, dum īnspiciās, bis aut ter. ubi cocta erit, eximitō et melle unguitō. haec erit placenta sēmodiālis",
+      "open to look two or three times; when done, take out and brush with honey. \"This will be a half-peck cake\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-77",
+     "cite": "Agr. 77",
+     "cells": [
+      "Agr.",
+      "77",
+      "spīram sīc facitō. quantum volēs prō ratiōne, ita utī placenta fit, eadem omnia facitō, nisi aliō modō fingitō. in solō tracta cum melle oblinitō bene. inde tamquam restim tractēs facitō, ita inpōnitō in solō, simplicibus conplētō bene artē",
+      "the coil-cake: same as placenta, shaped differently — rope the dough like a cord, coil it tight on the base; \"as much as you like, in proportion\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-78",
+     "cite": "Agr. 78",
+     "cells": [
+      "Agr.",
+      "78",
+      "scrīblītam sīc facitō. in balteō tractīs cāseō ad eundem modum facitō, utī placentam, sine melle",
+      "the savoury version: same as placenta, in the ring, without honey",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-79",
+     "cite": "Agr. 79",
+     "cells": [
+      "Agr.",
+      "79",
+      "globōs sīc facitō. cāseum cum alicā ad eundem modum miscētō. inde quantōs volēs facere facitō. in ahēnum caldum unguen inditō. singulōs aut bīnōs coquitō versātōque crēbrō duābus rudibus, coctōs eximitō, eōs melle unguitō, papāver īnfriātō, ita pōnitō",
+      "doughnuts, entire: cheese and groats mixed; as many as you want; fat in a hot pan; fry one or two at a time, turning with two sticks; out, honey, poppy-seed, serve (*ita pōnitō* = \"serve thus\")",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-80",
+     "cite": "Agr. 80",
+     "cells": [
+      "Agr.",
+      "80",
+      "encytum ad eundem modum facitō, utī globōs, nisi calicem pertūsum cavum habeat. ita in unguen caldum funditō … id cum melle aut cum mulsō adpōnitō",
+      "funnel-cake: like the doughnuts, but poured through a pierced cup into hot fat; serve with honey or mead",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-81",
+     "cite": "Agr. 81",
+     "cells": [
+      "Agr.",
+      "81",
+      "erneum sīc facitō tamquam placentam. eadem omnia inditō, quae in placentam. id permiscētō in alveō, id inditō in irneam fictilem, eam dēmittitō in aulam ahēneam aquae calidae plēnam. ita coquitō ad ignem. ubi coctum erit, irneam cōnfringitō, ita pōnitō",
+      "the steamed pudding: placenta mix in a clay pot, lowered into a bronze pot of hot water; cook over the fire; when done, break the pot and serve — the bain-marie",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-82",
+     "cite": "Agr. 82",
+     "cells": [
+      "Agr.",
+      "82",
+      "spaerītam sīc facitō, ita utī spīram, nisi sīc fingitō. dē tractīs cāseō melle spaerās pugnum altās facitō. eās in solō conpōnitō dēnsās",
+      "ball-cake: balls a fist high of pastry, cheese, and honey, packed close on the base",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-84",
+     "cite": "Agr. 84",
+     "cells": [
+      "Agr.",
+      "84",
+      "sāvillum hōc modō facitō. farīnae sēlībram, cāseī P. II S ūnā conmiscētō quasi lībum, mellis P. * et ōvum ūnum. catīnum fictile oleō unguitō",
+      "cheesecake: half a pound of flour, 2½ lb cheese mixed as for lībum, honey (quantity lost), one egg; oil a clay dish",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-84--2",
+     "cite": "Agr. 84",
+     "cells": [
+      "Agr.",
+      "84",
+      "ubi omnia bene conmiscueris, in catīnum inditō, catīnum testō operītō. vidētō ut bene percoquās medium, ubi altissimum erit",
+      "when it's all well mixed, into the dish, cover with the crock. \"See that you cook the middle through, where it's deepest\" — the skewer test",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-84--3",
+     "cite": "Agr. 84",
+     "cells": [
+      "Agr.",
+      "84",
+      "ubi coctum erit, catīnum eximitō, papāver īnfriātō, sub testum subde paulisper, posteā eximitō. ita pōne cum catillō et lingulā",
+      "when done, take out the dish, crumble poppy-seed over, back under the crock a moment, out again. \"Serve with a small plate and a spoon\"",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-85",
+     "cite": "Agr. 85",
+     "cells": [
+      "Agr.",
+      "85",
+      "pultem Pūnicam sīc coquitō. lībram alicae in aquam inditō, facitō utī bene madeat. id īnfunditō in alveum pūrum, eō cāseī recentis P. III, mellis P. S, ōvum ūnum, omnia ūnā permiscētō bene. ita īnsipitō in aulam novam",
+      "Punic porridge, entire: a pound of groats soaked well; into a clean trough with 3 lb fresh cheese, half a pound of honey, one egg; mix; into a new pot",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-86",
+     "cite": "Agr. 86",
+     "cells": [
+      "Agr.",
+      "86",
+      "grāneam trīticeam sīc facitō. sēlībram trīticī pūrī in mortārium pūrum indat, lavet bene corticemque dēterat bene ēluatque bene. posteā in aulam indat et aquam pūram cocatque. ubi coctum erit, lacte addat paulātim ūsque adeō, dōnec cremor crassus erit factus",
+      "wheat porridge, entire: half a pound of clean wheat, washed, husked, rinsed; into the pot with clean water and cook; when cooked, add milk little by little until it's a thick cream (*cocatque* = *coquatque*)",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-87",
+     "cite": "Agr. 87",
+     "cells": [
+      "Agr.",
+      "87",
+      "amulum sīc facitō. silīginem pūrgātō bene … eō addat aquam bis in diē. diē decimō aquam exsiccātō, exurgētō bene … id in linteum novum inditō, exprimitō cremōrem in patinam novam … eam patinam in sōle pōnitō, ārēscat",
+      "starch: clean wheat, water twice a day, drain on the tenth day, squeeze through a new cloth, dry the cream in the sun (*amulum* = *amylum*)",
+      ""
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-88",
+     "cite": "Agr. 88",
+     "cells": [
+      "Agr.",
+      "88",
+      "maenam āridam vel ōvum dēmittitō; sī natābit, ea muriēs erit",
+      "the brine test: drop in a dried sardine or an egg; if it floats, it's brine",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-89",
+     "cite": "Agr. 89",
+     "cells": [
+      "Agr.",
+      "89",
+      "gallīnās et ānserēs sīc farcītō … polline vel farīnā hordeāciā cōnsparsā turundās faciat, eās in aquam intingat, in ōs indat, paulātim cotīdiē addat; ex gulā cōnsīderet, quod satis sit. bis in diē farciat et merīdiē bibere datō",
+      "fattening hens: pellets of barley-meal dipped in water, a little more each day, judge by the crop; twice a day, and water at noon",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-121",
+     "cite": "Agr. 121",
+     "cells": [
+      "Agr.",
+      "121",
+      "mustāceōs sīc facitō. farīnae silīgneae modium ūnum mustō cōnspargitō. anēsum, cumīnum, adipis P. II, cāseī lībram, et dē virgā laurī dērāditō, eōdem additō, et ubi dēfīnxeris, laurī folia subtus additō, cum coquēs",
+      "must-cakes, entire: a peck of flour wetted with must; anise, cumin, 2 lb fat, a pound of cheese, shavings of bay twig; when shaped, bay leaves underneath when you bake — the autumn bake",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-156-1",
+     "cite": "Agr. 156, 1",
+     "cells": [
+      "Agr.",
+      "156, 1",
+      "brassica est quae omnibus holeribus antistat. eam ēstō vel coctam vel crūdam. crūdam sī edēs, in acētum intinguitō. mīrificē concoquit, alvum bonam facit, lōtiumque ad omnēs rēs salūbre est",
+      "the praise of cabbage: \"it surpasses all vegetables; eat it cooked or raw; raw, dip it in vinegar; it digests wonderfully, keeps you regular\" — for the cabbage-eater (*ēstō*, fut. imper. of *edō*: \"eat!\")",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-156-1--2",
+     "cite": "Agr. 156, 1",
+     "cells": [
+      "Agr.",
+      "156, 1",
+      "sī volēs in convīviō multum bibere cēnāreque libenter, ante cēnam ēstō crūdam quantum volēs ex acētō, et item, ubi cēnāveris, comēstō aliqua V folia; reddet tē quasi nihil ēderīs, bibēsque quantum volēs",
+      "before a feast eat raw cabbage in vinegar, and five leaves after: \"it'll make you as if you'd eaten nothing\"",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-156-2",
+     "cite": "Agr. 156, 2",
+     "cells": [
+      "Agr.",
+      "156, 2",
+      "posteā ōllam statuitō cum aquā. ubi occipiet fervere, paulisper dēmittitō ūnum manipulum … dēmittitō ad modum dum quīnque numerēs, eximitō",
+      "set a pot of water; when it starts to boil, dip in a bunch \"while you count to five\" and take it out — blanching, with a counting child",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-156",
+     "cite": "Agr. 156",
+     "cells": [
+      "Agr.",
+      "156",
+      "coquitō ūsque dōnec conmadēbit bene, aquam dēfunditō. posteā salem additō et cumīnī paululum et pollinem polentae eōdem additō et oleum. posteā fervēfacitō, īnfunditō in catīnum, utī frīgēscat",
+      "the cabbage dish: boil till soft, pour off the water, add salt, a little cumin, barley-flour, and oil; bring to the boil; into a dish to cool",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-156--2",
+     "cite": "Agr. 156",
+     "cells": [
+      "Agr.",
+      "156",
+      "nōlītō multum dare, nē pertaedēscat, utī possit porrō libenter ēsse",
+      "\"don't give too much, so he doesn't get sick of it and can go on eating it gladly\" — the small portion rule (*ēsse* = *edere*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-156--3",
+     "cite": "Agr. 156",
+     "cells": [
+      "Agr.",
+      "156",
+      "ad eundem modum virō et mulierī et puerō datō",
+      "the same for man, woman, and child",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-157",
+     "cite": "Agr. 157",
+     "cells": [
+      "Agr.",
+      "157",
+      "et sī volēs eam cōnsectam lautam siccam sale acētō sparsam ēsse, salūbrius nihil est. quō libentius edis, acētō mulsō spargitō",
+      "the cabbage salad: chopped, washed, dried, salt and vinegar — \"nothing healthier\"; for more appetite, honeyed vinegar",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-157--2",
+     "cite": "Agr. 157",
+     "cells": [
+      "Agr.",
+      "157",
+      "nūllus sūmptus est, et sī sūmptus esset, tamen valētūdinis causā experīrēs",
+      "it costs nothing — and if it did, you'd still try it for your health",
+      ""
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-157--3",
+     "cite": "Agr. 157",
+     "cells": [
+      "Agr.",
+      "157",
+      "datō edit, sī poterit, sine pāne; sī nōn, datō pānem pūrum ibīdem madefaciat",
+      "give it to eat without bread if he can; if not, let him soak plain bread in it — dunking allowed",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-158-1",
+     "cite": "Agr. 158, 1",
+     "cells": [
+      "Agr.",
+      "158, 1",
+      "sūme tibi ōllam, additō eō aquae sextāriōs sex et eō additō ungulam dē pernā",
+      "take a pot, six sextarii of water, and a ham-hock — the broth begins (here *sūme*, the ordinary imperative, next to *additō*)",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-158-2",
+     "cite": "Agr. 158, 2",
+     "cells": [
+      "Agr.",
+      "158, 2",
+      "bibe, interquiēsce, deinde iterum eōdem modō, deinde tertium",
+      "drink, rest, again the same way, then a third time",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-162-1",
+     "cite": "Agr. 162, 1",
+     "cells": [
+      "Agr.",
+      "162, 1",
+      "pernās sallīre sīc oportet in dōliō aut in sēriā. cum pernās ēmeris, ungulās eārum praecīditō. salis Rōmāniēnsis molitī in singulās sēmodiōs",
+      "salting ham: in a jar; cut off the trotters; half a peck of ground salt per ham",
+      ""
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-162-1--2",
+     "cite": "Agr. 162, 1",
+     "cells": [
+      "Agr.",
+      "162, 1",
+      "in fundō dōliī aut sēriae sale sternitō, deinde pernam pōnitō, cutis deorsum spectet, sale obruitō tōtam. deinde alteram īnsuper pōnitō, eōdem modō obruitō. cavētō nē carō carnem tangat",
+      "salt on the bottom, ham on it skin down, bury it in salt; the next on top the same way; \"mind the meat doesn't touch meat\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-162-2",
+     "cite": "Agr. 162, 2",
+     "cells": [
+      "Agr.",
+      "162, 2",
+      "ubi jam diēs quīnque in sale fuerint, eximitō omnīs cum suō sale. quae tum summae fuerint, īmās facitō eōdemque modō obruitō et conpōnitō",
+      "after five days take them all out with their salt; the top ones go to the bottom, bury and stack again",
+      ""
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-162-3",
+     "cite": "Agr. 162, 3",
+     "cells": [
+      "Agr.",
+      "162, 3",
+      "post diēs omnīnō XII pernās eximitō et salem omnem dētergētō et suspenditō in ventō bīduum. diē tertiō extergētō spongeā bene, perunguitō oleō, suspenditō in fūmō bīduum. tertiō diē dēmitō, perunguitō oleō et acētō conmixtō, suspenditō in carnāriō. nec tinia nec vermēs tangent",
+      "after twelve days in all: wipe off the salt, two days in the wind, sponge, oil, two days in smoke, oil and vinegar, hang in the larder. \"Neither moth nor worm will touch them\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cella et penus: keeping, cellar, remedies (56–58, 99, 104–127, 143)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "agr-58",
+     "cite": "Agr. 58",
+     "cells": [
+      "Agr.",
+      "58",
+      "oleum datō in mēnsēs ūnīcuique s. I; salis ūnīcuique in annō modium satis est",
+      "rations: a pint of oil a month each, a peck of salt a year is enough",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-99",
+     "cite": "Agr. 99",
+     "cells": [
+      "Agr.",
+      "99",
+      "fīcī āridae sī volēs utī integrae sint, in vās fictile conditō",
+      "to keep dried figs whole, put them in a clay pot",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-104",
+     "cite": "Agr. 104",
+     "cells": [
+      "Agr.",
+      "104",
+      "haec rude miscētō ter in diē diēs quīnque continuōs",
+      "stir with a paddle three times a day for five days running — any ferment",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-108",
+     "cite": "Agr. 108",
+     "cells": [
+      "Agr.",
+      "108",
+      "postrīdiē māne gustātō. sī id sapiet, quod in dōliō est, scītō dūrātūrum; sī subacidum erit, nōn dūrābit",
+      "taste it next morning: if it tastes like what's in the jar, it'll keep; if sourish, it won't",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-112-1",
+     "cite": "Agr. 112, 1",
+     "cells": [
+      "Agr.",
+      "112, 1",
+      "ubi hauseris dē marī, in dōlium īnfunditō, nōlītō inplēre, quadrantālibus quīnque minus sit quam plēnum. operculum inpōnitō, relinquitō quā interspīret",
+      "*vīnum Coum*: sea-water into the jar, don't fill it, five quadrantals short; lid on, leave it room to breathe",
+      ""
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-112-2",
+     "cite": "Agr. 112, 2",
+     "cells": [
+      "Agr.",
+      "112, 2",
+      "ūvās relinquitō in vīneā, sinitō bene coquantur, et ubi pluerit et siccāverit, tum dēligitō et pōnitō in sōle bīduum aut trīduum",
+      "leave the grapes to ripen fully; after rain and drying, pick and sun them two or three days",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-120",
+     "cite": "Agr. 120",
+     "cells": [
+      "Agr.",
+      "120",
+      "mustum sī volēs tōtum annum habēre, in amphoram mustum inditō et corticem oppicātō, dēmittitō in piscīnam. post diēs XXX eximitō. tōtum annum mustum erit",
+      "grape juice all year: amphora, pitch the cork, sink it in the pond, out after thirty days",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-125",
+     "cite": "Agr. 125",
+     "cells": [
+      "Agr.",
+      "125",
+      "vīnum murteum sīc facitō. murtam nigram ārfacitō in umbrā … id est ad alvum crūdam et ad lateris dolōrem",
+      "myrtle wine: dry black myrtle in the shade; \"for indigestion and a stitch in the side\" (*ārfacitō* = *ārefacitō*)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-126",
+     "cite": "Agr. 126",
+     "cells": [
+      "Agr.",
+      "126",
+      "XXX māla Pūnica acerba sūmitō, contunditō, inditō in urceum et vīnī nigrī austērī congiōs III. vās oblinitō. post diēs XXX aperītō et ūtitō; jejūnus hēmīnam bibitō",
+      "for cramps: thirty sour pomegranates crushed in three congii of dry red; seal; open after thirty days; a half-pint on an empty stomach",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-127",
+     "cite": "Agr. 127",
+     "cells": [
+      "Agr.",
+      "127",
+      "mālum Pūnicum ubi flōrēbit, conligitō … ubi volēs cibum concoquere et lōtium facere, hinc bibitō quantum volēs sine perīculō",
+      "pomegranate-blossom wine: \"when you want to digest, drink as much as you like, no danger\"",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-127--2",
+     "cite": "Agr. 127",
+     "cells": [
+      "Agr.",
+      "127",
+      "datō jejūnō, et puerō prō aetāte triōbolum et vīnī hēmīna. suprā pīlam īnscendat et saliat deciēs et deambulet",
+      "the dose for a child by age; \"let him climb on the mortar, jump ten times, and walk about\" — the cure as a game",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-143-1",
+     "cite": "Agr. 143, 1",
+     "cells": [
+      "Agr.",
+      "143, 1",
+      "ad coenam nē quō eat nēve ambulātrīx siet",
+      "the housekeeper doesn't go out to dinner or gad about (*coenam* = *cēnam*)",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-143-2",
+     "cite": "Agr. 143, 2",
+     "cells": [
+      "Agr.",
+      "143, 2",
+      "munda siet: vīllam conversam mundēque habeat; focum pūrum circumversum cotīdiē, priusquam cubitum eat, habeat",
+      "tidy: house swept and clean; hearth clean and swept round every day before bed",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-143-2--2",
+     "cite": "Agr. 143, 2",
+     "cells": [
+      "Agr.",
+      "143, 2",
+      "Kal., Īdibus, Nōnīs, fēstus diēs cum erit, corōnam in focum indat, per eōsdemque diēs larī familiārī prō cōpiā supplicet",
+      "on the Kalends, Ides, Nones, and feast days hang a wreath on the hearth and pray to the house-spirit as means allow",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-143-2--3",
+     "cite": "Agr. 143, 2",
+     "cells": [
+      "Agr.",
+      "143, 2",
+      "cibum tibi et familiae cūret utī coctum habeat. gallīnās multās et ōva utī habeat",
+      "see that food is cooked for you and the household; keep plenty of hens and eggs",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "animalia",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-143-3",
+     "cite": "Agr. 143, 3",
+     "cells": [
+      "Agr.",
+      "143, 3",
+      "pira ārida, sorba, fīcōs, ūvās passās, sorba in sapā et pirās et ūvās in dōliīs et māla strūthea, ūvās in vināciīs et in urceīs in terrā obrutās et nucēs Praenestīnās recentēs in urceō in terrā obrutās habeat",
+      "the pantry list: dried pears, sorbs, figs, raisins, sorbs and pears and grapes in must, quinces, grapes in pomace and in pots buried in the ground, fresh hazelnuts likewise",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-143-3--2",
+     "cite": "Agr. 143, 3",
+     "cells": [
+      "Agr.",
+      "143, 3",
+      "māla Scantiāna in dōliīs et alia quae condī solent et silvātica, haec omnia quotannīs dīligenter utī condita habeat",
+      "apples in jars, everything that is usually preserved, and the wild fruit — put up carefully every year",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-143-3--3",
+     "cite": "Agr. 143, 3",
+     "cells": [
+      "Agr.",
+      "143, 3",
+      "farīnam bonam et far suptīle sciat facere",
+      "know how to make good flour and fine spelt-meal (*suptīle* = *subtīle*)",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Fōrmulae: the instruction language"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "agr-74-75-79",
+     "cite": "Agr. 74; 75; 79",
+     "cells": [
+      "Agr.",
+      "74; 75; 79",
+      "sīc facitō / hōc modō facitō / ad eundem modum facitō",
+      "the recipe opener: \"make it thus\"; the cross-reference: \"the same way as X\" (*facitō* = *fac*)",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-74-84-81",
+     "cite": "Agr. 74; 84; 81",
+     "cells": [
+      "Agr.",
+      "74; 84; 81",
+      "ubi bene subēgeris, dēfingitō; ubi coctum erit, eximitō; ubi coctum erit, irneam cōnfringitō",
+      "the step frame: *ubi* + future perfect / future, then the future imperative — \"once you've …, then …\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76-121",
+     "cite": "Agr. 76; 121",
+     "cells": [
+      "Agr.",
+      "76; 121",
+      "cum faciēs singula tracta, ubi depsueris …; ubi dēfīnxeris …, cum coquēs",
+      "*cum* + future for the moment of action, *ubi* + fut. perf. for the finished step",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76-86",
+     "cite": "Agr. 76; 86",
+     "cells": [
+      "Agr.",
+      "76; 86",
+      "ūsque adeō, dōnec omne cāseum cum melle abūsus eris; ūsque adeō, dōnec cremor crassus erit factus",
+      "\"keep going until …\" — the stopping condition",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-77-79",
+     "cite": "Agr. 77; 79",
+     "cells": [
+      "Agr.",
+      "77; 79",
+      "quantum volēs prō ratiōne; quantōs volēs facere facitō",
+      "\"as much as you like, in proportion\"; \"as many as you want\" — scaling the recipe",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-75--2",
+     "cite": "Agr. 75",
+     "cells": [
+      "Agr.",
+      "75",
+      "sī volēs tenerius esse, sēlībram similāginis",
+      "\"if you want it softer, …\" — the variant",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-74-76",
+     "cite": "Agr. 74; 76",
+     "cells": [
+      "Agr.",
+      "74; 76",
+      "aquae paulātim additō; farīnae L. IIII paulātim additō",
+      "add little by little — the standing warning at the mixing bowl",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "agr-74-76--2",
+     "cite": "Agr. 74; 76",
+     "cells": [
+      "Agr.",
+      "74; 76",
+      "subigitōque pulchrē; ubi bene subāctum erit",
+      "*subigere / subāctum* = work the dough (also mortar, 18, 7); *pulchrē* = \"nicely\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-76-40",
+     "cite": "Agr. 76; 40",
+     "cells": [
+      "Agr.",
+      "76; 40",
+      "manibus depsitō; condepsitō",
+      "*depsere* = knead (dough, cheese, clay); the same verb for bread and mud",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-79-76-84",
+     "cite": "Agr. 79; 76; 84",
+     "cells": [
+      "Agr.",
+      "79; 76; 84",
+      "ita pōnitō; aperītō, dum īnspiciās, bis aut ter; vidētō ut bene percoquās medium",
+      "\"serve\"; \"open to look two or three times\"; \"see that the middle is cooked through\" — the oven lines",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-76-84-74",
+     "cite": "Agr. 76; 84; 74",
+     "cells": [
+      "Agr.",
+      "76; 84; 74",
+      "calfacitō bene et testum; sub testum subde paulisper; coquitō sub testū",
+      "heat the crock; a moment under the crock; bake under the crock — *testum/testū* = any lidded pot or Dutch oven",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-64-1-112-1-156-6",
+     "cite": "Agr. 64, 1; 112, 1; 156, 6",
+     "cells": [
+      "Agr.",
+      "64, 1; 112, 1; 156, 6",
+      "nōlītō crēdere; nōlītō inplēre; nōlītō multum dare",
+      "the prohibition: *nōlītō* + infinitive (= *nōlī*)",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-162-1-28-1-40-1",
+     "cite": "Agr. 162, 1; 28, 1; 40, 1",
+     "cells": [
+      "Agr.",
+      "162, 1; 28, 1; 40, 1",
+      "cavētō nē carō carnem tangat; cavētō … effodiās aut ferās; cavētō nē librum convellās",
+      "*cavētō nē* (or bare subjunctive): \"mind you don't …\"",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-85-76-5-6",
+     "cite": "Agr. 85; 76; 5, 6",
+     "cells": [
+      "Agr.",
+      "85; 76; 5, 6",
+      "facitō utī bene madeat; cāseum per crībrum facitō trānseat; facitō utī bonōs habeās",
+      "*facitō (utī)* + subjunctive: \"see that it …\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-87-91-109",
+     "cite": "Agr. 87; 91; 109",
+     "cells": [
+      "Agr.",
+      "87; 91; 109",
+      "in sōle pōnitō, ārēscat; sinitō conbibat; sinitō conbibant noctem et diem",
+      "*sinitō* + subjunctive: \"let it dry / soak\" — the waiting step",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "agr-88-38",
+     "cite": "Agr. 88; 38",
+     "cells": [
+      "Agr.",
+      "88; 38",
+      "id signī erit; hoc signī erit, ubi …",
+      "\"this will be the sign\" — the doneness test",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-76-84-104-158-121-117",
+     "cite": "Agr. 76; 84; 104; 158; 121; 117",
+     "cells": [
+      "Agr.",
+      "76; 84; 104; 158; 121; 117",
+      "farīnae L. II; cāseī P. II S; mellis P. IIII S; mustī Q. X; aquae sextāriōs sex; modium ūnum; salis sēlībram in modium oleārum",
+      "the measures with their abbreviations: *L./P. = lībra, pondō* (≈ 327 g); *S = sēmis*; *sēlībra*; *modius* (≈ 8.7 l), *sēmodius*; *Q. = quadrantal* (≈ 26 l); *sextārius* (≈ 0.55 l); *hēmīna* (half a sextārius); *congius* (6 sextāriī); *cyathus* (1/12 sextārius)",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "agr-74-162",
+     "cite": "Agr. 74–162",
+     "cells": [
+      "Agr.",
+      "74–162",
+      "indere, addere, miscēre / permiscēre / conmiscēre, cōnspargere, depsere, subigere, dēfingere / fingere, coquere, percoquere, calfacere, fervēfacere, contundere, terere / disterere, concīdere, conminuere, cōlāre / percōlāre (108), īnfundere / dēfundere, operīre / tegere, dēmere / eximere, sūmere, pōnere / inpōnere / adpōnere, unguere, linere / oblinere, siccāre, mācerāre, condere",
+      "the kitchen verbs, all attested in the future imperative: put in, add, mix, sprinkle, knead, work, shape, cook, cook through, heat, boil up, crush, grind, chop, break up, strain, pour in/off, cover, take off/out, take, set/serve, oil, smear, dry, soak, put up",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Appendix I — Varrō, *Rērum rūsticārum* (I 1, I 55–60, III 1)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-i-1-1",
+     "cite": "RR I 1, 1",
+     "cells": [
+      "RR",
+      "I 1, 1",
+      "annus enim octōgēsimus admonet mē ut sarcinās conligam, antequam proficīscar ē vītā",
+      "\"my eightieth year warns me to pack my bags\" — on getting old",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-1-4",
+     "cite": "RR I 1, 4",
+     "cells": [
+      "RR",
+      "I 1, 4",
+      "ut ajunt, deī facientēs adjuvant",
+      "the gods help those who get on with it — before a job",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-i-55-1",
+     "cite": "RR I 55, 1",
+     "cells": [
+      "RR",
+      "I 55, 1",
+      "dē olīvētō oleam, quam manū tangere possīs ē terrā ac scālīs, legere oportet potius quam quatere, quod ea quae vāpulāvit macēscit nec dat tantum oleī",
+      "olives you can reach from the ground or a ladder: pick, don't beat — \"a beaten olive shrivels and gives less oil\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-55-2",
+     "cite": "RR I 55, 2",
+     "cells": [
+      "RR",
+      "I 55, 2",
+      "quae manū tangī nōn poterunt, ita quatī dēbent, ut harundine potius quam perticā feriantur; gravior enim plāga medicum quaerit",
+      "what you can't reach, knock with a reed rather than a pole: \"a heavier blow calls for a doctor\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-i-55-6",
+     "cite": "RR I 55, 6",
+     "cells": [
+      "RR",
+      "I 55, 6",
+      "olea lēcta sī nimium diū fuit in acervīs, caldōre fracēscit et oleum foetidum fit",
+      "left too long in heaps the olives heat and rot and the oil stinks",
+      ""
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-i-56",
+     "cite": "RR I 56",
+     "cells": [
+      "RR",
+      "I 56",
+      "jamdūdum in vīllā sedēns exspectō cum clāvī tē … — em quīn adsum, veniō ad līmen, forēs aperī",
+      "\"I've been sitting here with the key for ages waiting for you\" — \"here I am, coming to the door, open up!\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-59-1",
+     "cite": "RR I 59, 1",
+     "cells": [
+      "RR",
+      "I 59, 1",
+      "haec omnia in locō āridō et frīgidō suprā paleās posita servārī rēctē putant",
+      "apples keep in a dry cold place on straw",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-59-3",
+     "cite": "RR I 59, 3",
+     "cells": [
+      "RR",
+      "I 59, 3",
+      "sorba per sē, ubicumque sint posita in āridō, facile dūrāre",
+      "sorbs keep by themselves anywhere dry",
+      ""
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-1-4",
+     "cite": "RR III 1, 4",
+     "cells": [
+      "RR",
+      "III 1, 4",
+      "dīvīna nātūra dedit agrōs, ars hūmāna aedificāvit urbēs",
+      "\"divine nature gave us the fields, human skill built the cities\": on the first sight of open country, or of a town",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-iii-1-4--2",
+     "cite": "RR III 1, 4",
+     "cells": [
+      "RR",
+      "III 1, 4",
+      "neque sōlum antīquior cultūra agrī, sed etiam melior",
+      "farming is not only older than the city but better",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Appendix II — Columella, *Dē rē rūsticā* XII: the housekeeper, the pantry, the kitchen"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "col-xii-2-1",
+     "cite": "Col. XII 2, 1",
+     "cells": [
+      "Col.",
+      "XII 2, 1",
+      "nihil enim magis cūrandum est quam praeparāre, ubi quidque repōnātur, et unde, cum opus sit, prōmātur",
+      "the first rule of the house: a place for everything, and know where to fetch it from",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "col-xii-2-3",
+     "cite": "Col. XII 2, 3",
+     "cells": [
+      "Col.",
+      "XII 2, 3",
+      "vetus est prōverbium: paupertātem certissimam esse, cum alicujus indigeat, ūtī eō nōn posse, quia ignōrētur, ubi prōjectum jaceat, quod dēsīderātur",
+      "\"the surest poverty is needing a thing and not being able to use it because nobody knows where it was thrown down\" — the lost toy, the lost tool",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "col-xii-2-3--2",
+     "cite": "Col. XII 2, 3",
+     "cells": [
+      "Col.",
+      "XII 2, 3",
+      "in rē familiārī labōriōsior est neglegentia quam dīligentia",
+      "in a household, carelessness is more work than care",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "col-xii-2-4",
+     "cite": "Col. XII 2, 4",
+     "cells": [
+      "Col.",
+      "XII 2, 4",
+      "nihil esse pulchrius in omnī ratiōne vītae dispositiōne atque ōrdine",
+      "nothing in life is finer than arrangement and order — tidying up",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "col-xii-2-6",
+     "cite": "Col. XII 2, 6",
+     "cells": [
+      "Col.",
+      "XII 2, 6",
+      "sī quid forte abest, ipse vacuus locus admonet, ut, quod deest, requīrātur",
+      "if something's missing, the empty place itself tells you to look for it — the pegboard principle",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "col-xii-3-3",
+     "cite": "Col. XII 3, 3",
+     "cells": [
+      "Col.",
+      "XII 3, 3",
+      "haec postquam omnia sēcrēvimus, tum suō quaeque locō disposuimus",
+      "\"once we'd sorted everything, we put each in its place\" — after the sort",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "col-xii-4-4",
+     "cite": "Col. XII 4, 4",
+     "cells": [
+      "Col.",
+      "XII 4, 4",
+      "locum esse dēbēre āversum ā sōle, quam frīgidissimum et siccissimum, nē sitū penora mūcōrem contrahant",
+      "the pantry: away from the sun, as cold and dry as can be, so the stores don't go mouldy",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "col-xii-14",
+     "cite": "Col. XII 14",
+     "cells": [
+      "Col.",
+      "XII 14",
+      "māla et pira dulcissimī sapōris, mediocriter mātūra ēliguntur et in duās aut trēs partēs … dīvīsa in sōle pōnuntur, dōnec ārēscant",
+      "drying apples and pears: sweetest kinds, just ripe, cut in two or three, in the sun till dry",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "col-xii-47-2",
+     "cite": "Col. XII 47, 2",
+     "cells": [
+      "Col.",
+      "XII 47, 2",
+      "cydōnea mātūrissima integra sine maculā et serēnō caelō dēcrēscente lūnā legantur",
+      "quinces for keeping: fully ripe, whole, unblemished, picked in clear weather on a waning moon",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "col-xii-47-2-3",
+     "cite": "Col. XII 47, 2–3",
+     "cells": [
+      "Col.",
+      "XII 47, 2–3",
+      "quam optimō et liquidissimō melle vās ūsque ad summum ita repleātur, ut pōmum summersum sit … isque vocātur mēlomelī",
+      "quinces in honey to the brim, fruit submerged; the syrup is *mēlomelī*",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "col-xii-47-5",
+     "cite": "Col. XII 47, 5",
+     "cells": [
+      "Col.",
+      "XII 47, 5",
+      "sīc conpōnī, ut flōsculī sūsum, pediculī deorsum spectent, quemadmodum etiam in arbore nāta sunt, et nē inter sē, alterum ab alterō, contingantur",
+      "storing apples: blossom end up, stalk down, as they grew on the tree, and not touching each other",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "col-xii-47-6",
+     "cite": "Col. XII 47, 6",
+     "cells": [
+      "Col.",
+      "XII 47, 6",
+      "cum ūnā clausa sunt dīversa genera, inter sē discordant et celerius vitiantur",
+      "different kinds shut up together quarrel and spoil faster — one variety per box",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "col-xii-49-1",
+     "cite": "Col. XII 49, 1",
+     "cells": [
+      "Col.",
+      "XII 49, 1",
+      "sīc cūrāta olīva tertiō diē possīs ūtī",
+      "olives cured this way are ready on the third day",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "col-xii-50-1",
+     "cite": "Col. XII 50, 1",
+     "cells": [
+      "Col.",
+      "XII 50, 1",
+      "cum jam nigruerint nec adhūc tamen permātūrae fuerint, serēnō caelō dēstringere manū convenit lēctāsque crībrāre et sēcernere, quaecumque maculōsae, vitiōsae minōrisve incrēmentī vidēbuntur",
+      "black olives: strip by hand in fine weather when black but not over-ripe; sieve and sort out the spotted, bad, or undersized — the sorting table",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "col-xii-52-18",
+     "cite": "Col. XII 52, 18",
+     "cells": [
+      "Col.",
+      "XII 52, 18",
+      "plērīque agricolārum crēdidērunt, sī sub tēctō bāca dēpōnātur, oleum in tabulātō crēscere, quod tam falsum est quam in āreā frūmenta grandēscere",
+      "Columella repeating Cato 64: the oil doesn't grow in store, \"as false as grain growing on the threshing-floor\"",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "col-xii-55-2",
+     "cite": "Col. XII 55, 2",
+     "cells": [
+      "Col.",
+      "XII 55, 2",
+      "cum exossāveris, coctō sale … dīligenter sallītō … vāsta pondera inpōnitō, ut exsaniētur; tertiō diē pondera removētō et manibus dīligenter salsūram fricātō",
+      "salting pork: boned, salted with dried salt, weighted to drain; on the third day take off the weights and rub the salt in by hand",
+      ""
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "col-xii-59-1",
+     "cite": "Col. XII 59, 1",
+     "cells": [
+      "Col.",
+      "XII 59, 1",
+      "additō in mortārium saturejam, mentam, rūtam, coriandrum, apium, porrum sectīvum aut, sī id nōn erit, viridem cēpam, folia lactūcae, folia erūcae, thymum viride, nepetam, tum etiam viride pūlēium et cāseum recentem et salsum. ea omnia pariter conteritō acētīque piperātī exiguum permiscētō; hanc mixtūram cum in catillō composueris, oleum superfunditō",
+      "*morētum*, the herb-and-cheese paste, entire: savory, mint, rue, coriander, celery, chives or green onion, lettuce, rocket, thyme, catmint, pennyroyal, fresh salted cheese; pound it all, a little peppered vinegar, into a dish, oil on top — the pesto",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "col-xii-59-2",
+     "cite": "Col. XII 59, 2",
+     "cells": [
+      "Col.",
+      "XII 59, 2",
+      "nucēs jūglandēs pūrgātās, quantum satis vidēbitur, interitō",
+      "add shelled walnuts, \"as many as seem enough\" — the walnut version",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The fifteen most useful for kitchen and garden:"
+  },
+  {
+   "type": "prose",
+   "md": "1. manūs mortāriumque bene lavātō (Agr. 74)\n2. farīnam in mortārium inditō, aquae paulātim additō subigitōque pulchrē (Agr. 74)\n3. ubi bene subēgeris, dēfingitō coquitōque sub testū (Agr. 74)\n4. ōvum ūnum additō et ūnā permiscētō bene (Agr. 75)\n5. aperītō, dum īnspiciās, bis aut ter. ubi cocta erit, eximitō (Agr. 76)\n6. vidētō ut bene percoquās medium, ubi altissimum erit (Agr. 84)\n7. ita pōne cum catillō et lingulā (Agr. 84)\n8. ūsque adeō, dōnec cremor crassus erit factus (Agr. 86)\n9. brassica est quae omnibus holeribus antistat. eam ēstō vel coctam vel crūdam (Agr. 156, 1)\n10. nōlītō multum dare, nē pertaedēscat (Agr. 156)\n11. cavētō nē carō carnem tangat (Agr. 162, 1)\n12. in scrobe quom pōnēs, summam terram subditō … deinde calcātō pedibus bene (Agr. 28, 2)\n13. crēbrō runcātō. simul herbae incēperint nāscī, eximitō (Agr. 48, 2)\n14. omnia quīs ūsus erit, in suō quidque locō repōnitō (Agr. 68)\n15. quid est agrum bene colere? bene arāre. quid secundum? arāre. quid tertium? stercorāre (Agr. 61, 1)"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Recipe templates"
+  },
+  {
+   "type": "prose",
+   "md": "Cato's own words, step by step, with a modern-kitchen gloss. Say the Latin line as you do the step."
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Pānis depstīcius (Agr. 74)"
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Cato",
+    "In the kitchen"
+   ],
+   "rows": [
+    [
+     "pānem depstīcium sīc facitō",
+     "\"we're making kneaded bread\" — the announcement"
+    ],
+    [
+     "manūs mortāriumque bene lavātō",
+     "wash hands and the mixing bowl"
+    ],
+    [
+     "farīnam in mortārium inditō",
+     "flour into the bowl (add the yeast/leaven and salt here; Cato's loaf is unleavened or sour from the previous dough)"
+    ],
+    [
+     "aquae paulātim additō",
+     "water a little at a time"
+    ],
+    [
+     "subigitōque pulchrē",
+     "work it nicely — knead"
+    ],
+    [
+     "ubi bene subēgeris, dēfingitō",
+     "when well kneaded, shape the loaf (then let it rise: *sinitō crēscat*, in Cato's idiom)"
+    ],
+    [
+     "coquitōque sub testū",
+     "bake under the crock — a lidded cast-iron pot in a hot oven"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Lībum (Agr. 75)"
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Cato",
+    "In the kitchen"
+   ],
+   "rows": [
+    [
+     "lībum hōc modō facitō",
+     "\"we're making a cheese-loaf\""
+    ],
+    [
+     "cāseī P. II bene disterat in mortāriō",
+     "crush two pounds of cheese (fresh ricotta or curd; ~650 g, or halve everything) in the bowl"
+    ],
+    [
+     "ubi bene distrīverit, farīnae silīgineae lībram … eōdem inditō",
+     "when it's crushed, a pound of wheat flour into the same bowl"
+    ],
+    [
+     "aut, sī volēs tenerius esse, sēlībram similāginis",
+     "or, for a softer one, half a pound of fine flour"
+    ],
+    [
+     "permiscētōque cum cāseō bene",
+     "mix well with the cheese"
+    ],
+    [
+     "ōvum ūnum additō et ūnā permiscētō bene",
+     "one egg, mix again"
+    ],
+    [
+     "inde pānem facitō",
+     "shape a loaf"
+    ],
+    [
+     "folia subditō",
+     "bay leaves underneath (on the baking sheet)"
+    ],
+    [
+     "in focō caldō sub testū coquitō lēniter",
+     "bake gently under the crock — covered, moderate oven, ~35–40 min"
+    ]
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Placenta (Agr. 76)"
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Cato",
+    "In the kitchen"
+   ],
+   "rows": [
+    [
+     "placentam sīc facitō",
+     "\"we're making placenta\" — the layered honey-cheese cake"
+    ],
+    [
+     "farīnae silīgineae L. II, unde solum faciās",
+     "2 lb flour for the base (scale to a quarter for a family: ½ lb ≈ 160 g)"
+    ],
+    [
+     "in tracta farīnae L. IIII et alicae prīmae L. II",
+     "for the sheets: 4 lb flour and 2 lb groats (semolina)"
+    ],
+    [
+     "alicam in aquam īnfunditō. ubi bene mollis erit, in mortārium pūrum inditō siccātōque bene",
+     "soak the semolina; when soft, drain it well in a clean bowl"
+    ],
+    [
+     "deinde manibus depsitō. ubi bene subāctum erit, farīnae L. IIII paulātim additō",
+     "knead by hand; when worked, add the flour little by little"
+    ],
+    [
+     "id utrumque tracta facitō",
+     "roll both into thin sheets — pasta/filo sheets"
+    ],
+    [
+     "in quālō, ubi ārēscant, conpōnitō. ubi ārēbunt, conpōnitō pūriter",
+     "lay them on a rack to dry; when dry, stack them clean"
+    ],
+    [
+     "pannō oleō ūnctō tangitō et circumtergētō unguitōque",
+     "wipe and oil each sheet with an oiled cloth"
+    ],
+    [
+     "focum, ubi coquās, calfacitō bene et testum",
+     "preheat the oven and the covered dish"
+    ],
+    [
+     "posteā farīnae L. II cōnspargitō condepsitōque. inde facitō solum tenue",
+     "wet the base flour, knead, roll a thin base"
+    ],
+    [
+     "cāseī ovillī P. XIIII nē acidum et bene recēns in aquam inditō. ibi mācerātō, aquam ter mūtātō",
+     "fresh sheep's cheese (feta, rinsed; or ricotta) in water, three changes — to de-salt"
+    ],
+    [
+     "inde eximitō siccātōque bene paulātim manibus … condepsitō conminuitōque quam maximē",
+     "squeeze dry, then work and crumble it fine"
+    ],
+    [
+     "cāseumque per crībrum facitō trānseat in mortārium",
+     "push it through a sieve"
+    ],
+    [
+     "posteā inditō mellis bonī P. IIII S. id ūnā bene conmiscētō cum cāseō",
+     "honey (about a third of the cheese weight), mix well"
+    ],
+    [
+     "in tabulā pūrā … balteum pōnitō, folia laurea ūncta suppōnitō, placentam fingitō",
+     "a cake ring on a board (a springform tin), oiled bay leaves underneath, build the cake"
+    ],
+    [
+     "tracta singula in tōtum solum prīmum pōnitō, deinde dē mortāriō tracta linitō, tracta additō singulātim, item linitō ūsque adeō, dōnec omne cāseum cum melle abūsus eris",
+     "base, sheet, filling, sheet, filling … until the filling is finished"
+    ],
+    [
+     "in summum tracta singula inditō, posteā solum contrahitō ōrnātōque",
+     "sheets on top; fold the base up over the edge and tidy it"
+    ],
+    [
+     "focum temperātōque, tunc placentam inpōnitō, testō caldō operītō, prūnā īnsuper et circum operītō",
+     "moderate oven; cover the tin; in Cato's hearth, embers over and around"
+    ],
+    [
+     "aperītō, dum īnspiciās, bis aut ter",
+     "check two or three times"
+    ],
+    [
+     "ubi cocta erit, eximitō et melle unguitō",
+     "when done, out, and brush with honey"
+    ],
+    [
+     "haec erit placenta sēmodiālis",
+     "\"this will be a half-peck cake\" — the finishing line"
+    ]
+   ]
+  }
+ ]
+}

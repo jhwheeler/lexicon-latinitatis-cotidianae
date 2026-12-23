@@ -1,0 +1,4029 @@
+{
+ "slug": "plinius",
+ "title": "Locī ex Plīniō — Epistulae et Nātūrālis Historia",
+ "rows": 221,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, a letter, or a narrative. Cite as \"(Ep. IX 36, 4)\" — book, letter, section — and \"(NH IX 86)\" — book, section."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Pliny the Younger is the model for writing about one's own household.** No Roman wrote so much good Latin about his own house and people. The letters walk a friend through the villa room by room (*omnēs angulōs tēcum epistulā circumīre*, V 6, 41), set out the day from waking to the evening walk (IX 36), describe a spring, a lake, a dolphin, and a boy, and speak of wife, in-laws, a schoolboy's questions, the vintage, the gift of a chicken. The style is Cicero's period made lighter — short members, lists without conjunctions (*ambulō ungor exerceor lavor*), balanced antitheses (*neuter timet, neuter timētur*), the verb held to the end — so it can be imitated for plain family matter without sounding like a textbook or like a speech."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every phrase was verified mechanically, not from memory: macrons stripped, *u/v* and *i/j* normalised, punctuation dropped, and each stretch between ellipses searched in the cited letter and section (or NH book and section); a script flagged any miss, and each flag was resolved and is noted in the row. *Epistulae*: Latin Library text via the CLTK mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.ep1.txt … ep9.txt, and ep10.txt for the one row from Book X), standard section numbers. *Nātūrālis Historia*: Perseus TEI text (Mayhoff, Teubner) with Mayhoff's section numbers; books III–IV also against the Latin Library mirror (pliny.nh3.txt, pliny.nh4.txt), whose reading is printed where the Perseus file is damaged. Slips of the scan in the Perseus file and misprints of the Latin Library text are corrected; *cottīdiē* is normalised to *cotīdiē*. Macrons are spelling (hidden quantities per Lewis's *Elementary Latin Dictionary*: *lēctus, ūnctus, scrīpsī, dīxī, jūxtā, fōns, mōns*; *maximus, magnus* unmarked as in Lewis). ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "prose",
+   "md": "# Pars prīma — C. Plīnius Caecilius Secundus, *Epistulae* I–IX"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Fōrmulae: salūtātiōnēs, invītātiōnēs, grātiae, excūsātiōnēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-i-15-1",
+     "cite": "Ep. I 15, 1",
+     "cells": [
+      "Ep.",
+      "I 15, 1",
+      "heus tū! prōmittis ad cēnam, nec venīs?",
+      "to the no-show: \"hey you! you say you'll come to dinner and don't turn up?\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-i-15-2",
+     "cite": "Ep. I 15, 2",
+     "cells": [
+      "Ep.",
+      "I 15, 2",
+      "parātae erant lactūcae singulae, cochleae ternae, ōva bīna, halica cum mulsō et nive",
+      "the menu you missed: a lettuce each, three snails, two eggs, spelt pudding with honey-wine and snow",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-i-15-2--2",
+     "cite": "Ep. I 15, 2",
+     "cells": [
+      "Ep.",
+      "I 15, 2",
+      "olīvae bētāceī cucurbitae bulbī, alia mīlle nōn minus lauta",
+      "the rest of the menu: olives, beets, gourds, onions, a thousand other fine things — read a menu aloud",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-i-15-2--3",
+     "cite": "Ep. I 15, 2",
+     "cells": [
+      "Ep.",
+      "I 15, 2",
+      "audīssēs cōmoedōs vel lēctōrem vel lyristēn vel — quae mea līberālitās — omnēs",
+      "the entertainment you missed: actors, a reader, a lyre-player — or, generous as I am, all three",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-i-15-3",
+     "cite": "Ep. I 15, 3",
+     "cells": [
+      "Ep.",
+      "I 15, 3",
+      "at tū apud nescio quem ostrea vulvās echīnōs Gāditānās māluistī",
+      "\"but you preferred oysters, sow's paps, sea-urchins, and Spanish dancers at someone or other's\"",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-i-15-3--2",
+     "cite": "Ep. I 15, 3",
+     "cells": [
+      "Ep.",
+      "I 15, 3",
+      "dabis poenās, nōn dīcō quās",
+      "\"you'll pay for it — I won't say how\" (mock threat)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-i-15-3--3",
+     "cite": "Ep. I 15, 3",
+     "cells": [
+      "Ep.",
+      "I 15, 3",
+      "quantum nōs lūsissēmus rīsissēmus studuissēmus!",
+      "\"how we'd have played, laughed, learned!\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-i-15-4",
+     "cite": "Ep. I 15, 4",
+     "cells": [
+      "Ep.",
+      "I 15, 4",
+      "potes apparātius cēnāre apud multōs, nusquam hilarius simplicius incautius",
+      "\"you can dine more grandly in many houses, nowhere more merrily, simply, freely\" — praise of a simple, cheerful table",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-iii-12-1",
+     "cite": "Ep. III 12, 1",
+     "cells": [
+      "Ep.",
+      "III 12, 1",
+      "veniam ad cēnam, sed jam nunc pacīscor, sit expedīta sit parca, Sōcraticīs tantum sermōnibus abundet, in hīs quoque teneat modum",
+      "accepting on terms: \"I'll come — but quick, frugal, rich only in good talk, and not too much of that\"",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-iii-12-4",
+     "cite": "Ep. III 12, 4",
+     "cells": [
+      "Ep.",
+      "III 12, 4",
+      "nostrae tamen cēnae, ut apparātūs et impendiī, sīc temporis modus cōnstet",
+      "\"let our dinner have a limit on time as well as on cost\" — early supper, early bed",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-i-3-1",
+     "cite": "Ep. I 3, 1",
+     "cells": [
+      "Ep.",
+      "I 3, 1",
+      "quid agit Cōmum, tuae meaeque dēliciae?",
+      "\"how is X, your darling and mine?\" — substitute the place",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ii-8-1",
+     "cite": "Ep. II 8, 1",
+     "cells": [
+      "Ep.",
+      "II 8, 1",
+      "studēs an piscāris an vēnāris an simul omnia?",
+      "\"studying, fishing, hunting — or all at once?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ix-32",
+     "cite": "Ep. IX 32",
+     "cells": [
+      "Ep.",
+      "IX 32",
+      "quid agis, quid āctūrus es? ipse vītam jūcundissimam — id est, ōtiōsissimam — vīvō",
+      "\"what are you doing, what next? I'm living the sweetest — that is, laziest — life\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-iv-13-1",
+     "cite": "Ep. IV 13, 1",
+     "cells": [
+      "Ep.",
+      "IV 13, 1",
+      "salvum in urbem vēnisse gaudeō",
+      "\"glad you got to town safely\" — on arrival",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-i-11-1",
+     "cite": "Ep. I 11, 1",
+     "cells": [
+      "Ep.",
+      "I 11, 1",
+      "ōlim mihi nūllās epistulās mittis. nihil est, inquis, quod scrībam. at hoc ipsum scrībe, nihil esse quod scrībās",
+      "\"you never write. 'Nothing to say,' you say. Then write that\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-i-11-1--2",
+     "cite": "Ep. I 11, 1",
+     "cells": [
+      "Ep.",
+      "I 11, 1",
+      "sī valēs, bene est; ego valeō",
+      "\"if you are well, that is good; I am well\": the old letter-opening, quoted by Pliny himself",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-i-11-2",
+     "cite": "Ep. I 11, 2",
+     "cells": [
+      "Ep.",
+      "I 11, 2",
+      "fac sciam quid agās",
+      "\"let me know how you are\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-ii-2-1",
+     "cite": "Ep. II 2, 1",
+     "cells": [
+      "Ep.",
+      "II 2, 1",
+      "īrāscor, nec liquet mihi an dēbeam, sed īrāscor",
+      "\"I'm cross — not sure I've the right to be, but I'm cross\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-vi-7-3",
+     "cite": "Ep. VI 7, 3",
+     "cells": [
+      "Ep.",
+      "VI 7, 3",
+      "tū tamen quam frequentissimē scrībe",
+      "\"do write as often as you can\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-vii-5-1",
+     "cite": "Ep. VII 5, 1",
+     "cells": [
+      "Ep.",
+      "VII 5, 1",
+      "ad diaetam tuam ipsī mē, ut vērissimē dīcitur, pedēs dūcunt",
+      "\"my feet carry me to your room by themselves, as the saying goes\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-iv-1-1",
+     "cite": "Ep. IV 1, 1",
+     "cells": [
+      "Ep.",
+      "IV 1, 1",
+      "cupis post longum tempus neptem tuam mēque ūnā vidēre. grātum est utrīque nostrum quod cupis, mūtuō mehercule",
+      "to grandparents: \"you want to see your grandchild and me — we feel the same, I promise\" (*nepōtem tuum*)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-iv-1-2",
+     "cite": "Ep. IV 1, 2",
+     "cells": [
+      "Ep.",
+      "IV 1, 2",
+      "atque adeō jam sarcinulās alligāmus",
+      "\"we're already tying up our bags\" — the night before the trip",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-viii-1-1",
+     "cite": "Ep. VIII 1, 1",
+     "cells": [
+      "Ep.",
+      "VIII 1, 1",
+      "iter commodē explicuī",
+      "arrival message: \"the journey went smoothly\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-vii-21-4",
+     "cite": "Ep. VII 21, 4",
+     "cells": [
+      "Ep.",
+      "VII 21, 4",
+      "gallīnam ut ā tē missam libenter accēpī; quam satis ācribus oculīs, quamquam adhūc lippus, pinguissimam vīdī",
+      "thanks for a food gift: \"glad of the chicken, as from you; bleary-eyed as I am, I saw clearly enough how plump it was\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-iv-30-1",
+     "cite": "Ep. IV 30, 1",
+     "cells": [
+      "Ep.",
+      "IV 30, 1",
+      "attulī tibi ex patriā meā prō mūnusculō quaestiōnem",
+      "\"I've brought you a little present from home — a puzzle\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-v-6-1",
+     "cite": "Ep. V 6, 1",
+     "cells": [
+      "Ep.",
+      "V 6, 1",
+      "amāvī cūram et sollicitūdinem tuam",
+      "thanks for concern: \"I loved that you worried about me\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-iii-5-20",
+     "cite": "Ep. III 5, 20",
+     "cells": [
+      "Ep.",
+      "III 5, 20",
+      "extendī epistulam cum hoc sōlum quod requīrēbās scrībere dēstināssem",
+      "apology: \"the letter grew, though I meant to answer only your question\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-viii-16-5",
+     "cite": "Ep. VIII 16, 5",
+     "cells": [
+      "Ep.",
+      "VIII 16, 5",
+      "plūra fortasse quam dēbuī; sed pauciōra quam voluī",
+      "\"more, perhaps, than I should have said — but less than I wanted\"",
+      ""
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-ix-17-2",
+     "cite": "Ep. IX 17, 2",
+     "cells": [
+      "Ep.",
+      "IX 17, 2",
+      "vīs tū remittere aliquid ex rūgīs?",
+      "\"won't you ease that frown a bit?\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-vii-4-2",
+     "cite": "Ep. VII 4, 2",
+     "cells": [
+      "Ep.",
+      "VII 4, 2",
+      "\"quālem?\" inquis. nesciō; tragoedia vocābātur",
+      "\"'What sort?' you ask. No idea — it was called a tragedy\" — of a child's first 'book'",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Domus et vīlla (II 17, V 6, IX 7, I 24)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-ii-17-3",
+     "cite": "Ep. II 17, 3",
+     "cells": [
+      "Ep.",
+      "II 17, 3",
+      "vīlla ūsibus capāx, nōn sūmptuōsa tūtēlā",
+      "the ideal house: roomy for living, cheap to keep up",
+      ""
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ii-17-5",
+     "cite": "Ep. II 17, 5",
+     "cells": [
+      "Ep.",
+      "II 17, 5",
+      "quasi tria maria prōspectat",
+      "\"it looks out on as it were three seas\" — a dining room with a view",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ii-17-7",
+     "cite": "Ep. II 17, 7",
+     "cells": [
+      "Ep.",
+      "II 17, 7",
+      "hoc hībernāculum, hoc etiam gymnasium meōrum est; ibi omnēs silent ventī",
+      "the sunny sheltered corner: \"this is my household's winter room, this is its exercise ground too; there all the winds are silent\"",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ii-17-8",
+     "cite": "Ep. II 17, 8",
+     "cells": [
+      "Ep.",
+      "II 17, 8",
+      "armārium … quod nōn legendōs librōs sed lēctitandōs capit",
+      "the shelf for books to reread, not just read — a child's favourites",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ii-17-11",
+     "cite": "Ep. II 17, 11",
+     "cells": [
+      "Ep.",
+      "II 17, 11",
+      "cohaeret calida piscīna mīrifica, ex quā natantēs mare aspiciunt",
+      "\"next to it is a wonderful heated pool, from which swimmers look out on the sea\" — the pool by the beach, or any pool with a view",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ii-17-15",
+     "cite": "Ep. II 17, 15",
+     "cells": [
+      "Ep.",
+      "II 17, 15",
+      "hortum mōrus et fīcus frequēns vestit",
+      "the garden thick with mulberry and fig",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ii-17-15--2",
+     "cite": "Ep. II 17, 15",
+     "cells": [
+      "Ep.",
+      "II 17, 15",
+      "vīnea tenera et umbrōsa, nūdīsque etiam pedibus mollis et cēdēns",
+      "a vine-walk, shady and soft even under bare feet",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ii-17-21",
+     "cite": "Ep. II 17, 21",
+     "cells": [
+      "Ep.",
+      "II 17, 21",
+      "ā pedibus mare, ā tergō vīllae, ā capite silvae",
+      "the view from the couch: sea at your feet, houses behind, woods by your head",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ii-17-22",
+     "cite": "Ep. II 17, 22",
+     "cells": [
+      "Ep.",
+      "II 17, 22",
+      "nōn illud vōcēs servolōrum, nōn maris murmur, nōn tempestātum mōtus nōn fulgurum lūmen, ac nē diem quidem sentit, nisi fenestrīs apertīs",
+      "the quiet bedroom: no voices, no sea, no storm, no lightning, not even daylight unless the shutters are open",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ii-17-24",
+     "cite": "Ep. II 17, 24",
+     "cells": [
+      "Ep.",
+      "II 17, 24",
+      "nam nec ipse meōrum lūsibus nec illī studiīs meīs obstrepunt",
+      "\"I don't disturb their games, nor they my work\" — house rules at holiday time",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ii-17-25",
+     "cite": "Ep. II 17, 25",
+     "cells": [
+      "Ep.",
+      "II 17, 25",
+      "quācumque locō mōveris humum, obvius et parātus ūmor occurrit",
+      "\"dig anywhere and water comes up to meet you\" — digging a hole at the beach, or where the ground is wet",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ii-17-26",
+     "cite": "Ep. II 17, 26",
+     "cells": [
+      "Ep.",
+      "II 17, 26",
+      "suggerunt affatim ligna proximae silvae",
+      "the nearby woods give plenty of firewood",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ii-17-28",
+     "cite": "Ep. II 17, 28",
+     "cells": [
+      "Ep.",
+      "II 17, 28",
+      "mare nōn sānē pretiōsīs piscibus abundat, soleās tamen et squillās optimās ēgerit",
+      "\"the sea isn't rich in fancy fish, but gives excellent soles and shrimps\" — the fish market",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-i-24-4",
+     "cite": "Ep. I 24, 4",
+     "cells": [
+      "Ep.",
+      "I 24, 4",
+      "tantum solī, ut relevāre caput, reficere oculōs, reptāre per līmitem ūnamque sēmitam terere omnēsque vīteculās suās nōsse et numerāre arbusculās possint",
+      "just enough land to rest your head and eyes, stroll the boundary, wear one path, know every vine, and count every little tree (the Latin Library text has *vīteculās*; the usual spelling is *vīticulās*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ix-7-4",
+     "cite": "Ep. IX 7, 4",
+     "cells": [
+      "Ep.",
+      "IX 7, 4",
+      "ex illā possīs dēspicere piscantēs, ex hāc ipse piscārī, hāmumque dē cubiculō ac paene etiam dē lectulō ut ē nauculā jacere",
+      "from one house you watch the fishermen, from the other you fish yourself — cast from your bedroom, almost from bed, as from a boat",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-v-6-5",
+     "cite": "Ep. V 6, 5",
+     "cells": [
+      "Ep.",
+      "V 6, 5",
+      "aestātis mīra clēmentia: semper āēr spīritū aliquō movētur",
+      "\"the summer is wonderfully mild: there's always a breath of air\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-v-6-6",
+     "cite": "Ep. V 6, 6",
+     "cells": [
+      "Ep.",
+      "V 6, 6",
+      "videās avōs proavōsque jam juvenum, audiās fābulās veterēs sermōnēsque majōrum",
+      "grandparents and great-grandparents, old tales and old talk — listening to old people",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-v-6-14",
+     "cite": "Ep. V 6, 14",
+     "cells": [
+      "Ep.",
+      "V 6, 14",
+      "ut cum ascendere tē nōn putēs, sentiās ascendisse",
+      "a gentle slope: \"you don't think you're climbing, then find you've climbed\"",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-v-6-35",
+     "cite": "Ep. V 6, 35",
+     "cells": [
+      "Ep.",
+      "V 6, 35",
+      "buxus intervenit in fōrmās mīlle dēscrīpta, litterās interdum, quae modo nōmen dominī dīcunt modo artificis",
+      "box clipped into a thousand shapes — sometimes letters spelling the owner's name, or the gardener's",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-v-6-37",
+     "cite": "Ep. V 6, 37",
+     "cells": [
+      "Ep.",
+      "V 6, 37",
+      "gustātōrium graviorque cēna margini impōnitur, levior nauculārum et avium figūrīs innatāns circumit",
+      "dinner by the pool: heavy dishes on the rim, light ones floating round in little boats and birds — bath toys, picnic by the stream",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-v-6-41",
+     "cite": "Ep. V 6, 41",
+     "cells": [
+      "Ep.",
+      "V 6, 41",
+      "amō enim, quae maximā ex parte ipse incohāvī aut incohāta percoluī",
+      "\"I love what I mostly began myself, or finished what was begun\" — of any house or garden you have worked on yourself",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "animus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Aqua et fontēs (VIII 8, IV 30, V 6)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-viii-8-1",
+     "cite": "Ep. VIII 8, 1",
+     "cells": [
+      "Ep.",
+      "VIII 8, 1",
+      "vīdistīne aliquandō Clītumnum fontem? sī nōndum … vidē",
+      "\"have you ever seen X spring? if not — go and see it\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-viii-8-2",
+     "cite": "Ep. VIII 8, 2",
+     "cells": [
+      "Ep.",
+      "VIII 8, 2",
+      "pūrus et vitreus, ut numerāre jactās stipēs et relūcentēs calculōs possīs",
+      "so clear you can count the coins thrown in and the shining pebbles",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-viii-8-3",
+     "cite": "Ep. VIII 8, 3",
+     "cells": [
+      "Ep.",
+      "VIII 8, 3",
+      "fōns adhūc et jam amplissimum flūmen",
+      "still a spring, and already a broad river",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-viii-8-4",
+     "cite": "Ep. VIII 8, 4",
+     "cells": [
+      "Ep.",
+      "VIII 8, 4",
+      "rīpae fraxinō multā, multā pōpulō vestiuntur, quās perspicuus amnis velut mersās viridī imāgine adnumerat",
+      "\"the banks are clothed with many ash trees, many poplars, which the clear stream counts in its green reflection as if they were sunk in it\" — trees mirrored in still water",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-viii-8-4--2",
+     "cite": "Ep. VIII 8, 4",
+     "cells": [
+      "Ep.",
+      "VIII 8, 4",
+      "rigor aquae certāverit nivibus, nec color cēdit",
+      "the water as cold as snow, and as white",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-viii-8-5",
+     "cite": "Ep. VIII 8, 5",
+     "cells": [
+      "Ep.",
+      "VIII 8, 5",
+      "templum prīscum et religiōsum … sparsa sunt circā sacella complūra",
+      "\"an old and holy temple … little shrines scattered all around\" — the temple and shrines at a sacred spring",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-viii-8-6",
+     "cite": "Ep. VIII 8, 6",
+     "cells": [
+      "Ep.",
+      "VIII 8, 6",
+      "in superiōre parte nāvigāre tantum, īnfrā etiam natāre concessum",
+      "\"boats only upstream; downstream you may swim too\" — rules at the stream",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-iv-30-2",
+     "cite": "Ep. IV 30, 2",
+     "cells": [
+      "Ep.",
+      "IV 30, 2",
+      "fōns oritur in monte, per saxa dēcurrit",
+      "\"the spring rises on the hill and runs down over the rocks\"",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-iv-30-2--2",
+     "cite": "Ep. IV 30, 2",
+     "cells": [
+      "Ep.",
+      "IV 30, 2",
+      "ter in diē statīs auctibus ac dīminūtiōnibus crēscit dēcrēscitque",
+      "it rises and falls three times a day — watching the spring",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-iv-30-3",
+     "cite": "Ep. IV 30, 3",
+     "cells": [
+      "Ep.",
+      "IV 30, 3",
+      "jūxtā recumbis et vēsceris, atque etiam ex ipsō fonte — nam est frīgidissimus — pōtās",
+      "picnic: \"you lie beside it and eat, and drink straight from the spring — it's ice-cold\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-iv-30-4",
+     "cite": "Ep. IV 30, 4",
+     "cells": [
+      "Ep.",
+      "IV 30, 4",
+      "ānulum seu quid aliud pōnis in siccō, alluitur sēnsim ac novissimē operītur, dētegitur rūrsus paulātimque dēseritur",
+      "the experiment: put a ring on the dry edge — the water creeps up, covers it, then slowly leaves it",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-iv-30-11",
+     "cite": "Ep. IV 30, 11",
+     "cells": [
+      "Ep.",
+      "IV 30, 11",
+      "scrūtāre tū causās — potes enim",
+      "\"you work out why — you can\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-v-6-23",
+     "cite": "Ep. V 6, 23",
+     "cells": [
+      "Ep.",
+      "V 6, 23",
+      "fonticulus in hōc, in fonte crātēr; circā sīpunculī plūrēs miscent jūcundissimum murmur",
+      "a little fountain, a bowl in it, little jets round it mingling a sweet murmur",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Puerī et līberī; lēctiō et doctrīna"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-iv-13-3",
+     "cite": "Ep. IV 13, 3",
+     "cells": [
+      "Ep.",
+      "IV 13, 3",
+      "huic ego \"studēs?\" inquam. respondit: \"etiam.\" \"ubi?\" \"Mediōlānī.\" \"cūr nōn hīc?\"",
+      "talking to a schoolboy: \"Do you study?\" \"Yes.\" \"Where?\" \"In X.\" \"Why not here?\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-iv-13-9",
+     "cite": "Ep. IV 13, 9",
+     "cells": [
+      "Ep.",
+      "IV 13, 9",
+      "ēducentur hīc quī hīc nāscuntur, statimque ab īnfantiā nātāle solum amāre frequentāre cōnsuēscant",
+      "\"let those born here be brought up here, and from infancy learn to love and walk their native ground\"",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-iii-3-7",
+     "cite": "Ep. III 3, 7",
+     "cells": [
+      "Ep.",
+      "III 3, 7",
+      "ā quō mōrēs prīmum mox ēloquentiam discat, quae male sine mōribus discitur",
+      "manners first, then eloquence — which is badly learned without them",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ix-12-2",
+     "cite": "Ep. IX 12, 2",
+     "cells": [
+      "Ep.",
+      "IX 12, 2",
+      "cōgitā et illum puerum esse et tē fuisse",
+      "\"remember he's a boy, and you were one\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-v-16-1",
+     "cite": "Ep. V 16, 1",
+     "cells": [
+      "Ep.",
+      "V 16, 1",
+      "quā puellā nihil umquam fēstīvius amābilius … vīdī",
+      "from Pliny's lament for a girl who died before she was fourteen: \"I never saw anything merrier or more lovable than that girl\"",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-v-16-3",
+     "cite": "Ep. V 16, 3",
+     "cells": [
+      "Ep.",
+      "V 16, 3",
+      "ut illa patris cervīcibus inhaerēbat!",
+      "\"how she clung round her father's neck!\" (from Pliny's lament for a girl who died before she was fourteen)",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-v-16-3--2",
+     "cite": "Ep. V 16, 3",
+     "cells": [
+      "Ep.",
+      "V 16, 3",
+      "quam studiōsē, quam intellegenter lēctitābat! ut parcē custōdītēque lūdēbat!",
+      "\"how keenly, how cleverly she read! how gently and carefully she played!\" (from Pliny's lament for a girl who died before she was fourteen)",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-v-16-9",
+     "cite": "Ep. V 16, 9",
+     "cells": [
+      "Ep.",
+      "V 16, 9",
+      "quae nōn minus mōrēs ejus quam ōs vultumque referēbat, tōtumque patrem mīrā similitūdine exscrīpserat",
+      "\"the very copy of her father, in character as in face\" (from Pliny's lament for a girl who died before she was fourteen)",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-iv-19-4",
+     "cite": "Ep. IV 19, 4",
+     "cells": [
+      "Ep.",
+      "IV 19, 4",
+      "amōre quī magister est optimus",
+      "love, the best teacher",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-ii-18-2",
+     "cite": "Ep. II 18, 2",
+     "cells": [
+      "Ep.",
+      "II 18, 2",
+      "intrāvī, conticuērunt",
+      "\"I came in; they fell silent\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-iii-5-12",
+     "cite": "Ep. III 5, 12",
+     "cells": [
+      "Ep.",
+      "III 5, 12",
+      "\"intellēxerās nempe?\" … \"cūr ergō revocābās? decem amplius versūs hāc tuā interpellātiōne perdidimus\"",
+      "interrupting the reading: \"you understood, didn't you? then why make him go back? we've lost ten lines\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ix-36-3",
+     "cite": "Ep. IX 36, 3",
+     "cells": [
+      "Ep.",
+      "IX 36, 3",
+      "ōrātiōnem Graecam Latīnamve clārē et intentē nōn tam vōcis causā quam stomachī legō",
+      "reading aloud, loudly and carefully — \"not so much for the voice as for the digestion\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Diēs in vīllā (IX 36, IX 40, III 1, VII 3, I 9, IX 20)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-ix-36-1",
+     "cite": "Ep. IX 36, 1",
+     "cells": [
+      "Ep.",
+      "IX 36, 1",
+      "quaeris, quemadmodum in Tuscīs diem aestāte dispōnam",
+      "\"you ask how I lay out my summer day at the villa\" — opening a diary page",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ix-36-1--2",
+     "cite": "Ep. IX 36, 1",
+     "cells": [
+      "Ep.",
+      "IX 36, 1",
+      "ēvigilō cum libuit, plērumque circā hōram prīmam, saepe ante, tardius rārō",
+      "\"I wake when I like — usually about sunrise, often before, rarely later\"",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ix-36-1--3",
+     "cite": "Ep. IX 36, 1",
+     "cells": [
+      "Ep.",
+      "IX 36, 1",
+      "clausae fenestrae manent",
+      "\"the shutters stay closed\" — the quiet first minutes",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-ix-36-2",
+     "cite": "Ep. IX 36, 2",
+     "cells": [
+      "Ep.",
+      "IX 36, 2",
+      "notārium vocō et diē admissō quae fōrmāveram dictō",
+      "\"I call the secretary, let the daylight in, and dictate what I've shaped\"",
+      ""
+     ],
+     "occ": [
+      "mane",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ix-36-3--2",
+     "cite": "Ep. IX 36, 3",
+     "cells": [
+      "Ep.",
+      "IX 36, 3",
+      "paulum redormiō, dein ambulō",
+      "\"a short nap, then a walk\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-ix-36-4",
+     "cite": "Ep. IX 36, 4",
+     "cells": [
+      "Ep.",
+      "IX 36, 4",
+      "iterum ambulō ungor exerceor lavor",
+      "\"another walk, oil, exercise, bath\" — the asyndeton of routine",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ix-36-4--2",
+     "cite": "Ep. IX 36, 4",
+     "cells": [
+      "Ep.",
+      "IX 36, 4",
+      "cēnantī mihi, sī cum uxōre vel paucīs, liber legitur; post cēnam cōmoedia aut lyristēs; mox cum meīs ambulō",
+      "\"at dinner, with my wife or a few friends, a book is read; after dinner a play or music; then a walk with my household\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ix-36-4--3",
+     "cite": "Ep. IX 36, 4",
+     "cells": [
+      "Ep.",
+      "IX 36, 4",
+      "ita variīs sermōnibus vespera extenditur, et quamquam longissimus diēs bene conditur",
+      "\"so the evening stretches out in talk, and even the longest day is well put to bed\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ix-36-5",
+     "cite": "Ep. IX 36, 5",
+     "cells": [
+      "Ep.",
+      "IX 36, 5",
+      "interveniunt amīcī ex proximīs oppidīs, partemque diēī ad sē trahunt",
+      "\"friends from nearby towns drop in and take part of the day for themselves\"",
+      ""
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ix-40-2",
+     "cite": "Ep. IX 40, 2",
+     "cells": [
+      "Ep.",
+      "IX 40, 2",
+      "nihil, nisi quod merīdiānus somnus eximitur",
+      "winter: \"nothing changes — except there's no siesta\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-iii-1-2",
+     "cite": "Ep. III 1, 2",
+     "cells": [
+      "Ep.",
+      "III 1, 2",
+      "mē autem ut certus sīderum cursus ita vīta hominum disposita dēlectat",
+      "\"as I love the stars' sure course, so I love an orderly life\" — the case for a bedtime routine",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-iii-1-4",
+     "cite": "Ep. III 1, 4",
+     "cells": [
+      "Ep.",
+      "III 1, 4",
+      "māne lectulō continētur, hōrā secundā calceōs poscit, ambulat mīlia passuum tria",
+      "\"he stays in bed in the morning, at the second hour calls for his shoes, walks three miles\"",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-vii-3-2",
+     "cite": "Ep. VII 3, 2",
+     "cells": [
+      "Ep.",
+      "VII 3, 2",
+      "quoūsque vigilābis cum volēs, dormiēs quamdiū volēs? quoūsque calceī nusquam, toga fēriāta, līber tōtus diēs?",
+      "the holiday: \"how long will you wake when you like, sleep as long as you like — no shoes, no suit, the whole day free?\"",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-vii-3-5",
+     "cite": "Ep. VII 3, 5",
+     "cells": [
+      "Ep.",
+      "VII 3, 5",
+      "ut enim, sī cēnam tibi facerem, dulcibus cibīs ācrēs acūtōsque miscērem, ut obtūsus illīs et oblitus stomachus hīs excitārētur",
+      "cooking: \"if I made you dinner I'd mix sharp, tangy dishes with the sweet, so a palate dulled by these would be woken by those\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-i-9-2",
+     "cite": "Ep. I 9, 2",
+     "cells": [
+      "Ep.",
+      "I 9, 2",
+      "sī quem interrogēs \"hodiē quid ēgistī?\"",
+      "\"if you asked someone, 'what did you do today?'\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-ix-20-2",
+     "cite": "Ep. IX 20, 2",
+     "cells": [
+      "Ep.",
+      "IX 20, 2",
+      "sī colligere est nōn numquam dēcerpere ūvam, torculum invīsere, gustāre dē lacū mustum",
+      "the vintage: \"if picking means now and then plucking a grape, looking in at the press, tasting the must from the vat\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-x-96-7",
+     "cite": "Ep. X 96, 7",
+     "cells": [
+      "Ep.",
+      "X 96, 7",
+      "quod essent solitī statō diē ante lūcem convenīre, carmenque Chrīstō quasi deō dīcere sēcum invicem",
+      "the Christians Pliny questioned met before dawn on a fixed day and sang a hymn to Christ \"as to a god\", by turns: the morning office and antiphonal singing",
+      ""
+     ],
+     "occ": [
+      "festa",
+      "mane"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Vēnātiō cum pugillāribus (I 6, IX 36)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-i-6-1",
+     "cite": "Ep. I 6, 1",
+     "cells": [
+      "Ep.",
+      "I 6, 1",
+      "rīdēbis, et licet rīdeās",
+      "\"you'll laugh — go on, laugh\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-i-6-1--2",
+     "cite": "Ep. I 6, 1",
+     "cells": [
+      "Ep.",
+      "I 6, 1",
+      "ego, ille quem nōstī, aprōs trēs et quidem pulcherrimōs cēpī. \"ipse?\" inquis. ipse",
+      "\"I — yes, the one you know — caught three boars, and beauties. 'You?' you say. Me\" (fish, mushrooms…)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-i-6-1--3",
+     "cite": "Ep. I 6, 1",
+     "cells": [
+      "Ep.",
+      "I 6, 1",
+      "ut sī manūs vacuās, plēnās tamen cērās reportārem",
+      "\"so that if I brought back empty hands, at least my tablets would be full\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-i-6-2",
+     "cite": "Ep. I 6, 2",
+     "cells": [
+      "Ep.",
+      "I 6, 2",
+      "mīrum est ut animus agitātiōne mōtūque corporis excitētur",
+      "\"it's amazing how the mind wakes when the body moves\" — think while walking",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-i-6-3",
+     "cite": "Ep. I 6, 3",
+     "cells": [
+      "Ep.",
+      "I 6, 3",
+      "ut pānārium et lagunculam sīc etiam pugillārēs ferās",
+      "\"take a bread-basket and a flask — and a notebook too\" — packing for the forest",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ix-36-6",
+     "cite": "Ep. IX 36, 6",
+     "cells": [
+      "Ep.",
+      "IX 36, 6",
+      "vēnor aliquandō, sed nōn sine pugillāribus, ut quamvīs nihil cēperim nōn nihil referam",
+      "\"I hunt sometimes, but with notebooks, so that if I catch nothing I bring back something\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "iter"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Delphīnus Hippōnēnsis (IX 33)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-ix-33-1",
+     "cite": "Ep. IX 33, 1",
+     "cells": [
+      "Ep.",
+      "IX 33, 1",
+      "incidī in māteriam vēram sed simillimam fictae",
+      "bedtime: \"I've come on a story that's true but sounds made up\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-ix-33-3",
+     "cite": "Ep. IX 33, 3",
+     "cells": [
+      "Ep.",
+      "IX 33, 3",
+      "omnis hīc aetās piscandī nāvigandī atque etiam natandī studiō tenētur, maximē puerī, quōs ōtium lūsusque sollicitat",
+      "everyone there loves fishing, sailing, swimming — the boys most, with time to play",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ix-33-4",
+     "cite": "Ep. IX 33, 4",
+     "cells": [
+      "Ep.",
+      "IX 33, 4",
+      "hōc certāmine puer quīdam audentior cēterīs in ulteriōra tendēbat",
+      "\"in this game one boy, braver than the rest, swam further out\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ix-33-4--2",
+     "cite": "Ep. IX 33, 4",
+     "cells": [
+      "Ep.",
+      "IX 33, 4",
+      "delphīnus occurrit, et nunc praecēdere puerum nunc sequī nunc circumīre",
+      "\"a dolphin came up, and now swam ahead of the boy, now behind, now round him\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ix-33-4--3",
+     "cite": "Ep. IX 33, 4",
+     "cells": [
+      "Ep.",
+      "IX 33, 4",
+      "trepidantemque perferre prīmum in altum, mox flectit ad lītus, redditque terrae et aequālibus",
+      "it carried the frightened boy out to sea, then turned to shore, and gave him back to land and friends",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ix-33-5",
+     "cite": "Ep. IX 33, 5",
+     "cells": [
+      "Ep.",
+      "IX 33, 5",
+      "serpit per colōniam fāma; concurrere omnēs, ipsum puerum tamquam mīrāculum aspicere, interrogāre audīre narrāre",
+      "the news creeps through town; everyone runs to look at the boy, to ask, listen, tell",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-ix-33-5--2",
+     "cite": "Ep. IX 33, 5",
+     "cells": [
+      "Ep.",
+      "IX 33, 5",
+      "delphīnus, quasi invītet et revocet, exsilit mergitur, variōsque orbēs implicat expeditque",
+      "the dolphin, as if inviting him back, leaps, dives, loops, and unloops",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ix-33-6",
+     "cite": "Ep. IX 33, 6",
+     "cells": [
+      "Ep.",
+      "IX 33, 6",
+      "crēscit audācia experīmentō",
+      "\"courage grows by trying\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-ix-33-8",
+     "cite": "Ep. IX 33, 8",
+     "cells": [
+      "Ep.",
+      "IX 33, 8",
+      "delphīnum gestātōrem collūsōremque puerōrum in terram quoque extrahī solitum, harēnīsque siccātum, ubi incaluisset in mare revolvī",
+      "the boys' carrier and playmate would be pulled onto the sand, dried, and when warm roll back into the sea (stop here — the letter ends badly)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Iter et caelum (VI 16, VI 20, VIII 17, VIII 20)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-vi-16-5",
+     "cite": "Ep. VI 16, 5",
+     "cells": [
+      "Ep.",
+      "VI 16, 5",
+      "poscit soleās, ascendit locum ex quō maximē mīrāculum illud cōnspicī poterat",
+      "\"he calls for his sandals and climbs to the best spot to see the marvel\" — off to look at something",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-vi-16-5--2",
+     "cite": "Ep. VI 16, 5",
+     "cells": [
+      "Ep.",
+      "VI 16, 5",
+      "cujus similitūdinem et fōrmam nōn alia magis arbor quam pīnus expresserit",
+      "the cloud over Vesuvius as it erupted, whose shape \"no tree would catch better than a pine\" — cloud-gazing",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-vi-16-13",
+     "cite": "Ep. VI 16, 13",
+     "cells": [
+      "Ep.",
+      "VI 16, 13",
+      "tum sē quiētī dedit et quiēvit vērissimō quidem somnō",
+      "\"then he went to bed and slept a truly sound sleep\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-vi-20-6",
+     "cite": "Ep. VI 20, 6",
+     "cells": [
+      "Ep.",
+      "VI 20, 6",
+      "jam hōra diēī prīma, et adhūc dubius et quasi languidus diēs",
+      "\"already sunrise, and still a doubtful, drowsy sort of day\" — grey morning",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "mane"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-vi-20-18",
+     "cite": "Ep. VI 20, 18",
+     "cells": [
+      "Ep.",
+      "VI 20, 18",
+      "mox diēs vērus; sōl etiam effulsit",
+      "\"then real daylight; the sun even shone out\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-vi-20-18--2",
+     "cite": "Ep. VI 20, 18",
+     "cells": [
+      "Ep.",
+      "VI 20, 18",
+      "mūtāta omnia altōque cinere tamquam nive obducta",
+      "after the eruption of Vesuvius: \"everything changed and covered deep in ash, as if with snow\"; for the first snowfall, in our own words: *altā nive obducta*",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-viii-17-1",
+     "cite": "Ep. VIII 17, 1",
+     "cells": [
+      "Ep.",
+      "VIII 17, 1",
+      "num istīc quoque immīte et turbidum caelum? hīc assiduae tempestātēs et crēbra dīluvia",
+      "weather small talk: \"is the sky wild and stormy there too? here it's storm after storm and floods\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-viii-20-3",
+     "cite": "Ep. VIII 20, 3",
+     "cells": [
+      "Ep.",
+      "VIII 20, 3",
+      "quod nec audieram ante nec vīderam, audīvī pariter et vīdī",
+      "\"something I'd neither heard of nor seen, I heard about and saw at once\" — the first visit",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sermo"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Sententiae"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-vii-9-15",
+     "cite": "Ep. VII 9, 15",
+     "cells": [
+      "Ep.",
+      "VII 9, 15",
+      "ajunt enim multum legendum esse, nōn multa",
+      "\"they say one should read much, not many things\": the source of the tag *multum, nōn multa*",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-iii-5-10",
+     "cite": "Ep. III 5, 10",
+     "cells": [
+      "Ep.",
+      "III 5, 10",
+      "dīcere etiam solēbat nūllum esse librum tam malum ut nōn aliquā parte prōdesset",
+      "\"no book is so bad that some part of it isn't useful\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-i-9-8",
+     "cite": "Ep. I 9, 8",
+     "cells": [
+      "Ep.",
+      "I 9, 8",
+      "satius est enim … ōtiōsum esse quam nihil agere",
+      "\"better to be at leisure than to do nothing\" (Atilius' joke)",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-i-3-4",
+     "cite": "Ep. I 3, 4",
+     "cells": [
+      "Ep.",
+      "I 3, 4",
+      "effinge aliquid et excūde, quod sit perpetuō tuum",
+      "\"shape and hammer out something that will be yours for ever\"",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-iv-1-5",
+     "cite": "Ep. IV 1, 5",
+     "cells": [
+      "Ep.",
+      "IV 1, 5",
+      "vincī in amōre turpissimum est",
+      "\"it's shameful to be outdone in love\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ix-17-4",
+     "cite": "Ep. IX 17, 4",
+     "cells": [
+      "Ep.",
+      "IX 17, 4",
+      "dēmus igitur aliēnīs oblectātiōnibus veniam, ut nostrīs impetrēmus",
+      "\"let's indulge others' amusements, to have ours indulged\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-viii-2-2",
+     "cite": "Ep. VIII 2, 2",
+     "cells": [
+      "Ep.",
+      "VIII 2, 2",
+      "ut forīs ita domī, ut in magnīs ita in parvīs, ut in aliēnīs ita in suīs agitāre jūstitiam",
+      "be fair at home as abroad, in small things as in great",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-ii-6-3",
+     "cite": "Ep. II 6, 3",
+     "cells": [
+      "Ep.",
+      "II 6, 3",
+      "eadem omnibus pōnō",
+      "\"I serve everyone the same\" — fair shares at table",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "mores"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Exempla periodī"
+  },
+  {
+   "type": "prose",
+   "md": "Twelve complete sentences, exactly as printed, for imitation in family narrative. The structure to copy is noted after each."
+  },
+  {
+   "type": "prose",
+   "md": "1. **Ep. II 17, 1** — *Mīrāris cūr mē Laurentīnum vel — sī ita māvīs — Laurēns meum tantō opere dēlectet; dēsinēs mīrārī, cum cognōveris grātiam vīllae, opportūnitātem locī, lītoris spatium.* — question answered by a promise, closed by three nouns with genitives (substitute the name of your own place).\n2. **Ep. II 17, 24** — *In hanc ego diaetam cum mē recēpī, abesse mihi etiam ā vīllā meā videor, magnamque ejus voluptātem praecipuē Sāturnālibus capiō, cum reliqua pars tēctī licentiā diērum fēstīsque clāmōribus personat; nam nec ipse meōrum lūsibus nec illī studiīs meīs obstrepunt.* — the *cum*-clause frame, then a balanced *nec … nec* explanation.\n3. **Ep. V 6, 13** — *Magnam capiēs voluptātem, sī hunc regiōnis situm ex monte prōspexeris. Neque enim terrās tibi sed fōrmam aliquam ad eximiam pulchritūdinem pictam vidēberis cernere: ea varietāte, ea dēscrīptiōne, quōcumque inciderint oculī, reficientur.* — future-more-vivid promise, *nōn … sed* correction, anaphora (*ea … ea*).\n4. **Ep. V 6, 14** — *Vīlla in colle īmō sita prōspicit quasi ex summō: ita leviter et sēnsim clīvō fallente cōnsurgit, ut cum ascendere tē nōn putēs, sentiās ascendisse.* — paradox stated, then explained by *ita … ut*.\n5. **Ep. VIII 8, 2** — *Modicus collis assurgit, antīquā cupressū nemorōsus et opācus. Hunc subter exit fōns et exprimitur plūribus vēnīs sed imparibus, ēluctātusque quem facit gurgitem lātō gremiō patēscit, pūrus et vitreus, ut numerāre jactās stipēs et relūcentēs calculōs possīs.* — landscape in the present tense, adjectives placed after the noun, result clause in the second person.\n6. **Ep. IV 30, 2–3** — *Fōns oritur in monte, per saxa dēcurrit, excipitur cēnātiunculā manū factā; ibi paulum retentus in Lārium lacum dēcidit. … Jūxtā recumbis et vēsceris, atque etiam ex ipsō fonte — nam est frīgidissimus — pōtās; interim ille certīs dīmēnsīsque mōmentīs vel subtrahitur vel assurgit.* — a chain of short verbs following the water downhill; the parenthesis.\n7. **Ep. IX 36, 4** — *Iterum ambulō ungor exerceor lavor. Cēnantī mihi, sī cum uxōre vel paucīs, liber legitur; post cēnam cōmoedia aut lyristēs; mox cum meīs ambulō, quōrum in numerō sunt ērudītī. Ita variīs sermōnibus vespera extenditur, et quamquam longissimus diēs bene conditur.* — the day as asyndeton, verbless members, a summarising *ita*.\n8. **Ep. IX 33, 6** — *Maximē puer, quī prīmus expertus est, adnatat nantī, īnsilit tergō, fertur referturque, agnōscī sē amārī putat, amat ipse; neuter timet, neuter timētur; hujus fīdūcia, mānsuētūdō illīus augētur.* — historic present, mirrored pairs (*amārī … amat; timet … timētur; hujus … illīus*).\n9. **Ep. IX 12, 2** — *Cōgitā et illum puerum esse et tē fuisse, atque ita hōc quod es pater ūtere, ut meminerīs et hominem esse tē et hominis patrem.* — *et … et* twice, *ita … ut* — the father's maxim.\n10. **Ep. IV 13, 4** — *Ubi enim aut jūcundius morārentur quam in patriā aut pudīcius continērentur quam sub oculīs parentum aut minōre sūmptū quam domī?* — triple *aut … quam* rhetorical question.\n11. **Ep. I 6, 1** — *Ad rētia sedēbam; erat in proximō nōn vēnābulum aut lancea, sed stilus et pugillārēs; meditābar aliquid ēnotābamque, ut sī manūs vacuās, plēnās tamen cērās reportārem.* — imperfects of scene-setting, *nōn … sed*, chiastic *vacuās … plēnās*.\n12. **Ep. VI 16, 12** — *Quō tunc avunculus meus secundissimō invectus, complectitur trepidantem cōnsōlātur hortātur, utque timōrem ejus suā sēcūritāte lēnīret, dēferrī in balineum jubet; lōtus accubat cēnat, aut hilaris aut — quod aequē magnum — similis hilarī.* — calm in a crisis: three verbs of comfort, purpose clause, and the final witty correction."
+  },
+  {
+   "type": "prose",
+   "md": "# Pars altera — C. Plīnius Secundus, *Nātūrālis Historia*"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mundus, aestus, ventī (II, VI)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "nh-ii-24",
+     "cite": "NH II 24",
+     "cells": [
+      "NH",
+      "II 24",
+      "dīvus Augustus prōdidit laevum sibi calceum praeposterē inductum quō diē sēditiōne mīlitārī prope adflīctus est",
+      "Augustus recorded that he put his left shoe on the wrong foot on the day a mutiny nearly brought him down — shoes on the wrong feet",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ii-212",
+     "cite": "NH II 212",
+     "cells": [
+      "NH",
+      "II 212",
+      "aestūs maris accēdere ac reciprocāre maximē mīrum, plūribus quidem modīs, vērum causa in sōle lūnāque",
+      "\"the sea's tides coming in and going back are the greatest wonder, in many ways, but the cause lies in the sun and the moon\" — watching the tide",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-vi-104",
+     "cite": "NH VI 104",
+     "cells": [
+      "NH",
+      "VI 104",
+      "inde ventō hippalō nāvigant diēbus XL ad prīmum emporium Indiae",
+      "\"from there they sail with the *hippalus* wind forty days to the first trading port of India\" — the Roman pepper route and the monsoon",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Elephantī (VIII)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "nh-viii-1",
+     "cite": "NH VIII 1",
+     "cells": [
+      "NH",
+      "VIII 1",
+      "maximum est elephāns proximumque hūmānīs sēnsibus",
+      "\"the elephant is the biggest, and nearest to human feeling\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-viii-2",
+     "cite": "NH VIII 2",
+     "cells": [
+      "NH",
+      "VIII 2",
+      "sē pūrificantēs sollemniter aquā circumspergī",
+      "at the new moon they come down to a river and solemnly sprinkle themselves with water — bath-time splashing",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-viii-6",
+     "cite": "NH VIII 6",
+     "cells": [
+      "NH",
+      "VIII 6",
+      "certum est ūnum tardiōris ingenī in accipiendīs quae trādēbantur, saepius castīgātum verberibus, eadem illa meditantem noctū repertum",
+      "the slow learner found practising his lesson alone at night — practice makes perfect",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-viii-6--2",
+     "cite": "NH VIII 6",
+     "cells": [
+      "NH",
+      "VIII 6",
+      "ipse ego haec scrīpsī et spolia Celtica dicāvī",
+      "the elephant who learned to write Greek: \"I wrote this myself, and dedicated the Celtic spoils\" — of a child's first letters",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-viii-11",
+     "cite": "NH VIII 11",
+     "cells": [
+      "NH",
+      "VIII 11",
+      "elephantī gregātim semper ingrediuntur. dūcit agmen maximus nātū, cōgit aetāte proximus",
+      "they always walk in a herd: the eldest leads, the next eldest brings up the rear — a family walk",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-viii-11--2",
+     "cite": "NH VIII 11",
+     "cells": [
+      "NH",
+      "VIII 11",
+      "amnem trānsitūrī minimōs praemittunt",
+      "crossing a river, they send the smallest first",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-viii-18",
+     "cite": "NH VIII 18",
+     "cells": [
+      "NH",
+      "VIII 18",
+      "namque ūnum quī supererat objēcit elephantō, et ille dīmittī pactus, sī interēmisset, sōlus in harēnā congressus magnō Poenōrum dolōre cōnfēcit",
+      "Hannibal's elephant fought by a Roman captive, who won",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-viii-23",
+     "cite": "NH VIII 23",
+     "cells": [
+      "NH",
+      "VIII 23",
+      "ipsīus animālis tanta narrātur clēmentia contrā minus validōs, ut in grege pecudum occurrentia manū dīmoveat, nē quod obterat inprūdēns",
+      "so gentle to the weak that, walking through a flock, it moves the sheep aside with its trunk so as not to tread on one",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-viii-29",
+     "cite": "NH VIII 29",
+     "cells": [
+      "NH",
+      "VIII 29",
+      "mandunt ōre, spīrant et bibunt odōranturque haut inpropriē appellātā manū",
+      "they eat with the mouth, but breathe, drink, and smell with the \"hand\", aptly so called — *manus* = trunk",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-viii-29--2",
+     "cite": "NH VIII 29",
+     "cells": [
+      "NH",
+      "VIII 29",
+      "animālium maximē ōdēre mūrem",
+      "of all animals they hate the mouse most",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ferae: tigris, leō, crocodīlus, sīmiae (VIII)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "nh-viii-48",
+     "cite": "NH VIII 48",
+     "cells": [
+      "NH",
+      "VIII 48",
+      "leōnī tantum ex ferīs clēmentia in supplicēs. prōstrātīs parcit",
+      "\"of the wild beasts only the lion has mercy on those who beg: it spares those who lie down before it\" — at the lions, and the game of \"spare me, lion!\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-viii-49",
+     "cite": "NH VIII 49",
+     "cells": [
+      "NH",
+      "VIII 49",
+      "leōnum animī index cauda",
+      "\"the lion's tail shows its mood\": still means calm, lashing means angry — watching a cat's or dog's tail",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "nh-viii-66",
+     "cite": "NH VIII 66",
+     "cells": [
+      "NH",
+      "VIII 66",
+      "animal vēlōcitātis tremendae",
+      "the tiger, \"an animal of terrifying speed\" — why it paces and can't keep still",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-viii-66--2",
+     "cite": "NH VIII 66",
+     "cells": [
+      "NH",
+      "VIII 66",
+      "in nāvem regressō inrita feritās saevit in lītore",
+      "the tigress chasing the hunter who stole her cubs: \"when he is back on board, her fury rages in vain on the shore\" — too late!",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-viii-69",
+     "cite": "NH VIII 69",
+     "cells": [
+      "NH",
+      "VIII 69",
+      "dictātōris Caesaris circēnsibus lūdīs prīmum vīsa Rōmae",
+      "the giraffe, \"first seen at Rome at the circus games of Caesar the dictator\" — at the giraffes",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-viii-89",
+     "cite": "NH VIII 89",
+     "cells": [
+      "NH",
+      "VIII 89",
+      "crocodīlum habet Nīlus, quadripēs malum et terrā pariter ac flūmine īnfestum",
+      "\"the Nile has the crocodile, a four-footed menace, dangerous on land and in the river alike\" — the crocodile lying still on the bank",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-viii-90",
+     "cite": "NH VIII 90",
+     "cells": [
+      "NH",
+      "VIII 90",
+      "parva avis, quae trochilos ibi vocātur, rēx avium in Italiā, invītat ad hiandum pābulī suī grātiā",
+      "the little bird that gets the sleeping crocodile to open wide so it can feed, cleaning its teeth — brushing teeth, \"open wide!\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-viii-95",
+     "cite": "NH VIII 95",
+     "cells": [
+      "NH",
+      "VIII 95",
+      "dorsō equī et jubā et hinnītū",
+      "the hippopotamus \"with a horse's back, mane, and neigh\" (Mayhoff: *bēlua hippopotamius*) — \"where's the mane?\" at the hippo pool",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-viii-215",
+     "cite": "NH VIII 215",
+     "cells": [
+      "NH",
+      "VIII 215",
+      "laqueīsque calciārī imitātiōne vēnantium trādunt",
+      "monkeys copy the hunters, put on snares for shoes, and are caught — copycats",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-viii-215--2",
+     "cite": "NH VIII 215",
+     "cells": [
+      "NH",
+      "VIII 215",
+      "Mūciānus et latrunculīs lūsisse, fictās cērā nucēs vīsū distinguere",
+      "Mucianus says they even played draughts, and could tell wax nuts from real ones by sight — clever monkeys; a first board game",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-viii-216",
+     "cite": "NH VIII 216",
+     "cells": [
+      "NH",
+      "VIII 216",
+      "sīmiārum generī praecipua ergā fētum adfectiō",
+      "\"monkeys love their young above all\" — a mother monkey carrying her baby",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-viii-216--2",
+     "cite": "NH VIII 216",
+     "cells": [
+      "NH",
+      "VIII 216",
+      "gestant catulōs quae mānsuēfactae intrā domōs peperēre, omnibus dēmōnstrant tractārīque gaudent",
+      "tame monkeys that give birth indoors carry their babies about, show them to everyone, and love to have them handled — showing off a new baby",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "amicitia"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Equae Lūsitānae (VIII 166)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "nh-viii-166",
+     "cite": "NH VIII 166",
+     "cells": [
+      "NH",
+      "VIII 166",
+      "cōnstat in Lūsitāniā circā Olisīpōnem oppidum et Tagum amnem equās favōniō flante obversās animālem concipere spīritum",
+      "the Lisbon wind-mares: facing the west wind, they conceive from the breeze itself",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-viii-166--2",
+     "cite": "NH VIII 166",
+     "cells": [
+      "NH",
+      "VIII 166",
+      "quibus nōn vulgāris in cursū gradus, sed mollis alternō crūrum explicātū glomerātiō",
+      "the Asturian ponies' gait: not a common pace, but a soft ambling roll of alternating legs",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Pāvō et gallus (X)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "nh-x-43",
+     "cite": "NH X 43",
+     "cells": [
+      "NH",
+      "X 43",
+      "gemmantēs laudātus expandit colōrēs, adversō maximē sōle, quia sīc fulgentius radiant",
+      "praised, the peacock spreads its jewelled colours — best facing the sun, so they shine brighter",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-x-44",
+     "cite": "NH X 44",
+     "cells": [
+      "NH",
+      "X 44",
+      "idem caudā annuīs vicibus āmissā cum foliīs arborum, dōnec renāscātur alia cum flōre, pudibundus ac maerēns quaerit latebram",
+      "losing its tail with the autumn leaves, it hides, ashamed and sad, till a new one grows with the flowers",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-x-46",
+     "cite": "NH X 46",
+     "cells": [
+      "NH",
+      "X 46",
+      "hī nostrī vigilēs nocturnī, quōs excitandīs in opera mortālibus rumpendōque somnō nātūra genuit",
+      "the cockerels: \"our night-watchmen, made by nature to wake us to work and break our sleep\" — early mornings",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "mane"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Onocrotalus et aquila (X)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "nh-x-131",
+     "cite": "NH X 131",
+     "cells": [
+      "NH",
+      "X 131",
+      "omnia inexplēbile animal congerit, mīra ut sit capācitās",
+      "the pelican stuffs everything into its throat pouch, \"an animal that is never full, with an amazing capacity\" — a greedy eater",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-x-191",
+     "cite": "NH X 191",
+     "cells": [
+      "NH",
+      "X 191",
+      "aquilae clārius cernunt",
+      "\"eagles see more clearly\" (than man) — sharp eyes; spotting something far off",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Vespertīliō (X)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "nh-x-168",
+     "cite": "NH X 168",
+     "cells": [
+      "NH",
+      "X 168",
+      "volucrum animal parit vespertīliō tantum … eadem sōla volucrum lacte nūtrit ūbera admovēns. parit geminōs; volitat amplexa īnfantēs sēcumque portat … in cibātū culicēs grātissimī",
+      "the bat, the only flying creature that bears live young: it feeds them milk, flies about hugging them, and likes gnats best — bats at dusk",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "vesper"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dē piscibus et bēluīs marīnīs (IX)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "nh-ix-9",
+     "cite": "NH IX 9",
+     "cells": [
+      "NH",
+      "IX 9",
+      "Tiberiō prīncipī nūntiāvit Olisīpōnēnsium lēgātiō ob id missa, vīsum audītumque in quōdam specū conchā canentem Trītōnem quā nōscitur fōrmā",
+      "a Lisbon embassy told Tiberius a Triton had been seen and heard in a sea-cave, blowing his conch — for a visit to the aquarium",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-20",
+     "cite": "NH IX 20",
+     "cells": [
+      "NH",
+      "IX 20",
+      "vēlōcissimum omnium animālium, nōn sōlum marīnōrum, est delphīnus, ōcior volucre, ācrior tēlō",
+      "the fastest of all animals, not only at sea: the dolphin, swifter than a bird, sharper than a spear",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-ix-21",
+     "cite": "NH IX 21",
+     "cells": [
+      "NH",
+      "IX 21",
+      "quīn et adultōs diū comitantur magnā ergā partum cāritāte",
+      "they keep their young company long after they're grown — such love for their children",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-23",
+     "cite": "NH IX 23",
+     "cells": [
+      "NH",
+      "IX 23",
+      "quā dē causā nōmen simōnis omnēs mīrō modō agnōscunt māluntque ita appellārī",
+      "they all know the name \"Snubnose\" and like to be called by it",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-24",
+     "cite": "NH IX 24",
+     "cells": [
+      "NH",
+      "IX 24",
+      "delphīnus nōn hominī tantum amīcum animal, vērum et mūsicae artī",
+      "the dolphin, friend not only to man but to music",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-ix-25",
+     "cite": "NH IX 25",
+     "cells": [
+      "NH",
+      "IX 25",
+      "quōcumque diēī tempore inclāmātus ā puerō, quamvīs occultus atque abditus, ex īmō advolābat",
+      "whenever the boy called, at whatever hour, however hidden, it came flying up from the deep",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-25--2",
+     "cite": "NH IX 25",
+     "cells": [
+      "NH",
+      "IX 25",
+      "receptumque Puteolōs per magnum aequor in lūdum ferēbat simili modō revehēns",
+      "it carried the boy across the bay to school at Puteoli, and brought him back the same way",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-26",
+     "cite": "NH IX 26",
+     "cells": [
+      "NH",
+      "IX 26",
+      "ex hominum manū vēscēns praebēnsque sē tractandum et adlūdēns nantibus inpositōsque portāns",
+      "the Hippo dolphin (cf. Ep. IX 33): eating from people's hands, letting itself be stroked, playing with swimmers, carrying riders",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-41",
+     "cite": "NH IX 41",
+     "cells": [
+      "NH",
+      "IX 41",
+      "vōcemque pariter et jussū populum salūtant inconditō fremitū, nōmine vocātī respondent",
+      "seals: on command they greet the crowd with a rough bark, and answer to their names",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-42",
+     "cite": "NH IX 42",
+     "cells": [
+      "NH",
+      "IX 42",
+      "nūllum animal graviōre somnō premitur",
+      "\"no animal sleeps more heavily\" — the seal (and a small child)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "nh-ix-51",
+     "cite": "NH IX 51",
+     "cells": [
+      "NH",
+      "IX 51",
+      "iīdem saepe nāvigia vēlīs euntia comitantēs mīrā quādam dulcēdine per aliquot hōrārum spatia et passuum mīlia ā gubernāculīs spectantur",
+      "tunny keep company with sailing ships for hours and miles, charmingly, watched from the helm",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-59",
+     "cite": "NH IX 59",
+     "cells": [
+      "NH",
+      "IX 59",
+      "mūgilum nātūra rīdētur in metū capite absconditō tōtōs sē occultārī crēdentium",
+      "grey mullets are laughed at: frightened, they hide their head and think they're hidden — hide-and-seek",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-61",
+     "cite": "NH IX 61",
+     "cells": [
+      "NH",
+      "IX 61",
+      "lupōrum laudātissimī quī appellantur lānātī ā candōre mollitiāque carnis",
+      "the best sea-bass are called \"woolly\", for their white soft flesh",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-64",
+     "cite": "NH IX 64",
+     "cells": [
+      "NH",
+      "IX 64",
+      "et barbā geminā īnsigniuntur īnferiōrī labrō",
+      "red mullets: marked by a double beard on the lower lip",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-76",
+     "cite": "NH IX 76",
+     "cells": [
+      "NH",
+      "IX 76",
+      "mūrēnīs omnibus dexterā in maxillā septēnae maculae ad fōrmam septentriōnis aureō colōre fulgent",
+      "morays (in northern Gaul) have seven golden spots on the right jaw, like the Plough",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-78",
+     "cite": "NH IX 78",
+     "cells": [
+      "NH",
+      "IX 78",
+      "planōrum piscium alterum est genus, quod prō spīnā cartilāginem habet, ut rajae",
+      "flat fish with gristle instead of bone — rays",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-83",
+     "cite": "NH IX 83",
+     "cells": [
+      "NH",
+      "IX 83",
+      "mollia sunt lōlīgō, saepia, polypus et cētera generis ejus. hīs caput inter pedēs et ventrem, pediculī octōnī omnibus",
+      "the soft ones: squid, cuttlefish, octopus — head between feet and belly, eight little feet each",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-84",
+     "cite": "NH IX 84",
+     "cells": [
+      "NH",
+      "IX 84",
+      "ambō autem, ubi sēnsēre sē adprehendī, effūsō ātrāmentō, quod prō sanguine iīs est, īnfuscātā aquā absconduntur",
+      "caught, both squirt their ink — their blood, as it were — and hide in the darkened water",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-85",
+     "cite": "NH IX 85",
+     "cells": [
+      "NH",
+      "IX 85",
+      "omnibus bracchiīs ut pedibus ac manibus ūtuntur",
+      "octopuses use all their arms as feet and hands",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-ix-86",
+     "cite": "NH IX 86",
+     "cells": [
+      "NH",
+      "IX 86",
+      "omnia in domum conportat, dein putāmina ērōsā carne ēgerit",
+      "the octopus carries everything home, eats it, then throws the shells out — tidying up",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-87",
+     "cite": "NH IX 87",
+     "cells": [
+      "NH",
+      "IX 87",
+      "colōrem mūtat ad similitūdinem locī, et maximē in metū",
+      "it changes colour to match its surroundings, especially when afraid",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-ix-92",
+     "cite": "NH IX 92",
+     "cells": [
+      "NH",
+      "IX 92",
+      "Carteiae in cētāriīs adsuētus exīre ē marī in lacūs eōrum apertōs atque ibi salsāmenta populārī",
+      "the Spanish octopus of Carteia that crept out of the sea to raid the fish-salting tanks",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-95",
+     "cite": "NH IX 95",
+     "cells": [
+      "NH",
+      "IX 95",
+      "cornibus inter sē dīmicant",
+      "lobsters fence with their horns",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-ix-98",
+     "cite": "NH IX 98",
+     "cells": [
+      "NH",
+      "IX 98",
+      "cancrī in pavōre et retrōrsī parī vēlōcitāte redeunt",
+      "frightened, crabs run backwards just as fast",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-98--2",
+     "cite": "NH IX 98",
+     "cells": [
+      "NH",
+      "IX 98",
+      "huic sollertia est inānium ostreārum testīs sē condere et, cum adcrēverit, migrāre in capāciōrēs",
+      "the little crab hides in empty shells and, when it grows, moves to bigger ones — hermit crab, moving house",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-ix-100",
+     "cite": "NH IX 100",
+     "cells": [
+      "NH",
+      "IX 100",
+      "ex eōdem genere sunt echīnī, quibus spīnae prō pedibus. ingredī est iīs in orbem volvī",
+      "sea-urchins have spines for feet; for them, walking is rolling over",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Hispānia et Lūsitānia (III, IV, XXXVII)"
+  },
+  {
+   "type": "prose",
+   "md": "Places and rivers of the Iberian peninsula, for a journey there."
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "nh-iii-7",
+     "cite": "NH III 7",
+     "cells": [
+      "NH",
+      "III 7",
+      "Baetica … cūnctās prōvinciārum dīvitī cultū et quōdam fertilī ac peculiārī nitōre praecēdit",
+      "Andalusia outshines all provinces for rich farming and a fertile, special gleam",
+      ""
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-iv-113",
+     "cite": "NH IV 113",
+     "cells": [
+      "NH",
+      "IV 113",
+      "ā Duriō Lūsitānia incipit",
+      "\"Lusitania begins at the Douro\"",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-iv-113--2",
+     "cite": "NH IV 113",
+     "cells": [
+      "NH",
+      "IV 113",
+      "oppidum et flūmen Aeminium, oppida Conimbriga, Collippō, Eburobrittium",
+      "the town and river Aeminium (Coimbra) and the town Conimbriga",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-iv-113--3",
+     "cite": "NH IV 113",
+     "cells": [
+      "NH",
+      "IV 113",
+      "excurrit deinde in altum vāstō cornū prōmunturium, quod aliquī Artabrum appellāvēre, aliī Magnum, multī Olisīpōnēnse ab oppidō, terrās, maria, caelum discrīmināns",
+      "then a cape runs out into the deep like a huge horn — the Lisbon cape, dividing lands, seas, sky (Cabo da Roca)",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-iv-115",
+     "cite": "NH IV 115",
+     "cells": [
+      "NH",
+      "IV 115",
+      "Oblīviōnis antīquīs dictus multumque fābulōsus",
+      "the river Limia, \"called Forgetfulness by the ancients, and the stuff of many tales\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-iv-115--2",
+     "cite": "NH IV 115",
+     "cells": [
+      "NH",
+      "IV 115",
+      "Tagus auriferīs harēnīs celebrātur",
+      "the Tagus, famous for its gold-bearing sands",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-iv-116",
+     "cite": "NH IV 116",
+     "cells": [
+      "NH",
+      "IV 116",
+      "oppida ā Tagō memorābilia in ōrā Olisīpō, equārum ē favōniō ventō conceptū nōbile",
+      "on the coast from the Tagus, Lisbon — famous for mares conceived by the west wind",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-iv-117",
+     "cite": "NH IV 117",
+     "cells": [
+      "NH",
+      "IV 117",
+      "mūnicipium cīvium Rōmānōrum Olisīpō, Fēlīcitās Jūlia cognōminātum",
+      "Lisbon, a town of Roman citizens, surnamed \"Julian Happiness\"",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xxxvii-203",
+     "cite": "NH XXXVII 203",
+     "cells": [
+      "NH",
+      "XXXVII 203",
+      "proximam equidem dūxerim Hispāniam quācumque ambītur marī, quamquam squālidam ex parte, vērum, ubi gignit, fērācem frūgum, oleī, vīnī, equōrum metallōrumque omnium generum",
+      "Pliny's last word on lands: after Italy, Spain, wherever the sea surrounds it — rough in parts, but rich in grain, oil, wine, horses, metals",
+      ""
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Arborēs et pōma (XII, XIV–XVII)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "nh-xii-22",
+     "cite": "NH XII 22",
+     "cells": [
+      "NH",
+      "XII 22",
+      "fīcus ibi eximia pōmō, sē ipsa semper serēns. vāstīs diffunditur rāmīs, quōrum īmī in terram adeō curvantur, ut annuō spatiō īnfīgantur novamque sibi prōgeniem faciant circā parentem",
+      "the Indian fig (banyan) that plants itself: its lowest branches bend down, take root within a year, and make a new family around the parent tree",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xv-3",
+     "cite": "NH XV 3",
+     "cells": [
+      "NH",
+      "XV 3",
+      "negāvit oleae satōrem frūctum ex eā percēpisse quemquam: tam tarda tunc rēs erat",
+      "Hesiod said no one who planted an olive ever ate its fruit, so slow it was — planting a slow-growing tree",
+      ""
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xv-51",
+     "cite": "NH XV 51",
+     "cells": [
+      "NH",
+      "XV 51",
+      "quae nunc melimēla dīcuntur ā sapōre melleō, orbiculāta ā figūrā orbis in rotunditātem circumāctī",
+      "honey-apples, named for their taste; \"roundies\", for their shape",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xv-74",
+     "cite": "NH XV 74",
+     "cells": [
+      "NH",
+      "XV 74",
+      "adtulit quōdam diē in cūriam praecocem ex eā prōvinciā fīcum ostendēnsque patribus: interrogō vōs, inquit, quandō hanc pōmum dēmptam putētis ex arbore",
+      "Cato brings an early fig into the Senate: \"when do you think this was picked?\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xv-75",
+     "cite": "NH XV 75",
+     "cells": [
+      "NH",
+      "XV 75",
+      "atquī tertium, inquit, ante diem scītōte dēcerptam Carthāgine. tam prope ā moerīs habēmus hostem!",
+      "\"it was picked at Carthage three days ago — that's how close the enemy is!\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xv-82",
+     "cite": "NH XV 82",
+     "cells": [
+      "NH",
+      "XV 82",
+      "fīcīs mollis omnibus tāctus, mātūrīs frūmenta intus, sūcus mātūrēscentibus lactis, percoctīs mellis",
+      "figs: soft to the touch, grains inside when ripe, milky juice while ripening, honey when fully ripe — testing figs together",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xv-82--2",
+     "cite": "NH XV 82",
+     "cells": [
+      "NH",
+      "XV 82",
+      "cum recentī fīcō salis vice cāseō vēscī nūper excōgitātum est",
+      "eating fresh figs with cheese instead of salt — a new invention",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xv-86",
+     "cite": "NH XV 86",
+     "cells": [
+      "NH",
+      "XV 86",
+      "geminō prōtēctīs operīmentō, pulvīnātī prīmum calycis, mox ligneī putāminis",
+      "walnuts: a double cover — first the cushioned husk, then the woody shell",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xv-92",
+     "cite": "NH XV 92",
+     "cells": [
+      "NH",
+      "XV 92",
+      "nucēs vocāmus et castaneās, quamquam adcommodātiōrēs glandium generī. armātum iīs echīnātō calyce vallum",
+      "we call chestnuts nuts too, though they're more like acorns; they're armed with a prickly husk",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xv-92--2",
+     "cite": "NH XV 92",
+     "cells": [
+      "NH",
+      "XV 92",
+      "torrēre hās in cibīs grātius",
+      "they're nicer roasted",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-xv-102",
+     "cite": "NH XV 102",
+     "cells": [
+      "NH",
+      "XV 102",
+      "cerasī ante victōriam Mithridāticam L. Lūcullī nōn fuēre in Ītaliā",
+      "there were no cherry trees in Italy before Lucullus beat Mithridates",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xvi-6",
+     "cite": "NH XVI 6",
+     "cells": [
+      "NH",
+      "XVI 6",
+      "Hercyniae silvae rōborum vāstitās intācta aevīs et congenita mundō",
+      "the vast oaks of the Hercynian forest, untouched by the ages, as old as the world — the big trees in the forest",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xvi-15",
+     "cite": "NH XVI 15",
+     "cells": [
+      "NH",
+      "XVI 15",
+      "quīn et hodiēque per Hispāniās secundīs mēnsīs glāns īnseritur. dulcior eadem in cinere tosta",
+      "even today in Spain acorns are served for dessert — sweeter roasted in the ashes",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xvii-1",
+     "cite": "NH XVII 1",
+     "cells": [
+      "NH",
+      "XVII 1",
+      "dēpugnante cum hīs homine circā cadūcōs frūctūs, circā pendentēs vērō et cum ālitibus",
+      "man fighting the beasts for fallen fruit, and the birds for fruit on the tree — cherry-picking",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Frūmentum et pānis (XVIII)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "nh-xviii-10",
+     "cite": "NH XVIII 10",
+     "cells": [
+      "NH",
+      "XVIII 10",
+      "cognōmina etiam prīma inde: Pīlumnī, quī pīlum pistrīnīs invēnerat, Pīsōnis ā pīsendō, jam Fabiōrum, Lentulōrum, Cicerōnum, ut quisque aliquod optimē genus sereret",
+      "Roman surnames from farming: Piso from grinding, Fabius from beans, Lentulus from lentils, Cicero from chickpeas",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xviii-31",
+     "cite": "NH XVIII 31",
+     "cells": [
+      "NH",
+      "XVIII 31",
+      "aedificandum nōn nisi cōnsitō agrō, tunc quoque cūnctanter",
+      "build only once the land is planted — and even then slowly",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xviii-31--2",
+     "cite": "NH XVIII 31",
+     "cells": [
+      "NH",
+      "XVIII 31",
+      "frontemque dominī plūs prōdesse quam occipitium",
+      "the master's face does more good than the back of his head — be there in person",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "nh-xviii-43",
+     "cite": "NH XVIII 43",
+     "cells": [
+      "NH",
+      "XVIII 43",
+      "venēficia mea, Quirītēs, haec sunt",
+      "Cresimus shows his tools and oxen in court: \"these, citizens, are my magic spells\"",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-xviii-83",
+     "cite": "NH XVIII 83",
+     "cells": [
+      "NH",
+      "XVIII 83",
+      "pulte autem, nōn pāne, vīxisse longō tempore Rōmānōs manifestum",
+      "the Romans long lived on porridge, not bread",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xviii-104",
+     "cite": "NH XVIII 104",
+     "cells": [
+      "NH",
+      "XVIII 104",
+      "nunc fermentum fit ex ipsā farīnā, quae subigitur priusquam addātur sāl, ad pultis modum dēcocta et relicta, dōnec acēscat",
+      "sourdough: kneaded from the flour itself before the salt goes in, cooked like porridge, left till it sours",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xviii-105",
+     "cite": "NH XVIII 105",
+     "cells": [
+      "NH",
+      "XVIII 105",
+      "summa laus silīginis bonitāte et crībrī tenuitāte cōnstat",
+      "the best bread depends on good wheat and a fine sieve",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xviii-107",
+     "cite": "NH XVIII 107",
+     "cells": [
+      "NH",
+      "XVIII 107",
+      "pistōrēs Rōmae nōn fuēre ad Persicum ūsque bellum … ipsī pānem faciēbant Quirītēs, mulierumque id opus maximē erat",
+      "Rome had no bakers for nearly 600 years: citizens made their own bread — baking at home",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "fabulae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Hortus (XIX)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "nh-xix-51",
+     "cite": "NH XIX 51",
+     "cells": [
+      "NH",
+      "XIX 51",
+      "Rōmae quidem per sē hortus ager pauperis erat",
+      "at Rome the garden was the poor man's field",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xix-52",
+     "cite": "NH XIX 52",
+     "cells": [
+      "NH",
+      "XIX 52",
+      "ex hortō plēbēī macellum, quantō innocentiōre vīctū!",
+      "the common man's market was his garden — how much more innocent a diet!",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xix-57",
+     "cite": "NH XIX 57",
+     "cells": [
+      "NH",
+      "XIX 57",
+      "nēquam esse in domō mātrem familiās … ubi indīligēns esset hortus",
+      "\"the mistress of the house was no good … where the garden was neglected\": the old farmers judged a household by its vegetables",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xix-58",
+     "cite": "NH XIX 58",
+     "cells": [
+      "NH",
+      "XIX 58",
+      "hortī maximē placēbant quae nōn egērent ignī parcerentque lignō, expedīta rēs et parāta semper, unde et acētāria appellantur",
+      "they liked best the garden things that need no fire or firewood, quick and always ready — hence \"salads\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xix-64",
+     "cite": "NH XIX 64",
+     "cells": [
+      "NH",
+      "XIX 64",
+      "cucumis, mīrā voluptāte Tiberiō prīncipī expetītus. nūllō quippe nōn diē contigit eī",
+      "the cucumber, so loved by Tiberius that he had one every single day",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "nh-xix-101",
+     "cite": "NH XIX 101",
+     "cells": [
+      "NH",
+      "XIX 101",
+      "omnibus etiam odor lacrimōsus",
+      "onions: \"all of them have a tear-making smell\" — chopping onions",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "nh-xix-117",
+     "cite": "NH XIX 117",
+     "cells": [
+      "NH",
+      "XIX 117",
+      "in hortō satōrum celerrimē nāscuntur ōcimum, blitum, nāpus, ērūca. tertiō enim diē ērumpunt, anētum quārtō, lactūca quīntō, raphanus sextō, cucumis, cucurbita septimō",
+      "sowing calendar for a child: basil, blite, turnip, and rocket up on day 3, dill on 4, lettuce on 5, radish on 6, cucumber and gourd on 7",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "tempus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "md": "# Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The fifteen most useful for daily family speech:"
+  },
+  {
+   "type": "prose",
+   "md": "1. quid agis, quid āctūrus es? (Ep. IX 32)\n2. fac sciam quid agās (Ep. I 11, 2)\n3. sī valēs, bene est; ego valeō (Ep. I 11, 1)\n4. salvum in urbem vēnisse gaudeō (Ep. IV 13, 1)\n5. iter commodē explicuī (Ep. VIII 1, 1)\n6. atque adeō jam sarcinulās alligāmus (Ep. IV 1, 2)\n7. rīdēbis, et licet rīdeās (Ep. I 6, 1)\n8. dabis poenās, nōn dīcō quās (Ep. I 15, 3)\n9. quantum nōs lūsissēmus rīsissēmus studuissēmus! (Ep. I 15, 3)\n10. vīs tū remittere aliquid ex rūgīs? (Ep. IX 17, 2)\n11. intrāvī, conticuērunt (Ep. II 18, 2)\n12. crēscit audācia experīmentō (Ep. IX 33, 6)\n13. paulum redormiō, dein ambulō (Ep. IX 36, 3)\n14. iterum ambulō ungor exerceor lavor (Ep. IX 36, 4)\n15. cōgitā et illum puerum esse et tē fuisse (Ep. IX 12, 2)"
+  },
+  {
+   "type": "prose",
+   "md": "# Dē cibō et animālibus"
+  },
+  {
+   "type": "prose",
+   "md": "The best twenty from the *Nātūrālis Historia*:"
+  },
+  {
+   "type": "prose",
+   "md": "1. ex hortō plēbēī macellum (NH XIX 52)\n2. in hortō satōrum celerrimē nāscuntur ōcimum, blitum, nāpus, ērūca (NH XIX 117)\n3. omnibus etiam odor lacrimōsus (NH XIX 101) — onions\n4. fīcīs mollis omnibus tāctus, mātūrīs frūmenta intus, sūcus mātūrēscentibus lactis, percoctīs mellis (NH XV 82)\n5. cum recentī fīcō salis vice cāseō vēscī (NH XV 82)\n6. torrēre hās in cibīs grātius (NH XV 92) — chestnuts\n7. dulcior eadem in cinere tosta (NH XVI 15) — acorns\n8. ipsī pānem faciēbant Quirītēs (NH XVIII 107)\n9. pulte autem, nōn pāne, vīxisse longō tempore Rōmānōs (NH XVIII 83)\n10. tam prope ā moerīs habēmus hostem! (NH XV 75)\n11. dūcit agmen maximus nātū, cōgit aetāte proximus (NH VIII 11)\n12. amnem trānsitūrī minimōs praemittunt (NH VIII 11)\n13. animālium maximē ōdēre mūrem (NH VIII 29)\n14. vēlōcissimum omnium animālium … est delphīnus (NH IX 20)\n15. nōmen simōnis omnēs mīrō modō agnōscunt (NH IX 23)\n16. omnia in domum conportat (NH IX 86) — the octopus\n17. colōrem mūtat ad similitūdinem locī (NH IX 87)\n18. cancrī in pavōre et retrōrsī parī vēlōcitāte redeunt (NH IX 98)\n19. nūllum animal graviōre somnō premitur (NH IX 42)\n20. Olisīpō, equārum ē favōniō ventō conceptū nōbile (NH IV 116)"
+  }
+ ]
+}

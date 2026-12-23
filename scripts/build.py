@@ -3,7 +3,7 @@
 
 Inputs: data/catalog.json, data/entries/<category>.json (grouped entries),
 data/concepts/<concept>.json (one record per concept), data/rulings.json
-(editorial rulings) and the templates in src/.
+(editorial rulings), data/loci/ (the quotations) and the templates in src/.
 
 Outputs, all plain pages that work without scripts: index.html (the front page:
 search and contents), k/<category>.html (a category's entries), words.html and
@@ -12,7 +12,8 @@ page per concept record), l/<word>.html (one page per Latin word that heads a
 term), how-we-decide.html (editorial policy), how-practice-works.html (how the
 practice chooses and spaces its cards, with its sources), rulings.html (the rulings
 register), practice.html (vocabulary practice), hora.html (the clock game), chartae.html (the picture
-cards of animals, plants, the body, food and drink, household things, clothes, and craftsmen's tools, with their pictures in chartae/), the gap games (theodorus.html, quis-pulsat.html: one
+cards of animals, plants, the body, food and drink, household things, clothes, and craftsmen's tools, with their pictures in chartae/), the quotations (loci.html, and loci/: a page for each collection and each occasion; scripts/loci.py),
+the gap games (theodorus.html, quis-pulsat.html: one
 page for each file in src/lacunae/, made from src/lacunae.html), and
 review.html (what is reviewed, and a reader's flags), sitemap.xml, and in assets/ the stylesheet,
 the page, search, practice and review scripts, the search data, the practice cards (practice-data.js), the picture cards (chartae-data.js), the redirects
@@ -37,9 +38,13 @@ from pathlib import Path, PurePosixPath
 import posixpath
 import re
 import sys
+from types import SimpleNamespace
 from urllib.parse import quote, quote_plus, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT / 'scripts') not in sys.path:      # the tests load this file by its path
+    sys.path.insert(0, str(ROOT / 'scripts'))
+import loci  # noqa: E402  (the quotations: scripts/loci.py)
 SITE_URL = 'https://latinedicitur.com/'
 # The name is the domain's (Jack, 22 December 2026), and the older name its subtitle.
 SITE_NAME = 'Latīnē dīcitur'
@@ -269,8 +274,8 @@ def app_head(up):
 
 # The navigation (Jack, 22 December 2026: "the 4 buttons on the bottom for the navigation. That's very
 # useful"): on every page, one list of plain links, which src/nav.css sets as a bar at the bottom of a
-# phone's screen and as a row under the header from 700px up; A–Z is in the row only, and on a phone
-# it stands at the top of the topics page.
+# phone's screen and as a row under the header from 700px up; A–Z and Quotations, which have no glyph,
+# are in the row only, and on a phone they stand at the top of the topics page.
 def _glyph(paths):
     return f'<svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22">{paths}</svg>'
 
@@ -279,6 +284,7 @@ NAV = (
     ('search', 'Search', 'index.html', _glyph('<circle cx="9.5" cy="9.5" r="6"/><line x1="14" y1="14" x2="19.5" y2="19.5"/>')),
     ('topics', 'Topics', 'topics.html', _glyph('<line x1="3" y1="6" x2="19" y2="6"/><line x1="3" y1="11" x2="19" y2="11"/><line x1="3" y1="16" x2="13" y2="16"/>')),
     ('az', 'A–Z', 'words.html', ''),
+    ('quotations', 'Quotations', 'loci.html', ''),
     ('play', 'Play', 'games.html', _glyph('<rect x="3" y="4" width="16" height="14" rx="2"/><path d="M9.5 8 L14 11 L9.5 14 Z"/>')),
     ('about', 'About', 'index.html#about', _glyph('<circle cx="11" cy="11" r="8"/><line x1="11" y1="10" x2="11" y2="15.5"/><circle cx="11" cy="7" r="0.6"/>')),
 )
@@ -286,7 +292,7 @@ NAV = (
 
 def site_nav(up, current=None):
     links = ''.join(f'<a data-nav="{key}" href="{"#about" if key == "about" and current == "search" else up + href}"'
-                    + (' class="wide"' if key == 'az' else '') + (' aria-current="page"' if key == current else '') + f'>{glyph}{label}</a>'
+                    + ('' if glyph else ' class="wide"') + (' aria-current="page"' if key == current else '') + f'>{glyph}{label}</a>'
                     for key, label, href, glyph in NAV)
     return f'<nav class="site-nav wrap" aria-label="Main" lang="en">{links}</nav>'
 
@@ -510,12 +516,12 @@ def service_worker(root, outputs):
     guidance pages, the practice pages, the review page, and the stylesheet, scripts, search data, practice cards,
     fonts and icons. The pictures of the picture cards (chartae/) are not among them: they are several megabytes, and
     are saved as they are read, like the entry pages (src/chartae.js fetches them once the page has been opened), and unlike them are never cleared away to make room. Its version is a hash of them, so a change to any of them makes the browser
-    fetch them all afresh. The entry and word pages are saved as they are read."""
+    fetch them all afresh. The entry and word pages are saved as they are read, and the pages of the quotations (loci/)."""
     # Read the games once: asked for inside the loop, the game files were read and checked again for every
     # page of the site, which was half of the time a build took (12 December 2026).
     games = {game['file'] for game in gap_games(root)} | {game['id'] + '.html' for game in PAGE_GAMES}
     files = sorted(path for path in outputs
-                   if path in ('index.html', 'topics.html', 'games.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest')
+                   if path in ('index.html', 'topics.html', 'games.html', 'loci.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest')
                    or path in games
                    or path.startswith('k/') or (path.startswith('assets/') and not path.endswith(('.txt', 'legacy.js'))))
     digest = hashlib.sha256()
@@ -2535,13 +2541,13 @@ def ours_mark(term):
     return OURS_MARK if term.get('period') == 'ours' else ''
 
 
-def term_meta(term, linked=False):
+def term_meta(term, linked=False, after=lambda evidence: ''):
     """The line under a term: its grammar (on a page, with its link to Wiktionary), its status unless
-    recommended, its period and evidence."""
+    recommended, its period and evidence, each piece of evidence with what `after` puts behind it."""
     status = (f'<span class="lab status-{term["status"]}">{STATUS_LABELS[term["status"]]}</span>'
               if term['status'] != 'recommended' else '')
     return ' · '.join(x for x in (grammar_html(term) if linked else escape(grammar(term)), status, f'<span class="lab">{PERIODS[term["period"]]}</span>',
-                                  '; '.join(term.get('evidence', []))) if x)
+                                  '; '.join(evidence + after(evidence) for evidence in term.get('evidence', []))) if x)
 
 
 def plain(text):
@@ -2565,7 +2571,7 @@ def footer_links(up, about, search=True):
     the project. The grouping and the three names are Claude's."""
     row = lambda name, links: f'<p><span class="foot-h">{name}</span> <span class="foot-l">' + ' · '.join(f'<a href="{href}">{label}</a>' for href, label in links) + '</span></p>'
     return (row('Use', ([(f'{up}index.html', 'Search the lexicon')] if search else [])
-                + [(f'{up}topics.html', 'Topics'), (f'{up}games.html', 'All games'), (f'{up}practice.html', 'Flash cards')])
+                + [(f'{up}topics.html', 'Topics'), (f'{up}loci.html', 'Quotations'), (f'{up}games.html', 'All games'), (f'{up}practice.html', 'Flash cards')])
             + row('How it is made', [(about, 'About'), (f'{up}how-we-decide.html', 'How we decide'), (f'{up}rulings.html', 'Rulings'),
                                      (f'{up}how-practice-works.html', 'How the practice works'), (f'{up}review.html', 'Review')])
             + row('Project', [(REPO, 'Source and history'), (f'{REPO}/issues', 'Report a problem')]))
@@ -2625,6 +2631,7 @@ def render_concept(record, site):
     notes beside the lines they explain."""
     key, links = record['id'], Links(site, 'concept')
     numbers, placed = note_numbers(record), set()
+    in_quotations = lambda term: lambda evidence: loci.record_link(site, record, 'evidence', evidence, term['latin'])
 
     def refs(item):
         return ''.join(f'<sup class="fn"><a href="#fn-{key}-{numbers[n]}" aria-label="Note {numbers[n]}">{numbers[n]}</a></sup>'
@@ -2672,7 +2679,7 @@ def render_concept(record, site):
         parts.append('<p class="senses"><span class="sc">Other senses</span>' + ' · '.join(sense(*found) for found in senses) + '</p>')
 
     head, rest = links.latin(main['latin'])
-    evidence = ('<p>' + '<br>'.join(main['evidence']) + '</p>') if main.get('evidence') else ''
+    evidence = ('<p>' + '<br>'.join(evidence + in_quotations(main)(evidence) for evidence in main['evidence']) + '</p>') if main.get('evidence') else ''
     gloss = main.get('gloss', '')
     block = [f'<aside class="side"><p>{labels(main)}</p>{evidence}</aside>', notes(main),
              f'<p class="lemma" lang="la">{ours_mark(main)}<b>{head}</b>{refs(main)}{rest}</p>']
@@ -2694,7 +2701,7 @@ def render_concept(record, site):
         for term in others:
             head, rest = links.latin(term['latin'])
             side = notes(term)
-            meta = term_meta(term, linked=True)
+            meta = term_meta(term, linked=True, after=in_quotations(term))
             gloss = f'<span class="gloss" lang="en"> — {escape(term["gloss"])}</span>' if term.get('gloss') else ''
             item = [side, f'<p class="lemma" lang="la">{ours_mark(term)}<b>{head}</b>{refs(term)}{rest}{gloss}</p>',
                     f'<p class="meta-line">{meta}</p>']
@@ -2719,7 +2726,7 @@ def render_concept(record, site):
         for phrase in phrases:
             kind = 'composed' if composed(phrase) else 'author'
             source = ('<span class="src composed">composed</span>' if kind == 'composed'
-                      else f'<span class="src">{phrase["source"]}</span>')
+                      else f'<span class="src">{phrase["source"]}</span>' + loci.record_link(site, record, 'example', phrase['latin'], phrase['source']))
             side = notes(phrase)
             items.append(f'<li data-source="{kind}"' + (' class="has-side"' if side else '') + f'>{side}'
                          f'<p class="la tap" lang="la">{links.text(phrase["latin"])}{refs(phrase)}</p>'
@@ -3310,6 +3317,11 @@ def try_line():
                                                 for word, language in TRY) + '</p>')
 
 
+def quotations_line(site):
+    """The way in to the quotations on the front page and the page of topics (Claude's wording, for Jack's review)."""
+    return (f'<a href="loci.html">Quotations</a>: {site["quotations"]["total"]:,} lines from Latin authors, from Plautus to Comenius, to say in everyday life.')
+
+
 def render_topics_page(site):
     """topics.html: every category, English first, with its Latin name and its number of entries, and
     the two lists from A to Z, which the bar on a phone has no room for."""
@@ -3320,6 +3332,7 @@ def render_topics_page(site):
     return page_shell(f'Topics · {SITE_NAME}', f'The {len(keys)} topics of an English–Latin dictionary of everyday life, from conversation and the body to the town and the church.',
                       'topics.html', '', '<h1 class="page-title">Topics</h1>'
                       '<p class="az">From A to Z: <a href="words.html">the English words</a> · <a href="latin.html">the Latin words</a></p>'
+                      f'<p class="az">{quotations_line(site)}</p>'
                       f'<ol class="toc">{items}</ol>', current='topics')
 
 
@@ -4099,7 +4112,7 @@ def render_index(root, site):
     total = len(site['records']) + len(site['legacy'])
     replacements = {'theme': THEME_INIT, 'app': app_head(''), 'legacy': redirect, 'settings': SETTINGS, 'footer_links': footer_links('', '#about', False),
                     'nav': site_nav('', 'search'), 'try': try_line(), 'tiles': game_tiles(root),
-                    'games_count': str(len(games)), 'topics': topics, 'topics_count': str(len(keys)),
+                    'games_count': str(len(games)), 'quotations': quotations_line(site), 'topics': topics, 'topics_count': str(len(keys)),
                     'search': search_block('', None, total), 'total': f'{total:,}',
                     'record_count': f'{len(site["records"]):,}',
                     'reviewed_count': f'{sum(reviewed(record) for record in site["records"].values()):,}'}
@@ -4517,7 +4530,7 @@ def fill(path, replacements):
 
 def render_sitemap(site, root=ROOT):
     pages = (['', 'topics.html', 'games.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'words.html', 'latin.html', 'practice.html', 'hora.html', 'chartae.html']
-             + [game['file'] for game in gap_games(root)] + [game['id'] + '.html' for game in PAGE_GAMES] + ['review.html']
+             + [game['file'] for game in gap_games(root)] + [game['id'] + '.html' for game in PAGE_GAMES] + ['review.html'] + loci.paths(site['quotations'])
              + [f'k/{key}.html' for key in site['categories']] + [f'c/{key}.html' for key in sorted(site['records'])]
              + [f'l/{slug}.html' for slug in sorted(w['slug'] for w in site['words'].values())])
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -4704,7 +4717,11 @@ def praelectio_data(root, site):
 
 def build_site(root=ROOT):
     """Return every generated file as {path relative to the repository root: text}."""
+    quotations = loci.load(root)      # read and checked before anything else: it takes a tenth of a second
     site = load_site(root)
+    builder = SimpleNamespace(**globals())
+    site['quotations'] = quotations
+    loci.connect(quotations, site['records'], builder)
     LINK_TOTALS.update(link_totals(site))
     outputs = {'index.html': render_index(root, site)}
     # What is quick to check is checked next, so that a slip in a small file (a gap game, a picture
@@ -4738,6 +4755,7 @@ def build_site(root=ROOT):
         outputs.update({f'c/{old}.html': replaced_page(old, record) for old in record.get('replaces', []) if was_record(old)})
     for head, info in sorted(site['words'].items(), key=lambda item: item[1]['slug']):
         outputs[f'l/{info["slug"]}.html'] = render_word_page(head, info, site)
+    outputs.update(loci.pages(quotations, site, builder))
     outputs['practice.html'] = fill(root / 'src/practice.html', {
         'theme': THEME_INIT, 'app': app_head(''), 'header': site_header('', current='play'), 'footer': site_footer(''), 'intro': game_intro(PRACTICE, bilingual=True),
         'gap_games': gap_game_links(games, ' · '), 'page_games': page_game_links(' · ')})
@@ -4745,6 +4763,7 @@ def build_site(root=ROOT):
     # The gap games (Ubi est Theodōrus?, Quis pulsat?; 20 November 2026): pages that stand by themselves as the clock does.
     for game in games:
         outputs[game['file']] = gap_game_page(root, game, games)
+    outputs['assets/loci.js'] = (root / 'src/loci.js').read_text(encoding='utf-8')
     outputs['assets/practice.js'] = (root / 'src/practice.js').read_text(encoding='utf-8')
     picture_data = json.loads(chartae[chartae.index('{'):chartae.rindex('}') + 1])
     outputs['chartae.html'] = fill(root / 'src/chartae.html', {
@@ -4781,7 +4800,7 @@ def build(root=ROOT):
 
 def stale(root, outputs):
     """Generated pages and fonts that no longer have a source."""
-    found = [p for folder, pattern in (('c', '*.html'), ('l', '*.html'), ('k', '*.html'), ('assets/fonts', '*'), ('assets/icons', '*'), ('chartae', '*.jpg'))
+    found = [p for folder, pattern in (('c', '*.html'), ('l', '*.html'), ('k', '*.html'), ('loci', '*.html'), ('assets/fonts', '*'), ('assets/icons', '*'), ('chartae', '*.jpg'))
              if (root / folder).exists() for p in (root / folder).glob(pattern)]
     return sorted(str(PurePosixPath(p.relative_to(root))) for p in found
                   if str(PurePosixPath(p.relative_to(root))) not in outputs)

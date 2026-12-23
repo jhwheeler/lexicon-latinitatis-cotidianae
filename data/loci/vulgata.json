@@ -1,0 +1,3695 @@
+{
+ "slug": "vulgata",
+ "title": "Locī ex Vulgātā — sermō cotīdiānus ex Scrīptūrā",
+ "rows": 207,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, here from the Latin Bible, arranged by the situation they fit (waking, meals, building, a journey, a storm, bedtime) rather than by book. Cite as \"(Gen. 1, 3)\", \"(Ps. 117 [118], 24)\", \"(Eccl. 3, 1)\", \"(Mt. 6, 34)\", \"(Jo. 21, 12)\", \"(1 Cor. 13, 4)\"; the Hebrew psalm number is given in brackets the first time a psalm appears."
+  },
+  {
+   "type": "prose",
+   "md": "**Why the Vulgate belongs in the house.** It is the one Latin book a Christian family already prays in, so a verse can carry faith into a story without a sermon: *Venīte, prandēte* is simply \"breakfast's ready\", and it is also the risen Lord on the beach. Jerome's Latin is plain, paratactic, and concrete, and the narrative books are full of the household's own business: getting up, bread and water, guests, children lost and found, bricks and walls, roads, boats, rain and snow. The Psalms and Proverbs come in short units that are made to be memorised, and the Church has already set many of them to the hours of the day (morning, table, night)."
+  },
+  {
+   "type": "prose",
+   "md": "Text checked line by line against the Clementine Vulgate (1592) in two online transcriptions: the Clementine Vulgate Project text (CrossWire *VulgClementine*, via the scrollmapper *bible_databases* repository on GitHub; also L. Smith's *vul*, from the same project), and Hetzenauer's Clementine edition (CrossWire *VulgHetzenauer*). The lines from Tobit, Sirach, and Wisdom, which *vul* lacks, were also checked on sacred-texts.com and latinprayer.org. All 207 lines agree verbatim with the Clementine; none is marked (nōn collātum). Where the Stuttgart edition (Weber–Gryson; CrossWire *Vulgate*) has different words, its reading is given as (Stuttg.: …). Differences of spelling alone are not noted (see Notae). Spelling is the Clementine's (*quotīdiē, humerōs, annulum, quatuor, obēdiunt, rejiciendum*), with the ligatures resolved (*æ, œ* → *ae, oe*), *v* and *j* for the consonants, and full macrons (hidden quantities after Lewis & Short; *j* between vowels takes no macron on the vowel before it: *ejus, majus, cujus*). The Clementine's punctuation is kept, without the space it prints before colons and question marks. \"…\" marks an omission. ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Māne (waking, getting up)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gen-1-3",
+     "cite": "Gen. 1, 3",
+     "cells": [
+      "Gen.",
+      "1, 3",
+      "Dīxitque Deus: Fīat lūx. Et facta est lūx.",
+      "opening the shutters; switching on the light",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-117-118-24",
+     "cite": "Ps. 117 [118], 24",
+     "cells": [
+      "Ps.",
+      "117 [118], 24",
+      "Haec est diēs quam fēcit Dominus; exsultēmus, et laetēmur in eā.",
+      "a bright morning, a feast day, the morning of a trip",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-3-6",
+     "cite": "Ps. 3, 6",
+     "cells": [
+      "Ps.",
+      "3, 6",
+      "Ego dormīvī, et sopōrātus sum; et exsurrēxī, quia Dominus suscēpit mē.",
+      "first words on waking: \"I slept, I slept soundly, and I got up\" (Stuttgart Vulgate: *exsurrēxī, quia Dominus suscipiet mē*)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gen-28-16",
+     "cite": "Gen. 28, 16",
+     "cells": [
+      "Gen.",
+      "28, 16",
+      "Cumque ēvigilāsset Jacob dē somnō, ait: Vērē Dominus est in locō istō, et ego nesciēbam.",
+      "waking in a strange room (the grandparents' house, a hotel); put in the child's name",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "prov-6-9-10",
+     "cite": "Prov. 6, 9–10",
+     "cells": [
+      "Prov.",
+      "6, 9–10",
+      "Ūsquequō, piger, dormiēs? quandō cōnsurgēs ē somnō tuō? Paululum dormiēs, paululum dormītābis, paululum cōnserēs manūs ut dormiās;",
+      "\"how long will you sleep, lazybones?\" — and the \"five more minutes\" that answers it (Stuttgart Vulgate: *dormīs … ex somnō*)",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-26-14",
+     "cite": "Prov. 26, 14",
+     "cells": [
+      "Prov.",
+      "26, 14",
+      "Sīcut ōstium vertitur in cardine suō, ita piger in lectulō suō.",
+      "the child who rolls over instead of getting up, like a door on its hinge",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rom-13-11",
+     "cite": "Rom. 13, 11",
+     "cells": [
+      "Rom.",
+      "13, 11",
+      "hōra est jam nōs dē somnō surgere.",
+      "\"time to get up\"",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sir-32-15",
+     "cite": "Sir. 32, 15",
+     "cells": [
+      "Sir.",
+      "32, 15",
+      "Et hōrā surgendī nōn tē trīcēs: praecurre autem prior in domum tuam, et illīc āvocāre, et illīc lūde,",
+      "\"when it's time to get up, don't dawdle\"; the rest (said of leaving a banquet) fits leaving a party: \"run home first and play there\"",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "lc-7-14",
+     "cite": "Lc. 7, 14",
+     "cells": [
+      "Lc.",
+      "7, 14",
+      "Adolēscēns, tibi dīcō, surge.",
+      "waking a boy: \"young man, I tell you, get up\"; for a girl Mc. 5, 41 *Puella (tibi dīcō), surge*",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "3-reg-19-5-6",
+     "cite": "3 Reg. 19, 5–6",
+     "cells": [
+      "3 Reg.",
+      "19, 5–6",
+      "Surge, et comede. Respexit, et ecce ad caput suum subcinerīcius pānis, et vās aquae: comēdit ergō, et bibit, et rūrsum obdormīvit.",
+      "breakfast by the bed, and back to sleep (Elijah and the angel) (Stuttgart Vulgate: *Surge, comede*)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "jo-5-8",
+     "cite": "Jo. 5, 8",
+     "cells": [
+      "Jo.",
+      "5, 8",
+      "Surge, tolle grabātum tuum et ambulā.",
+      "the jocular wake-up",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-9-5",
+     "cite": "Mt. 9, 5",
+     "cells": [
+      "Mt.",
+      "9, 5",
+      "Surge, et ambulā",
+      "\"get up, and walk\": a short wake-up (from the healing of the paralysed man)",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Vesper et nox (evening, bedtime)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ps-4-9",
+     "cite": "Ps. 4, 9",
+     "cells": [
+      "Ps.",
+      "4, 9",
+      "In pāce in idipsum dormiam, et requiēscam;",
+      "lights out",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-3-24",
+     "cite": "Prov. 3, 24",
+     "cells": [
+      "Prov.",
+      "3, 24",
+      "Sī dormieris, nōn timēbis; quiēscēs, et suāvis erit somnus tuus.",
+      "tucking in",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-120-121-4",
+     "cite": "Ps. 120 [121], 4",
+     "cells": [
+      "Ps.",
+      "120 [121], 4",
+      "Ecce nōn dormītābit neque dormiet quī custōdit Israēl.",
+      "\"God doesn't sleep — he keeps watch\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-90-91-4-5",
+     "cite": "Ps. 90 [91], 4–5",
+     "cells": [
+      "Ps.",
+      "90 [91], 4–5",
+      "Scapulīs suīs obumbrābit tibi, et sub pennīs ejus spērābis. Scūtō circumdabit tē vēritās ejus: nōn timēbis ā timōre nocturnō;",
+      "night fears: under his wings, behind his shield (Stuttgart Vulgate: *In scapulīs suīs obumbrābit tē*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "animus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-16-17-8",
+     "cite": "Ps. 16 [17], 8",
+     "cells": [
+      "Ps.",
+      "16 [17], 8",
+      "custōdī mē ut pūpillam oculī. Sub umbrā ālārum tuārum prōtege mē",
+      "the Compline verse; short enough for a child to learn (Stuttgart Vulgate: *prōteges mē*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-138-139-11-12",
+     "cite": "Ps. 138 [139], 11–12",
+     "cells": [
+      "Ps.",
+      "138 [139], 11–12",
+      "Et dīxī: Forsitan tenebrae conculcābunt mē … Quia tenebrae nōn obscūrābuntur ā tē, et nox sīcut diēs illūminābitur:",
+      "afraid of the dark",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ps-22-23-4",
+     "cite": "Ps. 22 [23], 4",
+     "cells": [
+      "Ps.",
+      "22 [23], 4",
+      "nōn timēbō mala, quoniam tū mēcum es.",
+      "the dark stairs, a night walk",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "vesper",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-30-31-6",
+     "cite": "Ps. 30 [31], 6",
+     "cells": [
+      "Ps.",
+      "30 [31], 6",
+      "In manūs tuās commendō spīritum meum;",
+      "the last prayer before sleep (Compline; Lc. 23, 46) (Stuttgart Vulgate: *commendābō*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lc-24-29",
+     "cite": "Lc. 24, 29",
+     "cells": [
+      "Lc.",
+      "24, 29",
+      "Manē nōbīscum, quoniam advesperāscit, et inclīnāta est jam diēs.",
+      "\"stay with us, it's getting dark\" — a guest at dusk; a child at bedtime",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "eph-4-26",
+     "cite": "Eph. 4, 26",
+     "cells": [
+      "Eph.",
+      "4, 26",
+      "sōl nōn occidat super īrācundiam vestram.",
+      "making up before bed",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gen-15-5",
+     "cite": "Gen. 15, 5",
+     "cells": [
+      "Gen.",
+      "15, 5",
+      "Suspice caelum, et numerā stēllās, sī potes.",
+      "star-gazing",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "vesper",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lc-2-7",
+     "cite": "Lc. 2, 7",
+     "cells": [
+      "Lc.",
+      "2, 7",
+      "et pannīs eum involvit, et reclīnāvit eum in praesēpiō:",
+      "wrapping up and laying down — the crib at Christmas, the cot every night",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "1-reg-3-10",
+     "cite": "1 Reg. 3, 10",
+     "cells": [
+      "1 Reg.",
+      "3, 10",
+      "Samuel, Samuel. Et ait Samuel: Loquere, Domine, quia audit servus tuus.",
+      "the boy called in the night: bedtime story and prayer (put in the child's name) (Stuttgart Vulgate: *Loquere, quia audit*, without *Domine*)",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "vesper"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dē cibō et pōtū (meals, grace, water)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ps-144-145-15-16",
+     "cite": "Ps. 144 [145], 15–16",
+     "cells": [
+      "Ps.",
+      "144 [145], 15–16",
+      "Oculī omnium in tē spērant, Domine, et tū dās ēscam illōrum in tempore opportūnō. Aperīs tū manum tuam, et implēs omne animal benedictiōne.",
+      "grace before meals (the traditional *Benedīcite* verse) (Stuttg. without *Domine*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-135-136-1",
+     "cite": "Ps. 135 [136], 1",
+     "cells": [
+      "Ps.",
+      "135 [136], 1",
+      "Cōnfitēminī Dominō, quoniam bonus, quoniam in aeternum misericordia ejus.",
+      "grace",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ex-16-15",
+     "cite": "Ex. 16, 15",
+     "cells": [
+      "Ex.",
+      "16, 15",
+      "Manhu? quod significat: Quid est hoc? … Iste est pānis quem Dominus dedit vōbīs ad vēscendum.",
+      "a new food on the plate: \"what is it?\" — \"it's bread the Lord has given you\" (Stuttgart Vulgate: *man hu … quem dedit Dominus vōbīs*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ex-16-31",
+     "cite": "Ex. 16, 31",
+     "cells": [
+      "Ex.",
+      "16, 31",
+      "Appellāvitque domus Israēl nōmen ejus Man",
+      "the name they gave it",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gen-25-30",
+     "cite": "Gen. 25, 30",
+     "cells": [
+      "Gen.",
+      "25, 30",
+      "Dā mihi dē coctiōne hāc rūfā, quia oppidō lassus sum.",
+      "\"give me some of that red stuff, I'm starving!\" (Esau; lentil soup, tomato sauce)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-25-16",
+     "cite": "Prov. 25, 16",
+     "cells": [
+      "Prov.",
+      "25, 16",
+      "Mel invēnistī: comede quod sufficit tibi, nē forte satiātus ēvomās illud.",
+      "enough honey, enough sweets (Stuttgart Vulgate: *saturātus*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sir-31-12-21",
+     "cite": "Sir. 31, 12. 21",
+     "cells": [
+      "Sir.",
+      "31, 12. 21",
+      "Suprā mēnsam magnam sēdistī? nōn aperiās super illam faucem tuam prior. … prior illīs nē extendās manum tuam, nec prior poscās bibere.",
+      "manners at a big table: don't be first to open your mouth, reach out, or ask for a drink (Stuttgart Vulgate: *nōn extendās*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "dan-1-12-15",
+     "cite": "Dan. 1, 12. 15",
+     "cells": [
+      "Dan.",
+      "1, 12. 15",
+      "dentur nōbīs legūmina ad vēscendum, et aqua ad bibendum: … Post diēs autem decem, appāruērunt vultūs eōrum meliōrēs, et corpulentiōrēs",
+      "eat your vegetables: after ten days Daniel's boys looked better and sturdier than the rest",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "jo-6-9",
+     "cite": "Jo. 6, 9",
+     "cells": [
+      "Jo.",
+      "6, 9",
+      "Est puer ūnus hīc quī habet quīnque pānēs hordeāceōs et duōs piscēs: sed haec quid sunt inter tantōs?",
+      "the picnic shared out: \"there's a boy here with five loaves and two fish\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "jo-6-12",
+     "cite": "Jo. 6, 12",
+     "cells": [
+      "Jo.",
+      "6, 12",
+      "Colligite quae superāvērunt fragmenta, nē pereant.",
+      "gathering up crumbs and leftovers",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-15-27",
+     "cite": "Mt. 15, 27",
+     "cells": [
+      "Mt.",
+      "15, 27",
+      "nam et catellī edunt dē mīcīs quae cadunt dē mēnsā dominōrum suōrum.",
+      "crumbs for the dog under the table",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lc-24-41-42",
+     "cite": "Lc. 24, 41–42",
+     "cells": [
+      "Lc.",
+      "24, 41–42",
+      "Habētis hīc aliquid quod mandūcētur? At illī obtulērunt eī partem piscis assī et favum mellis.",
+      "\"got anything to eat?\" — grilled fish and honeycomb",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "jo-21-12",
+     "cite": "Jo. 21, 12",
+     "cells": [
+      "Jo.",
+      "21, 12",
+      "Venīte, prandēte.",
+      "\"come and eat!\" (breakfast on the beach)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "jo-4-7",
+     "cite": "Jo. 4, 7",
+     "cells": [
+      "Jo.",
+      "4, 7",
+      "Dā mihi bibere.",
+      "\"give me a drink\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "1-tim-4-4",
+     "cite": "1 Tim. 4, 4",
+     "cells": [
+      "1 Tim.",
+      "4, 4",
+      "omnis creātūra Deī bona est, et nihil rejiciendum quod cum grātiārum āctiōne percipitur:",
+      "the picky eater: nothing God made is to be pushed away if taken with thanks (Stuttg. without *est*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "is-12-3",
+     "cite": "Is. 12, 3",
+     "cells": [
+      "Is.",
+      "12, 3",
+      "Hauriētis aquās in gaudiō dē fontibus salvātōris.",
+      "drawing water at a spring",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "iter"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Laus et grātiae (sun, light, thanks)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gen-1-1",
+     "cite": "Gen. 1, 1",
+     "cells": [
+      "Gen.",
+      "1, 1",
+      "In prīncipiō creāvit Deus caelum et terram.",
+      "the first story",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-18-19-6",
+     "cite": "Ps. 18 [19], 6",
+     "cells": [
+      "Ps.",
+      "18 [19], 6",
+      "In sōle posuit tabernāculum suum; et ipse tamquam spōnsus prōcēdēns dē thalamō suō. Exsultāvit ut gigās ad currendam viam;",
+      "sunrise: the sun comes out like a bridegroom and runs its course like a giant (Stuttgart Vulgate: *gigāns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "mane"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ps-112-113-3",
+     "cite": "Ps. 112 [113], 3",
+     "cells": [
+      "Ps.",
+      "112 [113], 3",
+      "Ā sōlis ortū ūsque ad occāsum laudābile nōmen Dominī.",
+      "from sunrise to sunset",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-148-7-10",
+     "cite": "Ps. 148, 7. 10",
+     "cells": [
+      "Ps.",
+      "148, 7. 10",
+      "Laudāte Dominum dē terrā, dracōnēs et omnēs abyssī; … bēstiae, et ūniversa pecora; serpentēs, et volucrēs pennātae;",
+      "even the dragons praise God: a dragon-friendly psalm",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-46-47-2",
+     "cite": "Ps. 46 [47], 2",
+     "cells": [
+      "Ps.",
+      "46 [47], 2",
+      "Omnēs gentēs, plaudite manibus; jūbilāte Deō in vōce exsultātiōnis:",
+      "a clapping song",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "dan-3-57-62",
+     "cite": "Dan. 3, 57. 62",
+     "cells": [
+      "Dan.",
+      "3, 57. 62",
+      "Benedīcite, omnia opera Dominī, Dominō: laudāte et superexaltāte eum in saecula. … Benedīcite, sōl et lūna, Dominō:",
+      "the *Benedīcite*: make up a verse for whatever is in front of you",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "dan-3-79-81",
+     "cite": "Dan. 3, 79–81",
+     "cells": [
+      "Dan.",
+      "3, 79–81",
+      "Benedīcite, cētē, et omnia quae moventur in aquīs, Dominō: … Benedīcite, omnēs volucrēs caelī, Dominō: … Benedīcite, omnēs bēstiae et pecora, Dominō:",
+      "at the aquarium, the zoo, the farm",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "1-thess-5-16-18",
+     "cite": "1 Thess. 5, 16–18",
+     "cells": [
+      "1 Thess.",
+      "5, 16–18",
+      "Semper gaudēte. Sine intermissiōne ōrāte. In omnibus grātiās agite:",
+      "three rules of three words",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "jo-8-12",
+     "cite": "Jo. 8, 12",
+     "cells": [
+      "Jo.",
+      "8, 12",
+      "Ego sum lūx mundī: quī sequitur mē, nōn ambulat in tenebrīs,",
+      "lighting a candle; walking with a torch (Stuttgart Vulgate: *nōn ambulābit*)",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "jac-1-17",
+     "cite": "Jac. 1, 17",
+     "cells": [
+      "Jac.",
+      "1, 17",
+      "Omne datum optimum, et omne dōnum perfectum dēsursum est, dēscendēns ā Patre lūminum,",
+      "every good day is a gift from the Father of lights",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lc-17-13",
+     "cite": "Lc. 17, 13",
+     "cells": [
+      "Lc.",
+      "17, 13",
+      "Jēsū praeceptor, miserēre nostrī.",
+      "the ten lepers, Lc. 17, 11–19",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "lc-17-15-16",
+     "cite": "Lc. 17, 15–16",
+     "cells": [
+      "Lc.",
+      "17, 15–16",
+      "Ūnus autem ex illīs, ut vīdit quia mundātus est, regressus est, cum magnā vōce magnificāns Deum, et cecidit in faciem ante pedēs ejus, grātiās agēns:",
+      "the one who came back to say thank you",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "lc-17-17",
+     "cite": "Lc. 17, 17",
+     "cells": [
+      "Lc.",
+      "17, 17",
+      "Nōnne decem mundātī sunt? et novem ubi sunt?",
+      "\"and where are the other nine?\" — the forgotten thank-you",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mal-4-2",
+     "cite": "Mal. 4, 2",
+     "cells": [
+      "Mal.",
+      "4, 2",
+      "Et oriētur vōbīs timentibus nōmen meum sōl jūstitiae, et sānitās in pennīs ejus:",
+      "sunrise after the longest night: the sun of righteousness, read of Christ at Christmas (Mal. 3, 20 in the Hebrew numbering)",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "caelum"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Creātiō et animālia (creatures)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gen-2-19-20",
+     "cite": "Gen. 2, 19–20",
+     "cells": [
+      "Gen.",
+      "2, 19–20",
+      "omne enim quod vocāvit Adam animae vīventis, ipsum est nōmen ejus. Appellāvitque Adam nōminibus suīs cūncta animantia,",
+      "the naming game at the zoo or with picture cards",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gen-7-9",
+     "cite": "Gen. 7, 9",
+     "cells": [
+      "Gen.",
+      "7, 9",
+      "duo et duo ingressa sunt ad Nōē in arcam, masculus et fēmina,",
+      "two by two: lining up the toy animals, going in at the door",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gen-8-11",
+     "cite": "Gen. 8, 11",
+     "cells": [
+      "Gen.",
+      "8, 11",
+      "At illa vēnit ad eum ad vesperam, portāns rāmum olīvae virentibus foliīs in ōre suō:",
+      "the dove with the olive twig",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "num-22-28",
+     "cite": "Num. 22, 28",
+     "cells": [
+      "Num.",
+      "22, 28",
+      "Aperuitque Dominus ōs asinae, et locūta est: Quid fēcī tibi? cūr percutis mē ecce jam tertiō?",
+      "the talking donkey: \"what did I ever do to you? why are you hitting me — that's three times now!\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-103-104-17-18",
+     "cite": "Ps. 103 [104], 17–18",
+     "cells": [
+      "Ps.",
+      "103 [104], 17–18",
+      "illīc passerēs nīdificābunt: herōdiī domus dux est eōrum. Montēs excelsī cervīs; petra refugium hērināciīs.",
+      "nests on the roofs (the Vulgate's *herōdius* is taken for the stork), deer on the heights, hedgehogs in the rocks",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ps-103-25-26",
+     "cite": "Ps. 103, 25–26",
+     "cells": [
+      "Ps.",
+      "103, 25–26",
+      "Hoc mare magnum et spatiōsum manibus; illīc rēptilia quōrum nōn est numerus: animālia pusilla cum magnīs. Illīc nāvēs pertrānsībunt; dracō iste quem fōrmāstī ad illūdendum eī.",
+      "at the sea or the aquarium: creatures great and small, and the sea-dragon God made to play in it",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-6-6-8",
+     "cite": "Prov. 6, 6–8",
+     "cells": [
+      "Prov.",
+      "6, 6–8",
+      "Vāde ad formīcam, ō piger, et cōnsīderā viās ejus, et disce sapientiam: … parat in aestāte cibum sibi,",
+      "watching an ant trail (Stuttgart Vulgate: *parat aestāte*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-30-24-28",
+     "cite": "Prov. 30, 24–28",
+     "cells": [
+      "Prov.",
+      "30, 24–28",
+      "Quatuor sunt minima terrae, et ipsa sunt sapientiōra sapientibus: formīcae, populus īnfirmus … lepusculus, plēbs invalida, quī collocat in petrā cubīle suum; … stelliō manibus nītitur, et morātur in aedibus rēgis.",
+      "small and wise: the ants, the little hare, the gecko in the king's palace",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "is-11-6",
+     "cite": "Is. 11, 6",
+     "cells": [
+      "Is.",
+      "11, 6",
+      "Habitābit lupus cum agnō, et pardus cum haedō accubābit; vitulus, et leō, et ovis, simul morābuntur, et puer parvulus minābit eōs.",
+      "\"and a little child shall lead them\" — a small child herding the toy animals",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "jer-8-7",
+     "cite": "Jer. 8, 7",
+     "cells": [
+      "Jer.",
+      "8, 7",
+      "Milvus in caelō cognōvit tempus suum: turtur, et hirundō, et cicōnia custōdiērunt tempus adventūs suī:",
+      "the storks and swallows come back in spring",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "mt-6-26",
+     "cite": "Mt. 6, 26",
+     "cells": [
+      "Mt.",
+      "6, 26",
+      "Respicite volātilia caelī, quoniam nōn serunt, neque metunt, neque congregant in horrea: et Pater vester caelestis pāscit illa.",
+      "feeding the birds",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-10-29-30",
+     "cite": "Mt. 10, 29–30",
+     "cells": [
+      "Mt.",
+      "10, 29–30",
+      "Nōnne duo passerēs asse vēneunt? et ūnus ex illīs nōn cadet super terram sine Patre vestrō. Vestrī autem capillī capitis omnēs numerātī sunt.",
+      "sparrows; brushing hair: \"every hair on your head is counted\" (Stuttgart Vulgate: *Vestrī autem et capillī*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "corpus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lc-15-4-6",
+     "cite": "Lc. 15, 4–6",
+     "cells": [
+      "Lc.",
+      "15, 4–6",
+      "Quis ex vōbīs homō, quī habet centum ovēs, et sī perdiderit ūnam ex illīs … Et cum invēnerit eam, impōnit in humerōs suōs gaudēns: … Congrātulāminī mihi, quia invēnī ovem meam, quae perierat.",
+      "lost and found; a ride on the shoulders",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tob-11-9",
+     "cite": "Tob. 11, 9",
+     "cells": [
+      "Tob.",
+      "11, 9",
+      "Tunc praecucurrit canis, quī simul fuerat in viā: et quasi nūntius adveniēns, blandīmentō suae caudae gaudēbat.",
+      "the dog runs ahead home, wagging its tail (Tobit's dog, which went with him at 6, 1)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "jon-2-1-11",
+     "cite": "Jon. 2, 1. 11",
+     "cells": [
+      "Jon.",
+      "2, 1. 11",
+      "Et praeparāvit Dominus piscem grandem ut dēglūtīret Jōnam: … Et dīxit Dominus piscī, et ēvomuit Jōnam in āridam.",
+      "the big fish: swallowed, and spat out on dry land",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Hortus (the garden)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gen-2-15",
+     "cite": "Gen. 2, 15",
+     "cells": [
+      "Gen.",
+      "2, 15",
+      "Tulit ergō Dominus Deus hominem, et posuit eum in paradīsō voluptātis, ut operārētur, et custōdīret illum:",
+      "going out to work in the garden",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-6-28-29",
+     "cite": "Mt. 6, 28–29",
+     "cells": [
+      "Mt.",
+      "6, 28–29",
+      "Cōnsīderāte līlia agrī quōmodo crēscunt: nōn labōrant, neque nent. Dīcō autem vōbīs, quoniam nec Salomon in omnī glōriā suā coopertus est sīcut ūnum ex istīs.",
+      "flowers in the meadow (Stuttgart Vulgate: *nec nent*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-13-31-32",
+     "cite": "Mt. 13, 31–32",
+     "cells": [
+      "Mt.",
+      "13, 31–32",
+      "Simile est rēgnum caelōrum grānō sināpis, … quod minimum quidem est omnibus sēminibus: cum autem crēverit, majus est omnibus oleribus, et fit arbor, ita ut volucrēs caelī veniant, et habitent in rāmīs ejus.",
+      "sowing tiny seeds",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "1-cor-3-6",
+     "cite": "1 Cor. 3, 6",
+     "cells": [
+      "1 Cor.",
+      "3, 6",
+      "Ego plantāvī, Apollō rigāvit: sed Deus incrēmentum dedit.",
+      "one plants, one waters",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "eccl-11-6",
+     "cite": "Eccl. 11, 6",
+     "cells": [
+      "Eccl.",
+      "11, 6",
+      "Māne sēminā sēmen tuum, et vespere nē cesset manus tua:",
+      "sow in the morning, water in the evening (Stuttgart Vulgate: *sēminā sēmentem tuam*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cant-2-15",
+     "cite": "Cant. 2, 15",
+     "cells": [
+      "Cant.",
+      "2, 15",
+      "Capite nōbīs vulpēs parvulās quae dēmōliuntur vīneās:",
+      "\"catch us the little foxes!\" — chasing what eats the garden (Stuttgart Vulgate: *vulpēs vulpēs parvulās*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-24-30-31",
+     "cite": "Prov. 24, 30–31",
+     "cells": [
+      "Prov.",
+      "24, 30–31",
+      "Per agrum hominis pigrī trānsīvī, … et ecce tōtum replēverant urtīcae, et operuerant superficiem ejus spīnae, et māceria lapidum dēstrūcta erat.",
+      "the old overgrown plot: nettles, thorns, a fallen dry-stone wall (Stuttgart Vulgate: *urtīcae operuerant*, without *et*)",
+      ""
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dē puerīs (children)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "mc-10-14",
+     "cite": "Mc. 10, 14",
+     "cells": [
+      "Mc.",
+      "10, 14",
+      "Sinite parvulōs venīre ad mē, et nē prohibuerītis eōs: tālium enim est rēgnum Deī.",
+      "church, and letting the children come forward (Stuttgart Vulgate: *tālium est enim*)",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mc-10-16",
+     "cite": "Mc. 10, 16",
+     "cells": [
+      "Mc.",
+      "10, 16",
+      "Et complexāns eōs, et impōnēns manūs super illōs, benedīcēbat eōs.",
+      "a hug and a blessing at bedtime",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "amicitia",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-8-3",
+     "cite": "Ps. 8, 3",
+     "cells": [
+      "Ps.",
+      "8, 3",
+      "Ex ōre īnfantium et lactentium perfēcistī laudem",
+      "the child's own prayers and songs (quoted Mt. 21, 16) (Stuttgart Vulgate: *lactantium*)",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ps-112-1",
+     "cite": "Ps. 112, 1",
+     "cells": [
+      "Ps.",
+      "112, 1",
+      "Laudāte, puerī, Dominum; laudāte nōmen Dominī.",
+      "\"praise the Lord, children\" — time to sing",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lc-2-40",
+     "cite": "Lc. 2, 40",
+     "cells": [
+      "Lc.",
+      "2, 40",
+      "Puer autem crēscēbat, et cōnfortābātur plēnus sapientiā: et grātia Deī erat in illō.",
+      "measuring a child's height on the door frame",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lc-2-48-49",
+     "cite": "Lc. 2, 48–49",
+     "cells": [
+      "Lc.",
+      "2, 48–49",
+      "Fīlī, quid fēcistī nōbīs sīc? ecce pater tuus et ego dolentēs quaerēbāmus tē. … Quid est quod mē quaerēbātis?",
+      "the child who wandered off and is found",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lc-1-66",
+     "cite": "Lc. 1, 66",
+     "cells": [
+      "Lc.",
+      "1, 66",
+      "Quis, putās, puer iste erit?",
+      "\"what will this boy grow up to be?\" (Stuttgart Vulgate: *Quid, putās, puer iste erit?*)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lc-1-76",
+     "cite": "Lc. 1, 76",
+     "cells": [
+      "Lc.",
+      "1, 76",
+      "Et tū puer, prophēta Altissimī vocāberis: praeībis enim ante faciem Dominī parāre viās ejus,",
+      "a father to his small son (Zachary to John)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "zach-8-5",
+     "cite": "Zach. 8, 5",
+     "cells": [
+      "Zach.",
+      "8, 5",
+      "Et platēae cīvitātis complēbuntur īnfantibus et puellīs, lūdentibus in platēīs ejus.",
+      "the square full of children playing; the playground",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "1-reg-17-40",
+     "cite": "1 Reg. 17, 40",
+     "cells": [
+      "1 Reg.",
+      "17, 40",
+      "et ēlēgit sibi quīnque limpidissimōs lapidēs dē torrente, et mīsit eōs in pēram pāstōrālem",
+      "David choosing five smooth stones from the stream for his bag; for a child collecting pebbles",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "jer-1-6-7",
+     "cite": "Jer. 1, 6–7",
+     "cells": [
+      "Jer.",
+      "1, 6–7",
+      "Ā, ā, ā, Domine Deus, ecce nesciō loquī, quia puer ego sum. … Nōlī dīcere: Puer sum:",
+      "\"I can't, I'm only little!\" — \"don't say 'I'm little'\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "deut-1-31",
+     "cite": "Deut. 1, 31",
+     "cells": [
+      "Deut.",
+      "1, 31",
+      "portāvit tē Dominus Deus tuus, ut solet homō gestāre parvulum fīlium suum, in omnī viā per quam ambulāstis,",
+      "carrying the tired child home (Stuttgart Vulgate: *ambulāstī*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "deut-6-7",
+     "cite": "Deut. 6, 7",
+     "cells": [
+      "Deut.",
+      "6, 7",
+      "et narrābis ea fīliīs tuīs, et meditāberis in eīs sedēns in domō tuā, et ambulāns in itinere, dormiēns atque cōnsurgēns.",
+      "teaching one's children, in one verse: tell them at home, on the road, at bedtime, and on rising (Stuttgart Vulgate: *et meditāberis sedēns*, without *in eīs*)",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "amicitia"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Familia, avī, senectūs (family, grandparents, old age)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "prov-17-6",
+     "cite": "Prov. 17, 6",
+     "cells": [
+      "Prov.",
+      "17, 6",
+      "Corōna senum fīliī fīliōrum, et glōria fīliōrum patrēs eōrum.",
+      "grandparents and grandchildren (Stuttgart Vulgate: *patrēs suī*)",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-127-128-3",
+     "cite": "Ps. 127 [128], 3",
+     "cells": [
+      "Ps.",
+      "127 [128], 3",
+      "Uxor tua sīcut vītis abundāns in lateribus domūs tuae; fīliī tuī sīcut novellae olīvārum in circuitū mēnsae tuae.",
+      "the family round the table (Stuttgart Vulgate: *novella olīvārum*)",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-127-6",
+     "cite": "Ps. 127, 6",
+     "cells": [
+      "Ps.",
+      "127, 6",
+      "Et videās fīliōs fīliōrum tuōrum:",
+      "a blessing for the grandparents",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-132-133-1",
+     "cite": "Ps. 132 [133], 1",
+     "cells": [
+      "Ps.",
+      "132 [133], 1",
+      "Ecce quam bonum et quam jūcundum, habitāre frātrēs in ūnum!",
+      "everyone at one table",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lev-19-32",
+     "cite": "Lev. 19, 32",
+     "cells": [
+      "Lev.",
+      "19, 32",
+      "Cōram cānō capite cōnsurge, et honōrā persōnam senis:",
+      "\"stand up for Grandpa\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ex-20-12",
+     "cite": "Ex. 20, 12",
+     "cells": [
+      "Ex.",
+      "20, 12",
+      "Honōrā patrem tuum et mātrem tuam, ut sīs longaevus super terram,",
+      "the commandment with a promise",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ruth-4-16",
+     "cite": "Ruth 4, 16",
+     "cells": [
+      "Ruth",
+      "4, 16",
+      "Susceptumque Noëmi puerum posuit in sinū suō, et nūtrīcis ac gerulae fungēbātur officiō.",
+      "Grandma takes the boy on her lap and carries him about (Stuttgart Vulgate: *officiō fungēbātur*)",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gen-48-9-11",
+     "cite": "Gen. 48, 9–11",
+     "cells": [
+      "Gen.",
+      "48, 9–11",
+      "Addūc, inquit, eōs ad mē, ut benedīcam illīs. … Applicitōsque ad sē, deōsculātus et circumplexus eōs, dīxit ad fīlium suum: Nōn sum fraudātus aspectū tuō: īnsuper ostendit mihi Deus sēmen tuum.",
+      "Grandpa's welcome: \"I have seen you again — and God has shown me your children too\" (Stuttgart Vulgate: *circumplexus dīxit ad fīlium*)",
+      ""
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gen-31-55",
+     "cite": "Gen. 31, 55",
+     "cells": [
+      "Gen.",
+      "31, 55",
+      "Laban vērō dē nocte cōnsurgēns, ōsculātus est fīliōs, et fīliās suās, et benedīxit illīs: reversusque est in locum suum.",
+      "the early-morning goodbye on the day of departure (Stuttgart Vulgate: *reversus in locum suum*)",
+      ""
+     ],
+     "occ": [
+      "salutatio",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gen-33-4",
+     "cite": "Gen. 33, 4",
+     "cells": [
+      "Gen.",
+      "33, 4",
+      "Currēns itaque Esau obviam frātrī suō, amplexātus est eum: stringēnsque collum ejus, et ōsculāns flēvit.",
+      "the reunion at arrivals (Stuttgart Vulgate: *stringēnsque collum et ōsculāns*)",
+      ""
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "tob-11-5",
+     "cite": "Tob. 11, 5",
+     "cells": [
+      "Tob.",
+      "11, 5",
+      "Anna autem sedēbat secus viam quotīdiē in superciliō montis, unde respicere poterat dē longinquō.",
+      "Tobias's mother watching the road for her son; for a grandmother at the window, looking out for the car (Stuttgart Vulgate: *Anna vērō sedēbat secus viam in superciliō*, without *quotīdiē*)",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "lc-2-28",
+     "cite": "Lc. 2, 28",
+     "cells": [
+      "Lc.",
+      "2, 28",
+      "et ipse accēpit eum in ulnās suās: et benedīxit Deum,",
+      "the old man takes the child in his arms (Simeon)",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "lc-15-20",
+     "cite": "Lc. 15, 20",
+     "cells": [
+      "Lc.",
+      "15, 20",
+      "Cum autem adhūc longē esset, vīdit illum pater ipsīus, et misericordiā mōtus est, et accurrēns cecidit super collum ejus, et ōsculātus est eum.",
+      "running to meet and hug (Stuttgart Vulgate: *cecidit suprā collum ejus … ōsculātus est illum*)",
+      ""
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Domus et aedificātiō (the house, the building site)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ps-126-127-1",
+     "cite": "Ps. 126 [127], 1",
+     "cells": [
+      "Ps.",
+      "126 [127], 1",
+      "Nisi Dominus aedificāverit domum, in vānum labōrāvērunt quī aedificant eam.",
+      "the house verse",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "mt-7-24-25",
+     "cite": "Mt. 7, 24–25",
+     "cells": [
+      "Mt.",
+      "7, 24–25",
+      "assimilābitur virō sapientī, quī aedificāvit domum suam suprā petram, et dēscendit pluvia, et vēnērunt flūmina, et flāvērunt ventī, et irruērunt in domum illam, et nōn cecidit: fundāta enim erat super petram.",
+      "the house on the rock: why we dig foundations",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-7-26-27",
+     "cite": "Mt. 7, 26–27",
+     "cells": [
+      "Mt.",
+      "7, 26–27",
+      "similis erit virō stultō, quī aedificāvit domum suam super arēnam: et dēscendit pluvia, … et cecidit, et fuit ruīna illīus magna.",
+      "the sandcastle and the wave (Stuttgart Vulgate: *suprā harēnam … ruīna ejus*)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "neh-2-17-18",
+     "cite": "Neh. 2, 17–18",
+     "cells": [
+      "Neh.",
+      "2, 17–18",
+      "venīte, et aedificēmus mūrōs Jerusalem, … Surgāmus, et aedificēmus. Et cōnfortātae sunt manūs eōrum in bonō.",
+      "\"come on, let's build!\"",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "neh-4-17",
+     "cite": "Neh. 4, 17",
+     "cells": [
+      "Neh.",
+      "4, 17",
+      "ūnā manū suā faciēbat opus, et alterā tenēbat gladium:",
+      "a hammer in one hand and a sword (stick) in the other",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "neh-6-3",
+     "cite": "Neh. 6, 3",
+     "cells": [
+      "Neh.",
+      "6, 3",
+      "Opus grande ego faciō, et nōn possum dēscendere,",
+      "\"I'm doing a big job, I can't come down\" — up the ladder",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "negotium"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gen-11-3-4",
+     "cite": "Gen. 11, 3–4",
+     "cells": [
+      "Gen.",
+      "11, 3–4",
+      "Venīte, faciāmus laterēs, et coquāmus eōs ignī. Habuēruntque laterēs prō saxīs, et bitūmen prō caementō: … Venīte, faciāmus nōbīs cīvitātem et turrim, cujus culmen pertingat ad caelum:",
+      "bricks and mortar; a block tower up to the sky",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "jos-24-15",
+     "cite": "Jos. 24, 15",
+     "cells": [
+      "Jos.",
+      "24, 15",
+      "ego autem et domus mea serviēmus Dominō.",
+      "a motto for over a new door",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "is-26-1",
+     "cite": "Is. 26, 1",
+     "cells": [
+      "Is.",
+      "26, 1",
+      "pōnētur in eā mūrus et antemūrāle.",
+      "\"a wall and an outwork\": the double wall of a castle",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "eccl-10-8-9",
+     "cite": "Eccl. 10, 8–9",
+     "cells": [
+      "Eccl.",
+      "10, 8–9",
+      "Quī fodit foveam incidet in eam, … Quī trānsfert lapidēs afflīgētur in eīs, et quī scindit ligna vulnerābitur ab eīs.",
+      "site safety: mind the trench, the stones, the axe",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "jer-29-5",
+     "cite": "Jer. 29, 5",
+     "cells": [
+      "Jer.",
+      "29, 5",
+      "Aedificāte domōs, et habitāte: et plantāte hortōs, et comedite frūctum eōrum.",
+      "build, move in, plant, eat",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-13-55",
+     "cite": "Mt. 13, 55",
+     "cells": [
+      "Mt.",
+      "13, 55",
+      "Nōnne hic est fabrī fīlius?",
+      "\"isn't this the craftsman's son?\", said of Jesus in his home town",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "jo-14-2",
+     "cite": "Jo. 14, 2",
+     "cells": [
+      "Jo.",
+      "14, 2",
+      "In domō Patris meī mānsiōnēs multae sunt;",
+      "touring the rooms of a new house",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lc-10-5",
+     "cite": "Lc. 10, 5",
+     "cells": [
+      "Lc.",
+      "10, 5",
+      "In quamcumque domum intrāveritis, prīmum dīcite: Pāx huic domuī:",
+      "stepping into a house: the Lord sending out the seventy-two",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "hebr-3-4",
+     "cite": "Hebr. 3, 4",
+     "cells": [
+      "Hebr.",
+      "3, 4",
+      "Omnis namque domus fabricātur ab aliquō: quī autem omnia creāvit, Deus est.",
+      "\"who built this house? and who built everything?\" (Stuttg. without *est*)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "job-38-4",
+     "cite": "Job 38, 4",
+     "cells": [
+      "Job",
+      "38, 4",
+      "Ubi erās quandō pōnēbam fundāmenta terrae?",
+      "laying foundations; also the gentle answer to a boast",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "mores"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Iter (journeys)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ps-120-1-2",
+     "cite": "Ps. 120, 1–2",
+     "cells": [
+      "Ps.",
+      "120, 1–2",
+      "Levāvī oculōs meōs in montēs, unde veniet auxilium mihi. Auxilium meum ā Dominō, quī fēcit caelum et terram.",
+      "looking up at the mountains",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-120-8",
+     "cite": "Ps. 120, 8",
+     "cells": [
+      "Ps.",
+      "120, 8",
+      "Dominus custōdiat introitum tuum et exitum tuum, ex hōc nunc et ūsque in saeculum.",
+      "leaving the house; a blessing at the door",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "salutatio",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-90-11-12",
+     "cite": "Ps. 90, 11–12",
+     "cells": [
+      "Ps.",
+      "90, 11–12",
+      "Quoniam angelīs suīs mandāvit dē tē, ut custōdiant tē in omnibus viīs tuīs. In manibus portābunt tē, nē forte offendās ad lapidem pedem tuum.",
+      "a stony path; after a stumble (Stuttgart Vulgate: *mandābit*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-138-9-10",
+     "cite": "Ps. 138, 9–10",
+     "cells": [
+      "Ps.",
+      "138, 9–10",
+      "Sī sūmpserō pennās meās dīlūculō, et habitāverō in extrēmīs maris, etenim illūc manus tua dēdūcet mē, et tenēbit mē dextera tua.",
+      "a dawn flight to the edge of the sea",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gen-28-15",
+     "cite": "Gen. 28, 15",
+     "cells": [
+      "Gen.",
+      "28, 15",
+      "Et erō custōs tuus quōcumque perrēxeris, et redūcam tē in terram hanc:",
+      "kept on the way, and brought home",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tob-5-7-8",
+     "cite": "Tob. 5, 7–8",
+     "cells": [
+      "Tob.",
+      "5, 7–8",
+      "Nōstī viam quae dūcit in regiōnem Mēdōrum? Cui respondit: Nōvī: et omnia itinera ejus frequenter ambulāvī,",
+      "\"do you know the way?\" — \"yes, I've walked every road of it\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tob-5-20",
+     "cite": "Tob. 5, 20",
+     "cells": [
+      "Tob.",
+      "5, 20",
+      "Ego sānum dūcam, et sānum tibi redūcam fīlium tuum.",
+      "the promise to the one who stays at home",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tob-5-21",
+     "cite": "Tob. 5, 21",
+     "cells": [
+      "Tob.",
+      "5, 21",
+      "Bene ambulētis, et sit Deus in itinere vestrō, et angelus ejus comitētur vōbīscum.",
+      "the blessing at departure",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "salutatio",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "3-reg-19-7",
+     "cite": "3 Reg. 19, 7",
+     "cells": [
+      "3 Reg.",
+      "19, 7",
+      "Surge, comede: grandis enim tibi restat via.",
+      "breakfast before a long day's travel",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "jon-1-5",
+     "cite": "Jon. 1, 5",
+     "cells": [
+      "Jon.",
+      "1, 5",
+      "et Jōnās dēscendit ad interiōra nāvis, et dormiēbat sopōre gravī.",
+      "asleep through the whole flight",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-2-12",
+     "cite": "Mt. 2, 12",
+     "cells": [
+      "Mt.",
+      "2, 12",
+      "per aliam viam reversī sunt in regiōnem suam.",
+      "going home by another route",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lc-9-3",
+     "cite": "Lc. 9, 3",
+     "cells": [
+      "Lc.",
+      "9, 3",
+      "Nihil tulerītis in viā, neque virgam, neque pēram, neque pānem, neque pecūniam, neque duās tunicās habeātis.",
+      "for packing: the opposite of what most travellers do",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "jac-4-13-15",
+     "cite": "Jac. 4, 13. 15",
+     "cells": [
+      "Jac.",
+      "4, 13. 15",
+      "Hodiē, aut crāstinō ībimus in illam cīvitātem, … prō eō ut dīcātis: Sī Dominus voluerit.",
+      "plans for tomorrow: \"if the Lord wills\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "iter",
+      "festa"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Caelum, mare, tempestās (weather, sea, storms)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gen-9-13",
+     "cite": "Gen. 9, 13",
+     "cells": [
+      "Gen.",
+      "9, 13",
+      "arcum meum pōnam in nūbibus, et erit signum foederis inter mē et inter terram.",
+      "the rainbow and what it means",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sir-43-12",
+     "cite": "Sir. 43, 12",
+     "cells": [
+      "Sir.",
+      "43, 12",
+      "Vidē arcum, et benedīc eum quī fēcit illum: valdē speciōsus est in splendōre suō.",
+      "\"look, a rainbow!\" (Stuttgart Vulgate: *benedīc quī fēcit illum*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cant-2-11-12",
+     "cite": "Cant. 2, 11–12",
+     "cells": [
+      "Cant.",
+      "2, 11–12",
+      "jam enim hiems trānsiit; imber abiit, et recessit. Flōrēs appāruērunt in terrā nostrā; tempus putātiōnis advēnit: vōx turturis audīta est in terrā nostrā;",
+      "the first day of spring (Stuttgart Vulgate: *Flōrēs appāruērunt in terrā*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-16-2-3",
+     "cite": "Mt. 16, 2–3",
+     "cells": [
+      "Mt.",
+      "16, 2–3",
+      "Factō vespere dīcitis: Serēnum erit, rubicundum est enim caelum. Et māne: Hodiē tempestās, rutilat enim trīste caelum.",
+      "red sky at night, red sky in the morning",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "jo-3-8",
+     "cite": "Jo. 3, 8",
+     "cells": [
+      "Jo.",
+      "3, 8",
+      "Spīritus ubi vult spīrat, et vōcem ejus audīs, sed nescīs unde veniat, aut quō vādat:",
+      "the wind: heard, not seen (Stuttgart Vulgate: *sed nōn scīs unde veniat et quō vādat*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "job-38-22",
+     "cite": "Job 38, 22",
+     "cells": [
+      "Job",
+      "38, 22",
+      "Numquid ingressus es thēsaurōs nivis, aut thēsaurōs grandinis aspexistī,",
+      "the first snow; hail on the roof",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "job-38-35",
+     "cite": "Job 38, 35",
+     "cells": [
+      "Job",
+      "38, 35",
+      "Numquid mittēs fulgura, et ībunt, et revertentia dīcent tibi: Adsumus?",
+      "lightning that answers \"here we are!\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "job-38-11",
+     "cite": "Job 38, 11",
+     "cells": [
+      "Job",
+      "38, 11",
+      "Ūsque hūc veniēs, et nōn prōcēdēs amplius, et hīc cōnfringēs tumentēs flūctūs tuōs.",
+      "the waves on the beach; and \"this far and no further!\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "eccl-1-7",
+     "cite": "Eccl. 1, 7",
+     "cells": [
+      "Eccl.",
+      "1, 7",
+      "Omnia flūmina intrant in mare, et mare nōn redundat; ad locum unde exeunt flūmina revertuntur ut iterum fluant.",
+      "where the stream goes: every river runs to the sea, and the sea never overflows — the water cycle by the brook (Stuttgart Vulgate: *intrant mare*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-147-5-6-147-16-17",
+     "cite": "Ps. 147, 5–6 [147, 16–17]",
+     "cells": [
+      "Ps.",
+      "147, 5–6 [147, 16–17]",
+      "Quī dat nivem sīcut lānam; nebulam sīcut cinerem spargit. Mittit crystallum suam sīcut buccellās:",
+      "snow like wool, mist like ash, hail like crumbs (Stuttgart Vulgate: *cristallum suum*; Hetzenauer also *suum*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "dan-3-64-69-70-73",
+     "cite": "Dan. 3, 64. 69–70. 73",
+     "cells": [
+      "Dan.",
+      "3, 64. 69–70. 73",
+      "Benedīcite, omnis imber et rōs, Dominō: … Benedīcite, gelū et frīgus, Dominō: … Benedīcite, glaciēs et nivēs, Dominō: … Benedīcite, fulgura et nūbēs, Dominō:",
+      "a litany for any weather",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-8-24-27",
+     "cite": "Mt. 8, 24–27",
+     "cells": [
+      "Mt.",
+      "8, 24–27",
+      "et ecce mōtus magnus factus est in marī, ita ut nāvicula operīrētur flūctibus: ipse vērō dormiēbat. … Domine, salvā nōs: perīmus. … Quid timidī estis, modicae fideī? Tunc surgēns imperāvit ventīs, et marī, et facta est tranquillitās magna. … Quālis est hic, quia ventī et mare obēdiunt eī?",
+      "the storm on the lake, in Matthew's words (Stuttgart Vulgate: *quia et ventī et mare oboediunt*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "caelum",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "mc-4-38-40",
+     "cite": "Mc. 4, 38–40",
+     "cells": [
+      "Mc.",
+      "4, 38–40",
+      "Et erat ipse in puppī super cervīcal dormiēns: … Tacē, obmūtēsce. Et cessāvit ventus: et facta est tranquillitās magna. … Quis, putās, est iste, quia et ventus et mare obēdiunt eī?",
+      "asleep on a cushion in the stern; \"hush, be still!\"; \"who is this, that wind and sea obey him?\" (Stuttgart Vulgate: *suprā cervīcal*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "caelum",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "mt-14-27-31",
+     "cite": "Mt. 14, 27–31",
+     "cells": [
+      "Mt.",
+      "14, 27–31",
+      "Habēte fīdūciam: ego sum, nōlīte timēre. … Venī. … Domine, salvum mē fac. … Modicae fideī, quārē dubitāstī?",
+      "Jesus walking on the water, and Peter who sinks and is caught; for jumping into the water, into a parent's arms",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "ludus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Patientia, cūra, crās (patience, worry, tomorrow)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "mt-6-34",
+     "cite": "Mt. 6, 34",
+     "cells": [
+      "Mt.",
+      "6, 34",
+      "Nōlīte ergō sollicitī esse in crāstinum. Crāstinus enim diēs sollicitus erit sibi ipsī: sufficit diēī malitia sua.",
+      "tomorrow's worries (Stuttgart Vulgate: *Nōlīte ergō esse sollicitī … sibi ipse*)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "mc-5-36",
+     "cite": "Mc. 5, 36",
+     "cells": [
+      "Mc.",
+      "5, 36",
+      "Nōlī timēre: tantummodo crēde.",
+      "at the doctor's; before anything new",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mc-6-31",
+     "cite": "Mc. 6, 31",
+     "cells": [
+      "Mc.",
+      "6, 31",
+      "Venīte seorsum in dēsertum locum, et requiēscite pusillum. Erant enim quī veniēbant et redībant multī: et nec spatium mandūcandī habēbant.",
+      "a rest after a busy morning, when there was no time even to eat (Stuttgart Vulgate: *rediēbant … nec mandūcandī spatium*)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "jo-6-20",
+     "cite": "Jo. 6, 20",
+     "cells": [
+      "Jo.",
+      "6, 20",
+      "Ego sum, nōlīte timēre.",
+      "\"it's me, don't be afraid\" — coming into a dark room",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "phil-4-4-6",
+     "cite": "Phil. 4, 4. 6",
+     "cells": [
+      "Phil.",
+      "4, 4. 6",
+      "Gaudēte in Dominō semper: iterum dīcō gaudēte. … Nihil sollicitī sītis:",
+      "cheer up; don't fret",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "phil-4-13",
+     "cite": "Phil. 4, 13",
+     "cells": [
+      "Phil.",
+      "4, 13",
+      "Omnia possum in eō quī mē cōnfortat.",
+      "climbing, trying something hard",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "eccl-3-1",
+     "cite": "Eccl. 3, 1",
+     "cells": [
+      "Eccl.",
+      "3, 1",
+      "Omnia tempus habent, et suīs spatiīs trānseunt ūniversa sub caelō.",
+      "there's a time for everything — including stopping",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "eccl-3-2-3",
+     "cite": "Eccl. 3, 2–3",
+     "cells": [
+      "Eccl.",
+      "3, 2–3",
+      "tempus plantandī, et tempus ēvellendī quod plantātum est; … tempus dēstruendī, et tempus aedificandī;",
+      "the garden and the building site",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "eccl-3-4-5",
+     "cite": "Eccl. 3, 4–5",
+     "cells": [
+      "Eccl.",
+      "3, 4–5",
+      "Tempus flendī, et tempus rīdendī; tempus plangendī, et tempus saltandī. Tempus spargendī lapidēs, et tempus colligendī, tempus amplexandī, et tempus longē fierī ab amplexibus.",
+      "tears and laughter, throwing stones and picking them up, hugs (Stuttgart Vulgate: *ā complexibus*)",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "eccl-3-7",
+     "cite": "Eccl. 3, 7",
+     "cells": [
+      "Eccl.",
+      "3, 7",
+      "Tempus scindendī, et tempus cōnsuendī; tempus tacendī, et tempus loquendī.",
+      "a time to keep quiet and a time to talk",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "sermo",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-16-32",
+     "cite": "Prov. 16, 32",
+     "cells": [
+      "Prov.",
+      "16, 32",
+      "Melior est patiēns virō fortī, et quī dominātur animō suō expugnātōre urbium.",
+      "tantrums: ruling your temper is bigger than taking a city (Stuttgart Vulgate: *virō forte*)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "is-43-1",
+     "cite": "Is. 43, 1",
+     "cells": [
+      "Is.",
+      "43, 1",
+      "Nōlī timēre, quia redēmī tē, et vocāvī tē nōmine tuō: meus es tū.",
+      "reassurance by name (Stuttgart Vulgate: *vocāvī nōmine tuō*)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "jac-1-19",
+     "cite": "Jac. 1, 19",
+     "cells": [
+      "Jac.",
+      "1, 19",
+      "Sit autem omnis homō vēlōx ad audiendum: tardus autem ad loquendum, et tardus ad īram.",
+      "quick to listen, slow to speak, slow to anger",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Benignitās, partītiō, venia (kindness, sharing, forgiveness)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "mt-7-12",
+     "cite": "Mt. 7, 12",
+     "cells": [
+      "Mt.",
+      "7, 12",
+      "Omnia ergō quaecumque vultis ut faciant vōbīs hominēs, et vōs facite illīs.",
+      "the golden rule (Stuttgart Vulgate: *facite eīs*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "tob-4-16",
+     "cite": "Tob. 4, 16",
+     "cells": [
+      "Tob.",
+      "4, 16",
+      "Quod ab aliō ōderis fierī tibi, vidē nē tū aliquandō alterī faciās.",
+      "the golden rule, the other way round (Tobit to his son) (Stuttgart Vulgate: *ōdis … nē alterī tū aliquandō faciās*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lc-3-11",
+     "cite": "Lc. 3, 11",
+     "cells": [
+      "Lc.",
+      "3, 11",
+      "Quī habet duās tunicās, det nōn habentī: et quī habet ēscās, similiter faciat.",
+      "sharing snacks and spare clothes",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "lc-10-33-34-37",
+     "cite": "Lc. 10, 33–34. 37",
+     "cells": [
+      "Lc.",
+      "10, 33–34. 37",
+      "Samarītānus autem quīdam iter faciēns, vēnit secus eum: et vidēns eum, misericordiā mōtus est. Et appropiāns alligāvit vulnera ejus, īnfundēns oleum et vīnum: … Vāde, et tū fac similiter.",
+      "a grazed knee washed and bandaged; then \"go and do the same\"",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "fabulae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "act-20-35",
+     "cite": "Act. 20, 35",
+     "cells": [
+      "Act.",
+      "20, 35",
+      "Beātius est magis dare, quam accipere.",
+      "giving away a toy",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "mt-5-9",
+     "cite": "Mt. 5, 9",
+     "cells": [
+      "Mt.",
+      "5, 9",
+      "Beātī pācificī: quoniam fīliī Deī vocābuntur.",
+      "squabbles over toys",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-18-21-22",
+     "cite": "Mt. 18, 21–22",
+     "cells": [
+      "Mt.",
+      "18, 21–22",
+      "Domine, quotiēs peccābit in mē frāter meus, et dīmittam eī? ūsque septiēs? … Nōn dīcō tibi ūsque septiēs: sed ūsque septuāgiēs septiēs.",
+      "forgiving again — and a counting game",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "mt-22-39",
+     "cite": "Mt. 22, 39",
+     "cells": [
+      "Mt.",
+      "22, 39",
+      "Dīligēs proximum tuum, sīcut tēipsum.",
+      "love your neighbour",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lc-15-22",
+     "cite": "Lc. 15, 22",
+     "cells": [
+      "Lc.",
+      "15, 22",
+      "Cito prōferte stolam prīmam, et induite illum, et date annulum in manum ejus, et calceāmenta in pedēs ejus:",
+      "getting dressed in a hurry: coat, ring, shoes (the prodigal's welcome) (Stuttgart Vulgate: *in pedēs*, without *ejus*)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "jo-13-5",
+     "cite": "Jo. 13, 5",
+     "cells": [
+      "Jo.",
+      "13, 5",
+      "Deinde mittit aquam in pelvim, et coepit lavāre pedēs discipulōrum,",
+      "washing feet at bath time",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "1-cor-13-4-5",
+     "cite": "1 Cor. 13, 4–5",
+     "cells": [
+      "1 Cor.",
+      "13, 4–5",
+      "Cāritās patiēns est, benigna est. Cāritās nōn aemulātur, nōn agit perperam, nōn īnflātur, nōn est ambitiōsa, nōn quaerit quae sua sunt, nōn irrītātur,",
+      "what love does and doesn't do",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gal-6-2",
+     "cite": "Gal. 6, 2",
+     "cells": [
+      "Gal.",
+      "6, 2",
+      "Alter alterīus onera portāte,",
+      "carrying the shopping together",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "1-jo-4-16",
+     "cite": "1 Jo. 4, 16",
+     "cells": [
+      "1 Jo.",
+      "4, 16",
+      "Deus cāritās est: et quī manet in cāritāte, in Deō manet, et Deus in eō.",
+      "God is love",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-24-17",
+     "cite": "Prov. 24, 17",
+     "cells": [
+      "Prov.",
+      "24, 17",
+      "Cum ceciderit inimīcus tuus nē gaudeās, et in ruīnā ejus nē exsultet cor tuum:",
+      "no gloating when someone falls",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-20-16",
+     "cite": "Mt. 20, 16",
+     "cells": [
+      "Mt.",
+      "20, 16",
+      "Sīc erunt novissimī prīmī, et prīmī novissimī.",
+      "losing a race; the queue",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "mt-2-11",
+     "cite": "Mt. 2, 11",
+     "cells": [
+      "Mt.",
+      "2, 11",
+      "Et intrantēs domum, invēnērunt puerum cum Marīā mātre ejus, et prōcidentēs adōrāvērunt eum: et apertīs thēsaurīs suīs obtulērunt eī mūnera, aurum, thūs, et myrrham.",
+      "the magi's gifts: opening presents on Christmas morning, giving the best we have, and the incense in church (Clementine *thus*, kept with its *h*)",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "fabulae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Sententiae (maxims from the wisdom books)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "prov-1-7",
+     "cite": "Prov. 1, 7",
+     "cells": [
+      "Prov.",
+      "1, 7",
+      "Timor Dominī prīncipium sapientiae;",
+      "the motto of the wisdom books (Stuttgart Vulgate: *prīncipium scientiae*)",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-15-13",
+     "cite": "Prov. 15, 13",
+     "cells": [
+      "Prov.",
+      "15, 13",
+      "Cor gaudēns exhilarat faciem;",
+      "a smile at breakfast",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-16-18",
+     "cite": "Prov. 16, 18",
+     "cells": [
+      "Prov.",
+      "16, 18",
+      "Contrītiōnem praecēdit superbia, et ante ruīnam exaltātur spīritus.",
+      "showing off on the wall just before the fall",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-16-24",
+     "cite": "Prov. 16, 24",
+     "cells": [
+      "Prov.",
+      "16, 24",
+      "Favus mellis composita verba; dulcēdō animae sānitās ossium.",
+      "kind words are honeycomb (Stuttgart Vulgate: *verba composita … et sānitās ossuum*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-17-28",
+     "cite": "Prov. 17, 28",
+     "cells": [
+      "Prov.",
+      "17, 28",
+      "Stultus quoque, sī tacuerit, sapiēns reputābitur,",
+      "even a fool, if he keeps quiet, passes for wise (Stuttgart Vulgate: *sapiēns putābitur*)",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-26-13",
+     "cite": "Prov. 26, 13",
+     "cells": [
+      "Prov.",
+      "26, 13",
+      "Dīcit piger: Leō est in viā, et leaena in itineribus.",
+      "the lazy excuse: \"there's a lion outside!\" (Stuttgart Vulgate: *Leaena in viā, leō in itineribus*)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "eccl-4-9-10",
+     "cite": "Eccl. 4, 9–10",
+     "cells": [
+      "Eccl.",
+      "4, 9–10",
+      "Melius est ergō duōs esse simul quam ūnum; … Sī ūnus ceciderit, ab alterō fulciētur.",
+      "two are better than one: helping each other up (Stuttgart Vulgate: *Melius ergō est duōs simul esse*)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "eccl-9-10",
+     "cite": "Eccl. 9, 10",
+     "cells": [
+      "Eccl.",
+      "9, 10",
+      "Quodcumque facere potest manus tua, īnstanter operāre,",
+      "whatever you do, do it properly (Stuttgart Vulgate: *Quodcumque potest manus tua facere*)",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "eccl-10-20",
+     "cite": "Eccl. 10, 20",
+     "cells": [
+      "Eccl.",
+      "10, 20",
+      "quia et avēs caelī portābunt vōcem tuam, et quī habet pennās annūntiābit sententiam.",
+      "\"a little bird told me\" (Stuttgart Vulgate: *quia avis caelī portābit*)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sir-11-8",
+     "cite": "Sir. 11, 8",
+     "cells": [
+      "Sir.",
+      "11, 8",
+      "Priusquam audiās, nē respondeās verbum: et in mediō sermōnum nē adjiciās loquī.",
+      "don't interrupt",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sap-11-21",
+     "cite": "Sap. 11, 21",
+     "cells": [
+      "Sap.",
+      "11, 21",
+      "omnia in mēnsūrā, et numerō et pondere disposuistī.",
+      "measuring, counting, weighing — baking, the tape measure (Stuttgart Vulgate: *omnia mēnsūrā*)",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "culina",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-5-37",
+     "cite": "Mt. 5, 37",
+     "cells": [
+      "Mt.",
+      "5, 37",
+      "Sit autem sermō vester, est, est: nōn, nōn:",
+      "\"yes means yes, no means no\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "1-cor-14-40",
+     "cite": "1 Cor. 14, 40",
+     "cells": [
+      "1 Cor.",
+      "14, 40",
+      "Omnia autem honestē, et secundum ōrdinem fīant.",
+      "tidying up",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "mores"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ōrātiōnēs (prayers a child can learn)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "mt-6-9-13",
+     "cite": "Mt. 6, 9–13",
+     "cells": [
+      "Mt.",
+      "6, 9–13",
+      "Pater noster, quī es in caelīs, sānctificētur nōmen tuum. Adveniat rēgnum tuum; fīat voluntās tua, sīcut in caelō et in terrā. Pānem nostrum supersubstantiālem dā nōbīs hodiē, et dīmitte nōbīs dēbita nostra, sīcut et nōs dīmittimus dēbitōribus nostrīs. Et nē nōs indūcās in tentātiōnem, sed līberā nōs ā malō. Āmēn.",
+      "the Lord's Prayer; the liturgical form has *cotīdiānum* (Clementine Lc. 11, 3 *quotīdiānum*) (Stuttgart Vulgate: *quī in caelīs es … veniat … dīmīsimus … nē indūcās nōs in temptātiōnem*, no *Āmēn*)",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lc-11-1",
+     "cite": "Lc. 11, 1",
+     "cells": [
+      "Lc.",
+      "11, 1",
+      "Domine, docē nōs ōrāre,",
+      "\"Lord, teach us to pray\"",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lc-1-28-42",
+     "cite": "Lc. 1, 28. 42",
+     "cells": [
+      "Lc.",
+      "1, 28. 42",
+      "Avē grātiā plēna: Dominus tēcum: benedicta tū in mulieribus. … Benedicta tū inter mulierēs, et benedictus frūctus ventris tuī.",
+      "the biblical half of the *Avē Marīa*",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lc-1-46-47-49",
+     "cite": "Lc. 1, 46–47. 49",
+     "cells": [
+      "Lc.",
+      "1, 46–47. 49",
+      "Magnificat anima mea Dominum: et exsultāvit spīritus meus in Deō salūtārī meō. … quia fēcit mihi magna quī potēns est: et sānctum nōmen ejus,",
+      "the *Magnificat* (Vespers)",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lc-1-68",
+     "cite": "Lc. 1, 68",
+     "cells": [
+      "Lc.",
+      "1, 68",
+      "Benedictus Dominus Deus Israēl, quia vīsitāvit, et fēcit redēmptiōnem plēbis suae:",
+      "the *Benedictus* (Lauds) (Stuttgart Vulgate: *Benedictus Deus Israhēl … plēbī suae*)",
+      ""
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "lc-2-14",
+     "cite": "Lc. 2, 14",
+     "cells": [
+      "Lc.",
+      "2, 14",
+      "Glōria in altissimīs Deō, et in terrā pāx hominibus bonae voluntātis.",
+      "the angels' song (Stuttgart Vulgate: *pāx in hominibus*)",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lc-18-13",
+     "cite": "Lc. 18, 13",
+     "cells": [
+      "Lc.",
+      "18, 13",
+      "Deus propitius estō mihi peccātōrī.",
+      "saying sorry",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mc-10-47",
+     "cite": "Mc. 10, 47",
+     "cells": [
+      "Mc.",
+      "10, 47",
+      "Jēsū fīlī Dāvīd, miserēre meī.",
+      "the shortest prayer for help (Stuttgart Vulgate: *Fīlī Dāvīd Jēsū*)",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "jo-21-17",
+     "cite": "Jo. 21, 17",
+     "cells": [
+      "Jo.",
+      "21, 17",
+      "Domine, tū omnia nōstī: tū scīs quia amō tē.",
+      "goodnight, and \"I love you\" (Stuttgart Vulgate: *tū omnia scīs*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "amicitia",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-21-9",
+     "cite": "Mt. 21, 9",
+     "cells": [
+      "Mt.",
+      "21, 9",
+      "Hosanna fīliō Dāvīd: benedictus, quī venit in nōmine Dominī: hosanna in altissimīs.",
+      "Palm Sunday; a marching song (Stuttgart Vulgate: *osanna … quī ventūrus est*)",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mt-28-19",
+     "cite": "Mt. 28, 19",
+     "cells": [
+      "Mt.",
+      "28, 19",
+      "in nōmine Patris, et Fīliī, et Spīritūs Sānctī:",
+      "the sign of the cross",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-116-117-1-2",
+     "cite": "Ps. 116 [117], 1–2",
+     "cells": [
+      "Ps.",
+      "116 [117], 1–2",
+      "Laudāte Dominum, omnēs gentēs; laudāte eum, omnēs populī. Quoniam cōnfirmāta est super nōs misericordia ejus, et vēritās Dominī manet in aeternum.",
+      "the shortest psalm, learnable whole (Stuttgart Vulgate: *manet in saeculum*)",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-50-51-17",
+     "cite": "Ps. 50 [51], 17",
+     "cells": [
+      "Ps.",
+      "50 [51], 17",
+      "Domine, labia mea aperiēs, et ōs meum annūntiābit laudem tuam.",
+      "the first words of the day",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "mane"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-89-90-17",
+     "cite": "Ps. 89 [90], 17",
+     "cells": [
+      "Ps.",
+      "89 [90], 17",
+      "et opus manuum nostrārum dīrige.",
+      "before work",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-22-1",
+     "cite": "Ps. 22, 1",
+     "cells": [
+      "Ps.",
+      "22, 1",
+      "Dominus regit mē, et nihil mihi deerit:",
+      "the Shepherd psalm (Stuttgart Vulgate: *reget*)",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "num-6-24-26",
+     "cite": "Num. 6, 24–26",
+     "cells": [
+      "Num.",
+      "6, 24–26",
+      "Benedīcat tibi Dominus, et custōdiat tē. Ostendat Dominus faciem suam tibi, et misereātur tuī. Convertat Dominus vultum suum ad tē, et det tibi pācem.",
+      "the blessing at bedtime and at the door",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "vesper",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gal-4-6",
+     "cite": "Gal. 4, 6",
+     "cells": [
+      "Gal.",
+      "4, 6",
+      "Abba, Pater.",
+      "\"Abba, Father\": the Spirit's cry in the hearts of God's children; *Abba* is the Aramaic word for \"father\"",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "is-6-3",
+     "cite": "Is. 6, 3",
+     "cells": [
+      "Is.",
+      "6, 3",
+      "Sānctus, sānctus, sānctus Dominus, Deus exercituum; plēna est omnis terra glōriā ejus.",
+      "the *Sānctus* (Stuttgart Vulgate: *sānctus Dominus exercituum*, without *Deus*)",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "2-cor-13-13",
+     "cite": "2 Cor. 13, 13",
+     "cells": [
+      "2 Cor.",
+      "13, 13",
+      "Grātia Dominī nostrī Jēsū Chrīstī, et cāritās Deī, et commūnicātiō Sānctī Spīritūs sit cum omnibus vōbīs. Āmēn.",
+      "the grace at the end of the day (Stuttg. without *sit*)",
+      ""
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The fifteen most useful for daily family speech, in roughly the order a day runs:"
+  },
+  {
+   "type": "prose",
+   "md": "1. Fīat lūx. (Gen. 1, 3)\n2. Haec est diēs quam fēcit Dominus; exsultēmus, et laetēmur in eā. (Ps. 117, 24)\n3. Hōra est jam nōs dē somnō surgere. (Rom. 13, 11)\n4. Surge, comede: grandis enim tibi restat via. (3 Reg. 19, 7)\n5. Venīte, prandēte. (Jo. 21, 12)\n6. Dā mihi bibere. (Jo. 4, 7)\n7. Colligite quae superāvērunt fragmenta, nē pereant. (Jo. 6, 12)\n8. Mel invēnistī: comede quod sufficit tibi. (Prov. 25, 16)\n9. Surgāmus, et aedificēmus. (Neh. 2, 18)\n10. Opus grande ego faciō, et nōn possum dēscendere. (Neh. 6, 3)\n11. Bene ambulētis, et sit Deus in itinere vestrō. (Tob. 5, 21)\n12. Tacē, obmūtēsce. (Mc. 4, 39)\n13. Nōlī timēre: tantummodo crēde. (Mc. 5, 36)\n14. Beātius est magis dare, quam accipere. (Act. 20, 35)\n15. In pāce in idipsum dormiam, et requiēscam. (Ps. 4, 9)"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Notae"
+  },
+  {
+   "type": "prose",
+   "md": "**Clementine and Stuttgart.** The Clementine Vulgate (Sixtus V and Clement VIII, 1592) was the Church's Latin Bible from Trent until the Nova Vulgāta (1979). It is the text behind the Douay–Rheims, the old Breviary, and the old Missal, so the prayers here are in the form heard at church. The Stuttgart edition (Weber, 1969; now Weber–Gryson) is a critical reconstruction of Jerome's own text from the early manuscripts. Its spelling is that of the manuscripts, not of the printed tradition (forms cited as printed, without macrons): *Iohannes, Israhel, Hierusalem, Samuhel, Moses* (Clem. *Joannes, Israël, Jerusalem, Samuel, Moyses*); unassimilated prefixes (*adprehendo, conpleo, inponit, adcurrens, inruerunt, adnuntiabit*); *cottidie, oboedio, harena, umerus, temptatio, osanna, have* for Clem. *quotidie, obedio, arena, humerus, tentatio, hosanna, ave*; *erodii, erinaciis* without *h*. Its base text has no capitals or punctuation, and it prints the Gallican and the Hebrew psalters side by side. The tables note only variants of wording: a different word, form, order, or a word added or left out. On the other side, Hetzenauer's Clementine spells (as printed) *iustitia, exultemus, charitas, solicitus, nuncius*; none of that is noted."
+  },
+  {
+   "type": "prose",
+   "md": "**Psalm numbering.** Psalms are cited by the Vulgate (= Septuagint) number, which is the Gallican psalter's. Vg 1–8 = Hebr. 1–8; Vg 9 = Hebr. 9–10; Vg 10–112 = Hebr. 11–113; Vg 113 = Hebr. 114–115; Vg 114–115 = Hebr. 116; Vg 116–145 = Hebr. 117–146; Vg 146–147 = Hebr. 147; Vg 148–150 = Hebr. 148–150. For most of the Psalter, then, the Hebrew (and English) number is the Vulgate's plus one. The bracketed Hebrew number appears only at a psalm's first appearance, and only where it differs. Verses are the Vulgate's. These count a psalm's title (*Psalmus Dāvīd*, *Canticum graduum*) as part of v. 1, as Hebrew Bibles do and English Bibles do not, so English verse numbers are often one lower. Ps. 147, 5–6 Vg is Hebr. 147, 16–17."
+  },
+  {
+   "type": "prose",
+   "md": "**Book names.** Vulgate titles and divisions: 1–2 Reg. = 1–2 Samuel, 3–4 Reg. = 1–2 Kings; Neh. is the Clementine's *Liber Nehemiae, quī et Esdrae secundus dīcitur*; Sir. = *Ecclēsiasticus*; Sap. = Wisdom; Cant. = Song of Songs; Act. = Acts. Tobit and Sirach are cited by the Vulgate's chapter and verse, which often differ from modern translations made from the Greek (and the Vulgate Tobit is a different text altogether; see below). Jon. 2, 1 and 2, 11 Vg are 1, 17 and 2, 10 in English."
+  },
+  {
+   "type": "prose",
+   "md": "**Who translated what.** Jerome translated the Hebrew books of the Old Testament afresh (c. 390–405). That covers every Old Testament book in this list except the Psalms, Tobit, Wisdom, Sirach, and the Greek additions to Daniel. For the Psalter, the Vulgate and the Breviary keep the **Gallican Psalter**, Jerome's earlier revision of the Old Latin against the Hexaplaric Septuagint. His later *Psalterium juxtā Hebraeōs* never replaced it in use. That is why the psalms here are Greek in colour (*Dominus regit mē*, *petra refugium hērināciīs*, *dracō iste quem fōrmāstī ad illūdendum eī*) and are numbered as in the Septuagint. Tobit (like Judith) Jerome rendered in haste from an Aramaic text, *ūnīus diēī labōrem* as his preface says. So the Vulgate Tobit differs freely from the Greek: the dog's tail-wagging at 11, 9 is found only here. Wisdom and Sirach are Old Latin that Jerome left untouched, which is why their Latin is rougher and their numbering idiosyncratic. The *Benedīcite* (Dan. 3, 24–90 Vg) is Jerome's version of Theodotion's Greek, since the Hebrew does not have it. In the New Testament the Gospels are the Old Latin as revised by Jerome (383–384); the remaining books were revised more lightly, probably by another hand."
+  },
+  {
+   "type": "prose",
+   "md": "**Names and quantities.** Hebrew names keep their Vulgate forms. They take every quantity Lewis & Short marks long (*Dāvīd, Daniēl, Ēlīās, Saūl, Nōē, Ābraham, Jōsēph, Jōb, Aarōn, Sīon, Nāzareth, Michāēl, Hēva*), unless there is good reason to think L&S wrong. A vowel L&S marks common, printed with both macron and breve, stays unmarked: *Adam, Galilaea, Bethlehem, Ninivē, Jerusalem*, and the *a* of *Israēl*, whose *ē* L&S marks in *Isrāēlītae* (Greek η). *Marīa* keeps its long *ī* as a stated exception: unmarked it would sound like *maria* \"seas\"; it is how the name is said today; and by the time Latin took the name, the Greek accent had become a stress, heard on the ι (L&S cites the long *ī* from Sedulius's hymn, the short from Prudentius and the *Carmen paschāle*). John is *Jōannēs*, with a long *ō* (L&S *Jōannes*, Greek Ἰωάννης). Names that the Vulgate declines like Greek nouns also take the Greek quantities of their endings: *Tobiās, Ananiās, Azariās, Zacharīās, Īsaiās, Jōnās, Moysēs, Moysēn, Ninivēn*, and the nominative *Jēsūs* (Greek -οῦς), beside *Jēsū, Jēsum*. *Allelūja* has only the *ū*: L&S marks *allēlūja* but notes the second syllable short in Sidonius and Prudentius, and the Hebrew has a shewa there. Names that L&S lacks and the Vulgate leaves indeclinable keep the Vulgate's form and the Clementine diaeresis (*Jacob, Esau, Laban, Samuel, Gabriel, Raphaël, Misaël, Noëmi*); *Salomon* takes only L&S's *-ōnis*; *Manhu, Hosanna, Abba* stay unmarked. In verse the metre decides (Prudentius's *Mariae*, with short *i*). Hidden quantities follow Lewis & Short (*pūpilla, urtīca, māceria, formīca, sināpis, legūmen, cervīcal*). Where L&S leaves a vowel unmarked it is left unmarked here (*milvus, stelliō, limpidus, signum*), with one exception: *stēlla*, the house spelling. *subcinerīcius* is not in L&S; it is marked on the pattern of *laterīcius, caementīcius*. *rēptilia* follows *rēpō*. In *deōsculātus* the prefix is short before the vowel. Two quantities depend on the syntax: *comēdit* (3 Reg. 19, 6) is taken as perfect, beside *bibit … obdormīvit*; *hōrā* (Sir. 32, 15) is taken as ablative of time."
+  }
+ ]
+}

@@ -1,0 +1,3709 @@
+{
+ "slug": "varro",
+ "title": "Locī ex Varrōne — \"cūr hoc vocātur?\"",
+ "rows": 213,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be said at the moment a word comes up — under the walnut, at the hen-house, at the window when the first star appears — or dropped verbatim into daily speech. Cite as \"(LL V 102)\" (*Dē linguā Latīnā*, book and section), \"(RR III 16, 4)\" (*Rērum rūsticārum*, book, chapter, section), \"(RR II praef. 1)\", and \"(Gell. XIII 11, 3)\" for fragments preserved by Gellius."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Varro is the \"why is it called that?\" author.** Marcus Terentius Varro (116–27 BC), the most learned of the Romans, wrote the two books a parent who explains words in a garden would want. *Dē linguā Latīnā* V–X (the surviving books of a work in twenty-five) answer, item by item, the question a small child asks all day: why is the walnut *jūglāns*? why is the moon *lūna*, the bed *lectus*, the morning *māne*, the stool by the bed *scabellum*? Book V goes from sky and earth through rivers, fields, and the hills of Rome to animals, food, dishes, tools, walls, gates, the house and its rooms; book VI does the times of day and year, the months and festivals, and the verbs of thinking, speaking, reading, seeing, and hearing; book VII the stars and animal noises of the poets; VIII–X argue about regular and irregular forms, with examples from the farmyard. *Rērum rūsticārum* (37 BC, written at eighty for his wife Fundania, who had just bought a farm) is the other half: three dialogues among friends, full of greetings, teasing, and jokes on names — a Scrofa (\"Sow\") who must explain his pigs, a Vaccius who must do the cows, an aviary of senators called Merula, Pāvō, Pīca, and Passer — and it covers exactly the life of the country: the villa and its yard, the farmer's year, sheep, goats, pigs, cows, donkeys, horses and sheepdogs, hens, geese, ducks, pigeons, hares, dormice and snails, and the long chapter on bees (III 16). Varro's own aviary at Casinum, with its duck-pond, revolving dinner-table, and star-clock (III 5, 9–17), is the most charming building description in Latin."
+  },
+  {
+   "type": "prose",
+   "md": "**Telling the truth about the etymologies.** Varro is right surprisingly often (*jūglāns* < *Jovis glāns*, *merīdiēs* < *medius diēs*, *brūma* < *brevissima*, *īnfāns* \"not yet speaking\", *Juppiter* = *diēs pater*, *septentriōnēs* \"seven plough-oxen\", *cella* < *cēlāre*) and wrong just as often, usually because he guesses from a Latin word that sounds alike (*lūna* \"because she shines alone\", *pater* \"because he makes the seed manifest\", *capra* \"the cropper\", *vulpēs* \"because it flies on its feet\"). Every LL row therefore ends with a short verdict in the Use column: **right**, **partly right**, **folk etymology; actually …**, or **unknown**. The verdicts follow de Vaan, *Etymological Dictionary of Latin and the other Italic Languages* (2008), which takes precedence, and Walde–Hofmann and Ernout–Meillet where de Vaan is silent; \"cognate\" means descended from the same Indo-European word, not borrowed. Where Varro is wrong the true story is often better for a child: *lāna* is the same word as English *wool*; *amnis* the same as the Celtic river-name *Avon*; *cāseus* is where *cheese* and *Käse* come from."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every phrase was checked mechanically, not from memory: macrons stripped, *u/v* and *i/j* normalised, punctuation dropped, Greek words treated as gaps, and each stretch between ellipses searched, in order, within the cited section. *Dē linguā Latīnā* was checked against two texts: the Latin Library (CLTK mirror, *varro.ll5–10.txt*; the Goetz–Schoell text, without section numbers) and the Remacle text in the LASCIVA Roma lemmatised corpus (github.com/lascivaroma/latin-lemmatized-texts, *phi0684.phi001.remacle-lat1*), which supplies the section numbers (the standard ones, as in Kent's Loeb). Where the two differ, the Goetz–Schoell reading is printed and the other noted as (Rem.: …), or the reverse as (LL: …). *Rērum rūsticārum* was checked against three: the Latin Library (*varro.rr1–3.txt*), and the LASCIVA Roma texts *phi0684.phi002.ogl-lat1* (Open Greek and Latin) and *phi0684.phi002.thayer-lat1* (Bill Thayer's LacusCurtius transcription of the Loeb, Hooper–Ash 1934), whose chapter and section numbers are used; differences are noted (OGL: …), (Thayer: …), (LL: …). The OGL file breaks off inside III 16, 34, so III 16, 35–38 rest on the other two. The Gellius rows were checked against the Perseus Rolfe text (*phi1254.phi001.perseus-lat2*, in the same corpus); its OCR doublets are noted (Pers. OCR: …). Perseus *canonical-latinLit* has no Varro, so it could not be used. The text of *Dē linguā Latīnā* rests on one damaged manuscript (Florence, Laurentianus 51.10, 11th c.) and editors' corrections are frequent; where a row depends on a corrupt place, it says so. Varro's spellings are kept where they are his (*incipunt, secuntur, relincunt, neclegēmus, quojus, tibe, rīvolō, calvos, Satiris*); only *quom, maxumus, proxumus, rutundus* are given in the house forms *cum, maximus, proximus, rotundus*. *u* is normalised to *v* and consonantal *i* to *j* (*jūglāns, Juppiter, Jovis, ejus, major, jūmentum, objiciat*); full macrons are added as part of the spelling — natural quantities per Lewis & Short, hidden quantities per Lewis & Short and Bennett (*āctus, frūctus, lēctus, scrīptus, jūnctus, quīntus, mēnsis*). *maximus, magnus* are unmarked and no macron is written before intervocalic *j* (*ejus, major*), as elsewhere in these collections; where there is a house spelling, it is used. One row (the *tata* fragment from Nonius) could not be checked against any available text and is marked (nōn collātum). The RR rows already printed in the Varro appendix to the Cato collection (I 1, 1–4; I 55–59; III 1, 4) are not repeated. ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "prose",
+   "md": "# (a) Dē linguā Latīnā — cūr ita vocātur?"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Caelum, sōl, lūna, stēllae"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ll-v-18",
+     "cite": "LL V 18",
+     "cells": [
+      "LL",
+      "V 18",
+      "caelum dictum scrībit Aelius, quod est caelātum",
+      "the sky is \"engraved\" with stars — folk etymology (*caelāre* \"engrave\" comes from another *caelum*, \"chisel\", from *caedō*); the origin of *caelum* \"sky\" is uncertain, perhaps an augurs' word for \"the whole\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-68",
+     "cite": "LL V 68",
+     "cells": [
+      "LL",
+      "V 68",
+      "sōl, vel quod ita Sabīnī, vel quod sōlus ita lūcet, ut ex eō deō diēs sit",
+      "\"the sun shines alone, and makes the day\" — folk etymology; *sōl* is cognate with Greek *hēlios* and English *sun* (the Sabines simply had the same word)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-68--2",
+     "cite": "LL V 68",
+     "cells": [
+      "LL",
+      "V 68",
+      "lūna vel quod sōla lūcet noctū, itaque ea dicta Noctilūca in Palātiō",
+      "\"the moon shines alone at night\" — partly right: *lūna* is from the root of *lūceō, lūx*, but not from *sōla*; *Noctilūca* \"night-shiner\" is right",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-v-66",
+     "cite": "LL V 66",
+     "cells": [
+      "LL",
+      "V 66",
+      "ōlim Diovis et Diēspiter dictus, id est diēs pater",
+      "Juppiter = \"Day-father\" — right: *Juppiter* is the old vocative \"Sky, father!\", and its sky-word also gave *diēs* and Greek *Zeus*",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-70",
+     "cite": "LL V 70",
+     "cells": [
+      "LL",
+      "V 70",
+      "ab eō quod ignis propter splendōrem fulget, fulgur et fulmen",
+      "lightning, from *fulgeō* \"flash\" — right (Rem.: *fulget, et fulgor et fulmen*); his *ignis ā gnāscendō* just before is wrong: *ignis* is cognate with Sanskrit *agni*",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-6",
+     "cite": "LL VI 6",
+     "cells": [
+      "LL",
+      "VI 6",
+      "cum stēlla prīma exorta (eum Graecī vocant ἕσπερον, nostrī vesperūginem … ), id tempus dictum ā Graecīs ἑσπέρα, Latīnē vesper",
+      "the first star, and evening named after it — right: *vesper* and Greek *hesperos* are cognates",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vii-50",
+     "cite": "LL VII 50",
+     "cells": [
+      "LL",
+      "VII 50",
+      "hujus signī caput dīcitur ex tribus stēllīs, quās īnfrā duae clārae, quās appellant umerōs; inter quās quod vidētur jugulum, jugula dicta",
+      "Orion was *Jugula* \"the throat\", between the two bright shoulders — right; for a winter night at the window",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-vii-74",
+     "cite": "LL VII 74",
+     "cells": [
+      "LL",
+      "VII 74",
+      "nostrī eās septem stēllās … et tēmōnem et prope eās axem … triōnēs enim … bovēs appellantur ā bubulcīs etiam nunc, maximē cum arant terram",
+      "the Plough: the seven stars are oxen with the pole and the axle; *triōnēs* is the ploughmen's word for oxen — right (*septentriōnēs* \"the north\" comes from it); his *triō* < *terra* is a guess (LL: *triōnēs et tēmōnem … triōnēs enim et bovēs*; Rem.: *bovēs et tēmōnem … triōnēs enim bovēs*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "hortus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Terra, aqua, ager"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ll-v-21",
+     "cite": "LL V 21",
+     "cells": [
+      "LL",
+      "V 21",
+      "terra dicta ab eō, ut Aelius scrībit, quod teritur",
+      "\"earth, because it is trodden\" — folk etymology; *terra* is \"the dry (land)\", related to *torreō*",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-26",
+     "cite": "LL V 26",
+     "cells": [
+      "LL",
+      "V 26",
+      "lacus lacūna magna, ubi aqua continērī potest. palūs paululum aquae in altitūdinem et palam lātius diffūsae",
+      "a pond holds water; a marsh is shallow and spread out — *lacus* and *lacūna* are related (right); *palūs* from *palam* is a guess",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-27",
+     "cite": "LL V 27",
+     "cells": [
+      "LL",
+      "V 27",
+      "stillicidium eō quod stillātim cadit; flūmen quod fluit continuē",
+      "the drip from the roof falls drop by drop; a river flows on and on — right (*stilla* + *cadō*; *flūmen* < *fluō*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-v-28",
+     "cite": "LL V 28",
+     "cells": [
+      "LL",
+      "V 28",
+      "amnis id flūmen quod circuit aliquod: nam ab ambitū amnis",
+      "\"a river that goes round something\" — folk etymology; *amnis* is cognate with the Celtic river-word *Avon* (Welsh *afon*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-34",
+     "cite": "LL V 34",
+     "cells": [
+      "LL",
+      "V 34",
+      "ager dictus in quam terram quid agēbant, et unde quid agēbant frūctūs causā: aliī quod id Graecī dīcunt ἀγρόν",
+      "\"a field, where they drove things\" — right in substance: *ager*, Greek *agros*, and English *acre* are cognates, from the root of *agō* \"drive\": first the pasture where cattle were driven",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-35",
+     "cite": "LL V 35",
+     "cells": [
+      "LL",
+      "V 35",
+      "ut quā agēbant āctūs, sīc quā vehēbant, viae dictae; quō frūctūs convehēbant, vīllae; quā ībant, ab itū iter appellārunt; quā id angustē, sēmita, ut sēmiter dictum",
+      "*via* \"where carts go\" (wrong: not from *vehō* but from a root meaning \"go after\", also in *vīs* \"you want\"); *iter* from *eō* (right); *vīlla* from *vehō* (wrong: related to *vīcus*); *sēmita* \"half-road\" (folk etymology; *sē-* \"aside\" + the root of *meāre* \"go\": \"a way aside\")",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-36",
+     "cite": "LL V 36",
+     "cells": [
+      "LL",
+      "V 36",
+      "quod prīmum ex agrō plānō frūctūs capiēbant, campus dictus; posteāquam proxima superiōra loca colere coepērunt, ā colendō collēs appellārunt",
+      "plain first, then the hills above — *campus* from *capiō* and *collis* from *colō* are both wrong (*collis* is cognate with *celsus* and English *hill*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-37",
+     "cite": "LL V 37",
+     "cells": [
+      "LL",
+      "V 37",
+      "vīnēta ac vīneae ā vīte multā … hinc vindēmia, quod est vīnidēmia aut vītidēmia",
+      "*vindēmia* = *vīnum* + *dēmō*, \"taking off the wine\" — right (his *vītis ā vīnō, id ā vī* is wrong, though *vītis* and *vīnum* do share a root, \"twist\")",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-40",
+     "cite": "LL V 40",
+     "cells": [
+      "LL",
+      "V 40",
+      "prāta dicta ab eō, quod sine opere parāta",
+      "\"meadows, because they come ready without work\" — folk etymology; origin uncertain (perhaps \"the allotted piece\")",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-64",
+     "cite": "LL V 64",
+     "cells": [
+      "LL",
+      "V 64",
+      "terra Ops, quod hīc omne opus et hāc opus ad vīvendum; et ideō dīcitur Ops māter, quod terra māter",
+      "Ops = Earth, \"because all work is here, and we need her to live\" — right: *Ops* \"wealth\" and *opus* \"work\" share a root",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-123",
+     "cite": "LL V 123",
+     "cells": [
+      "LL",
+      "V 123",
+      "orīgō pōtiōnis aqua, quod aequa summa",
+      "\"water, because its top is level\" — folk etymology (*aqua* matches Gothic *ahwa*, though both may be an old borrowed word); a nice thing to notice in a glass",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "schola"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Animālia — avēs, piscēs, pecus, ferae"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ll-v-75",
+     "cite": "LL V 75",
+     "cells": [
+      "LL",
+      "V 75",
+      "prīmum nōmina omnium: ālitēs ab ālīs, volucrēs ā volātū",
+      "birds are \"winged\" and \"flying\" — right",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-75--2",
+     "cite": "LL V 75",
+     "cells": [
+      "LL",
+      "V 75",
+      "dē hīs plēraeque ab suīs vōcibus ut haec: upupa, cucūlus, corvus, hirundō, ulula, būbō; item haec: pāvō, ānser, gallīna, columba",
+      "birds named from their calls — right for *upupa, cucūlus, ulula, būbō*, and *corvus*, perhaps for *hirundō*; *gallīna* is from *gallus*, which may itself be \"the caller\"; wrong for *ānser* (cognate with *goose*) and *columba*; *pāvō* is uncertain. A game: make the bird's call",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-v-76",
+     "cite": "LL V 76",
+     "cells": [
+      "LL",
+      "V 76",
+      "noctua, quod noctū canit et vigilat",
+      "the little owl \"sings and stays awake at night\" — right (from *nox*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-v-76--2",
+     "cite": "LL V 76",
+     "cells": [
+      "LL",
+      "V 76",
+      "mōtacilla … quod semper movet caudam",
+      "the wagtail \"always moves its tail\" — right (*mōtāre*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-v-76--3",
+     "cite": "LL V 76",
+     "cells": [
+      "LL",
+      "V 76",
+      "merula, quod mera, id est sōla, volitat; contrā ab eō grāgulī, quod gregātim",
+      "\"the blackbird flies alone, the jackdaws in flocks\" — both folk etymology (*merula* is related to German *Amsel*, both perhaps from a lost pre-Indo-European word; *grāculus* imitates the call); the observation is right",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-77",
+     "cite": "LL V 77",
+     "cells": [
+      "LL",
+      "V 77",
+      "alia ā vī quādam, ut haec: lupus, canīcula, torpēdō",
+      "the sea-bass is a \"wolf\", the dogfish a \"little dog\", the electric ray \"numbness\" — right (fish named after land things, like the eel, *anguilla*, a \"little snake\")",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-78",
+     "cite": "LL V 78",
+     "cells": [
+      "LL",
+      "V 78",
+      "rāna ab suā dicta vōce, anas ā nandō, mergus quod mergendō in aquam captat ēscam",
+      "the frog from its croak (probably right), the duck \"swimmer\" (wrong: cognate with German *Ente*), the diver from *mergō* (right)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-79",
+     "cite": "LL V 79",
+     "cells": [
+      "LL",
+      "V 79",
+      "testūdō, quod testā tēctum hoc animal",
+      "the tortoise is \"covered with a shell (*testa*)\" — right",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-79--2",
+     "cite": "LL V 79",
+     "cells": [
+      "LL",
+      "V 79",
+      "fiber, ab extrēmā ōrā flūminis dextrā et sinistrā maximē quod solet vidērī",
+      "the beaver lives \"at the edge\" of the river — folk etymology; *fiber* is the same word as English *beaver*",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-96",
+     "cite": "LL V 96",
+     "cells": [
+      "LL",
+      "V 96",
+      "sūs, quod ὗς, bōs, quod βοῦς, taurus, quod ταῦρος, item ovis, quod ὄϊς",
+      "pig, cow, bull, sheep \"from the Greek\" — not borrowed but cognate (*sow, cow, ewe*), though *taurus* and *tauros* may be an older word that both took from elsewhere; he is right that the words match",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-96--2",
+     "cite": "LL V 96",
+     "cells": [
+      "LL",
+      "V 96",
+      "possunt in Latiō quoque ut in Graeciā ab suīs vōcibus haec eadem ficta",
+      "\"or they were made from the animals' own voices\" — a guess, and a good game (*mū! bē!*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-97",
+     "cite": "LL V 97",
+     "cells": [
+      "LL",
+      "V 97",
+      "capra carpa, ā quō scrīptum omnicarpae caprae",
+      "\"the goat is a cropper — goats crop everything\" — folk etymology (*caper* matches Old Norse *hafr*, but is more likely an old borrowed word than an inherited one); the description is right",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-99",
+     "cite": "LL V 99",
+     "cells": [
+      "LL",
+      "V 99",
+      "pecorī ovillō quod agnātus, agnus",
+      "the lamb, \"born to the flock\" — folk etymology; *agnus* is cognate with Greek *amnos*",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-99--2",
+     "cite": "LL V 99",
+     "cells": [
+      "LL",
+      "V 99",
+      "… in custōdiā et in vēnandō signum vōce dat, canis dictus",
+      "\"the dog gives the signal with its voice, so *canis* from *canō*\" — folk etymology; *canis* is cognate with *hound* and Greek *kyōn* (the words before are corrupt: *noctulucus*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-100",
+     "cite": "LL V 100",
+     "cells": [
+      "LL",
+      "V 100",
+      "tigris quī est ut leō varius, quī vīvus capī adhūc nōn potuit, vocābulum ē linguā Armeniā: nam ibi et sagitta et quod vehementissimum flūmen dīcitur Tigris",
+      "the tiger, \"a striped lion, never yet caught alive\", named from an Eastern word for \"arrow\", like the river — essentially right (Iranian *tigra-* \"sharp\")",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-100--2",
+     "cite": "LL V 100",
+     "cells": [
+      "LL",
+      "V 100",
+      "camēlus suō nōmine Syriacō in Latium vēnit, ut Alexandrēā camēlopardalis nūper adducta, quod erat figūrā ut camēlus, maculīs ut panthēra",
+      "the camel kept its Syrian name; the giraffe is a \"camel-leopard\" — right on both",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-101",
+     "cite": "LL V 101",
+     "cells": [
+      "LL",
+      "V 101",
+      "cervī, quod magna cornua gerunt, gervī, G in C mūtāvit",
+      "the stag \"carries (*gerit*) big horns\" — partly right: *cervus* is \"the horned one\", from the root of *cornū*, but not from *gerō*",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-101--2",
+     "cite": "LL V 101",
+     "cells": [
+      "LL",
+      "V 101",
+      "volpēs, ut Aelius dīcēbat, quod volat pedibus",
+      "\"the fox flies on its feet\" — folk etymology; *volpēs* is an old Indo-European name for a small beast of prey (Lithuanian *vilpišys* \"wild cat\")",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-vii-103",
+     "cite": "LL VII 103",
+     "cells": [
+      "LL",
+      "VII 103",
+      "multa ab animālium vōcibus trālāta in hominēs, partim quae sunt aperta, partim obscūra",
+      "many animal noises are used of people (*lātrat, gannit, rudet, hinnītus*) — right",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-vii-104",
+     "cite": "LL VII 104",
+     "cells": [
+      "LL",
+      "VII 104",
+      "ā fringuillā: quid fringuttīs? quid istuc tam cupidē cupis?",
+      "\"what are you twittering about? what do you want so badly?\" (Plautus) — from the chaffinch; right",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-ix-28",
+     "cite": "LL IX 28",
+     "cells": [
+      "LL",
+      "IX 28",
+      "nōn ex aquilīs aquilae, atque ut ex turdīs quī prōcreantur, turdī",
+      "\"eagles come from eagles, thrushes from thrushes\" — like begets like",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-ix-56",
+     "cite": "LL IX 56",
+     "cells": [
+      "LL",
+      "IX 56",
+      "nam et tum omnēs marēs et fēminae dīcēbantur columbae … et nunc contrā, propter domesticōs ūsūs quod internōvimus, appellātur mās columbus, fēmina columba",
+      "once all pigeons were *columbae*; now that we keep them, the male is *columbus* — right about usage",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Hortus, arborēs, frūgēs, cibus"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ll-v-102",
+     "cite": "LL V 102",
+     "cells": [
+      "LL",
+      "V 102",
+      "virgultum dīcitur ā viridī, id ā vī quādam hūmōris; quae sī exāruit, moritur",
+      "the bush from \"green\", and green from the sap in it: if it dries out it dies — the observation is right, the etymologies guesses",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-102--2",
+     "cite": "LL V 102",
+     "cells": [
+      "LL",
+      "V 102",
+      "vītis, quod ea vīnī orīgō",
+      "\"the vine, because wine comes from it\" — folk etymology, but not far off: *vītis* is \"the twiner\", from the root of *vieō* \"twist, plait\", and *vīnum* comes from the same root",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-102--3",
+     "cite": "LL V 102",
+     "cells": [
+      "LL",
+      "V 102",
+      "mālum, quod Graecī Aeolis dīcunt μᾶλον",
+      "the apple, from Greek *mālon* — right (borrowed from Doric/Aeolic Greek)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-102--4",
+     "cite": "LL V 102",
+     "cells": [
+      "LL",
+      "V 102",
+      "haec glāns optima et maxima ā Jove et glande jūglāns est appellāta",
+      "the walnut, \"the best and biggest acorn, Jove's acorn\" — right",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-102--5",
+     "cite": "LL V 102",
+     "cells": [
+      "LL",
+      "V 102",
+      "eadem nux, quod ut nox āërem, hujus sūcus corpus facit ātrum",
+      "\"nut, because like night its juice makes the skin black\" — folk etymology (*nux* and *nut* are related, but both were taken from a lost pre-Indo-European word); but the green husk really does stain hands black",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-103",
+     "cite": "LL V 103",
+     "cells": [
+      "LL",
+      "V 103",
+      "quae in hortīs nāscuntur, alia peregrīnīs vocābulīs, ut Graecīs ōcimum, menta, rūta",
+      "basil, mint, rue have Greek names — right",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-103--2",
+     "cite": "LL V 103",
+     "cells": [
+      "LL",
+      "V 103",
+      "item haec Graecīs vocābulīs: serpyllum, rosa, ūnā litterā commūtātā",
+      "thyme and the rose (*rhodon*) are Greek too — right for *serpyllum* (Greek *herpyllos*, given an *s-* from *serpō*); *rosa* and *rhodon* rather share an eastern source (Rem.: *serpillum*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-104",
+     "cite": "LL V 104",
+     "cells": [
+      "LL",
+      "V 104",
+      "vernācula: lactūca ā lacte, quod holus id habet lac",
+      "lettuce from *lac*, because it has milk in it — right; break a stalk and look (Rem.: *olus*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-105",
+     "cite": "LL V 105",
+     "cells": [
+      "LL",
+      "V 105",
+      "dē vīctū antīquissima puls",
+      "the oldest food is porridge",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-v-105--2",
+     "cite": "LL V 105",
+     "cells": [
+      "LL",
+      "V 105",
+      "pānis, quod prīmō figūrā faciēbant, ut mulierēs in lānificiō, pānus",
+      "bread was first shaped like a spool of thread — folk etymology; *pānis* is from *\\*pāst-ni-* (hence *pāstillus* \"little loaf\"), which most scholars connect, tentatively, with *pāscō* \"feed\" (PIE *\\*peh₂-s-* \"graze\"); de Vaan doubts the step from \"graze\" to \"bread\" but offers no alternative, so there is no consensus",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-106",
+     "cite": "LL V 106",
+     "cells": [
+      "LL",
+      "V 106",
+      "hordeum, ab horridō. trīticum, quod trītum ē spīcīs",
+      "barley \"the bristly\", wheat \"the threshed\" — *trīticum* from *terō* is right; *hordeum* from *horridus* is a guess (*hordeum* goes with German *Gerste*, perhaps an old borrowed word)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-107",
+     "cite": "LL V 107",
+     "cells": [
+      "LL",
+      "V 107",
+      "crustulum ā crustā pultis … cētera ferē aperta ā vocābulīs Graecīs sūmpta, ut thrion et placenta",
+      "the cookie from the \"crust\"; *placenta* from Greek — both right",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-108",
+     "cite": "LL V 108",
+     "cells": [
+      "LL",
+      "V 108",
+      "hoc prīmum dēfuit pāstōribus. cāseus, ā coāctō lacte ut coāxeus dictus",
+      "cheese, \"pressed milk\" — folk etymology; origin unknown, but *cāseus* is where *cheese* and *Käse* come from (Rem.: *dēfuit pāstōribus cāseus*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-108--2",
+     "cite": "LL V 108",
+     "cells": [
+      "LL",
+      "V 108",
+      "olea ab ἐλαία",
+      "the olive, from Greek *elaia* — right",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-111",
+     "cite": "LL V 111",
+     "cells": [
+      "LL",
+      "V 111",
+      "quod fartum intestīnum ē crassundiīs, Lūcānicam dīcunt, quod mīlitēs ā Lūcānīs didicerint",
+      "the sausage soldiers learned from the Lucanians — right (still *luganega* in Italy)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-119",
+     "cite": "LL V 119",
+     "cells": [
+      "LL",
+      "V 119",
+      "candēlābrum ā candēlā … lucerna post inventa, quae dicta ā lūce",
+      "candlestick from candle; the oil-lamp, invented later, from *lūx* — right",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-122",
+     "cite": "LL V 122",
+     "cells": [
+      "LL",
+      "V 122",
+      "pōcula ā pōtiōne, unde pōtātiō",
+      "the cup \"from drinking\" — right",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-84",
+     "cite": "LL VI 84",
+     "cells": [
+      "LL",
+      "VI 84",
+      "ōre edō, sorbeō, bibō, pōtō",
+      "\"with the mouth I eat, sip, drink, drink\" — the four verbs in one breath",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-vi-22",
+     "cite": "LL VI 22",
+     "cells": [
+      "LL",
+      "VI 22",
+      "Fontānālia ā Fonte, quod is diēs fēriae ejus; ab eō tum et in fontēs corōnās jaciunt et puteōs corōnant",
+      "at the Fountain festival (13 October) they throw garlands into springs and crown the wells — right; a custom to copy",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-66",
+     "cite": "LL VI 66",
+     "cells": [
+      "LL",
+      "VI 66",
+      "ab legendō ligna quoque, quod ea cadūca legēbantur in agrō quibus in focum ūterentur",
+      "firewood is \"what is gathered\": fallen sticks for the hearth — perhaps right (*lignum* < *legō*, \"gathered wood\"; or \"what lies about\", from the root of *lectus*: both are possible)",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "hortus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Domus et īnstrūmenta"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ll-v-141",
+     "cite": "LL V 141",
+     "cells": [
+      "LL",
+      "V 141",
+      "aedificia nōmināta ā parte ut multa: ab aedibus et faciendō maximē aedificium",
+      "\"a building, from *aedēs* + *faciō*\" — right",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-142",
+     "cite": "LL V 142",
+     "cells": [
+      "LL",
+      "V 142",
+      "quā viam relinquēbant in mūrō, quā in oppidum portārent, portās",
+      "the gate is where they carried things in — right: *porta* and *portō* share the root \"pass through\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-160",
+     "cite": "LL V 160",
+     "cells": [
+      "LL",
+      "V 160",
+      "domus Graecum",
+      "\"*domus* is Greek\" — not borrowed but cognate (Greek *domos*)",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-161",
+     "cite": "LL V 161",
+     "cells": [
+      "LL",
+      "V 161",
+      "sī relictum erat in mediō ut lūcem caperet, deorsum quō impluēbat, dictum impluvium; susum quā complūēbat, compluvium: utrumque ā pluviā",
+      "the hole in the roof and the pool below are both from *pluvia* — right",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-162",
+     "cite": "LL V 162",
+     "cells": [
+      "LL",
+      "V 162",
+      "ubi quid conditum esse volēbant, ā cēlandō cellam appellārunt; penāriam ubi penus; ubi cubābant cubiculum; ubi cēnābant cēnāculum vocitābant",
+      "the storeroom where you hide things, the pantry, the bedroom where you lie, the dining-room where you dine — all right",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-166",
+     "cite": "LL V 166",
+     "cells": [
+      "LL",
+      "V 166",
+      "lectī … nē essent in terrā, sublīmīs in hīs pōnēbant; nisi ab eō quod Graecī antīquī dīcēbant λέκτρον, lectum potius",
+      "the bed raises you off the ground; or from Greek *lektron* — the second is right: cognates, from \"lie down\" (LL: *lectīcās, nē essent …*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-168",
+     "cite": "LL V 168",
+     "cells": [
+      "LL",
+      "V 168",
+      "quā simplicī scānsiōne scandēbant in lectum nōn altum, scabellum, in altiōrem, scamnum. duplicāta scānsiō gradus dīcitur",
+      "one step up to a low bed is a stool, to a higher one a bench; a double step is a *gradus* — partly right (*scabellum* and *scamnum* are related; *scandō* is a guess); a child's stool by the bed",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-128",
+     "cite": "LL V 128",
+     "cells": [
+      "LL",
+      "V 128",
+      "arca, quod arcēbantur fūrēs ab eā clausā",
+      "a chest, because when shut it keeps thieves off — right (*arca/arceō*)",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-129",
+     "cite": "LL V 129",
+     "cells": [
+      "LL",
+      "V 129",
+      "pecten, quod per eum explicātur capillus. speculum ā speciendō, quod ibi sē spectant",
+      "the comb untangles hair; the mirror is for looking — *speculum* right; *pecten* is from *pectō*",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-v-145",
+     "cite": "LL V 145",
+     "cells": [
+      "LL",
+      "V 145",
+      "in oppidō vīcī ā viā, quod ex utrāque parte viae sunt aedificia",
+      "\"a *vīcus* has houses on both sides of the road\" — folk etymology; *vīcus* is cognate with Greek *oikos* \"house\" (English *-wich* in place-names was borrowed from *vīcus* itself); a village is a *vīcus*",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-85",
+     "cite": "LL VI 85",
+     "cells": [
+      "LL",
+      "VI 85",
+      "manūbrium, quod manū tenētur. mantēlium, ubi manūs terguntur",
+      "the handle is held in the hand; the towel is where hands are wiped — right",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-v-134",
+     "cite": "LL V 134",
+     "cells": [
+      "LL",
+      "V 134",
+      "sarculum ab serendō ac sariendō … pāla ā pangendō … rūtrum ruitrum ā ruendō",
+      "the hoe from hoeing, the spade from \"fixing in\", the shovel from \"throwing up\" — all three right",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-135",
+     "cite": "LL V 135",
+     "cells": [
+      "LL",
+      "V 135",
+      "arātrum, quod arruit terram ejus ferrum. vōmer, quod vomit eō plūs terram. dēns, quod eō mordētur terra",
+      "the plough's iron \"throws up earth\", the share \"vomits\" it, the tooth \"bites\" — *arātrum* from *arō* right; *vōmer* from *vomō* wrong",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-135--2",
+     "cite": "LL V 135",
+     "cells": [
+      "LL",
+      "V 135",
+      "jugum et jūmentum ab jūnctū",
+      "the yoke and the beast of burden, both \"joined\" — right",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-136",
+     "cite": "LL V 136",
+     "cells": [
+      "LL",
+      "V 136",
+      "… homō in prātīs, per fēnisecia … fēstūcās corrādit, quō ab rāsū rāstellī dictī",
+      "the man raking up stalks after haymaking: rakes \"scrape\" — right (*rādō*) (LL: *itaque homō … per fēnisecia eō*; Rem.: *ita quī homō … eundō*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-143",
+     "cite": "LL V 143",
+     "cells": [
+      "LL",
+      "V 143",
+      "jūnctīs bōbus, taurō et vaccā interiōre, arātrō circumagēbant sulcum",
+      "founding a town: a bull and a cow (the cow on the inside) drew the boundary furrow — the rite is right; Romulus' furrow",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "fabulae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Tempora — diēs, annus, mēnsēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ll-vi-4",
+     "cite": "LL VI 4",
+     "cells": [
+      "LL",
+      "VI 4",
+      "merīdiēs ab eō quod medius diēs. D antīquī, nōn R in hōc dīcēbant, ut Praeneste incīsum in sōlāriō vīdī",
+      "noon is \"mid-day\"; old Latin had *medīdiēs*, as he saw on a sundial at Praeneste — right",
+      "✓"
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-4--2",
+     "cite": "LL VI 4",
+     "cells": [
+      "LL",
+      "VI 4",
+      "diēī prīncipium māne, quod tum mānat diēs ab oriente, nisi potius quod bonum antīquī dīcēbant mānum",
+      "morning \"flows\" from the east — or rather \"the good time\": the second is right (*mānus* \"good\", as in *Mānēs*)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-5",
+     "cite": "LL VI 5",
+     "cells": [
+      "LL",
+      "VI 5",
+      "quod crepusculum diēs etiam nunc sit an jam nox multīs dubium",
+      "dusk is \"doubtful\": is it still day or already night? — right (*creper* \"dim, doubtful\")",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-6--2",
+     "cite": "LL VI 6",
+     "cells": [
+      "LL",
+      "VI 6",
+      "nox, quod … omnia, nisi interveniat sōl, pruīnā obriguerint, quod nocet, nox",
+      "night \"harms\", because without the sun everything would freeze — folk etymology; *nox* is cognate with *night*",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-vi-7",
+     "cite": "LL VI 7",
+     "cells": [
+      "LL",
+      "VI 7",
+      "quod aliī concubium appellārunt, quod omnēs ferē tunc cubārent",
+      "the dead of night is *concubium*, \"when nearly everyone is in bed\" — right",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-8",
+     "cite": "LL VI 8",
+     "cells": [
+      "LL",
+      "VI 8",
+      "dicta brūma, quod brevissimus tunc diēs est; sōlstitium, quod sōl eō diē sistere vidēbātur",
+      "midwinter, \"the shortest (day)\"; the solstice, when \"the sun seems to stand still\" — both right",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-vi-8--2",
+     "cite": "LL VI 8",
+     "cells": [
+      "LL",
+      "VI 8",
+      "tempus ā brūmā ad brūmam dum sōl redit, vocātur annus, quod ut parvī circulī ānulī, sīc magnī dīcēbantur circitēs ānī, unde annus",
+      "the year is a big ring (*ānus*), as a finger-ring is a little one (*ānulus*) — folk etymology; *annus* and *ānus* are different words, though *annus* may be \"the going round\", from a root \"go\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-vi-9",
+     "cite": "LL VI 9",
+     "cells": [
+      "LL",
+      "VI 9",
+      "hujus temporis pars prīma hiems, quod tum multī imbrēs",
+      "winter, \"because of the rains\" — folk etymology; *hiems* is cognate with *Himalaya*",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-9--2",
+     "cite": "LL VI 9",
+     "cells": [
+      "LL",
+      "VI 9",
+      "tempus secundum vēr, quod tum virēre incipunt virgulta ac vertere sē tempus annī",
+      "spring, \"when the bushes start to turn green and the year turns\" — folk etymology; *vēr* is the inherited word for spring",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-vi-9--3",
+     "cite": "LL VI 9",
+     "cells": [
+      "LL",
+      "VI 9",
+      "tertium ab aestū aestās",
+      "summer from the heat — right (*Quārtum autumnus …*: the manuscript breaks off here)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-10",
+     "cite": "LL VI 10",
+     "cells": [
+      "LL",
+      "VI 10",
+      "mēnsis ā lūnae mōtū dictus … lūna quod Graecē ōlim dicta μήνη, unde illōrum μῆνες, ab eō nostrī",
+      "the month from the moon — right (*mēnsis*, Greek *mēnē*, and English *moon* and *month* are one family)",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-vi-27",
+     "cite": "LL VI 27",
+     "cells": [
+      "LL",
+      "VI 27",
+      "prīmī diēs mēnsium nōminātī Kalendae, quod hīs diēbus calantur ejus mēnsis Nōnae ā pontificibus",
+      "the first day of the month, when the priests \"called out\" the Nones — right (*calāre* \"call\")",
+      ""
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-33",
+     "cite": "LL VI 33",
+     "cells": [
+      "LL",
+      "VI 33",
+      "magis putō dictum, quod vēr omnia aperit, Aprīlem",
+      "April, \"because spring opens everything\" — origin uncertain: perhaps \"the next (month)\", from *ab*, or from the root of *aprīcus* \"open to the sun\", which would bring Varro close; others think of Etruscan *Apru* = Aphrodite, the view he rejects just before",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-vi-34",
+     "cite": "LL VI 34",
+     "cells": [
+      "LL",
+      "VI 34",
+      "dehinc quīntus Quīntīlis et sīc deinceps ūsque ad Decembrem ā numerō",
+      "July was \"fifth\", and so on to December, \"tenth\", counting from March — right",
+      "✓"
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-34--2",
+     "cite": "LL VI 34",
+     "cells": [
+      "LL",
+      "VI 34",
+      "ad hōs quī additī, prior ā prīncipe deō Jānuārius appellātus",
+      "January, from Janus, the god of beginnings — right",
+      "✓"
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Rōma — loca et nōmina"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ll-v-41",
+     "cite": "LL V 41",
+     "cells": [
+      "LL",
+      "V 41",
+      "Capitōlīnum dictum, quod hīc, cum fundāmenta foderentur aedis Jovis, caput hūmānum dīcitur inventum",
+      "the Capitol, where a human head was dug up in the foundations — legend (Livy I 55); the name is really \"the head, the top\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-v-53",
+     "cite": "LL V 53",
+     "cells": [
+      "LL",
+      "V 53",
+      "eundem hunc locum ā pecore dictum putant quīdam; itaque Naevius Bālātium appellat",
+      "the Palatine as \"Baa-latine\", from the sheep — a joke as old as Naevius; origin uncertain (perhaps from *palātum* \"vault\": the rounded hill)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-54",
+     "cite": "LL V 54",
+     "cells": [
+      "LL",
+      "V 54",
+      "Germalum ā germānīs Rōmulō et Remō, quod ad fīcum Rūminālem … ibi inventī",
+      "the Germalus, \"Twins' hill\", where the twins were found by the fig tree — legend (LL: *et iī ibi inventī*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-54--2",
+     "cite": "LL V 54",
+     "cells": [
+      "LL",
+      "V 54",
+      "in quīs quod ibi pāstōrēs Palātīnī ex ovibus ante tōnsūram inventam vellere lānam sint solitī, ā quō vellera dīcuntur",
+      "before shears were invented, shepherds plucked the wool off the sheep — so *vellus* \"fleece\" from *vellō* \"pluck\": right (early sheep were plucked)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-144",
+     "cite": "LL V 144",
+     "cells": [
+      "LL",
+      "V 144",
+      "hinc post trīgintā annōs oppidum alterum conditur, Alba; id ab sue albā nōminātum",
+      "Alba, named after the white sow — legend (see RR II 4, 18)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-151",
+     "cite": "LL V 151",
+     "cells": [
+      "LL",
+      "V 151",
+      "arx ab arcendō, quod is locus mūnītissimus urbis, ā quō facillimē possit hostis prohibērī",
+      "the citadel \"keeps off\" the enemy — right",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-152",
+     "cite": "LL V 152",
+     "cells": [
+      "LL",
+      "V 152",
+      "ut Aesculētum ab aesculō dictum et Fagūtal ā fāgō, unde etiam Jovis Fagūtālis, quod ibi sacellum",
+      "places named after their trees: Oak-wood, Beech-place — right (Rem.: *Esculētum ab esculō*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-153",
+     "cite": "LL V 153",
+     "cells": [
+      "LL",
+      "V 153",
+      "Circus Maximus, dictus, quod circum spectāculīs aedificātus ubi lūdī fīunt, et quod ibi circum mētās fertur pompa et equī currunt",
+      "the Circus, \"built round\", where the horses race round the turning-posts — right (Greek *kirkos* \"ring\")",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "iter"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Hominēs et verba hominum"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ll-v-65",
+     "cite": "LL V 65",
+     "cells": [
+      "LL",
+      "V 65",
+      "pater, quod patefacit sēmen",
+      "\"father, because he reveals the seed\" — folk etymology; *pater* is the inherited word (Greek *patēr*, German *Vater*), perhaps from a child's *pa* (or from a root \"protect\"; disputed)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-v-73",
+     "cite": "LL V 73",
+     "cells": [
+      "LL",
+      "V 73",
+      "Concordia ā corde congruente",
+      "\"harmony, when hearts agree\" — right (*con-* + *cor*)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-v-92",
+     "cite": "LL V 92",
+     "cells": [
+      "LL",
+      "V 92",
+      "pecūnia ā pecū: ā pāstōribus enim hōrum vocābulōrum orīgō",
+      "money from cattle — right",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-43",
+     "cite": "LL VI 43",
+     "cells": [
+      "LL",
+      "VI 43",
+      "cōgitāre ā cōgendō dictum; mēns plūra in ūnum cōgit unde ēligere possit",
+      "\"to think is to gather many things into one, to choose from\" — right (*co-agitāre*)",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-46",
+     "cite": "LL VI 46",
+     "cells": [
+      "LL",
+      "VI 46",
+      "cūra, quod cor ūrat … recordārī, rūrsus in cor revocāre",
+      "worry \"burns the heart\" (folk etymology); to remember is \"to call back into the heart\" (right: *re-* + *cor*)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-47",
+     "cite": "LL VI 47",
+     "cells": [
+      "LL",
+      "VI 47",
+      "volō ā voluntāte dictum et ā volātū, quod animus ita est, ut pūnctō temporis pervolet quō vult",
+      "\"I want\" from \"flying\": the mind flies in a moment wherever it wants — folk etymology, but true of small children",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-vi-51",
+     "cite": "LL VI 51",
+     "cells": [
+      "LL",
+      "VI 51",
+      "narrō, cum alterum faciō nārum",
+      "\"to tell a story is to make someone else know\" — right (*nārus* = *gnārus*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-vi-52",
+     "cite": "LL VI 52",
+     "cells": [
+      "LL",
+      "VI 52",
+      "ab eō, ante quam ita faciant, puerī dīcuntur īnfantēs; cum id faciunt, jam fārī",
+      "before they speak, children are *īnfantēs*, \"non-speakers\"; then they *fārī* — right",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-56",
+     "cite": "LL VI 56",
+     "cells": [
+      "LL",
+      "VI 56",
+      "sīc in corvīs, cornīcibus, puerīs prīmitus incipientibus fārī verba nōn esse verba, quod nōn loquantur. igitur is loquitur, quī suō locō quodque verbum sciēns pōnit",
+      "ravens, crows, and children just beginning to talk say words but don't yet \"speak\": the one who speaks puts each word in its place, knowingly — *loquor* < *locus* is folk etymology; the definition is good",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-57",
+     "cite": "LL VI 57",
+     "cells": [
+      "LL",
+      "VI 57",
+      "hinc dictus loquāx, quī nimium loquerētur; hinc ēloquēns, quī cōpiōsē loquitur; hinc colloquium cum veniunt in ūnum locum loquendī causā",
+      "the chatterbox, the eloquent man, the talk together — right",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-66--2",
+     "cite": "LL VI 66",
+     "cells": [
+      "LL",
+      "VI 66",
+      "legere dictum, quod leguntur ab oculīs litterae",
+      "reading is \"gathering\" the letters with the eyes — right (*legō* \"gather\" → \"read\")",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-vi-68",
+     "cite": "LL VI 68",
+     "cells": [
+      "LL",
+      "VI 68",
+      "ut quirītāre urbānōrum, sīc jūbilāre rūsticōrum: itaque hōs imitāns Aprissius ait: Iō Buccō! — quis mē jūbilat? — vīcīnus tuus antīquus",
+      "townspeople cry for help, country people *whoop*: \"Hey, Bucco!\" — \"who's hollering for me?\" — \"your old neighbour!\" — right that *jūbilāre* is a call",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-76",
+     "cite": "LL VI 76",
+     "cells": [
+      "LL",
+      "VI 76",
+      "ōrō ab ōre et perōrat et exōrat et ōrātiō et ōrātor et ōsculum dictum",
+      "the kiss, *ōsculum*, is a \"little mouth\" — right; *ōrō* from *ōs* is probably right too (\"to mouth\", speak out)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ll-vi-82",
+     "cite": "LL VI 82",
+     "cells": [
+      "LL",
+      "VI 82",
+      "hinc speculum, quod in eō specimus imāginem. specula, dē quō prōspicimus",
+      "the mirror where we see our image; the lookout from which we look out — right (LL: *hinc speculor*; Rem.: *hinc specula*)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-vi-83",
+     "cite": "LL VI 83",
+     "cells": [
+      "LL",
+      "VI 83",
+      "aurēs ab aveō, quod hīs avēmus discere semper",
+      "the ears, \"because with them we are always eager to learn\" — folk etymology (*auris* is cognate with *ear*); a good thing to say",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-vii-31",
+     "cite": "LL VII 31",
+     "cells": [
+      "LL",
+      "VII 31",
+      "ut est: Auribus lupum teneō; Canis canīnam nōn est",
+      "proverbs: \"I'm holding a wolf by the ears\" (a fix you can't let go of); \"dog doesn't eat dog\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-vii-101",
+     "cite": "LL VII 101",
+     "cells": [
+      "LL",
+      "VII 101",
+      "mussāre dictum, quod mūtī nōn amplius quam μῦ dīcunt; ā quō idem dīcit id quod minimum est: neque, ut ajunt, μῦ facere audent",
+      "\"to mutter\", from the dumb man's *mū*; \"they don't dare say even *mū*\" — right (imitative)",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ll-ix-106",
+     "cite": "LL IX 106",
+     "cells": [
+      "LL",
+      "IX 106",
+      "puerum nūtrīx lavat, puer ā nūtrīce lavātur: nōs in balneīs et lavāmus et lavāmur",
+      "\"the nurse washes the boy, the boy is washed by the nurse; we at the baths both wash and get washed\" — bath time",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ll-x-81",
+     "cite": "LL X 81",
+     "cells": [
+      "LL",
+      "X 81",
+      "quod vocābulum factum ut ex nōn et volō nōlō",
+      "*nōlō* = *nōn* + *volō* — right (strictly the old negative *ne* + *volō*); the small child's word",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "md": "# (b) Rērum rūsticārum — sermōnēs"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber I — in aede Tellūris"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-i-1-5",
+     "cite": "RR I 1, 5",
+     "cells": [
+      "RR",
+      "I 1, 5",
+      "quod iī parentēs magnī dīcuntur, Juppiter pater appellātur, Tellūs terra māter",
+      "Jupiter is called Father and Earth Mother, \"the great parents\"",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-2-1",
+     "cite": "RR I 2, 1",
+     "cells": [
+      "RR",
+      "I 2, 1",
+      "quid vōs hīc? inquam, num fēriae sēmentīvae ōtiōsōs hūc addūxērunt, ut patrēs et avōs solēbant nostrōs?",
+      "\"what are you all doing here? has the sowing holiday brought you here at leisure, as it did our fathers and grandfathers?\" — the greeting",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-i-2-2",
+     "cite": "RR I 2, 2",
+     "cells": [
+      "RR",
+      "I 2, 2",
+      "vetus prōverbium, quod est Rōmānus sedendō vincit",
+      "\"the Roman wins by sitting\" — the proverb for waiting",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-i-2-2--2",
+     "cite": "RR I 2, 2",
+     "cells": [
+      "RR",
+      "I 2, 2",
+      "portam itinerī dīcī longissimam esse",
+      "\"they say the door is the longest part of the journey\" — getting out of the house with a small child",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-i-2-3",
+     "cite": "RR I 2, 3",
+     "cells": [
+      "RR",
+      "I 2, 3",
+      "vōs, quī multās perambulāstis terrās, ecquam cultiōrem Ītaliā vīdistis?",
+      "\"you who've walked so many lands, have you seen any better farmed than Italy?\" — substitute the country",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-2-5",
+     "cite": "RR I 2, 5",
+     "cells": [
+      "RR",
+      "I 2, 5",
+      "aestīvō diē, sī nōn diffinderem meō īnsitīciō somnō merīdiē, vīvere nōn possum",
+      "\"on a summer day, if I didn't split it with my grafted-in nap at noon, I couldn't live\" — the siesta",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-i-2-9",
+     "cite": "RR I 2, 9",
+     "cells": [
+      "RR",
+      "I 2, 9",
+      "quī propter dīligentiam cultūrae Stolōnum cōnfirmāvit cognōmen, quod nūllus in ejus fundō reperīrī poterat stolō",
+      "Stolo earned his name: on his farm you couldn't find a single *stolō* (sucker) round the trees — clearing the suckers from round a fruit tree",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-i-2-11",
+     "cite": "RR I 2, 11",
+     "cells": [
+      "RR",
+      "I 2, 11",
+      "num cēnā comēssā, inquit, vēnimus?",
+      "\"have we come after dinner's been eaten?\" — the latecomer's greeting",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-i-2-18",
+     "cite": "RR I 2, 18",
+     "cells": [
+      "RR",
+      "I 2, 18",
+      "eae enim omnia novella sata carpendō corrumpunt, nōn minimum vītēs atque oleās",
+      "goats ruin every young plant by nibbling, vines and olives most of all",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-i-2-27",
+     "cite": "RR I 2, 27",
+     "cells": [
+      "RR",
+      "I 2, 27",
+      "dīc sōdēs, inquit Fundānius; nam mālō dē meīs pedibus audīre, quam quem ad modum pedēs bētāceōs serī oporteat",
+      "\"tell me, please — I'd rather hear about my feet than how to plant beet-feet\" (beet roots were *pedēs*)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-i-2-27--2",
+     "cite": "RR I 2, 27",
+     "cells": [
+      "RR",
+      "I 2, 27",
+      "terra pestem tenētō, salūs hīc manētō",
+      "the charm for sore feet: \"let the earth hold the hurt, let health stay here\" — over a bumped knee, in play",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-i-11-2",
+     "cite": "RR I 11, 2",
+     "cells": [
+      "RR",
+      "I 11, 2",
+      "vīlla aedificanda potissimum ut intrā saepta vīllae habeat aquam, sī nōn, quam proximē",
+      "build the house with water inside the walls, or as near as possible — a new house",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-12-1",
+     "cite": "RR I 12, 1",
+     "cells": [
+      "RR",
+      "I 12, 1",
+      "quae posita est ad exortōs aequinoctiālēs, aptissima, quod aestāte habet umbram, hieme sōlem",
+      "a house facing the equinoctial sunrise is best: shade in summer, sun in winter",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-12-2",
+     "cite": "RR I 12, 2",
+     "cells": [
+      "RR",
+      "I 12, 2",
+      "crēscunt animālia quaedam minūta, quae nōn possunt oculī cōnsequī, et per āëra intus in corpus per ōs ac nārēs perveniunt atque efficiunt difficilīs morbōs",
+      "\"tiny animals the eye can't see get into the body by mouth and nose and cause illness\" — the germ idea, two thousand years early; wash your hands",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-13-2",
+     "cite": "RR I 13, 2",
+     "cells": [
+      "RR",
+      "I 13, 2",
+      "in prīmīs culīna videnda ut sit admōta, quod ibi hieme antelūcānīs temporibus aliquot rēs cōnficiuntur, cibus parātur ac capitur",
+      "the kitchen first: on winter mornings before light the jobs are done there and food is made and eaten",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mane"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-16-6",
+     "cite": "RR I 16, 6",
+     "cells": [
+      "RR",
+      "I 16, 6",
+      "ut quercus, sīc jūgulandēs magnae et crēbrae fīnitimae fundī ōram faciunt sterilem",
+      "big walnut trees, like oaks, make the ground next to them barren — true: walnut roots and leaves give off juglone, which stunts other plants (*jūgulandēs*, so all three texts, for *jūglandēs*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Calendārium rūsticum (RR I 29–54)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-i-29-1",
+     "cite": "RR I 29, 1",
+     "cells": [
+      "RR",
+      "I 29, 1",
+      "sēmināria omne genus ut serantur, putārī arbusta, stercorārī in prātīs",
+      "February–March: sow every kind of seed-bed, prune the trees, manure the meadows (OGL: a gap after *putārī*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-i-30",
+     "cite": "RR I 30",
+     "cells": [
+      "RR",
+      "I 30",
+      "segetēs runcārī, id est herbam ē segetibus expūrgārī",
+      "March–April: weeding, \"cleaning the weeds out of the crop\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-31-4",
+     "cite": "RR I 31, 4",
+     "cells": [
+      "RR",
+      "I 31, 4",
+      "is est cōliculus vīteus intortus, ut cincinnus",
+      "a vine tendril is a twisted shoot, like a curl of hair",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-31-5",
+     "cite": "RR I 31, 5",
+     "cells": [
+      "RR",
+      "I 31, 5",
+      "in pōma, quae īnsita erunt, siccitātibus aquam addī cotīdiē vesperī",
+      "in a dry spell water the grafted fruit trees every evening",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-34-1",
+     "cite": "RR I 34, 1",
+     "cells": [
+      "RR",
+      "I 34, 1",
+      "fabam optimē serī in vergiliārum occāsū",
+      "sow beans best when the Pleiades set (early November)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-34-2",
+     "cite": "RR I 34, 2",
+     "cells": [
+      "RR",
+      "I 34, 2",
+      "ūvās autem legere et vindēmiam facere inter aequinoctium autumnāle et vergiliārum occāsum; dein vītēs putāre incipere et prōpāgāre et serere pōma",
+      "grape harvest between the equinox and the Pleiades' setting; then prune, layer the vines, and plant fruit trees",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-i-35-1",
+     "cite": "RR I 35, 1",
+     "cells": [
+      "RR",
+      "I 35, 1",
+      "serere līlium et crocum",
+      "November: plant lilies and crocuses",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-37-2",
+     "cite": "RR I 37, 2",
+     "cells": [
+      "RR",
+      "I 37, 2",
+      "ego istaec, inquit Agrasius, nōn sōlum in ovibus tondendīs, sed in meō capillō ā patre acceptum servō, nī crēscente lūnā tondēns calvos fīam",
+      "\"I keep that rule from my father not just for shearing sheep but for my own hair — or I'd go bald having it cut with the moon waxing\" — the haircut joke",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-i-37-4",
+     "cite": "RR I 37, 4",
+     "cells": [
+      "RR",
+      "I 37, 4",
+      "prīmō praeparandum, secundō serendum, tertiō nūtrīcandum, quārtō legendum, quīntō condendum, sextō prōmendum",
+      "the six steps: prepare, sow, tend, pick, store, bring out — the garden year on six fingers",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-i-41-4",
+     "cite": "RR I 41, 4",
+     "cells": [
+      "RR",
+      "I 41, 4",
+      "fīcī enim sēmen nātūrāle intus in eā fīcō, quam edimus, quae sunt minūta grāna",
+      "the fig's seeds are the tiny grains inside the fig we eat — cut one and look",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-44-4",
+     "cite": "RR I 44, 4",
+     "cells": [
+      "RR",
+      "I 44, 4",
+      "sī flōrem acerbumve pirum aliudve quid dēcerpseris, in eōdem locō eōdem annō nihil renāscitur",
+      "pick a blossom or an unripe pear and nothing grows back there that year — don't pick the flowers off the apple tree",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-i-48-2",
+     "cite": "RR I 48, 2",
+     "cells": [
+      "RR",
+      "I 48, 2",
+      "spīca autem, quam rūsticī, ut accēpērunt antīquitus, vocant specam, ā spē vidētur nōmināta; eam enim quod spērant fore, serunt",
+      "the ear of grain from \"hope\", because we sow what we hope will be — folk etymology (*spīca* \"spike\", cf. *spīna*), and a lovely one",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-54-2",
+     "cite": "RR I 54, 2",
+     "cells": [
+      "RR",
+      "I 54, 2",
+      "in vindēmiā dīligentis ūva nōn sōlum legitur sed etiam ēligitur; legitur ad bibendum, ēligitur ad edendum",
+      "at the vintage grapes are picked and picked out: picked for drinking, picked out for eating",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber II — dē pecore (in Ēpīrō)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-ii-praef-1",
+     "cite": "RR II praef. 1",
+     "cells": [
+      "RR",
+      "II praef. 1",
+      "annum ita dīvīsērunt, ut nōnīs modo diēbus urbānās rēs ūsurpārent, reliquīs septem ut rūra colerent",
+      "our ancestors spent every ninth day (market day) on town business, the other seven on the farm: for anyone who goes into town once a week",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-1-2",
+     "cite": "RR II 1, 2",
+     "cells": [
+      "RR",
+      "II 1, 2",
+      "nēmō enim omnia potest scīre",
+      "\"nobody can know everything\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-ii-1-3",
+     "cite": "RR II 1, 3",
+     "cells": [
+      "RR",
+      "II 1, 3",
+      "nōn omnēs quī habent citharam sunt citharoedī",
+      "\"not everyone who owns a lyre is a lyre-player\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-ii-1-7",
+     "cite": "RR II 1, 7",
+     "cells": [
+      "RR",
+      "II 1, 7",
+      "vōx eārum nōn mē, sed bē sonāre vidētur",
+      "\"their voice sounds not *mē* but *bē*\" — hence *bālāre*; right (imitative). The Loeb text (Hooper–Ash) prints the two syllables in Greek letters",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-ii-1-9",
+     "cite": "RR II 1, 9",
+     "cells": [
+      "RR",
+      "II 1, 9",
+      "quis Faustulum nescit pāstōrem fuisse nūtrīcium, quī Rōmulum et Remum ēducāvit?",
+      "\"who doesn't know Faustulus was the shepherd who raised Romulus and Remus?\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-ii-1-10",
+     "cite": "RR II 1, 10",
+     "cells": [
+      "RR",
+      "II 1, 10",
+      "nōmina multa habēmus ab utrōque pecore, ā majōre et ā minōre — ā minōre Porcius, Ovinius, Caprilius; sīc ā majōre Equitius, Taurius, Asinius",
+      "many Roman family names come from animals: Pig, Sheep, Goat, Horse, Bull, Donkey",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-1-19",
+     "cite": "RR II 1, 19",
+     "cells": [
+      "RR",
+      "II 1, 19",
+      "in Lūsitāniā ad ōceanum in eā regiōne, ubi est oppidum Olisīpō, monte Tagrō quaedam ē ventō concipiunt certō tempore equae",
+      "near Lisbon, they said, mares conceived from the wind — a famous ancient tale (Pliny repeats it), not true (OGL: *Olisippō*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-3-1",
+     "cite": "RR II 3, 1",
+     "cells": [
+      "RR",
+      "II 3, 1",
+      "cui Cossinius: quoniam satis bālāstī, inquit, ō Faustule noster",
+      "\"since you've bleated enough, our Faustulus\" — the teasing after the sheep-talk",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-ii-4-1",
+     "cite": "RR II 4, 1",
+     "cells": [
+      "RR",
+      "II 4, 1",
+      "tametsī Scrōfam potissimum dē eā rē dīcere oportēre cognōmen ejus significat",
+      "\"though Scrofa's name says he should be the one to talk about pigs\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-4-1-2",
+     "cite": "RR II 4, 1–2",
+     "cells": [
+      "RR",
+      "II 4, 1–2",
+      "avus meus prīmum appellātus est Scrōfa … dīxit celeriter sē illōs, ut scrōfa porcōs, disjectūrum",
+      "\"my grandfather was the first Scrofa: he told the soldiers he'd scatter the enemy as a sow scatters piglets\" — a family name and its story",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-4-12",
+     "cite": "RR II 4, 12",
+     "cells": [
+      "RR",
+      "II 4, 12",
+      "ut in ejus corpore sōrex exēsā carne nīdum fēcisset et peperisset mūrēs",
+      "an Arcadian sow so fat a shrew ate a hole in her, made a nest, and had babies there — a tall tale",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-4-17",
+     "cite": "RR II 4, 17",
+     "cells": [
+      "RR",
+      "II 4, 17",
+      "lactantēs dīcuntur nefrendēs ab eō, quod nōndum fabam frendere possunt, id est frangere",
+      "suckling piglets are \"non-crunchers\": they can't yet crunch beans — right",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-4-18",
+     "cite": "RR II 4, 18",
+     "cells": [
+      "RR",
+      "II 4, 18",
+      "sūs Aenēae Lāvīnī trīgintā porcōs peperit albōs",
+      "Aeneas' sow had thirty white piglets at Lavinium",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-ii-4-20",
+     "cite": "RR II 4, 20",
+     "cells": [
+      "RR",
+      "II 4, 20",
+      "subulcus dēbet cōnsuēfacere, omnia ut faciant ad būcinam",
+      "the swineherd trains the pigs to do everything at the horn — come when called",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-5-2",
+     "cite": "RR II 5, 2",
+     "cells": [
+      "RR",
+      "II 5, 2",
+      "in quō quidem, inquit Vaccius, meae partēs, quoniam bovēs ibi … — vidē quid agās, inquam, Vaccī",
+      "\"this part is mine,\" says Vaccius, \"since cows come next\" — \"mind what you're doing, Vaccius!\" — the cow name joke",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-5-3",
+     "cite": "RR II 5, 3",
+     "cells": [
+      "RR",
+      "II 5, 3",
+      "Graecia enim antīqua, ut scrībit Tīmaeus, taurōs vocābat italōs, ā quōrum multitūdine et pulchritūdine et fētū vitulōrum Ītaliam dīxērunt",
+      "Italy was \"calf-land\" from its fine cattle — supported by Oscan *Víteliú* \"Italy\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-5-11",
+     "cite": "RR II 5, 11",
+     "cells": [
+      "RR",
+      "II 5, 11",
+      "hieme cum hībernant secundum mare, aestū abiguntur in montēs frondōsōs",
+      "cattle winter by the sea and are driven to leafy mountains in summer — transhumance, still done today",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-9-2",
+     "cite": "RR II 9, 2",
+     "cells": [
+      "RR",
+      "II 9, 2",
+      "cum sciam mūlōrum gregem, cum pāscerētur et eō vēnisset lupus, ultrō mūlōs circumflūxisse et ungulīs caedendō eum occīdisse",
+      "a herd of mules surrounded a wolf and kicked it to death",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-9-4",
+     "cite": "RR II 9, 4",
+     "cells": [
+      "RR",
+      "II 9, 4",
+      "colōre potissimum albō, quod in tenebrīs facilius agnōscuntur, speciē leōnīnā",
+      "the sheepdog should be white, to be seen in the dark, and look like a lion",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-ii-9-6",
+     "cite": "RR II 9, 6",
+     "cells": [
+      "RR",
+      "II 9, 6",
+      "diēbus paucīs posteā canēs suā sponte … sibi ex agrīs cibāria praebuērunt atque in Umbriam ad pāstōrēs rediērunt",
+      "the dogs fed themselves off the fields and walked many days home to their shepherds",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-11-4",
+     "cite": "RR II 11, 4",
+     "cells": [
+      "RR",
+      "II 11, 4",
+      "aliī prō coāgulō addunt dē fīcī rāmō lac et acētum",
+      "some use fig-sap and vinegar instead of rennet — true: fig latex curdles milk",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-ii-11-10",
+     "cite": "RR II 11, 10",
+     "cells": [
+      "RR",
+      "II 11, 10",
+      "ōlim tōnsōrēs nōn fuisse adsignificant antīquōrum statuae, quod plēraeque habent capillum et barbam magnam",
+      "the old statues show there were once no barbers: long hair and big beards — before a haircut",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "fabulae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Liber III — in vīllā pūblicā: aviāria, leporāria, apēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-iii-1-10",
+     "cite": "RR III 1, 10",
+     "cells": [
+      "RR",
+      "III 1, 10",
+      "cum enim vīllam habērēs opere tēctōriō et intestīnō ac pavīmentīs nōbilibus lithostrōtīs spectandam",
+      "\"your villa was a sight, with its plaster, woodwork, and fine mosaic floors\"",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-2-2",
+     "cite": "RR III 2, 2",
+     "cells": [
+      "RR",
+      "III 2, 2",
+      "Axius Appiō subrīdēns, recipis nōs, inquit, in tuum ornithōna, ubi sedēs inter avēs?",
+      "\"will you take us into your aviary, where you sit among birds?\" — Appius was sitting with Merula (Blackbird), Pāvō (Peacock), Pīca (Magpie), and Passer (Sparrow)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-2-3",
+     "cite": "RR III 2, 3",
+     "cells": [
+      "RR",
+      "III 2, 3",
+      "ego vērō, inquit, tē praesertim, quojus avēs hospitālēs etiam nunc ructor",
+      "\"you especially — I'm still burping up the birds you served me\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-2-11",
+     "cite": "RR III 2, 11",
+     "cells": [
+      "RR",
+      "III 2, 11",
+      "quid enim rēfert, utrum propter ovēs, an propter avēs frūctūs capiās?",
+      "\"what does it matter whether you make your profit from sheep (*ovēs*) or from birds (*avēs*)?\" — the wordplay",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-2-15-16",
+     "cite": "RR III 2, 15–16",
+     "cells": [
+      "RR",
+      "III 2, 15–16",
+      "sexāgintā, inquit Axius, sexāgintā, sexāgintā? dērīdēs. — sexāgintā, inquam",
+      "\"sixty? sixty thousand? you're joking!\" — \"sixty,\" I said",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-iii-2-18",
+     "cite": "RR III 2, 18",
+     "cells": [
+      "RR",
+      "III 2, 18",
+      "Merula mī, inquit, recipe mē quaesō discipulum vīllāticae pāstiōnis. ille: quīn simul ac prōmīseris minerval, incipiam",
+      "\"Merula, take me on as a pupil\" — \"the moment you promise my school-fee, I'll start\" (OGL: *quī*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-iii-4-3",
+     "cite": "RR III 4, 3",
+     "cells": [
+      "RR",
+      "III 4, 3",
+      "nōn tantum in eō oculōs dēlectant intrā fenestrās avēs volitantēs, quantum offendit quod aliēnus odor opplet nārēs",
+      "Lucullus dined inside his aviary: the birds pleased the eyes less than the smell offended the nose",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-5-9",
+     "cite": "RR III 5, 9",
+     "cells": [
+      "RR",
+      "III 5, 9",
+      "cum habeam sub oppidō Casīnō flūmen, quod per vīllam fluat, liquidum et altum marginibus lapideīs",
+      "Varro's own villa at Casinum, with a clear deep stream between stone banks running through it",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-5-11",
+     "cite": "RR III 5, 11",
+     "cells": [
+      "RR",
+      "III 5, 11",
+      "hae sunt avibus omnigenus opplētae, quibus cibus ministrātur per rētem et aqua rīvolō tenuī affluit",
+      "the colonnades are full of every kind of bird, fed through the netting, with a little stream for water — the bird-feeder (OGL: *adfluit*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-5-15",
+     "cite": "RR III 5, 15",
+     "cells": [
+      "RR",
+      "III 5, 15",
+      "haec ab ūnō puerō, quī ministrat, ita vertitur, ut omnia ūnā pōnantur et ad bibendum et ad edendum",
+      "one boy turns the round table, so food and drink come round to every guest — the revolving table",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-5-16",
+     "cite": "RR III 5, 16",
+     "cells": [
+      "RR",
+      "III 5, 16",
+      "prōdeunt anatēs in stāgnum ac nant … ac pisciculī ultrō ac citrō commētant",
+      "the ducks come out into the pond and swim, and little fish dart back and forth",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-iii-5-17",
+     "cite": "RR III 5, 17",
+     "cells": [
+      "RR",
+      "III 5, 17",
+      "intrīnsecus sub tholō stēlla lūcifer interdiū, noctū hesperus, ita circumeunt … ut indicent, quot sint hōrae",
+      "inside the dome the morning star by day and the evening star by night go round and tell the hours",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-6-1",
+     "cite": "RR III 6, 1",
+     "cells": [
+      "RR",
+      "III 6, 1",
+      "dē pāvōnibus, inquit, līberē licet dīcās, quoniam discessit Fircellius",
+      "\"you can speak freely about peacocks now Mr Peacock (Pāvō) has left\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-7-4",
+     "cite": "RR III 7, 4",
+     "cells": [
+      "RR",
+      "III 7, 4",
+      "nihil enim timidius columbā",
+      "nothing is more timid than a dove",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-iii-7-7",
+     "cite": "RR III 7, 7",
+     "cells": [
+      "RR",
+      "III 7, 7",
+      "quod multī in theātrō ē sinū missās faciunt, atque ad locum redeunt",
+      "people let pigeons go from their laps in the theatre, and they fly home — homing pigeons",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-9-7",
+     "cite": "RR III 9, 7",
+     "cells": [
+      "RR",
+      "III 9, 7",
+      "in quō diurnō tempore esse possint atque in pulvere volūtārī",
+      "a yard where the hens can be in the daytime and roll in the dust — dust-baths",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-9-11",
+     "cite": "RR III 9, 11",
+     "cells": [
+      "RR",
+      "III 9, 11",
+      "sī dēmīseris in aquam, quod ināne natet, plēnum dēsīdit",
+      "put eggs in water: the empty one floats, the full one sinks — a real test for freshness",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-iii-10-3",
+     "cite": "RR III 10, 3",
+     "cells": [
+      "RR",
+      "III 10, 3",
+      "notandum eārum ōva aliquō signō, quod aliēna nōn excūdunt",
+      "mark each goose's eggs, because they won't hatch other geese's",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-10-7",
+     "cite": "RR III 10, 7",
+     "cells": [
+      "RR",
+      "III 10, 7",
+      "quod amant locum pūrum neque ipsī ūllum, ubi fuērunt, relincunt pūrum",
+      "\"they love a clean place, and leave no place clean where they've been\": said of geese, and true of any small child",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-iii-12-6",
+     "cite": "RR III 12, 6",
+     "cells": [
+      "RR",
+      "III 12, 6",
+      "cunīculī dictī ab eō, quod sub terrā cunīculōs ipsī facere solent, ubi lateant in agrīs",
+      "rabbits are named for the tunnels they dig — the other way round: the tunnel is named after the rabbit, an Iberian word (the rabbits of Spain and Portugal)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-13-3",
+     "cite": "RR III 13, 3",
+     "cells": [
+      "RR",
+      "III 13, 3",
+      "būcinā īnflāvit, ut tanta circumflūxerit nōs cervōrum aprōrum et cēterārum quadripedum multitūdō",
+      "Hortensius' \"Orpheus\" blew a horn, and such a crowd of deer, boar, and other animals came streaming round the diners",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-14-1",
+     "cite": "RR III 14, 1",
+     "cells": [
+      "RR",
+      "III 14, 1",
+      "nē, quās ibi posuerīs ad partum, nōn līberōs eārum, sed ipsās quaerās",
+      "fence the snails in with water, or you'll be looking not for their babies but for the snails themselves",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-14-2",
+     "cite": "RR III 14, 2",
+     "cells": [
+      "RR",
+      "III 14, 2",
+      "aquā, inquam, fīniendae, nē fugitīvārius sit parandus",
+      "\"with water, I said, or you'll need a runaway-catcher\" — for snails (OGL: in § 1)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-15-2",
+     "cite": "RR III 15, 2",
+     "cells": [
+      "RR",
+      "III 15, 2",
+      "in hoc dōlium addunt glandem aut nucēs jūglandēs aut castaneam",
+      "into the jar they put acorns, walnuts, or chestnuts for the dormice",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-16-2",
+     "cite": "RR III 16, 2",
+     "cells": [
+      "RR",
+      "III 16, 2",
+      "nam cum pauper cum duōbus frātribus et duābus sorōribus essem relictus",
+      "\"I was left poor, with two brothers and two sisters\" — Appius' family",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-16-4",
+     "cite": "RR III 16, 4",
+     "cells": [
+      "RR",
+      "III 16, 4",
+      "apēs nōn sunt sōlitāriā nātūrā, ut aquilae, sed ut hominēs",
+      "bees are not loners like eagles, but live together like people",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-iii-16-5",
+     "cite": "RR III 16, 5",
+     "cells": [
+      "RR",
+      "III 16, 5",
+      "nōn in favō sex angulīs cella, totidem quot habet ipsa pedēs?",
+      "\"doesn't each cell in the comb have six corners, as many as the bee has legs?\" — count them; his next reason, that the hexagon holds the most room, is right",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-iii-16-6",
+     "cite": "RR III 16, 6",
+     "cells": [
+      "RR",
+      "III 16, 6",
+      "itaque iīs ūnctus quī accessit, pungunt, nōn, ut muscae, ligurriunt",
+      "if you come near them wearing scent, they sting; they don't lick at things like flies",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-16-8",
+     "cite": "RR III 16, 8",
+     "cells": [
+      "RR",
+      "III 16, 8",
+      "itaque īnsectantēs ab sē ējiciunt fūcōs, quod hī neque adjuvant et mel cōnsūmunt",
+      "they chase out the drones, who don't help and eat the honey — true (in autumn); Varro's \"king\" bee is really a queen",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-16-9",
+     "cite": "RR III 16, 9",
+     "cells": [
+      "RR",
+      "III 16, 9",
+      "nunc cursū lampada tibe trādō",
+      "\"now I hand you the torch, as in the relay race\" — your turn",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-iii-16-27",
+     "cite": "RR III 16, 27",
+     "cells": [
+      "RR",
+      "III 16, 27",
+      "in quā aquā jaceant testae aut lapillī, ita ut exstent paulum, ubi adsīdere et bibere possint",
+      "put bits of pot or pebbles in their water, sticking up a little, so they can perch and drink — a bee bath for the garden, still the advice",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-16-30",
+     "cite": "RR III 16, 30",
+     "cells": [
+      "RR",
+      "III 16, 30",
+      "cōnsonant vehementer, proinde ut mīlitēs faciunt, cum castra movent",
+      "before swarming they hum loudly, like soldiers breaking camp",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-16-35",
+     "cite": "RR III 16, 35",
+     "cells": [
+      "RR",
+      "III 16, 35",
+      "quae crēbrius inter sē pugnābunt, aspargī eās oportet aquā mulsā. quō factō nōn modo dēsistunt pugnā, sed etiam conferciunt sē lingentēs",
+      "if they keep fighting, sprinkle them with honey-water: they stop and huddle together licking each other (LL: *pugnābant*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-16-38",
+     "cite": "RR III 16, 38",
+     "cells": [
+      "RR",
+      "III 16, 38",
+      "quae enim sīc concaluērunt, restituunt sē ac revīvēscunt",
+      "bees chilled by rain, warmed in a pot, recover and come back to life — true",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iii-17-1",
+     "cite": "RR III 17, 1",
+     "cells": [
+      "RR",
+      "III 17, 1",
+      "sī vultis, inquit, ancorās tollere",
+      "\"if you want to weigh anchor\" — \"shall we go?\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-iii-17-10",
+     "cite": "RR III 17, 10",
+     "cells": [
+      "RR",
+      "III 17, 10",
+      "ille inde endo suam domum, nōs nostram",
+      "\"then he went off home, and we to ours\" — the end of the day (LL: *illī*)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "vesper"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "md": "# (c) Fragmenta"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gell-xiii-11-1",
+     "cite": "Gell. XIII 11, 1",
+     "cells": [
+      "Gell.",
+      "XIII 11, 1",
+      "liber est M. Varrōnis ex Satiris Menippēīs, quī īnscrībitur Nescīs quid vesper sērus vehat",
+      "the satire \"You don't know what the late evening may bring\" — the title as a proverb, at the end of the day",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xiii-11-3",
+     "cite": "Gell. XIII 11, 3",
+     "cells": [
+      "Gell.",
+      "XIII 11, 3",
+      "nam multōs, inquit, esse nōn convenit, quod turba plērumque est turbulenta",
+      "\"too many guests is wrong: a crowd is usually rowdy\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xiii-11-3--2",
+     "cite": "Gell. XIII 11, 3",
+     "cells": [
+      "Gell.",
+      "XIII 11, 3",
+      "sī bellī homunculī collēctī sunt, sī ēlēctus locus, sī tempus lēctum, sī apparātus nōn neglēctus",
+      "a dinner is perfect if the people are nice, the place well chosen, the time well picked, and the preparations not neglected",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xiii-11-3--3",
+     "cite": "Gell. XIII 11, 3",
+     "cells": [
+      "Gell.",
+      "XIII 11, 3",
+      "nec loquācēs autem, inquit, convīvās nec mūtōs legere oportet",
+      "choose guests who are neither chatterboxes nor silent",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xv-19-2",
+     "cite": "Gell. XV 19, 2",
+     "cells": [
+      "Gell.",
+      "XV 19, 2",
+      "sī, quantum operae sūmpsistī ut tuus pistor bonum faceret pānem, ejus duodecimam philosophiae dedissēs, ipse bonus jam prīdem essēs factus",
+      "\"if you'd given philosophy a twelfth of the trouble you took to get your baker to make good bread, you'd have been good yourself long ago\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-i-18-2",
+     "cite": "Gell. I 18, 2",
+     "cells": [
+      "Gell.",
+      "I 18, 2",
+      "nōn leporem dīcimus, ut ait, quod est levipēs, sed quod est vocābulum antīcum Graecum",
+      "Varro correcting Aelius: *lepus* is not \"light-foot\" but an old Greek word — partly right: not \"light-foot\", but not Greek either; *lepus* is a pre-Indo-European word, perhaps Iberian, that the Greeks of Marseille also had (cf. LL V 101)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "non-p-81-m",
+     "cite": "Nōn. p. 81 M",
+     "cells": [
+      "Nōn.",
+      "p. 81 M",
+      "cum cibum ac pōtiōnem būās ac pappās vocent, et mātrem mammam, patrem tatam",
+      "Varro's *Catus* on baby talk: children call food and drink *būa* and *pappa*, mother *mamma*, father *tata*",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mensa"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Notae"
+  },
+  {
+   "type": "prose",
+   "md": "**Varro's method in *Dē linguā Latīnā*.** He sets it out himself (V 7–8): there are four levels of explaining a word — the first, which even the common people reach (anyone sees where *arēnifodīnae* \"sand-pits\" comes from); the second, the old grammarians', who explain the poets' coinages; the third, philosophy's, which explains everyday words such as *oppidum, vīcus, via*; and the fourth, \"where the sanctuary is and the mysteries of the king\" (*ubi est adytum et initia rēgis*; Rem.: *aditus et initia rērum*). If he cannot reach that, he says, he will go for a likely opinion, as a doctor does with a patient. In practice he works by *dēclīnātiō*: a word is \"turned\" out of another by adding, dropping, or changing letters (VI 2), and, following Cosconius, he reckons that the whole vocabulary grows from about a thousand primary words (VI 36–37). He goes by subject: places and the things in them (V), times and actions (VI), the poets' words (VII), then three books against and for *analogia*, regularity in inflection (VIII–X). He often gives several explanations side by side and says which he prefers (*ego magis putō*, *ego arbitror*), and he admits loss: *vetustās quāsdam dēlēvit* (V 3). For a parent the method is the useful part: look at the word, look at the thing, find another word that sounds related, and ask whether the thing fits."
+  },
+  {
+   "type": "prose",
+   "md": "**How reliable the etymologies are.** Of the explanations in this collection roughly a third hold up by modern standards, a quarter are partly right (the right root for the wrong reason, or a real relation turned back to front, like *lacus/lacūna* or *cunīculus*), and the rest are folk etymology or unknowable. He is best where the evidence lies inside Latin and is recent: compounds (*jūglāns, vindēmia, merīdiēs, nōlō, recordārī*), derivatives (*cella < cēlō*, *mantēlium*, *manūbrium*, perhaps *lignum < legō*), dialect forms (Sabine *fircus* and *fēdus* for *hircus* and *haedus*, V 97), old inscriptions (the Praeneste sundial, VI 4), and customs he saw (*vellus*, the *Fontānālia*). He is worst with inherited words, since nobody before the nineteenth century knew that Latin, Greek, Sanskrit, Slavic, and Germanic come from one ancestor: he takes cognates for loans (*sūs* < ὗς, *domus* \"Greek\") and invents Latin sources for inherited words (*pater, canis, hiems*) or picks the wrong relative (*terra* from *terō* instead of the root of *torreō*, *lūna* from *sōla* instead of *lūceō*). That is where English helps a child: *night, wool, beaver* show what Varro could not see."
+  },
+  {
+   "type": "prose",
+   "md": "**The dialogue setting of *Rērum rūsticārum*.** Book I (to his wife Fundania) is set on the sowing holiday (*Sēmentīvae*) in the temple of Tellus, where Varro, his father-in-law Fundanius, the knight Agrius, the tax-farmer Agrasius, and two experts with farming names, Licinius Stolo (\"Sucker\") and Tremelius Scrofa (\"Sow\"), sit under a map of Italy painted on the wall, waiting for the temple-warden; it ends when the warden's freedman arrives in tears: his master has been stabbed in the street (I 69). Book II (to Turranius Niger) recalls talks among cattle and sheep owners in Epirus during the war against the pirates (67 BC), when Varro commanded a fleet: Scrofa, Atticus (Cicero's friend), Cossinius, Murrius from Reate, Vaccius (\"Cow\"), and the jovial late-comer, the senator Lucienus; it breaks up for a sacrifice. Book III (to his neighbour Pinnius) is set in the Villa Publica on the Campus Martius on election day for the aediles: Varro and the senator Axius join the augur Appius Claudius, who sits among men with bird names (Merula, Pavo, Pica, Passer, and Parra, who brings news). Between the talk of birds, hares, and bees the voters shout, a ballot-stuffer is caught, Pavo runs off, Appius is called away, and the book ends when their candidate is elected and everyone goes home. The jokes on names (Scrofa's grandfather, Vaccius' cows, the aviary of senators, Pavo's absence) are a model for teasing at the family table; the framing — a shout in the field, a messenger, *cum haec loquerēmur* — is a model for telling a story in Latin."
+  }
+ ]
+}

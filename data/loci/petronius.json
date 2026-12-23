@@ -1,0 +1,2243 @@
+{
+ "slug": "petronius",
+ "title": "Locī ex Petrōniō — Cēna Trimalchiōnis et sermō lībertōrum",
+ "rows": 130,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin. Cite as \"(Sat. 49, 1)\" = chapter, paragraph (paragraphs counted as the Latin Library text divides them; most chapters have one). *manus manum lavat* alone keeps the section number of the modern editions, 45, 13."
+  },
+  {
+   "type": "prose",
+   "md": "**Why the Cena is the kitchen-and-table text.** Nothing else in Latin spends fifty chapters at a dinner table. Petronius 26–78 gives the whole meal in order — hand-washing, *gustātiō* (olives, dormice, sausages on the grill), eggs, the zodiac dish, the boar, the pig stuffed with sausages, the *secundae mēnsae*, cakes and fruit, the bath — with the cook called in, dishes dropped, toasts, seconds offered, and Habinnas reciting a full menu from the dinner next door (66). Around the food sit the freedmen's speeches (41–46, 57–58, 61–63, 75–77): the only extended stretch of *spoken* sub-literary Latin in the classical corpus, dense with proverbs (*manus manum lavat*, *serva mē, servābō tē*, *quī asinum nōn potest, strātum caedit*), hyperbole (*piper, nōn homō*), and the vulgar forms that became Romance — *vīnus, caelus, fātus, balneus, lactem, mandūcāre, loquis* for *loqueris*. These are quoted as the text has them, with the classical form noted; they are the best evidence we have for how Latin sounded at an ordinary table."
+  },
+  {
+   "type": "prose",
+   "md": "Text checked phrase by phrase against the Latin Library (in the CLTK mirror); *u* normalised to *v*, macrons added (hidden quantities per Lewis). Where the Latin Library differs from the standard text, the variant is noted beside the English. The Latin Library's own spellings *tanquam*, *nunquam*, *quotīdiē* (beside *cotīdiē*), *ubicunque*, and *mehercules* are kept as printed. Genus: **cib.** food and kitchen; **prōv.** freedmen's proverbs and idiom; **form.** conversational formula; **narr.** narrative tag. ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ante Cēnam (1–26)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Genus",
+    "Sat.",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "form-7-1",
+     "cite": "Petr. Sat. 7, 1",
+     "cells": [
+      "form.",
+      "7, 1",
+      "rogō, māter, numquid scīs ubi ego habitem? — quidnī sciam?",
+      "lost and asking the way: \"ma'am, do you know where I live?\" — \"of course I do\" (the old vegetable-seller, who then leads him to a brothel)",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-16-1",
+     "cite": "Petr. Sat. 16, 1",
+     "cells": [
+      "form.",
+      "16, 1",
+      "aperī, jam sciēs",
+      "a knock at the door: \"open and you'll see\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-26-4",
+     "cite": "Petr. Sat. 26, 4",
+     "cells": [
+      "form.",
+      "26, 4",
+      "vōs nescītis hodiē apud quem fīat? Trimalchiō, lautissimus homō",
+      "\"don't you know whose house it is tonight?\" — substitute the host",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "mensa"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cēna: the house, the first courses (27–40)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Genus",
+    "Sat.",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "narr-27-2",
+     "cite": "Petr. Sat. 27, 2",
+     "cells": [
+      "narr.",
+      "27, 2",
+      "aquam poposcit ad manūs",
+      "\"asked for water for his hands\" — before eating",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cib-28-4",
+     "cite": "Petr. Sat. 28, 4",
+     "cells": [
+      "cib.",
+      "28, 4",
+      "in lance argenteā pīsum pūrgābat",
+      "the doorman shelling peas on a dish — kitchen prep",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "narr-29-1",
+     "cite": "Petr. Sat. 29, 1",
+     "cells": [
+      "narr.",
+      "29, 1",
+      "canis ingēns, catēnā vīnctus, in pariete erat pictus superque quadrātā litterā scrīptum CAVĒ CANEM",
+      "the painted dog on the wall; *cavē canem* on the gate",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-30-2",
+     "cite": "Petr. Sat. 30, 2",
+     "cells": [
+      "form.",
+      "30, 2",
+      "dextrō pede!",
+      "\"right foot first!\" — crossing the threshold",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "cib-31-3",
+     "cite": "Petr. Sat. 31, 3",
+     "cells": [
+      "cib.",
+      "31, 3",
+      "allāta est tamen gustātiō valdē lauta",
+      "\"the starters came — very fancy\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cib-31-3--2",
+     "cite": "Petr. Sat. 31, 3",
+     "cells": [
+      "cib.",
+      "31, 3",
+      "olīvās in alterā parte albās, in alterā nigrās",
+      "olives, green on one side, black on the other — the olive dish",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-31-3--3",
+     "cite": "Petr. Sat. 31, 3",
+     "cells": [
+      "cib.",
+      "31, 3",
+      "glīrēs melle ac papāvere sparsōs",
+      "dormice sprinkled with honey and poppy-seed — anything *melle sparsum*",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-31-3--4",
+     "cite": "Petr. Sat. 31, 3",
+     "cells": [
+      "cib.",
+      "31, 3",
+      "tomācula suprā crāticulam argenteam ferventia",
+      "sausages sizzling on the grill",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cib-31-3--5",
+     "cite": "Petr. Sat. 31, 3",
+     "cells": [
+      "cib.",
+      "31, 3",
+      "Syriaca prūna cum grānīs Pūnicī mālī",
+      "plums with pomegranate seeds — the fruit bowl",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-33-1",
+     "cite": "Petr. Sat. 33, 1",
+     "cells": [
+      "form.",
+      "33, 1",
+      "permittētis tamen fīnīrī lūsum",
+      "\"you'll let me finish the game\" — the child at play when dinner is called",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "cib-33-2",
+     "cite": "Petr. Sat. 33, 2",
+     "cells": [
+      "cib.",
+      "33, 2",
+      "gallīna erat lignea patentibus in orbem ālīs, quālēs esse solent quae incubant ōva",
+      "a wooden hen with wings spread as if sitting on eggs — toy hen, Easter",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-33-2--2",
+     "cite": "Petr. Sat. 33, 2",
+     "cells": [
+      "cib.",
+      "33, 2",
+      "timeō nē jam conceptī sint. temptēmus tamen, sī adhūc sorbilia sunt",
+      "the eggs: \"I fear they've started to hatch — let's see if they're still soft enough to suck\" — cracking eggs",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-33-2--3",
+     "cite": "Petr. Sat. 33, 2",
+     "cells": [
+      "cib.",
+      "33, 2",
+      "hīc nesciō quid bonī dēbet esse",
+      "\"there must be something good in here\" — opening a dish, unwrapping",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "form-34-1",
+     "cite": "Petr. Sat. 34, 1",
+     "cells": [
+      "form.",
+      "34, 1",
+      "sī quis nostrum iterum vellet mulsum sūmere",
+      "\"if anyone would like more mulsum\" — offering seconds",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "prov-34-2",
+     "cite": "Petr. Sat. 34, 2",
+     "cells": [
+      "prōv.",
+      "34, 2",
+      "aequum Mārs amat",
+      "\"fair's fair\" — Trimalchio's own proverb, for sharing out",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-34-4",
+     "cite": "Petr. Sat. 34, 4",
+     "cells": [
+      "prōv.",
+      "34, 4",
+      "ēheu nōs miserōs, quam tōtus homunciō nīl est! … ergō vīvāmus, dum licet esse bene",
+      "the silver skeleton: \"so let's live while we can\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cib-35-1",
+     "cite": "Petr. Sat. 35, 1",
+     "cells": [
+      "cib.",
+      "35, 1",
+      "super arietem cicer arietīnum, super taurum būbulae frustum … super libram statēram, in cujus alterā parte scriblīta erat, in alterā placenta",
+      "the zodiac dish: chickpeas on the Ram, beef on the Bull, a cheese-tart and a cake on the Scales",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-35-1--2",
+     "cite": "Petr. Sat. 35, 1",
+     "cells": [
+      "cib.",
+      "35, 1",
+      "super aquārium ānserem, super piscēs duōs mullōs",
+      "goose on Aquarius, two mullets on Pisces",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-35-1--3",
+     "cite": "Petr. Sat. 35, 1",
+     "cells": [
+      "cib.",
+      "35, 1",
+      "circumferēbat Aegyptius puer clībanō argenteō pānem",
+      "bread passed round in the bread-oven — the breadbasket",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-35-1",
+     "cite": "Petr. Sat. 35, 1",
+     "cells": [
+      "form.",
+      "35, 1",
+      "suādeō, cēnēmus; hoc est jūs cēnae",
+      "\"I suggest we eat — that's the rule (sauce) of dinner\" — pun on *jūs*",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cib-36-1",
+     "cite": "Petr. Sat. 36, 1",
+     "cells": [
+      "cib.",
+      "36, 1",
+      "altilia et sūmina leporemque in mediō pinnīs subōrnātum, ut Pēgasus vidērētur",
+      "fattened birds, sow's udder, and a hare with wings — \"Pegasus\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-36-1--2",
+     "cite": "Petr. Sat. 36, 1",
+     "cells": [
+      "cib.",
+      "36, 1",
+      "garum piperātum currēbat super piscēs",
+      "peppered fish-sauce running over the fish",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-36-1",
+     "cite": "Petr. Sat. 36, 1",
+     "cells": [
+      "form.",
+      "36, 1",
+      "Carpe! Carpe!",
+      "\"Carve!\" — Trimalchio to the carver named Carpus; the standing joke at the roast",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-37-1",
+     "cite": "Petr. Sat. 37, 1",
+     "cells": [
+      "form.",
+      "37, 1",
+      "familia vērō — babae babae!",
+      "\"wow!\" — the interjection",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-38-1",
+     "cite": "Petr. Sat. 38, 1",
+     "cells": [
+      "prōv.",
+      "38, 1",
+      "omnia domī nāscuntur: lāna, crēdrae, piper; lacte gallīnāceum sī quaesieris, inveniēs",
+      "everything home-grown — \"hen's milk, if you ask for it\" (vulgar *lacte* n. nom. = classical *lac*)",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "prov-38-1--2",
+     "cite": "Petr. Sat. 38, 1",
+     "cells": [
+      "prōv.",
+      "38, 1",
+      "sociōrum ōlla male fervet",
+      "\"the partners' pot boils badly\" — joint ventures go wrong",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "prov-38-1--3",
+     "cite": "Petr. Sat. 38, 1",
+     "cells": [
+      "prōv.",
+      "38, 1",
+      "phantasia, nōn homō",
+      "\"a dream, not a man\" — the pattern *X, nōn homō* (43 *discordia, nōn homō*; 44 *piper, nōn homō*)",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cib-39-1",
+     "cite": "Petr. Sat. 39, 1",
+     "cells": [
+      "cib.",
+      "39, 1",
+      "hoc vīnum vōs oportet suāve faciātis: piscēs natāre oportet",
+      "\"make this wine taste good — fish must swim\" — wine with fish",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-39-3",
+     "cite": "Petr. Sat. 39, 3",
+     "cells": [
+      "form.",
+      "39, 3",
+      "quid ergō est? oportet etiam inter cēnandum philologiam nōsse",
+      "\"well then — one must know one's philology even at dinner\" — for the classicist at table",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "narr-39-3",
+     "cite": "Petr. Sat. 39, 3",
+     "cells": [
+      "narr.",
+      "39, 3",
+      "caelus hic, in quō duodecim diī habitant, in totidem sē figūrās convertit, et modo fit ariēs",
+      "the sky turns into the twelve signs (vulgar *caelus* m. = classical *caelum*; cf. *cornum* for *cornū* in the same breath)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-39-3",
+     "cite": "Petr. Sat. 39, 3",
+     "cells": [
+      "cib.",
+      "39, 3",
+      "terra māter est in mediō quasi ōvum corrotundāta, et omnia bona in sē habet tanquam favus",
+      "earth round like an egg, full of good things like a honeycomb — the egg, the honeycomb",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-40-1",
+     "cite": "Petr. Sat. 40, 1",
+     "cells": [
+      "form.",
+      "40, 1",
+      "\"Sophōs!\" ūniversī clāmāmus",
+      "\"bravo!\" — applause (Greek σοφῶς)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "cib-40-1",
+     "cite": "Petr. Sat. 40, 1",
+     "cells": [
+      "cib.",
+      "40, 1",
+      "aper … pilleātus, ē cujus dentibus sportellae dēpendēbant duae palmulīs textae, altera caryātīs, altera thēbaicīs replēta",
+      "the boar in a freedman's cap, two baskets of dates hanging from its tusks (*caryātīs*, so in the Latin Library text, is the usual *caryōtīs*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-40-2",
+     "cite": "Petr. Sat. 40, 2",
+     "cells": [
+      "cib.",
+      "40, 2",
+      "ex cujus plāgā turdī ēvolāvērunt",
+      "thrushes flew out of the cut — the surprise inside",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "animalia"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cēna: the freedmen talk (41–46)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Genus",
+    "Sat.",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "prov-41-4",
+     "cite": "Petr. Sat. 41, 4",
+     "cells": [
+      "prōv.",
+      "41, 4",
+      "diēs nihil est. dum versās tē, nox fit",
+      "\"the day is nothing; turn round and it's night\" — a short winter day",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-41-4--2",
+     "cite": "Petr. Sat. 41, 4",
+     "cells": [
+      "prōv.",
+      "41, 4",
+      "nihil est melius quam dē cubiculō rēctā in trīclīnium īre",
+      "\"nothing beats going straight from bed to table\"",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-41-4--3",
+     "cite": "Petr. Sat. 41, 4",
+     "cells": [
+      "prōv.",
+      "41, 4",
+      "et mundum frīgus habuimus. vix mē balneus calfēcit",
+      "\"a proper cold snap; the bath barely warmed me\" (vulgar *balneus* m. = classical *balneum*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "prov-41-4--4",
+     "cite": "Petr. Sat. 41, 4",
+     "cells": [
+      "prōv.",
+      "41, 4",
+      "tamen calda pōtiō vestiārius est",
+      "\"a hot drink is as good as a coat\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-41-4--5",
+     "cite": "Petr. Sat. 41, 4",
+     "cells": [
+      "prōv.",
+      "41, 4",
+      "vīnus mihi in cerebrum abiit",
+      "\"the wine's gone to my head\" (vulgar *vīnus* m. = classical *vīnum*)",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "prov-42-1",
+     "cite": "Petr. Sat. 42, 1",
+     "cells": [
+      "prōv.",
+      "42, 1",
+      "ego nōn cotīdiē lavor; baliscus enim fullō est: aqua dentēs habet, et cor nostrum cotīdiē liquēscit",
+      "\"I don't bathe every day — water has teeth\" — the child who hates the bath (vulgar *baliscus* = *balneum*)",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "prov-42-1--2",
+     "cite": "Petr. Sat. 42, 1",
+     "cells": [
+      "prōv.",
+      "42, 1",
+      "malus fātus",
+      "bad luck (vulgar *fātus* m. = classical *fātum*; again 71, 1 and 77, 1)",
+      ""
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "prov-43-1",
+     "cite": "Petr. Sat. 43, 1",
+     "cells": [
+      "prōv.",
+      "43, 1",
+      "vīvōrum meminerīmus",
+      "\"let's think of the living\" — change the subject (again 75, 1)",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-43-1--2",
+     "cite": "Petr. Sat. 43, 1",
+     "cells": [
+      "prōv.",
+      "43, 1",
+      "amīcus amīcō, manū plēnā, ūnctā mēnsā",
+      "a friend to his friends, open-handed, a well-oiled table (again 44, 1)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "prov-44-1",
+     "cite": "Petr. Sat. 44, 1",
+     "cells": [
+      "prōv.",
+      "44, 1",
+      "nōn mehercules hodiē buccam pānis invenīre potuī",
+      "\"couldn't find a mouthful of bread today\" — the empty cupboard",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-44-1--2",
+     "cite": "Petr. Sat. 44, 1",
+     "cells": [
+      "prōv.",
+      "44, 1",
+      "serva mē, servābō tē",
+      "\"you scratch my back …\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-44-1--3",
+     "cite": "Petr. Sat. 44, 1",
+     "cells": [
+      "prōv.",
+      "44, 1",
+      "piper, nōn homō",
+      "\"pure pepper, that man\" — hot-tempered",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-44-1--4",
+     "cite": "Petr. Sat. 44, 1",
+     "cells": [
+      "prōv.",
+      "44, 1",
+      "domī leōnēs, forās vulpēs",
+      "lions at home, foxes outside",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-44-1--5",
+     "cite": "Petr. Sat. 44, 1",
+     "cells": [
+      "prōv.",
+      "44, 1",
+      "statim urceātim plovēbat … et omnēs rīdēbant ūdī tanquam mūrēs",
+      "\"it rained bucketfuls, and everyone laughed, wet as mice\" — caught in the rain (vulgar *plovēbat* = classical *pluēbat*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-45-1",
+     "cite": "Petr. Sat. 45, 1",
+     "cells": [
+      "form.",
+      "45, 1",
+      "ōrō tē, melius loquere",
+      "\"please, talk of nicer things\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-45-1",
+     "cite": "Petr. Sat. 45, 1",
+     "cells": [
+      "prōv.",
+      "45, 1",
+      "'modo sīc, modo sīc', inquit rūsticus: varium porcum perdiderat",
+      "\"'sometimes this way, sometimes that,' said the farmer who'd lost a spotted pig\" — ups and downs",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-45-1--2",
+     "cite": "Petr. Sat. 45, 1",
+     "cells": [
+      "prōv.",
+      "45, 1",
+      "quod hodiē nōn est, crās erit: sīc vīta trūditur",
+      "\"not today, then tomorrow — that's how life pushes on\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-45-1--3",
+     "cite": "Petr. Sat. 45, 1",
+     "cells": [
+      "prōv.",
+      "45, 1",
+      "nōn dēbēmus dēlicātī esse; ubīque medius caelus est",
+      "\"don't be fussy — the sky's the same everywhere\" (vulgar *caelus*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "prov-45-1--4",
+     "cite": "Petr. Sat. 45, 1",
+     "cells": [
+      "prōv.",
+      "45, 1",
+      "tū sī aliubi fueris, dīcēs hīc porcōs coctōs ambulāre",
+      "\"go anywhere else and you'll say roast pigs walk about here\" — home isn't so bad",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-45-1--5",
+     "cite": "Petr. Sat. 45, 1",
+     "cells": [
+      "prōv.",
+      "45, 1",
+      "quī asinum nōn potest, strātum caedit",
+      "\"who can't beat the donkey beats the saddle\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-45-13",
+     "cite": "Petr. Sat. 45, 13",
+     "cells": [
+      "prōv.",
+      "45, 13",
+      "manus manum lavat",
+      "one hand washes the other",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-46-1",
+     "cite": "Petr. Sat. 46, 1",
+     "cells": [
+      "prōv.",
+      "46, 1",
+      "quia tū, quī potes loquere, nōn loquis",
+      "\"you can talk and you won't\" — of a silent child (vulgar active *loquere, loquis* = classical *loquī, loqueris*)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-46-1",
+     "cite": "Petr. Sat. 46, 1",
+     "cells": [
+      "cib.",
+      "46, 1",
+      "inveniēmus quod mandūcēmus, pullum, ōva: bellē erit",
+      "the invitation: \"we'll find something to eat — chicken, eggs — it'll be lovely\" (*mandūcāre*, the Romance \"eat\"; *bellē erit*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "narr-46-1",
+     "cite": "Petr. Sat. 46, 1",
+     "cells": [
+      "narr.",
+      "46, 1",
+      "jam tibi discipulus crēscit cicarō meus. jam quattuor partīs dīcit",
+      "\"my little lad's growing into a pupil — he can already divide by four\" — of a child's progress",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-46-1--2",
+     "cite": "Petr. Sat. 46, 1",
+     "cells": [
+      "prōv.",
+      "46, 1",
+      "crēde mihi, quicquid discis, tibi discis",
+      "\"whatever you learn, you learn for yourself\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-46-1--3",
+     "cite": "Petr. Sat. 46, 1",
+     "cells": [
+      "prōv.",
+      "46, 1",
+      "litterae thēsaurum est, et artificium nunquam moritur",
+      "\"learning is a treasure, and a craft never dies\" (vulgar *thēsaurum* n. = classical *thēsaurus* m.)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cēna: the pig, the cook, Hermeros (47–60)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Genus",
+    "Sat.",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "form-47-1",
+     "cite": "Petr. Sat. 47, 1",
+     "cells": [
+      "form.",
+      "47, 1",
+      "ignōscite mihi, amīcī",
+      "\"forgive me, friends\" — coming back late to table",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "form-47-2",
+     "cite": "Petr. Sat. 47, 2",
+     "cells": [
+      "form.",
+      "47, 2",
+      "quem ex eīs vultis in cēnam statim fierī?",
+      "\"which one do you want for dinner?\" — choosing at the market",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-47-2--2",
+     "cite": "Petr. Sat. 47, 2",
+     "cells": [
+      "form.",
+      "47, 2",
+      "vidē ergō ut dīligenter pōnās",
+      "\"mind you serve it properly\" — to the cook",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-48-1",
+     "cite": "Petr. Sat. 48, 1",
+     "cells": [
+      "form.",
+      "48, 1",
+      "dīc ergō, sī mē amās",
+      "\"tell me, then, if you love me\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "cib-49-1",
+     "cite": "Petr. Sat. 49, 1",
+     "cells": [
+      "cib.",
+      "49, 1",
+      "quid? quid? porcus hic nōn est exinterātus? nōn mehercules est. vocā, vocā cocum in mediō",
+      "\"what? this pig's not been gutted! call the cook!\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-49-1--2",
+     "cite": "Petr. Sat. 49, 1",
+     "cells": [
+      "cib.",
+      "49, 1",
+      "sē oblītum esse exinterāre. — quid, oblītus?",
+      "\"he said he forgot to gut it\" — \"what, forgot?\" — the famous kitchen lapse",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-49-1--3",
+     "cite": "Petr. Sat. 49, 1",
+     "cells": [
+      "cib.",
+      "49, 1",
+      "putēs illum piper et cumīnum nōn conjēcisse!",
+      "\"as if he'd forgotten the pepper and cumin!\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-49-1",
+     "cite": "Petr. Sat. 49, 1",
+     "cells": [
+      "form.",
+      "49, 1",
+      "solet fierī. — rogāmus mittās. — posteā sī fēcerit, nēmō nostrum prō illō rogābit",
+      "\"it happens\" — \"let him off\" — \"next time, nobody will plead for him\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cib-49-1--4",
+     "cite": "Petr. Sat. 49, 1",
+     "cells": [
+      "cib.",
+      "49, 1",
+      "nec mora, ex plāgīs … tomācula cum botulīs effūsa sunt",
+      "sausages and black-puddings tumble out of the cuts — the stuffing",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-50-1",
+     "cite": "Petr. Sat. 50, 1",
+     "cells": [
+      "form.",
+      "50, 1",
+      "Gāiō fēlīciter!",
+      "\"good luck to Gaius!\" — the toast; substitute the name",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-50-1",
+     "cite": "Petr. Sat. 50, 1",
+     "cells": [
+      "prōv.",
+      "50, 1",
+      "ego mālō mihi vitrea, certē nōn olunt. quod sī nōn frangerentur, māllem mihi quam aurum",
+      "glass: no smell, and if it didn't break, better than gold — the broken glass",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-52-2",
+     "cite": "Petr. Sat. 52, 2",
+     "cells": [
+      "form.",
+      "52, 2",
+      "suādeō, ā tē impetrēs, nē sīs nūgāx",
+      "a boy drops a cup: \"get yourself to stop being so silly\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "prov-56",
+     "cite": "Petr. Sat. 56",
+     "cells": [
+      "prōv.",
+      "56",
+      "ubicunque dulce est, ibi et acidum inveniēs",
+      "\"wherever there's sweet, there's sour\" — why bees sting",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-57-2",
+     "cite": "Petr. Sat. 57, 2",
+     "cells": [
+      "prōv.",
+      "57, 2",
+      "quid nunc stupēs tanquam hircus in erviliā?",
+      "\"why stand gawping like a goat in a vetch-field?\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "narr-58-2-3",
+     "cite": "Petr. Sat. 58, 2–3",
+     "cells": [
+      "narr.",
+      "58, 2–3",
+      "quī dē nōbīs currit et dē locō nōn movētur? quī dē nōbīs crēscit et minor fit?",
+      "\"which of us runs and never leaves his place? which of us grows and gets smaller?\" — Hermeros' riddles, for a riddle game",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-58-3",
+     "cite": "Petr. Sat. 58, 3",
+     "cells": [
+      "prōv.",
+      "58, 3",
+      "sunt vestra salva? rēcta domum. cavē circumspiciās, cavē majōrem maledīcās",
+      "the old schoolmaster's rules: \"got your things? straight home; no dawdling; don't cheek your elders\" (vulgar acc. with *maledīcere*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-59-1",
+     "cite": "Petr. Sat. 59, 1",
+     "cells": [
+      "form.",
+      "59, 1",
+      "agite, scordaliās dē mediō. suāviter sit potius",
+      "\"come on, no more squabbling — let's be nice\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-59-1",
+     "cite": "Petr. Sat. 59, 1",
+     "cells": [
+      "prōv.",
+      "59, 1",
+      "sanguen illī fervet, tū melior estō",
+      "\"his blood's up; you be the better one\" (vulgar *sanguen* n. = classical *sanguis*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "narr-59-1",
+     "cite": "Petr. Sat. 59, 1",
+     "cells": [
+      "narr.",
+      "59, 1",
+      "et tū cum essēs cāpō, cocococo",
+      "\"you too, when you were a capon, went cocococo\" — the Latin chicken noise",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-60-3",
+     "cite": "Petr. Sat. 60, 3",
+     "cells": [
+      "form.",
+      "60, 3",
+      "diī propitiī",
+      "\"gods be kind\" — the grace",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "mensa"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cēna: the stories, Habinnas's menu (61–70)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Genus",
+    "Sat.",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "form-61-1",
+     "cite": "Petr. Sat. 61, 1",
+     "cells": [
+      "form.",
+      "61, 1",
+      "bonam mentem bonamque valētūdinem",
+      "the toast: good sense and good health (the Latin Library text spells it *valitūdinem*)",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-61-1--2",
+     "cite": "Petr. Sat. 61, 1",
+     "cells": [
+      "form.",
+      "61, 1",
+      "nesciō quid nunc tacēs nec muttīs",
+      "\"why so quiet — not a peep?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-62-1",
+     "cite": "Petr. Sat. 62, 1",
+     "cells": [
+      "form.",
+      "62, 1",
+      "nōlīte mē jocārī putāre",
+      "\"don't think I'm joking\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "form-63-1",
+     "cite": "Petr. Sat. 63, 1",
+     "cells": [
+      "form.",
+      "63, 1",
+      "asinus in tēgulīs",
+      "\"a donkey on the roof\" — \"you won't believe this\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-63-2",
+     "cite": "Petr. Sat. 63, 2",
+     "cells": [
+      "form.",
+      "63, 2",
+      "salvum sit, quod tangō!",
+      "\"touch wood!\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-65-2",
+     "cite": "Petr. Sat. 65, 2",
+     "cells": [
+      "form.",
+      "65, 2",
+      "omnia habuimus praeter tē; oculī enim meī hīc erant",
+      "\"we had everything but you\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-66-1",
+     "cite": "Petr. Sat. 66, 1",
+     "cells": [
+      "form.",
+      "66, 1",
+      "tamen quid habuistis in cēnā? — dīcam, sī potuerō; nam tam bonae memoriae sum, ut frequenter nōmen meum oblīvīscar",
+      "\"what did you have for dinner?\" — \"I'll tell you if I can; my memory's so good I often forget my own name\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-66-1",
+     "cite": "Petr. Sat. 66, 1",
+     "cells": [
+      "cib.",
+      "66, 1",
+      "habuimus tamen in prīmō porcum botulō corōnātum",
+      "first course: pork crowned with a ring of sausage",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-66-1--2",
+     "cite": "Petr. Sat. 66, 1",
+     "cells": [
+      "cib.",
+      "66, 1",
+      "bētam et pānem autopȳrum dē suō sibi, quem ego mālō quam candidum",
+      "beetroot and home-made wholemeal — \"which I prefer to white\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-66-1--3",
+     "cite": "Petr. Sat. 66, 1",
+     "cells": [
+      "cib.",
+      "66, 1",
+      "et vīrēs facit",
+      "\"it makes you strong\" — of brown bread",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "cib-66-1--4",
+     "cite": "Petr. Sat. 66, 1",
+     "cells": [
+      "cib.",
+      "66, 1",
+      "sequēns ferculum fuit sciribilīta frīgida et suprā mel caldum īnfūsum excellente Hispānum",
+      "\"next, a cold tart with hot Spanish honey poured over\" (Habinnas's *sciribilīta* = classical *scriblīta*, 35; vulgar abl. *excellente*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-66-1--5",
+     "cite": "Petr. Sat. 66, 1",
+     "cells": [
+      "cib.",
+      "66, 1",
+      "dē melle mē ūsque tetigī",
+      "\"I went to town on the honey\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-66-1--6",
+     "cite": "Petr. Sat. 66, 1",
+     "cells": [
+      "cib.",
+      "66, 1",
+      "circā cicer et lupīnum, calvae arbitrātū et māla singula",
+      "\"round the sides: chickpeas and lupins, nuts at will, an apple each\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-66-1--7",
+     "cite": "Petr. Sat. 66, 1",
+     "cells": [
+      "cib.",
+      "66, 1",
+      "ego tamen duo sustulī et ecce in mappā alligāta habeō; nam sī aliquid mūneris meō vernulae nōn tulerō, habēbō convīcium",
+      "\"I took two, and here they are tied in my napkin — if I bring nothing home for my little one I'll never hear the end of it\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "prov-66-1",
+     "cite": "Petr. Sat. 66, 1",
+     "cells": [
+      "prōv.",
+      "66, 1",
+      "sī ursus homunciōnem comēst, quantō magis homunciō dēbet ursum comēsse?",
+      "\"if a bear eats a man, all the more should a man eat a bear\" (vulgar *comēst* = *comēdit*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-66-1--8",
+     "cite": "Petr. Sat. 66, 1",
+     "cells": [
+      "cib.",
+      "66, 1",
+      "in summō habuimus cāseum mollem et sapam et cocleās singulās … et ōva pilleāta et rāpam et senāpe",
+      "\"last: soft cheese, must-syrup, a snail each, eggs in little caps, turnip, and mustard\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-66-1--9",
+     "cite": "Petr. Sat. 66, 1",
+     "cells": [
+      "cib.",
+      "66, 1",
+      "nam pernae missiōnem dedimus",
+      "\"we let the ham off\" — left untouched",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-67-1",
+     "cite": "Petr. Sat. 67, 1",
+     "cells": [
+      "form.",
+      "67, 1",
+      "Fortūnāta quārē nōn recumbit?",
+      "\"why isn't X sitting down?\" — the cook who won't sit",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "narr-67-1",
+     "cite": "Petr. Sat. 67, 1",
+     "cells": [
+      "narr.",
+      "67, 1",
+      "nisi argentum composuerit, nisi reliquiās puerīs dīvīserit, aquam in ōs suum nōn conjiciet",
+      "\"till the silver's put away and the leftovers shared out, she won't take a sip\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-67-1--2",
+     "cite": "Petr. Sat. 67, 1",
+     "cells": [
+      "form.",
+      "67, 1",
+      "est tē vidēre?",
+      "\"fancy seeing you!\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "form-68-1",
+     "cite": "Petr. Sat. 68, 1",
+     "cells": [
+      "form.",
+      "68, 1",
+      "sī quid bellī habēs, affer",
+      "\"if you've anything nice, bring it out\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-69-1",
+     "cite": "Petr. Sat. 69, 1",
+     "cells": [
+      "form.",
+      "69, 1",
+      "sed tacē, lingua, dabō pānem",
+      "\"hush, tongue, I'll give you bread\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-69-1--2",
+     "cite": "Petr. Sat. 69, 1",
+     "cells": [
+      "form.",
+      "69, 1",
+      "tantō melior",
+      "\"well done!\" — the praise word",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "cib-69-2",
+     "cite": "Petr. Sat. 69, 2",
+     "cells": [
+      "cib.",
+      "69, 2",
+      "turdī silīgineī ūvīs passīs nucibusque farsī",
+      "pastry thrushes stuffed with raisins and nuts",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-69-2--2",
+     "cite": "Petr. Sat. 69, 2",
+     "cells": [
+      "cib.",
+      "69, 2",
+      "Cydōnia etiam māla spīnīs cōnfīxa, ut echīnōs efficerent",
+      "quinces stuck with thorns to look like sea-urchins",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-69-2--3",
+     "cite": "Petr. Sat. 69, 2",
+     "cells": [
+      "cib.",
+      "69, 2",
+      "quicquid vidētis hīc positum, dē ūnō corpore est factum",
+      "\"everything you see here is made from one animal\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-70-1",
+     "cite": "Petr. Sat. 70, 1",
+     "cells": [
+      "cib.",
+      "70, 1",
+      "nōn potest esse pretiōsior homō. volueris, … dē lārdō palumbam, dē pernā turturem, dē colaepiō gallīnam",
+      "the cook: \"from bacon a dove, from ham a turtle-dove, from a knuckle a hen\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cēna: will, bath, the end (71–78)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Genus",
+    "Sat.",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "prov-71-1",
+     "cite": "Petr. Sat. 71, 1",
+     "cells": [
+      "prōv.",
+      "71, 1",
+      "amīcī, et servī hominēs sunt et aequē ūnum lactem bibērunt",
+      "\"servants are people too, and drank the same milk\" (vulgar *lactem* acc. = classical *lac*)",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-71-3",
+     "cite": "Petr. Sat. 71, 3",
+     "cells": [
+      "form.",
+      "71, 3",
+      "VALĒ ET TŪ",
+      "\"and farewell to you\" — the end of the epitaph; a sign-off",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "form-72-1",
+     "cite": "Petr. Sat. 72, 1",
+     "cells": [
+      "form.",
+      "72, 1",
+      "conjiciāmus nōs in balneum … nōn paenitēbit. sīc calet tanquam furnus",
+      "\"into the bath — you won't regret it; it's hot as an oven\" — bath time",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cib-74-1",
+     "cite": "Petr. Sat. 74, 1",
+     "cells": [
+      "cib.",
+      "74, 1",
+      "Fortūnāta molā buxeā piper trīvit",
+      "grinding pepper in a boxwood mill",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-74-2",
+     "cite": "Petr. Sat. 74, 2",
+     "cells": [
+      "form.",
+      "74, 2",
+      "quid vōs, adhūc nōn cēnāstis?",
+      "\"what, you haven't eaten yet?\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-75-1",
+     "cite": "Petr. Sat. 75, 1",
+     "cells": [
+      "prōv.",
+      "75, 1",
+      "nēmō nostrum nōn peccat. hominēs sumus, nōn deī",
+      "\"we all slip; we're human, not gods\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "form-75-1",
+     "cite": "Petr. Sat. 75, 1",
+     "cells": [
+      "form.",
+      "75, 1",
+      "vōs rogō, amīcī, ut vōbīs suāviter sit",
+      "\"enjoy yourselves, friends\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "prov-75-1--2",
+     "cite": "Petr. Sat. 75, 1",
+     "cells": [
+      "prōv.",
+      "75, 1",
+      "corcillum est quod hominēs facit, cētera quisquilia omnia",
+      "\"it's heart that makes a man; the rest is rubbish\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "narr-75-2",
+     "cite": "Petr. Sat. 75, 2",
+     "cells": [
+      "narr.",
+      "75, 2",
+      "tam magnus ex Asiā vēnī, quam hic candēlābrus est. ad summam, quotīdiē mē solēbam ad illum mētīrī",
+      "\"I was as tall as this lampstand; I measured myself against it every day\" — the height chart (vulgar *candēlābrus* m. = classical *candēlābrum*)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "prov-76-1",
+     "cite": "Petr. Sat. 76, 1",
+     "cells": [
+      "prōv.",
+      "76, 1",
+      "factum, nōn fābula",
+      "\"fact, not story\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-76-1",
+     "cite": "Petr. Sat. 76, 1",
+     "cells": [
+      "form.",
+      "76, 1",
+      "manum dē tabulā",
+      "\"hands off the slate\" — stop, that's enough",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-76-1--2",
+     "cite": "Petr. Sat. 76, 1",
+     "cells": [
+      "prōv.",
+      "76, 1",
+      "tantum quod mihi nōn dīxerat, quid prīdiē cēnāveram",
+      "\"he told me everything except what I'd had for dinner the day before\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "narr-77-1",
+     "cite": "Petr. Sat. 77, 1",
+     "cells": [
+      "narr.",
+      "77, 1",
+      "ut scītis, casula erat; nunc templum est",
+      "\"it was a hut, you know; now it's a temple\" — of a renovation",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "prov-77-1",
+     "cite": "Petr. Sat. 77, 1",
+     "cells": [
+      "prōv.",
+      "77, 1",
+      "quī fuit rāna, nunc est rēx",
+      "\"who was a frog is now a king\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "form-78-2",
+     "cite": "Petr. Sat. 78, 2",
+     "cells": [
+      "form.",
+      "78, 2",
+      "dīcite aliquid bellī",
+      "\"say something nice\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Post Cēnam (79–141)"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Genus",
+    "Sat.",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "form-92-1",
+     "cite": "Petr. Sat. 92, 1",
+     "cells": [
+      "form.",
+      "92, 1",
+      "quot estis?",
+      "\"how many of you?\" — at the door",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "form-117-2",
+     "cite": "Petr. Sat. 117, 2",
+     "cells": [
+      "form.",
+      "117, 2",
+      "quid vōs? jūmentum mē putātis esse …? hominis operās locāvī, nōn caballī",
+      "\"do you take me for a mule? I'm hired as a man, not a horse\" — carrying the bags, the piggyback",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cib-135-2",
+     "cite": "Petr. Sat. 135, 2",
+     "cells": [
+      "cib.",
+      "135, 2",
+      "cucumam ingentem focō apposuit",
+      "\"she put the big pot on the fire\"",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cib-135-2--2",
+     "cite": "Petr. Sat. 135, 2",
+     "cells": [
+      "cib.",
+      "135, 2",
+      "partem legūminis super mēnsam effūdit jussitque mē dīligenter pūrgāre",
+      "\"she poured the beans out on the table and told me to pick them over carefully\" — shelling beans with a child",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "form-137-1",
+     "cite": "Petr. Sat. 137, 1",
+     "cells": [
+      "form.",
+      "137, 1",
+      "rogō, nōlī clāmāre",
+      "\"please don't shout\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The fifteen most useful for daily family speech:"
+  },
+  {
+   "type": "prose",
+   "md": "1. suādeō, cēnēmus; hoc est jūs cēnae (Sat. 35, 1)\n2. hīc nesciō quid bonī dēbet esse (Sat. 33, 2)\n3. Carpe! Carpe! (Sat. 36, 1)\n4. quid? quid? porcus hic nōn est exinterātus? … vocā, vocā cocum (Sat. 49, 1)\n5. solet fierī. — rogāmus mittās (Sat. 49, 1)\n6. dextrō pede! (Sat. 30, 2)\n7. tantō melior (Sat. 69, 1)\n8. sī quid bellī habēs, affer (Sat. 68, 1)\n9. tacē, lingua, dabō pānem (Sat. 69, 1)\n10. manum dē tabulā (Sat. 76, 1)\n11. salvum sit, quod tangō! (Sat. 63, 2)\n12. est tē vidēre? (Sat. 67, 1)\n13. quid vōs, adhūc nōn cēnāstis? (Sat. 74, 2)\n14. manus manum lavat (Sat. 45, 13)\n15. nēmō nostrum nōn peccat. hominēs sumus, nōn deī (Sat. 75, 1)"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dē cibō"
+  },
+  {
+   "type": "prose",
+   "md": "- aquam poposcit ad manūs (Sat. 27, 2)\n- allāta est tamen gustātiō valdē lauta (Sat. 31, 3)\n- olīvās in alterā parte albās, in alterā nigrās (Sat. 31, 3)\n- glīrēs melle ac papāvere sparsōs (Sat. 31, 3)\n- tomācula suprā crāticulam argenteam ferventia (Sat. 31, 3)\n- temptēmus tamen, sī adhūc sorbilia sunt (Sat. 33, 2) — the eggs\n- hīc nesciō quid bonī dēbet esse (Sat. 33, 2)\n- circumferēbat Aegyptius puer clībanō argenteō pānem (Sat. 35, 1)\n- suādeō, cēnēmus; hoc est jūs cēnae (Sat. 35, 1)\n- lacte gallīnāceum sī quaesieris, inveniēs (Sat. 38, 1)\n- piscēs natāre oportet (Sat. 39, 1)\n- inveniēmus quod mandūcēmus, pullum, ōva: bellē erit (Sat. 46, 1)\n- quem ex eīs vultis in cēnam statim fierī? (Sat. 47, 2)\n- putēs illum piper et cumīnum nōn conjēcisse! (Sat. 49, 1)\n- tomācula cum botulīs effūsa sunt (Sat. 49, 1)\n- quid habuistis in cēnā? (Sat. 66, 1)\n- porcum botulō corōnātum … bētam et pānem autopȳrum dē suō sibi, quem ego mālō quam candidum (Sat. 66, 1)\n- sciribilīta frīgida et suprā mel caldum īnfūsum (Sat. 66, 1)\n- cicer et lupīnum, calvae arbitrātū et māla singula (Sat. 66, 1)\n- cāseum mollem et sapam et cocleās singulās … et ōva pilleāta et rāpam et senāpe (Sat. 66, 1)\n- turdī silīgineī ūvīs passīs nucibusque farsī (Sat. 69, 2)\n- Cydōnia etiam māla spīnīs cōnfīxa, ut echīnōs efficerent (Sat. 69, 2)\n- dē lārdō palumbam, dē pernā turturem, dē colaepiō gallīnam (Sat. 70, 1)\n- Fortūnāta molā buxeā piper trīvit (Sat. 74, 1)\n- partem legūminis super mēnsam effūdit jussitque mē dīligenter pūrgāre (Sat. 135, 2)"
+  }
+ ]
+}

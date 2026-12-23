@@ -1,0 +1,291 @@
+{
+ "groups": [
+  {
+   "latin": "Cōmoedia et rēs pūblica",
+   "english": "Comedy and the Republic",
+   "collections": [
+    {
+     "slug": "plautus",
+     "title": "Locī ex Plautō — sermō cotīdiānus ex cōmoediīs",
+     "rows": 136
+    },
+    {
+     "slug": "terentius",
+     "title": "Locī ex Terentiō — Latīnitās cotīdiāna ex sex cōmoediīs",
+     "rows": 130
+    },
+    {
+     "slug": "cato",
+     "title": "Locī ex Catōne — *Dē agrī cultūrā*: the kitchen, the garden, the building site",
+     "rows": 217
+    },
+    {
+     "slug": "varro",
+     "title": "Locī ex Varrōne — \"cūr hoc vocātur?\"",
+     "rows": 213
+    },
+    {
+     "slug": "cicero-epistulae",
+     "title": "Locī ex epistulīs Cicerōnis — sermō cotīdiānus et epistulāris",
+     "rows": 165
+    },
+    {
+     "slug": "cicero-philosophica",
+     "title": "Locī ex Cicerōnis philosophicīs — Catō major, Laelius, Dē officiīs, Tusculānae, Dē fīnibus",
+     "rows": 270
+    },
+    {
+     "slug": "catullus",
+     "title": "Locī ex Catullō — sermō cotīdiānus",
+     "rows": 102
+    },
+    {
+     "slug": "publilius",
+     "title": "Locī ex Pūbliliō Syrō — Sententiae",
+     "rows": 249
+    }
+   ]
+  },
+  {
+   "latin": "Aetās Augusta",
+   "english": "The Augustan age",
+   "collections": [
+    {
+     "slug": "vergilius-eclogae",
+     "title": "Locī ex Vergiliī Eclogīs",
+     "rows": 171
+    },
+    {
+     "slug": "vergilius",
+     "title": "Locī ex Vergiliō — sermō cotīdiānus ex Georgicīs, Aenēide, Morētō",
+     "rows": 244
+    },
+    {
+     "slug": "horatius",
+     "title": "Locī ex Horātiō — sermō cotīdiānus",
+     "rows": 144
+    },
+    {
+     "slug": "livius",
+     "title": "Locī ex Līviō — Ab urbe conditā",
+     "rows": 204
+    },
+    {
+     "slug": "ovidius",
+     "title": "Locī ex Ovidiō — Ars, Remedia, Metamorphōsēs, Fāstī, Tristia, Ex Pontō",
+     "rows": 230
+    }
+   ]
+  },
+  {
+   "latin": "Prīncipātus",
+   "english": "The Principate",
+   "collections": [
+    {
+     "slug": "phaedrus",
+     "title": "Locī ex Phaedrō — Fābulae Aesōpiae",
+     "rows": 210
+    },
+    {
+     "slug": "seneca-epistulae",
+     "title": "Locī ex Senecae Epistulīs mōrālibus ad Lūcīlium",
+     "rows": 210
+    },
+    {
+     "slug": "petronius",
+     "title": "Locī ex Petrōniō — Cēna Trimalchiōnis et sermō lībertōrum",
+     "rows": 130
+    },
+    {
+     "slug": "quintilianus",
+     "title": "Locī ex Quīntiliānō — Īnstitūtiō ōrātōria",
+     "rows": 217
+    },
+    {
+     "slug": "plinius",
+     "title": "Locī ex Plīniō — Epistulae et Nātūrālis Historia",
+     "rows": 221
+    },
+    {
+     "slug": "martialis",
+     "title": "Locī ex Mārtiāle — sermō cotīdiānus",
+     "rows": 148
+    },
+    {
+     "slug": "tacitus",
+     "title": "Locī ex Tacitō — Agricola, Germānia, Dialogus, Annālēs, Historiae",
+     "rows": 159
+    },
+    {
+     "slug": "gellius",
+     "title": "Locī ex Gelliō — Noctēs Atticae",
+     "rows": 191
+    }
+   ]
+  },
+  {
+   "latin": "Litterae Chrīstiānae",
+   "english": "Christian writers",
+   "collections": [
+    {
+     "slug": "vulgata",
+     "title": "Locī ex Vulgātā — sermō cotīdiānus ex Scrīptūrā",
+     "rows": 207
+    },
+    {
+     "slug": "prudentius",
+     "title": "Locī ex Prūdentiō — sermō cotīdiānus ex hymnīs",
+     "rows": 123
+    }
+   ]
+  },
+  {
+   "latin": "Colloquia scholastica",
+   "english": "School dialogues, 1500–1660",
+   "collections": [
+    {
+     "slug": "vives",
+     "title": "Locī ex Vīve — Linguae Latīnae exercitātiō",
+     "rows": 307
+    },
+    {
+     "slug": "erasmus",
+     "title": "Locī ex Erasmō — Colloquia familiāria",
+     "rows": 237
+    },
+    {
+     "slug": "schottenius",
+     "title": "Locī ex Schottenniō — Confabulātiōnēs tīrōnum litterāriōrum",
+     "rows": 254
+    },
+    {
+     "slug": "comenius",
+     "title": "Locī ex Comeniō — Orbis sēnsuālium pictus",
+     "rows": 250
+    }
+   ]
+  }
+ ],
+ "occasions": [
+  {
+   "id": "mane",
+   "latin": "Māne",
+   "english": "Morning and waking"
+  },
+  {
+   "id": "corpus",
+   "latin": "Corpus et cultus",
+   "english": "Washing, dressing, and the body"
+  },
+  {
+   "id": "mensa",
+   "latin": "Mēnsa",
+   "english": "Meals and the table"
+  },
+  {
+   "id": "culina",
+   "latin": "Culīna",
+   "english": "Kitchen and cooking"
+  },
+  {
+   "id": "domus",
+   "latin": "Domus",
+   "english": "House and housework"
+  },
+  {
+   "id": "aedificatio",
+   "latin": "Aedificātiō",
+   "english": "Building and tools"
+  },
+  {
+   "id": "hortus",
+   "latin": "Hortus et ager",
+   "english": "Garden and farm"
+  },
+  {
+   "id": "animalia",
+   "latin": "Animālia",
+   "english": "Animals"
+  },
+  {
+   "id": "caelum",
+   "latin": "Caelum et tempestās",
+   "english": "Weather, seasons, and the sky"
+  },
+  {
+   "id": "tempus",
+   "latin": "Tempus et numerī",
+   "english": "Time, days, and numbers"
+  },
+  {
+   "id": "ludus",
+   "latin": "Lūdus",
+   "english": "Play and games"
+  },
+  {
+   "id": "schola",
+   "latin": "Litterae et schola",
+   "english": "Learning, reading, and school"
+  },
+  {
+   "id": "iter",
+   "latin": "Iter",
+   "english": "Walks, travel, and the town"
+  },
+  {
+   "id": "salutatio",
+   "latin": "Salūtātiō",
+   "english": "Greetings, visits, and goodbyes"
+  },
+  {
+   "id": "sermo",
+   "latin": "Sermō",
+   "english": "Asking, answering, and everyday talk"
+  },
+  {
+   "id": "mores",
+   "latin": "Mōrēs",
+   "english": "Praise, scolding, and manners"
+  },
+  {
+   "id": "animus",
+   "latin": "Animus",
+   "english": "Feelings, comfort, and courage"
+  },
+  {
+   "id": "amicitia",
+   "latin": "Amor et amīcitia",
+   "english": "Love, family, and friendship"
+  },
+  {
+   "id": "valetudo",
+   "latin": "Valētūdō",
+   "english": "Health and illness"
+  },
+  {
+   "id": "negotium",
+   "latin": "Negōtium et pecūnia",
+   "english": "Work, money, and business"
+  },
+  {
+   "id": "vesper",
+   "latin": "Vesper et somnus",
+   "english": "Evening, bedtime, and sleep"
+  },
+  {
+   "id": "festa",
+   "latin": "Fēsta et precēs",
+   "english": "Feasts, prayer, and thanks"
+  },
+  {
+   "id": "fabulae",
+   "latin": "Fābulae et historiae",
+   "english": "Stories and history"
+  },
+  {
+   "id": "sententiae",
+   "latin": "Sententiae",
+   "english": "Sayings and proverbs"
+  }
+ ]
+}

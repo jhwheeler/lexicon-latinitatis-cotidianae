@@ -1,0 +1,3664 @@
+{
+ "slug": "seneca-epistulae",
+ "title": "Locī ex Senecae Epistulīs mōrālibus ad Lūcīlium",
+ "rows": 210,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, into a story you are telling, or into a diary. Cite as \"(Ep. 56, 1)\" — letter, section."
+  },
+  {
+   "type": "prose",
+   "md": "**Why the Letters are the conversational Seneca.** The 124 letters to Lucilius, written in Seneca's last years, are a correspondence that pretends to be talk, and Seneca says so: *quālis sermō meus esset sī ūnā dēsidērēmus aut ambulārēmus, inlabōrātus et facilis, tālēs esse epistulās meās volō* (Ep. 75, 1). Nearly every letter starts from something that happened that day — a visit to his crumbling country house and the old slave at the door he used to bring toys to (12), the din of the baths under his flat (56), a seasick crossing and a swim ashore (53), a muddy road and a black tunnel (57), a race with a little boy followed by a cold bath and dry bread for lunch (83), arriving late at a house where nothing is ready and the baker has no bread (123), the December holidays (18), dried figs and a mattress on the floor on a road trip (87) — and ends with the day's *mercēdula*, one maxim to take away: *ūnum excerpe quod illō diē concoquās* (Ep. 2, 4; cf. *diurnam tibi mercēdulam dēbeō*, 6, 7). The style is the opposite of Cicero's period: short clauses, antithesis, a point at the end (*dūcunt volentem fāta, nōlentem trahunt*; *nōn quia difficilia sunt nōn audēmus, sed quia nōn audēmus difficilia sunt*). That makes the Letters the best quarry for whole sentences a parent can say to a small child, and for a storyteller a voice that moves in one paragraph from a muddy road to the nature of time. They also carry Publilius: Seneca quotes him (8, 8–9; 94, 43; 108, 9–11) and says why such lines suit children — *ideō puerīs et sententiās ēdiscendās damus … quia complectī illās puerīlis animus potest* (33, 7). See the Publilius collection."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every passage was verified mechanically, not from memory: macrons stripped, *u/v* and *i/j* normalised, punctuation and word-spacing ignored (the Latin Library files for books XIX–XX print *u* for *v* and run words together), and each stretch between ellipses searched in order within the cited letter of the Latin Library text in the CLTK mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/sen/seneca.ep1.txt … ep10, ep11-13, ep14-15, ep16, ep17-18, ep19, ep20). All 210 passages were found. **Section numbers** are those of the Perseus TEI text (PerseusDL canonical-latinLit, phi1017.phi015 — Gummere's Loeb divisions), located by the same search, because the Latin Library places some of its bracketed numbers differently or omits them (e.g. *dum differtur vīta trānscurrit* is §3 in the Latin Library, §2 in Perseus; *nihil contemnit ēsuriēns* 119, 4 in the Latin Library, 119, 5 in Perseus). The words printed are the Latin Library's; where Perseus reads differently in substance the variant is noted beside the English; differences of spelling only (*expectō/exspectō, adsuēscō/assuēscō, inp-/imp-, conp-/comp-, hiemps/hiems, faelēs/fēlēs, here/heri*) are not noted, and the Latin Library spelling is kept. Macrons are spelling (hidden quantities per Lewis and Lewis & Short: *dīxit, rēctus, lūx, fōns, cōnsilium, īnfāns, sānctus, frūctus, ūnctus*; *maximus* unmarked as in Lewis); *ēst* \"eats\" (Ep. 47, 2) is marked as the form of *edō*. ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Tempus et diēs — time, the day, the year"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-1-1",
+     "cite": "Ep. 1, 1",
+     "cells": [
+      "Ep.",
+      "1, 1",
+      "ita fac, mī Lūcīlī: vindicā tē tibi, et tempus quod adhūc aut auferēbātur aut subripiēbātur aut excidēbat collige et servā",
+      "the first sentence of the collection: \"claim yourself for yourself; gather and keep the time that was being taken, filched, or let slip\"",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-1-1--2",
+     "cite": "Ep. 1, 1",
+     "cells": [
+      "Ep.",
+      "1, 1",
+      "magna pars vītae ēlābitur male agentibus, maxima nihil agentibus, tōta vīta aliud agentibus",
+      "\"a great part of life slips away from those doing badly, the greatest from those doing nothing, the whole of it from those doing something else\" — the distracted afternoon (the Perseus text has *maxima … magna*)",
+      ""
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-1-2",
+     "cite": "Ep. 1, 2",
+     "cells": [
+      "Ep.",
+      "1, 2",
+      "dum differtur vīta trānscurrit",
+      "\"while it is put off, life runs past\" — against \"later, later\"",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-1-3",
+     "cite": "Ep. 1, 3",
+     "cells": [
+      "Ep.",
+      "1, 3",
+      "omnia, Lūcīlī, aliēna sunt, tempus tantum nostrum est",
+      "\"nothing is ours but time\"",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-12-4",
+     "cite": "Ep. 12, 4",
+     "cells": [
+      "Ep.",
+      "12, 4",
+      "grātissima sunt pōma, cum fugiunt",
+      "\"fruit is sweetest when it is going\" — the last plums of the season",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-12-6",
+     "cite": "Ep. 12, 6",
+     "cells": [
+      "Ep.",
+      "12, 6",
+      "ūnus autem diēs gradus vītae est",
+      "\"one day is one step of life\" — the evening count of the day",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-12-9",
+     "cite": "Ep. 12, 9",
+     "cells": [
+      "Ep.",
+      "12, 9",
+      "in somnum itūrī laetī hilarēsque dīcāmus: vīxī et quem dederat cursum fortūna perēgī",
+      "at bedtime, glad and cheerful, say: \"I have lived, and run the course fortune gave\" (Verg. Aen. IV 653)",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-12-9--2",
+     "cite": "Ep. 12, 9",
+     "cells": [
+      "Ep.",
+      "12, 9",
+      "crāstinum sī adjēcerit deus, laetī recipiāmus",
+      "\"if God adds a tomorrow, let us take it gladly\" — the last words of the night",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-24-26",
+     "cite": "Ep. 24, 26",
+     "cells": [
+      "Ep.",
+      "24, 26",
+      "diem nox premit, diēs noctem, aestās in autumnum dēsinit, autumnō hiemps īnstat, quae vēre compescitur; omnia sīc trānseunt ut revertantur",
+      "the round of the seasons: \"everything passes so as to come back\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-36-11",
+     "cite": "Ep. 36, 11",
+     "cells": [
+      "Ep.",
+      "36, 11",
+      "aestās abit, sed alter illam annus addūcet; hiemps cecidit, referent illam suī mēnsēs; sōlem nox obruit, sed ipsam statim diēs abiget",
+      "\"summer goes, but next year brings it back; winter has fallen, its months will return it; night buries the sun, but day soon drives night away\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-58-22",
+     "cite": "Ep. 58, 22",
+     "cells": [
+      "Ep.",
+      "58, 22",
+      "nēmō nostrum est īdem māne quī fuit prīdiē",
+      "\"none of us is the same in the morning as he was the day before\"",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-58-23",
+     "cite": "Ep. 58, 23",
+     "cells": [
+      "Ep.",
+      "58, 23",
+      "manet enim īdem flūminis nōmen, aqua trānsmissa est",
+      "\"the river keeps its name, but the water has gone by\" — at the river",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-77-20",
+     "cite": "Ep. 77, 20",
+     "cells": [
+      "Ep.",
+      "77, 20",
+      "quōmodo fābula, sīc vīta: nōn quam diū, sed quam bene ācta sit, rēfert",
+      "\"as with a story, so with life: what matters is not how long but how well\" — at the end of the bedtime story",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-83-2",
+     "cite": "Ep. 83, 2",
+     "cells": [
+      "Ep.",
+      "83, 2",
+      "observābō mē prōtinus et, quod est ūtilissimum, diem meum recognōscam",
+      "\"I will watch myself and — most useful of all — go back over my day\": the bedtime review, *quid hodiē fēcimus?*",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-99-11",
+     "cite": "Ep. 99, 11",
+     "cells": [
+      "Ep.",
+      "99, 11",
+      "dīmidium ex hōc ēdormītur",
+      "\"half of it is slept away\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-104-12",
+     "cite": "Ep. 104, 12",
+     "cells": [
+      "Ep.",
+      "104, 12",
+      "omnis diēs, omnis hōra tē mūtat",
+      "\"every day, every hour changes you\" — measuring the child against the door-frame",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-122-1",
+     "cite": "Ep. 122, 1",
+     "cells": [
+      "Ep.",
+      "122, 1",
+      "dētrīmentum jam diēs sēnsit",
+      "\"the day has already felt its loss\" — autumn, the evenings drawing in",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-122-1--2",
+     "cite": "Ep. 122, 1",
+     "cells": [
+      "Ep.",
+      "122, 1",
+      "turpis quī altō sōle sēmisomnus jacet",
+      "\"shame on him who lies half-asleep with the sun high\" — getting up",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-122-3",
+     "cite": "Ep. 122, 3",
+     "cells": [
+      "Ep.",
+      "122, 3",
+      "nūllus agentī diēs longus est",
+      "\"no day is long for someone busy\"",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "tempus"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Puerī, parentēs, domus — children, parents, family"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-9-7",
+     "cite": "Ep. 9, 7",
+     "cells": [
+      "Ep.",
+      "9, 7",
+      "frūctuōsior est adulēscentia līberōrum, sed īnfantia dulcior",
+      "\"children's youth is more fruitful, but their infancy is sweeter\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-20-13",
+     "cite": "Ep. 20, 13",
+     "cells": [
+      "Ep.",
+      "20, 13",
+      "nēmō nāscitur dīves; quisquis exit in lūcem jussus est lacte et pannō esse contentus",
+      "\"no one is born rich: whoever comes into the light is told to be content with milk and a cloth\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-24-13",
+     "cite": "Ep. 24, 13",
+     "cells": [
+      "Ep.",
+      "24, 13",
+      "quod vidēs accidere puerīs, hoc nōbīs quoque majusculīs puerīs ēvenit: illī quōs amant, quibus assuēvērunt, cum quibus lūdunt, sī persōnātōs vident, expavēscunt",
+      "\"what happens to children happens to us bigger children too: if they see the people they love and play with in masks, they are terrified\" — carnival masks",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-33-7",
+     "cite": "Ep. 33, 7",
+     "cells": [
+      "Ep.",
+      "33, 7",
+      "ideō puerīs et sententiās ēdiscendās damus et hās quās Graecī chrīās vocant, quia complectī illās puerīlis animus potest, quī plūs adhūc nōn capit",
+      "\"that is why we give children maxims to learn by heart, which the Greeks call *chriae*: a child's mind can hold them\" — the reason for this collection",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-36-7",
+     "cite": "Ep. 36, 7",
+     "cells": [
+      "Ep.",
+      "36, 7",
+      "sī in Parthiā nātus esset, arcum īnfāns statim tenderet; sī in Germāniā, prōtinus puer tenerum hastīle vibrāret",
+      "\"born in Parthia, he would draw a bow as a baby; in Germany, he would shake a little spear as a boy\" — a child learns what home teaches",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-64-7",
+     "cite": "Ep. 64, 7",
+     "cells": [
+      "Ep.",
+      "64, 7",
+      "agāmus bonum patrem familiae, faciāmus ampliōra quae accēpimus",
+      "\"let us play the good father of the family: make bigger what we received\" — the inheritance passed on",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-66-26",
+     "cite": "Ep. 66, 26",
+     "cells": [
+      "Ep.",
+      "66, 26",
+      "fētūs suōs nōn distinguunt ferae et sē in alimentum pariter omnium sternunt; avēs ex aequō partiuntur cibōs",
+      "\"wild animals make no difference between their young; birds share out the food equally\" — dividing a treat",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-66-26--2",
+     "cite": "Ep. 66, 26",
+     "cells": [
+      "Ep.",
+      "66, 26",
+      "nēmō enim patriam quia magna est amat, sed quia sua",
+      "\"no one loves his country because it is big, but because it is his\" — one's own home town",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-83-4",
+     "cite": "Ep. 83, 4",
+     "cells": [
+      "Ep.",
+      "83, 4",
+      "ūnus mihi sufficit Pharius, puer, ut scīs, amābilis",
+      "\"one running partner is enough for me: little Pharius, a lovable boy\" — substitute the name",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-83-4--2",
+     "cite": "Ep. 83, 4",
+     "cells": [
+      "Ep.",
+      "83, 4",
+      "hic quidem ait nōs eandem crisin habēre, quia utrīque dentēs cadunt",
+      "\"he says we are at the same stage of life, because both of us are losing teeth\" — grandfather and grandson",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-83-4--3",
+     "cite": "Ep. 83, 4",
+     "cells": [
+      "Ep.",
+      "83, 4",
+      "sed jam vix illum adsequor currentem et intrā paucissimōs diēs nōn poterō: vidē quid exercitātiō cotīdiāna prōficiat",
+      "\"I can hardly catch him running now, and in a few days I won't be able to: see what daily practice does\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-84-8",
+     "cite": "Ep. 84, 8",
+     "cells": [
+      "Ep.",
+      "84, 8",
+      "similem esse tē volō quōmodo fīlium, nōn quōmodo imāginem: imāgō rēs mortua est",
+      "\"I want you to be like me as a son is, not as a portrait is: a portrait is a dead thing\"",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-94-9",
+     "cite": "Ep. 94, 9",
+     "cells": [
+      "Ep.",
+      "94, 9",
+      "haec paedagōgus puerō, haec avia nepōtī praecipit, et īrāscendum nōn esse magister īrācundissimus disputat",
+      "\"the tutor tells the boy this, the grandmother tells her grandson — and the most bad-tempered teacher lectures that one must not get angry\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-94-51",
+     "cite": "Ep. 94, 51",
+     "cells": [
+      "Ep.",
+      "94, 51",
+      "puerī ad praescrīptum discunt; digitī illōrum tenentur et aliēnā manū per litterārum simulācra dūcuntur",
+      "\"children learn from a model: their fingers are held and led by another hand along the shapes of the letters\" — first writing",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-99-27",
+     "cite": "Ep. 99, 27",
+     "cells": [
+      "Ep.",
+      "99, 27",
+      "sīc cōnsōlāmur crustulō puerōs, sīc īnfantium flētum īnfūsō lacte conpescimus",
+      "\"so we comfort children with a biscuit, so we hush a baby's crying with milk\"",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-102-1",
+     "cite": "Ep. 102, 1",
+     "cells": [
+      "Ep.",
+      "102, 1",
+      "quōmodo molestus est jūcundum somnium videntī quī excitat",
+      "\"how annoying is whoever wakes someone in the middle of a lovely dream\" — waking a child gently",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-102-26",
+     "cite": "Ep. 102, 26",
+     "cells": [
+      "Ep.",
+      "102, 26",
+      "gemis, plōrās: et hoc ipsum flēre nāscentis est",
+      "\"you groan and wail: crying is what the newborn does\" — birthday story of the day a child was born",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-108-22",
+     "cite": "Ep. 108, 22",
+     "cells": [
+      "Ep.",
+      "108, 22",
+      "patre itaque meō rogante … ad prīstinam cōnsuētūdinem rediī; nec difficulter mihi ut inciperem melius cēnāre persuāsit",
+      "\"so at my father's request I went back to my old habit; he had no trouble persuading me to eat better\" — the end of a food fad",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-110-6",
+     "cite": "Ep. 110, 6",
+     "cells": [
+      "Ep.",
+      "110, 6",
+      "nam velutī puerī trepidant atque omnia caecīs in tenebrīs metuunt, ita nōs in lūce timēmus",
+      "\"as children tremble and fear everything in the blind dark, so we are afraid in daylight\" (Lucretius)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-115-8",
+     "cite": "Ep. 115, 8",
+     "cells": [
+      "Ep.",
+      "115, 8",
+      "illōs repertī in lītore calculī lēvēs et aliquid habentēs varietātis dēlectant",
+      "\"smooth pebbles found on the beach, with a bit of colour in them, delight them\" — the pebble collection",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-121-8",
+     "cite": "Ep. 121, 8",
+     "cells": [
+      "Ep.",
+      "121, 8",
+      "sīc īnfāns quī stāre meditātur et ferre sē adsuēscit, simul temptāre vīrēs suās coepit, cadit et cum flētū totiēns resurgit dōnec sē per dolōrem ad id quod nātūra poscit exercuit",
+      "\"so the baby who is practising standing and getting used to carrying himself falls, and gets up again crying, as often as it takes, until through the hurt he has trained himself to what nature asks\"",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-121-8--2",
+     "cite": "Ep. 121, 8",
+     "cells": [
+      "Ep.",
+      "121, 8",
+      "nūllum tormentum sentit supīna testūdō, inquiēta est tamen dēsīderiō nātūrālis statūs nec ante dēsinit nītī, quatere sē, quam in pedēs cōnstitit",
+      "the tortoise on its back keeps struggling until it is on its feet — of a child who won't give up",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-121-16",
+     "cite": "Ep. 121, 16",
+     "cells": [
+      "Ep.",
+      "121, 16",
+      "ego tamen īdem sum quī et īnfāns fuī et puer et adulēscēns",
+      "\"yet I am the same person who was a baby, a boy, a young man\" — birthdays",
+      ""
+     ],
+     "occ": [
+      "festa",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-121-19",
+     "cite": "Ep. 121, 19",
+     "cells": [
+      "Ep.",
+      "121, 19",
+      "quārē pullī faelem timeant, canem nōn timeant?",
+      "\"why are chicks afraid of the cat and not of the dog?\" — in the yard",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Discere et docēre — learning and teaching"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-6-4",
+     "cite": "Ep. 6, 4",
+     "cells": [
+      "Ep.",
+      "6, 4",
+      "et in hoc aliquid gaudeō discere, ut doceam",
+      "\"I am glad to learn something so that I can teach it\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-6-5",
+     "cite": "Ep. 6, 5",
+     "cells": [
+      "Ep.",
+      "6, 5",
+      "longum iter est per praecepta, breve et efficāx per exempla",
+      "\"the road through rules is long; through example, short and effective\" — a parent's motto",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-7-8",
+     "cite": "Ep. 7, 8",
+     "cells": [
+      "Ep.",
+      "7, 8",
+      "mūtuō ista fīunt, et hominēs, dum docent, discunt",
+      "\"it works both ways: people learn while they teach\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-27-9",
+     "cite": "Ep. 27, 9",
+     "cells": [
+      "Ep.",
+      "27, 9",
+      "numquam nimis dīcitur quod numquam satis discitur",
+      "\"what is never learned enough is never said too often\" — the twentieth repetition",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-36-4",
+     "cite": "Ep. 36, 4",
+     "cells": [
+      "Ep.",
+      "36, 4",
+      "hoc est discendī tempus",
+      "\"this is the time for learning\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-40-3",
+     "cite": "Ep. 40, 3",
+     "cells": [
+      "Ep.",
+      "40, 3",
+      "facilius tamen īnsīdit quod exspectātur quam quod praetervolat",
+      "\"what you wait for sinks in better than what flies past\" — speak slowly to a child",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-50-6",
+     "cite": "Ep. 50, 6",
+     "cells": [
+      "Ep.",
+      "50, 6",
+      "nihil est quod nōn expugnet pertināx opera et intenta ac dīligēns cūra",
+      "\"there is nothing stubborn, attentive, careful work cannot conquer\" — the knot, the puzzle, the bicycle",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-75-1",
+     "cite": "Ep. 75, 1",
+     "cells": [
+      "Ep.",
+      "75, 1",
+      "quālis sermō meus esset sī ūnā dēsidērēmus aut ambulārēmus, inlabōrātus et facilis, tālēs esse epistulās meās volō",
+      "\"I want my letters to be like my talk if we were sitting or walking together: unlaboured and easy\" — the register of this whole collection (the Latin Library text has *dēsidērēmus*, from *dēsideō* \"sit about\"; the Perseus text has *sedērēmus*)",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-76-3",
+     "cite": "Ep. 76, 3",
+     "cells": [
+      "Ep.",
+      "76, 3",
+      "tamdiū discendum est quamdiū nesciās; sī prōverbiō crēdimus, quamdiū vīvās",
+      "\"learn as long as you don't know — and, says the proverb, as long as you live\" (cf. Ps.-Publ. T 3)",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-76-5",
+     "cite": "Ep. 76, 5",
+     "cells": [
+      "Ep.",
+      "76, 5",
+      "‘quantum’ inquis ‘prōficiam?’ quantum temptāveris",
+      "\"‘how far will I get?’ As far as you try\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-84-3",
+     "cite": "Ep. 84, 3",
+     "cells": [
+      "Ep.",
+      "84, 3",
+      "apēs, ut ajunt, dēbēmus imitārī, quae vagantur et flōrēs ad mel faciendum idōneōs carpunt",
+      "\"we should copy the bees, which wander and pick the flowers fit for making honey\" — in the meadow",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-84-9",
+     "cite": "Ep. 84, 9",
+     "cells": [
+      "Ep.",
+      "84, 9",
+      "nōn vidēs quam multōrum vōcibus chorus cōnstet? ūnus tamen ex omnibus redditur",
+      "\"a choir is made of many voices, yet one sound comes out\" — singing together",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-88-19",
+     "cite": "Ep. 88, 19",
+     "cells": [
+      "Ep.",
+      "88, 19",
+      "nihil līberōs suōs docēbant quod discendum esset jacentibus",
+      "\"they taught their children nothing that could be learned lying down\" — throwing, riding, running",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-91-17",
+     "cite": "Ep. 91, 17",
+     "cells": [
+      "Ep.",
+      "91, 17",
+      "‘facilia’ inquit ‘mē docē’. cui praeceptor ‘ista’ inquit ‘omnibus eadem sunt, aequē difficilia’",
+      "Alexander to his geometry teacher: \"teach me easy things\" — \"these are the same for everyone, equally hard\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-94-47",
+     "cite": "Ep. 94, 47",
+     "cells": [
+      "Ep.",
+      "94, 47",
+      "et discās oportet et quod didicistī agendō cōnfirmēs",
+      "\"you must learn, and make sure of what you've learned by doing it\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-106-12",
+     "cite": "Ep. 106, 12",
+     "cells": [
+      "Ep.",
+      "106, 12",
+      "nōn vītae sed scholae discimus",
+      "\"we learn for school, not for life\" — Seneca's complaint (later turned round into *nōn scholae sed vītae*)",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-108-2",
+     "cite": "Ep. 108, 2",
+     "cells": [
+      "Ep.",
+      "108, 2",
+      "nōn quantum vīs sed quantum capis hauriendum est",
+      "\"take in as much as you can hold, not as much as you want\" — of lessons and of second helpings",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-108-4",
+     "cite": "Ep. 108, 4",
+     "cells": [
+      "Ep.",
+      "108, 4",
+      "quī in sōlem venit, licet nōn in hoc vēnerit, colōrābitur",
+      "\"whoever goes out in the sun gets brown, even if that's not why he went\" — good company rubs off",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-108-23",
+     "cite": "Ep. 108, 23",
+     "cells": [
+      "Ep.",
+      "108, 23",
+      "quae philosophia fuit facta philologia est",
+      "\"what was philosophy has become philology\" — the philologist's confession",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-123-16",
+     "cite": "Ep. 123, 16",
+     "cells": [
+      "Ep.",
+      "123, 16",
+      "nēmō est cāsū bonus: discenda virtūs est",
+      "\"no one is good by chance: goodness has to be learned\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cibus et pōtus — food and drink"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-2-4",
+     "cite": "Ep. 2, 4",
+     "cells": [
+      "Ep.",
+      "2, 4",
+      "fastīdientis stomachī est multa dēgustāre",
+      "\"tasting lots of things is the sign of a fussy stomach\" — the child who nibbles everything and eats nothing",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-4-10",
+     "cite": "Ep. 4, 10",
+     "cells": [
+      "Ep.",
+      "4, 10",
+      "nōn ēsurīre, nōn sitīre, nōn algēre",
+      "nature's law: \"not to be hungry, not to be thirsty, not to be cold\" — the three questions at the door",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-17-4",
+     "cite": "Ep. 17, 4",
+     "cells": [
+      "Ep.",
+      "17, 4",
+      "parvō famēs cōnstat, magnō fastīdium",
+      "\"hunger costs little, fussiness a lot\" (= Ps.-Publ. P 4)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-19-10",
+     "cite": "Ep. 19, 10",
+     "cells": [
+      "Ep.",
+      "19, 10",
+      "‘ante’ inquit ‘circumspiciendum est cum quibus edās et bibās quam quid edās et bibās’",
+      "\"look first at whom you eat and drink with, then at what\" (Epicurus)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-21-10",
+     "cite": "Ep. 21, 10",
+     "cells": [
+      "Ep.",
+      "21, 10",
+      "hospes, hīc bene manēbis, hīc summum bonum voluptās est",
+      "the sign over Epicurus' garden gate: \"guest, you will be well here\" — a sign for the guest room",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-21-10--2",
+     "cite": "Ep. 21, 10",
+     "cells": [
+      "Ep.",
+      "21, 10",
+      "et tē polentā excipiet et aquam quoque largē ministrābit et dīcet, ‘ecquid bene acceptus es?’",
+      "\"he will welcome you with porridge, pour water generously, and say: ‘have you been well looked after?’\" — the host",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-21-11",
+     "cite": "Ep. 21, 11",
+     "cells": [
+      "Ep.",
+      "21, 11",
+      "venter praecepta nōn audit: poscit, appellat",
+      "\"the belly doesn't listen to rules: it demands, it calls in the debt\" — the hungry child",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-25-4",
+     "cite": "Ep. 25, 4",
+     "cells": [
+      "Ep.",
+      "25, 4",
+      "pānem et aquam nātūra dēsīderat",
+      "\"nature wants bread and water\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-47-2",
+     "cite": "Ep. 47, 2",
+     "cells": [
+      "Ep.",
+      "47, 2",
+      "ēst ille plūs quam capit",
+      "\"he eats more than he can hold\" (*ēst*, from *edō*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-63-2",
+     "cite": "Ep. 63, 2",
+     "cells": [
+      "Ep.",
+      "63, 2",
+      "cum dīxerit etiam Niobam dē cibō cōgitāsse",
+      "\"since Homer said even Niobe thought about food\" — the child who stops crying when the soup arrives",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-72-8",
+     "cite": "Ep. 72, 8",
+     "cells": [
+      "Ep.",
+      "72, 8",
+      "vīdistī aliquandō canem missa ā dominō frusta pānis aut carnis apertō ōre captantem? quidquid excēpit prōtinus integrum dēvorat et semper ad spem ventūrī hiat",
+      "\"have you seen a dog catching the bits of bread or meat its master throws, mouth open? it gulps each down whole and gapes for the next\" — feeding the dog",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-78-22",
+     "cite": "Ep. 78, 22",
+     "cells": [
+      "Ep.",
+      "78, 22",
+      "magis juvat bibere sitientem, grātior est ēsurientī cibus",
+      "\"drink delights the thirsty most; food is sweeter to the hungry\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-83-6",
+     "cite": "Ep. 83, 6",
+     "cells": [
+      "Ep.",
+      "83, 6",
+      "pānis deinde siccus et sine mēnsā prandium, post quod nōn sunt lavandae manūs",
+      "\"then dry bread, and lunch without a table, after which there are no hands to wash\" — the picnic",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-87-3",
+     "cite": "Ep. 87, 3",
+     "cells": [
+      "Ep.",
+      "87, 3",
+      "nusquam sine cāricīs, numquam sine pugillāribus; illae, sī pānem habeō, prō pulmentāriō sunt, sī nōn habeō, prō pāne",
+      "\"never without dried figs, never without a notebook: the figs are relish if I have bread, and bread if I don't\" — the travelling bag",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-110-18",
+     "cite": "Ep. 110, 18",
+     "cells": [
+      "Ep.",
+      "110, 18",
+      "disce parvō esse contentus et illam vōcem magnus atque animōsus exclāmā: habēmus aquam, habēmus polentam; Jovī ipsī contrōversiam dē fēlīcitāte faciāmus",
+      "\"learn to be content with little, and shout it out: we have water, we have porridge — let's challenge Jupiter himself for happiness\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-119-3",
+     "cite": "Ep. 119, 3",
+     "cells": [
+      "Ep.",
+      "119, 3",
+      "ēsuriō: edendum est. utrum hic pānis sit plēbejus an silīgineus ad nātūram nihil pertinet",
+      "\"I'm hungry: I must eat. Whether the bread is brown or white is nothing to nature\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-119-3--2",
+     "cite": "Ep. 119, 3",
+     "cells": [
+      "Ep.",
+      "119, 3",
+      "utrum sit aureum pōculum an crustallinum an murreum an Tīburtīnus calix an manus concava, nihil rēfert",
+      "\"gold cup or crystal, agate or a country mug — or a cupped hand — makes no difference\" — drinking at the spring",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-119-5",
+     "cite": "Ep. 119, 5",
+     "cells": [
+      "Ep.",
+      "119, 5",
+      "nihil contemnit ēsuriēns",
+      "\"a hungry man scorns nothing\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-123-2",
+     "cite": "Ep. 123, 2",
+     "cells": [
+      "Ep.",
+      "123, 2",
+      "nōn habet pānem meus pistor; sed habet vīlicus, sed habet ātriēnsis, sed habet colōnus",
+      "\"my baker has no bread; but the steward has, the housekeeper has, the tenant has\" — arriving late, someone will have bread",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-123-2--2",
+     "cite": "Ep. 123, 2",
+     "cells": [
+      "Ep.",
+      "123, 2",
+      "‘malum pānem’ inquis. expectā: bonus fīet; etiam illum tibi tenerum et silīgineum famēs reddet",
+      "\"‘bad bread,’ you say. Wait: it will turn good — hunger will make it soft and white for you\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Somnus et vigilia — sleep and waking"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-53-8",
+     "cite": "Ep. 53, 8",
+     "cells": [
+      "Ep.",
+      "53, 8",
+      "somnium narrāre vigilantis est",
+      "\"telling a dream is for someone awake\" — breakfast: *quid somniāvistī?*",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-56-6",
+     "cite": "Ep. 56, 6",
+     "cells": [
+      "Ep.",
+      "56, 6",
+      "omnia noctis erant placidā composta quiēte",
+      "\"everything lay settled in the night's calm\" (Varro Atacinus) — at the window, lights out",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-56-7",
+     "cite": "Ep. 56, 7",
+     "cells": [
+      "Ep.",
+      "56, 7",
+      "hūc nempe versātur atque illūc, somnum inter aegritūdinēs levem captāns; quae nōn audit audīsse sē queritur",
+      "\"he tosses this way and that, trying to catch a light sleep — and complains of hearing what he never heard\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-83-6--2",
+     "cite": "Ep. 83, 6",
+     "cells": [
+      "Ep.",
+      "83, 6",
+      "dormiō minimum … aliquandō dormīsse mē sciō, aliquandō suspicor",
+      "\"I sleep very little … sometimes I know I've slept, sometimes I suspect it\" — a parent's nap",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-87-2",
+     "cite": "Ep. 87, 2",
+     "cells": [
+      "Ep.",
+      "87, 2",
+      "culcita in terrā jacet, ego in culcitā; ex duābus paenulīs altera strāgulum, altera opertōrium facta est",
+      "\"the mattress is on the ground, I'm on the mattress; of two cloaks, one is the sheet and one the blanket\" — camping, the floor bed for guests",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-90-41",
+     "cite": "Ep. 90, 41",
+     "cells": [
+      "Ep.",
+      "90, 41",
+      "at quam mollem somnum illīs dūra tellūs dabat!",
+      "\"but how soft a sleep the hard earth gave them!\" — sleeping out",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-104-24",
+     "cite": "Ep. 104, 24",
+     "cells": [
+      "Ep.",
+      "104, 24",
+      "multa per noctem habita terrōrī diēs vertit ad rīsum",
+      "\"much that frightened us in the night, the day turns to a laugh\" — the morning after a bad dream",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-122-9",
+     "cite": "Ep. 122, 9",
+     "cells": [
+      "Ep.",
+      "122, 9",
+      "‘lūcet: somnī tempus est.’",
+      "the night-owls' upside-down world: \"it's getting light — time for bed!\"",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "vesper"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Iter et nāvigātiō — travel, roads, the sea"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-2-2",
+     "cite": "Ep. 2, 2",
+     "cells": [
+      "Ep.",
+      "2, 2",
+      "nusquam est quī ubīque est",
+      "\"whoever is everywhere is nowhere\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-2-3",
+     "cite": "Ep. 2, 3",
+     "cells": [
+      "Ep.",
+      "2, 3",
+      "nōn convalēscit planta quae saepe trānsfertur",
+      "\"a plant moved too often doesn't take\" — at the garden, and of moving house",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-16-9",
+     "cite": "Ep. 16, 9",
+     "cells": [
+      "Ep.",
+      "16, 9",
+      "via euntī aliquid extrēmum est: error immēnsus est",
+      "\"a road has an end for someone walking it; wandering has none\" — \"are we nearly there?\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-28-1",
+     "cite": "Ep. 28, 1",
+     "cells": [
+      "Ep.",
+      "28, 1",
+      "animum dēbēs mūtāre, nōn caelum",
+      "\"you must change your mind, not your sky\" (it inverts Horace's *caelum, nōn animum mūtant*, Epist. I 11, 27)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-28-4",
+     "cite": "Ep. 28, 4",
+     "cells": [
+      "Ep.",
+      "28, 4",
+      "nōn sum ūnī angulō nātus, patria mea tōtus hic mundus est",
+      "\"I wasn't born for one corner: my country is this whole world\" — for anyone at home in more than one country",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-31-4",
+     "cite": "Ep. 31, 4",
+     "cells": [
+      "Ep.",
+      "31, 4",
+      "tantō melior, surge et īnspīrā et clīvum istum ūnō sī potes spīritū exsuperā",
+      "\"well done! up, take a breath, and get over that hill in one go if you can\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-40-7",
+     "cite": "Ep. 40, 7",
+     "cells": [
+      "Ep.",
+      "40, 7",
+      "quemadmodum per prōclīve currentium nōn ubi vīsum est gradus sistitur, sed incitātō corporis ponderī servit ac longius quam voluit effertur",
+      "\"someone running downhill can't stop where he wants: his step obeys his body's weight and carries him further than he meant\" (the Perseus text has *inrītātō … pondere sē rapit*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-53-1",
+     "cite": "Ep. 53, 1",
+     "cells": [
+      "Ep.",
+      "53, 1",
+      "solvī marī languidō; erat sine dubiō caelum grave sordidīs nūbibus, quae ferē aut in aquam aut in ventum resolvuntur",
+      "\"I set sail on a slack sea; the sky was heavy with dirty clouds, the kind that usually turn into rain or wind\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-53-3",
+     "cite": "Ep. 53, 3",
+     "cells": [
+      "Ep.",
+      "53, 3",
+      "memor artificiī meī vetus frīgidae cultor mittō mē in mare",
+      "\"remembering my skill, as an old cold-water man I throw myself into the sea\" — the first swim",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-53-4",
+     "cite": "Ep. 53, 4",
+     "cells": [
+      "Ep.",
+      "53, 4",
+      "Ulixem nōn fuisse tam īrātō marī nātum ut ubīque naufragia faceret: nausiātor erat",
+      "\"Ulysses wasn't born under such an angry sea that he was wrecked everywhere — he was seasick!\" — the car-sick child",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-55-1",
+     "cite": "Ep. 55, 1",
+     "cells": [
+      "Ep.",
+      "55, 1",
+      "labor est enim et diū ferrī",
+      "\"being carried a long way is hard work too\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-55-1--2",
+     "cite": "Ep. 55, 1",
+     "cells": [
+      "Ep.",
+      "55, 1",
+      "quae pedēs dedit ut per nōs ambulārēmus, oculōs ut per nōs vidērēmus",
+      "\"nature, which gave us feet to walk with by ourselves and eyes to see with by ourselves\" — \"walk on your own feet!\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-57-1",
+     "cite": "Ep. 57, 1",
+     "cells": [
+      "Ep.",
+      "57, 1",
+      "tantum lutī tōtā viā fuit ut possim vidērī nihilōminus nāvigāsse",
+      "\"there was so much mud the whole way, I might as well have sailed\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-57-2",
+     "cite": "Ep. 57, 2",
+     "cells": [
+      "Ep.",
+      "57, 2",
+      "nihil illō carcere longius, nihil illīs facibus obscūrius, quae nōbīs praestant nōn ut per tenebrās videāmus, sed ut ipsās",
+      "the tunnel at Naples: \"nothing longer than that prison, nothing dimmer than those torches, which let us see not through the darkness but the darkness itself\"",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-71-3",
+     "cite": "Ep. 71, 3",
+     "cells": [
+      "Ep.",
+      "71, 3",
+      "ignōrantī quem portum petat nūllus suus ventus est",
+      "\"if you don't know which harbour you're making for, no wind is the right one\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-77-1",
+     "cite": "Ep. 77, 1",
+     "cells": [
+      "Ep.",
+      "77, 1",
+      "subitō nōbīs hodiē Alexandrīnae nāvēs appāruērunt",
+      "\"suddenly today the ships from Alexandria came into sight\" — at the harbour",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-87-1",
+     "cite": "Ep. 87, 1",
+     "cells": [
+      "Ep.",
+      "87, 1",
+      "naufragium antequam nāvem ascenderem fēcī",
+      "\"I was shipwrecked before I got on board\"",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-87-1--2",
+     "cite": "Ep. 87, 1",
+     "cells": [
+      "Ep.",
+      "87, 1",
+      "hoc mē iter docuit quam multa habērēmus supervacua",
+      "\"this trip taught me how much we have that we don't need\" — packing",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-96-3",
+     "cite": "Ep. 96, 3",
+     "cells": [
+      "Ep.",
+      "96, 3",
+      "omnia ista in longā vītā sunt, quōmodo in longā viā et pulvis et lutum et pluvia",
+      "\"all that comes with a long life, as dust, mud, and rain come with a long road\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-104-6",
+     "cite": "Ep. 104, 6",
+     "cells": [
+      "Ep.",
+      "104, 6",
+      "ut prīmum gravitātem urbis excessī et illum odōrem culīnārum fūmantium … prōtinus mūtātam valētūdinem sēnsī",
+      "\"as soon as I left the heavy city air and the smell of smoking kitchens, I felt better at once\" — out of the city",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-104-6--2",
+     "cite": "Ep. 104, 6",
+     "cells": [
+      "Ep.",
+      "104, 6",
+      "in pāscuum ēmissus cibum meum invāsī",
+      "\"like a horse let out to pasture, I fell on my food\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-107-2",
+     "cite": "Ep. 107, 2",
+     "cells": [
+      "Ep.",
+      "107, 2",
+      "nōn est dēlicāta rēs vīvere",
+      "\"living is not a dainty business\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-107-2--2",
+     "cite": "Ep. 107, 2",
+     "cells": [
+      "Ep.",
+      "107, 2",
+      "longam viam ingressus es: et lābāris oportet et arietēs et cadās et lassēris et exclāmēs ‘ō mors!’, id est mentiāris",
+      "\"you've set out on a long road: you will slip, bump, fall, get tired, and cry ‘I'm dying!’ — that is, tell a lie\" — the long walk",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-123-1",
+     "cite": "Ep. 123, 1",
+     "cells": [
+      "Ep.",
+      "123, 1",
+      "itinere cōnfectus incommodō magis quam longō in Albānum meum multā nocte pervēnī: nihil habeō parātī nisi mē",
+      "\"worn out by a journey more awkward than long, I reached my house late at night; nothing is ready but me\" — arriving home in the dark",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-123-14",
+     "cite": "Ep. 123, 14",
+     "cells": [
+      "Ep.",
+      "123, 14",
+      "nōn vidēs quam dīversus sit dēscendentium habitus et ēscendentium? quī per prōnum eunt resupīnant corpora, quī in arduum, incumbunt",
+      "\"see how differently people go down and up: going downhill they lean back, going uphill they lean forward\" (the Perseus text has *ascendentium*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-124-16",
+     "cite": "Ep. 124, 16",
+     "cells": [
+      "Ep.",
+      "124, 16",
+      "tamquam equus reminīscitur viae cum ad initium ejus admōtus est",
+      "\"as a horse remembers the road when it is brought to the start of it\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "animalia"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Caelum et annī tempora — weather and seasons"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-18-1",
+     "cite": "Ep. 18, 1",
+     "cells": [
+      "Ep.",
+      "18, 1",
+      "December est mēnsis: cum maximē cīvitās sūdat",
+      "\"it's December: the city is sweating at its hardest\" — the Saturnalia; for the rush before the holidays",
+      ""
+     ],
+     "occ": [
+      "festa",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-18-4",
+     "cite": "Ep. 18, 4",
+     "cells": [
+      "Ep.",
+      "18, 4",
+      "licet enim sine luxuriā agere fēstum diem",
+      "\"one can keep a holiday without extravagance\"",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-23-1",
+     "cite": "Ep. 23, 1",
+     "cells": [
+      "Ep.",
+      "23, 1",
+      "quam hūmānē nōbīscum hiemps gerit, quae et remissa fuit et brevis, quam malignum vēr sit, quam praeposterum frīgus",
+      "\"how kindly the winter treats us, mild and short; how mean the spring; how cold at the wrong time\" — weather talk, which Seneca calls *ineptiae verba quaerentium* (the Perseus text has *ēgerit*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-41-3",
+     "cite": "Ep. 41, 3",
+     "cells": [
+      "Ep.",
+      "41, 3",
+      "magnōrum flūminum capita venerāmur; subita ex abditō vāstī amnis ēruptiō ārās habet",
+      "\"we revere the sources of great rivers; where a great river bursts suddenly out of hiding there are altars\" — at the spring",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-46-1",
+     "cite": "Ep. 46, 1",
+     "cells": [
+      "Ep.",
+      "46, 1",
+      "sōl mē invītābat, famēs admonēbat, nūbēs minābantur",
+      "\"the sun invited me out, hunger reminded me, the clouds threatened\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-67-1",
+     "cite": "Ep. 67, 1",
+     "cells": [
+      "Ep.",
+      "67, 1",
+      "vēr aperīre sē coepit, sed jam inclīnātum in aestātem, quō tempore calēre dēbēbat, intepuit nec adhūc illī fidēs est; saepe enim in hiemem revolvitur",
+      "\"spring has begun to open, already leaning towards summer; just when it should be hot, it has gone lukewarm, and you can't trust it yet — it often rolls back into winter\" — May weather (the Perseus text has *inclīnātūra*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-67-1--2",
+     "cite": "Ep. 67, 1",
+     "cells": [
+      "Ep.",
+      "67, 1",
+      "‘hoc est’ inquis ‘nec calidum nec frīgidum patī.’",
+      "\"‘that's putting up with neither hot nor cold’\" — the bath water",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-71-24",
+     "cite": "Ep. 71, 24",
+     "cells": [
+      "Ep.",
+      "71, 24",
+      "quaedam rēctissima, cum in aquam dēmissa sunt, speciem curvī praefrāctīque vīsentibus reddunt",
+      "\"some perfectly straight things, put into water, look bent and broken\" — the stick in the stream (the Perseus text has *rēctissimē*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-86-15",
+     "cite": "Ep. 86, 15",
+     "cells": [
+      "Ep.",
+      "86, 15",
+      "quae tarda venit sērīs factūra nepōtibus umbram",
+      "\"which comes slowly, to make shade for grandchildren far off\" (Verg. G. II 58) — planting a tree",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-86-16",
+     "cite": "Ep. 86, 16",
+     "cells": [
+      "Ep.",
+      "86, 16",
+      "eōdem diē vīdī fabam metentēs, milium serentēs",
+      "\"on the same day I saw them harvesting beans and sowing millet\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-104-11",
+     "cite": "Ep. 104, 11",
+     "cells": [
+      "Ep.",
+      "104, 11",
+      "tam ineptum erit quam flēre quod arboribus amoenīs et domum tuam ōrnantibus dēcidant folia",
+      "\"as silly as weeping because the leaves fall from the pretty trees round your house\" — raking leaves",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-107-7",
+     "cite": "Ep. 107, 7",
+     "cells": [
+      "Ep.",
+      "107, 7",
+      "hiems frīgora addūcit: algendum est. aestās calōrēs refert: aestuandum est. intemperiēs caelī valētūdinem temptat: aegrōtandum est",
+      "\"winter brings cold: we must be cold. Summer brings back heat: we must be hot. Bad weather tries our health: we must be ill\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-107-8",
+     "cite": "Ep. 107, 8",
+     "cells": [
+      "Ep.",
+      "107, 8",
+      "nūbilō serēna succēdunt; turbantur maria cum quiēvērunt; flant invicem ventī; noctem diēs sequitur",
+      "\"clear skies follow cloud; seas are stirred after calm; the winds blow by turns; day follows night\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-124-11",
+     "cite": "Ep. 124, 11",
+     "cells": [
+      "Ep.",
+      "124, 11",
+      "hoc nōn est in prīmā fronde quae ēmissa cum maximē solum rumpit",
+      "\"it isn't in the first leaf just breaking through the soil\" — the seedlings",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Domus, hortus, vīlla — house, garden, building"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-8-5",
+     "cite": "Ep. 8, 5",
+     "cells": [
+      "Ep.",
+      "8, 5",
+      "cibus famem sēdet, pōtiō sitim exstinguat, vestis arceat frīgus, domus mūnīmentum sit adversus īnfesta temporis",
+      "\"let food still hunger, drink quench thirst, clothes keep off cold, a house be a shelter from bad weather\" (the Perseus text has *īnfesta corporis*)",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-12-1",
+     "cite": "Ep. 12, 1",
+     "cells": [
+      "Ep.",
+      "12, 1",
+      "vēneram in suburbānum meum et querēbar dē impēnsīs aedificiī dīlābentis",
+      "\"I had come out to my place in the country and was complaining about the cost of the crumbling building\" — a renovation",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-12-1--2",
+     "cite": "Ep. 12, 1",
+     "cells": [
+      "Ep.",
+      "12, 1",
+      "ait vīlicus mihi nōn esse neglegentiae suae vitium, omnia sē facere, sed vīllam veterem esse",
+      "\"the foreman says it's not his carelessness, he's doing everything — the house is just old\"",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-18-15",
+     "cite": "Ep. 18, 15",
+     "cells": [
+      "Ep.",
+      "18, 15",
+      "sīc ignis nōn rēfert quam magnus sed quō incidat; nam etiam maximum solida nōn recēpērunt, rūrsus ārida et corripī facilia scintillam quoque fovent ūsque in incendium",
+      "\"with fire it's not how big, but where it falls: solid logs won't take even a great flame, but dry kindling nurses a spark into a blaze\" — laying the fire",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-44-3",
+     "cite": "Ep. 44, 3",
+     "cells": [
+      "Ep.",
+      "44, 3",
+      "Cleanthēs aquam trāxit et rigandō hortō locāvit manūs",
+      "\"Cleanthes drew water and hired out his hands to water a garden\" — watering duty",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-47-16",
+     "cite": "Ep. 47, 16",
+     "cells": [
+      "Ep.",
+      "47, 16",
+      "nōn est, mī Lūcīlī, quod amīcum tantum in forō et in cūriā quaerās: sī dīligenter attenderis, et domī inveniēs",
+      "\"don't look for a friend only in town: look carefully, and you'll find one at home\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-56-1",
+     "cite": "Ep. 56, 1",
+     "cells": [
+      "Ep.",
+      "56, 1",
+      "ecce undique mē varius clāmor circumsonat: suprā ipsum balneum habitō",
+      "\"listen: all kinds of noise around me — I live right over the baths\"",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-56-1--2",
+     "cite": "Ep. 56, 1",
+     "cells": [
+      "Ep.",
+      "56, 1",
+      "sī vērō pilicrepus supervēnit et numerāre coepit pilās, āctum est",
+      "\"and if the ball-player turns up and starts counting the throws, that's the end of it\" — counting catches",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-56-2",
+     "cite": "Ep. 56, 2",
+     "cells": [
+      "Ep.",
+      "56, 2",
+      "eōs quī in piscīnam cum ingentī impulsae aquae sonō saliunt",
+      "\"those who jump into the pool with a huge splash\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-56-4",
+     "cite": "Ep. 56, 4",
+     "cells": [
+      "Ep.",
+      "56, 4",
+      "essedās trānscurrentēs pōnō et fabrum inquilīnum et serrārium vīcīnum",
+      "\"the carriages rattling by, the carpenter in the house, the sawyer next door\" — a building site",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-56-15",
+     "cite": "Ep. 56, 15",
+     "cells": [
+      "Ep.",
+      "56, 15",
+      "ego ex hōc locō migrābō",
+      "\"I'm moving out of here!\"",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-64-1",
+     "cite": "Ep. 64, 1",
+     "cells": [
+      "Ep.",
+      "64, 1",
+      "fuistī here nōbīscum",
+      "\"you were with us yesterday\" (*here* is another form of *heri*, \"yesterday\")",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-64-1--2",
+     "cite": "Ep. 64, 1",
+     "cells": [
+      "Ep.",
+      "64, 1",
+      "intervēnerant quīdam amīcī propter quōs major fūmus fieret, nōn hic quī ērumpere ex lautōrum culīnīs et terrēre vigilēs solet, sed hic modicus quī hospitēs vēnisse significet",
+      "\"some friends had dropped in, so there was more smoke — not the kind that pours from rich kitchens and alarms the fire-watch, but the modest kind that says guests have come\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-86-4",
+     "cite": "Ep. 86, 4",
+     "cells": [
+      "Ep.",
+      "86, 4",
+      "vīdī vīllam extrūctam lapide quadrātō, mūrum circumdatum silvae",
+      "\"I saw a house built of squared stone, with a wall round the wood\" (the Perseus text has *circumdatur*)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-86-12",
+     "cite": "Ep. 86, 12",
+     "cells": [
+      "Ep.",
+      "86, 12",
+      "brachia et crūra cotīdiē abluēbant, quae scīlicet sordēs opere collēgerant, cēterum tōtī nūndinīs lavābantur",
+      "\"they washed arms and legs every day — they'd got dirty working — and had a whole bath once a market-week\" — bath night",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-86-14",
+     "cite": "Ep. 86, 14",
+     "cells": [
+      "Ep.",
+      "86, 14",
+      "quōrum nēmō nōn olīvētum alterī pōnit",
+      "\"every one of us old men plants an olive grove for someone else\"",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-91-13",
+     "cite": "Ep. 91, 13",
+     "cells": [
+      "Ep.",
+      "91, 13",
+      "multa cecidērunt ut altius surgerent",
+      "\"many things fell so as to rise higher\" — a rebuilt house",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-96-1",
+     "cite": "Ep. 96, 1",
+     "cells": [
+      "Ep.",
+      "96, 1",
+      "familia dēcubuit, fēnus offendit, domus crepuit, damna, vulnera, labōrēs, metūs incucurrērunt: solet fierī",
+      "\"the household fell ill, the money went wrong, the house creaked: it happens\"",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "animus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Īra, dolor, patientia — anger, hurt, patience"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-9-18",
+     "cite": "Ep. 9, 18",
+     "cells": [
+      "Ep.",
+      "9, 18",
+      "‘omnia’ inquit ‘bona mea mēcum sunt’",
+      "\"all my goods are with me\" (Stilbo, his house burnt)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-13-2",
+     "cite": "Ep. 13, 2",
+     "cells": [
+      "Ep.",
+      "13, 2",
+      "quī quotiēns cecidit contumācior resurrēxit",
+      "\"who got up more stubborn every time he fell\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-13-4",
+     "cite": "Ep. 13, 4",
+     "cells": [
+      "Ep.",
+      "13, 4",
+      "plūra sunt, Lūcīlī, quae nōs terrent quam quae premunt, et saepius opīniōne quam rē labōrāmus",
+      "\"more things frighten us than hurt us; we suffer more from what we imagine than from what is\"",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-13-4--2",
+     "cite": "Ep. 13, 4",
+     "cells": [
+      "Ep.",
+      "13, 4",
+      "nē sīs miser ante tempus",
+      "\"don't be unhappy before it's time\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-13-11",
+     "cite": "Ep. 13, 11",
+     "cells": [
+      "Ep.",
+      "13, 11",
+      "fortasse erit, fortasse nōn erit: interim nōn est; meliōra prōpōne",
+      "\"maybe it will happen, maybe not; for now it hasn't — think of better things\" — the night before the doctor",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-18-14",
+     "cite": "Ep. 18, 14",
+     "cells": [
+      "Ep.",
+      "18, 14",
+      "immodica īra gignit īnsāniam",
+      "\"unchecked anger breeds madness\" (Epicurus)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-31-7",
+     "cite": "Ep. 31, 7",
+     "cells": [
+      "Ep.",
+      "31, 7",
+      "quid cessās? nōn est virī timēre sūdōrem",
+      "\"why stop? a man isn't afraid of sweat\"",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-63-1",
+     "cite": "Ep. 63, 1",
+     "cells": [
+      "Ep.",
+      "63, 1",
+      "nec siccī sint oculī āmissō amīcō nec fluant; lacrimandum est, nōn plōrandum",
+      "\"eyes should be neither dry nor streaming: crying, yes; wailing, no\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-78-7",
+     "cite": "Ep. 78, 7",
+     "cells": [
+      "Ep.",
+      "78, 7",
+      "nēmō potest valdē dolēre et diū",
+      "\"no one can be in great pain and for long\"",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-78-13",
+     "cite": "Ep. 78, 13",
+     "cells": [
+      "Ep.",
+      "78, 13",
+      "‘nihil est aut certē exiguum est; dūrēmus; jam dēsinet’",
+      "\"‘it's nothing, or very little; hold on; it'll stop in a moment’\" — the grazed knee",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-78-14",
+     "cite": "Ep. 78, 14",
+     "cells": [
+      "Ep.",
+      "78, 14",
+      "quod acerbum fuit ferre, tulisse jūcundum est",
+      "\"what was hard to bear is pleasant to have borne\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-78-15",
+     "cite": "Ep. 78, 15",
+     "cells": [
+      "Ep.",
+      "78, 15",
+      "forsan et haec ōlim meminisse juvābit",
+      "\"perhaps one day it will be good to remember even this\" (Verg. Aen. I 203)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-78-21",
+     "cite": "Ep. 78, 21",
+     "cells": [
+      "Ep.",
+      "78, 21",
+      "est, mihi crēde, virtūtī etiam in lectulō locus",
+      "\"believe me, there is room for courage even in a sickbed\"",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-99-15",
+     "cite": "Ep. 99, 15",
+     "cells": [
+      "Ep.",
+      "99, 15",
+      "excidunt etiam retinentibus lacrimae et animum prōfūsae levant",
+      "\"tears fall even when we hold them back, and once shed, they ease the heart\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-99-16",
+     "cite": "Ep. 99, 16",
+     "cells": [
+      "Ep.",
+      "99, 16",
+      "sine spectātōre cessat dolor",
+      "\"without an audience, the grief stops\" — the tantrum",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-104-26",
+     "cite": "Ep. 104, 26",
+     "cells": [
+      "Ep.",
+      "104, 26",
+      "nōn quia difficilia sunt nōn audēmus, sed quia nōn audēmus difficilia sunt",
+      "\"it's not because things are hard that we don't dare; it's because we don't dare that they are hard\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-107-9",
+     "cite": "Ep. 107, 9",
+     "cells": [
+      "Ep.",
+      "107, 9",
+      "malus mīles est quī imperātōrem gemēns sequitur",
+      "\"he's a poor soldier who follows his general groaning\" — no whining on the walk",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-107-11",
+     "cite": "Ep. 107, 11",
+     "cells": [
+      "Ep.",
+      "107, 11",
+      "dūcunt volentem fāta, nōlentem trahunt",
+      "\"fate leads the willing and drags the unwilling\" — the child who won't walk to the car",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-116-8",
+     "cite": "Ep. 116, 8",
+     "cells": [
+      "Ep.",
+      "116, 8",
+      "nōlle in causā est, nōn posse praetenditur",
+      "\"the reason is ‘I won't’; ‘I can't’ is the excuse\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-123-1--2",
+     "cite": "Ep. 123, 1",
+     "cells": [
+      "Ep.",
+      "123, 1",
+      "quam nihil sit grave quod leviter excipiās",
+      "\"nothing is heavy that you take lightly\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Amīcī, hospitēs, sociī — friends, guests, others"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-3-4",
+     "cite": "Ep. 3, 4",
+     "cells": [
+      "Ep.",
+      "3, 4",
+      "utrumque enim vitium est, et omnibus crēdere et nūllī",
+      "\"both are faults: trusting everyone, trusting no one\" (cf. Ps.-Publ. V 20)",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-6-4--2",
+     "cite": "Ep. 6, 4",
+     "cells": [
+      "Ep.",
+      "6, 4",
+      "nūllīus bonī sine sociō jūcunda possessiō est",
+      "\"no good thing is enjoyable without someone to share it\" — sharing",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-7-1",
+     "cite": "Ep. 7, 1",
+     "cells": [
+      "Ep.",
+      "7, 1",
+      "quid tibi vītandum praecipuē exīstimēs quaeris? turbam",
+      "\"what should you avoid above all? Crowds\"",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-7-11",
+     "cite": "Ep. 7, 11",
+     "cells": [
+      "Ep.",
+      "7, 11",
+      "satis enim magnum alter alterī theātrum sumus",
+      "\"we are a big enough audience for each other\" — parent and child at play",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-9-6",
+     "cite": "Ep. 9, 6",
+     "cells": [
+      "Ep.",
+      "9, 6",
+      "sī vīs amārī, amā",
+      "\"if you want to be loved, love\" (Hecaton; = Ps.-Publ. S 16)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-35-3",
+     "cite": "Ep. 35, 3",
+     "cells": [
+      "Ep.",
+      "35, 3",
+      "venit ad nōs ex iīs quōs amāmus etiam absentibus gaudium",
+      "\"joy reaches us even from those we love who are far away\" — a call from someone far away",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-40-1",
+     "cite": "Ep. 40, 1",
+     "cells": [
+      "Ep.",
+      "40, 1",
+      "numquam epistulam tuam accipiō ut nōn prōtinus ūnā sīmus",
+      "\"I never get a letter from you without our being together at once\" — a letter or a postcard",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-47-1",
+     "cite": "Ep. 47, 1",
+     "cells": [
+      "Ep.",
+      "47, 1",
+      "‘servī sunt.’ immō hominēs. ‘servī sunt.’ immō contubernālēs. ‘servī sunt.’ immō humilēs amīcī",
+      "\"‘They're slaves.’ No — people. ‘Slaves.’ No — house-mates. ‘Slaves.’ No — humble friends\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-47-11",
+     "cite": "Ep. 47, 11",
+     "cells": [
+      "Ep.",
+      "47, 11",
+      "sīc cum īnferiōre vīvās quemadmodum tēcum superiōrem velīs vīvere",
+      "\"treat those below you as you'd want those above you to treat you\" — the big child with the little one",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-55-11",
+     "cite": "Ep. 55, 11",
+     "cells": [
+      "Ep.",
+      "55, 11",
+      "itaque mēcum studē, mēcum cēnā, mēcum ambulā",
+      "\"so study with me, dine with me, walk with me\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-64-10",
+     "cite": "Ep. 64, 10",
+     "cells": [
+      "Ep.",
+      "64, 10",
+      "equō dēsiliam, caput adaperiam, sēmitā cēdam",
+      "\"I'll jump off my horse, uncover my head, give way on the path\" — courtesy; stepping aside on the forest path",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-94-46",
+     "cite": "Ep. 94, 46",
+     "cells": [
+      "Ep.",
+      "94, 46",
+      "nam concordiā parvae rēs crēscunt, discordiā maximae dīlābuntur",
+      "\"by agreement small things grow, by discord the greatest fall apart\" (Sallust) — two children, one tower",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-95-53",
+     "cite": "Ep. 95, 53",
+     "cells": [
+      "Ep.",
+      "95, 53",
+      "homō sum, hūmānī nihil ā mē aliēnum putō",
+      "\"I am human; nothing human is foreign to me\" (Terence)",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Satis, parvō contentus — enough"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-2-6",
+     "cite": "Ep. 2, 6",
+     "cells": [
+      "Ep.",
+      "2, 6",
+      "nōn quī parum habet, sed quī plūs cupit, pauper est",
+      "\"poor is not who has little, but who wants more\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-5-6",
+     "cite": "Ep. 5, 6",
+     "cells": [
+      "Ep.",
+      "5, 6",
+      "magnus ille est quī fictilibus sīc ūtitur quemadmodum argentō",
+      "\"great is he who uses clay dishes as if they were silver\" — the everyday plates",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-20-1",
+     "cite": "Ep. 20, 1",
+     "cells": [
+      "Ep.",
+      "20, 1",
+      "verba rēbus probā",
+      "\"prove your words by deeds\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-20-5",
+     "cite": "Ep. 20, 5",
+     "cells": [
+      "Ep.",
+      "20, 5",
+      "quid est sapientia? semper idem velle atque idem nōlle",
+      "\"what is wisdom? always to want the same thing and refuse the same thing\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-27-8",
+     "cite": "Ep. 27, 8",
+     "cells": [
+      "Ep.",
+      "27, 8",
+      "bona mēns nec commodātur nec emitur",
+      "\"good sense can't be borrowed or bought\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-80-4",
+     "cite": "Ep. 80, 4",
+     "cells": [
+      "Ep.",
+      "80, 4",
+      "quid tibi opus est ut sīs bonus? velle",
+      "\"what do you need to be good? To want to\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-123-3",
+     "cite": "Ep. 123, 3",
+     "cells": [
+      "Ep.",
+      "123, 3",
+      "quidquid vult habēre nēmō potest, illud potest, nōlle quod nōn habet, rēbus oblātīs hilaris ūtī",
+      "\"no one can have whatever he wants; he can not want what he doesn't have, and cheerfully use what is offered\"",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Labor, ōtium, lūdus — work, rest, play"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-3-6",
+     "cite": "Ep. 3, 6",
+     "cells": [
+      "Ep.",
+      "3, 6",
+      "et quiēscentī agendum et agentī quiēscendum est",
+      "\"the resting must work, and the working must rest\"",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-15-4",
+     "cite": "Ep. 15, 4",
+     "cells": [
+      "Ep.",
+      "15, 4",
+      "cursus et cum aliquō pondere manūs mōtae et saltus vel ille quī corpus in altum levat vel ille quī in longum mittit",
+      "\"running, swinging a weight, and jumping — high or long\" — the garden games",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-15-10",
+     "cite": "Ep. 15, 10",
+     "cells": [
+      "Ep.",
+      "15, 10",
+      "quid tibi cum cēterīs? tē ipse antecessistī",
+      "\"what do you care about the others? you've beaten yourself\" — after the race",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-48-6",
+     "cite": "Ep. 48, 6",
+     "cells": [
+      "Ep.",
+      "48, 6",
+      "‘mūs syllaba est; mūs autem cāseum rōdit; syllaba ergō cāseum rōdit.’",
+      "\"‘mouse is a syllable; a mouse nibbles cheese; so a syllable nibbles cheese’\" — the silly syllogism",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-52-10",
+     "cite": "Ep. 52, 10",
+     "cells": [
+      "Ep.",
+      "52, 10",
+      "apud Pȳthagoram discipulīs quīnque annīs tacendum erat",
+      "\"with Pythagoras, pupils had to keep silent for five years\" — the quiet game",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-56-9",
+     "cite": "Ep. 56, 9",
+     "cells": [
+      "Ep.",
+      "56, 9",
+      "numquam vacat lascīvīre districtīs",
+      "\"the busy have no time to get up to mischief\"",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-71-2",
+     "cite": "Ep. 71, 2",
+     "cells": [
+      "Ep.",
+      "71, 2",
+      "nēmō, quamvīs parātōs habeat colōrēs, similitūdinem reddet, nisi jam cōnstat quid velit pingere",
+      "\"however ready your paints, you'll get no likeness unless you know what you want to paint\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-76-9",
+     "cite": "Ep. 76, 9",
+     "cells": [
+      "Ep.",
+      "76, 9",
+      "habet vōcem: sed quantō clāriōrem canēs, acūtiōrem aquilae, graviōrem taurī, dulciōrem mōbiliōremque lusciniī?",
+      "\"man has a voice: but dogs have a louder one, eagles a shriller, bulls a deeper, the nightingale a sweeter and nimbler\" — the animal-noises game",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-83-3",
+     "cite": "Ep. 83, 3",
+     "cells": [
+      "Ep.",
+      "83, 3",
+      "cum mē mōvī, lassus sum",
+      "\"once I've moved, I'm tired\" — the old man's exercise",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-83-5",
+     "cite": "Ep. 83, 5",
+     "cells": [
+      "Ep.",
+      "83, 5",
+      "quod rārō cursōribus ēvenit, hieran fēcimus",
+      "\"as seldom happens with runners, it was a dead heat\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-85-41",
+     "cite": "Ep. 85, 41",
+     "cells": [
+      "Ep.",
+      "85, 41",
+      "elephantum minimus Aethiops jubet subsīdere in genua et ambulāre per fūnem",
+      "\"a tiny Ethiopian makes the elephant kneel and walk the tightrope\" — the circus",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-108-29",
+     "cite": "Ep. 108, 29",
+     "cells": [
+      "Ep.",
+      "108, 29",
+      "in eōdem prātō bōs herbam quaerit, canis leporem, cicōnia lacertam",
+      "\"in the same meadow the ox looks for grass, the dog for a hare, the stork for a lizard\" — the field by the house",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Animus et vīta — the little philosophy"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "ep-4-1",
+     "cite": "Ep. 4, 1",
+     "cells": [
+      "Ep.",
+      "4, 1",
+      "persevērā ut coepistī",
+      "\"keep on as you began\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-8-9",
+     "cite": "Ep. 8, 9",
+     "cells": [
+      "Ep.",
+      "8, 9",
+      "aliēnum est omne quidquid optandō ēvenit",
+      "Seneca quoting Publilius (A 1): \"everything that comes by wishing is not ours\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ep-23-3",
+     "cite": "Ep. 23, 3",
+     "cells": [
+      "Ep.",
+      "23, 3",
+      "hoc ante omnia fac, mī Lūcīlī: disce gaudēre",
+      "\"above all, learn to be glad\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-23-8",
+     "cite": "Ep. 23, 8",
+     "cells": [
+      "Ep.",
+      "23, 8",
+      "eōrum mōre quae flūminibus innatant, nōn eunt sed feruntur",
+      "\"like things floating in rivers, they don't go — they are carried\" — sticks in the stream",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-28-9",
+     "cite": "Ep. 28, 9",
+     "cells": [
+      "Ep.",
+      "28, 9",
+      "initium est salūtis nōtitia peccātī",
+      "\"the beginning of getting better is knowing what you did wrong\" (Epicurus)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-44-7",
+     "cite": "Ep. 44, 7",
+     "cells": [
+      "Ep.",
+      "44, 7",
+      "quod ēvenit in labyrinthō properantibus: ipsa illōs vēlōcitās implicat",
+      "\"as happens to those who hurry in a maze: their speed itself entangles them\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-49-12",
+     "cite": "Ep. 49, 12",
+     "cells": [
+      "Ep.",
+      "49, 12",
+      "vēritātis simplex ōrātiō est",
+      "\"the speech of truth is simple\" (Euripides)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ep-94-43",
+     "cite": "Ep. 94, 43",
+     "cells": [
+      "Ep.",
+      "94, 43",
+      "nīl nimis. avārus animus nūllō satiātur lucrō. ab aliō expectēs alterī quod fēceris",
+      "Seneca's three proverbs that \"strike even the ignorant\": nothing in excess; greed is never full; expect from another what you did to another (Publ. A 2)",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ep-108-11",
+     "cite": "Ep. 108, 11",
+     "cells": [
+      "Ep.",
+      "108, 11",
+      "is minimō eget mortālis quī minimum cupit. quod vult habet quī velle quod satis est potest",
+      "two Publilian lines quoted by Seneca (Publ. I 57; Ps.-Publ. Q 18)",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The twenty most useful for daily family speech, ready to say as they stand:"
+  },
+  {
+   "type": "prose",
+   "md": "1. sī vīs amārī, amā (Ep. 9, 6)\n2. ‘quantum’ inquis ‘prōficiam?’ quantum temptāveris (Ep. 76, 5)\n3. nōlle in causā est, nōn posse praetenditur (Ep. 116, 8)\n4. dūcunt volentem fāta, nōlentem trahunt (Ep. 107, 11)\n5. ‘nihil est aut certē exiguum est; dūrēmus; jam dēsinet’ (Ep. 78, 13)\n6. nec siccī sint oculī āmissō amīcō nec fluant; lacrimandum est, nōn plōrandum (Ep. 63, 1)\n7. sine spectātōre cessat dolor (Ep. 99, 16)\n8. venter praecepta nōn audit: poscit, appellat (Ep. 21, 11)\n9. nihil contemnit ēsuriēns (Ep. 119, 5)\n10. ‘malum pānem’ inquis. expectā: bonus fīet; etiam illum tibi tenerum et silīgineum famēs reddet (Ep. 123, 2)\n11. pānis deinde siccus et sine mēnsā prandium, post quod nōn sunt lavandae manūs (Ep. 83, 6)\n12. itaque mēcum studē, mēcum cēnā, mēcum ambulā (Ep. 55, 11)\n13. somnium narrāre vigilantis est (Ep. 53, 8)\n14. multa per noctem habita terrōrī diēs vertit ad rīsum (Ep. 104, 24)\n15. tantō melior, surge et īnspīrā et clīvum istum ūnō sī potes spīritū exsuperā (Ep. 31, 4)\n16. quid tibi cum cēterīs? tē ipse antecessistī (Ep. 15, 10)\n17. mūtuō ista fīunt, et hominēs, dum docent, discunt (Ep. 7, 8)\n18. nēmō nostrum est īdem māne quī fuit prīdiē (Ep. 58, 22)\n19. crāstinum sī adjēcerit deus, laetī recipiāmus (Ep. 12, 9)\n20. nōn sum ūnī angulō nātus, patria mea tōtus hic mundus est (Ep. 28, 4)"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Narrātōrī — for telling a story"
+  },
+  {
+   "type": "prose",
+   "md": "Ten for a storyteller — openings, arrivals, weather, endings:"
+  },
+  {
+   "type": "prose",
+   "md": "1. ita fac, mī Lūcīlī: vindicā tē tibi, et tempus quod adhūc aut auferēbātur aut subripiēbātur aut excidēbat collige et servā (Ep. 1, 1)\n2. dum differtur vīta trānscurrit (Ep. 1, 2)\n3. vēneram in suburbānum meum et querēbar dē impēnsīs aedificiī dīlābentis (Ep. 12, 1)\n4. itinere cōnfectus incommodō magis quam longō in Albānum meum multā nocte pervēnī: nihil habeō parātī nisi mē (Ep. 123, 1)\n5. tantum lutī tōtā viā fuit ut possim vidērī nihilōminus nāvigāsse (Ep. 57, 1)\n6. Ulixem nōn fuisse tam īrātō marī nātum ut ubīque naufragia faceret: nausiātor erat (Ep. 53, 4)\n7. vēr aperīre sē coepit, sed jam inclīnātum in aestātem, quō tempore calēre dēbēbat, intepuit nec adhūc illī fidēs est; saepe enim in hiemem revolvitur (Ep. 67, 1)\n8. dētrīmentum jam diēs sēnsit (Ep. 122, 1)\n9. quōmodo fābula, sīc vīta: nōn quam diū, sed quam bene ācta sit, rēfert (Ep. 77, 20)\n10. omnia ista in longā vītā sunt, quōmodo in longā viā et pulvis et lutum et pluvia (Ep. 96, 3)"
+  }
+ ]
+}

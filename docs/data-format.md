@@ -63,6 +63,17 @@ Category headings, filter labels, per-category counts, and the hero entry total 
 - `review` is as a record's; a table without it is shown as not yet reviewed.
 - Unknown fields are refused. `scripts/consonantal_j.py` reads the tables' Latin, and `scripts/check_quantities.py` their heads.
 
+## Quotations
+
+`data/loci/` has the quotations (*Locī*): `index.json` and one `<slug>.json` for each collection. The files are exported from the editor's own files; put a new export in whole and never edit one here. `scripts/loci.py` checks them before anything else is built and refuses what does not fit.
+
+- `index.json`: `groups`, in reading order, each with `latin`, `english`, and `collections` (`slug`, `title`, `rows`: the number of quotations, which must be right); and `occasions` (`id`, `latin`, `english`). A file that is not listed, and a collection without a line in `COLLECTIONS` in `scripts/loci.py` (its English name and its author), are refused.
+- `<slug>.json`: `slug`, `title`, `rows`, an optional `child`, and `blocks`, in order:
+  - `heading`: `level` (1 to 4) and `text`, Latin with an English gloss or not;
+  - `prose`: `md`, a paragraph or a list in light Markdown (`**bold**`, `*italic*`, `[text](https://…)`, `\*` for an asterisk; all else is escaped). A paragraph `# …` alone is a heading of level 1;
+  - `loci`: `columns`, `roles` (the index of the column of the `work`, the `locus`, the `latin`, the `use`, and the `child` mark; the last two may be null), and `rows`, each with an `id` unique in its collection, `cite` (the citation as it is printed), `cells`, and optionally `occ` (ids of occasions) and `rate` (1 to 3, how commonly the line can be used). A column that no role names is shown under the quotation with its name;
+  - `table`: `columns` and `rows`, any other small table.
+
 ## Entry example
 
 This abbreviated example illustrates the shape; it is not an additional vocabulary entry:

@@ -1,0 +1,2185 @@
+{
+ "slug": "plautus",
+ "title": "Locī ex Plautō — sermō cotīdiānus ex cōmoediīs",
+ "rows": 136,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Phrases that can be dropped verbatim into daily spoken Latin, on the model of Ranieri's *Conversational Latin of Virgil's Eclogues*. Cited as \"(Aul. 89)\", \"(Men. 225b)\". Every line was checked against the full text, in the Perseus Digital Library's own text of Plautus (ed. F. Leo, Berlin 1895, CC-BY-SA, via the PerseusDL *canonical-latinLit* repository), except Stich. 709, which was checked against the Latin Library text. Leo's line numbers are the vulgate numbers that Lindsay's OCT and the Latin Library also use; split lines are cited with Leo's letters (225b, 1352c). Spelling follows the edition (*quom, quoi, salvos, optumē, -n'* for *-ne*, *ei* for *ī*), with the classical form noted in the \"use\" column; Leo's scansion accents are dropped and full macrons supplied (hidden quantities after Lewis). ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "prose",
+   "md": "**Register.** Plautus is the largest body of Latin written to be *spoken*: short cola, vocatives, particles (*age, agedum, heus, eho, em, st, ohē, amābō, sīs* = *sī vīs*, *quaesō, obsecrō*), interrupted sentences, and formulaic exchanges (greeting, farewell, \"anything else?\", \"I'll be right back\") that recur play after play — which is exactly what a household needs. Pronunciation is pre-classical: *-os/-om* after *u/v* (*salvos, servom*), *-u-* for *-i-* (*optumus, maxumē*), *quom* = *cum*, *quoi* = *cui*, *vorto* = *verto*, *mēd/tēd* = *mē/tē*, enclitic *-n'* = *-ne*, and iambic shortening in speech (*ego, modo, cavē, abī* pronounced short). None of this is a barrier: say the classical forms if you prefer; the phrases survive intact."
+  },
+  {
+   "type": "prose",
+   "md": "**Oaths.** *hercle* (and *mehercle*) is men's speech; *ēcastor* and *mēcastor* belong to women; *ēdepol* and *pol* are used by both sexes, *pol* a little more by women (so Gellius 11.6, and the plays bear it out: Staphyla *ēcastor*, Cleostrata *ēcastor*, Euclio and the slaves *hercle*; everyone *ēdepol/pol*). They are mild — \"by golly\", \"honestly\" — and sit anywhere in the sentence: *nimis hercle invītus abeō*, *Pol ego haud perbene*. The interjections are: *eu, euge, eugepae* (approval), *papae* (astonishment), *attat / attatae* (sudden realisation, \"aha / uh-oh\"), *vae* + dat. (threat), *heu, ēheu* (grief), *em* (\"there!\", handing or pointing), *ehem* (\"oh! — it's you\"), *eho* (\"hey, look here\"), *ohē* (\"whoa, enough\"), *st* (\"shh\"), *apage* (\"away with it / no thanks\")."
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Play",
+    "Line",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "amph-309",
+     "cite": "Plaut. Amph. 309",
+     "cells": [
+      "Amph.",
+      "309",
+      "Quis homō?",
+      "\"who's there?\" — Sōsia hearing someone in the dark",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amph-310-311",
+     "cite": "Plaut. Amph. 310–311",
+     "cells": [
+      "Amph.",
+      "310–311",
+      "Apage, nōn placet mē hoc noctis ēsse: cēnāvī modo; proin tū istam cēnam largīre, sī sapis, ēsurientibus",
+      "declining seconds: \"away with it! I don't care to eat at this time of night; I've just dined, so give that dinner to the hungry, if you've any sense\" (the *cēna* on offer is a beating)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "amph-341",
+     "cite": "Plaut. Amph. 341",
+     "cells": [
+      "Amph.",
+      "341",
+      "Quō ambulās tū?",
+      "\"where are you off to?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amph-364b",
+     "cite": "Plaut. Amph. 364b",
+     "cells": [
+      "Amph.",
+      "364b",
+      "Quid ais? quid nōmen tibi est?",
+      "\"what's that? what's your name?\" — to a new child at the playground",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "amph-543b-545",
+     "cite": "Plaut. Amph. 543b–545",
+     "cells": [
+      "Amph.",
+      "543b–545",
+      "Abī prae, Sōsia, jam ego sequar. numquid vīs? — Etiam: ut āctūtum adveniās. — Licet, prius tuā opīniōne hīc aderō: bonum animum habē.",
+      "leaving the house: \"go on ahead, I'll follow; anything else? — yes: come back soon — will do, I'll be back before you expect; chin up\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amph-674",
+     "cite": "Plaut. Amph. 674",
+     "cells": [
+      "Amph.",
+      "674",
+      "Sequere hāc mē modo … nē timē.",
+      "\"just follow me this way … don't be scared\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amph-765b",
+     "cite": "Plaut. Amph. 765b",
+     "cells": [
+      "Amph.",
+      "765b",
+      "Manē, manē, obsecrō tē.",
+      "\"wait, wait, please\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "amph-802d-803b",
+     "cite": "Plaut. Amph. 802d–803b",
+     "cells": [
+      "Amph.",
+      "802d–803b",
+      "Euge optimē. nunc exquīre. — Nē interpellā. perge porrō dīcere.",
+      "\"bravo! now ask him\" — \"don't interrupt; go on with the story\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amph-1020-1021b",
+     "cite": "Plaut. Amph. 1020–1021b",
+     "cells": [
+      "Amph.",
+      "1020–1021b",
+      "heus, ecquis hīc est? ecquis hoc aperit ōstium? — Quis ad forēs est? — Ego sum.",
+      "knocking: \"anybody home? who's at the door? — it's me\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "amph-1098-1119",
+     "cite": "Plaut. Amph. 1098, 1119",
+     "cells": [
+      "Amph.",
+      "1098, 1119",
+      "quid fit deinde? / quid fit deinde? porrō loquere.",
+      "\"and then what happened?\" — keeping a story going",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "asin-40",
+     "cite": "Plaut. Asin. 40",
+     "cells": [
+      "Asin.",
+      "40",
+      "Fīat, gerātur mōs tibi.",
+      "\"all right, have it your way\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "asin-108-110b",
+     "cite": "Plaut. Asin. 108–110b",
+     "cells": [
+      "Asin.",
+      "108–110b",
+      "ego eō ad forum, nisi quid vīs. — Ei, bene ambulā. atque audīn etiam? … sī quid tē volam, ubi eris? — Ubicumque libitum erit animō meō.",
+      "\"I'm off to the shops unless you need anything — go, safe trip; oh, and listen … where will you be if I want you? — wherever I feel like\"; *audīn* = *audīsne*",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "asin-229",
+     "cite": "Plaut. Asin. 229",
+     "cells": [
+      "Asin.",
+      "229",
+      "Manē, manē, audī.",
+      "\"wait, wait, listen\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "asin-306",
+     "cite": "Plaut. Asin. 306",
+     "cells": [
+      "Asin.",
+      "306",
+      "Vae tibi.",
+      "\"you're in for it\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "asin-329b-446b",
+     "cite": "Plaut. Asin. 329b, 446b",
+     "cells": [
+      "Asin.",
+      "329b, 446b",
+      "Jam satis est mihi. / Heus jam satis tū.",
+      "\"that's enough for me\" / \"hey, that's enough out of you\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "asin-495",
+     "cite": "Plaut. Asin. 495",
+     "cells": [
+      "Asin.",
+      "495",
+      "lupus est homō hominī, nōn homō, quom quālis sit nōn nōvit.",
+      "the real wording of *homō hominī lupus*; *quom* = *cum*",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "asin-597",
+     "cite": "Plaut. Asin. 597",
+     "cells": [
+      "Asin.",
+      "597",
+      "Quō nunc abīs? quīn tū hīc manēs?",
+      "\"where are you going now? why not stay?\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "asin-638c",
+     "cite": "Plaut. Asin. 638c",
+     "cells": [
+      "Asin.",
+      "638c",
+      "Bonō animō es, nē formīdā.",
+      "\"cheer up, don't be frightened\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "asin-639-639b",
+     "cite": "Plaut. Asin. 639–639b",
+     "cells": [
+      "Asin.",
+      "639–639b",
+      "Sēcēde hūc, Libane, tē volō. — Sī quid vīs.",
+      "\"come over here, X, I want you — if you need something\" (substitute the name)",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "asin-921b",
+     "cite": "Plaut. Asin. 921b",
+     "cells": [
+      "Asin.",
+      "921b",
+      "Surge, amātor, ī domum.",
+      "\"up you get and home you go\" (drop *amātor*)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "asin-922",
+     "cite": "Plaut. Asin. 922",
+     "cells": [
+      "Asin.",
+      "922",
+      "Nūllus sum.",
+      "\"I'm finished\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "asin-940b-941b",
+     "cite": "Plaut. Asin. 940b–941b",
+     "cells": [
+      "Asin.",
+      "940b–941b",
+      "Dā sāvium etiam prius quam abīs. … sequere hāc mē, mī anime. — Ego vērō sequor.",
+      "\"a kiss before you go … follow me this way, my darling — coming\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-23-25",
+     "cite": "Plaut. Aul. 23–25",
+     "cells": [
+      "Aul.",
+      "23–25",
+      "ea mihi cottīdiē aut tūre aut vīnō aut aliquī semper supplicat, dat mihi corōnās",
+      "the household god of the prologue on Euclio's daughter: \"every day she always worships me with incense or wine or something, and gives me garlands\" (*cottīdiē* as the edition prints it)",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "aul-40",
+     "cite": "Plaut. Aul. 40",
+     "cells": [
+      "Aul.",
+      "40",
+      "Exī, inquam. age exī.",
+      "\"out, I say — come on, out\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-55-56",
+     "cite": "Plaut. Aul. 55–56",
+     "cells": [
+      "Aul.",
+      "55–56",
+      "abscēde etiam nunc — etiam nunc — etiam — ohē, istīc astātō.",
+      "\"back up … a bit more … more … whoa, stop right there\" — taking a photo, placing a child",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-89",
+     "cite": "Plaut. Aul. 89",
+     "cells": [
+      "Aul.",
+      "89",
+      "abī intrō, occlūde jānuam. jam ego hīc erō.",
+      "\"go in, shut the door, I'll be right back\"",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-103-103b",
+     "cite": "Plaut. Aul. 103–103b",
+     "cells": [
+      "Aul.",
+      "103–103b",
+      "Tacē atque abī intrō. — Taceō atque abeō.",
+      "\"hush and go in — hushing and going\" (the ideal compliant answer)",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-182-183b",
+     "cite": "Plaut. Aul. 182–183b",
+     "cells": [
+      "Aul.",
+      "182–183b",
+      "Salvos atque fortūnātus, Eucliō, semper siēs. — Dī tē ament, Megadōre. — Quid tū? rēctēn atque ut vīs valēs?",
+      "full greeting exchange; *salvos* = *salvus*, *siēs* = *sīs*, *rēctēn* = *rēctēne*",
+      ""
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-192b",
+     "cite": "Plaut. Aul. 192b",
+     "cells": [
+      "Aul.",
+      "192b",
+      "Tacē, bonum habē animum.",
+      "\"hush — cheer up\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-207",
+     "cite": "Plaut. Aul. 207",
+     "cells": [
+      "Aul.",
+      "207",
+      "Dī mē servant, salva rēs est.",
+      "relief: \"thank heaven, all's well\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-269-270",
+     "cite": "Plaut. Aul. 269–270",
+     "cells": [
+      "Aul.",
+      "269–270",
+      "heus, Staphyla, tē vocō. ecquid audīs?",
+      "\"hey X, I'm calling you. do you hear me?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-296b-296c",
+     "cite": "Plaut. Aul. 296b–296c",
+     "cells": [
+      "Aul.",
+      "296b–296c",
+      "Quid negōtist? — Quid negōtī sit rogās?",
+      "\"what's the matter? — you're asking what's the matter?\"; *negōtist* = *negōtī est*",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-415",
+     "cite": "Plaut. Aul. 415",
+     "cells": [
+      "Aul.",
+      "415",
+      "Redī. quō fugis nunc? tenē, tenē.",
+      "\"come back! where are you running? catch him!\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-444b",
+     "cite": "Plaut. Aul. 444b",
+     "cells": [
+      "Aul.",
+      "444b",
+      "Quō abīs? redī rūrsum.",
+      "\"where are you going? come back\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-640b-641",
+     "cite": "Plaut. Aul. 640b–641",
+     "cells": [
+      "Aul.",
+      "640b–641",
+      "Ostende hūc manūs. — Em tibi, ostendī, eccās.",
+      "\"show me your hands — there, shown, here they are\" (before eating; *eccās* = *ecce eās*)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-655",
+     "cite": "Plaut. Aul. 655",
+     "cells": [
+      "Aul.",
+      "655",
+      "Manē, manē. quis illīc est?",
+      "\"wait, wait — who's that over there?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-713",
+     "cite": "Plaut. Aul. 713",
+     "cells": [
+      "Aul.",
+      "713",
+      "Periī interiī occidī. quō curram? quō nōn curram? tenē, tenē. quem? quis?",
+      "the lost-pot aria; for lost keys",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "aul-732b",
+     "cite": "Plaut. Aul. 732b",
+     "cells": [
+      "Aul.",
+      "732b",
+      "Animō bonō es.",
+      "\"cheer up\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "capt-138-139",
+     "cite": "Plaut. Capt. 138–139",
+     "cells": [
+      "Capt.",
+      "138–139",
+      "Ergasile, salvē. — Dī tē bene ament, Hēgiō. — Nē flē.",
+      "greeting and answer; then \"don't cry\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "capt-152",
+     "cite": "Plaut. Capt. 152",
+     "cells": [
+      "Capt.",
+      "152",
+      "nunc habē bonum animum.",
+      "\"now cheer up\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "capt-202",
+     "cite": "Plaut. Capt. 202",
+     "cells": [
+      "Capt.",
+      "202",
+      "in rē malā animō sī bonō ūtāre, adjuvat.",
+      "\"a good spirit in a bad spot helps\"; *ūtāre* = *ūtāris*",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "capt-452-452c",
+     "cite": "Plaut. Capt. 452–452c",
+     "cells": [
+      "Capt.",
+      "452–452c",
+      "tū intrō abī. — Bene ambulātō. — Bene valē.",
+      "\"you go in — safe journey — goodbye\"; *ambulātō* fut. impv.",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "capt-843",
+     "cite": "Plaut. Capt. 843",
+     "cells": [
+      "Capt.",
+      "843",
+      "Bene facis.",
+      "\"good of you / well done\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "capt-859-859b",
+     "cite": "Plaut. Capt. 859–859b",
+     "cells": [
+      "Capt.",
+      "859–859b",
+      "Cedo manum. — Em manum.",
+      "\"give me your hand — here's my hand\" (crossing the road)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "capt-866-866b",
+     "cite": "Plaut. Capt. 866–866b",
+     "cells": [
+      "Capt.",
+      "866–866b",
+      "Ēsurīre mihi vidēre. — Mī quidem ēsuriō, nōn tibi.",
+      "\"you look hungry to me — I'm hungry for me, not for you\"; *vidēre* = *vidēris*",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "capt-900-900b",
+     "cite": "Plaut. Capt. 900–900b",
+     "cells": [
+      "Capt.",
+      "900–900b",
+      "Cūrā quam optumē potes. — Bene ambulā et redambulā.",
+      "\"see to it as best you can — safe trip there and back\"; *optumē* = *optimē*",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "capt-1006b",
+     "cite": "Plaut. Capt. 1006b",
+     "cells": [
+      "Capt.",
+      "1006b",
+      "Salvē, exoptāte gnāte mī.",
+      "\"hello, my longed-for son\"; *gnāte* = *nāte*",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cas-148",
+     "cite": "Plaut. Cas. 148",
+     "cells": [
+      "Cas.",
+      "148",
+      "St! tacē atque abī.",
+      "\"shh! quiet, and off you go\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cas-231-231e",
+     "cite": "Plaut. Cas. 231–231e",
+     "cells": [
+      "Cas.",
+      "231–231e",
+      "quō nunc abīs? — Mitte mē. — Manē. — Nōn maneō. — At pol ego tē sequar.",
+      "\"where are you off to? — let me go — wait — I won't — then I'll follow you\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cas-233",
+     "cite": "Plaut. Cas. 233",
+     "cells": [
+      "Cas.",
+      "233",
+      "Nōlō amēs.",
+      "\"I don't want you to love me\" — toddler refusing a cuddle",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cas-526-526b",
+     "cite": "Plaut. Cas. 526–526b",
+     "cells": [
+      "Cas.",
+      "526–526b",
+      "cūrā, ego ad forum modo ībō: jam hīc erō. — Bene ambulā.",
+      "\"mind things, I'm just popping to the shops, back soon — safe trip\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cas-577-578",
+     "cite": "Plaut. Cas. 577–578",
+     "cells": [
+      "Cas.",
+      "577–578",
+      "quid agis, mea fēstīvitās? — Tē ēcastor praestōlābar.",
+      "\"how are you, my delight? — I was waiting for you\" (a woman: *ēcastor*)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cas-632c-634b",
+     "cite": "Plaut. Cas. 632c–634b",
+     "cells": [
+      "Cas.",
+      "632c–634b",
+      "Quid tibi est? quid timida es? — Periī. — Quid, periistī? — Periī, et tū periistī. — Ā, periī? quid ita? — Vae tibi. — Immō, vae tibi sit.",
+      "mock panic, line by line",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "cas-634c",
+     "cite": "Plaut. Cas. 634c",
+     "cells": [
+      "Cas.",
+      "634c",
+      "Nē cadam, amābō, tenē mē.",
+      "\"hold me so I don't fall, please\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cas-765-766",
+     "cite": "Plaut. Cas. 765–766",
+     "cells": [
+      "Cas.",
+      "765–766",
+      "quīn agitis hodiē? quīn datis, sī quid datis? properāte, cēnam jam esse coctam oportuit.",
+      "chivvying the cooks: \"come on! dinner should have been done by now\"",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "cas-801-801b",
+     "cite": "Plaut. Cas. 801–801b",
+     "cells": [
+      "Cas.",
+      "801–801b",
+      "Quid agis, mea salūs? — Ēsuriō hercle, atque adeō hau salūbriter.",
+      "\"how are you? — starving, and not in a healthy way\"; *hau* = *haud*",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "curc-16",
+     "cite": "Plaut. Curc. 16",
+     "cells": [
+      "Curc.",
+      "16",
+      "salvē, valuistīn?",
+      "\"hi — been well?\"; *valuistīn* = *valuistīne*",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "curc-95-95b",
+     "cite": "Plaut. Curc. 95–95b",
+     "cells": [
+      "Curc.",
+      "95–95b",
+      "Tacē, occultēmus lūmen et vōcem. — Licet.",
+      "\"hush, let's hide light and voice — OK\" (hide-and-seek)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "curc-183-183b",
+     "cite": "Plaut. Curc. 183–183b",
+     "cells": [
+      "Curc.",
+      "183–183b",
+      "Quid, taceam? quīn tū īs dormītum? — Dormiō, nē occlāmitēs.",
+      "\"me, be quiet? why don't you go to bed? — I *am* asleep, stop shouting\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "curc-203",
+     "cite": "Plaut. Curc. 203",
+     "cells": [
+      "Curc.",
+      "203",
+      "Bene valē, ocule mī.",
+      "\"bye, apple of my eye\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "curc-234b-236",
+     "cite": "Plaut. Curc. 234b–236",
+     "cells": [
+      "Curc.",
+      "234b–236",
+      "Salvē, Palinūre. — … salvētō. quid agis? — Vīvō. — Nempe ut dignus es. sed quid tibi est?",
+      "\"how are you? — alive — as you deserve. but what's wrong with you?\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "curc-276",
+     "cite": "Plaut. Curc. 276",
+     "cells": [
+      "Curc.",
+      "276",
+      "heus Phaedrome, exī, exī, exī, inquam, ōcius.",
+      "\"come out, out, out, I say, quick!\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "curc-306-307",
+     "cite": "Plaut. Curc. 306–307",
+     "cells": [
+      "Curc.",
+      "306–307",
+      "Curculiō exoptāte, salvē. — Salvē. — Salvom gaudeō tē advenīre. cedo tuam mī dexteram.",
+      "welcome home with handshake; *salvom* = *salvum*",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "curc-312-313",
+     "cite": "Plaut. Curc. 312–313",
+     "cells": [
+      "Curc.",
+      "312–313",
+      "properātin ōcius? … — Vīn' aquam?",
+      "\"hurry up, will you? — want some water?\"; *properātin* = *-tisne*, *vīn* = *vīsne*",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "curc-516-516d",
+     "cite": "Plaut. Curc. 516–516d",
+     "cells": [
+      "Curc.",
+      "516–516d",
+      "numquid vīs? — Bene valē. — Valē. — Heus tū, tibi ego dīcō.",
+      "\"anything else? — bye — bye — hey you, I'm talking to you\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "men-137-138d",
+     "cite": "Plaut. Men. 137–138d",
+     "cells": [
+      "Men.",
+      "137–138d",
+      "Quis homō est? — Ego sum. — … salvē. — Salvē. — Quid agis?",
+      "the standard opener",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "men-158-158d",
+     "cite": "Plaut. Men. 158–158d",
+     "cells": [
+      "Men.",
+      "158–158d",
+      "Concēde hūc ā foribus. — Fīat. — Etiam concēde hūc. — Licet.",
+      "\"move away from the door — fine — further — OK\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "men-182",
+     "cite": "Plaut. Men. 182",
+     "cells": [
+      "Men.",
+      "182",
+      "Anime mī, Menaechme, salvē.",
+      "\"hello, my darling\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "men-215-215b",
+     "cite": "Plaut. Men. 215–215b",
+     "cells": [
+      "Men.",
+      "215–215b",
+      "Quandō vīs venī, parāta rēs erit. — Properā modo.",
+      "\"come whenever you like, it'll be ready — just hurry\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "men-225b-225c",
+     "cite": "Plaut. Men. 225b–225c",
+     "cells": [
+      "Men.",
+      "225b–225c",
+      "Redī cito. — Jam ego hīc erō.",
+      "\"come back quickly — I'll be right back\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "men-387",
+     "cite": "Plaut. Men. 387",
+     "cells": [
+      "Men.",
+      "387",
+      "Eāmus intrō, ut prandeāmus.",
+      "\"let's go in and have lunch\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "men-432-432b",
+     "cite": "Plaut. Men. 432–432b",
+     "cells": [
+      "Men.",
+      "432–432b",
+      "eho Messēniō, accēde hūc. — Quid negōtī est?",
+      "\"hey X, come here — what's up?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "men-621b-625b",
+     "cite": "Plaut. Men. 621b–625b",
+     "cells": [
+      "Men.",
+      "621b–625b",
+      "Nūgās agis. … Nunc tū nōn nūgās agis. … Em rūrsum nunc nūgās agis.",
+      "\"nonsense\" — \"now you're *not* talking nonsense\" — \"there, nonsense again\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "men-696-697",
+     "cite": "Plaut. Men. 696–697",
+     "cells": [
+      "Men.",
+      "696–697",
+      "heus tū, tibi dīcō, manē, redī. etiamne astās?",
+      "\"hey you, I'm talking to you, wait, come back — still standing there?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "men-850b",
+     "cite": "Plaut. Men. 850b",
+     "cells": [
+      "Men.",
+      "850b",
+      "Fuge domum, quantum potest.",
+      "\"run home as fast as you can\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "men-926",
+     "cite": "Plaut. Men. 926",
+     "cells": [
+      "Men.",
+      "926",
+      "Ubi satur sum, nūlla crepitant; quandō ēsuriō, tum crepant.",
+      "tummy rumbles",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "mil-172b-173b",
+     "cite": "Plaut. Mil. 172b–173b",
+     "cells": [
+      "Mil.",
+      "172b–173b",
+      "Occīsī sumus. — Quid negōtist? — Rēs palamst.",
+      "\"we're done for — what's wrong? — the secret's out\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "mil-241b",
+     "cite": "Plaut. Mil. 241b",
+     "cells": [
+      "Mil.",
+      "241b",
+      "Euge euge, lepidē, laudō commentum tuom.",
+      "\"bravo, nicely done, I like your idea\"; *tuom* = *tuum*",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mil-902-902b",
+     "cite": "Plaut. Mil. 902–902b",
+     "cells": [
+      "Mil.",
+      "902–902b",
+      "Salvē, architecte. — Salva sīs.",
+      "masc. and fem. forms side by side",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "mil-936",
+     "cite": "Plaut. Mil. 936",
+     "cells": [
+      "Mil.",
+      "936",
+      "Bene ambulā, bene rem gerās.",
+      "\"safe trip and good luck with it\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "mil-1129-1129b",
+     "cite": "Plaut. Mil. 1129–1129b",
+     "cells": [
+      "Mil.",
+      "1129–1129b",
+      "sed abī intrō. nōlī stāre. — Tibi sum oboediēns.",
+      "\"go in, don't stand there — I obey\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mil-1329-1329b",
+     "cite": "Plaut. Mil. 1329–1329b",
+     "cells": [
+      "Mil.",
+      "1329–1329b",
+      "Obsecrō licet complectī prius quam proficīscō? — Licet.",
+      "\"may I have a hug before I go? — you may\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mil-1332b",
+     "cite": "Plaut. Mil. 1332b",
+     "cells": [
+      "Mil.",
+      "1332b",
+      "Curre intrō atque ecfertō aquam.",
+      "\"run in and fetch water\"; *ecfertō* = *effertō*",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mil-1345",
+     "cite": "Plaut. Mil. 1345",
+     "cells": [
+      "Mil.",
+      "1345",
+      "Nē timē, voluptās mea.",
+      "\"don't be scared, sweetheart\"",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "mil-1387",
+     "cite": "Plaut. Mil. 1387",
+     "cells": [
+      "Mil.",
+      "1387",
+      "quid stās? quīn intrō īs?",
+      "\"why are you standing there? go in\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "mil-1425c",
+     "cite": "Plaut. Mil. 1425c",
+     "cells": [
+      "Mil.",
+      "1425c",
+      "Grātiam habeō tibi.",
+      "\"thank you\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "most-1",
+     "cite": "Plaut. Most. 1",
+     "cells": [
+      "Most.",
+      "1",
+      "Exī ē culīnā sīs forās, mastīgia.",
+      "\"out of the kitchen, you rascal\"; *sīs* = *sī vīs*",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "most-308",
+     "cite": "Plaut. Most. 308",
+     "cells": [
+      "Most.",
+      "308",
+      "Age accumbe igitur. cedo aquam manibus, puere, appōne hīc mēnsulam.",
+      "\"sit down then; water for hands, boy; put the little table here\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "most-324b",
+     "cite": "Plaut. Most. 324b",
+     "cells": [
+      "Most.",
+      "324b",
+      "Cavē nē cadās, astā.",
+      "\"careful, don't fall — stand still\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "most-332-333c",
+     "cite": "Plaut. Most. 332–333c",
+     "cells": [
+      "Most.",
+      "332–333c",
+      "Cedo manum, nōlō equidem tē adflīgī. — Em tenē. — Age, ī simul.",
+      "\"give me your hand, I don't want you hurt — here, hold on — now walk with me\"",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "most-373-373b",
+     "cite": "Plaut. Most. 373–373b",
+     "cells": [
+      "Most.",
+      "373–373b",
+      "Callidamatēs, Callidamatēs, vigilā. — Vigilō, cedo bibam.",
+      "\"wake up! — I'm awake; give me a drink\"",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "most-376",
+     "cite": "Plaut. Most. 376",
+     "cells": [
+      "Most.",
+      "376",
+      "Quaesō ēdepol, exsurge; pater advenit.",
+      "\"please get up — Dad's coming\"",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "most-382",
+     "cite": "Plaut. Most. 382",
+     "cells": [
+      "Most.",
+      "382",
+      "Ecce autem iterum hic dēposīvit caput et dormit. suscitā.",
+      "\"look, he's put his head down again and is asleep. wake him\"",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "most-383",
+     "cite": "Plaut. Most. 383",
+     "cells": [
+      "Most.",
+      "383",
+      "Etiam vigilās?",
+      "\"are you awake yet?\"",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "most-445",
+     "cite": "Plaut. Most. 445",
+     "cells": [
+      "Most.",
+      "445",
+      "heus, ecquis intust? aperītin forēs?",
+      "\"anyone in? open up!\"; *intust* = *intus est*, *aperītin* = *-tisne*",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "most-448-449c",
+     "cite": "Plaut. Most. 448–449c",
+     "cells": [
+      "Most.",
+      "448–449c",
+      "ere, salvē, salvom tē advēnisse gaudeō. usquīn valuistī? — Ūsque ut vidēs. — Factum optimē.",
+      "welcome home: \"glad you're back safe; well all along? — as you see — excellent\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "most-547",
+     "cite": "Plaut. Most. 547",
+     "cells": [
+      "Most.",
+      "547",
+      "unde īs?",
+      "\"where are you coming from?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "most-848b-848c",
+     "cite": "Plaut. Most. 848b–848c",
+     "cells": [
+      "Most.",
+      "848b–848c",
+      "Manē sīs videam, nē canis — — Agedum vidē.",
+      "\"wait, let me check there's no dog — go on, check\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "most-853b",
+     "cite": "Plaut. Most. 853b",
+     "cells": [
+      "Most.",
+      "853b",
+      "Fēcistī commodē, bene ambulā.",
+      "\"good of you; safe trip\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "most-1176-1176c",
+     "cite": "Plaut. Most. 1176–1176c",
+     "cells": [
+      "Most.",
+      "1176–1176c",
+      "Nōlō ōrēs. — Quaesō hercle. — Nōlō, inquam, ōrēs.",
+      "\"don't beg — please! — I said don't beg\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-129-130b",
+     "cite": "Plaut. Ps. 129–130b",
+     "cells": [
+      "Ps.",
+      "129–130b",
+      "St, tacē opsecrō hercle. — Quid negōtī est?",
+      "\"shh, quiet please — what's the matter?\"; *opsecrō* = *obsecrō*",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ps-240-240b",
+     "cite": "Plaut. Ps. 240–240b",
+     "cells": [
+      "Ps.",
+      "240–240b",
+      "Manē, manē, jam ut volēs mēd esse ita erō. — Nunc tū sapis.",
+      "\"wait, I'll be however you want — now you're being sensible\"; *mēd* = *mē*",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ps-242",
+     "cite": "Plaut. Ps. 242",
+     "cells": [
+      "Ps.",
+      "242",
+      "Quid properās? placidē.",
+      "\"what's the hurry? gently\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-330",
+     "cite": "Plaut. Ps. 330",
+     "cells": [
+      "Ps.",
+      "330",
+      "Properā, quid stās?",
+      "\"hurry up, why are you standing there?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "ps-457-457b",
+     "cite": "Plaut. Ps. 457–457b",
+     "cells": [
+      "Ps.",
+      "457–457b",
+      "Salvē. quid agitur? — Statur hīc ad hunc modum.",
+      "\"how's it going? — standing here, like this\" (the impersonal answer to the impersonal question)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ps-561",
+     "cite": "Plaut. Ps. 561",
+     "cells": [
+      "Ps.",
+      "561",
+      "At ego ad forum ībō. jam hīc erō.",
+      "\"I'm off to the shops; back soon\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-664-665c",
+     "cite": "Plaut. Ps. 664–665c",
+     "cells": [
+      "Ps.",
+      "664–665c",
+      "Quīn ubi pranderō, dabō operam somnō. — Sānē cēnseō. — Numquid vīs? — Dormītum ut abeās. — Abeō.",
+      "\"after lunch I'll nap — good idea — anything else? — that you go to bed — going\"",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ps-890-892",
+     "cite": "Plaut. Ps. 890–892",
+     "cells": [
+      "Ps.",
+      "890–892",
+      "intrō abī et cēnam coque. properā. — Quīn tū īs accubitum, et convīvās cedo, corrumpitur jam cēna.",
+      "\"go in and cook, hurry — why don't *you* sit down and produce the guests; dinner's spoiling\"",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ps-952b",
+     "cite": "Plaut. Ps. 952b",
+     "cells": [
+      "Ps.",
+      "952b",
+      "St, tacē, aedēs hīscunt.",
+      "\"shh, the door's opening\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "ps-1317",
+     "cite": "Plaut. Ps. 1317",
+     "cells": [
+      "Ps.",
+      "1317",
+      "Vae victīs.",
+      "in Plautus before Livy's Brennus",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "ps-1320-1320d",
+     "cite": "Plaut. Ps. 1320–1320d",
+     "cells": [
+      "Ps.",
+      "1320–1320d",
+      "heu heu heu. — Dēsine. — Doleō.",
+      "\"ow ow ow — stop it — it hurts\"",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rud-184b-184c",
+     "cite": "Plaut. Rud. 184b–184c",
+     "cells": [
+      "Rud.",
+      "184b–184c",
+      "Sequere mē hāc ergō. — Sequor.",
+      "\"follow me this way then — following\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rud-238-242",
+     "cite": "Plaut. Rud. 238–242",
+     "cells": [
+      "Rud.",
+      "238–242",
+      "Dīc ubi es? … ubi es? — Ecce mē. accēde ad mē atque adī contrā.",
+      "hide-and-seek: \"say where you are … where are you? — here I am; come to me\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rud-439-439b",
+     "cite": "Plaut. Rud. 439–439b",
+     "cells": [
+      "Rud.",
+      "439–439b",
+      "properā, amābō, efferre. — Mantā, jam hīc erō, voluptās mea.",
+      "\"hurry and bring it, please — hang on, back in a sec, sweetheart\"; *mantā* = *manē*",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rud-465-470",
+     "cite": "Plaut. Rud. 465–470",
+     "cells": [
+      "Rud.",
+      "465–470",
+      "sed ubi tū es, dēlicāta? … ubi es? … ubi tū es gentium? nusquam hercle equidem illam videō. lūdōs mē facit.",
+      "the seeker's monologue: \"where on earth are you? I can't see her anywhere; she's playing games with me\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rud-680b",
+     "cite": "Plaut. Rud. 680b",
+     "cells": [
+      "Rud.",
+      "680b",
+      "Tacē ac bonō animō es.",
+      "\"hush and cheer up\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rud-687-688",
+     "cite": "Plaut. Rud. 687–688",
+     "cells": [
+      "Rud.",
+      "687–688",
+      "Bonum animum habēte. … Nē, inquam, timēte.",
+      "plural: \"don't be afraid, I tell you\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rud-1052-1052b",
+     "cite": "Plaut. Rud. 1052–1052b",
+     "cells": [
+      "Rud.",
+      "1052–1052b",
+      "Ō ere, salvē. — Salvē, Grīpe. quid fit?",
+      "\"how's it going?\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rud-1175-1175b",
+     "cite": "Plaut. Rud. 1175–1175b",
+     "cells": [
+      "Rud.",
+      "1175–1175b",
+      "Salvē, mī pater īnspērāte. — Salvē. ut tē amplector libēns.",
+      "reunion hug: \"how gladly I hug you\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rud-1215-1216b",
+     "cite": "Plaut. Rud. 1215–1216b",
+     "cells": [
+      "Rud.",
+      "1215–1216b",
+      "Sed properā. — Licet. — Jam hīc fac sit, cēna ut cūrētur. — Licet. — Omnian licet? — Licet.",
+      "the *licet* litany (\"OK … OK … is everything OK? — OK\"); *omnian* = *omniane*",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rud-1304b",
+     "cite": "Plaut. Rud. 1304b",
+     "cells": [
+      "Rud.",
+      "1304b",
+      "Ut valēs?",
+      "\"how are you?\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rud-1320",
+     "cite": "Plaut. Rud. 1320",
+     "cells": [
+      "Rud.",
+      "1320",
+      "Papae, dīvitiās tū quidem habuistī lūculentās.",
+      "\"wow — you were rich!\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rud-1423-1423c",
+     "cite": "Plaut. Rud. 1423–1423c",
+     "cells": [
+      "Rud.",
+      "1423–1423c",
+      "vōs hīc hodiē cēnātōte ambō. — Fīat. — Plausum date.",
+      "\"you two are dining here tonight — done\"; fut. impv.",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "trin-48-51b",
+     "cite": "Plaut. Trin. 48–51b",
+     "cells": [
+      "Trin.",
+      "48–51b",
+      "Ō amīce, salvē, atque aequālis. ut valēs, Megarōnidēs? — Et tū ēdepol salvē, Calliclēs. — Valēn? valuistīn? — Valeō, et valuī rēctius. — Quid tua agit uxor? ut valet? — Plūs quam ego volō.",
+      "the complete how-are-you exchange; *valēn* = *valēsne*",
+      ""
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "trin-627",
+     "cite": "Plaut. Trin. 627",
+     "cells": [
+      "Trin.",
+      "627",
+      "Stā īlicō, nōlī āvorsārī.",
+      "\"stop right there, don't turn away\"; *āvorsārī* = *āversārī*",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "trin-1073-1075b",
+     "cite": "Plaut. Trin. 1073–1075b",
+     "cells": [
+      "Trin.",
+      "1073–1075b",
+      "salvē. — Salvē, Stasime. … līberī quid agunt meī? — Vīvont, valent.",
+      "\"how are my children? — alive and well\"; *vīvont* = *vīvunt*",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trin-1177b-1178",
+     "cite": "Plaut. Trin. 1177b–1178",
+     "cells": [
+      "Trin.",
+      "1177b–1178",
+      "Satine salvē? dīc mihi. — Rēctē.",
+      "\"all well? tell me — fine\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "trin-1180-1181b",
+     "cite": "Plaut. Trin. 1180–1181b",
+     "cells": [
+      "Trin.",
+      "1180–1181b",
+      "Ō pater, pater mī, salvē. — Salvē multum, gnāte mī. … — Nihil ēvēnit, nē timē.",
+      "father and son at the door: \"nothing happened, don't worry\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "persa-113",
+     "cite": "Plaut. Persa 113",
+     "cells": [
+      "Persa",
+      "113",
+      "Dum māne est, omnīs ēsse mortālīs decet.",
+      "\"while it's morning, everyone ought to eat\" — the breakfast principle (*ēsse* = *edere*)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "persa-114",
+     "cite": "Plaut. Persa 114",
+     "cells": [
+      "Persa",
+      "114",
+      "Nimis paene māne est.",
+      "\"it's almost too early\" — the dark wake-up before a journey (Latin Library *manest* = *māne est*)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "persa-114-115",
+     "cite": "Plaut. Persa 114–115",
+     "cells": [
+      "Persa",
+      "114–115",
+      "Māne quod tū occēperis negōtium agere, id tōtum prōcēdit diem.",
+      "\"what you start in the morning goes well all day\" — the answer to the previous",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "persa-729b",
+     "cite": "Plaut. Persa 729b",
+     "cells": [
+      "Persa",
+      "729b",
+      "Dictum sapientī sat est.",
+      "the original *verbum sat sapientī*",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "poen-332b",
+     "cite": "Plaut. Poen. 332b",
+     "cells": [
+      "Poen.",
+      "332b",
+      "Tum pol ego et oleum et operam perdidī.",
+      "\"then I've wasted my oil and my effort\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "poen-333-333c",
+     "cite": "Plaut. Poen. 333–333c",
+     "cells": [
+      "Poen.",
+      "333–333c",
+      "Quō tē agis? — Egone? in aedem Veneris. — Quid eō?",
+      "\"where are you taking yourself? — me? to the temple — what for?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "stich-577",
+     "cite": "Plaut. Stich. 577",
+     "cells": [
+      "Stich.",
+      "577",
+      "atque eccum tibi lupum in sermōne: praesēns ēsuriēns adest.",
+      "\"speak of the devil\" — Plautus's form (*lupus in fābulā* is Terence, Ad. 537); *eccum* = *ecce eum*",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "stich-709",
+     "cite": "Plaut. Stich. 709",
+     "cells": [
+      "Stich.",
+      "709",
+      "bene vōs, bene nōs, bene tē, bene mē, bene nostram etiam Stephanium.",
+      "a toast round the table: \"to you all, to us, to you, to me, and to our Stephanium too\" (Sangarinus; put a name of your own for the girl's)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "festa"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "md": "Not Plautine, though often credited to him: *dictum factum* (Terence, *Andr.* 381, *Heaut.* 904), *lupus in fābulā* (Terence, *Ad.* 537). *Nōmen atque ōmen* is Persa 625 (*nōmen atque ōmen quantīvīs jam est pretī*), a remark on a girl's name, not a free-standing proverb."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The fifteen for daily family speech, in roughly the order a day runs:"
+  },
+  {
+   "type": "prose",
+   "md": "1. **Salvē. — Salvē. — Quid agis?** (Men. 138–138c) — and the answer **Vīvō.** (Curc. 235b) or **Statur hīc ad hunc modum.** (Ps. 457b)\n2. **Etiam vigilās?** (Most. 383) — **Vigilō, cedo bibam.** (Most. 373b)\n3. **Ēsuriō hercle.** (Cas. 801b) — **Ēsurīre mihi vidēre.** (Capt. 866)\n4. **Ostende hūc manūs. — Em tibi, ostendī, eccās.** (Aul. 640b–641)\n5. **Eāmus intrō, ut prandeāmus.** (Men. 387)\n6. **Sequere hāc mē modo … nē timē.** (Amph. 674)\n7. **Cedo manum. — Em manum.** (Capt. 859–859b) — **Cavē nē cadās, astā.** (Most. 324b)\n8. **Properā, quid stās?** (Ps. 330) — **Quid properās? placidē.** (Ps. 242)\n9. **Ei (= ī), bene ambulā.** (Asin. 108b) — **Redī cito. — Jam ego hīc erō.** (Men. 225b–225c)\n10. **Ubi es? — Ecce mē.** (Rud. 241–241b) — **Tacē, occultēmus lūmen et vōcem. — Licet.** (Curc. 95–95b)\n11. **Euge euge, lepidē!** (Mil. 241b) — **Bene facis.** (Capt. 843)\n12. **Nūgās agis.** (Men. 621b) — **Vae tibi.** (Asin. 306) — **Periī!** (Cas. 632d)\n13. **Bonō animō es, nē formīdā.** (Asin. 638c) — **Nē flē.** (Capt. 139)\n14. **Tacē atque abī intrō. — Taceō atque abeō.** (Aul. 103–103b)\n15. **Quīn tū īs dormītum? — Dormiō.** (Curc. 183–183b) — **Dā sāvium etiam prius quam abīs.** (Asin. 940b) — **Bene valē, ocule mī.** (Curc. 203)"
+  }
+ ]
+}

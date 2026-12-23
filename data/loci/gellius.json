@@ -1,0 +1,3286 @@
+{
+ "slug": "gellius",
+ "title": "Locī ex Gelliō — Noctēs Atticae",
+ "rows": 191,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into a story, a learned aside, or daily speech. Cite as \"(Gell. X 1, 6)\" — book, chapter, section — and \"(Gell. praef. 4)\"."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Gellius is the model for the learned digression.** The *Noctēs Atticae* are a father's notebook: begun on winter nights in a country house in Attica, written so that *līberīs quoque meīs partae istīusmodī remissiōnēs essent* (praef. 1), and continued in whatever hours were left *ā tuendā rē familiārī prōcūrandōque cultū līberōrum meōrum* (praef. 23). Each chapter is a small scene — a dinner at Taurus' house, a visit to a new mother, a bookstall at Brindisi, a storm at sea — that turns on a question: is it *tertium* or *tertiō*? what does *vestibulum* really mean? why is the Plough called *septentriōnēs*? which day is your birthday if you were born at night? That is exactly the register of a good learned aside: an elevated Ciceronian sentence that stops, looks at a word, a number, or a custom, cites an authority, and comes back to the child (*dum haec Taurus, intereā puer vēnerat … tempusque esse coeperat edendī et tacendī*, XVII 8, 17). Gellius also preserves much old Latin worth quoting — Cato on hurrying and rushing, on wind, and on rust, the Ennian moral of the lark, Varro on dinner guests and on children's diet, Augustus' birthday letter to his grandson — and he gives the formulas for opening and closing an aside (see *Dē dīgressiōne* below)."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every phrase was verified mechanically, not from memory: macrons stripped, *u/v* and *i/j* normalised, punctuation dropped, and each stretch between ellipses searched, in order, within the cited section. Primary text and section numbers: Perseus TEI (Rolfe, Loeb 1927; github.com/PerseusDL/canonical-latinLit, phi1254.phi001.perseus-lat2), the only complete source — the CLTK Latin Library mirror has *gelliuspraef.txt*, *gellius1–11.txt*, *13.txt*, and *20.txt* but no files for books XII and XIV–XIX. Wherever the Latin Library file exists, the phrase was also checked against it: a real difference of reading is noted as (LL: …); spelling (*inp-/imp-*, *expectēs/exspectēs*, word division) is not. The Perseus file has OCR doublets (*memoriamemorial*, *semperselmper*); sixteen were corrected where the Latin Library or the sense confirms the word, and the row says so (Pers. OCR: …). Macrons are spelling: natural quantities per Lewis & Short, hidden quantities per Bennett (*lēctus, rēctus, scrīpsī, dīxī, mōnstrō, quārtus, stēlla, cōnsul, īnfāns*); *maximus, magnus* are unmarked as in Lewis; where L&S marks a final vowel (*fermē, repentē*) it is followed, except *octō, ergō*, which keep the house spelling (*cito* is short, as L&S has it). Greek is printed as in the Perseus text. ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Praefātiō: dē librō et dē commentāriīs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gell-praef-1",
+     "cite": "Gell. praef. 1",
+     "cells": [
+      "Gell.",
+      "praef. 1",
+      "ad hoc ut līberīs quoque meīs partae istīusmodī remissiōnēs essent, quandō animus eōrum interstitiōne aliquā negōtiōrum datā laxārī indulgērīque potuisset",
+      "why the book exists: \"so that my children too might have such recreations, whenever a pause in business let their minds unbend\" — the father's own reason for writing",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-praef-2",
+     "cite": "Gell. praef. 2",
+     "cells": [
+      "Gell.",
+      "praef. 2",
+      "eaque mihi ad subsidium memoriae quasi quoddam litterārum penus recondēbam",
+      "the commonplace book as larder: \"I stored them up as a kind of pantry of letters, to help the memory\" — a collection of loci like this one",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-praef-4",
+     "cite": "Gell. praef. 4",
+     "cells": [
+      "Gell.",
+      "praef. 4",
+      "quoniam longinquīs per hiemem noctibus in agrō … terrae Atticae commentātiōnēs hāsce lūdere ac facere exōrsī sumus, idcircō eās īnscrīpsimus Noctium esse Atticārum",
+      "naming a book for where and when it was written: long winter nights in the country",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-praef-12",
+     "cite": "Gell. praef. 12",
+     "cells": [
+      "Gell.",
+      "praef. 12",
+      "per omnia semper negōtiōrum intervalla in quibus fūrārī ōtium potuī",
+      "\"in every gap between jobs in which I could steal some leisure\" — reading at odd moments",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-praef-23",
+     "cite": "Gell. praef. 23",
+     "cells": [
+      "Gell.",
+      "praef. 23",
+      "quantumque ā tuendā rē familiārī prōcūrandōque cultū līberōrum meōrum dabitur ōtium, ea omnia subsicīva et subsecundāria tempora ad colligendās hujuscemodī memoriārum dēlectātiunculās cōnferam",
+      "\"whatever leisure the household and my children's upbringing leave me, all those odd spare hours I shall give to gathering such little delights\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-praef-24",
+     "cite": "Gell. praef. 24",
+     "cells": [
+      "Gell.",
+      "praef. 24",
+      "neque longiōra mihi darī spatia vīvendī volō quam dum erō ad hanc quoque facultātem scrībendī commentandīque idōneus",
+      "\"I want no longer span of life than I'm fit to write and annotate\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ix-4-1-2",
+     "cite": "Gell. IX 4, 1–2",
+     "cells": [
+      "Gell.",
+      "IX 4, 1–2",
+      "fascēs librōrum vēnālium expositōs vīdimus. atque ego avidē statim pergō ad librōs",
+      "off the boat at Brindisi: \"bundles of books for sale — and I made straight for them\" — the second-hand stall",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-ix-4-5",
+     "cite": "Gell. IX 4, 5",
+     "cells": [
+      "Gell.",
+      "IX 4, 5",
+      "adductus mīrā atque īnspērātā vīlitāte, librōs plūrimōs aere paucō emō eōsque omnīs duābus proximīs noctibus cursim trānseō",
+      "\"lured by the amazing cheapness I bought a pile for a few coins and skimmed them all in two nights\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "negotium"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Verba et vocābula: what a child asks a word means"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gell-x-1-2-3",
+     "cite": "Gell. X 1, 2–3",
+     "cells": [
+      "Gell.",
+      "X 1, 2–3",
+      "in hīs scrīptum fuit mē illī jam tertium scrīpsisse. is ad mē rescrīpsit petīvitque ut ratiōnem dīcerem cūr tertium ac nōn tertiō scrīpsissem",
+      "the question that opens the chapter: \"I wrote that I'd written *tertium*; he asked why not *tertiō*\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-x-1-6",
+     "cite": "Gell. X 1, 6",
+     "cells": [
+      "Gell.",
+      "X 1, 6",
+      "aliud est quārtō praetōrem fierī et quārtum; quod quārtō locum adsignificat ac trēs ante factōs, quārtum tempus adsignificat et ter ante factum",
+      "Varro's rule: *quārtō* = fourth in rank (three before him), *quārtum* = for the fourth time — in our own words: *tertium jam ē lectō surrēxit*, \"he has got out of bed for the third time\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-x-1-7",
+     "cite": "Gell. X 1, 7",
+     "cells": [
+      "Gell.",
+      "X 1, 7",
+      "persuāsit igitur Pompejō, ut neque tertium neque tertiō scrīberētur, sed ad secundum ūsque t fierent litterae",
+      "Cicero's way out: write TERT. and let no one be wrong — the diplomatic abbreviation",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-x-1-9",
+     "cite": "Gell. X 1, 9",
+     "cells": [
+      "Gell.",
+      "X 1, 9",
+      "numerus tertiī cōnsulātūs nōn utī initiō prīmōribus litterīs, sed tribus tantum līneolīs incīsīs significātus est",
+      "later they simply carved three strokes, III — when in doubt, use numerals",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-x-1-10",
+     "cite": "Gell. X 1, 10",
+     "cells": [
+      "Gell.",
+      "X 1, 10",
+      "Carthāginiēnsēs sextum dē foedere dēcessēre",
+      "Cato: \"the Carthaginians broke the treaty for the sixth time\" — *sextum* = for the sixth time",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-iii-14-1",
+     "cite": "Gell. III 14, 1",
+     "cells": [
+      "Gell.",
+      "III 14, 1",
+      "dīmidium librum lēgī aut dīmidiam fābulam audīvī … male ac vitiōsē dīcī exīstumat Varrō",
+      "Varro: \"I read half a book\" is bad Latin with *dīmidius*",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-iii-14-3",
+     "cite": "Gell. III 14, 3",
+     "cells": [
+      "Gell.",
+      "III 14, 3",
+      "dīmidiātum eum esse dīcere scyphum dēbeō, nōn dīmidium, argentī autem, quod in eō scyphō inest, dīmidium meum esse, nōn dīmidiātum",
+      "sharing out: the cake is *dīmidiātum* (halved); the half that's yours is *dīmidium* — in our own words: *crustulum dīmidiātum est; dīmidium tuum est* (the Latin Library text has *argentum autem*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-iii-14-13",
+     "cite": "Gell. III 14, 13",
+     "cells": [
+      "Gell.",
+      "III 14, 13",
+      "nē hōram quidem dīmidiam rēctē dīcī, sed vel dīmidiātam hōram vel dīmidiam partem hōrae",
+      "\"not even *hōra dīmidia*: say *dīmidiāta hōra* or *dīmidia pars hōrae*\" — \"in half an hour\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-x-11-2",
+     "cite": "Gell. X 11, 2",
+     "cells": [
+      "Gell.",
+      "X 11, 2",
+      "mātūrē … est, quod neque citius est neque sērius, sed medium quiddam et temperātum est",
+      "Nigidius: *mātūrē* = at the right moment, neither too soon nor too late",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-x-11-3",
+     "cite": "Gell. X 11, 3",
+     "cells": [
+      "Gell.",
+      "X 11, 3",
+      "in frūgibus et in pōmīs mātūra dīcuntur, quae neque crūda et inmītia sunt neque cadūca et dēcocta, sed tempore suō adulta mātūrātaque",
+      "ripe fruit: not raw and sour, not dropping and overdone — at the apple tree",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-x-11-5",
+     "cite": "Gell. X 11, 5",
+     "cells": [
+      "Gell.",
+      "X 11, 5",
+      "σπεῦδε βραδέως … ex quibus duōbus contrāriīs fit mātūritās",
+      "Augustus' \"make haste slowly\": out of the two contraries comes ripeness",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xvi-14-5",
+     "cite": "Gell. XVI 14, 5",
+     "cells": [
+      "Gell.",
+      "XVI 14, 5",
+      "festīnāre esse quasi fessum esse",
+      "Gellius' own etymology: to rush is to be worn out (*fessus*) — folk etymology; *festīnāre* comes from an old word for \"haste\" (Welsh *brys*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ii-21-5",
+     "cite": "Gell. II 21, 5",
+     "cells": [
+      "Gell.",
+      "II 21, 5",
+      "nōn enim satis est quod septem stēllās vidēmus, sed quid hoc tōtum quod septentriōnēs dīcimus significet scīre … volō",
+      "\"it isn't enough to see seven stars; I want to know what the word means\" — the stargazing child",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-ii-21-8",
+     "cite": "Gell. II 21, 8",
+     "cells": [
+      "Gell.",
+      "II 21, 8",
+      "triōnēs rūsticō … vocābulō bovēs appellātōs … quasi quōsdam terriōnēs, hoc est arandae colendaeque terrae idōneōs",
+      "*septentriōnēs* = the seven plough-oxen: why the Plough is the north",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ii-26-3",
+     "cite": "Gell. II 26, 3",
+     "cells": [
+      "Gell.",
+      "II 26, 3",
+      "plūra … sunt … in sēnsibus oculōrum quam in verbīs vōcibusque colōrum discrīmina",
+      "Favorinus: the eye tells more colours apart than language has names for",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ii-26-5",
+     "cite": "Gell. II 26, 5",
+     "cells": [
+      "Gell.",
+      "II 26, 5",
+      "cum aliter rubeat ignis, aliter sanguis, aliter ostrum, aliter crocum, aliter aurum",
+      "\"fire is red one way, blood another, purple another, saffron another, gold another\" — the crayon box",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-ii-26-8",
+     "cite": "Gell. II 26, 8",
+     "cells": [
+      "Gell.",
+      "II 26, 8",
+      "fulvus enim et flāvus et rubidus et poenīceus et rutilus et lūteus et spādīx appellātiōnēs sunt rūfī colōris",
+      "Fronto's list of Latin reds and yellows — naming colours",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-ii-22-3",
+     "cite": "Gell. II 22, 3",
+     "cells": [
+      "Gell.",
+      "II 22, 3",
+      "satis … nōtum est, līmitēs regiōnēsque esse caelī quattuor: exortum, occāsum, merīdiem, septentriōnēs",
+      "the four quarters of the sky — on a walk with a compass",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-ii-22-12",
+     "cite": "Gell. II 22, 12",
+     "cells": [
+      "Gell.",
+      "II 22, 12",
+      "item alter favōnius, quī Graecē ζέφυρος vocātur: is adversus eurum flat",
+      "the west wind: *favōnius* in Latin, *zephyrus* in Greek, blowing against the east wind — the evening breeze off the sea",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ii-22-14",
+     "cite": "Gell. II 22, 14",
+     "cells": [
+      "Gell.",
+      "II 22, 14",
+      "is Latīnē auster, Graecē νότος nōminātur, quoniam est nebulōsus atque ūmectus",
+      "the south wind: cloudy and damp",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ii-22-20",
+     "cite": "Gell. II 22, 20",
+     "cells": [
+      "Gell.",
+      "II 22, 20",
+      "nostrī namque Gallī ventum ex suā terrā flantem, quem saevissimum patiuntur, circium appellant ā turbine, opīnor, ejus ac vertīgine",
+      "a local wind with its own name — like the *mistral* or the *bora*",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ii-22-26",
+     "cite": "Gell. II 22, 26",
+     "cells": [
+      "Gell.",
+      "II 22, 26",
+      "in convīviō autem frequentī loquī sōlum ūnum neque honestum est … neque commodum",
+      "\"at a full table it's neither polite nor pleasant for one person to do all the talking\" — to the talker, including oneself",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-iv-1-7",
+     "cite": "Gell. IV 1, 7",
+     "cells": [
+      "Gell.",
+      "IV 1, 7",
+      "penum esse vīnum et trīticum et oleum et lentim et fabam atque hujuscemodī cētera",
+      "what's in the larder: wine, wheat, oil, lentils, beans, and the like",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-iv-1-17",
+     "cite": "Gell. IV 1, 17",
+     "cells": [
+      "Gell.",
+      "IV 1, 17",
+      "ex eō, quod nōn in prōmptū est, sed intus et penitus habeātur, penus dicta est",
+      "*penus* because it's kept *penitus*, deep inside — related, but the other way round: *penitus* comes from *penus* — the cellar, the pantry",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-iv-1-18",
+     "cite": "Gell. IV 1, 18",
+     "cells": [
+      "Gell.",
+      "IV 1, 18",
+      "rem nōn suō vocābulō dēmōnstrāre nōn minus turpe est quam hominem nōn suō nōmine appellāre",
+      "\"to call a thing by the wrong word is as shameful as calling a man by the wrong name\" — a good rule for anyone learning words",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-iv-1-4",
+     "cite": "Gell. IV 1, 4",
+     "cells": [
+      "Gell.",
+      "IV 1, 4",
+      "amābō … magister, quicquid est nōmen tibi, abundē multa docuistī quae quidem ignōrābāmus et scīre haud sānē postulābāmus",
+      "to the over-explainer: \"you've taught us plenty we didn't know and didn't much want to\"",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvi-5-1",
+     "cite": "Gell. XVI 5, 1",
+     "cells": [
+      "Gell.",
+      "XVI 5, 1",
+      "plēraque sunt vocābula quibus vulgō ūtimur, neque tamen liquidō scīmus quid ea propriē atque vērē significent",
+      "the opening of any word-chapter: \"many words we use without clearly knowing what they mean\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvi-5-3",
+     "cite": "Gell. XVI 5, 3",
+     "cells": [
+      "Gell.",
+      "XVI 5, 3",
+      "locum ante jānuam domūs vacuum, per quem ā viā aditus accessusque ad aedīs est",
+      "*vestibulum*: the open space between street and front door — the yard of a house",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xvi-5-9",
+     "cite": "Gell. XVI 5, 9",
+     "cells": [
+      "Gell.",
+      "XVI 5, 9",
+      "quī dominum ejus domūs salūtātum vēnerant, priusquam admitterentur, cōnsistēbant et neque in viā stābant, neque intrā aedīs erant",
+      "\"they waited to be let in, neither in the road nor in the house\" — at the gate",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xiii-10-3",
+     "cite": "Gell. XIII 10, 3",
+     "cells": [
+      "Gell.",
+      "XIII 10, 3",
+      "soror … appellāta est, quod quasi seorsum nāscitur sēparāturque ab eā domō in quā nāta est",
+      "Labeo's etymology: a *soror* is \"born apart\" and leaves for another house — folk etymology; *soror* is the inherited word for \"sister\", and the English word is its cognate",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xiii-10-4",
+     "cite": "Gell. XIII 10, 4",
+     "cells": [
+      "Gell.",
+      "XIII 10, 4",
+      "frāter … est dictus quasi ferē alter",
+      "\"*frāter*, as if *ferē alter*, almost a second self\" — a pun, not the origin: *frāter* is the inherited word for \"brother\", and the English word is its cognate",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xi-2-1",
+     "cite": "Gell. XI 2, 1",
+     "cells": [
+      "Gell.",
+      "XI 2, 1",
+      "ēlegāns homō nōn dīcēbātur cum laude",
+      "in Cato's day *ēlegāns* was an insult — \"fussy, over-refined\"",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xix-13-2-3",
+     "cite": "Gell. XIX 13, 2–3",
+     "cells": [
+      "Gell.",
+      "XIX 13, 2–3",
+      "nānōs dīcere parva nimis statūrā hominēs … νάνους enim Graecī vocāvērunt brevī atque humilī corpore hominēs paulum suprā terram extantēs",
+      "*nānus*, \"dwarf\": Greek, but not barbarous — fairy-tale vocabulary",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xii-6-1",
+     "cite": "Gell. XII 6, 1",
+     "cells": [
+      "Gell.",
+      "XII 6, 1",
+      "quae Graecī dīcunt aenigmata, hoc genus quīdam ex nostrīs veteribus scirpōs appellāvērunt",
+      "a riddle is a *scirpus*, a knot in a bulrush — in our own words: *scirpum tibi prōpōnō*, \"here's a riddle for you\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xii-6-2",
+     "cite": "Gell. XII 6, 2",
+     "cells": [
+      "Gell.",
+      "XII 6, 2",
+      "semel minusne an bis minus sit, nesciō; an utrumque eōrum, ut quondam audīvī dīcier, Jovī ipsī rēgī nōluit concēdere",
+      "the old riddle Gellius leaves unsolved (answer: *ter-minus*, the god Terminus, who would not yield even to Jupiter)",
+      ""
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-iv-20-8",
+     "cite": "Gell. IV 20, 8",
+     "cells": [
+      "Gell.",
+      "IV 20, 8",
+      "in jūre stāns clārē nimis et sonōrē ōscitāvit",
+      "the man who yawned loudly before the censors",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-iv-20-9",
+     "cite": "Gell. IV 20, 9",
+     "cells": [
+      "Gell.",
+      "IV 20, 9",
+      "invītissimum sēsē ac repugnantem ōscitātiōne victum tenērīque eō vitiō quod ōscēdō appellātur",
+      "\"overcome by yawning against his will, in the grip of the ailment called *ōscēdō*\" — bedtime diagnosis",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xiii-11-6",
+     "cite": "Gell. XIII 11, 6",
+     "cells": [
+      "Gell.",
+      "XIII 11, 6",
+      "bellāria … ea maximē sunt mellīta, quae mellīta nōn sunt",
+      "Varro: the sweetest *bellāria* (desserts) are the ones without honey",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Numerī, diēs, hōrae, aetātēs, lūna"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gell-iii-2-2",
+     "cite": "Gell. III 2, 2",
+     "cells": [
+      "Gell.",
+      "III 2, 2",
+      "hominēs … quī inde ā mediā nocte ad proximam mediam noctem in hīs hōrīs vīgintī quattuor nātī sunt, ūnō diē nātī dīcuntur",
+      "Varro: the day runs midnight to midnight — which day is your birthday if you were born at night?",
+      "✓"
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-iii-2-4-5",
+     "cite": "Gell. III 2, 4–5",
+     "cells": [
+      "Gell.",
+      "III 2, 4–5",
+      "eōsque ā sōle occāsō ad sōlem iterum occidentem omne id medium tempus ūnum diem esse dīcere. Babylōniōs porrō aliter; ā sōle enim exortō ad exortum ejusdem incipientem tōtum id spatium ūnīus diēī nōmine appellāre",
+      "Athenians count sunset to sunset, Babylonians sunrise to sunrise — time zones on a long flight",
+      "✓"
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-iii-2-6",
+     "cite": "Gell. III 2, 6",
+     "cells": [
+      "Gell.",
+      "III 2, 6",
+      "multōs vērō in terrā Umbriā ūnum et eundem diem esse dīcere ā merīdiē ad īnsequentem merīdiem; quod quidem … nimis absurdum est",
+      "\"the Umbrians count noon to noon — which is quite absurd\"",
+      ""
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-iii-2-16",
+     "cite": "Gell. III 2, 16",
+     "cells": [
+      "Gell.",
+      "III 2, 16",
+      "diem quem Rōmānī cīvīlem appellāvērunt ā sextā noctis hōrā orīrī",
+      "\"the civil day begins at the sixth hour of the night\" — New Year at midnight",
+      "✓"
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-x-24-8",
+     "cite": "Gell. X 24, 8",
+     "cells": [
+      "Gell.",
+      "X 24, 8",
+      "diē crāstinī dīcēbātur, id erat crāstinō diē",
+      "the old adverb *diē crāstinī*, \"tomorrow\" — in our own words: *diē crāstinī ad aviam ībimus*, \"tomorrow we'll go to Grandmother's\"",
+      "✓"
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-x-24-5",
+     "cite": "Gell. X 24, 5",
+     "cells": [
+      "Gell.",
+      "X 24, 5",
+      "diēs hic sextus, cum nihil ēgī: diēquārtē moriar famē",
+      "Pomponius: \"six days now with nothing done — in four days I'll die of hunger\" — comic despair at the empty fridge (Latin Library: *cum nihil ēdī: diēquārtē ēmoriar famē*, \"six days without food\" — the better sense)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-x-24-10",
+     "cite": "Gell. X 24, 10",
+     "cells": [
+      "Gell.",
+      "X 24, 10",
+      "nūper diē quārtō, ut recordor, et certē aquārium urceum ūnicum domī frēgit",
+      "Matius: \"four days ago, as I recall — and certainly — he broke the only water-jug in the house\" — *diē quārtō* = four days ago",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-x-28-1",
+     "cite": "Gell. X 28, 1",
+     "cells": [
+      "Gell.",
+      "X 28, 1",
+      "puerōs esse exīstimāsse quī minōrēs essent annīs septem decem",
+      "Servius Tullius' census: a *puer* is anyone under seventeen",
+      ""
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-iii-10-2",
+     "cite": "Gell. III 10, 2",
+     "cells": [
+      "Gell.",
+      "III 10, 2",
+      "is namque numerus … septentriōnēs majōrēs minōrēsque in caelō facit, item vergiliās, quās πλειάδας Graecī vocant",
+      "Varro on seven: the two Bears and the Pleiades — counting stars",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-iii-10-5",
+     "cite": "Gell. III 10, 5",
+     "cells": [
+      "Gell.",
+      "III 10, 5",
+      "diēs deinde illōs quibus alcyonēs hieme annī in aquā nīdulantur, eōs quoque septem esse dīcit",
+      "the seven halcyon days when the kingfisher nests on the sea — a calm spell in winter",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-iii-10-6",
+     "cite": "Gell. III 10, 6",
+     "cells": [
+      "Gell.",
+      "III 10, 6",
+      "lūnae curriculum cōnficī integrīs quater septēnīs diēbus",
+      "\"the moon's course is completed in four full weeks\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-iii-10-12",
+     "cite": "Gell. III 10, 12",
+     "cells": [
+      "Gell.",
+      "III 10, 12",
+      "dentēs quoque et in septem mēnsibus prīmīs et septēnōs ex utrāque parte gignī ait et cadere annīs septimīs",
+      "teeth come in the first seven months, seven a side, and fall out in the seventh year — teething, the first loose tooth",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-iii-10-16",
+     "cite": "Gell. III 10, 16",
+     "cells": [
+      "Gell.",
+      "III 10, 16",
+      "septem opera esse in orbe terrae mīranda et sapientēs item veterēs septem fuisse",
+      "the seven wonders and the seven sages",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xv-7-3",
+     "cite": "Gell. XV 7, 3",
+     "cells": [
+      "Gell.",
+      "XV 7, 3",
+      "avē, mī Gāī, meus asellus jūcundissimus, quem semper medius fidius dēsīderō, cum ā mē abes",
+      "Augustus to his grandson: \"hello, my Gaius, my sweetest little donkey, whom I always miss when you're away\" — put in your child's name",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xv-7-3--2",
+     "cite": "Gell. XV 7, 3",
+     "cells": [
+      "Gell.",
+      "XV 7, 3",
+      "set praecipuē diēbus tālibus, quālis est hodiernus, oculī meī requīrunt meum Gāium",
+      "\"but especially on days like today my eyes look for my Gaius\" — written on his birthday",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xx-8-3",
+     "cite": "Gell. XX 8, 3",
+     "cells": [
+      "Gell.",
+      "XX 8, 3",
+      "lūna … nunc vidēlicet senēscit; eā rē ostrea quoque, sīcutī quaedam alia, tenuis exsūctaque est",
+      "at the vintage: \"the moon's waning, so the oysters are thin\" — at the fish market",
+      ""
+     ],
+     "occ": [
+      "caelum",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xx-8-4",
+     "cite": "Gell. XX 8, 4",
+     "cells": [
+      "Gell.",
+      "XX 8, 4",
+      "lūna alit ostrea et implet echīnōs, mūribus fibrās et jecur addit",
+      "Lucilius: the moon feeds oysters, fills sea-urchins, fattens mice's livers",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xx-8-6",
+     "cite": "Gell. XX 8, 6",
+     "cells": [
+      "Gell.",
+      "XX 8, 6",
+      "aelūrōrum quoque oculī ad eāsdem vicēs lūnae aut ampliōrēs fīunt aut minōrēs",
+      "cats' eyes widen and narrow with the moon — looking at the cat's pupils",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xx-8-7",
+     "cite": "Gell. XX 8, 7",
+     "cells": [
+      "Gell.",
+      "XX 8, 7",
+      "cēpētum revirēscit et congerminat dēcēdente lūnā, contrā autem inārēscit adolēscente",
+      "onions sprout as the moon wanes and wither as it waxes — the onion bed",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "caelum"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Caelum, mare, nix"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gell-ii-21-2",
+     "cite": "Gell. II 21, 2",
+     "cells": [
+      "Gell.",
+      "II 21, 2",
+      "nox fuit et clēmēns mare et annī aestās caelumque liquidē serēnum. sedēbāmus ergō in puppī simul ūniversī et lūcentia sīdera cōnsīderābāmus",
+      "a summer night at sea, everyone on deck looking at the stars — the ferry, the beach at night",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-ii-30-2",
+     "cite": "Gell. II 30, 2",
+     "cells": [
+      "Gell.",
+      "II 30, 2",
+      "flūctūs, quī flante aquilōne maximī et crēberrimī excitantur, simul ac ventus posuit, sternuntur et cōnflaccēscunt et mox flūctūs esse dēsinunt",
+      "north-wind waves flatten as soon as the wind drops",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ii-30-3",
+     "cite": "Gell. II 30, 3",
+     "cells": [
+      "Gell.",
+      "II 30, 3",
+      "undae tamen factae diūtius tument … sed mare est etiam atque etiam undābundum",
+      "after a south wind the sea keeps heaving — the swell after the storm",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ii-30-11",
+     "cite": "Gell. II 30, 11",
+     "cells": [
+      "Gell.",
+      "II 30, 11",
+      "austrīs spīrantibus mare fierī glaucum et caeruleum, aquilōnibus obscūrius ātriusque",
+      "the sea's colour by the wind: blue-green in a south wind, darker in a north wind",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xix-1-1",
+     "cite": "Gell. XIX 1, 1",
+     "cells": [
+      "Gell.",
+      "XIX 1, 1",
+      "nāvigābāmus ā Cassiopā Brundisium mare Īonium violentum et vāstum et jactābundum",
+      "a rough crossing — or a bumpy flight",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xix-1-7",
+     "cite": "Gell. XIX 1, 7",
+     "cells": [
+      "Gell.",
+      "XIX 1, 7",
+      "at ubi caelum ēnituit et dēferbuit mare et ardor ille perīculī dēflagrāvit",
+      "\"when the sky cleared, the sea calmed, and the heat of danger burned out\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xix-1-17",
+     "cite": "Gell. XIX 1, 17",
+     "cells": [
+      "Gell.",
+      "XIX 1, 17",
+      "sapientis quoque animum paulisper movērī et contrahī et pallēscere necessum est",
+      "even a wise man's mind is jolted and goes pale for a moment — \"it's all right to jump at thunder\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xix-5-10",
+     "cite": "Gell. XIX 5, 10",
+     "cells": [
+      "Gell.",
+      "XIX 5, 10",
+      "atque ita posteā ego bellum et odium nivī indīxī, aliī indūtiās cum eā variē factitābant",
+      "\"so I declared war on snow; the others made truces with it now and then\" — the child who eats snow",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xvii-8-16",
+     "cite": "Gell. XVII 8, 16",
+     "cells": [
+      "Gell.",
+      "XVII 8, 16",
+      "cūr fluviōrum et fontium aquae gelū dūrentur, mare omne incongelābile sit",
+      "why rivers and springs freeze but the sea never does",
+      ""
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvii-10-11",
+     "cite": "Gell. XVII 10, 11",
+     "cells": [
+      "Gell.",
+      "XVII 10, 11",
+      "interdius fūmāre Aetnam, noctū flammigāre",
+      "Pindar's Etna: smoke by day, flame by night",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvi-3-9",
+     "cite": "Gell. XVI 3, 9",
+     "cells": [
+      "Gell.",
+      "XVI 3, 9",
+      "vim quandam famis nōn tolerābilem, quam Graecī βούλιμον appellant, in diēbus frīgidissimīs multō facilius accidere ait quam cum serēnum atque placidum est",
+      "ox-hunger strikes more on the coldest days — winter appetite",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "caelum"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Puerī, mātrēs, nūtrīcēs, patrēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gell-xii-1-1-2",
+     "cite": "Gell. XII 1, 1–2",
+     "cells": [
+      "Gell.",
+      "XII 1, 1–2",
+      "nūntiātum quondam est Favōrīnō philosophō … uxōrem audītōris sectātōrisque suī paululum ante ēnīxam auctumque eum esse nātō fīliō. eāmus … et puerum vīsum et patrī grātulātum",
+      "a birth announced: \"let's go and see the baby and congratulate the father\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xii-1-4",
+     "cite": "Gell. XII 1, 4",
+     "cells": [
+      "Gell.",
+      "XII 1, 4",
+      "puellamque dēfessam labōre ac vigiliā somnum capere cognōvit",
+      "the young mother asleep after the labour and the night",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xii-1-5",
+     "cite": "Gell. XII 1, 5",
+     "cells": [
+      "Gell.",
+      "XII 1, 5",
+      "ōrō tē … mulier, sine eam tōtam integram mātrem esse fīliī suī",
+      "to the grandmother who wants a wet-nurse: \"let her be wholly and entirely her son's mother\"",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xii-1-6",
+     "cite": "Gell. XII 1, 6",
+     "cells": [
+      "Gell.",
+      "XII 1, 6",
+      "aluisse in uterō sanguine suō nescio quid quod nōn vidēret, nōn alere nunc suō lacte quod videat, jam vīventem, jam hominem, jam mātris officia inplōrantem?",
+      "\"to have fed with her blood what she couldn't see, and not feed with her milk what she sees — alive, a person, crying for a mother's care?\"",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xii-1-15",
+     "cite": "Gell. XII 1, 15",
+     "cells": [
+      "Gell.",
+      "XII 1, 15",
+      "nam sī ovium lacte haedī aut caprārum agnī alantur, cōnstat fermē in hīs lānam dūriōrem, in illīs capillum gignī teneriōrem",
+      "lambs fed on goats' milk grow coarser wool, kids on ewes' milk softer hair — looking at sheep and goats",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xii-1-16",
+     "cite": "Gell. XII 1, 16",
+     "cells": [
+      "Gell.",
+      "XII 1, 16",
+      "saepe videās arborem laetam et nitentem, in locum alium trānspositam, dēteriōris terrae sūcō dēperīsse",
+      "\"a thriving tree, moved to poorer soil, often dies\" — transplanting; moving house",
+      ""
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-iv-19-1",
+     "cite": "Gell. IV 19, 1",
+     "cells": [
+      "Gell.",
+      "IV 19, 1",
+      "puerōs inpūbēs compertum est, sī plūrimō cibō nimiōque somnō ūterentur, hebetiōrēs fierī ad veternī ūsque aut ēlūcī tarditātem, corporaque eōrum inprōcēra fierī minusque adolēscere",
+      "Varro: too much food and sleep makes children dull, sluggish, and stunted — the third helping, the three-hour nap",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-iv-19-2",
+     "cite": "Gell. IV 19, 2",
+     "cells": [
+      "Gell.",
+      "IV 19, 2",
+      "M. Varrō in Logistoricō scrīpsit, quae īnscrīpta est Catus aut Dē Līberīs Ēducandīs",
+      "Varro's lost \"Catus, or On Bringing up Children\" (Latin Library: *quī īnscrīptus est*)",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-i-23-4",
+     "cite": "Gell. I 23, 4",
+     "cells": [
+      "Gell.",
+      "I 23, 4",
+      "mōs anteā senātōribus Rōmae fuit in cūriam cum praetextātīs fīliīs introīre",
+      "senators used to bring their small sons into the Senate — taking the child to work",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-i-23-6",
+     "cite": "Gell. I 23, 6",
+     "cells": [
+      "Gell.",
+      "I 23, 6",
+      "puer respondit tacendum esse neque id dīcī licēre",
+      "\"it's a secret; I'm not allowed to say\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-i-23-7",
+     "cite": "Gell. I 23, 7",
+     "cells": [
+      "Gell.",
+      "I 23, 7",
+      "mulier fit audiendī cupidior; sēcrētum reī et silentium puerī animum ejus ad inquīrendum everberat",
+      "the secret only makes his mother keener to know",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-i-23-13",
+     "cite": "Gell. I 23, 13",
+     "cells": [
+      "Gell.",
+      "I 23, 13",
+      "senātus fidem atque ingenium puerī exōsculātur … atque puerō posteā cognōmentum honōris grātiā inditum Praetextātus ob tacendī loquendīque in aetāte praetextae prūdentiam",
+      "the Senate kisses the boy's wit; his name honours \"knowing when to speak and when to keep quiet at that age\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ix-3-5",
+     "cite": "Gell. IX 3, 5",
+     "cells": [
+      "Gell.",
+      "IX 3, 5",
+      "fīlium mihi genitum scītō. quod equidem dīs habeō grātiam, nōn proinde quia nātus est, quam prō eō, quod nāscī contigit temporibus vītae tuae",
+      "birth announcement to a teacher or godfather: \"know that a son is born to me; I thank the gods less that he is born than that he is born in your lifetime\" (Gellius' Latin of Philip's Greek; Latin Library: *quod eum nāscī*)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ii-2-9",
+     "cite": "Gell. II 2, 9",
+     "cells": [
+      "Gell.",
+      "II 2, 9",
+      "cum extrā rem pūblicam in domesticā rē atque vītā sedeātur, ambulētur, in convīviō quoque familiārī discumbātur, tum inter fīlium magistrātum et patrem prīvātum pūblicōs honōrēs cessāre, nātūrālēs et genuīnōs exorīrī",
+      "Taurus: at home the father outranks even a son in office",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ii-7-1",
+     "cite": "Gell. II 7, 1",
+     "cells": [
+      "Gell.",
+      "II 7, 1",
+      "quaerī solitum est in philosophōrum disceptātiōnibus, an semper inque omnibus jussīs patrī pārendum sit",
+      "\"is a father always to be obeyed in everything?\"",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-ii-7-13",
+     "cite": "Gell. II 7, 13",
+     "cells": [
+      "Gell.",
+      "II 7, 13",
+      "lēniter et verēcundē ac sine dētestātiōne nimiā sineque obprobrātiōne acerbā reprehēnsiōnis dēclīnanda sēnsim et relinquenda esse dīcunt quam respuenda",
+      "how to decline a parent's order: gently, modestly, letting it drop rather than spitting it back — and how to teach a child to say no",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-v-9-1",
+     "cite": "Gell. V 9, 1",
+     "cells": [
+      "Gell.",
+      "V 9, 1",
+      "fīlius Croesī rēgis, cum jam fārī per aetātem posset, īnfāns erat et, cum jam multum adolēvisset, item nihil fārī quībat",
+      "Croesus' son: old enough to talk, still *īnfāns*, \"not speaking\" — the late talker",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-v-9-2",
+     "cite": "Gell. V 9, 2",
+     "cells": [
+      "Gell.",
+      "V 9, 2",
+      "dīdūxit adulēscēns ōs, clāmāre nītēns, eōque nīsū atque impetū spīritūs vitium nōdumque linguae rūpit plānēque et articulātē ēlocūtus est",
+      "the first words burst out: \"the knot of his tongue broke and he spoke clearly\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xv-17-1",
+     "cite": "Gell. XV 17, 1",
+     "cells": [
+      "Gell.",
+      "XV 17, 1",
+      "trāditās sibi tībiās, cum ad ōs adhibuisset īnflāssetque, pudēfactus ōris dēfōrmitāte abjēcit īnfrēgitque",
+      "young Alcibiades, given a flute, saw his puffed cheeks, threw it down, and broke it — the recorder lesson",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xvii-10-2-3",
+     "cite": "Gell. XVII 10, 2–3",
+     "cells": [
+      "Gell.",
+      "XVII 10, 2–3",
+      "parere sē versūs mōre atque rītū ursīnō. namque ut illa bēstia fētum ēderet ineffigiātum īnfōrmemque lambendōque id posteā quod ita ēdidisset cōnfōrmāret et fingeret",
+      "Virgil bore his verses like a she-bear: shapeless at first, then licked into shape — so a story, so a child",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Catō apud Gellium"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gell-xvi-14-2",
+     "cite": "Gell. XVI 14, 2",
+     "cells": [
+      "Gell.",
+      "XVI 14, 2",
+      "aliud est properāre, aliud festīnāre. quī ūnum quid mātūrē trānsigit, is properat; quī multa simul incipit neque perficit, is festīnat",
+      "Cato: \"he who finishes one thing promptly *properat*; he who starts many and finishes none *festīnat*\" — the toddler with five toys out",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "negotium",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xvi-1-4",
+     "cite": "Gell. XVI 1, 4",
+     "cells": [
+      "Gell.",
+      "XVI 1, 4",
+      "sī quid vōs per labōrem rēctē fēceritis, labor ille ā vōbīs cito recēdet, bene factum ā vōbīs, dum vīvitis, nōn abscēdet; sed sī qua per voluptātem nēquiter fēceritis, voluptās cito abībit, nēquiter factum illud apud vōs semper manēbit",
+      "Cato at Numantia: \"the toil of a good deed goes quickly, the good deed stays; the pleasure of a bad one goes quickly, the bad deed stays\" — tidying up",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-ii-22-29",
+     "cite": "Gell. II 22, 29",
+     "cells": [
+      "Gell.",
+      "II 22, 29",
+      "ventus cercius, cum loquāre, buccam implet, armātum hominem, plaustrum onerātum percellit",
+      "Cato on a Spanish wind: \"it fills your mouth when you speak and knocks over an armed man and a loaded cart\" — a very windy day",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xiii-24-1",
+     "cite": "Gell. XIII 24, 1",
+     "cells": [
+      "Gell.",
+      "XIII 24, 1",
+      "vīllās suās inexcultās et rudēs, nē tēctōriō quidem praelitās fuisse dīcit ad annum ūsque aetātis suae septuāgēsimum",
+      "Cato's houses stayed unplastered till he was seventy — a renovation that can wait",
+      ""
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xiii-24-1--2",
+     "cite": "Gell. XIII 24, 1",
+     "cells": [
+      "Gell.",
+      "XIII 24, 1",
+      "sī quid est … quod ūtar, ūtor; sī nōn est, egeō. suum cuique per mē ūtī atque fruī licet",
+      "\"if there's something I can use, I use it; if not, I do without. Everyone may enjoy his own as far as I'm concerned\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xiii-24-2",
+     "cite": "Gell. XIII 24, 2",
+     "cells": [
+      "Gell.",
+      "XIII 24, 2",
+      "vitiō vertunt, quia multa egeō; at ego illīs, quia nequeunt egēre",
+      "\"they blame me because I go without many things; I blame them because they can't\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xi-2-2",
+     "cite": "Gell. XI 2, 2",
+     "cells": [
+      "Gell.",
+      "XI 2, 2",
+      "avāritiam omnia vitia habēre putābant",
+      "the *Carmen dē mōribus*: \"they thought greed contained every vice\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xi-2-5",
+     "cite": "Gell. XI 2, 5",
+     "cells": [
+      "Gell.",
+      "XI 2, 5",
+      "vestīrī … in forō honestē mōs erat, domī quod satis erat. equōs cārius quam coquōs emēbant",
+      "\"they dressed decently in town, at home as much as sufficed; they paid more for horses than for cooks\" — clothes for the house",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xi-2-6",
+     "cite": "Gell. XI 2, 6",
+     "cells": [
+      "Gell.",
+      "XI 2, 6",
+      "nam vīta … hūmāna prope utī ferrum est. sī exerceās, conteritur; sī nōn exerceās, tamen rōbīgō interficit",
+      "\"life is like iron: use it and it wears, don't and rust destroys it\" — the old tools in the shed",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xiii-18-1",
+     "cite": "Gell. XIII 18, 1",
+     "cells": [
+      "Gell.",
+      "XIII 18, 1",
+      "saepe audīvī inter ōs atque offam multa intervenīre posse",
+      "\"I've often heard that much can happen between mouth and morsel\" — the spoon that doesn't arrive",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xiii-18-3",
+     "cite": "Gell. XIII 18, 3",
+     "cells": [
+      "Gell.",
+      "XIII 18, 3",
+      "Πολλὰ μεταξὺ πέλει κύλικος καὶ χείλεος ἄκρου",
+      "the Greek equivalent: many a slip 'twixt cup and lip",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-i-15-9",
+     "cite": "Gell. I 15, 9",
+     "cells": [
+      "Gell.",
+      "I 15, 9",
+      "numquam … tacet, quem morbus tenet loquendī tamquam veternōsum bibendī atque dormiendī",
+      "\"he never stops talking — gripped by the talking sickness as a lethargic man is by drinking and sleeping\"",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-i-15-10",
+     "cite": "Gell. I 15, 10",
+     "cells": [
+      "Gell.",
+      "I 15, 10",
+      "frustō … pānis condūcī potest, vel utī taceat vel utī loquātur",
+      "\"you could hire him for a crust of bread, to keep quiet or to talk\"",
+      ""
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Fābulae puerīs narrandae"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gell-ii-29-3",
+     "cite": "Gell. II 29, 3",
+     "cells": [
+      "Gell.",
+      "II 29, 3",
+      "avicula … est parva, nōmen est cassīta",
+      "the start of Aesop's lark: \"there's a little bird called the crested lark\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-ii-29-7",
+     "cite": "Gell. II 29, 7",
+     "cells": [
+      "Gell.",
+      "II 29, 7",
+      "vidēsne … haec ēmātūruisse et manūs jam postulāre?",
+      "the farmer to his son: \"see how ripe this is — it's asking for hands\"",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-ii-29-8",
+     "cite": "Gell. II 29, 8",
+     "cells": [
+      "Gell.",
+      "II 29, 8",
+      "pullī tremibundī, trepidulī circumstrepere ōrāreque mātrem ut jam statim properet inque alium locum sēsē asportet",
+      "the chicks, all of a tremble, chirp round their mother begging her to move them at once",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-ii-29-10",
+     "cite": "Gell. II 29, 10",
+     "cells": [
+      "Gell.",
+      "II 29, 10",
+      "sōl fervit, et fit nihil; it diēs, et amīcī nūllī eunt",
+      "\"the sun blazes and nothing happens; the day goes, and no friends come\" — waiting for the helpers who don't turn up",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-ii-29-14",
+     "cite": "Gell. II 29, 14",
+     "cells": [
+      "Gell.",
+      "II 29, 14",
+      "valeant … amīcī cum propinquīs. afferēs prīmō lūcī falcēs duās",
+      "\"goodbye to friends and relations! At first light bring two sickles\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ii-29-15",
+     "cite": "Gell. II 29, 15",
+     "cells": [
+      "Gell.",
+      "II 29, 15",
+      "tempus … est cēdendī et abeundī",
+      "the lark: \"now it's time to go\"",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "tempus",
+      "fabulae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-ii-29-20",
+     "cite": "Gell. II 29, 20",
+     "cells": [
+      "Gell.",
+      "II 29, 20",
+      "hoc erit tibi argūmentum semper in prōmptū situm: nē quid expectēs amīcōs, quod tūte agere possiēs",
+      "Ennius' moral: \"keep this always ready: don't wait for friends to do what you can do yourself\" — \"I do it myself!\" (text: *expectēs*)",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "negotium",
+      "fabulae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-v-14-11",
+     "cite": "Gell. V 14, 11",
+     "cells": [
+      "Gell.",
+      "V 14, 11",
+      "quasi admīrāns stetit ac deinde sēnsim atque placidē, tamquam nōscitābundus, ad hominem accēdit",
+      "Androclus' lion: \"he stopped as if amazed, then slowly, gently, as if recognising him, came up to the man\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-v-14-12",
+     "cite": "Gell. V 14, 12",
+     "cells": [
+      "Gell.",
+      "V 14, 12",
+      "caudam mōre atque rītū adūlantium canum clēmenter et blandē movet",
+      "\"he wags his tail softly, like a fawning dog\" — a friendly dog",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-v-14-21",
+     "cite": "Gell. V 14, 21",
+     "cells": [
+      "Gell.",
+      "V 14, 21",
+      "sublātum pedem ostendere mihi et porgere quasi opis petendae grātiā vīsus est",
+      "the lion \"lifted his paw and held it out to me as if asking for help\" — the child with a splinter (Latin Library: *porrigere*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-v-14-22",
+     "cite": "Gell. V 14, 22",
+     "cells": [
+      "Gell.",
+      "V 14, 22",
+      "ego stirpem ingentem, vestīgiō pedis ejus haerentem, revellī",
+      "\"I pulled out a huge thorn stuck in his foot\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-v-14-24",
+     "cite": "Gell. V 14, 24",
+     "cells": [
+      "Gell.",
+      "V 14, 24",
+      "triennium tōtum ego et leō in eādem specū eōdemque et vīctū vīximus",
+      "Androclus: \"for three whole years the lion and I lived in the same cave and on the same food\" — friends who share everything",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-v-14-30",
+     "cite": "Gell. V 14, 30",
+     "cells": [
+      "Gell.",
+      "V 14, 30",
+      "hic est leō hospes hominis, hic est homō medicus leōnis",
+      "\"this is the lion who was the man's host, this is the man who was the lion's doctor\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xvi-19-16",
+     "cite": "Gell. XVI 19, 16",
+     "cells": [
+      "Gell.",
+      "XVI 19, 16",
+      "delphīnum repentē inter undās adnāvisse fluitantīque sēsē hominī subdidisse et dorsō super flūctūs ēditō vectāvisse",
+      "Arion: a dolphin swam up, slipped under the floating man, and carried him on its back above the waves",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvi-19-23",
+     "cite": "Gell. XVI 19, 23",
+     "cells": [
+      "Gell.",
+      "XVI 19, 23",
+      "simulācra duo aēnea ad Taenarum vīserentur, delphīnus vehēns et homō īnsidēns",
+      "the proof: two bronze statues at Taenarum, a dolphin carrying and a man riding",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-v-2-3",
+     "cite": "Gell. V 2, 3",
+     "cells": [
+      "Gell.",
+      "V 2, 3",
+      "haud umquam īnscendī sēsē ab aliō nisi ab rēge passus sit",
+      "Bucephalas \"never let anyone but the king mount him\" — the tricycle nobody else may ride",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ix-11-7",
+     "cite": "Gell. IX 11, 7",
+     "cells": [
+      "Gell.",
+      "IX 11, 7",
+      "corvus repentē inprōvīsus advolat et super galeam tribūnī īnsistit atque inde in adversārī ōs atque oculōs pugnāre incipit",
+      "Corvinus' raven: it lands on the tribune's helmet and goes for the enemy's face",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-x-12-9",
+     "cite": "Gell. X 12, 9",
+     "cells": [
+      "Gell.",
+      "X 12, 9",
+      "simulācrum columbae ē lignō ab Archȳtā ratiōne quādam disciplīnāque mēchanicā factum volāsse",
+      "Archytas' wooden dove that flew — the paper aeroplane",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-x-12-10",
+     "cite": "Gell. X 12, 10",
+     "cells": [
+      "Gell.",
+      "X 12, 10",
+      "ὁπότε καθίσειεν, οὐκέτι ἀνίστατο",
+      "Favorinus: \"once it came down, it didn't get up again\" — every toy plane",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ix-4-6",
+     "cite": "Gell. IX 4, 6",
+     "cells": [
+      "Gell.",
+      "IX 4, 6",
+      "item esse hominēs sub eādem regiōne caelī ūnum oculum in frontis mediō habentēs, quī appellantur Arimaspī",
+      "the wonder-books: men in the far north with one eye in the middle of the forehead",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-ix-4-6--2",
+     "cite": "Gell. IX 4, 6",
+     "cells": [
+      "Gell.",
+      "IX 4, 6",
+      "vestīgia pedum habentēs retrō porrēcta, nōn, ut cēterōrum hominum, prōsum spectantia",
+      "\"with their footprints pointing backwards, not forwards like other people's\" — tracks in the snow (Latin Library: *prōspectantia*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ix-4-9",
+     "cite": "Gell. IX 4, 9",
+     "cells": [
+      "Gell.",
+      "IX 4, 9",
+      "quī monocōlī appellentur, singulīs crūribus saltātim currentēs, vīvācissimae pernīcitātis",
+      "one-legged men who hop along at amazing speed — the hopping race (Latin Library: *saltuātim*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-ix-4-11",
+     "cite": "Gell. IX 4, 11",
+     "cells": [
+      "Gell.",
+      "IX 4, 11",
+      "Pygmaeōs quoque haut longē ab hīs nāscī, quōrum quī longissimī sint, nōn longiōrēs esse quam pedēs duo et quadrantem",
+      "the Pygmies, the tallest only two and a quarter feet — \"just your size\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xvi-15-1",
+     "cite": "Gell. XVI 15, 1",
+     "cells": [
+      "Gell.",
+      "XVI 15, 1",
+      "omnēs in Paphlagoniā perdīcēs bīna corda habēre dīcit, Theopompus in Bisaltiā leporēs bīna jecora",
+      "partridges with two hearts, hares with two livers",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-vii-10-4",
+     "cite": "Gell. VII 10, 4",
+     "cells": [
+      "Gell.",
+      "VII 10, 4",
+      "sub noctem, cum advesperāsceret, tunicā longā muliebrī indūtus et palliō versicolōre amictus et caput rīcā vēlātus, ē domō suā Megarīs Athēnās ad Sōcratem commeābat",
+      "Euclides, banned from Athens, walks there at dusk dressed as a woman to hear Socrates — dressing up",
+      ""
+     ],
+     "occ": [
+      "fabulae",
+      "corpus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mēnsa et convīvium"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gell-xvii-8-1-2",
+     "cite": "Gell. XVII 8, 1–2",
+     "cells": [
+      "Gell.",
+      "XVII 8, 1–2",
+      "accipiēbat nōs Athēnīs cēnā plērumque ad id diēī ubi jam vesperāverat; id enim est tempus istīc cēnandī",
+      "Taurus had them to supper \"usually when evening had come — that's dinnertime there\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xvii-8-2",
+     "cite": "Gell. XVII 8, 2",
+     "cells": [
+      "Gell.",
+      "XVII 8, 2",
+      "aula ūna lentis Aegyptiae et cucurbitae inibi minūtim caesae",
+      "the whole menu: one pot of Egyptian lentils with chopped gourd — lentil soup night",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvii-8-3",
+     "cite": "Gell. XVII 8, 3",
+     "cells": [
+      "Gell.",
+      "XVII 8, 3",
+      "puerum jubet Taurus oleum in aulam indere",
+      "\"Taurus tells the boy to put oil in the pot\" — the child's kitchen job",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvii-8-4",
+     "cite": "Gell. XVII 8, 4",
+     "cells": [
+      "Gell.",
+      "XVII 8, 4",
+      "erat is puer genere Atticus, ad annōs maximē nātus octō, fēstīvissimīs aetātis et gentis argūtiīs scatēns",
+      "\"an Athenian boy, about eight at most, bubbling with all the wit of his age and race\"",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xvii-8-5",
+     "cite": "Gell. XVII 8, 5",
+     "cells": [
+      "Gell.",
+      "XVII 8, 5",
+      "nūllum inde ībat oleum",
+      "\"no oil came out\" — the empty bottle",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvii-8-6",
+     "cite": "Gell. XVII 8, 6",
+     "cells": [
+      "Gell.",
+      "XVII 8, 6",
+      "aspicit puer gutum atrōcibus oculīs stomachābundus",
+      "\"the boy glared at the flask, furious\" — the toddler glare",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvii-8-7",
+     "cite": "Gell. XVII 8, 7",
+     "cells": [
+      "Gell.",
+      "XVII 8, 7",
+      "μὴ γελᾶτε … ἔνι τοὔλαιον· ἀλλʼ οὐκ ἴστε, οἷα φρίκη περὶ τὸν ὄρθρον γέγονε τήμερον; κεκρυστάλλωται",
+      "the boy: \"don't laugh — there is oil; don't you know how cold it was at dawn? it's frozen\" — a frosty winter morning",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xvii-8-8",
+     "cite": "Gell. XVII 8, 8",
+     "cells": [
+      "Gell.",
+      "XVII 8, 8",
+      "verberō … nōnne īs curriculō atque oleum petis?",
+      "Taurus, laughing: \"you rascal, run and get some oil, won't you?\"",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvii-8-17",
+     "cite": "Gell. XVII 8, 17",
+     "cells": [
+      "Gell.",
+      "XVII 8, 17",
+      "dum haec Taurus, intereā puer vēnerat et aula dēferbuerat tempusque esse coeperat edendī et tacendī",
+      "\"while Taurus talked, the boy came back, the pot cooled, and it was time to eat and be quiet\" — the end of the dinner-table lecture",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "fabulae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-vii-13-2",
+     "cite": "Gell. VII 13, 2",
+     "cells": [
+      "Gell.",
+      "VII 13, 2",
+      "conjectābāmus ad cēnulam nōn cuppēdiās cibōrum, sed argūtiās quaestiōnum",
+      "guests brought not delicacies but clever questions — \"everyone brings a question to dinner\"",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-vii-13-3",
+     "cite": "Gell. VII 13, 3",
+     "cells": [
+      "Gell.",
+      "VII 13, 3",
+      "eratque initium loquendī edundī fīnis",
+      "\"the end of eating was the start of talking\"",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-vii-13-5",
+     "cite": "Gell. VII 13, 5",
+     "cells": [
+      "Gell.",
+      "VII 13, 5",
+      "quandō surgēns surgeret? cum jam stāret, an cum etiamtum sedēret",
+      "the dinner puzzle: \"when does a man getting up get up — when he's standing, or still sitting?\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xiii-11-2",
+     "cite": "Gell. XIII 11, 2",
+     "cells": [
+      "Gell.",
+      "XIII 11, 2",
+      "convīvārum numerum incipere oportēre ā Grātiārum numerō et prōgredī ad Mūsārum, id est proficīscī ā tribus et cōnsistere in novem",
+      "Varro: no fewer guests than the Graces, no more than the Muses — three to nine (Latin Library lacks *id est … novem*)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xiii-11-3",
+     "cite": "Gell. XIII 11, 3",
+     "cells": [
+      "Gell.",
+      "XIII 11, 3",
+      "sī bellī homunculī conlēctī sunt, sī ēlēctus locus, sī tempus lēctum, sī apparātus nōn neglēctus",
+      "the four things a dinner needs: nice people, a chosen place, a chosen time, care taken",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xiii-11-3--2",
+     "cite": "Gell. XIII 11, 3",
+     "cells": [
+      "Gell.",
+      "XIII 11, 3",
+      "nec loquācēs autem … convīvās nec mūtōs legere oportet",
+      "\"don't invite guests who talk too much, or who don't talk at all\"",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xi-14-2",
+     "cite": "Gell. XI 14, 2",
+     "cells": [
+      "Gell.",
+      "XI 14, 2",
+      "Rōmule, sī istud omnēs hominēs faciant, vīnum vīlius sit. … immō vērō cārum, sī quantum quisque volet bibat; nam ego bibī, quantum voluī",
+      "Romulus drank little: \"if everyone did that, wine would be cheaper\" — \"no, dearer, if everyone drank as much as he wanted; I drank as much as I wanted\" — second helpings (Latin Library: *istuc*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvi-3-2",
+     "cite": "Gell. XVI 3, 2",
+     "cells": [
+      "Gell.",
+      "XVI 3, 2",
+      "cum antehāc semper edundī fuerit adpetēns, nunc post imperātam inediam trīduī omnis ejus adpetītiō prīstina ēlanguerit",
+      "the patient who always loved his food has lost his appetite after three days' fasting — the sick child",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xviii-2-1",
+     "cite": "Gell. XVIII 2, 1",
+     "cells": [
+      "Gell.",
+      "XVIII 2, 1",
+      "Sāturnālia Athēnīs agitābāmus hilarē prōrsum ac modestē, nōn … remittentēs animum — nam remittere … animum quasi āmittere est",
+      "the Saturnalia kept cheerfully and decently: \"to let the mind go slack is to lose it\" — Christmas games",
+      ""
+     ],
+     "occ": [
+      "festa",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xviii-2-3",
+     "cite": "Gell. XVIII 2, 3",
+     "cells": [
+      "Gell.",
+      "XVIII 2, 3",
+      "praemium solvendae quaestiōnis pōnēbat librum veteris scrīptōris vel Graecum vel Latīnum et corōnam ē laurō plexam",
+      "the prize for each riddle solved: an old book and a crown of bay — the party game",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xviii-2-9",
+     "cite": "Gell. XVIII 2, 9",
+     "cells": [
+      "Gell.",
+      "XVIII 2, 9",
+      "quod nōn perdidistī, habēs; cornua nōn perdidistī: habēs igitur cornua",
+      "the Saturnalia riddle: \"what you haven't lost, you have; you haven't lost horns; so you have horns\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xviii-2-9--2",
+     "cite": "Gell. XVIII 2, 9",
+     "cells": [
+      "Gell.",
+      "XVIII 2, 9",
+      "quod ego sum, id tū nōn es; homō ego sum: homō igitur tū nōn es",
+      "\"what I am, you're not; I'm a man; so you're not a man\"",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xviii-2-13",
+     "cite": "Gell. XVIII 2, 13",
+     "cells": [
+      "Gell.",
+      "XVIII 2, 13",
+      "cum dīmidium plūs esse tōtō dīcit",
+      "Hesiod's paradox, \"half is more than the whole\" — sharing the last biscuit",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mensa"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Sententiae"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gell-i-8-6",
+     "cite": "Gell. I 8, 6",
+     "cells": [
+      "Gell.",
+      "I 8, 6",
+      "ego … paenitēre tantī nōn emō",
+      "Demosthenes to Lais: \"I don't buy regret at that price\" — any expensive temptation",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "negotium"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-i-9-5",
+     "cite": "Gell. I 9, 5",
+     "cells": [
+      "Gell.",
+      "I 9, 5",
+      "ubi rēs didicerant rērum omnium difficillimās, tacēre audīreque",
+      "the Pythagoreans' first lesson: \"the hardest things of all: to be quiet and listen\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-i-9-9",
+     "cite": "Gell. I 9, 9",
+     "cells": [
+      "Gell.",
+      "I 9, 9",
+      "alius ait hoc mē prīmum docē, item alius hoc volō, inquit, discere, istud nōlō",
+      "pupils choosing: \"teach me this first\" — \"I want to learn this, not that\"",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-i-10-2",
+     "cite": "Gell. I 10, 2",
+     "cells": [
+      "Gell.",
+      "I 10, 2",
+      "tū autem, proinde quasi cum mātre Euandrī nunc loquāre, sermōne abhinc multīs annīs jam dēsitō ūteris",
+      "Favorinus to the archaiser: \"you talk as if you were chatting with Evander's mother\" — self-irony for a parent speaking Latin to a child",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-i-10-4",
+     "cite": "Gell. I 10, 4",
+     "cells": [
+      "Gell.",
+      "I 10, 4",
+      "vīve ergō mōribus praeteritīs, loquere verbīs praesentibus",
+      "\"live by the old ways, speak the words of today\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-i-10-4--2",
+     "cite": "Gell. I 10, 4",
+     "cells": [
+      "Gell.",
+      "I 10, 4",
+      "ut tamquam scopulum, sīc fugiās inaudītum atque īnsolēns verbum",
+      "Caesar's rule: \"avoid an unheard-of, unusual word as you would a rock\"",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-i-15-16",
+     "cite": "Gell. I 15, 16",
+     "cells": [
+      "Gell.",
+      "I 15, 16",
+      "quī cum loquī nōn posset, tacēre nōn potuit",
+      "\"he couldn't speak, and couldn't keep quiet\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-i-17-3",
+     "cite": "Gell. I 17, 3",
+     "cells": [
+      "Gell.",
+      "I 17, 3",
+      "cum illam domī tālem perpetior, īnsuēscō et exerceor, ut cēterōrum quoque forīs petulantiam et injūriam facilius feram",
+      "Socrates on Xanthippe: \"putting up with her at home trains me to bear other people's rudeness outside\" — the tantrum as training",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-i-17-4",
+     "cite": "Gell. I 17, 4",
+     "cells": [
+      "Gell.",
+      "I 17, 4",
+      "vitium … uxōris aut tollendum aut ferendum est. quī tollit vitium, uxōrem commodiōrem praestat, quī fert, sēsē meliōrem facit",
+      "Varro: \"a fault must be either cured or borne; who cures it improves the other, who bears it improves himself\" — of any member of the household",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-i-26-8",
+     "cite": "Gell. I 26, 8",
+     "cells": [
+      "Gell.",
+      "I 26, 8",
+      "quid autem … verberō, nunc ego tibi īrāscī videor? ex vultūne meō an ex vōce an ex colōre an etiam ex verbīs correptum esse mē īrā intellegis?",
+      "Plutarch, calm: \"do I seem angry to you now? from my face, my voice, my colour, my words?\" — the calm parent",
+      ""
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-iv-5-5",
+     "cite": "Gell. IV 5, 5",
+     "cells": [
+      "Gell.",
+      "IV 5, 5",
+      "malum cōnsilium cōnsultōrī pessimum est",
+      "the chant Roman children sang: \"bad advice is worst for the adviser\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-ix-8-1",
+     "cite": "Gell. IX 8, 1",
+     "cells": [
+      "Gell.",
+      "IX 8, 1",
+      "multīs egēre quī multa habeat, magnamque indigentiam nāscī nōn ex inopiā magnā, sed ex magnā cōpiā",
+      "\"he who has much needs much; great want comes not from great poverty but from great plenty\" — the toy cupboard",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-ix-8-2",
+     "cite": "Gell. IX 8, 2",
+     "cells": [
+      "Gell.",
+      "IX 8, 2",
+      "minus habendum esse, ut minus dēsit",
+      "\"have less, so as to lack less\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xii-11-5",
+     "cite": "Gell. XII 11, 5",
+     "cells": [
+      "Gell.",
+      "XII 11, 5",
+      "sī sciant … hominēs nihil omnium rērum diūtius posse cēlārī, repressius pudentiusque peccābitur",
+      "\"if people knew nothing can be hidden for long, they'd misbehave more modestly\" — the hidden biscuit crumbs",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xii-11-7",
+     "cite": "Gell. XII 11, 7",
+     "cells": [
+      "Gell.",
+      "XII 11, 7",
+      "Vēritātem Temporis fīliam esse dīxit",
+      "\"Truth is the daughter of Time\"",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xiii-8-3",
+     "cite": "Gell. XIII 8, 3",
+     "cells": [
+      "Gell.",
+      "XIII 8, 3",
+      "Ūsus mē genuit, māter peperit Memoria; Sophiam vocant mē Grāī, vōs Sapientiam",
+      "Afranius: \"Experience begot me, Memory bore me; the Greeks call me Sophia, you Sapientia\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvii-14-4",
+     "cite": "Gell. XVII 14, 4",
+     "cells": [
+      "Gell.",
+      "XVII 14, 4",
+      "comes fācundus in viā prō vehiculō est",
+      "Publilius: \"a good talker on the road is as good as a carriage\" — the long walk home",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xvii-14-4--2",
+     "cite": "Gell. XVII 14, 4",
+     "cells": [
+      "Gell.",
+      "XVII 14, 4",
+      "ferās, nōn culpēs, quod vītārī nōn potest",
+      "\"what can't be avoided, bear, don't blame\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xvii-14-4--3",
+     "cite": "Gell. XVII 14, 4",
+     "cells": [
+      "Gell.",
+      "XVII 14, 4",
+      "pars beneficī est, quod petitur sī bellē negēs",
+      "\"to refuse nicely is half a kindness\" — saying no to a child",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvii-14-4--4",
+     "cite": "Gell. XVII 14, 4",
+     "cells": [
+      "Gell.",
+      "XVII 14, 4",
+      "nimium altercandō vēritās āmittitur",
+      "\"in too much arguing the truth gets lost\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "gell-xvii-14-4--5",
+     "cite": "Gell. XVII 14, 4",
+     "cells": [
+      "Gell.",
+      "XVII 14, 4",
+      "furor fit laesa saepius patientia",
+      "\"patience too often tried turns to fury\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvii-19-1",
+     "cite": "Gell. XVII 19, 1",
+     "cells": [
+      "Gell.",
+      "XVII 19, 1",
+      "factīs procul, verbīs tenus",
+      "Epictetus on would-be philosophers: \"far from deeds, as far as words\"",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xvii-19-5",
+     "cite": "Gell. XVII 19, 5",
+     "cells": [
+      "Gell.",
+      "XVII 19, 5",
+      "duo esse vitia multō omnium gravissima ac taeterrima, intolerantiam et incontinentiam",
+      "the two worst faults: not bearing what we should bear, not holding back from what we should refuse",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xvii-19-6",
+     "cite": "Gell. XVII 19, 6",
+     "cells": [
+      "Gell.",
+      "XVII 19, 6",
+      "verba haec duo dīcēbat: ἀνέχου et ἀπέχου",
+      "\"bear and forbear\"",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xix-12-9",
+     "cite": "Gell. XIX 12, 9",
+     "cells": [
+      "Gell.",
+      "XIX 12, 9",
+      "tum falcem ibi ac secūrim capit: atque ibi homō miserē inperītus vītēs suās sibi omnīs et oleās dētruncat",
+      "the Thracian who copied his neighbour's pruning and cut down all his own vines and olives — the child with the secateurs",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "fabulae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Dē dīgressiōne Gelliānā: how Gellius opens and closes an aside"
+  },
+  {
+   "type": "prose",
+   "md": "Ten formulas, each verified in place. The usual shape: an opening that states the question or the occasion (*quaerī solitum est …*; *meminī … in hunc fermē modum disserere*), a transition that excuses the detour (*nōn praetereundum / nōn praetermittendum est quod …*; *nōn ab rē est*), the matter itself with its authority quoted, and a closing that either apologises (*tenuit nōs … taedium*) or justifies (*nē nōs forte fugeret …*) or simply goes back (*sed redeō ad …*)."
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "gell-iii-2-1",
+     "cite": "Gell. III 2, 1",
+     "cells": [
+      "Gell.",
+      "III 2, 1",
+      "quaerī solitum est, quī noctis hōrā tertiā quārtāve … nātī sunt, uter diēs nātālis habērī appellārīque dēbeat",
+      "opening: state the question as a commonplace of discussion — in our own words: *quaerī solitum est, quandō puer ē somnō dīcātur surgere*",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ix-8-1--2",
+     "cite": "Gell. IX 8, 1",
+     "cells": [
+      "Gell.",
+      "IX 8, 1",
+      "vērum est profectō quod observātō rērum ūsū sapientēs virī dīxēre",
+      "opening: a maxim confirmed by experience, then the case",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xvii-10-1",
+     "cite": "Gell. XVII 10, 1",
+     "cells": [
+      "Gell.",
+      "XVII 10, 1",
+      "meminī super Pindarō poētā et Vergiliō in hunc fermē modum disserere",
+      "opening: report a conversation from memory — in our own words: *meminī patrem in hunc fermē modum disserere*",
+      ""
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-i-9-12",
+     "cite": "Gell. I 9, 12",
+     "cells": [
+      "Gell.",
+      "I 9, 12",
+      "sed id quoque nōn praetereundum est, quod",
+      "transition: \"this too should not be passed over, that …\"",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-v-8-8",
+     "cite": "Gell. V 8, 8",
+     "cells": [
+      "Gell.",
+      "V 8, 8",
+      "et, quoniam facta lituī mentiō est, nōn praetermittendum est quod posse quaerī animadvertimus",
+      "transition: \"and since X has been mentioned, I mustn't omit a question that might be asked\" — in our own words: *quoniam facta mālī mentiō est*, \"since an apple has been mentioned\"",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-i-26-4",
+     "cite": "Gell. I 26, 4",
+     "cells": [
+      "Gell.",
+      "I 26, 4",
+      "nōn ab rē est ut id quoque audiās",
+      "transition: \"it's not beside the point for you to hear this too\"",
+      ""
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-x-12-4",
+     "cite": "Gell. X 12, 4",
+     "cells": [
+      "Gell.",
+      "X 12, 4",
+      "sed redeō ad Plīnium",
+      "return: \"but back to Pliny\"",
+      ""
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "gell-xiii-29-6",
+     "cite": "Gell. XIII 29, 6",
+     "cells": [
+      "Gell.",
+      "XIII 29, 6",
+      "hoc jūdicium Frontōnis, etiam in parvīs minūtīsque vocābulīs, nōn praetermittendum putāvī, nē nōs forte fugeret lateretque subtīlior hujuscemodī verbōrum cōnsīderātiō",
+      "closing: \"I thought this worth noting even in small words, lest the finer study of such words escape us\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-ix-4-12",
+     "cite": "Gell. IX 4, 12",
+     "cells": [
+      "Gell.",
+      "IX 4, 12",
+      "haec atque alia istīusmodī plūra lēgimus, sed cum ea scrīberēmus, tenuit nōs nōn idōneae scrīptūrae taedium",
+      "closing: \"I read much more of the kind, but as I wrote it out, disgust at such unsuitable writing came over me\" — cutting a digression short",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "gell-xii-1-24",
+     "cite": "Gell. XII 1, 24",
+     "cells": [
+      "Gell.",
+      "XII 1, 24",
+      "cujus sententiās commūnis ūtilitātis grātiā, quantum meminisse potuī, rettulī",
+      "closing: \"I have set down his thoughts, as far as I could remember them, for the common good\"",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "md": "Also: *vīsum est nōn praetereundum quod in Plīniī Secundī librō septimō Nātūrālis Historiae lēgimus* (III 16, 22); *nōn esse ab rē vīsum est ut adscrīberēmus* (II 2, 12); *praetermittendum nōn putāvī quod nōn prīdem ego … offendī* (XIII 14, 7); *eam rem proptereā notāvī, ut …* (X 28, 2). The Tacitean equivalent of the return is *sed mē … longius tulit: nunc ad rērum ōrdinem veniō* (Hist. II 38), in the Tacitus collection."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The twenty most useful:"
+  },
+  {
+   "type": "prose",
+   "md": "1. eāmus … et puerum vīsum et patrī grātulātum (Gell. XII 1, 2)\n2. aliud est properāre, aliud festīnāre (Gell. XVI 14, 2)\n3. mātūrē … est, quod neque citius est neque sērius (Gell. X 11, 2)\n4. puer respondit tacendum esse neque id dīcī licēre (Gell. I 23, 6)\n5. nē quid expectēs amīcōs, quod tūte agere possiēs (Gell. II 29, 20)\n6. sōl fervit, et fit nihil; it diēs, et amīcī nūllī eunt (Gell. II 29, 10)\n7. tempus … est cēdendī et abeundī (Gell. II 29, 15)\n8. dīmidium meum esse, nōn dīmidiātum (Gell. III 14, 3)\n9. diē crāstinī dīcēbātur, id erat crāstinō diē (Gell. X 24, 8)\n10. avē, mī Gāī, meus asellus jūcundissimus (Gell. XV 7, 3)\n11. hic est leō hospes hominis, hic est homō medicus leōnis (Gell. V 14, 30)\n12. nūllum inde ībat oleum (Gell. XVII 8, 5)\n13. tempusque esse coeperat edendī et tacendī (Gell. XVII 8, 17)\n14. eratque initium loquendī edundī fīnis (Gell. VII 13, 3)\n15. quī cum loquī nōn posset, tacēre nōn potuit (Gell. I 15, 16)\n16. comes fācundus in viā prō vehiculō est (Gell. XVII 14, 4)\n17. pars beneficī est, quod petitur sī bellē negēs (Gell. XVII 14, 4)\n18. rem nōn suō vocābulō dēmōnstrāre nōn minus turpe est quam hominem nōn suō nōmine appellāre (Gell. IV 1, 18)\n19. aliud est quārtō praetōrem fierī et quārtum (Gell. X 1, 6)\n20. ἀνέχου et ἀπέχου (Gell. XVII 19, 6)"
+  }
+ ]
+}

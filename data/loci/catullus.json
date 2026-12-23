@@ -1,0 +1,1683 @@
+{
+ "slug": "catullus",
+ "title": "Locī ex Catullō — sermō cotīdiānus",
+ "rows": 102,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin. Cite as \"(Catull. 9, 5)\", \"(Catull. 61, 209–213)\"."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Catullus talks.** The polymetrics (1–60) are the nearest thing Latin verse has to a transcript of educated Roman table-talk: the hendecasyllable is eleven syllables long, roughly one spoken breath, and the poems are built of greetings, invitations, requests, complaints, and exclamations addressed to named friends (*vēnistī!*, *cēnābis bene*, *manē!*, *malest*, *quid rērum geritis?*). The register is marked by diminutives of affection (*ocelle, miselle, Verāniolus, sacculus, turgidulī ocellī, bīmulus, labellum*), by the interjections of real speech (*ō factum male!*, *ēheu*, *dī magnī*, *mē hercule*), by colloquial contractions (*malest, certēst, nōrat, parārim, inquiī*), and by the small-talk words *bellus, venustus, lepidus, ineptus, molestus, jūcundus* — the vocabulary of a circle judging everything by charm. Most of it is already domestic: a girl's pet, a dinner, a boat, a cold, a homecoming."
+  },
+  {
+   "type": "prose",
+   "md": "Text checked line by line against the Latin Library (the CLTK plain-text mirror of thelatinlibrary.com/catullus); *u* normalised to *v*, macrons added (hidden quantities per Lewis). Poem 61 is numbered as in Mynors (the lost lines after 78 and 107 are not counted; the Latin Library prints them as asterisks). Where the Latin Library reading differs from the standard text, the variant is noted as (LL: …). Obscene poems (e.g. 15, 16, 21, 23, 25, 29, 32, 33, 37, 57, 58, 59, 67, 69–80, 88–91, 94–98, 110–116) are omitted entirely, as is invective that is only abuse; where a clean line comes from a poem with a crude passage elsewhere (10, 28, 56), that is flagged in the Use column. ✓ in the Parvulīs column = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Carmina"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Carm.",
+    "Lines",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "1-1-2",
+     "cite": "Catull. 1, 1–2",
+     "cells": [
+      "1",
+      "1–2",
+      "cui dōnō lepidum novum libellum āridā modo pūmice expolītum?",
+      "handing over a new book: \"who gets this nice new little book?\"",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "1-8-9",
+     "cite": "Catull. 1, 8–9",
+     "cells": [
+      "1",
+      "8–9",
+      "quārē habē tibi quidquid hoc libellī quālecumque",
+      "\"here, take this little book, such as it is\" — giving any home-made thing",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "2-1-4",
+     "cite": "Catull. 2, 1–4",
+     "cells": [
+      "2",
+      "1–4",
+      "passer, dēliciae meae puellae, quīcum lūdere, quem in sinū tenēre, cui prīmum digitum dare appetentī et ācrīs solet incitāre morsūs",
+      "the finger-nibbling game with a pet or a toddler: \"hold him in your lap, give him your fingertip, let him bite\"",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "2-9-10",
+     "cite": "Catull. 2, 9–10",
+     "cells": [
+      "2",
+      "9–10",
+      "tēcum lūdere sīcut ipsa possem et trīstīs animī levāre cūrās",
+      "\"if only I could play with you like she does and lighten my cares\" — wanting to join the game",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "3-3-5",
+     "cite": "Catull. 3, 3–5",
+     "cells": [
+      "3",
+      "3–5",
+      "passer mortuus est meae puellae, passer, dēliciae meae puellae, quem plūs illa oculīs suīs amābat",
+      "a dead pet or garden bird — substitute the animal",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "3-6-7",
+     "cite": "Catull. 3, 6–7",
+     "cells": [
+      "3",
+      "6–7",
+      "nam mellītus erat suamque nōrat ipsam tam bene quam puella mātrem",
+      "\"he was honey-sweet and knew his mistress as well as a little girl knows her mother\" — of a pet or a baby",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "3-9-10",
+     "cite": "Catull. 3, 9–10",
+     "cells": [
+      "3",
+      "9–10",
+      "circumsiliēns modo hūc modo illūc ad sōlam dominam ūsque pīpiābat",
+      "hopping about this way and that, chirping only at mum — a toddler around his mother",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "3-16",
+     "cite": "Catull. 3, 16",
+     "cells": [
+      "3",
+      "16",
+      "ō factum male! ō miselle passer!",
+      "\"oh, what a shame! poor little sparrow!\" — any small misfortune (substitute *miselle* and the child's name)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "4-1-2",
+     "cite": "Catull. 4, 1–2",
+     "cells": [
+      "4",
+      "1–2",
+      "phasēlus ille, quem vidētis, hospitēs, ait fuisse nāvium celerrimus",
+      "the boat (toy, ferry, pedalo): \"that boat you see, guests, says it was once the fastest of ships\"",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "4-25-26",
+     "cite": "Catull. 4, 25–26",
+     "cells": [
+      "4",
+      "25–26",
+      "sed haec prius fuēre: nunc recondita senet quiēte",
+      "\"but that was before; now it rests in retirement\" — the old car, the old bike, grandfather's boat",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "5-1-3",
+     "cite": "Catull. 5, 1–3",
+     "cells": [
+      "5",
+      "1–3",
+      "vīvāmus, mea Lesbia, atque amēmus, rūmōrēsque senum sevēriōrum omnēs ūnius aestimēmus assis!",
+      "the tag; \"let's not give a penny for what the grumpy old folk say\" (substitute the name)",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "5-4-6",
+     "cite": "Catull. 5, 4–6",
+     "cells": [
+      "5",
+      "4–6",
+      "sōlēs occidere et redīre possunt: nōbīs cum semel occidit brevis lūx, nox est perpetua ūna dormienda",
+      "sunset: \"suns can set and come back\" — the first half alone is a bedtime line",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "5-7-11",
+     "cite": "Catull. 5, 7–11",
+     "cells": [
+      "5",
+      "7–11",
+      "dā mī bāsia mīlle, deinde centum, dein mīlle altera, dein secunda centum, deinde ūsque altera mīlle, deinde centum. dein, cum mīlia multa fēcerimus, conturbābimus illa, nē sciāmus",
+      "the kiss-counting game: thousand, hundred, another thousand … \"then we'll muddle the count so we don't know\" — with a child, count kisses, tickles, steps",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "7-1-2",
+     "cite": "Catull. 7, 1–2",
+     "cells": [
+      "7",
+      "1–2",
+      "quaeris, quot mihi bāsiātiōnēs tuae, Lesbia, sint satis superque",
+      "\"you ask how many kisses are enough and more than enough\" — answer to \"how many?\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "7-7",
+     "cite": "Catull. 7, 7",
+     "cells": [
+      "7",
+      "7",
+      "aut quam sīdera multa, cum tacet nox",
+      "\"as many as the stars when the night is silent\" — counting stars, grains of sand (3: *quam magnus numerus Libyssae harēnae*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "7-11-12",
+     "cite": "Catull. 7, 11–12",
+     "cells": [
+      "7",
+      "11–12",
+      "quae nec pernumerāre cūriōsī possint",
+      "\"which the nosy couldn't count up\" — too many to count",
+      "✓"
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "8-1-2",
+     "cite": "Catull. 8, 1–2",
+     "cells": [
+      "8",
+      "1–2",
+      "miser Catulle, dēsinās ineptīre, et quod vidēs perīsse perditum dūcās",
+      "\"stop being silly, and what you see is lost, count as lost\" — the broken toy, the lost ball (substitute the name)",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "8-11",
+     "cite": "Catull. 8, 11",
+     "cells": [
+      "8",
+      "11",
+      "sed obstinātā mente perfer, obdūrā",
+      "\"bear it with a set mind, hold firm\" — courage before the dentist, the vaccine",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "8-12",
+     "cite": "Catull. 8, 12",
+     "cells": [
+      "8",
+      "12",
+      "valē, puella",
+      "\"goodbye, girl\": in the poem a hurt lover's farewell; on its own, a plain goodbye to a girl (12–13: *jam Catullus obdūrat, nec tē requīret nec rogābit invītam*)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "9-1-2",
+     "cite": "Catull. 9, 1–2",
+     "cells": [
+      "9",
+      "1–2",
+      "Verānī, omnibus ē meīs amīcīs antistāns mihi mīlibus trecentīs",
+      "\"X, who out of all my friends stand first by three hundred thousand\" — greeting the best friend (substitute the name)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "9-3-4",
+     "cite": "Catull. 9, 3–4",
+     "cells": [
+      "9",
+      "3–4",
+      "vēnistīne domum ad tuōs penātēs frātrēsque ūnanimōs anumque mātrem?",
+      "\"have you come home to your own hearth, your loving brothers, and your old mother?\" — to someone just back",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "9-5",
+     "cite": "Catull. 9, 5",
+     "cells": [
+      "9",
+      "5",
+      "vēnistī. ō mihi nūntiī beātī!",
+      "\"you've come! oh, happy news for me!\" — the arrival line",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "9-6-8",
+     "cite": "Catull. 9, 6–8",
+     "cells": [
+      "9",
+      "6–8",
+      "vīsam tē incolumem audiamque Hibērum narrantem loca, facta, nātiōnēs, ut mōs est tuus",
+      "\"I'll see you safe and sound and hear you tell of the places, doings, and peoples of Spain, as is your way\" — the traveller's stories",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "9-8-9",
+     "cite": "Catull. 9, 8–9",
+     "cells": [
+      "9",
+      "8–9",
+      "applicānsque collum jūcundum ōs oculōsque suāviābor",
+      "\"I'll hug your neck and kiss your sweet mouth and eyes\" — the welcome hug",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "9-10-11",
+     "cite": "Catull. 9, 10–11",
+     "cells": [
+      "9",
+      "10–11",
+      "ō quantum est hominum beātiōrum, quid mē laetius est beātiusve?",
+      "\"of all the happier people there are, what is happier or more blessed than me?\" — pure joy",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "10-6-7",
+     "cite": "Catull. 10, 6–7",
+     "cells": [
+      "10",
+      "6–7",
+      "quid esset jam Bīthȳnia, quō modō sē habēret",
+      "\"how Bithynia was these days, how it was doing\" — \"so how's X?\" after a trip (substitute the place; the poem has one crude word at 12 — quote only these lines)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "10-25-26",
+     "cite": "Catull. 10, 25–26",
+     "cells": [
+      "10",
+      "25–26",
+      "quaesō … mihi, mī Catulle, paulum istōs commoda",
+      "\"please, lend me those for a moment\" — borrowing (substitute the name and the thing)",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "10-27",
+     "cite": "Catull. 10, 27",
+     "cells": [
+      "10",
+      "27",
+      "manē, inquiī",
+      "\"'wait,' I said\" — *manē!* \"hang on!\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "10-29",
+     "cite": "Catull. 10, 29",
+     "cells": [
+      "10",
+      "29",
+      "fugit mē ratiō",
+      "\"I lost track\" / \"I got mixed up\" — the excuse when caught out",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "11-2-9",
+     "cite": "Catull. 11, 2, 9",
+     "cells": [
+      "11",
+      "2, 9",
+      "sīve in extrēmōs penetrābit Indōs … sīve trāns altās gradiētur Alpēs",
+      "\"whether he goes to the farthest Indies or across the high Alps\" — planning the itinerary, flying over mountains (the poem turns obscene at 17–20; quote only the geography)",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "11-11-12",
+     "cite": "Catull. 11, 11–12",
+     "cells": [
+      "11",
+      "11–12",
+      "ultimōsque Britannōs",
+      "\"the Britons at the end of the world\" — Britain as the far edge",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "11-13-14",
+     "cite": "Catull. 11, 13–14",
+     "cells": [
+      "11",
+      "13–14",
+      "omnia haec, quaecumque feret voluntās caelitum, temptāre simul parātī",
+      "\"ready to try all this together, whatever heaven wills\" — the travelling companions",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "12-2",
+     "cite": "Catull. 12, 2",
+     "cells": [
+      "12",
+      "2",
+      "nōn bellē ūteris",
+      "\"you're not using it nicely\" — the left hand, the spoon, the pencil",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "12-4",
+     "cite": "Catull. 12, 4",
+     "cells": [
+      "12",
+      "4",
+      "hoc salsum esse putās? fugit tē, inepte",
+      "\"you think that's funny? you're wrong, silly\" — a bad joke",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "12-8-9",
+     "cite": "Catull. 12, 8–9",
+     "cells": [
+      "12",
+      "8–9",
+      "est enim lepōrum differtus puer ac facētiārum",
+      "\"the boy's stuffed full of charm and wit\" — of a funny child",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "13-1-2",
+     "cite": "Catull. 13, 1–2",
+     "cells": [
+      "13",
+      "1–2",
+      "cēnābis bene, mī Fabulle, apud mē paucīs, sī tibi dī favent, diēbus",
+      "the dinner invitation: \"you'll dine well at mine in a few days, gods willing\" (substitute the name)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "13-3-5",
+     "cite": "Catull. 13, 3–5",
+     "cells": [
+      "13",
+      "3–5",
+      "sī tēcum attuleris bonam atque magnam cēnam, nōn sine candidā puellā et vīnō et sale et omnibus cachinnīs",
+      "\"if you bring a good big dinner with you, plus a pretty girl, wine, wit, and all the laughter\" — pot-luck",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "13-6-8",
+     "cite": "Catull. 13, 6–8",
+     "cells": [
+      "13",
+      "6–8",
+      "haec sī, inquam, attuleris, venuste noster, cēnābis bene; nam tuī Catullī plēnus sacculus est arāneārum",
+      "\"bring those and you'll dine well, because my purse is full of cobwebs\" — \"I'm broke\"",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "13-9",
+     "cite": "Catull. 13, 9",
+     "cells": [
+      "13",
+      "9",
+      "sed contrā accipiēs merōs amōrēs",
+      "\"but in return you'll get pure love\" — what the host can offer",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "13-13-14",
+     "cite": "Catull. 13, 13–14",
+     "cells": [
+      "13",
+      "13–14",
+      "quod tū cum olfaciēs, deōs rogābis, tōtum ut tē faciant, Fabulle, nāsum",
+      "\"when you smell it you'll ask the gods to make you all nose\" — smell this! (bread, flowers, grandmother's cooking)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "14-1",
+     "cite": "Catull. 14, 1",
+     "cells": [
+      "14",
+      "1",
+      "nī tē plūs oculīs meīs amārem",
+      "\"if I didn't love you more than my eyes\" — before a mock scolding",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "14-10",
+     "cite": "Catull. 14, 10",
+     "cells": [
+      "14",
+      "10",
+      "nōn est mī male, sed bene ac beātē",
+      "\"I'm not badly off but well and happily\" — \"I'm fine, great\" (the *nōn est… sed* pattern)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "14-15",
+     "cite": "Catull. 14, 15",
+     "cells": [
+      "14",
+      "15",
+      "Sāturnālibus, optimō diērum!",
+      "\"on the Saturnalia, best of days!\" — Christmas, a birthday: substitute the feast",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "17-12-13",
+     "cite": "Catull. 17, 12–13",
+     "cells": [
+      "17",
+      "12–13",
+      "puerī īnstar bīmulī tremulā patris dormientis in ulnā",
+      "\"like a two-year-old asleep on his father's rocking arm\" — the child asleep on you",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "22-20-21",
+     "cite": "Catull. 22, 20–21",
+     "cells": [
+      "22",
+      "20–21",
+      "suus cuique attribūtus est error; sed nōn vidēmus manticae quod in tergō est",
+      "\"everyone has his own fault, but we don't see the part of the pack on our own back\" — the proverb",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "26-5",
+     "cite": "Catull. 26, 5",
+     "cells": [
+      "26",
+      "5",
+      "ō ventum horribilem atque pestilentem!",
+      "\"oh, horrible, pestilential wind!\" — a windy day (in the poem a pun on a mortgage; the line stands alone as weather)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "28-3-5",
+     "cite": "Catull. 28, 3–5",
+     "cells": [
+      "28",
+      "3–5",
+      "Verānī optime tūque mī Fabulle, quid rērum geritis? satisne … frīgoraque et famem tulistis?",
+      "the greeting: \"dear X and you, my Y, how are you doing? have you had enough of cold and hunger?\" — the Catullan *quid agis?* (poem obscene at 9–13; quote only this)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "31-1-4",
+     "cite": "Catull. 31, 1–4",
+     "cells": [
+      "31",
+      "1–4",
+      "paene īnsulārum, Sirmiō, īnsulārumque ocelle, quascumque in liquentibus stāgnīs marīque vāstō fert uterque Neptūnus, quam tē libenter quamque laetus invīsō",
+      "arriving home: \"Sirmio, jewel of peninsulas and islands … how gladly and happily I see you again\" — substitute the name of your own place",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "31-5-6",
+     "cite": "Catull. 31, 5–6",
+     "cells": [
+      "31",
+      "5–6",
+      "vix mī ipse crēdēns Thȳniam atque Bīthȳnōs līquisse campōs et vidēre tē in tūtō",
+      "\"hardly believing I've left X behind and see you safe\" — after a long trip (Latin Library spells *Thuniam, Bithunos*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "31-7-10",
+     "cite": "Catull. 31, 7–10",
+     "cells": [
+      "31",
+      "7–10",
+      "ō quid solūtīs est beātius cūrīs, cum mēns onus repōnit, ac peregrīnō labōre fessī vēnimus larem ad nostrum, dēsīderātōque acquiēscimus lectō?",
+      "\"what is better than cares laid down, when the mind sets down its load and, tired from travel, we come to our own hearth and rest in the bed we longed for?\"",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "vesper",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "31-11",
+     "cite": "Catull. 31, 11",
+     "cells": [
+      "31",
+      "11",
+      "hoc est quod ūnum est prō labōribus tantīs",
+      "\"this is the one thing worth all that effort\" — collapsing into bed after the journey",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "31-12-13",
+     "cite": "Catull. 31, 12–13",
+     "cells": [
+      "31",
+      "12–13",
+      "salvē, ō venusta Sirmiō, atque erō gaudē gaudente",
+      "\"hello, lovely Sirmio, and be glad that your master is glad\" — greeting the house itself",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "31-13-14",
+     "cite": "Catull. 31, 13–14",
+     "cells": [
+      "31",
+      "13–14",
+      "vōsque, ō Lȳdiae lacūs undae, rīdēte quidquid est domī cachinnōrum",
+      "\"and you, waves of the lake, laugh all the laughter there is in the house\" — to the stream, the garden, the dog",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "animus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "34-1-2",
+     "cite": "Catull. 34, 1–2",
+     "cells": [
+      "34",
+      "1–2",
+      "Diānae sumus in fidē puellae et puerī integrī",
+      "\"we are in Diana's keeping, girls and boys\" — the children's hymn opening",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "34-17-20",
+     "cite": "Catull. 34, 17–20",
+     "cells": [
+      "34",
+      "17–20",
+      "tū cursū, dea, mēnstruō mētiēns iter annuum, rūstica agricolae bonīs tēcta frūgibus explēs",
+      "the moon: \"you, goddess, measuring the year's journey by monthly course, fill the farmer's house with good harvest\" — months and moons",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "35-7",
+     "cite": "Catull. 35, 7",
+     "cells": [
+      "35",
+      "7",
+      "sī sapiet, viam vorābit",
+      "\"if he's got sense he'll eat up the road\" — hurry, drive fast",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "35-9-10",
+     "cite": "Catull. 35, 9–10",
+     "cells": [
+      "35",
+      "9–10",
+      "manūsque collō ambās injiciēns roget morārī",
+      "\"throwing both arms round his neck and begging him to stay\" — the child who won't let you leave",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "38-1-3",
+     "cite": "Catull. 38, 1–3",
+     "cells": [
+      "38",
+      "1–3",
+      "malest, Cornificī, tuō Catullō, malest, mē hercule, et labōriōsē, et magis magis in diēs et hōrās",
+      "\"I'm not well, X, not well by Hercules, and it's hard, and worse day by day and hour by hour\" — being ill (*malest* = *male est*)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "39-6-7",
+     "cite": "Catull. 39, 6–7",
+     "cells": [
+      "39",
+      "6–7",
+      "quidquid est, ubicumque est, quodcumque agit, renīdet",
+      "\"whatever it is, wherever he is, whatever he's doing, he beams\" — the child who smiles at everything",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "44-13-15",
+     "cite": "Catull. 44, 13–15",
+     "cells": [
+      "44",
+      "13–15",
+      "mē gravēdō frīgida et frequēns tussis quassāvit ūsque … et mē recūrāvī ōtiōque et urtīcā",
+      "\"a cold in the head and a constant cough shook me … and I cured myself with rest and nettle tea\" — the cold",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "44-16-17",
+     "cite": "Catull. 44, 16–17",
+     "cells": [
+      "44",
+      "16–17",
+      "refectus maximās tibi grātēs agō",
+      "\"recovered, I give you my warmest thanks\" — thanks after being looked after",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "45-8-9",
+     "cite": "Catull. 45, 8–9",
+     "cells": [
+      "45",
+      "8–9",
+      "hoc ut dīxit, Amor sinistrā ut ante dextrā sternuit approbātiōnem",
+      "\"at these words Love sneezed his approval, left and right\" — when someone sneezes: \"Amor sternuit approbātiōnem!\"",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "45-13",
+     "cite": "Catull. 45, 13",
+     "cells": [
+      "45",
+      "13",
+      "sīc, inquit, mea vīta",
+      "\"'yes,' she said, 'my life'\" — *mea vīta* as an address; *sīc* for \"yes\"",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "46-1-3",
+     "cite": "Catull. 46, 1–3",
+     "cells": [
+      "46",
+      "1–3",
+      "jam vēr ēgelidōs refert tepōrēs, jam caelī furor aequinoctiālis jūcundīs Zephyrī silēscit aureīs",
+      "\"now spring brings back the thawing warmth, now the sky's equinox fury goes quiet in the west wind's pleasant breezes\" — the first warm day (*aureīs* = *aurīs*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "46-4-6",
+     "cite": "Catull. 46, 4–6",
+     "cells": [
+      "46",
+      "4–6",
+      "linquantur Phrygiī, Catulle, campī Nīcaeaeque ager ūber aestuōsae: ad clārās Asiae volēmus urbēs",
+      "\"let's leave X behind and fly to the famous cities of Y\" — setting off; substitute places (*volēmus*: by plane, literally)",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "46-7-8",
+     "cite": "Catull. 46, 7–8",
+     "cells": [
+      "46",
+      "7–8",
+      "jam mēns praetrepidāns avet vagārī, jam laetī studiō pedēs vigēscunt",
+      "\"now the mind is fluttering to be off, now the feet grow lively with eagerness\" — the night before the trip",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "46-9",
+     "cite": "Catull. 46, 9",
+     "cells": [
+      "46",
+      "9",
+      "ō dulcēs comitum valēte coetūs",
+      "\"farewell, sweet company of friends\" — leaving the group",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "46-10-11",
+     "cite": "Catull. 46, 10–11",
+     "cells": [
+      "46",
+      "10–11",
+      "longē quōs simul ā domō profectōs dīversae variē viae reportant",
+      "\"who set out from home together and are carried back by different roads\" — parting ways at the airport",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "49-4-5",
+     "cite": "Catull. 49, 4–5",
+     "cells": [
+      "49",
+      "4–5",
+      "grātiās tibi maximās Catullus agit",
+      "\"Catullus thanks you very much\" — thank you (substitute the name; the poem is probably ironic, the phrase is not)",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "50-1-2",
+     "cite": "Catull. 50, 1–2",
+     "cells": [
+      "50",
+      "1–2",
+      "hesternō, Licinī, diē ōtiōsī multum lūsimus in meīs tabellīs",
+      "\"yesterday, X, at leisure, we played a lot on my tablets\" — \"we played a lot yesterday\" (the drawing pad)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "50-16",
+     "cite": "Catull. 50, 16",
+     "cells": [
+      "50",
+      "16",
+      "hoc, jūcunde, tibi poēma fēcī",
+      "\"I made this poem for you, dear\" — giving a home-made verse or drawing",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "50-18",
+     "cite": "Catull. 50, 18",
+     "cells": [
+      "50",
+      "18",
+      "nunc audāx cave sīs",
+      "\"now mind you're not reckless\" — \"careful!\"",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "51-5",
+     "cite": "Catull. 51, 5",
+     "cells": [
+      "51",
+      "5",
+      "dulce rīdentem",
+      "\"sweetly laughing\" — of the child (pairs with Horace's *dulce rīdentem Lalagēn*)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "51-13",
+     "cite": "Catull. 51, 13",
+     "cells": [
+      "51",
+      "13",
+      "ōtium, Catulle, tibi molestum est",
+      "\"leisure is bad for you, Catullus\" — too much lying about; substitute the name",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "52-1-4",
+     "cite": "Catull. 52, 1 (= 4)",
+     "cells": [
+      "52",
+      "1 (= 4)",
+      "quid est, Catulle? quid morāris ēmorī?",
+      "\"what is it, Catullus? why wait to die?\" — the \"why are you waiting?\" tag, mock-tragic",
+      ""
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "55-1-2",
+     "cite": "Catull. 55, 1–2",
+     "cells": [
+      "55",
+      "1–2",
+      "ōrāmus, sī forte nōn molestum est, dēmōnstrēs ubi sint tuae tenebrae",
+      "\"please, if it's no trouble, show us where your hiding-place is\" — hide-and-seek, or the friend who has gone quiet",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "55-3-4",
+     "cite": "Catull. 55, 3–4",
+     "cells": [
+      "55",
+      "3–4",
+      "tē Campō quaesīvimus minōre, tē in Circō, tē in omnibus libellīs",
+      "\"we looked for you in the Campus, in the Circus, in all the bookshops\" — hide-and-seek: substitute the rooms",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "55-15-16",
+     "cite": "Catull. 55, 15–16",
+     "cells": [
+      "55",
+      "15–16",
+      "dīc nōbīs ubi sīs futūrus, ēde audācter, committe, crēde lūcī",
+      "\"tell us where you'll be, out with it, trust the daylight\" — \"where will you be?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "56-1-2",
+     "cite": "Catull. 56, 1–2",
+     "cells": [
+      "56",
+      "1–2",
+      "ō rem rīdiculam, Catō, et jocōsam, dignamque auribus et tuō cachinnō!",
+      "\"oh, what a ridiculous, funny thing, worth your ears and your laugh!\" — before telling a funny story (rest of the poem obscene; quote only this)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "61-82",
+     "cite": "Catull. 61, 82",
+     "cells": [
+      "61",
+      "82",
+      "flēre dēsine",
+      "\"stop crying\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "61-90",
+     "cite": "Catull. 61, 90",
+     "cells": [
+      "61",
+      "90",
+      "sed morāris, abit diēs",
+      "\"but you're dawdling, the day is going\" — hurry up",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "61-114",
+     "cite": "Catull. 61, 114",
+     "cells": [
+      "61",
+      "114",
+      "tollite, ō puerī, facēs",
+      "\"lift up the torches, boys\" — lanterns, sparklers, candles",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "61-124",
+     "cite": "Catull. 61, 124",
+     "cells": [
+      "61",
+      "124",
+      "dā nucēs puerīs",
+      "\"give the children nuts\" — snack time (the Roman wedding scatter; 125–126: *satis diū lūsistī nucibus* \"you've played with nuts long enough\")",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "61-209-213",
+     "cite": "Catull. 61, 209–213",
+     "cells": [
+      "61",
+      "209–213",
+      "Torquātus volō parvulus mātris ē gremiō suae porrigēns tenerās manūs dulce rīdeat ad patrem sēmihiante labellō",
+      "\"I want a little Torquatus, reaching out his tender hands from his mother's lap, to laugh sweetly at his father with half-open lips\" — the baby on mum's lap; substitute the name",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "61-224-225",
+     "cite": "Catull. 61, 224–225",
+     "cells": [
+      "61",
+      "224–225",
+      "claudite ōstia, virginēs: lūsimus satis",
+      "\"shut the doors, girls: we've played enough\" — end of play, bedtime (226: *bene vīvite*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "62-1-2",
+     "cite": "Catull. 62, 1–2",
+     "cells": [
+      "62",
+      "1–2",
+      "Vesper adest, juvenēs, cōnsurgite: Vesper Olympō exspectāta diū vix tandem lūmina tollit",
+      "\"the evening star is here, get up, boys: Vesper at last lifts his long-awaited light\" — evening star, pairs with Virgil's *venit Hesperus*",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "62-3-4",
+     "cite": "Catull. 62, 3–4",
+     "cells": [
+      "62",
+      "3–4",
+      "surgere jam tempus, jam pinguīs linquere mēnsās, jam veniet virgō",
+      "\"now it's time to get up, time to leave the rich table; soon the bride will come\" — end of dinner",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "64-22-23",
+     "cite": "Catull. 64, 22–23",
+     "cells": [
+      "64",
+      "22–23",
+      "ō nimis optātō saeclōrum tempore nātī hērōes, salvēte, deum genus!",
+      "\"heroes born in a much-longed-for age, hail, race of the gods!\" — greeting the children arriving in a troop",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "fabulae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "64-216",
+     "cite": "Catull. 64, 216",
+     "cells": [
+      "64",
+      "216",
+      "gnāte mihi longā jūcundior ūnice vītā",
+      "\"my only son, dearer to me than long life\" — to the child (Aegeus to Theseus)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "64-238",
+     "cite": "Catull. 64, 238",
+     "cells": [
+      "64",
+      "238",
+      "cum tē reducem aetās prospera sistet",
+      "\"when a happy hour sets you back home\" — looking forward to the return (236: *candidaque intortī sustollant vēla rudentēs* — hoist the white sails)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "68-155-156",
+     "cite": "Catull. 68, 155–156",
+     "cells": [
+      "68",
+      "155–156",
+      "sītis fēlīcēs et tū simul et tua vīta, et domus ipsa in quā lūsimus et domina",
+      "\"be happy, you and your life together, and the house itself in which we played, and its mistress\" — blessing the hosts on leaving (Latin Library omits *ipsa*)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "68-160",
+     "cite": "Catull. 68, 160",
+     "cells": [
+      "68",
+      "160",
+      "lūx mea, quā vīvā vīvere dulce mihi est",
+      "\"my light, while you live life is sweet to me\" — to wife or child",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "72-3-4",
+     "cite": "Catull. 72, 3–4",
+     "cells": [
+      "72",
+      "3–4",
+      "dīlēxī tum tē nōn tantum ut vulgus amīcam, sed pater ut gnātōs dīligit et generōs",
+      "\"I loved you not as the crowd loves a girl but as a father loves his sons and sons-in-law\" — the father's love as the measure",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "76-13-14-16",
+     "cite": "Catull. 76, 13–14, 16",
+     "cells": [
+      "76",
+      "13–14, 16",
+      "difficile est longum subitō dēpōnere amōrem, difficile est, vērum hoc quā lubet efficiās … hoc faciās, sīve id nōn pote sīve pote",
+      "\"it's hard to put down a long love suddenly — hard, but do it however you can; do it, possible or not\" — said also of giving up a habit",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "84-1-2-12",
+     "cite": "Catull. 84, 1–2, 12",
+     "cells": [
+      "84",
+      "1–2, 12",
+      "chommoda dīcēbat, sī quandō commoda vellet dīcere, et īnsidiās Arrius hīnsidiās … jam nōn Iōniōs esse sed Hīōniōs",
+      "Arrius and his aitches — a child's mispronunciations, lovingly: substitute the word",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "85-1-2",
+     "cite": "Catull. 85, 1–2",
+     "cells": [
+      "85",
+      "1–2",
+      "ōdī et amō. quārē id faciam, fortasse requīris. nesciō, sed fierī sentiō et excrucior",
+      "the tag; mixed feelings about anything (spinach, the sea, the airport)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "101-1-2",
+     "cite": "Catull. 101, 1–2",
+     "cells": [
+      "101",
+      "1–2",
+      "multās per gentēs et multa per aequora vectus adveniō",
+      "\"carried through many peoples and many seas, I arrive\" — the arrival line after a long journey (the poem is for a grave; the first line stands alone)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "101-10",
+     "cite": "Catull. 101, 10",
+     "cells": [
+      "101",
+      "10",
+      "frāter, avē atque valē",
+      "\"brother, hail and farewell\" — the tag; a last goodbye",
+      ""
+     ],
+     "occ": [
+      "salutatio",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "104-1-2",
+     "cite": "Catull. 104, 1–2",
+     "cells": [
+      "104",
+      "1–2",
+      "crēdis mē potuisse meae maledīcere vītae, ambōbus mihi quae cārior est oculīs?",
+      "\"you think I could speak ill of my life, who is dearer to me than both my eyes?\" — *cārior ambōbus oculīs* of the child",
+      "✓"
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "107-5-6",
+     "cite": "Catull. 107, 5–6",
+     "cells": [
+      "107",
+      "5–6",
+      "ipsa refers tē nōbīs. ō lūcem candidiōre notā!",
+      "\"you bring yourself back to us. oh, day to mark with a whiter stone!\" — the homecoming of mother or grandparent; a red-letter day",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "107-7",
+     "cite": "Catull. 107, 7",
+     "cells": [
+      "107",
+      "7",
+      "quis mē ūnō vīvit fēlīcior",
+      "\"who alive is happier than I am?\"",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "109-1-3",
+     "cite": "Catull. 109, 1–3",
+     "cells": [
+      "109",
+      "1–3",
+      "jūcundum, mea vīta, mihi prōpōnis amōrem hunc nostrum inter nōs perpetuumque fore. dī magnī, facite ut vērē prōmittere possit",
+      "\"you promise me, my life, that this love of ours will be sweet and last for ever. great gods, make her able to promise truly\" — the promise; *dī magnī* as an exclamation",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Prīmum discenda"
+  },
+  {
+   "type": "prose",
+   "md": "The fifteen most useful for daily family speech:"
+  },
+  {
+   "type": "prose",
+   "md": "1. vēnistī. ō mihi nūntiī beātī! (Catull. 9, 5)\n2. ō quid solūtīs est beātius cūrīs (Catull. 31, 7)\n3. dā mī bāsia mīlle, deinde centum (Catull. 5, 7)\n4. quid rērum geritis? (Catull. 28, 4)\n5. manē, inquiī (Catull. 10, 27)\n6. ō factum male! ō miselle passer! (Catull. 3, 16)\n7. cēnābis bene, mī Fabulle, apud mē (Catull. 13, 1)\n8. nōn est mī male, sed bene ac beātē (Catull. 14, 10)\n9. nōn bellē ūteris (Catull. 12, 2)\n10. flēre dēsine (Catull. 61, 82)\n11. claudite ōstia, virginēs: lūsimus satis (Catull. 61, 224–225)\n12. Vesper adest, juvenēs, cōnsurgite (Catull. 62, 1)\n13. nunc audāx cave sīs (Catull. 50, 18)\n14. grātiās tibi maximās Catullus agit (Catull. 49, 4–5)\n15. ō dulcēs comitum valēte coetūs (Catull. 46, 9)"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ad iter et reditum"
+  },
+  {
+   "type": "prose",
+   "md": "Leaving:"
+  },
+  {
+   "type": "prose",
+   "md": "- jam vēr ēgelidōs refert tepōrēs (Catull. 46, 1)\n- linquantur Phrygiī, Catulle, campī … ad clārās Asiae volēmus urbēs (Catull. 46, 4–6)\n- jam mēns praetrepidāns avet vagārī, jam laetī studiō pedēs vigēscunt (Catull. 46, 7–8)\n- ō dulcēs comitum valēte coetūs (Catull. 46, 9)\n- longē quōs simul ā domō profectōs dīversae variē viae reportant (Catull. 46, 10–11)\n- sīve in extrēmōs penetrābit Indōs … sīve trāns altās gradiētur Alpēs (Catull. 11, 2, 9)\n- omnia haec, quaecumque feret voluntās caelitum, temptāre simul parātī (Catull. 11, 13–14)\n- sī sapiet, viam vorābit (Catull. 35, 7)\n- manūsque collō ambās injiciēns roget morārī (Catull. 35, 9–10)\n- sītis fēlīcēs et tū simul et tua vīta, et domus ipsa in quā lūsimus et domina (Catull. 68, 155–156)\n- valē, puella (Catull. 8, 12)"
+  },
+  {
+   "type": "prose",
+   "md": "Arriving:"
+  },
+  {
+   "type": "prose",
+   "md": "- multās per gentēs et multa per aequora vectus adveniō (Catull. 101, 1–2)\n- ō nimis optātō saeclōrum tempore nātī hērōes, salvēte, deum genus! (Catull. 64, 22–23)\n- vēnistīne domum ad tuōs penātēs frātrēsque ūnanimōs anumque mātrem? (Catull. 9, 3–4)\n- vēnistī. ō mihi nūntiī beātī! (Catull. 9, 5)\n- vīsam tē incolumem audiamque Hibērum narrantem loca, facta, nātiōnēs (Catull. 9, 6–7)\n- applicānsque collum jūcundum ōs oculōsque suāviābor (Catull. 9, 8–9)\n- ō quantum est hominum beātiōrum, quid mē laetius est beātiusve? (Catull. 9, 10–11)\n- ipsa refers tē nōbīs. ō lūcem candidiōre notā! (Catull. 107, 5–6)\n- quid esset jam Bīthȳnia, quō modō sē habēret (Catull. 10, 6–7)\n- cum tē reducem aetās prospera sistet (Catull. 64, 238)"
+  },
+  {
+   "type": "prose",
+   "md": "Coming home:"
+  },
+  {
+   "type": "prose",
+   "md": "- paene īnsulārum, Sirmiō, īnsulārumque ocelle … quam tē libenter quamque laetus invīsō (Catull. 31, 1–4)\n- vix mī ipse crēdēns Thȳniam atque Bīthȳnōs līquisse campōs et vidēre tē in tūtō (Catull. 31, 5–6)\n- ō quid solūtīs est beātius cūrīs, cum mēns onus repōnit, ac peregrīnō labōre fessī vēnimus larem ad nostrum, dēsīderātōque acquiēscimus lectō? (Catull. 31, 7–10)\n- hoc est quod ūnum est prō labōribus tantīs (Catull. 31, 11)\n- salvē, ō venusta Sirmiō, atque erō gaudē gaudente (Catull. 31, 12–13)\n- rīdēte quidquid est domī cachinnōrum (Catull. 31, 14)\n- sed haec prius fuēre: nunc recondita senet quiēte (Catull. 4, 25–26)"
+  }
+ ]
+}

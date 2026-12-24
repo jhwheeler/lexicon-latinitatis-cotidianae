@@ -29,6 +29,7 @@ The site is not kept in the repository: git ignores what a local build writes, a
 import unicodedata
 import argparse
 import base64
+from datetime import date
 import functools
 import hashlib
 from html import escape, unescape
@@ -37,6 +38,7 @@ import json
 from pathlib import Path, PurePosixPath
 import posixpath
 import re
+import subprocess
 import sys
 from types import SimpleNamespace
 from urllib.parse import quote, quote_plus, urlsplit
@@ -45,6 +47,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT / 'scripts') not in sys.path:      # the tests load this file by its path
     sys.path.insert(0, str(ROOT / 'scripts'))
 import loci  # noqa: E402  (the quotations: scripts/loci.py)
+import sharing  # noqa: E402  (what a shared link shows: scripts/sharing.py)
 SITE_URL = 'https://latinedicitur.com/'
 # The name is the domain's (Jack, 22 December 2026), and the older name its subtitle.
 SITE_NAME = 'Latīnē dīcitur'
@@ -523,7 +526,7 @@ def service_worker(root, outputs):
     # page of the site, which was half of the time a build took (12 December 2026).
     games = {game['file'] for game in gap_games(root)} | {game['id'] + '.html' for game in PAGE_GAMES}
     files = sorted(path for path in outputs
-                   if path in ('index.html', 'topics.html', 'games.html', 'loci.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest')
+                   if path in ('index.html', 'topics.html', 'games.html', 'mine.html', 'loci.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest')
                    or path in games
                    or path.startswith('k/') or (path.startswith('assets/') and not path.endswith(('.txt', 'legacy.js'))))
     digest = hashlib.sha256()
@@ -2573,7 +2576,8 @@ def footer_links(up, about, search=True):
     the project. The grouping and the three names are Claude's."""
     row = lambda name, links: f'<p><span class="foot-h">{name}</span> <span class="foot-l">' + ' · '.join(f'<a href="{href}">{label}</a>' for href, label in links) + '</span></p>'
     return (row('Use', ([(f'{up}index.html', 'Search the lexicon')] if search else [])
-                + [(f'{up}topics.html', 'Topics'), (f'{up}loci.html', 'Quotations'), (f'{up}games.html', 'All games'), (f'{up}practice.html', 'Flash cards')])
+                + [(f'{up}topics.html', 'Topics'), (f'{up}loci.html', 'Quotations'), (f'{up}games.html', 'All games'), (f'{up}practice.html', 'Flash cards'),
+                   (f'{up}mine.html', 'Favourites and recents')])
             + row('How it is made', [(about, 'About'), (f'{up}how-we-decide.html', 'How we decide'), (f'{up}rulings.html', 'Rulings'),
                                      (f'{up}how-practice-works.html', 'How the practice works'), (f'{up}review.html', 'Review')])
             + row('Project', [(REPO, 'Source and history'), (f'{REPO}/issues', 'Report a problem')]))
@@ -2758,7 +2762,7 @@ def render_concept_page(record, site, categories):
     return page_shell(f'{english} in Latin: {lemma} · {SITE_NAME}',
                       f'How to say “{english}” in Latin: {heading}. With the period of each form, its sources and examples.',
                       f'c/{record["id"]}.html', '../', resolve_anchors(render_concept(record, site), site, '../', f'c/{record["id"]}.html'),
-                      scripts=('review',))
+                      scripts=('review', 'mine'))
 
 
 def was_record(old):
@@ -3040,9 +3044,11 @@ def render_word_page(head, info, site):
                  + ('' if '’' in head else
                     f' · <a href="{wiktionary_url(head)}" rel="noopener noreferrer" target="_blank">Wiktionary: {escape(head)}</a>')
                  + '</p>' + suggest_link(f'l/{info["slug"]}.html', head) + '</footer>')
+    info['shown'], info['meanings'] = [shown['latin'] for shown, _ in word_groups(uses)], meanings   # for scripts/sharing.py
     return page_shell(f'{head}: a Latin word · {SITE_NAME}',
                       f'The Latin word {head} ({"; ".join(meanings)}): where the lexicon uses it, with its notes and examples.',
-                      f'l/{info["slug"]}.html', '../', resolve_anchors('<article class="word">\n' + '\n'.join(parts) + '\n</article>', site, '../', f'l/{info["slug"]}.html'))
+                      f'l/{info["slug"]}.html', '../', resolve_anchors('<article class="word">\n' + '\n'.join(parts) + '\n</article>', site, '../', f'l/{info["slug"]}.html'),
+                      scripts=('mine',))
 
 
 def render_rulings(site):
@@ -3360,6 +3366,18 @@ def render_games_page(root):
     return page_shell(f'All games · {SITE_NAME}', f'{len(games)} games for learning everyday Latin: flash cards, picture cards, the clock, gaps to fill, riddles, and short passages to read.',
                       'games.html', '', '<div class="games"><h1 class="page-title">All games</h1>'
                       f'<p class="lead">{len(games)} ways to practise. No account: what you have learnt is kept on this device.</p>{sections}</div>', current='play')
+
+
+def render_mine_page():
+    """mine.html: the reader's favourites and the entries looked up last, both kept on the device (24
+    December 2026; Jack: "Recentia et dīlēcta placent: agāmus"). src/mine.js draws it, with the names
+    from the practice cards (assets/practice-data.js). Not in the sitemap: it is empty to anyone else.
+    The name, in Jack's own words, the layout, and the wording are Claude's, for his review."""
+    return page_shell(f'Favourites and recents · {SITE_NAME}', 'The words you have starred and the entries you looked up last, kept on your own device.',
+                      'mine.html', '', '<h1 class="page-title" id="mine-title">Favourites and recents</h1>'
+                      '<p class="noscript-note">This page lists the words you have starred and the entries you looked up last. Both lists are kept on your own '
+                      'device, by the browser, and need JavaScript. Without it, browse <a href="words.html">the English words</a> or '
+                      '<a href="latin.html">the Latin words</a>.</p><div id="mine" class="mine" hidden></div>', scripts=('practice-data', 'mine'))
 
 
 def render_missing_page():
@@ -4110,6 +4128,22 @@ def verbum_deest_data(root, site):
             + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
 
+def about_count(records):
+    """The number in About's own words, "With about 8,200 of them": the entries, rounded down to a hundred."""
+    return f'{records // 100 * 100 or records:,}'
+
+
+def updated(root):
+    """The day of the latest change, for the note at the foot of the front page (Jack, 24 December 2026):
+    that of the last commit, or today where there is no history. It stands on the front page only: a
+    date on every page would change every page with every commit."""
+    try:
+        day = subprocess.run(['git', '-C', str(root), 'log', '-1', '--format=%cs'], capture_output=True, text=True, timeout=20).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        day = ''
+    return day if re.fullmatch(DATE, day) else date.today().isoformat()
+
+
 def render_index(root, site):
     filters = site['catalog']['filters']
     require(isinstance(filters, list) and all(isinstance(f, str) for f in filters), 'Invalid filters')
@@ -4127,7 +4161,8 @@ def render_index(root, site):
                     'nav': site_nav('', 'search'), 'try': try_line(), 'tiles': game_tiles(root),
                     'games_count': str(len(games)), 'quotations': quotations_shelf(site), 'topics': topics, 'topics_count': str(len(keys)),
                     'search': search_block('', None, total), 'total': f'{total:,}',
-                    'record_count': f'{len(site["records"]):,}',
+                    'record_count': f'{len(site["records"]):,}', 'about_count': about_count(len(site['records'])),
+                    'updated': f'<time datetime="{(day := updated(root))}">{human_date(day)}</time>',
                     'reviewed_count': f'{sum(reviewed(record) for record in site["records"].values()):,}'}
     return resolve_anchors(fill(root / 'src/page.html', replacements), site, '', 'index.html')
 
@@ -4800,6 +4835,10 @@ def build_site(root=ROOT):
             outputs[f'assets/fonts/{font.name}'] = font.read_bytes()
     for icon in sorted((root / 'src/icons').glob('*.png')) if (root / 'src/icons').exists() else []:
         outputs[f'assets/icons/{icon.name}'] = icon.read_bytes()
+    outputs['mine.html'] = render_mine_page()
+    outputs['assets/mine.js'] = (root / 'src/mine.js').read_text(encoding='utf-8')
+    outputs[sharing.IMAGE] = (root / 'src' / sharing.IMAGE).read_bytes()
+    sharing.tag(outputs, site, all_games(root), builder)
     outputs['manifest.webmanifest'] = manifest()
     outputs['sw.js'] = service_worker(root, outputs)
     check_links(outputs)

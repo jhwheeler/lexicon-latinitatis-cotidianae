@@ -366,7 +366,7 @@ class BuildTests(unittest.TestCase):
         # The foot: three short rows, each under its name; the front page searches in place, so its
         # first row has no link to the search.
         self.assertIn('<nav class="foot-links" aria-label="The lexicon’s pages"><p><span class="foot-h">Use</span> <span class="foot-l">'
-                      '<a href="topics.html">Topics</a> · <a href="loci.html">Quotations</a> · <a href="games.html">All games</a> · <a href="practice.html">Flash cards</a></span></p><p><span class="foot-h">How it is made</span> <span class="foot-l">'
+                      '<a href="topics.html">Topics</a> · <a href="loci.html">Quotations</a> · <a href="games.html">All games</a> · <a href="practice.html">Flash cards</a> · <a href="mine.html">Favourites and recents</a></span></p><p><span class="foot-h">How it is made</span> <span class="foot-l">'
                       '<a href="#about">About</a> · <a href="how-we-decide.html">How we decide</a> · <a href="rulings.html">Rulings</a> · '
                       '<a href="how-practice-works.html">How the practice works</a> · <a href="review.html">Review</a></span></p>'
                       '<p><span class="foot-h">Project</span> ', index)

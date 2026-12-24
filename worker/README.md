@@ -1,10 +1,13 @@
-# The Worker for readers' corrections
+# The Worker for readers' corrections and missed searches
 
-A small Cloudflare Worker at api.latinedicitur.com that receives what a reader sends with the flag (*Notā*) on an entry or a practice card, so that no account is needed (Jack, 16 November 2026: "GitHub issues isn't going to work"; the Worker approved on 23 December 2026). It runs in the site owner's own Cloudflare account and keeps the corrections in his own D1 database. Until `CORRECTIONS_ENDPOINT` in `scripts/build.py` is set, the site does not know of it.
+A small Cloudflare Worker at api.latinedicitur.com that receives what a reader sends with the flag (*Notā*) on an entry or a practice card, so that no account is needed (Jack, 16 November 2026: "GitHub issues isn't going to work"; the Worker approved on 23 December 2026). It runs in the site owner's own Cloudflare account and keeps the corrections in his own D1 database. Since 24 December 2026 it also counts the words of searches that found no entry, as the list of what the lexicon lacks (Jack: "Quod ad quaesīta irrita pertinet, hoc quoque facere volō: age, quaesō"). Until `CORRECTIONS_ENDPOINT` in `scripts/build.py` is set, the site does not know of it; setting it turns on both.
 
 - `src/index.js`: the whole Worker, one ES module with no dependencies and nothing to build; `schema.sql`: the database; `wrangler.jsonc`: the configuration; `test/`: the tests, under Node alone (`npm run test:worker` at the root of the repository).
 - `POST /v1/corrections` takes `{entry, revision, url, kind, note, contact, lang, website}` as JSON. `kind` is `wrong`, `unclear`, `missing`, or `other`; `website` is the trap for machines and must be empty.
 - `GET /v1/corrections?status=new` (200 at a time, `&after=<id>` for the next) and `POST /v1/corrections/<id>/status` with `{"status": "handled"}` (or `spam`, `new`) want the header `Authorization: Bearer <ADMIN_TOKEN>`. `scripts/fetch_corrections.py` uses both; see "Corrections from the form" in `docs/review.md`.
+
+- `POST /v1/missed` takes `{words}` as JSON, and nothing else.
+- `GET /v1/missed?since=2026-12-24` gives the words counted since that day (all of them without `since`), each with `times`, `first`, and `last`, the most wanted first (200 at a time, `&skip=<n>` for the next), and wants the same header. `scripts/fetch_missed.py` uses it; see "Missed searches" in `docs/review.md`.
 
 `GET /` and `GET /v1` say what routes there are; every other path answers 404, in JSON.
 
@@ -16,7 +19,11 @@ Jack means to build a public API for the dictionary on the same host (23 Decembe
 
 It keeps the entry and its revision, the page without its query, the kind, the note, the address if one was given, the language, and the time. It sets no cookie and asks no other service for anything. It does not keep an IP address: to hold one sender to 20 corrections a day (and everyone together to 500) it counts under a keyed hash of the address and the day, in a table that nothing links to the corrections, and deletes the marks of past days every night. Workers Logs is off on purpose, since its records can hold the address; use `npx wrangler@4 tail` to see errors as they happen.
 
-It refuses a correction that does not come from the site's own pages (CORS, and the `Origin` header), is not JSON, is longer than 8 KB, has a field it does not know or a value of the wrong kind or length, or fills the trap. `Origin` keeps other sites' pages out; a program can write any `Origin` it likes, and the daily limits are what holds it.
+Of a missed search it keeps a count, not the request: the words, the day, and how many times that day (the table `missed`). There is no row for a sender, no hour, and nothing that says who searched or what else was searched for. The counts are not deleted by themselves. One sender is held to 60 a day (and everyone together to 3,000) in the same way as above, under a mark of its own, so that a sender's corrections and searches cannot be put together.
+
+It refuses words that are not a word or a phrase: after they are put into lower case and their spaces and quotes made one kind, 2 to 60 characters, only Latin letters with their marks, spaces, apostrophes, and hyphens, with two letters at least. A digit, an @, a dot, or a slash means an address, a number, or something pasted by mistake. The site applies the same rule before it sends (`wordsOf`, the same function in `src/index.js` and in the site's `src/missed.js`; a test compares them). Somebody's name is made of letters too, and can be among the words: that is why the list is not public and is not committed.
+
+It refuses a correction that does not come from the site's own pages (CORS, and the `Origin` header), is not JSON, is longer than 8 KB, has a field it does not know or a value of the wrong kind or length, or fills the trap. The rules on origin, JSON, size, and unknown fields hold for a missed search too. `Origin` keeps other sites' pages out; a program can write any `Origin` it likes, and the daily limits are what holds it.
 
 Turnstile, Cloudflare's check for machines, is used only if the secret `TURNSTILE_SECRET` is set. **Do not set it as things stand**: the form has no Turnstile box, so every correction would be refused, and the box would load a script from another site, which the site's rules forbid.
 
@@ -28,7 +35,7 @@ Turnstile, Cloudflare's check for machines, is used only if the secret `TURNSTIL
 | Compatibility date | `2026-12-17`, no flags |
 | D1 database | `lexicon-corrections`, bound as `DB`; its tables from `worker/schema.sql` |
 | Variable | `ALLOWED_ORIGINS` = `https://latinedicitur.com,https://www.latinedicitur.com` |
-| Secrets | `ADMIN_TOKEN` (reads and marks the corrections), `IP_SALT` (the key of the senders' marks) |
+| Secrets | `ADMIN_TOKEN` (reads and marks the corrections, reads the missed searches), `IP_SALT` (the key of the senders' marks) |
 | Address | the Custom Domain `api.latinedicitur.com`; no workers.dev address, no preview addresses |
 | Cron trigger | `10 0 * * *` (deletes the marks of past days) |
 | Observability | logs and traces off |
@@ -39,17 +46,18 @@ With Wrangler, on a computer with Node 22 or later, signed in to the Cloudflare 
 
 1. In a checkout of this repository: `cd worker`, then `npx wrangler@4 login`.
 2. Create the database: `npx wrangler@4 d1 create lexicon-corrections --jurisdiction eu` (the jurisdiction, which keeps the data in the European Union, can be chosen only now). If it offers to change the configuration, say no. Put the `database_id` it prints into `wrangler.jsonc`, in place of the zeros.
-3. Make the tables: `npx wrangler@4 d1 execute lexicon-corrections --remote --file schema.sql`.
+3. Make the tables: `npx wrangler@4 d1 execute lexicon-corrections --remote --file schema.sql`. Every statement is `IF NOT EXISTS`: on a database made before the missed searches, the same command adds their table and touches nothing else, and it must be run before the new Worker is deployed.
 4. Set the two secrets. If it asks whether to create the Worker, say yes. Neither belongs in a chat, a commit, or a file of the repository.
    - `openssl rand -hex 32` prints a token: save it in the password manager, then `npx wrangler@4 secret put ADMIN_TOKEN` and paste it.
    - `openssl rand -hex 32 | npx wrangler@4 secret put IP_SALT` (nobody needs to know this one).
 5. Deploy: `npx wrangler@4 deploy`. This also makes the domain api.latinedicitur.com, with its DNS record and certificate, and the nightly deletion. The site's own DNS records are not touched.
 6. Wait a few minutes for the certificate, then try it:
    - `curl -i https://api.latinedicitur.com/v1/corrections` answers 401 and `{"ok":false,"error":"token"}`;
+   - the same for `/v1/missed`;
    - `curl -i -X OPTIONS -H 'Origin: https://latinedicitur.com' https://api.latinedicitur.com/v1/corrections` answers 204 with `Access-Control-Allow-Origin: https://latinedicitur.com`.
-7. In the repository, set `CORRECTIONS_ENDPOINT = CORRECTIONS_API` in `scripts/build.py`, change the tests that say it is empty (`tests/test_build.py`, and `EMPTY` in `tests/corrections.browser.test.mjs`), commit that with the `database_id`, and merge.
-8. When the site is published, send a correction from an entry, then fetch it: `LEXICON_ADMIN_TOKEN` in the environment, `python3 scripts/fetch_corrections.py`.
+7. In the repository, set `CORRECTIONS_ENDPOINT = CORRECTIONS_API` in `scripts/build.py`, change the tests that say it is empty (`tests/test_build.py`; `EMPTY` in `tests/corrections.browser.test.mjs`; in `tests/missed.browser.test.mjs` the first test, and the address in `before`, which then stands in the built files as well), commit that with the `database_id`, and merge.
+8. When the site is published, send a correction from an entry, then fetch it: `LEXICON_ADMIN_TOKEN` in the environment, `python3 scripts/fetch_corrections.py`. Search the front page for a word that is not there, wait for the line that says that it was noted, and see it with `python3 scripts/fetch_missed.py`.
 
 If the account has no workers.dev subdomain, Cloudflare may ask for one to be chosen before it takes a Worker or its cron trigger; the Worker stays off it. Without the trigger the marks of past days would not be deleted, and the review page says that they are: do not go on without it.
 
-To take it away, set `CORRECTIONS_ENDPOINT` back to `''` and publish; the corrections stay in the database.
+To take it away, set `CORRECTIONS_ENDPOINT` back to `''` and publish; the corrections and the counts stay in the database, and the site has neither the form nor anything of the missed searches.

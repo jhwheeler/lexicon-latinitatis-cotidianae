@@ -335,6 +335,12 @@ mark { background:var(--mark); color:var(--ink); padding:0 .06em; border-radius:
 .empty p { margin:0 0 6px; }
 #empty-message { color:var(--ink); font:400 1.2rem/1.35 var(--serif); }
 .browse { list-style:none; margin:0; padding:0; }
+/* The line that says that a search which found nothing was noted (src/missed.js). */ /* {{missed}} */
+.missed { max-width:40rem; margin:4px 0 10px !important; color:var(--muted); font:400 .95rem/1.4 var(--sans); } /* {{missed}} */
+.missed[hidden] { display:none; } /* {{missed}} */
+.missed > span { display:block; } /* {{missed}} */
+.missed :is(button, a) { display:inline-flex; align-items:center; min-height:44px; margin-right:18px; padding:0; border:0; background:none; color:var(--muted); font:inherit; cursor:pointer; text-decoration:underline; text-underline-offset:.25em; } /* {{missed}} */
+.missed :is(button, a):hover { color:var(--ink); } /* {{missed}} */
 .browse a { display:inline-flex; align-items:center; min-height:44px; color:var(--ink); text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.25em; }
 .more-results { display:block; width:100%; min-height:48px; margin:18px 0 0; padding:0 4px; border:0; border-bottom:1px solid var(--rule); background:none; color:var(--ink); font:400 1rem var(--sans); cursor:pointer; text-align:left; text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.25em; }
 .more-results[hidden] { display:none; }

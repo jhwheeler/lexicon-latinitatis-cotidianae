@@ -138,11 +138,11 @@ test('the API says what it is, and answers in JSON', async () => {
     assert.equal(response.status, 200);
     assert.match(response.headers.get('Content-Type'), /^application\/json/);
     assert.deepEqual(await response.json(), { name: 'Latīnē dīcitur API', version: 'v1',
-      routes: ['GET /', 'GET /v1', 'POST /v1/corrections', 'GET /v1/corrections', 'POST /v1/corrections/:id/status'] });
+      routes: ['GET /', 'GET /v1', 'POST /v1/corrections', 'GET /v1/corrections', 'POST /v1/corrections/:id/status', 'POST /v1/missed', 'GET /v1/missed'] });
   }
   const refused = await call('/v1/corrections', { method: 'DELETE' });
   assert.deepEqual([refused.status, refused.headers.get('Allow')], [405, 'POST, GET']);
-  // Only the route that takes corrections may be asked from another origin.
+  // Only the routes that take something from a reader may be asked from another origin.
   for (const path of ['/', '/v1', '/v1/corrections/1/status']) assert.equal((await call(path, { method: 'OPTIONS', headers: { Origin: SITE } })).status, 403);
 });
 

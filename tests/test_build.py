@@ -915,6 +915,29 @@ class BuildTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 builder.review_script(self.root, elsewhere)
 
+    def test_missed_searches_go_where_the_corrections_go_or_are_not_on_the_site(self):
+        self.assertEqual(builder.MISSED_API, builder.CORRECTIONS_API.replace('/corrections', '/missed'))
+        outputs = builder.build_site(self.root)
+        # Without an endpoint nothing of it is there, not even a mark.
+        self.assertNotIn('assets/missed.js', outputs)
+        for name in ('index.html', 'review.html', 'assets/search.js', 'assets/review.js', 'assets/lexicon.css', 'sw.js'):
+            self.assertNotRegex(outputs[name], r'missed\.js|lexicon-missed|v1/missed|\{\{missed|(?m:^\.missed\b)|quaesīta in lexicō nōn inveniuntur', name)
+        # With it: the script and its address, the marked lines without their marks, and the tag on two pages.
+        made = builder.missed_outputs(self.root, outputs, builder.CORRECTIONS_API)
+        self.assertEqual(sorted(made), ['assets/lexicon.css', 'assets/missed.js', 'assets/search.js', 'index.html', 'review.html'])
+        self.assertIn("const ENDPOINT = 'https://api.latinedicitur.com/v1/missed';", made['assets/missed.js'])
+        self.assertIn("missed(close && !scope ? text : '');\n", made['assets/search.js'])
+        self.assertIn('quaesīta in lexicō nōn inveniuntur', builder.review_script(self.root, builder.CORRECTIONS_API))
+        for name, text in made.items():
+            self.assertNotIn('{{', text, name)
+            if name.endswith('.html'):
+                self.assertEqual(text.count('assets/missed.js'), 1, name)
+        for elsewhere in ('', 'https://example.com/v1/corrections', builder.MISSED_API):
+            with self.assertRaises(ValueError):
+                builder.missed_outputs(self.root, outputs, elsewhere)
+        with self.assertRaises(ValueError):
+            builder.missed_lines('a line {{missed}} with the mark in its middle\n')
+
     def test_the_site_carries_the_revision_and_shows_what_is_reviewed(self):
         # The test counts from nought: the entries the editor has reviewed are drafts again here.
         for path in (self.root / 'data/concepts').glob('*.json'):

@@ -68,7 +68,7 @@
   const ROUND_DUE_MORE = [[72, 10], [36, 8]];   // with more than so many cards waiting, so many of a round
   const AGAIN_WAIT = HOUR / 6, RELEARNT = 2, NEW_KNOWN = 3, DAY_STARTS = 4;
   const WAIT_DAYS = [null, null, [1, 1], [3, 4], [6, 8], [14, 18], [30, 40], [70, 90], [150, 210], [300, 420]];   // by box: [fewest, most] days; boxes 0 and 1 wait less than a day
-  const KEY = { progress: 'lexicon-practice', deck: 'lexicon-practice-deck', seen: 'lexicon-seen', lists: 'lexicon-lists',
+  const KEY = { progress: 'lexicon-practice', deck: 'lexicon-practice-deck', seen: 'lexicon-seen', favourites: 'lexicon-favourites', lists: 'lexicon-lists',
     lang: 'lexicon-practice-lang', round: 'lexicon-practice-round',
     lines: 'lexicon-practice-quotations', linesDeck: 'lexicon-practice-quotations-deck' };
   const number = n => n.toLocaleString('en');
@@ -116,7 +116,7 @@
       deck: 'Fasciculus', kind: 'Genus', part: 'Partēs ōrātiōnis', cat: 'Rērum genera', src: 'Auctōrēs', works: 'Opera singula', mine: 'Mea',
       kinds: { w: 'Verba singula', p: 'Locūtiōnēs cotīdiānae', s: 'Sententiae et dicta' },
       parts: { n: 'Nōmina', v: 'Verba', a: 'Adjectīva', d: 'Adverbia', o: 'Cētera' },
-      seen: 'Verba quae quaesīvī', lists: 'Indicēs meī', addList: 'Indicem adde', name: 'Nōmen',
+      seen: 'Verba quae quaesīvī', favourites: 'Dīlēcta', lists: 'Indicēs meī', addList: 'Indicem adde', name: 'Nōmen',
       start: 'Incipe', resume: 'Perge', early: 'Repete tamen nunc', next: 'Novus cursus',
       show: 'Respōnsum ostende', again: 'Iterum', got: 'Teneō', undo: 'Redī', close: 'Exī',
       status: { new: 'nova', due: 'repetenda', lapsed: 'ēlāpsa' },
@@ -147,10 +147,11 @@
       exportLabel: 'Prōgressus tuus', importLabel: 'Quod exportāvistī hūc glūtinā', copied: 'Exscrīptum',
       importBad: 'Hoc nōn est prōgressus exportātus. Tōtum glūtinā.',
       how: 'Quā ratiōne repetātur',
-      importDone: (taken, older, unknown, added) => (taken === 1 ? 'Importāta 1 charta' : `Importātae ${number(taken)} chartae`)
+      importDone: (taken, older, unknown, added, starred) => (taken === 1 ? 'Importāta 1 charta' : `Importātae ${number(taken)} chartae`)
         + (older ? `; ${number(older)} ${older === 1 ? 'relicta, hīc recentius notāta' : 'relictae, hīc recentius notātae'}` : '')
         + (unknown ? `; ${number(unknown)} in lexicō nōn ${unknown === 1 ? 'est' : 'sunt'}` : '')
-        + (added ? `; ${number(added)} ${added === 1 ? 'index additus' : 'indicēs additī'}` : '') + '.',
+        + (added ? `; ${number(added)} ${added === 1 ? 'index additus' : 'indicēs additī'}` : '')
+        + (starred ? `; ${number(starred)} ${starred === 1 ? 'dīlēctum additum' : 'dīlēcta addita'}` : '') + '.',
       // "more" was Alius lūdus: until the picture cards (then the animal cards) made the games three (Claude's wording, 20 November 2026); the gap games, five by the same day, have a line of their own, «Lacūnae:» / "Gaps to fill:" (Claude's wording, for Jack's review).
       more: 'Aliī lūdī:', clock: '', pictures: '', gaps: 'Lacūnae:',
       // The quotations by author (Claude's wording, 24 December 2026, for Jack's review), to the end of the Latin.
@@ -164,7 +165,7 @@
       deck: 'Deck', kind: 'Kind', part: 'Part of speech', cat: 'Category', src: 'Source', works: 'Single works', mine: 'Mine',
       kinds: { w: 'Words', p: 'Everyday phrases', s: 'Sayings and quotations' },
       parts: { n: 'Nouns', v: 'Verbs', a: 'Adjectives', d: 'Adverbs', o: 'Other' },
-      seen: 'Words I looked up', lists: 'My lists', addList: 'Add a list', name: 'Name',
+      seen: 'Words I looked up', favourites: 'Favourites', lists: 'My lists', addList: 'Add a list', name: 'Name',
       start: 'Start', resume: 'Continue', early: 'Practise early', next: 'Another round',
       show: 'Show the Latin', again: 'Again', got: 'Got it', undo: 'Undo', close: 'Close',
       status: { new: 'new', due: 'due', lapsed: 'lapsed' },
@@ -194,10 +195,11 @@
       exportLabel: 'Your progress', importLabel: 'Paste the exported text here', copied: 'Copied',
       importBad: 'That is not an export of progress: paste the whole text, from the first brace to the last.',
       how: 'How the practice works',
-      importDone: (taken, older, unknown, added) => `Imported ${one(taken, 'card', 'cards')}`
+      importDone: (taken, older, unknown, added, starred) => `Imported ${one(taken, 'card', 'cards')}`
         + (older ? `; ${number(older)} left as they were, marked here more recently` : '')
         + (unknown ? `; ${number(unknown)} not in the lexicon` : '')
-        + (added ? `; ${one(added, 'list', 'lists')} added` : '') + '.',
+        + (added ? `; ${one(added, 'list', 'lists')} added` : '')
+        + (starred ? `; ${one(starred, 'favourite', 'favourites')} added` : '') + '.',
       more: 'Other games:', clock: 'the clock, ', pictures: 'picture cards, ', gaps: 'Gaps to fill:',
       from: 'Practise', froms: { words: 'Words and phrases', lines: 'Quotations by author' }, author: 'Author', which: 'Lines',
       whiches: { rare: 'Less common lines too', long: 'Long lines too', child: 'Only lines for small children' },
@@ -320,10 +322,13 @@
   const save = () => { progress.at = Date.now(); write(progress === store.lines ? KEY.lines : KEY.progress, progress); };
 
   // Words I looked up: page.js records each entry opened, {id: when}.
-  const seen = new Set();
+  const seen = new Set(), favourites = new Set();
   function readSeen() {
     seen.clear();
     Object.keys(read(KEY.seen, {})).forEach(id => { if (byId.has(id)) seen.add(id); });
+    // Favourites (24 December 2026): the pages starred (src/mine.js, {address: {t, en, la}}), of which the entries are cards.
+    favourites.clear();
+    Object.keys(read(KEY.favourites, {})).forEach(address => { if (address.startsWith('c/') && byId.has(address.slice(2))) favourites.add(address.slice(2)); });
   }
   readSeen();
 
@@ -354,7 +359,7 @@
 
   // The deck: what is chosen in each group ------------------------------------------------------------
   const deck = { kind: ['w'], part: [], cat: [], src: [], mine: [] };
-  const mineIds = () => ['seen'].concat(lists.map(list => 'list:' + list.id));
+  const mineIds = () => ['seen', 'favourites'].concat(lists.map(list => 'list:' + list.id));
   function tidyDeck() {
     const known = { kind: KINDS, part: PARTS, cat: data.categories.map(c => c[0]), src: sources.map(s => s.id), mine: mineIds() };
     Object.keys(deck).forEach(group => { deck[group] = deck[group].filter(id => known[group].includes(id)); });
@@ -366,7 +371,7 @@
     tidyDeck();
   }
   const sourceNumber = new Map(sources.map((source, n) => [source.id, n]));
-  const mineSet = id => (id === 'seen' ? seen : (lists.find(list => 'list:' + list.id === id) || { ids: new Set() }).ids);
+  const mineSet = id => (id === 'seen' ? seen : id === 'favourites' ? favourites : (lists.find(list => 'list:' + list.id === id) || { ids: new Set() }).ids);
   const tests = {
     kind: card => deck.kind.includes(card.kind),
     part: card => !deck.part.length || card.kind !== 'w' || card.parts.some(part => deck.part.includes(part)),
@@ -469,7 +474,7 @@
   let armed = '';
   function drawMine() {
     toggles = toggles.filter(entry => entry.group !== 'mine');
-    const rows = [toggle('mine', 'seen', t('seen'))];
+    const rows = [toggle('mine', 'seen', t('seen')), toggle('mine', 'favourites', t('favourites'))];
     if (!seen.size) rows.push(el('span', 'p-help pmine-note', t('seenNote')));
     if (lists.length) rows.push(el('h3', '', t('lists')));
     lists.forEach(list => {
@@ -497,7 +502,7 @@
     kind: id => t('kinds')[id], part: id => t('parts')[id],
     cat: id => el('span', '', data.categories.find(c => c[0] === id)[1], 'la'),
     src: id => { const source = sources[sourceNumber.get(id)]; return source.of === undefined ? sourceName(source) : el('span', '', [sourceName(sources[source.of]), ', ', sourceName(source)]); },
-    mine: id => (id === 'seen' ? t('seen') : el('span', '', (lists.find(list => 'list:' + list.id === id) || {}).name || '', ''))
+    mine: id => (id === 'seen' || id === 'favourites' ? t(id) : el('span', '', (lists.find(list => 'list:' + list.id === id) || {}).name || '', ''))
   };
   const between = (pieces, separator) => pieces.flatMap((piece, n) => (n ? [separator, piece] : [piece]));
   // Each toggle shows how many cards it would give with the other groups as they are, so a count
@@ -891,7 +896,7 @@
   // Backup ---------------------------------------------------------------------------------------------
   q('p-export').addEventListener('click', () => {
     q('p-export-text').value = JSON.stringify({ cards: store.words.cards, at: store.words.at,
-      ...(Object.keys(store.lines.cards).length ? { quotations: { cards: store.lines.cards, at: store.lines.at } } : {}), lists: lists.map(({ name, items }) => ({ name, items })) });
+      ...(Object.keys(store.lines.cards).length ? { quotations: { cards: store.lines.cards, at: store.lines.at } } : {}), lists: lists.map(({ name, items }) => ({ name, items })), favourites: read(KEY.favourites, {}) });
     q('p-export-box').hidden = false;
     q('p-export-text').select();
   });
@@ -932,9 +937,17 @@
       if (lists.some(other => other.name === list.name && other.items.join('\n') === items.join('\n'))) return;
       lists.push(makeList('l' + Date.now().toString(36) + added, list.name, items)); added++;
     });
+    // The favourites of both copies, each as it was starred here where it was.
+    const kept = read(KEY.favourites, {});
+    let starred = 0;
+    Object.entries(incoming.favourites && typeof incoming.favourites === 'object' ? incoming.favourites : {}).forEach(([address, value]) => {
+      if (!/^[cl]\/[a-z0-9-]+$/.test(address) || kept[address] || !value || !Number.isFinite(value.t)) return;
+      kept[address] = { t: value.t, en: String(value.en || ''), la: String(value.la || '') }; starred++;
+    });
+    if (starred) { write(KEY.favourites, kept); readSeen(); }
     if (added) { saveLists(); drawMine(); }
-    if (taken || added) { q('p-import-text').value = ''; refresh(); }
-    say(t('importDone')(taken, older, unknown, added));
+    if (taken || added || starred) { q('p-import-text').value = ''; refresh(); }
+    say(t('importDone')(taken, older, unknown, added, starred));
   });
 
   // The language ----------------------------------------------------------------------------------------

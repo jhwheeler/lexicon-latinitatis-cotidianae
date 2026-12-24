@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "pretest": "python3 scripts/build.py",
-    "test": "node --test tests/front.browser.test.mjs tests/search.browser.test.mjs tests/editor.browser.test.mjs tests/verbum-deest.browser.test.mjs tests/aenigmata.browser.test.mjs tests/praelectio.browser.test.mjs tests/corrections.browser.test.mjs tests/missed.browser.test.mjs tests/loci.browser.test.mjs tests/quotation-cards.browser.test.mjs tests/quotations.browser.test.mjs",
+    "test": "node --test tests/front.browser.test.mjs tests/search.browser.test.mjs tests/editor.browser.test.mjs tests/verbum-deest.browser.test.mjs tests/aenigmata.browser.test.mjs tests/praelectio.browser.test.mjs tests/corrections.browser.test.mjs tests/missed.browser.test.mjs tests/loci.browser.test.mjs tests/quotation-cards.browser.test.mjs tests/quotations.browser.test.mjs tests/mine.browser.test.mjs",
     "test:worker": "node --test worker/test/corrections.test.mjs worker/test/missed.test.mjs"
   },
   "devDependencies": {

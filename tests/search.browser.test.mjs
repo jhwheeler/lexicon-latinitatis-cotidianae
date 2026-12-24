@@ -1086,7 +1086,7 @@ test('every page is usable on a phone: no sideways scrolling, 44px controls, no 
       assert.equal(await overflows(), false, `${path} overflows at ${width}px`);
       const small = await page.evaluate(() => [...document.querySelectorAll(
         '.site-nav a, .gtile, .topics a, .ways a, .try a, .rubric a, .game-intro a, .settings > summary, .head-search-field, .filter button, .cat-menu > summary, .cat-home, .clear, .page-contents a, .toc a, .hero h1 a, .site-name, .wlist a, .az-nav a, .az a, .suggest a, .how-sources a, '
-        + '.plist a, .practice summary, .practice button, .practice a, .verdict button, .verdict a, .share, .icon-btn, .mode-chip, .go, #answer, .keys button, .ref summary, .links a, '
+        + '.plist a, .practice summary, .practice button, .practice a, .verdict button, .verdict a, .share, .star, .icon-btn, .mode-chip, .go, #answer, .keys button, .ref summary, .links a, '
         + '.gap input, .ubtn, .tab, .opt, .seg button')]
         .filter(el => el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden')
         .map(el => [el.textContent.trim().slice(0, 24), Math.round(el.getBoundingClientRect().height)])
@@ -2656,7 +2656,7 @@ test('a list of one’s own: pasted, matched by id, English or Latin, chosen, ke
   await openPractice(false);
   await page.locator('#p-deck > summary').click();
   await page.locator('#p-mine-group > summary').click();
-  const mine = page.locator('#p-mine button[data-group="mine"]:not([data-id="seen"])');
+  const mine = page.locator('#p-mine button[data-group="mine"][data-id^="list:"]');
   assert.equal(await mine.getAttribute('aria-pressed'), 'true');
   assert.match(await mine.textContent(), /^Morning\d+$/);
   await mine.click();
@@ -2742,7 +2742,7 @@ test('practice on a phone: the lobby and the round fit, with controls for a thum
       assert.ok(fields.length >= 4 && fields.every(size => size >= 16));
       assert.ok((await page.locator('#p-start').boundingBox()).height >= 52);
       // The round: front, back, and the end.
-      await page.locator('#p-mine button[data-group="mine"]:not([data-id="seen"])').click();
+      await page.locator('#p-mine button[data-group="mine"][data-id^="list:"]').click();
       await startRound();
       const check = async what => {
         assert.equal(await overflows(), false, `${what} overflows at ${width}px (${language})`);

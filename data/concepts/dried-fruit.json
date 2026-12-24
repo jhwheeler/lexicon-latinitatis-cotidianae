@@ -5,13 +5,21 @@
   "domain": "culina",
   "terms": [
     {
-      "latin": "frūctūs āridī",
+      "latin": "pōmum āridum, pōmī āridī n.",
       "status": "recommended",
-      "period": "ours",
-      "comment": "An ordinary description. The adjective is the one Latin uses of dried figs and dry food (<span lang=\"la\">fīcīs vīctitāmus āridīs</span>, Plaut. Rud. 3.4.59; <span lang=\"la\">cibus</span>, Lucr. 1.809; both Lewis &amp; Short s.v. <span lang=\"la\">āridus</span>); Lewis &amp; Short has no instance of <span lang=\"la\">siccus</span> of fruit. Morgan–Owens names the kinds (<span lang=\"la\">fīcus siccāta</span>, a dried fig; <span lang=\"la\">ūva passa</span>, a raisin), but neither it nor Traupman has a general word for dried fruit."
+      "period": "classical",
+      "evidence": [
+        "Suet. Aug. 77: <span lang=\"la\">recēns āridumve pōmum</span>"
+      ],
+      "comment": "Suetonius sets it beside fresh fruit. <span lang=\"la\">Āridus</span> is the adjective of dried figs too (<span lang=\"la\">fīcīs vīctitāmus āridīs</span>, Plaut. Rud. 3.4.59); the verb is <span lang=\"la\">siccāre</span> (Col. 12.15.3, of figs laid in the sun), and so Morgan–Owens’s <span lang=\"la\">fīcus siccāta</span>, a dried fig. <span lang=\"la\">Frūctūs āridī</span> is another thing: in the jurists, the dry crops that are threshed on the floor (Cod. Just. 3.34.14.1)."
     }
   ],
   "phrases": [
+    {
+      "latin": "Prō pōtiōne sūmēbat perfūsum aquā frīgidā pānem aut cucumeris frustum vel lactūculae thyrsum aut recēns āridumve pōmum sūcī vīnōsiōris.",
+      "english": "Instead of a drink he would take bread soaked in cold water, a slice of cucumber, the stalk of a young lettuce, or a fresh or dried fruit with a winy juice.",
+      "source": "Suet. Aug. 77"
+    },
     {
       "latin": "fīcīs vīctitāmus āridīs",
       "english": "we live on dried figs",
@@ -19,18 +27,21 @@
     }
   ],
   "related": [
+    "fruit",
     "raisin",
     "date-fruit",
     "porridge"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/fructus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: fructus</a>",
-    "<a href=\"https://logeion.uchicago.edu/aridus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: aridus</a>",
-    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.vv. fig; grapes: raisins."
+    "<a href=\"https://logeion.uchicago.edu/pomum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pomum</a> · <a href=\"https://logeion.uchicago.edu/aridus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: aridus</a>",
+    "Suetonius, <em>Augustus</em> 77.",
+    "Columella, <em>De re rustica</em> 12.15.3.",
+    "<em>Codex Justinianus</em> 3.34.14.1.",
+    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. fig."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-15",
+    "date": "2026-12-24",
     "by": "Claude"
   }
 }

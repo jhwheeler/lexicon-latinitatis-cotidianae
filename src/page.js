@@ -107,6 +107,41 @@
   document.addEventListener('lexicon-lang', event => { language = event.detail; syncLanguage(); });
   syncLanguage();
 
+  // Share (Jack, 24 December 2026: opened from the home screen of his iPhone, the lexicon has no
+  // browser bar, and so no way to send a page to someone: "nōn possum commūnicāre pāginam ipsam").
+  // An entry's page and a Latin word's page have one quiet control in the line above the headword.
+  // Where the device has a share sheet it opens that, with the page's public address (its canonical
+  // link, so nothing a game added to the address goes along); elsewhere it copies the address and
+  // says so. Without scripts, or where neither can be done, there is no control. The control, its
+  // place, and its words in both languages are Claude's, for Jack to judge.
+  const shareLine = document.querySelector('article.concept > p.kind, article.word > p.kind');
+  const canShare = typeof navigator.share === 'function', canCopy = !!(navigator.clipboard && navigator.clipboard.writeText);
+  if (shareLine && (canShare || canCopy)) {
+    const SHARE = { en: { share: 'Share', copied: 'Link copied' }, la: { share: 'Commūnicā', copied: 'Vinculum exscrīptum' } };
+    const address = document.querySelector('link[rel="canonical"]')?.href || location.origin + location.pathname;
+    const button = document.createElement('button'), label = document.createElement('span');
+    let said = 0;
+    button.type = 'button';
+    button.className = 'share';
+    button.innerHTML = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11.5V2.5M5.8 5.4 9 2.2l3.2 3.2M5.5 8H4.2v7.3h9.6V8h-1.3"/></svg>';
+    button.append(label);
+    // After the first drawing the display options are asked to write the new words their way.
+    const word = key => { button.lang = language; label.textContent = SHARE[language][key]; window.lexiconDisplay?.render(button); };
+    button.addEventListener('click', () => {
+      if (canShare) { navigator.share({ title: document.title, url: address }).catch(() => {}); return; }
+      navigator.clipboard.writeText(address).then(() => {
+        word('copied');
+        button.setAttribute('aria-live', 'polite');
+        clearTimeout(said);
+        said = setTimeout(() => word('share'), 2400);
+      }).catch(() => {});
+    });
+    document.addEventListener('lexicon-lang', () => word('share'));
+    word('share');
+    shareLine.classList.add('has-share');
+    shareLine.append(button);
+  }
+
   // The settings close with Escape, or with a tap outside them.
   const settingsMenu = document.querySelector('details.settings');
   if (settingsMenu) {

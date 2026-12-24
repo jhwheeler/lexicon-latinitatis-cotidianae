@@ -63,6 +63,9 @@ class Bundles(unittest.TestCase):
         """A date, a count, or a version on every page would change every bundle with every build, and
         each device that keeps the lexicon would fetch all of it again. The line under a page's
         title and the footer are the same on all: what stands there may not be a number that moves."""
+        # The date of the latest change (builder.updated) is on the front page alone.
+        self.assertIn('<time datetime="', self.site['index.html'])
+        self.assertFalse([path for path, page in self.pages.items() if '<time' in page])
         for folder in ('c/', 'l/', 'loci/'):
             lines = None
             for path in [path for path in self.pages if path.startswith(folder)][:200]:

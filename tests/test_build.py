@@ -366,7 +366,7 @@ class BuildTests(unittest.TestCase):
         # The foot: three short rows, each under its name; the front page searches in place, so its
         # first row has no link to the search.
         self.assertIn('<nav class="foot-links" aria-label="The lexicon’s pages"><p><span class="foot-h">Use</span> <span class="foot-l">'
-                      '<a href="topics.html">Topics</a> · <a href="loci.html">Quotations</a> · <a href="games.html">All games</a> · <a href="practice.html">Flash cards</a></span></p><p><span class="foot-h">How it is made</span> <span class="foot-l">'
+                      '<a href="topics.html">Topics</a> · <a href="loci.html">Quotations</a> · <a href="games.html">All games</a> · <a href="practice.html">Flash cards</a> · <a href="mine.html">Favourites and recents</a></span></p><p><span class="foot-h">How it is made</span> <span class="foot-l">'
                       '<a href="#about">About</a> · <a href="how-we-decide.html">How we decide</a> · <a href="rulings.html">Rulings</a> · '
                       '<a href="how-practice-works.html">How the practice works</a> · <a href="review.html">Review</a></span></p>'
                       '<p><span class="foot-h">Project</span> ', index)
@@ -1514,8 +1514,9 @@ class BuildTests(unittest.TestCase):
         for game in ('hora.html', *gap_games, *page_games):
             with self.subTest(game=game):
                 hora = outputs[game]
-                # The game asks nothing of other sites: its only address is its own.
-                self.assertEqual(re.findall(r'https?://[^"\s)]+', hora), [builder.SITE_URL + game])
+                # The game asks nothing of other sites: its only addresses are its own, as its canonical link
+                # and in the tags of a shared link (which a browser does not fetch), and their picture's.
+                self.assertEqual(re.findall(r'https?://[^"\s)]+', hora), [builder.SITE_URL + game] * 2 + [builder.SITE_URL + 'share.png'])
                 self.assertIn('url(assets/fonts/lexicon-serif-400.woff2)', hora)
                 self.assertNotIn('claude:', hora)
                 self.assertIn("navigator.serviceWorker.register('sw.js')", hora)

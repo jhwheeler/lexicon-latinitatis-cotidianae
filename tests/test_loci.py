@@ -240,5 +240,83 @@ class Pages(unittest.TestCase):
             self.assertNotRegex(text, r'(?i)loci[- ]collection|loci-[a-z]+\.md|latinitas repo', path)
 
 
+class Words(unittest.TestCase):
+    """The words of the quotations: one reading of them for the links, the word pages, and the search."""
+    @classmethod
+    def setUpClass(cls):
+        cls.site = build_site(ROOT)
+        cls.quotations = loci.load(ROOT)
+        cls.rows = {(row['slug'], row['id']): row for row in loci.every_row(cls.quotations)}
+        # What the collections' pages say: {word page: the rows whose words lead to it}.
+        cls.links = {}
+        for slug in cls.quotations['collections']:
+            for anchor, item in re.findall(r'<li class="lq" id="([^"]+)"[^>]*><p class="la tap" lang="la">(.*?)</p>', cls.site[f'loci/{slug}.html']):
+                for word in re.findall(r'href="\.\./(l/[^"]+)"', item):
+                    cls.links.setdefault(word, set()).add((slug, anchor))
+        script = cls.site['assets/quotations-data.js']
+        cls.data = json.loads(script[script.index('{'):script.rindex(';')])
+
+    @staticmethod
+    def section(page):
+        found = re.search(r'<section class="sec lq-word".*?</section>', page, re.S)
+        return found.group(0) if found else ''
+
+    def test_a_words_page_is_the_other_end_of_the_links(self):
+        sections = {path: self.section(html) for path, html in self.site.items() if path.startswith('l/')}
+        self.assertEqual({path for path, section in sections.items() if section}, set(self.links))
+        folded = beyond = 0
+        for path, there in self.links.items():
+            section = sections[path]
+            shown = re.findall(r'<a class="lq-cite" href="\.\./loci/([a-z-]+)\.html#([^"]+)"', section)
+            self.assertEqual(len(shown), min(len(there), loci.WORD_MOST), path)
+            self.assertEqual(len(set(shown)), len(shown), path)
+            self.assertLessEqual(set(shown), there, path)
+            order = [loci._usable(self.rows[row]) for row in shown]
+            self.assertEqual(order, sorted(loci._usable(self.rows[row]) for row in there)[:loci.WORD_MOST], path)
+            folded += '<details' in section
+            every = re.search(r'href="\.\./loci\.html\?q=[^"&]+&amp;w=([^"]+)">All ([\d,]+) quotations ›', section)
+            self.assertEqual(bool(every), len(there) > loci.WORD_MOST, path)
+            if every:
+                beyond += 1
+                self.assertEqual((f'l/{every.group(1)}.html', int(every.group(2).replace(',', ''))), (path, len(there)))
+                self.assertLess(len(section), 20_000, path)
+        self.assertTrue(folded and beyond)
+
+    def test_the_pages_of_the_words_do_not_grow_by_more_than_a_fifth(self):
+        added = whole = 0
+        for path, html in self.site.items():
+            if path.startswith('l/'):
+                added += len(self.section(html).encode())
+                whole += len(html.encode())
+        self.assertLess(added, (whole - added) / 5)
+
+    def test_the_search_has_every_row_and_every_word(self):
+        data, rows = self.data, loci.every_row(self.quotations)
+        self.assertEqual([(slug, count) for slug, _, count in data['collections']], [(slug, one['rows']) for slug, one in self.quotations['collections'].items()])
+        columns = {name: data[name].split('\n') for name in ('ids', 'cites', 'latin', 'notes')}
+        self.assertEqual({len(column) for column in columns.values()} | {len(data['marks'])}, {len(rows)})
+        for n, row in enumerate(rows):
+            self.assertEqual(int(data['marks'][n]), row['rate'] + 4 * row['child'])
+            self.assertEqual(texts(columns['latin'][n].replace('{', '').replace('}', '')), texts(loci.inline(row['latin'], True)))
+        words = dict(line.split('|', 1) for line in data['words'].split('\n'))
+        slugs = {f'l/{rest.split("|")[0] or builder.fold(head)}.html' for head, rest in words.items()}
+        self.assertEqual(slugs, set(self.links))
+        # A word is known by the forms that stand in the lines, and by its stems for those that do not.
+        slug, forms, stems = words['ambulō'].split('|')
+        self.assertIn('ambulētis', forms.split())
+        self.assertIn('v1 ambul', stems)
+        self.assertIn('are', data['endings']['v1'].split())
+
+    def test_the_search_is_on_its_page_and_saved(self):
+        page = self.site['loci.html']
+        self.assertIn('<script src="assets/quotations.js" defer></script>', page)
+        self.assertRegex(page, r'<form class="lq-tools" id="lq-search"[^>]*>')        # the stylesheet hides .lq-tools without scripts
+        self.assertIn('<section id="lq-found" aria-label="Quotations found" hidden>', page)
+        self.assertIn('<script src="assets/quotations.js" defer></script>', self.site['index.html'])
+        self.assertFalse([path for path in self.site if path.startswith('k/') and 'assets/quotations.js' in self.site[path]])
+        files = json.loads(re.search(r'const FILES = (\[.*?\]);', self.site['sw.js']).group(1))
+        self.assertLessEqual({'assets/quotations.js', 'assets/quotations-data.js'}, set(files))
+
+
 if __name__ == '__main__':
     unittest.main()

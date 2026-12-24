@@ -250,6 +250,38 @@ test('a host that names the packing as an encoding is understood, and the bundle
   await context.close();
 });
 
+test('offline a quotation opens in its place from a flash card, the search, and a word’s page, never read before', async () => {
+  const word = 'l/ambulo.html';
+  publish([bundleOf(word), ...Object.keys(full.bundles).filter(name => name.startsWith('loci-'))]);
+  const { context, page } = await device();
+  await saveAll(page);
+  await context.setOffline(true);
+  assert.equal(await page.evaluate(async () => (await (await caches.open('lexicon-pages')).keys()).some(key => /\/(loci|l)\//.test(key.url))), false, 'none was read before');
+  const inPlace = async () => {
+    await page.waitForURL(url => url.pathname.startsWith('/loci/') && url.hash.length > 1);
+    assert.equal(await page.locator('.lq:target').isVisible(), true, page.url());
+  };
+  // A word's page, itself out of its bundle.
+  await page.goto(base + word);
+  await page.locator('.lq-word .lq-cite').first().click();
+  await inPlace();
+  // The search of all the quotations.
+  await page.goto(base + 'loci.html?q=ambulare');
+  await page.locator('#lq-list .lq-cite').first().click();
+  await inPlace();
+  // The back of a flash card.
+  await page.goto(base + 'practice.html');
+  await page.locator('#practice:not([hidden])').waitFor();
+  await page.locator('#p-deck > summary').click();
+  await page.locator('#p-from button').nth(1).click();
+  await page.locator('#p-author button').first().waitFor();
+  await page.locator('#p-start').click();
+  await page.locator('#g-show').click();
+  await page.locator('#g-entry').click();
+  await inPlace();
+  await context.close();
+});
+
 test('what the device cannot do is said plainly: no unpacking in the page or in the worker, no room', async () => {
   publish(FEW);
   // The page's own.

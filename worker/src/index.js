@@ -1,11 +1,14 @@
-// The Worker at api.latinedicitur.com: the lexicon's API. So far it does one thing: a reader sends a
+// The Worker at api.latinedicitur.com: the lexicon's API. So far it does two things. A reader sends a
 // correction without an account; it is kept in the site owner's own D1 database, and an agent fetches it
-// (scripts/fetch_corrections.py).
+// (scripts/fetch_corrections.py). And the words of a search that found no entry are counted, so that the
+// editor knows what the lexicon lacks (scripts/fetch_missed.py).
 //
 //   GET  /, GET /v1                    what there is
 //   POST /v1/corrections               a reader's correction
 //   GET  /v1/corrections?status=new    the corrections, oldest first      (bearer token)
 //   POST /v1/corrections/:id/status    {"status": "handled"}              (bearer token)
+//   POST /v1/missed                    the words of a search that found nothing
+//   GET  /v1/missed?since=2026-12-24   those words, the most wanted first (bearer token)
 //
 // It sets no cookie, writes no log, and keeps no IP address. See README.md.
 //
@@ -15,6 +18,9 @@
 const PER_SENDER = 20;   // corrections a day from one sender
 const PER_DAY = 500;     // corrections a day from everyone, so that a flood cannot fill the database
 const PAGE = 200;        // rows in one answer
+// Missed searches are sent without a button, so there are more of them: a reader who looks up a whole
+// text is within the first limit. They have marks and limits of their own, and never use up a correction.
+const MISSED_PER_SENDER = 60, MISSED_PER_DAY = 3000;
 
 const HEADERS = { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer' };
 const answer = (status, body, headers = {}) => Response.json(body, { status, headers: { ...HEADERS, ...headers } });
@@ -29,7 +35,9 @@ const ROUTES = [
   { method: 'GET', path: '/v1', handler: describe },
   { method: 'POST', path: '/v1/corrections', handler: receive, cors: ofTheSite },
   { method: 'GET', path: '/v1/corrections', handler: withToken(list) },
-  { method: 'POST', path: '/v1/corrections/:id/status', handler: withToken(mark) }
+  { method: 'POST', path: '/v1/corrections/:id/status', handler: withToken(mark) },
+  { method: 'POST', path: '/v1/missed', handler: miss, cors: ofTheSite },
+  { method: 'GET', path: '/v1/missed', handler: withToken(listMissed) }
 ].map(entry => ({ ...entry, pattern: new RegExp(`^${entry.path.replace(':id', '(?<id>[1-9][0-9]{0,14})')}$`) }));
 
 async function route(request, env) {
@@ -129,6 +137,56 @@ async function mark({ request, env, params }) {
   if (!STATUSES.includes(status)) return answer(400, { ok: false, error: 'status' });
   const row = await env.DB.prepare('UPDATE corrections SET status = ? WHERE id = ? RETURNING id, status').bind(status, Number(params.id)).first();
   return row ? answer(200, { ok: true, ...row }) : answer(404, { ok: false, error: 'not found' });
+}
+
+// Missed searches ----------------------------------------------------------------------------------------
+// Counts, not requests: a row is the words, a day, and how many times. Nothing says who searched, or when
+// in the day, or what else the same reader looked for.
+async function miss({ request, env, origin }) {
+  if (!origin) return answer(403, { ok: false, error: 'origin' });
+  const read = await readJson(request);
+  if (read.error) return answer(read.status, { ok: false, error: read.error });
+  const checked = validateMissed(read.body);
+  if (!checked.ok) return answer(400, { ok: false, error: checked.error });
+  if (!env.IP_SALT) throw new Error('IP_SALT is not set');
+  const day = today();
+  // Another mark than the one the same sender's corrections are counted under, so that not even the
+  // counts of one day show that the two came from one place.
+  const who = await senderMark(request.headers.get('CF-Connecting-IP') || '', `missed ${day}`, env.IP_SALT);
+  if (!(await count(env, day, who, MISSED_PER_SENDER)) || !(await count(env, day, 'missed *', MISSED_PER_DAY)))
+    return answer(429, { ok: false, error: 'too many' });
+  await env.DB.prepare('INSERT INTO missed (day, words, n) VALUES (?, ?, 1) ON CONFLICT (day, words) DO UPDATE SET n = n + 1')
+    .bind(day, checked.value).run();
+  return answer(201, { ok: true });
+}
+
+async function listMissed({ url, env }) {
+  const since = url.searchParams.get('since') || '2026-01-01', skip = url.searchParams.get('skip') || '0';
+  if (!/^20[0-9]{2}-[0-9]{2}-[0-9]{2}$/.test(since)) return answer(400, { ok: false, error: 'since' });
+  if (!/^[0-9]{1,9}$/.test(skip)) return answer(400, { ok: false, error: 'skip' });
+  const { results } = await env.DB.prepare('SELECT words, sum(n) AS times, min(day) AS first, max(day) AS last FROM missed WHERE day >= ? GROUP BY words ORDER BY times DESC, words LIMIT ? OFFSET ?')
+    .bind(since, PAGE + 1, Number(skip)).all();
+  return answer(200, { ok: true, missed: results.slice(0, PAGE), more: results.length > PAGE });
+}
+
+// The body of POST /v1/missed: { words } and nothing else.
+function validateMissed(body) {
+  const no = error => ({ ok: false, error });
+  if (body === null || typeof body !== 'object' || Array.isArray(body)) return no('body');
+  if (Object.keys(body).some(key => key !== 'words')) return no('fields');
+  const words = typeof body.words === 'string' && body.words.length <= 200 ? wordsOf(body.words) : '';
+  return words ? { ok: true, value: words } : no('words');
+}
+
+// The words of a search as they are counted, or '' for what is not a word or a phrase: 2 to 60 characters,
+// Latin letters with their marks, spaces, apostrophes, and hyphens, with two letters at least. A digit, an
+// @, a dot, or a slash means an address, a number, or something pasted by mistake. The site asks the same
+// before it sends (src/missed.js): the function is the same there to the letter, and a test compares them.
+function wordsOf(text) {
+  const words = text.normalize('NFC').toLowerCase().replace(/[‘’ʼ`´]/g, "'").replace(/[‐‑‒–—]/g, '-').replace(/\s+/g, ' ').trim().normalize('NFC');
+  const length = [...words].length;
+  if (length < 2 || length > 60 || !/\p{L}.*\p{L}/u.test(words)) return '';
+  return /^(?:(?=\p{L})\p{Script=Latin}[\u0300-\u036f]{0,2}|[ '-])+$/u.test(words) ? words : '';
 }
 
 // The rules of a correction: plain functions with nothing of Cloudflare's in them --------------------------
@@ -244,5 +302,5 @@ export default {
   async scheduled(event, env) {
     await env.DB.prepare('DELETE FROM senders WHERE day < ?').bind(today()).run();
   },
-  rules: { MAX_BODY, isBearer, isJson, readBody, senderMark, senderOf, validateCorrection }
+  rules: { MAX_BODY, isBearer, isJson, readBody, senderMark, senderOf, validateCorrection, validateMissed, wordsOf }
 };

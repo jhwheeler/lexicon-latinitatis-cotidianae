@@ -1514,8 +1514,9 @@ class BuildTests(unittest.TestCase):
         for game in ('hora.html', *gap_games, *page_games):
             with self.subTest(game=game):
                 hora = outputs[game]
-                # The game asks nothing of other sites: its only address is its own.
-                self.assertEqual(re.findall(r'https?://[^"\s)]+', hora), [builder.SITE_URL + game])
+                # The game asks nothing of other sites: its only addresses are its own, as its canonical link
+                # and in the tags of a shared link (which a browser does not fetch), and their picture's.
+                self.assertEqual(re.findall(r'https?://[^"\s)]+', hora), [builder.SITE_URL + game] * 2 + [builder.SITE_URL + 'share.png'])
                 self.assertIn('url(assets/fonts/lexicon-serif-400.woff2)', hora)
                 self.assertNotIn('claude:', hora)
                 self.assertIn("navigator.serviceWorker.register('sw.js')", hora)

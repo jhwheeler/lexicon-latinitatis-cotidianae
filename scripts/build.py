@@ -47,6 +47,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT / 'scripts') not in sys.path:      # the tests load this file by its path
     sys.path.insert(0, str(ROOT / 'scripts'))
 import loci  # noqa: E402  (the quotations: scripts/loci.py)
+import loci_cards  # noqa: E402  (the flash cards of the quotations: scripts/loci_cards.py)
 import sharing  # noqa: E402  (what a shared link shows: scripts/sharing.py)
 SITE_URL = 'https://latinedicitur.com/'
 # The name is the domain's (Jack, 22 December 2026), and the older name its subtitle.
@@ -4857,6 +4858,7 @@ def build_site(root=ROOT):
     outputs['assets/chartae-data.js'] = chartae
     outputs.update(pictures)
     outputs['assets/practice-data.js'] = practice_data(site)
+    outputs['assets/quotation-cards.js'] = loci_cards.data(quotations, builder)
     outputs.update(page_games)
     outputs['review.html'] = render_review_page(root, site)
     outputs['assets/review.js'] = review_script(root)

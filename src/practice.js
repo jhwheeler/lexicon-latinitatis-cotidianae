@@ -69,7 +69,8 @@
   const AGAIN_WAIT = HOUR / 6, RELEARNT = 2, NEW_KNOWN = 3, DAY_STARTS = 4;
   const WAIT_DAYS = [null, null, [1, 1], [3, 4], [6, 8], [14, 18], [30, 40], [70, 90], [150, 210], [300, 420]];   // by box: [fewest, most] days; boxes 0 and 1 wait less than a day
   const KEY = { progress: 'lexicon-practice', deck: 'lexicon-practice-deck', seen: 'lexicon-seen', favourites: 'lexicon-favourites', lists: 'lexicon-lists',
-    lang: 'lexicon-practice-lang', round: 'lexicon-practice-round' };
+    lang: 'lexicon-practice-lang', round: 'lexicon-practice-round',
+    lines: 'lexicon-practice-quotations', linesDeck: 'lexicon-practice-quotations-deck' };
   const number = n => n.toLocaleString('en');
 
   // The start of the day n days after this moment, on the device's clock: a day starts at
@@ -152,7 +153,12 @@
         + (added ? `; ${number(added)} ${added === 1 ? 'index additus' : 'indicēs additī'}` : '')
         + (starred ? `; ${number(starred)} ${starred === 1 ? 'dīlēctum additum' : 'dīlēcta addita'}` : '') + '.',
       // "more" was Alius lūdus: until the picture cards (then the animal cards) made the games three (Claude's wording, 20 November 2026); the gap games, five by the same day, have a line of their own, «Lacūnae:» / "Gaps to fill:" (Claude's wording, for Jack's review).
-      more: 'Aliī lūdī:', clock: '', pictures: '', gaps: 'Lacūnae:'
+      more: 'Aliī lūdī:', clock: '', pictures: '', gaps: 'Lacūnae:',
+      // The quotations by author (Claude's wording, 24 December 2026, for Jack's review), to the end of the Latin.
+      from: 'Quid exerceās', froms: { words: 'Verba et locūtiōnēs', lines: 'Locī auctōrum' }, author: 'Auctōrēs', which: 'Locī',
+      whiches: { rare: 'Rāriōrēs quoque', long: 'Longiōrēs quoque', child: 'Parvulīs tantum aptī' },
+      linesHelp: most => `Locī ex auctōribus collēctī: Anglicē legis quid dīcātur et quandō, deinde Latīnē memoriter dīcis. Fasciculus incipit ā locīs quī saepissimē ūsuī sunt, verbōrum ad summum ${most}. Auctōrēs quōs ēligis adduntur; sī nūllum ēlēgistī, omnēs adsunt. Prōgressus ā verbīs sēparātim servātur.`,
+      loading: 'Locī arcessuntur…', failed: 'Locī arcessī nōn potuērunt. Cōnexum īnspice.', retry: 'Iterum temptā', place: 'Locum īnspice'
     },
     en: {
       title: 'Flash cards', sub: 'English to Latin: say it aloud, then check.', langLabel: 'Language',
@@ -194,7 +200,11 @@
         + (unknown ? `; ${number(unknown)} not in the lexicon` : '')
         + (added ? `; ${one(added, 'list', 'lists')} added` : '')
         + (starred ? `; ${one(starred, 'favourite', 'favourites')} added` : '') + '.',
-      more: 'Other games:', clock: 'the clock, ', pictures: 'picture cards, ', gaps: 'Gaps to fill:'
+      more: 'Other games:', clock: 'the clock, ', pictures: 'picture cards, ', gaps: 'Gaps to fill:',
+      from: 'Practise', froms: { words: 'Words and phrases', lines: 'Quotations by author' }, author: 'Author', which: 'Lines',
+      whiches: { rare: 'Less common lines too', long: 'Long lines too', child: 'Only lines for small children' },
+      linesHelp: most => `Whole lines from the Quotations, not entries of the lexicon: the English, and when to say it; then the Latin, from memory. The deck starts as the lines most often of use, of ${most} words at most. The authors you choose add up; with none chosen, all are in. Progress is kept apart from the words’.`,
+      loading: 'Loading the quotations…', failed: 'The quotations could not be loaded. Check the connection.', retry: 'Try again', place: 'Open the quotation'
     }
   };
   let lang = 'en';   // on a first visit; Latin is a remembered choice (22 December 2026)
@@ -252,17 +262,64 @@
     if (!record || typeof record !== 'object' || !Number.isFinite(record.b) || !Number.isFinite(record.due)) return null;
     return { b: Math.max(-1, Math.min(TOP, Math.round(record.b))), due: Math.max(0, record.due), t: Number.isFinite(record.t) ? record.t : 0 };
   }
-  const progress = { cards: {}, at: 0 };
-  {
-    const kept = read(KEY.progress, {});
+  function readProgress(key) {
+    const kept = read(key, {}), found = { cards: {}, at: Number.isFinite(kept.at) ? kept.at : 0 };
     Object.entries(kept.cards && typeof kept.cards === 'object' ? kept.cards : {}).forEach(([id, record]) => {
-      if (sane(record)) progress.cards[id] = sane(record);
+      if (sane(record)) found.cards[id] = sane(record);
     });
-    progress.at = Number.isFinite(kept.at) ? kept.at : 0;
+    return found;
   }
+
+  // The quotations by author (Jack, 24 December 2026: "chartae exercitātiōnis per auctōrem …
+  // perplacent. Faciāmus haec"; how it is done is Claude's, for him to judge). The collected lines
+  // (loci/) are a deck apart from the records of the lexicon, never mixed into one round with them,
+  // and everything else is one: the round, the marks, the step back, and the spacing are the functions
+  // below, which know a card only by its id (cardOf) and its record in `progress`. The cards are a
+  // file of their own (assets/quotation-cards.js; scripts/loci_cards.py says which lines make one, and
+  // how the English cue is made), fetched when the deck is first wanted. Their progress has a key
+  // of its own, in the same form, so that nothing that reads the words' progress (the hub, Verbum deest,
+  // Praelēctiō, an older copy of this page) ever meets a card it does not know.
+  const store = { words: readProgress(KEY.progress), lines: readProgress(KEY.lines) };
+  const lineDeck = { on: false, authors: [], rare: false, long: false, child: false };
+  {
+    const kept = read(KEY.linesDeck, {});
+    ['on', 'rare', 'long', 'child'].forEach(name => { lineDeck[name] = kept[name] === true; });
+    if (Array.isArray(kept.authors)) lineDeck.authors = kept.authors.filter(id => typeof id === 'string');
+  }
+  let progress = lineDeck.on ? store.lines : store.words;
+  let lines = null, linesFailed = false;   // once fetched: {short, authors, cards, byId}
+  let fetching = null;
+  function fetchLines() {
+    if (lines) return Promise.resolve(true);
+    linesFailed = false;
+    fetching = fetching || new Promise(resolve => {
+      const script = document.createElement('script');
+      const settle = () => {
+        const found = window.lexiconQuotationCards;
+        fetching = null; script.remove();
+        if (found) {
+          lines = { short: found.short, authors: found.authors, cards: [], byId: new Map() };
+          found.authors.forEach(author => author.c.forEach(card => {
+            const id = `${author.i}:${card.i}`, first = card.l.split(' ');
+            const line = { ...card, i: id, by: author.i, author: card.a || author.n, head: fold(card.l).replace(/[^\p{L}]+/gu, ' ').trim(),
+              short: first.length > 6 ? first.slice(0, 5).join(' ').replace(/[,;:.]$/, '') + ' …' : card.l, href: `loci/${author.i}.html#${card.r}` };
+            lines.cards.push(line); lines.byId.set(id, line);
+          }));
+          lineDeck.authors = lineDeck.authors.filter(id => found.authors.some(author => author.i === id));
+        }
+        linesFailed = !lines;
+        resolve(!!lines);
+      };
+      script.onload = settle; script.onerror = settle;
+      script.src = 'assets/quotation-cards.js';
+      document.head.append(script);
+    });
+    return fetching;
+  }
+  const cardOf = id => (lineDeck.on ? lines && lines.byId.get(id) : byId.get(id)) || undefined;
   const rec = id => { const record = progress.cards[id]; return record && record.b >= 0 ? record : null; };
   const box = id => (rec(id) ? rec(id).b : -1);
-  const save = () => { progress.at = Date.now(); write(KEY.progress, progress); };
+  const save = () => { progress.at = Date.now(); write(progress === store.lines ? KEY.lines : KEY.progress, progress); };
 
   // Words I looked up: page.js records each entry opened, {id: when}.
   const seen = new Set(), favourites = new Set();
@@ -344,6 +401,53 @@
   }
   // The author's name as it is shown: English, but the plays of Plautus and Terence by their Latin titles.
   const sourceName = source => el('span', '', source.name, source.la ? 'la' : 'en');
+  // The choices of the quotations. Beside an author stands what he would give with the switches as they
+  // are; beside a switch that widens the deck, what it would add; beside the last, what it would leave.
+  const lineChosen = (card, by = {}) => { const d = { ...lineDeck, ...by };
+    return (!d.authors.length || d.authors.includes(card.by)) && (d.rare || !!card.u) && (d.long || !card.g) && (!d.child || !!card.k); };
+  const lineCount = by => (lines ? lines.cards.filter(card => lineChosen(card, by)).length : 0);
+  function lineButton(label, pressed, count, act) {
+    const button = el('button', '', [el('span', 'pt-name', label), ...(count === '' ? [] : [el('span', 'pt-n', count)])]);
+    button.type = 'button';
+    button.setAttribute('aria-pressed', String(pressed));
+    button.addEventListener('click', act);
+    return button;
+  }
+  function chooseLines(change) {
+    change();
+    progress = lineDeck.on ? store.lines : store.words;
+    write(KEY.linesDeck, lineDeck);
+    refresh();
+    if (lineDeck.on && !lines) wantLines();
+  }
+  function wantLines() {
+    const asked = fetchLines();
+    drawLobby();
+    return asked.then(() => {
+      if (!lineDeck.on) return;
+      // A round of quotations can be taken up only now that their cards are here.
+      const reopen = !!lines && !round.current && !round.done && restore();
+      drawDeck(); drawLobby();
+      if (reopen) openGame();
+    });
+  }
+  function drawLines() {
+    // The buttons are drawn afresh, so the one in use is found again by its place.
+    const held = document.activeElement, among = held && held.closest('#p-from, #p-author, #p-which'), place = among ? [...among.children].indexOf(held) : -1;
+    q('p-from').replaceChildren(...['words', 'lines'].map(id => lineButton(t('froms')[id], lineDeck.on === (id === 'lines'), '',
+      () => { if (lineDeck.on !== (id === 'lines')) chooseLines(() => { lineDeck.on = id === 'lines'; }); })));
+    q('p-words').hidden = lineDeck.on; q('p-lines').hidden = !lineDeck.on;
+    if (lineDeck.on) {
+      const authors = lines ? lines.authors : [], chosen = lineDeck.authors;
+      q('p-author').replaceChildren(...authors.map(author => lineButton(el('span', '', author.n, 'en'), chosen.includes(author.i), number(lineCount({ authors: [author.i] })),
+        () => chooseLines(() => { lineDeck.authors = chosen.includes(author.i) ? chosen.filter(id => id !== author.i) : authors.map(one => one.i).filter(id => id === author.i || chosen.includes(id)); }))));
+      q('p-which').replaceChildren(...['rare', 'long', 'child'].map(name => lineButton(t('whiches')[name], lineDeck[name],
+        name === 'child' ? number(lineCount({ child: true })) : `+${number(lineCount({ [name]: true }) - lineCount({ [name]: false }))}`,
+        () => chooseLines(() => { lineDeck[name] = !lineDeck[name]; }))));
+      q('p-lines-help').textContent = lines ? t('linesHelp')(lines.short) : '';
+    }
+    if (place >= 0 && among.children[place]) among.children[place].focus({ preventScroll: true });
+  }
   function drawToggles() {
     toggles = [];
     q('p-kind').replaceChildren(...KINDS.map(id => toggle('kind', id, t('kinds')[id])));
@@ -404,6 +508,15 @@
   // Each toggle shows how many cards it would give with the other groups as they are, so a count
   // beside "Cicero" is Cicero within the kind and the categories already chosen.
   function drawDeck() {
+    drawLines();
+    if (lineDeck.on) {
+      const authors = lines ? lines.authors.filter(author => lineDeck.authors.includes(author.i)).map(author => el('span', '', author.n, 'en')) : [];
+      const which = ['rare', 'long', 'child'].filter(name => lineDeck[name]);
+      pool = lines ? lines.cards.filter(card => lineChosen(card)) : [];
+      q('p-now').replaceChildren(...between([t('froms').lines, ...authors, ...which.map(name => t('whiches')[name])].map(piece => el('span', '', [piece])), ' · '));
+      q('p-clear').hidden = !(authors.length || which.length);
+      return;
+    }
     const tally = {}, mine = mineIds();
     GROUPS.forEach(group => { tally[group] = new Map(); });
     const keys = {
@@ -463,6 +576,16 @@
     q('p-meter-text').textContent = `${t('known')(known)} · ${t('learning')(learning)} · ${t('fresh')(pool.length - known - learning)}`;
     // The way in: a round left open is taken up again; else a new one, or an early one, or nothing.
     const going = !!round.current, start = q('p-start');
+    if (lineDeck.on && !lines) {      // on their way, or not to be had
+      q('p-count').textContent = '';
+      q('p-meter').hidden = true;
+      q('p-state').hidden = false; q('p-state').textContent = t(linesFailed ? 'failed' : 'loading');
+      start.hidden = !linesFailed; start.textContent = t('retry'); start.classList.add('pbtn-fill');
+      q('p-saved').textContent = saving ? t('saved') : t('notSaved');
+      polish(root);
+      return;
+    }
+    q('p-meter').hidden = false;
     q('p-state').textContent = going || state.more ? '' : state.text;
     q('p-state').hidden = going || state.more;
     start.textContent = going ? t('resume') : state.more ? t('start') : t('early');
@@ -506,11 +629,11 @@
       try { kept = JSON.parse(sessionStorage.getItem(KEY.round)); sessionStorage.removeItem(KEY.round); } catch {}
     }
     if (!kept || typeof kept !== 'object' || !Array.isArray(kept.queue)) return false;
-    const queue = kept.queue.map(id => byId.get(id)), current = kept.current ? byId.get(kept.current) : null;
+    const queue = kept.queue.map(cardOf), current = kept.current ? cardOf(kept.current) : null;
     const count = value => (Number.isFinite(value) && value >= 0 ? value : 0);
     if (queue.includes(undefined) || (kept.current && !current) || (!current && !kept.done)) return false;
-    const ids = list => (Array.isArray(list) ? list.filter(id => byId.has(id)) : []);
-    const undo = kept.undo && byId.has(kept.undo.id) ? { id: kept.undo.id, before: sane(kept.undo.before), got: count(kept.undo.got), again: count(kept.undo.again), missed: ids(kept.undo.missed) } : null;
+    const ids = list => (Array.isArray(list) ? list.filter(cardOf) : []);
+    const undo = kept.undo && cardOf(kept.undo.id) ? { id: kept.undo.id, before: sane(kept.undo.before), got: count(kept.undo.got), again: count(kept.undo.again), missed: ids(kept.undo.missed) } : null;
     round = { queue, current, shown: !!kept.shown && !!current, done: !current, got: count(kept.got), again: count(kept.again), missed: ids(kept.missed),
       size: Math.max(count(kept.size), queue.length + (current ? 1 : 0)), last: String(kept.last || ''), undo };
     const reopen = !!kept.open && age <= ROUND_REOPENS;
@@ -561,6 +684,7 @@
     if (!round.current || round.shown) return;
     round.shown = true;
     drawCard(); keep();
+    if (round.current.g && lineDeck.on) q('g-back').scrollIntoView({ block: 'nearest' });   // a long line would open under the edge of the screen
     q('g-got').focus({ preventScroll: true });
   }
   function mark(got) {
@@ -585,7 +709,7 @@
     if (step.before) progress.cards[step.id] = step.before; else delete progress.cards[step.id];
     save();
     if (round.current) round.queue.unshift(round.current);
-    round.current = byId.get(step.id); round.shown = true; round.done = false;
+    round.current = cardOf(step.id); round.shown = true; round.done = false;
     round.got = step.got; round.again = step.again; round.missed = step.missed; round.last = step.id; round.undo = null;
     drawCard(); keep();
     q('g-got').focus({ preventScroll: true });
@@ -595,7 +719,8 @@
   function drawCard() {
     const card = round.current, record = card ? rec(card.i) : null;
     const position = round.size - round.queue.length;
-    q('g-deck').replaceChildren(...[...q('p-now').childNodes].map(node => node.cloneNode(true)));
+    // The bar is narrow: of quotations by a chosen author it names the author, not the kind of deck.
+    q('g-deck').replaceChildren(...[...q('p-now').childNodes].slice(lineDeck.on && lineDeck.authors.length ? 2 : 0).map(node => node.cloneNode(true)));
     q('g-pos').textContent = round.done ? '' : `${position} / ${round.size}`;
     q('g-bar').style.width = (100 * (round.done ? round.size : position - 1) / (round.size || 1)) + '%';
     q('g-undo').disabled = !round.undo;
@@ -610,7 +735,16 @@
     q('g-marks').hidden = !card || !round.shown;
     q('g-done').hidden = !round.done;
     q('g-keys').hidden = round.done;
-    if (card) {
+    q('g-cue').classList.toggle('line', lineDeck.on);
+    if (card && lineDeck.on) {
+      // A quotation: what the line says, whose it is, and when to say it. All of it is English; the
+      // builder has seen to it that no word of the Latin is there.
+      q('g-cue').textContent = `“${card.e}”`;
+      q('g-more').textContent = card.author; q('g-more').hidden = false;
+      q('g-gloss').textContent = card.w || ''; q('g-gloss').hidden = !card.w;
+      q('g-context').hidden = true;
+      if (round.shown) drawLineBack(card); else q('g-stage').scrollTop = 0;
+    } else if (card) {
       q('g-cue').replaceChildren(card.e, ...(card.p ? [' ', el('span', 'pos', card.p)] : []));
       // What the cue alone leaves open (Jack, 15 November 2026: "in turn" is not enough to know
       // which word is wanted): the headword's other English names, the Latin word's own gloss
@@ -633,7 +767,7 @@
       // Between rounds: what the round came to, what is waiting, and when the next card comes back.
       // With them, the words marked Again, to be looked at once more (Claude's addition, 14 November 2026).
       const state = standing();
-      const missed = round.missed.length ? [' ', el('span', 'pgame-missed', [`«${t('again')}»: `, el('span', '', round.missed.map(id => byId.get(id).head).join(', '), 'la')])] : [];
+      const missed = round.missed.length ? [' ', el('span', 'pgame-missed', [`«${t('again')}»: `, el('span', '', round.missed.map(id => cardOf(id).short || cardOf(id).head).join(lineDeck.on ? ' · ' : ', '), 'la')])] : [];
       q('g-end').replaceChildren(el('span', 'pgame-tally', t('done')(round.got, round.again)), ' ', state.text, ...missed);
       q('g-next').hidden = !state.more; q('g-early').hidden = !state.early;
     }
@@ -645,6 +779,15 @@
     const chosen = deck.src.map(id => sourceNumber.get(id));
     return (card.q || []).find(row => (row[3] || []).some(n => chosen.includes(n))) || (card.q || [])[0];
   }
+  // The back of a quotation: the line, its place, and the way to it in its collection, from which
+  // src/page.js leads back to the round.
+  function drawLineBack(card) {
+    q('g-la').replaceChildren(el('b', '', card.l)); q('g-la').classList.add('long'); q('g-la').classList.toggle('whole', !!card.g);
+    q('g-origin').replaceChildren(el('span', '', card.c, /[āēīōūȳ]/i.test(card.c) ? 'la' : 'en'));
+    q('g-also').hidden = true; q('g-ex').hidden = true;
+    q('g-entry').href = card.href; q('g-entry').textContent = t('place');
+    q('g-verdict').replaceChildren();
+  }
   function drawBack(card) {
     const period = card.r || 0, ours = period === data.periods.indexOf('ours');
     // A form of our own carries the asterisk of an unattested form, and the line under it says so
@@ -653,7 +796,7 @@
     star.title = t('periods')[period];
     q('g-la').replaceChildren(...(ours ? [star] : []), el('b', '', card.head), card.l.slice(card.head.length));
     // A phrase is not set as large as a single word.
-    q('g-la').classList.toggle('long', card.head.includes(' '));
+    q('g-la').classList.toggle('long', card.head.includes(' ')); q('g-la').classList.remove('whole');
     // Where the answer comes from: its period, and the first places it is cited from.
     q('g-origin').replaceChildren(el('span', 'pgame-period', t('periods')[period]), ...(card.v ? [' · ', el('span', '', card.v.join('; '), 'en')] : []));
     // The record's other words, for the reader who said one of them (the coordinating session's idea).
@@ -665,7 +808,7 @@
       q('g-ex-la').textContent = example[0];
       q('g-ex-en').replaceChildren(el('span', '', example[1], 'en'), ' ', example[2] ? el('span', 'src', example[2], 'en') : el('span', 'src composed', t('composed')));
     }
-    q('g-entry').href = `c/${card.i}.html`;
+    q('g-entry').href = `c/${card.i}.html`; q('g-entry').textContent = t('entry');
     // Beside the way to the entry, the flag (review.js; Jack, 15 November 2026: most problems
     // are noticed while practising). It touches neither the round nor the step back. The editor's
     // "looks right" is not here: he reviews in a private page of his own.
@@ -699,7 +842,7 @@
     drawLobby();
   }
 
-  q('p-start').addEventListener('click', () => start(!round.current && !standing().more));
+  q('p-start').addEventListener('click', () => (lineDeck.on && !lines) ? wantLines() : start(!round.current && !standing().more));
   q('g-close').addEventListener('click', closeGame);
   q('g-exit').addEventListener('click', closeGame);
   game.addEventListener('close', closeGame);   // Escape closes a dialog by itself
@@ -711,7 +854,10 @@
   q('g-early').addEventListener('click', () => { newRound(true); if (round.current) openGame(); else closeGame(); });
   // A tap on the card itself shows its answer.
   q('g-card').addEventListener('click', event => { if (!event.target.closest('a')) reveal(); });
-  q('p-clear').addEventListener('click', () => { deck.part = []; deck.cat = []; deck.src = []; deck.mine = []; write(KEY.deck, deck); refresh(); });
+  q('p-clear').addEventListener('click', () => {
+    if (lineDeck.on) { chooseLines(() => { lineDeck.authors = []; lineDeck.rare = lineDeck.long = lineDeck.child = false; }); return; }
+    deck.part = []; deck.cat = []; deck.src = []; deck.mine = []; write(KEY.deck, deck); refresh();
+  });
   document.addEventListener('keydown', event => {
     // Not while the flag's box is open over the round: its keys are its own.
     if (!game.open || event.metaKey || event.ctrlKey || event.altKey || document.querySelector('.flagsheet[open]') || event.target.closest('input, textarea')) return;
@@ -749,7 +895,8 @@
 
   // Backup ---------------------------------------------------------------------------------------------
   q('p-export').addEventListener('click', () => {
-    q('p-export-text').value = JSON.stringify({ cards: progress.cards, at: progress.at, lists: lists.map(({ name, items }) => ({ name, items })), favourites: read(KEY.favourites, {}) });
+    q('p-export-text').value = JSON.stringify({ cards: store.words.cards, at: store.words.at,
+      ...(Object.keys(store.lines.cards).length ? { quotations: { cards: store.lines.cards, at: store.lines.at } } : {}), lists: lists.map(({ name, items }) => ({ name, items })), favourites: read(KEY.favourites, {}) });
     q('p-export-box').hidden = false;
     q('p-export-text').select();
   });
@@ -761,20 +908,28 @@
   });
   // Import takes this page's own export and the record of the drill in Jack's hub, whose word cards
   // are "v:<record id>" (its sentence cards, and words the lexicon no longer has, are left out).
-  // Where both copies have a card, the later answer wins.
+  // Where both copies have a card, the later answer wins. The quotations' progress stands apart in
+  // the export (`quotations`), where the hub and an older copy of this page do not look; an id of theirs is
+  // known by its form, since their cards may not have been fetched.
   q('p-import').addEventListener('click', () => {
     const status = q('p-import-status');
     const say = text => { status.textContent = text; polish(status); };
     let incoming;
     try { incoming = JSON.parse(q('p-import-text').value); } catch { incoming = null; }
     if (!incoming || typeof incoming !== 'object' || !incoming.cards || typeof incoming.cards !== 'object') { say(t('importBad')); return; }
-    const newer = (Number.isFinite(incoming.at) ? incoming.at : 0) > progress.at;
     let taken = 0, older = 0, unknown = 0;
-    Object.entries(incoming.cards).forEach(([key, value]) => {
-      const id = key.startsWith('v:') ? key.slice(2) : key, record = sane(value), mine = progress.cards[id];
-      if (!record || !byId.has(id)) { unknown++; return; }
-      if (!mine || record.t > mine.t || (!record.t && !mine.t && newer)) { progress.cards[id] = record; taken++; } else older++;
-    });
+    const take = (from, into, key, idOf, known) => {
+      const newer = (Number.isFinite(from.at) ? from.at : 0) > into.at, before = taken;
+      Object.entries(from.cards).forEach(([name, value]) => {
+        const id = idOf(name), record = sane(value), mine = into.cards[id];
+        if (!record || !known(id)) { unknown++; return; }
+        if (!mine || record.t > mine.t || (!record.t && !mine.t && newer)) { into.cards[id] = record; taken++; } else older++;
+      });
+      if (taken > before) { into.at = Date.now(); write(key, into); }
+    };
+    take(incoming, store.words, KEY.progress, name => (name.startsWith('v:') ? name.slice(2) : name), id => byId.has(id));
+    const quoted = incoming.quotations;
+    if (quoted && quoted.cards && typeof quoted.cards === 'object') take(quoted, store.lines, KEY.lines, name => name, id => /^[a-z0-9-]+:[0-9a-f]{10}$/.test(id));
     let added = 0;
     (Array.isArray(incoming.lists) ? incoming.lists : []).forEach(list => {
       if (!list || typeof list.name !== 'string' || !Array.isArray(list.items)) return;
@@ -790,7 +945,6 @@
       kept[address] = { t: value.t, en: String(value.en || ''), la: String(value.la || '') }; starred++;
     });
     if (starred) { write(KEY.favourites, kept); readSeen(); }
-    if (taken) save();
     if (added) { saveLists(); drawMine(); }
     if (taken || added || starred) { q('p-import-text').value = ''; refresh(); }
     say(t('importDone')(taken, older, unknown, added, starred));
@@ -826,8 +980,9 @@
   }));
   q('p-lang').hidden = false;
 
-  const reopen = restore();
+  const reopen = !lineDeck.on && restore();
   root.hidden = false;
   applyLanguage();
   if (reopen) openGame();
+  if (lineDeck.on) wantLines();
 })();

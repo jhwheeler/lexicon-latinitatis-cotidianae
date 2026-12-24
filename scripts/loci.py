@@ -8,12 +8,14 @@ docs/data-format.md, and what the section is for in AGENTS.md, "Quotations (Loc�
 
 scripts/build.py imports this module and calls, in order, load (reads and checks the files, before
 anything else is read, so that a slip is reported at once), connect (finds the entries that quote a
-row), and pages. What these need of the builder they are given as `b`, the builder's own names.
+row), occurrences (finds the words of the rows), then word_section for each Latin word's page, pages,
+and search_script (what the search across all the quotations reads). What these need of the builder they are given as `b`, the builder's own names.
 """
 from html import escape
 import json
 import re
 from pathlib import Path
+from urllib.parse import quote
 
 # Each collection's name in English, and the abbreviation its author is cited by. The abbreviation
 # gives the author's tag, by the builder's own table of sources (PRACTICE_SOURCES), so that a quotation
@@ -493,6 +495,117 @@ def record_link(site, record, *where):
     return f' <a class="lq-from" href="../loci/{row["slug"]}.html#{row["id"]}">Quotations: {escape(COLLECTIONS[row["slug"]][0])}</a>'
 
 
+# The words of the rows ----------------------------------------------------------------------------
+# One reading of the rows' words, by the linker (FormIndex.resolve), serves three things, so that they
+# cannot disagree: the links of a quotation's words, the quotations on a Latin word's page, and the
+# search across all the quotations.
+
+WORD_FIRST = 5          # a word's quotations that show on its page
+WORD_MOST = 10          # those the page has at all, the rest of them folded; beyond, a link to the search
+
+
+def _usable(row):
+    """The order of a search and of a word's page: the lines most often of use, then the shorter."""
+    return -row['rate'], len(row['latin'].replace('*', '')), row['order']
+
+
+def occurrences(quotations, site, b):
+    """Draw the Latin of every row, its words linked, and keep what the links say: row['heads'], the words
+    it has; quotations['by_word'], {head: its rows, the most usable first}; quotations['forms'], {head:
+    the forms of it that stand in the rows, as written}; and quotations['resolved'], how many words of
+    the rows were linked, and how many there are."""
+    links = b.Links(site, 'concept')         # the pages of the quotations stand one folder down, as the entries' do
+    by_word, forms, counts = {}, {}, [0, 0]
+    for row in every_row(quotations):
+        heads = row['heads'] = set()
+
+        def write(text):
+            for piece, state, head in b.latin_words(text, site['forms']):
+                counts[1] += bool(state)
+                if state == 'linked':
+                    counts[0] += 1
+                    heads.add(head)
+                    forms.setdefault(head, set()).add(piece)
+            return links.text(text)
+        row['la'] = inline(row['latin'], True, write)
+        row['la_plain'] = inline(row['latin'], True)
+        for head in heads:
+            by_word.setdefault(head, []).append(row)
+    quotations['by_word'] = {head: sorted(rows, key=_usable) for head, rows in by_word.items()}
+    quotations['forms'], quotations['resolved'] = forms, tuple(counts)
+
+
+def _cite(row):
+    """A row's citation with its author, leading to its place in its collection."""
+    language = ' lang="la"' if _MACRON.search(row['authority']) else ''
+    return f'<a class="lq-cite" href="../loci/{row["slug"]}.html#{row["id"]}"{language}>{escape(row["authority"])}</a>'
+
+
+def word_section(head, site):
+    """The quotations that have a word, in any of its forms, for its page: exactly the rows whose words
+    lead to that page. The Latin is not linked here, for the pages' weight."""
+    quotations = site.get('quotations', {})
+    rows = quotations.get('by_word', {}).get(head)
+    if not rows:
+        return ''
+    items = [f'<li><p class="la" lang="la">{row["la_plain"]}</p>'
+             f'<p class="lq-src">{_cite(row)}</p>'
+             + (f'<p class="lq-use">{inline(row["use"])}</p>' if row['use'] else '') + '</li>' for row in rows[:WORD_MOST]]
+    # One line is not worth folding away.
+    first = WORD_FIRST if len(items) > WORD_FIRST + 1 else len(items)
+    folded = (f'<details class="lq-rest"><summary>{len(items) - first} more</summary><ul>{"".join(items[first:])}</ul></details>'
+              if len(items) > first else '')
+    every = (f'<p class="lq-all"><a href="../loci.html?q={quote(head.rstrip(".!?"))}&amp;w={site["words"][head]["slug"]}">All {len(rows):,} quotations ›</a></p>'
+             if len(rows) > len(items) else '')
+    return ('<section class="sec lq-word" aria-labelledby="quotations-h"><div class="sec-head"><h2 id="quotations-h">Quotations</h2></div>'
+            f'<ul>{"".join(items[:first])}</ul>{folded}{every}</section>')
+
+
+def _packed(html):
+    """HTML for the search's data: the commonest tags as one sign each, which src/quotations.js turns
+    back; quotation marks need no escape in text."""
+    html = html.replace('{', '&#123;').replace('}', '&#125;').replace('&#x27;', "'").replace('&quot;', '"')
+    return html.replace('<em lang="la">', '{').replace('</em>', '}')
+
+
+def _id_from(text, b):
+    return re.sub(r'[^a-z0-9]+', '-', b.fold(text)).strip('-')
+
+
+def search_script(quotations, site, b):
+    """assets/quotations-data.js, for src/quotations.js: the rows and the words that have some. The rows
+    stand in the reading order, a column of them to a string with a line to each, which packs best: the id
+    (nothing where the citation gives it, "+" where the author and the citation do), the citation without
+    its collection's author ("=" before one that is whole), the Latin, and the note; `marks` is a digit to
+    each, its rate, and 4 more for small children. A word is its head, the slug of its page (where the head
+    does not give it), the forms of it in the rows as they are written (its own spelling understood; "-"
+    where that is not one), and its stems by their class of endings, so that a form that stands in no row
+    (ambulāre) finds the word too."""
+    index = site['forms']
+    ids, cites, latin, notes, marks = [], [], [], [], []
+    for row in every_row(quotations):
+        author = COLLECTIONS[row['slug']][1] + ' '
+        whole = not row['authority'].startswith(author)
+        cite = row['authority'].removeprefix(author)
+        ids.append('' if row['id'] == _id_from(cite, b) else '+' if not whole and row['id'] == _id_from(author + cite, b) else row['id'])
+        cites.append('=' * whole + cite)
+        latin.append(_packed(row['la_plain']))
+        notes.append(_packed(inline(row['use'])))
+        marks.append(str(row['rate'] + 4 * row['child']))
+    line = lambda cells: '\n'.join(cell.replace('\n', ' ') for cell in cells)
+    words, classes = [], set()
+    for head in sorted(quotations['by_word']):
+        slug, own, bare = site['words'][head]['slug'], quotations['forms'][head], head.rstrip('.!?')
+        stems = sorted(index.paradigm.get(head, ()))
+        classes |= {cls for cls, _ in stems}
+        words.append('|'.join((head, '' if slug == b.fold(head) else slug, ' '.join(sorted(own - {bare}) + ([] if bare in own else ['-'])),
+                               ' '.join(f'{cls} {b.uv_fold(stem)}' for cls, stem in stems))))
+    data = {'collections': [[slug, COLLECTIONS[slug][1], collection['rows']] for slug, collection in quotations['collections'].items()],
+            'ids': line(ids), 'cites': line(cites), 'latin': line(latin), 'notes': line(notes), 'marks': ''.join(marks), 'words': '\n'.join(words),
+            'endings': {cls: ' '.join(sorted({b.uv_fold(ending) for ending in b._LINK_ENDINGS[cls]})) for cls in sorted(classes)}}
+    return 'window.quotationsData = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n'
+
+
 # The pages -----------------------------------------------------------------------------------------
 # The English of these pages is Claude's wording, for Jack's review, but for the names of the groups and
 # the occasions and the notes, which come with the data.
@@ -501,12 +614,9 @@ CHILD_MARK = '<span class="lq-child" title="Natural to say to or with a small ch
 
 
 def _draw_rows(quotations, site, b):
-    """The parts of each row that every page shows alike. The pages all stand in loci/, so the links of
-    a row are the same on each, and its words are looked up once."""
-    links, records = b.Links(site, 'concept'), site['records']
+    """What stands under each row, alike on every page; its Latin is drawn by occurrences."""
+    records = site['records']
     for row in every_row(quotations):
-        row['la'] = inline(row['latin'], True, links.text)
-        row['la_plain'] = inline(row['latin'], True)
         lines = [f'<p class="lq-use">{inline(row["use"])}</p>'] if row['use'] else []
         lines += [f'<p class="lq-more"><span class="lab">{escape(name)}</span> {inline(text)}</p>' for name, text in row['more']]
         if row['records']:
@@ -624,14 +734,23 @@ def _index_page(quotations, occasions, b):
         listed = ('<div class="rubric"><h2 id="by-occasion">By occasion</h2></div><ol class="toc">' + ''.join(
             line(f'loci/occasion-{key}.html', quotations['occasions'][key]['english'], f'<span lang="la">{escape(quotations["occasions"][key]["latin"])}</span>', len(rows))
             for key, rows in occasions.items()) + '</ol>')
+    # The search across all the quotations (src/quotations.js), hidden without scripts. Its words are Claude's.
+    tools = ('<form class="lq-tools" id="lq-search" role="search" action="loci.html" aria-label="All the quotations"><p class="lq-field">'
+             '<input id="lq-q" type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder="Search all the quotations" '
+             'aria-label="Search all the quotations"><button type="button" class="clear" id="lq-clear">Clear</button></p><p class="lq-row" id="lq-row" hidden>'
+             '<button type="button" class="lq-switch" id="lq-child" aria-pressed="false">Only lines for small children</button>'
+             '<span class="lq-count" id="lq-count" role="status" aria-live="polite"></span></p></form>'
+             '<section id="lq-found" aria-label="Quotations found" hidden><ul class="lqs" id="lq-list"></ul>'
+             '<p class="lq-none" id="lq-none" hidden>No quotation has that.</p>'
+             '<button type="button" class="more-results" id="lq-more" hidden></button></section>')
     body = ('<div class="quotations-index"><h1 class="page-title">Quotations</h1><p class="lq-title"><span lang="la">Locī</span></p>'
             f'<p class="lead">{quotations["total"]:,} lines from Latin authors, from Plautus to Comenius, chosen because they can be said in everyday life. '
             'Each has its place and a note on its use; ✓ marks what is natural to say to or with a small child.</p>'
-            + ('<p class="page-contents"><a href="#by-author">By author</a><a href="#by-occasion">By occasion</a></p>' if occasions else '')
-            + f'<div class="rubric"><h2 id="by-author">By author</h2></div>{authors}{listed}</div>')
+            + tools + '<div id="lq-index">' + ('<p class="page-contents"><a href="#by-author">By author</a><a href="#by-occasion">By occasion</a></p>' if occasions else '')
+            + f'<div class="rubric"><h2 id="by-author">By author</h2></div>{authors}{listed}</div></div>')
     return b.page_shell(f'Quotations for everyday life · {b.SITE_NAME}',
                         f'{quotations["total"]:,} lines from Latin authors, from Plautus to Comenius, to say in everyday life, by author and by occasion.',
-                        'loci.html', '', body, current='quotations')
+                        'loci.html', '', body, scripts=('quotations',), current='quotations')
 
 
 def paths(quotations):

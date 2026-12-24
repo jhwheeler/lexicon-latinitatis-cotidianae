@@ -827,7 +827,7 @@ html:not(.js) .lq-tools { display:none; }
 .lq p { margin:0; }
 .lq .la { font-size:1.28rem; line-height:1.4; }
 .lq-src { display:flex; flex-wrap:wrap; align-items:center; column-gap:14px; }
-.lq-cite { display:inline-flex; align-items:center; min-height:44px; margin:-6px 0; color:var(--rubric); font-variant-caps:small-caps; letter-spacing:.04em; text-decoration:none; }
+.lq-cite { display:inline-flex; align-items:center; min-height:44px; margin:-6px 0; padding:6px 0; color:var(--rubric); font-variant-caps:small-caps; letter-spacing:.04em; text-decoration:none; }
 .lq-cite:hover, .lq-cite:focus-visible { text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.25em; }
 .lq-child { color:var(--muted); font:400 .92rem/1.3 var(--sans); }
 .lq-use { color:var(--soft); }
@@ -848,6 +848,27 @@ html:not(.js) .lq-tools { display:none; }
 .lq-table th { color:var(--rubric); font-weight:400; font-variant-caps:small-caps; }
 .quotations.narrowed .lq-prose { display:none; }
 /* From a quotation in an entry to the same line among the quotations: as quiet as the source it follows. */
+/* The search across all of them (loci.html), hidden without scripts as a page's filter is. */
+#lq-search { margin-top:8px; border-top:0; }
+.lq-row[hidden] { display:none; }
+.lq mark a, .lq a mark { color:inherit; }
+/* A word's quotations, on its page: smaller than on their own pages. */
+.lq-word ul { margin:0; padding:0; list-style:none; }
+.lq-word li { padding:8px 0 9px; }
+.lq-word p { margin:0; }
+.lq-word .la { font-size:1.15em; font-style:italic; line-height:1.4; }
+.lq-word .lq-use { font-size:.98em; }
+.lq-rest > summary { display:flex; align-items:center; min-height:44px; color:var(--muted); font:400 1rem var(--sans); cursor:pointer; text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.25em; list-style:none; }
+.lq-rest > summary::-webkit-details-marker { display:none; }
+.lq-all { margin:0; }
+.lq-all a { display:inline-flex; align-items:center; min-height:44px; color:var(--ink); font:400 1rem var(--sans); text-decoration-color:var(--accent); text-underline-offset:.25em; }
+/* The best three under the front page's results. */
+.lq-shelf { margin:0 0 24px; }
+.lq-shelf ul { margin:0; padding:0; list-style:none; }
+.lq-card { display:block; min-height:44px; padding:9px 0 8px; border-bottom:1px solid var(--hair); color:var(--ink); text-decoration:none; overflow-wrap:anywhere; }
+.lq-card .la { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; font-size:1.1rem; line-height:1.35; }
+.lq-card .lq-cite { display:inline; min-height:0; margin:0; padding:0; font-size:.95rem; }
+.lq-card:hover .lq-cite { text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.25em; }
 .lq-from { display:inline-block; color:var(--muted); font:400 .92rem/1.4 var(--sans); text-decoration-color:var(--hair); }
 .lq-from:hover { color:var(--ink); text-decoration-color:var(--accent); }
 

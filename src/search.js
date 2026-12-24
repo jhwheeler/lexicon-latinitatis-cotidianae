@@ -181,6 +181,7 @@
           });
         });
         resolve(data);
+        document.dispatchEvent(new Event('lexicon-data'));     // src/quotations.js loads its own after it
       };
       script.onerror = reject;
       document.head.append(script);
@@ -556,7 +557,10 @@
     more.hidden = !left;
     more.textContent = left ? `Show ${Math.min(PAGE, left)} more · ${left.toLocaleString("en")} not shown` : '';
     window.lexiconDisplay?.render(list);
+    tell(current.text);
   }
+  // The quotations under the results (src/quotations.js) hear what was searched for, or that nothing is.
+  function tell(text) { document.dispatchEvent(new CustomEvent('lexicon-results', { detail: scope ? '' : text })); }
 
   const inScope = item => !scope || item.k === scope || (item.x || []).includes(scope);
   // An item as a result: found by a name, or offered, with its answer first.
@@ -701,7 +705,7 @@
     remember(typed);
     if (!squeeze(fold(typed))) {
       rendered = null; current = null; drawn = 0; more.hidden = true; busy(false); show(false); list.replaceChildren();
-      say(resting); empty.style.display = 'none'; delete results.dataset.for;
+      say(resting); empty.style.display = 'none'; delete results.dataset.for; tell('');
       return;
     }
     if (!data) {
@@ -752,7 +756,7 @@
       } else says = entries(0);
     }
     const cards = cardsOf(matching);
-    current = { cards, firstInside: inside ? cards.findIndex(card => !card.items[0].whole) : -1, inside, close, typed, marks: marks.filter(mark => mark.length > 1 || marks.length === 1) }; drawn = 0;
+    current = { cards, firstInside: inside ? cards.findIndex(card => !card.items[0].whole) : -1, inside, close, typed, text, marks: marks.filter(mark => mark.length > 1 || marks.length === 1) }; drawn = 0;
     list.replaceChildren();
     draw();
     show(true);

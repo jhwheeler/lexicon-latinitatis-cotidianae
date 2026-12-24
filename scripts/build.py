@@ -3037,6 +3037,7 @@ def render_word_page(head, info, site):
     if examples:
         parts.append('<section class="sec" aria-labelledby="ex-h"><div class="sec-head"><h2 id="ex-h">Examples</h2></div>'
                      '<ul class="ex">' + ''.join(examples) + '</ul></section>')
+    parts.append(loci.word_section(head, site))
     lookup = re.sub(r'[^a-z]', '', fold(head))
     latinitium = latinitium_url(head, site.get('latinitium', {}))
     parts.append(f'<footer class="c-sources"><p><span class="sc">Dictionaries</span>'
@@ -4806,6 +4807,7 @@ def build_site(root=ROOT):
     builder = SimpleNamespace(**globals())
     site['quotations'] = quotations
     loci.connect(quotations, site['records'], builder)
+    loci.occurrences(quotations, site, builder)      # the words of the quotations: the word pages below read them too
     LINK_TOTALS.update(link_totals(site))
     outputs = {'index.html': render_index(root, site)}
     # What is quick to check is checked next, so that a slip in a small file (a gap game, a picture
@@ -4848,6 +4850,8 @@ def build_site(root=ROOT):
     for game in games:
         outputs[game['file']] = gap_game_page(root, game, games)
     outputs['assets/loci.js'] = (root / 'src/loci.js').read_text(encoding='utf-8')
+    outputs['assets/quotations.js'] = (root / 'src/quotations.js').read_text(encoding='utf-8')
+    outputs['assets/quotations-data.js'] = loci.search_script(quotations, site, builder)
     outputs['assets/practice.js'] = (root / 'src/practice.js').read_text(encoding='utf-8')
     picture_data = json.loads(chartae[chartae.index('{'):chartae.rindex('}') + 1])
     outputs['chartae.html'] = fill(root / 'src/chartae.html', {

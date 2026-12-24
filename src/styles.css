@@ -175,6 +175,7 @@ html:not(.js) .try { display:none; }
   .front .gtile-gap { font-size:1.2rem; }
   .front .gtile-body { padding:10px 14px 11px; }
 }
+.shelf-line { margin:8px 0 2px; color:var(--soft); font:400 1.05rem/1.4 var(--sans); }
 .topics { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); column-gap:20px; margin:0; padding:0; list-style:none; }
 @media (min-width:700px) { .topics { grid-template-columns:repeat(4, minmax(0, 1fr)); column-gap:32px; } }
 .topics a { display:flex; align-items:center; min-height:46px; border-bottom:1px solid var(--hair); color:var(--ink); font:400 1.12rem/1.3 var(--serif); text-decoration:none; }

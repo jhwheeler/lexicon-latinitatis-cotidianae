@@ -12,8 +12,9 @@
   html { scroll-padding-bottom:72px; }
   /* Room for the bar under the last line of every page. */
   body { padding-bottom:calc(59px + env(safe-area-inset-bottom, 0px)); }
-  html .site-nav.site-nav { position:fixed; inset:auto 0 0; z-index:30; display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); width:auto; max-width:none; margin:0; padding:0 env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px); background:var(--paper); border-top:1px solid var(--rule); }
-  .site-nav a { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; min-height:58px; font-size:.875rem; line-height:1.15; -webkit-tap-highlight-color:transparent; }
+  html .site-nav.site-nav { position:fixed; inset:auto 0 0; z-index:30; display:grid; grid-auto-flow:column; grid-auto-columns:minmax(max-content, 1fr); width:auto; max-width:none; margin:0; padding:0 env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px); background:var(--paper); border-top:1px solid var(--rule); }
+  /* Five buttons of one width, unless a word needs more: at 320px “Quotations” is as wide as a fifth of the screen. */
+  .site-nav a { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; min-height:58px; padding:0 4px; font-size:.875rem; line-height:1.15; -webkit-tap-highlight-color:transparent; }
   .site-nav a.wide { display:none; }
   .site-nav a:focus-visible { outline-offset:-3px; }
   /* Not while the keyboard is up, and not in a round: the round's buttons stand where it would. */

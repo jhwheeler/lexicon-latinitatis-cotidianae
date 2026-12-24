@@ -274,8 +274,10 @@ def app_head(up):
 
 # The navigation (Jack, 22 December 2026: "the 4 buttons on the bottom for the navigation. That's very
 # useful"): on every page, one list of plain links, which src/nav.css sets as a bar at the bottom of a
-# phone's screen and as a row under the header from 700px up; A–Z and Quotations, which have no glyph,
-# are in the row only, and on a phone they stand at the top of the topics page.
+# phone's screen and as a row under the header from 700px up; A–Z, which has no glyph, is in the row
+# only, and on a phone it stands at the top of the topics page. Quotations has been in the bar, as its
+# fifth button, since 24 December 2026 (Jack, on his phone: "Haud facile invenītur haec pāgina"; until
+# then it was in the row only, and a phone had one line for it under the topics).
 def _glyph(paths):
     return f'<svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22">{paths}</svg>'
 
@@ -284,7 +286,7 @@ NAV = (
     ('search', 'Search', 'index.html', _glyph('<circle cx="9.5" cy="9.5" r="6"/><line x1="14" y1="14" x2="19.5" y2="19.5"/>')),
     ('topics', 'Topics', 'topics.html', _glyph('<line x1="3" y1="6" x2="19" y2="6"/><line x1="3" y1="11" x2="19" y2="11"/><line x1="3" y1="16" x2="13" y2="16"/>')),
     ('az', 'A–Z', 'words.html', ''),
-    ('quotations', 'Quotations', 'loci.html', ''),
+    ('quotations', 'Quotations', 'loci.html', _glyph('<path d="M9.5 10.5H5.5V6.5H9.5V12c0 2.3-1.3 3.8-3.8 4.5"/><path d="M17 10.5H13V6.5H17V12c0 2.3-1.3 3.8-3.8 4.5"/>')),
     ('play', 'Play', 'games.html', _glyph('<rect x="3" y="4" width="16" height="14" rx="2"/><path d="M9.5 8 L14 11 L9.5 14 Z"/>')),
     ('about', 'About', 'index.html#about', _glyph('<circle cx="11" cy="11" r="8"/><line x1="11" y1="10" x2="11" y2="15.5"/><circle cx="11" cy="7" r="0.6"/>')),
 )
@@ -3318,8 +3320,19 @@ def try_line():
 
 
 def quotations_line(site):
-    """The way in to the quotations on the front page and the page of topics (Claude's wording, for Jack's review)."""
+    """The way in to the quotations on the page of topics (Claude's wording, for Jack's review)."""
     return (f'<a href="loci.html">Quotations</a>: {site["quotations"]["total"]:,} lines from Latin authors, from Plautus to Comenius, to say in everyday life.')
+
+
+def quotations_shelf(site):
+    """The quotations on the front page: a rubric of their own under the topics, what they are in one
+    line, and the two ways of reading them (24 December 2026; until then one grey line under the A–Z
+    lists, which Jack did not find). No box: a box means a game. The wording is Claude's, for his review."""
+    return ('<div class="rubric" id="quotations"><h2 id="quotations-title">Quotations</h2>'
+            f'<a href="loci.html">All {site["quotations"]["total"]:,} ›</a></div>'
+            '<p class="shelf-line">Lines from Latin authors, from Plautus to Comenius, to say in everyday life.</p>'
+            '<ul class="topics" aria-labelledby="quotations-title"><li><a href="loci.html#by-author">By author</a></li>'
+            '<li><a href="loci.html#by-occasion">By occasion</a></li></ul>')
 
 
 def render_topics_page(site):
@@ -4112,7 +4125,7 @@ def render_index(root, site):
     total = len(site['records']) + len(site['legacy'])
     replacements = {'theme': THEME_INIT, 'app': app_head(''), 'legacy': redirect, 'settings': SETTINGS, 'footer_links': footer_links('', '#about', False),
                     'nav': site_nav('', 'search'), 'try': try_line(), 'tiles': game_tiles(root),
-                    'games_count': str(len(games)), 'quotations': quotations_line(site), 'topics': topics, 'topics_count': str(len(keys)),
+                    'games_count': str(len(games)), 'quotations': quotations_shelf(site), 'topics': topics, 'topics_count': str(len(keys)),
                     'search': search_block('', None, total), 'total': f'{total:,}',
                     'record_count': f'{len(site["records"]):,}',
                     'reviewed_count': f'{sum(reviewed(record) for record in site["records"].values()):,}'}

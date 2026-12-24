@@ -89,8 +89,16 @@ test('the bar is on every page of a phone, 48px or more, over nothing; from 700p
       const shown = await page.locator('.site-nav a').evaluateAll(nodes => nodes.filter(n => n.getClientRects().length).map(n => [n.textContent, n.getBoundingClientRect().height]));
       assert.equal(await sideways(page), false, at);
       if (width < 700) {
-        assert.deepEqual(shown.map(([name]) => name), ['Search', 'Topics', 'Play', 'About'], at);
+        assert.deepEqual(shown.map(([name]) => name), ['Search', 'Topics', 'Quotations', 'Play', 'About'], at);
         assert.ok(shown.every(([, tall]) => tall >= 48), at);
+        // Five buttons side by side, none narrower than 44px, and no word wider than its button.
+        const buttons = await page.locator('.site-nav a').evaluateAll(nodes => nodes.filter(n => n.getClientRects().length).map(n => {
+          const words = document.createRange(); words.selectNodeContents(n);
+          const b = n.getBoundingClientRect(), w = [...n.childNodes].filter(c => c.nodeType === 3).map(c => { words.selectNode(c); return words.getBoundingClientRect(); })[0];
+          return { left: b.left, right: b.right, top: b.top, from: w.left, to: w.right };
+        }));
+        assert.ok(buttons.every((b, i) => b.right - b.left >= 44 && b.top === buttons[0].top && b.from >= b.left + 2 && b.to <= b.right - 2 && (!i || Math.abs(b.left - buttons[i - 1].right) < 1)),
+                  `${at}: ${JSON.stringify(buttons)}`);
         assert.ok(Math.abs(nav.bottom - height) < 1 && nav.left === 0 && nav.right === width, at);
         assert.equal(await bar(page).evaluate(n => getComputedStyle(n).position), 'fixed', at);
         // At the end of the page the last line stands above the bar.
@@ -108,6 +116,38 @@ test('the bar is on every page of a phone, 48px or more, over nothing; from 700p
     assert.deepEqual(await page.locator('.site-nav [aria-current="page"]').allTextContents(), [name], path);
   }
   await context.close();
+});
+
+test('the quotations are found from a phone: a button of the bar on every page, and a rubric of their own on the front page', async () => {
+  // Jack, 24 December 2026, on his phone: "Haud facile invenītur haec pāgina". Until then a phone had
+  // one grey line for them, under the topics and the A–Z lists.
+  for (const [width, height] of PHONES) {
+    const { context, page } = await device(width, height);
+    for (const path of ['index.html', 'c/soap.html', 'hora.html']) {
+      await page.goto(base + path);
+      await bar(page).locator('[data-nav="quotations"]').click();
+      await page.waitForURL(address => address.pathname.endsWith('/loci.html'));
+      assert.equal(await page.locator('h1.page-title').textContent(), 'Quotations', `${path} at ${width}px`);
+      assert.deepEqual(await page.locator('.site-nav [aria-current="page"]').allTextContents(), ['Quotations']);
+    }
+    await page.goto(base + 'index.html');
+    const rubric = page.locator('#quotations');
+    assert.equal(await rubric.locator('h2').textContent(), 'Quotations');
+    assert.match(await rubric.locator('a').textContent(), /^All [\d,]+ ›$/);
+    const order = await page.evaluate(() => ['#contents-title', '#quotations-title', '.home-lead'].map(part => document.querySelector(part).getBoundingClientRect().top));
+    assert.ok(order[0] < order[1] && order[1] < order[2], `the topics, the quotations, then the lead: ${order}`);
+    const ways = page.locator('[aria-labelledby="quotations-title"] a');
+    assert.deepEqual(await ways.allTextContents(), ['By author', 'By occasion']);
+    assert.ok((await ways.evaluateAll(nodes => nodes.map(n => n.getBoundingClientRect().height))).every(tall => tall >= 44));
+    for (const [name, anchor] of [['By author', 'by-author'], ['By occasion', 'by-occasion']]) {
+      await page.goto(base + 'index.html');
+      await ways.filter({ hasText: name }).click();
+      await page.waitForURL(address => address.pathname.endsWith('/loci.html') && address.hash === '#' + anchor);
+      assert.equal(await page.locator('#' + anchor).count(), 1);
+    }
+    assert.equal(await sideways(page), false);
+    await context.close();
+  }
 });
 
 test('the bar makes way for the keyboard and for a round', async () => {

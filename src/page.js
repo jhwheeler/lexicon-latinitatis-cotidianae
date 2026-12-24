@@ -49,6 +49,28 @@
     } catch {}
   }
 
+  // The same from a quotation opened from its card (24 December 2026). Its page is a whole collection, and
+  // the reader lands at the line, far down it: so the link stands at the line, and at the top of the page.
+  const collection = document.querySelector('.quotations'), slug = /\/loci\/([a-z0-9-]+?)(?:\.html)?$/.exec(location.pathname);
+  if (collection && slug) {
+    try {
+      const kept = JSON.parse(localStorage.getItem('lexicon-practice-round')), age = kept ? Date.now() - kept.at : -1;
+      if (String(kept.current).startsWith(slug[1] + ':') && age >= 0 && age <= 12 * 3600e3) {
+        const latin = localStorage.getItem('lexicon-practice-lang') === 'la';
+        const row = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        [collection, row && row.closest('.lq')].filter(Boolean).forEach(place => {
+          const line = document.createElement('p'), link = document.createElement('a');
+          line.className = 'round-back';
+          link.href = '../practice.html';
+          link.lang = latin ? 'la' : 'en';
+          link.textContent = latin ? '← Redī ad cursum' : '← Back to the round';
+          line.append(link);
+          place.prepend(line);
+        });
+      }
+    } catch {}
+  }
+
   // Back to a game (29 November 2026). The three games of that day (Verbum deest, Aenigmata,
   // Praelēctiō) open entries and word pages from an answer, a riddle's words, or a gloss. In a
   // browser the Back button returns; opened from the home screen of an iPhone the lexicon has no

@@ -176,10 +176,11 @@ html:not(.js) .try { display:none; }
   .front .gtile-body { padding:10px 14px 11px; }
 }
 .shelf-line { margin:8px 0 2px; color:var(--soft); font:400 1.05rem/1.4 var(--sans); }
-.topics { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); column-gap:20px; margin:0; padding:0; list-style:none; }
-@media (min-width:700px) { .topics { grid-template-columns:repeat(4, minmax(0, 1fr)); column-gap:32px; } }
-.topics a { display:flex; align-items:center; min-height:46px; border-bottom:1px solid var(--hair); color:var(--ink); font:400 1.12rem/1.3 var(--serif); text-decoration:none; }
-.topics a:hover { text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.2em; }
+/* .ways: the ways of reading the quotations, set as the topics are; a list of its own, since .topics is the topics. */
+.topics, .ways { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); column-gap:20px; margin:0; padding:0; list-style:none; }
+@media (min-width:700px) { .topics, .ways { grid-template-columns:repeat(4, minmax(0, 1fr)); column-gap:32px; } }
+.topics a, .ways a { display:flex; align-items:center; min-height:46px; border-bottom:1px solid var(--hair); color:var(--ink); font:400 1.12rem/1.3 var(--serif); text-decoration:none; }
+.topics a:hover, .ways a:hover { text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.2em; }
 .home-lead { margin:26px 0 0; max-width:40rem; color:var(--soft); font-size:1.12rem; }
 .az { margin:6px 0 0; color:var(--soft); font:400 1.05rem/1.5 var(--sans); }
 .az a { display:inline-flex; align-items:center; min-height:44px; }

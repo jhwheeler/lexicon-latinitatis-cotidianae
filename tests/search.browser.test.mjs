@@ -1085,7 +1085,7 @@ test('every page is usable on a phone: no sideways scrolling, 44px controls, no 
       await page.goto(pageUrl(path));
       assert.equal(await overflows(), false, `${path} overflows at ${width}px`);
       const small = await page.evaluate(() => [...document.querySelectorAll(
-        '.site-nav a, .gtile, .topics a, .try a, .rubric a, .game-intro a, .settings > summary, .head-search-field, .filter button, .cat-menu > summary, .cat-home, .clear, .page-contents a, .toc a, .hero h1 a, .site-name, .wlist a, .az-nav a, .az a, .suggest a, .how-sources a, '
+        '.site-nav a, .gtile, .topics a, .ways a, .try a, .rubric a, .game-intro a, .settings > summary, .head-search-field, .filter button, .cat-menu > summary, .cat-home, .clear, .page-contents a, .toc a, .hero h1 a, .site-name, .wlist a, .az-nav a, .az a, .suggest a, .how-sources a, '
         + '.plist a, .practice summary, .practice button, .practice a, .verdict button, .verdict a, .share, .icon-btn, .mode-chip, .go, #answer, .keys button, .ref summary, .links a, '
         + '.gap input, .ubtn, .tab, .opt, .seg button')]
         .filter(el => el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden')

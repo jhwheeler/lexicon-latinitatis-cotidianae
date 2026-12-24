@@ -222,6 +222,7 @@ class Pages(unittest.TestCase):
         self.assertIn('<div class="rubric" id="quotations"><h2 id="quotations-title">Quotations</h2><a href="loci.html">All ', front)
         for anchor in ('by-author', 'by-occasion'):
             self.assertIn(f'<a href="loci.html#{anchor}">', front)
+            self.assertNotIn(f'<ul class="topics" aria-labelledby="quotations-title">', front)   # .topics is the topics, and a test counts them
             self.assertIn(f'id="{anchor}"', self.site['loci.html'])
         self.assertLess(front.index('id="contents-title"'), front.index('id="quotations-title"'))
         self.assertLess(front.index('id="quotations-title"'), front.index('class="home-lead"'))

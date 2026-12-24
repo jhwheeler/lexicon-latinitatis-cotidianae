@@ -3331,7 +3331,7 @@ def quotations_shelf(site):
     return ('<div class="rubric" id="quotations"><h2 id="quotations-title">Quotations</h2>'
             f'<a href="loci.html">All {site["quotations"]["total"]:,} ›</a></div>'
             '<p class="shelf-line">Lines from Latin authors, from Plautus to Comenius, to say in everyday life.</p>'
-            '<ul class="topics" aria-labelledby="quotations-title"><li><a href="loci.html#by-author">By author</a></li>'
+            '<ul class="ways" aria-labelledby="quotations-title"><li><a href="loci.html#by-author">By author</a></li>'
             '<li><a href="loci.html#by-occasion">By occasion</a></li></ul>')
 
 

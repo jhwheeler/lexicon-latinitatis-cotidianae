@@ -1,6 +1,6 @@
 (() => {
   // The navigation (src/nav.css): on every page, the games that stand by themselves too. Without this
-  // script it is still five plain links.
+  // script it is still six plain links.
   const root = document.documentElement, nav = document.querySelector('.site-nav');
   if (!nav || !document.currentScript) return;
   const home = new URL('../', document.currentScript.src), search = nav.querySelector('[data-nav="search"]');

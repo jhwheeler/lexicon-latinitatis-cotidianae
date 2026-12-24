@@ -217,7 +217,16 @@ class Pages(unittest.TestCase):
         for path in loci.paths(self.quotations):
             self.assertIn(path, self.site)
             self.assertIn(f'{builder.SITE_URL}{path}</loc>', self.site['sitemap.xml'])
-        self.assertIn('<a href="loci.html">Quotations</a>: ', self.site['index.html'])
+        # On the front page a rubric of their own, under the topics and above the lead; in the navigation a button of the phone's bar.
+        front = self.site['index.html']
+        self.assertIn('<div class="rubric" id="quotations"><h2 id="quotations-title">Quotations</h2><a href="loci.html">All ', front)
+        for anchor in ('by-author', 'by-occasion'):
+            self.assertIn(f'<a href="loci.html#{anchor}">', front)
+            self.assertNotIn(f'<ul class="topics" aria-labelledby="quotations-title">', front)   # .topics is the topics, and a test counts them
+            self.assertIn(f'id="{anchor}"', self.site['loci.html'])
+        self.assertLess(front.index('id="contents-title"'), front.index('id="quotations-title"'))
+        self.assertLess(front.index('id="quotations-title"'), front.index('class="home-lead"'))
+        self.assertRegex(front, r'<a data-nav="quotations" href="loci\.html"><svg ')
         self.assertIn('<a href="loci.html">Quotations</a>: ', self.site['topics.html'])
         files = json.loads(re.search(r'const FILES = (\[.*?\]);', self.site['sw.js']).group(1))
         self.assertIn('loci.html', files)

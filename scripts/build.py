@@ -15,7 +15,8 @@ register), practice.html (vocabulary practice), hora.html (the clock game), char
 cards of animals, plants, the body, food and drink, household things, clothes, and craftsmen's tools, with their pictures in chartae/), the quotations (loci.html, and loci/: a page for each collection and each occasion; scripts/loci.py),
 the gap games (theodorus.html, quis-pulsat.html: one
 page for each file in src/lacunae/, made from src/lacunae.html), and
-review.html (what is reviewed, and a reader's flags), sitemap.xml, and in assets/ the stylesheet,
+review.html (what is reviewed, and a reader's flags), sitemap.xml, offline/ (the pages packed for a device
+that keeps the whole lexicon; scripts/offline.py), and in assets/ the stylesheet,
 the page, search, practice and review scripts, the search data, the practice cards (practice-data.js), the picture cards (chartae-data.js), the redirects
 from the old single page (legacy.js) and the fonts. See docs/data-format.md and
 docs/records.md.
@@ -45,6 +46,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT / 'scripts') not in sys.path:      # the tests load this file by its path
     sys.path.insert(0, str(ROOT / 'scripts'))
 import loci  # noqa: E402  (the quotations: scripts/loci.py)
+import offline  # noqa: E402  (the whole lexicon packed for a device: scripts/offline.py)
 SITE_URL = 'https://latinedicitur.com/'
 # The name is the domain's (Jack, 22 December 2026), and the older name its subtitle.
 SITE_NAME = 'Latīnē dīcitur'
@@ -547,7 +549,9 @@ OPTION_ROWS = ('<p class="display-row"><span>Macrons</span><button type="button"
                'data-lang-choice="en" aria-pressed="true">English</button><button type="button" data-lang-choice="la" lang="la" '
                'aria-pressed="false">Latīnē</button></p><p class="display-row"><span>Theme</span><button type="button" '
                'data-theme-choice="light" aria-pressed="true">Light</button><button type="button" data-theme-choice="dark" '
-               'aria-pressed="false">Dark</button></p>')
+               'aria-pressed="false">Dark</button></p>'
+               # The whole lexicon saved on the device: src/offline.js writes the control when the settings are opened.
+               '<div class="whole" id="whole-lexicon" hidden></div>')
 SETTINGS = ('<details class="settings"><summary aria-label="Display, language, and theme" title="Display, language, and theme">'
             '<span class="settings-aa" aria-hidden="true">Aa</span></summary>'
             f'<div class="settings-panel">{OPTION_ROWS}</div></details>')
@@ -4801,8 +4805,10 @@ def build_site(root=ROOT):
     for icon in sorted((root / 'src/icons').glob('*.png')) if (root / 'src/icons').exists() else []:
         outputs[f'assets/icons/{icon.name}'] = icon.read_bytes()
     outputs['manifest.webmanifest'] = manifest()
+    outputs['assets/offline.js'] = (root / 'src/offline.js').read_text(encoding='utf-8')
     outputs['sw.js'] = service_worker(root, outputs)
     check_links(outputs)
+    outputs.update(offline.bundles(outputs))      # every entry, word, and quotation page, from the pages above
     return outputs
 
 
@@ -4813,7 +4819,7 @@ def build(root=ROOT):
 
 def stale(root, outputs):
     """Generated pages and fonts that no longer have a source."""
-    found = [p for folder, pattern in (('c', '*.html'), ('l', '*.html'), ('k', '*.html'), ('loci', '*.html'), ('assets/fonts', '*'), ('assets/icons', '*'), ('chartae', '*.jpg'))
+    found = [p for folder, pattern in (('c', '*.html'), ('l', '*.html'), ('k', '*.html'), ('loci', '*.html'), ('offline', '*'), ('assets/fonts', '*'), ('assets/icons', '*'), ('chartae', '*.jpg'))
              if (root / folder).exists() for p in (root / folder).glob(pattern)]
     return sorted(str(PurePosixPath(p.relative_to(root))) for p in found
                   if str(PurePosixPath(p.relative_to(root))) not in outputs)

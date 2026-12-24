@@ -170,7 +170,33 @@
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape' && settingsMenu.open) { settingsMenu.open = false; settingsMenu.querySelector('summary').focus(); }
     });
-    document.addEventListener('click', event => { if (settingsMenu.open && !settingsMenu.contains(event.target)) settingsMenu.open = false; });
+    // The path, not the target: a button of src/offline.js is replaced as it is pressed, and is then inside nothing.
+    document.addEventListener('click', event => { if (settingsMenu.open && !event.composedPath().includes(settingsMenu)) settingsMenu.open = false; });
+  }
+
+  // The whole lexicon saved on the device (Jack, 24 December 2026): the control stands at the foot of the
+  // settings, and all of it is in assets/offline.js, which is loaded only when the settings are opened,
+  // or once a reader has chosen to keep the lexicon. A link to #whole-lexicon opens the settings there.
+  const whole = document.getElementById('whole-lexicon');
+  if (whole && settingsMenu && script && /^https?:$/.test(location.protocol)) {
+    let asked = false;
+    const load = () => {
+      if (asked) return;
+      asked = true;
+      const file = document.createElement('script');
+      file.src = new URL('offline.js', script.src);
+      document.head.append(file);
+    };
+    const show = () => { settingsMenu.open = true; load(); settingsMenu.scrollIntoView({ block: 'nearest' }); };
+    settingsMenu.addEventListener('toggle', () => { if (settingsMenu.open) load(); });
+    try { if (localStorage.getItem('lexicon-whole')) load(); } catch {}
+    if (location.hash === '#whole-lexicon') show();
+    // After the listener above, which closes the settings at a tap outside them.
+    document.addEventListener('click', event => {
+      if (!event.target.closest?.('a[href="#whole-lexicon"]')) return;
+      event.preventDefault();
+      show();
+    });
   }
 
   // "/" goes to the search: the page's own where it searches in place, else the header's.

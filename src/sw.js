@@ -5,6 +5,7 @@ const VERSION = '{{version}}';
 const CORE = 'lexicon-core-' + VERSION;   // the pages and files every visit needs, saved when the worker installs
 const PAGES = 'lexicon-pages';            // entry and word pages, the quotations' pages, and the picture cards' pictures, saved as they are read
 const PAGES_MAX = 600;
+const WHOLE = 'lexicon-whole';            // the bundles of every entry, word, and quotation page, for a reader who asked for them (src/offline.js)
 const FILES = {{files}};
 
 self.addEventListener('install', event => {
@@ -50,6 +51,73 @@ async function picture(request, url) {
   return response;
 }
 
+// The whole lexicon (Jack, 24 December 2026). A reader who asked to keep it has every page of c/, l/, and
+// loci/ in the cache WHOLE, packed into the bundles of scripts/offline.py as they were published: one
+// twelfth of the room the pages take unpacked, and some hundreds of files to write and not 18,000. The page
+// that saves them (src/offline.js) lists them in offline/held.json, each with its hash and the time it was
+// published. Here the bundle a page is in is found by the builder's rule (bundle_of) and unpacked. The last
+// two stay unpacked in memory, for the links from one page to its neighbours; a worker started again
+// unpacks again.
+const HOME = new URL(self.registration.scope).pathname;
+const IN_BUNDLE = /^(c|l|loci)\/[^/]+\.html$/;
+const unpacked = new Map();
+const kept = file => caches.match(HOME + 'offline/' + file, { cacheName: WHOLE });     // makes no cache where there is none
+const unpack = async body => JSON.parse(await new Response(body.pipeThrough(new DecompressionStream('gzip'))).text());
+
+// The bundle on this device that a page would be in: {name, hash, at}, or nothing.
+async function bundleOf(path) {
+  if (!IN_BUNDLE.test(path)) return null;
+  const list = await kept('held.json');
+  if (!list) return null;
+  const { bundles } = await list.json();
+  const number = new DataView(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(path))).getUint32(0);
+  const found = Object.keys(bundles).filter(name => {
+    const [kind, shares, share] = name.split('-');
+    return path.startsWith(kind + '/') && number % shares === Number(share);
+  }).sort((a, b) => bundles[b].at - bundles[a].at);
+  return found.length ? { name: found[0], ...bundles[found[0]] } : null;
+}
+
+// A page out of its bundle, or nothing: a bundle that cannot be read, or that lacks the page, never gives
+// a broken page. One that cannot be read is thrown away, and src/offline.js fetches it again.
+async function fromBundle(bundle, path) {
+  const id = bundle.name + ' ' + bundle.hash;
+  let pages = unpacked.get(id);
+  if (!pages) {
+    const saved = await kept(bundle.name + '.json.gz');
+    if (!saved) return null;
+    try { pages = await unpack(saved.body); } catch {
+      await (await caches.open(WHOLE)).delete(HOME + 'offline/' + bundle.name + '.json.gz');
+      return null;
+    }
+  }
+  unpacked.delete(id);
+  unpacked.set(id, pages);                // the last used at the end
+  if (unpacked.size > 2) unpacked.delete(unpacked.keys().next().value);
+  if (!Object.hasOwn(pages, path)) return null;
+  return new Response(pages[path], { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Last-Modified': new Date(bundle.at).toUTCString() } });
+}
+
+// A page may be on the device twice, as it was last read online and in its bundle. The one published later
+// answers (the host's Last-Modified, which both carry), so that saving the lexicon never brings back an
+// older page, nor a page read long ago hides a newer one. Where they are of one time, or the time is not
+// known, the page as it was read answers: it needs no unpacking.
+const published = response => Date.parse(response.headers.get('Last-Modified') || response.headers.get('Date')) || Infinity;
+async function onDevice(path, read) {
+  try {
+    const bundle = await bundleOf(path);
+    if (bundle && !(read && published(read) >= bundle.at)) return await fromBundle(bundle, path) || read;
+  } catch {}
+  return read;
+}
+
+// Before the saving is offered, src/offline.js asks whether this worker can unpack a bundle at all.
+self.addEventListener('message', event => {
+  if (event.data !== 'lexicon-can-unpack' || !event.ports[0]) return;
+  const line = Uint8Array.from(atob('H4sIAAAAAAAC/6tWylayMqwFAA60qxwHAAAA'), letter => letter.charCodeAt(0));
+  event.waitUntil(unpack(new Blob([line]).stream()).then(value => value.k === 1, () => false).then(able => event.ports[0].postMessage(able)));
+});
+
 async function respond(request) {
   const url = new URL(request.url);
   if (PICTURE.test(url.pathname)) return picture(request, url);
@@ -60,12 +128,14 @@ async function respond(request) {
   if (saved) return saved;
   // Other pages: the saved copy at once, refreshed from the network for the next visit.
   const pages = await caches.open(PAGES);
-  const copy = await pages.match(key);
+  const read = await pages.match(key);
   const fresh = fetch(request).then(response => {
     if (response.ok) pages.put(key, response.clone()).then(() => trim(pages));
     return response;
   });
-  if (copy) { fresh.catch(() => {}); return copy; }
+  fresh.catch(() => {});
+  const copy = await onDevice(key.slice(HOME.length), read);
+  if (copy) return copy;
   try {
     return await fresh;
   } catch (error) {
@@ -74,7 +144,8 @@ async function respond(request) {
       + '<title>Offline</title><body style="font:1.1rem/1.5 Georgia,serif;max-width:32em;margin:15vh auto;padding:0 20px">'
       + '<h1 style="font-size:1.4rem">This page is not saved on this device</h1>'
       + '<p>You are offline, and this page has not been opened here before. The search still works offline, '
-      + 'and it shows each entry’s words and examples.</p><p><a href="' + self.registration.scope + 'index.html">Back to the search</a></p></body></html>',
+      + 'and it shows each entry’s words and examples.</p><p>With a connection you can <a href="' + self.registration.scope + 'index.html#whole-lexicon">save the whole lexicon '
+      + 'on this device</a>: every entry then opens offline.</p><p><a href="' + self.registration.scope + 'index.html">Back to the search</a></p></body></html>',
       { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
   }
 }
@@ -84,5 +155,6 @@ self.addEventListener('fetch', event => {
   // Another origin goes straight to the network and is never kept: so does api.latinedicitur.com, which
   // takes a reader's correction (worker/).
   if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
+  if (new URL(request.url).pathname.startsWith(HOME + 'offline/')) return;     // the bundles: src/offline.js keeps them itself
   event.respondWith(respond(request));
 });

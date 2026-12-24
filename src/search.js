@@ -700,12 +700,15 @@
 
   const listed = words => words.map(word => `“${word}”`).join(', ').replace(/, (“[^“]*”)$/, words.length > 2 ? ', and $1' : ' and $1');
 
+  // What the lexicon has no entry for, for src/missed.js: only where the builder loads it.   // {{missed}}
+  const missed = words => document.dispatchEvent(new CustomEvent('lexicon-missed', { detail: { words, looked: LOOKED } }));   // {{missed}}
   function apply() {
     const typed = search.value.trim();
     remember(typed);
     if (!squeeze(fold(typed))) {
       rendered = null; current = null; drawn = 0; more.hidden = true; busy(false); show(false); list.replaceChildren();
       say(resting); empty.style.display = 'none'; delete results.dataset.for; tell('');
+      missed('');   // {{missed}}
       return;
     }
     if (!data) {
@@ -765,6 +768,7 @@
     emptyMessage.textContent = `No entry for “${text}”${where}.`;
     searchAll.hidden = !scope || matching.length > 0;
     empty.style.display = matching.length ? 'none' : 'block';
+    missed(close && !scope ? text : '');   // {{missed}}
   }
 
   // The address follows the query, so that a search can be bookmarked or sent. While a word is

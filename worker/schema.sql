@@ -1,4 +1,4 @@
--- The database of the corrections (Cloudflare D1, SQLite). Applying it twice does no harm.
+-- The database of the corrections and the missed searches (Cloudflare D1, SQLite). Applying it twice does no harm.
 CREATE TABLE IF NOT EXISTS corrections (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   received_at TEXT NOT NULL,              -- UTC, ISO 8601, to the millisecond
@@ -13,8 +13,18 @@ CREATE TABLE IF NOT EXISTS corrections (
 );
 CREATE INDEX IF NOT EXISTS corrections_by_status ON corrections (status, id);
 
--- How many corrections a sender has sent today. `who` is a keyed hash that changes every day, never an
--- address, and '*' counts everyone together. Nothing links it to a correction; the rows go the next day.
+-- What the lexicon lacks: the words of searches that found no entry, how many times on each day. Counts,
+-- not requests: no row for a sender, no hour, and nothing that leads to one.
+CREATE TABLE IF NOT EXISTS missed (
+  day TEXT NOT NULL,                      -- UTC, 2026-12-24
+  words TEXT NOT NULL,                    -- lower case, 2 to 60 letters, spaces, apostrophes, and hyphens
+  n INTEGER NOT NULL,
+  PRIMARY KEY (day, words)
+) WITHOUT ROWID;
+
+-- How many corrections a sender has sent today, and, under another mark, how many missed searches. `who`
+-- is a keyed hash that changes every day, never an address; '*' and 'missed *' count everyone together.
+-- Nothing links it to a correction or to a search; the rows go the next day.
 CREATE TABLE IF NOT EXISTS senders (
   day TEXT NOT NULL,
   who TEXT NOT NULL,

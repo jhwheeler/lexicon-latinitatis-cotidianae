@@ -1086,7 +1086,7 @@ test('every page is usable on a phone: no sideways scrolling, 44px controls, no 
       assert.equal(await overflows(), false, `${path} overflows at ${width}px`);
       const small = await page.evaluate(() => [...document.querySelectorAll(
         '.site-nav a, .gtile, .topics a, .try a, .rubric a, .game-intro a, .settings > summary, .head-search-field, .filter button, .cat-menu > summary, .cat-home, .clear, .page-contents a, .toc a, .hero h1 a, .site-name, .wlist a, .az-nav a, .az a, .suggest a, .how-sources a, '
-        + '.plist a, .practice summary, .practice button, .practice a, .verdict button, .verdict a, .icon-btn, .mode-chip, .go, #answer, .keys button, .ref summary, .links a, '
+        + '.plist a, .practice summary, .practice button, .practice a, .verdict button, .verdict a, .share, .icon-btn, .mode-chip, .go, #answer, .keys button, .ref summary, .links a, '
         + '.gap input, .ubtn, .tab, .opt, .seg button')]
         .filter(el => el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden')
         .map(el => [el.textContent.trim().slice(0, 24), Math.round(el.getBoundingClientRect().height)])
@@ -1432,6 +1432,57 @@ test('a concept page has its notes, a ruling link and no horizontal overflow on 
   await page.waitForURL(/rulings\.html#r-fortasse$/);
   assert.equal(await page.locator('#r-fortasse').isVisible(), true);
   assert.equal(await overflows(), false);
+});
+
+// Opened from the home screen of a phone the lexicon has no browser bar, so a page says how it is
+// shared itself (24 December 2026).
+test('an entry and a Latin word can be shared: the device\u2019s sheet with the public address, or the address copied', async () => {
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
+  try {
+    // A device with a share sheet.
+    const sheet = await context.newPage();
+    await sheet.addInitScript(() => { navigator.share = data => { window.shared = data; return Promise.resolve(); }; });
+    for (const [path, address] of [['c/perhaps.html?ex=aenigmata&ad=4', 'https://latinedicitur.com/c/perhaps.html'],
+                                   ['l/fortasse.html', 'https://latinedicitur.com/l/fortasse.html']]) {
+      await sheet.goto(pageUrl(path));
+      const share = sheet.locator('.kind > .share');
+      assert.equal(await share.count(), 1, path);
+      assert.equal((await share.textContent()).trim(), 'Share');
+      assert.equal(await share.getAttribute('lang'), 'en');
+      assert.ok((await share.boundingBox()).height >= 44, `${path}: the control is under 44px`);
+      assert.equal(await sheet.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, `${path} overflows`);
+      await share.click();
+      assert.deepEqual(await sheet.evaluate(() => window.shared), { title: await sheet.title(), url: address }, path);
+    }
+    // In Latin, where Latin is the language chosen; the display options reach the word.
+    await sheet.evaluate(() => { localStorage.setItem('lexicon-practice-lang', 'la'); localStorage.setItem('lexicon-macrons', 'off'); });
+    await sheet.goto(pageUrl('c/perhaps.html'));
+    assert.equal((await sheet.locator('.share').textContent()).trim(), 'Communica');
+    assert.equal(await sheet.locator('.share').getAttribute('lang'), 'la');
+    await sheet.close();
+
+    // A device without one: the address is copied, and the control says so.
+    const copy = await context.newPage();
+    await copy.addInitScript(() => {
+      localStorage.clear();
+      navigator.share = undefined;
+      Object.defineProperty(navigator, 'clipboard', { value: { writeText: text => { window.copied = text; return Promise.resolve(); } } });
+    });
+    await copy.goto(pageUrl('c/perhaps.html'));
+    await copy.locator('.share').click();
+    assert.equal(await copy.evaluate(() => window.copied), 'https://latinedicitur.com/c/perhaps.html');
+    await copy.waitForFunction(() => document.querySelector('.share').textContent.trim() === 'Link copied');
+    await copy.close();
+
+    // A device that can do neither has no control, and neither has a page that is not an entry or a word.
+    const neither = await context.newPage();
+    await neither.addInitScript(() => { navigator.share = undefined; Object.defineProperty(navigator, 'clipboard', { value: undefined }); });
+    await neither.goto(pageUrl('c/perhaps.html'));
+    assert.equal(await neither.locator('.share').count(), 0);
+    await neither.close();
+    await page.goto(pageUrl('rulings.html'));
+    assert.equal(await page.locator('.share').count(), 0);
+  } finally { await context.close(); }
 });
 
 test('examples can be narrowed to quotations or to composed sentences', async () => {

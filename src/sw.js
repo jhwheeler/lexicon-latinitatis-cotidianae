@@ -79,15 +79,21 @@ async function bundleOf(path) {
 }
 
 // A page out of its bundle, or nothing: a bundle that cannot be read, or that lacks the page, never gives
-// a broken page. One that cannot be read is thrown away, and src/offline.js fetches it again.
-async function fromBundle(bundle, path) {
+// a broken page. A phone short of memory may fail at a good bundle too, so it is tried twice, and thrown
+// away only when the network has answered for the page: then src/offline.js can fetch the bundle again.
+async function fromBundle(bundle, path, fresh) {
   const id = bundle.name + ' ' + bundle.hash;
   let pages = unpacked.get(id);
   if (!pages) {
-    const saved = await kept(bundle.name + '.json.gz');
-    if (!saved) return null;
-    try { pages = await unpack(saved.body); } catch {
-      await (await caches.open(WHOLE)).delete(HOME + 'offline/' + bundle.name + '.json.gz');
+    for (let tries = 0; !pages && tries < 2; tries++) {
+      const saved = await kept(bundle.name + '.json.gz');
+      if (!saved) return null;
+      pages = await unpack(saved.body).catch(() => null);
+    }
+    if (!pages) {
+      fresh.then(async response => {
+        if (response.ok && await caches.has(WHOLE)) await (await caches.open(WHOLE)).delete(HOME + 'offline/' + bundle.name + '.json.gz');
+      }).catch(() => {});
       return null;
     }
   }
@@ -103,12 +109,32 @@ async function fromBundle(bundle, path) {
 // older page, nor a page read long ago hides a newer one. Where they are of one time, or the time is not
 // known, the page as it was read answers: it needs no unpacking.
 const published = response => Date.parse(response.headers.get('Last-Modified') || response.headers.get('Date')) || Infinity;
-async function onDevice(path, read) {
+async function onDevice(path, read, fresh) {
   try {
     const bundle = await bundleOf(path);
-    if (bundle && !(read && published(read) >= bundle.at)) return await fromBundle(bundle, path) || read;
+    if (bundle && !(read && published(read) >= bundle.at)) return await fromBundle(bundle, path, fresh) || read;
   } catch {}
   return read;
+}
+
+// What the message says of a page that is not on the device: its title, and a line. The search may be
+// newer than the whole lexicon saved here: it is renewed at the first visit after a publication, the
+// bundles about once a day. A reader who has saved the lexicon is told that, and not to save it.
+async function notHere(path) {
+  const link = words => '<a href="' + self.registration.scope + 'index.html#whole-lexicon">' + words + '</a>';
+  const title = 'This page is not saved on this device';
+  try {
+    const bundle = await bundleOf(path);
+    if (bundle && unpacked.has(bundle.name + ' ' + bundle.hash)) {
+      return ['This page is newer than your saved copy', 'You are offline. The lexicon is saved on this device, but this page was published after '
+        + 'that copy was made. It will come with the copy’s next update, when you have a connection.'];
+    }
+    if (await kept('held.json')) {
+      return [title, 'You are offline, and the copy of the lexicon on this device does not have this page: ' + link('see how much is saved') + '.'];
+    }
+  } catch {}
+  return [title, 'You are offline, and this page has not been opened here before. With a connection you can '
+    + link('save the whole lexicon on this device') + ': every entry then opens offline.'];
 }
 
 // Before the saving is offered, src/offline.js asks whether this worker can unpack a bundle at all.
@@ -134,18 +160,17 @@ async function respond(request) {
     return response;
   });
   fresh.catch(() => {});
-  const copy = await onDevice(key.slice(HOME.length), read);
+  const copy = await onDevice(key.slice(HOME.length), read, fresh);
   if (copy) return copy;
   try {
     return await fresh;
   } catch (error) {
     if (request.mode !== 'navigate') throw error;
+    const [title, line] = await notHere(key.slice(HOME.length));
     return new Response('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
       + '<title>Offline</title><body style="font:1.1rem/1.5 Georgia,serif;max-width:32em;margin:15vh auto;padding:0 20px">'
-      + '<h1 style="font-size:1.4rem">This page is not saved on this device</h1>'
-      + '<p>You are offline, and this page has not been opened here before. The search still works offline, '
-      + 'and it shows each entry’s words and examples.</p><p>With a connection you can <a href="' + self.registration.scope + 'index.html#whole-lexicon">save the whole lexicon '
-      + 'on this device</a>: every entry then opens offline.</p><p><a href="' + self.registration.scope + 'index.html">Back to the search</a></p></body></html>',
+      + '<h1 style="font-size:1.4rem">' + title + '</h1><p>' + line + '</p>'
+      + '<p>The search still works offline, and it shows each entry’s words and examples.</p><p><a href="' + self.registration.scope + 'index.html">Back to the search</a></p></body></html>',
       { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
   }
 }

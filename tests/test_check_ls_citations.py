@@ -98,6 +98,45 @@ class CitationCheck(unittest.TestCase):
                 ('cf. ', '53', ': vincere causā', 'fail'), ('', '53', '', 'fail')]:  # without "cf." the phrase itself is said to stand there
             self.assertEqual(self.example(source.format(cf, section, words), ['causa, causae f.'], 'causā vincere', d), verdict)
 
+    def test_a_place_cut_short_fails(self):
+        d = dictionary(diu='pugnatum est, ' + cite('Caes.', 'B. G. 1, 26, 1') + ': next, ' + cite('Cic.', 'Tusc. 3, 7, 15'), system='a system, ' + cite('Mart. Cap.', '9, §§ 947, 953'))
+        self.assertEqual(self.verdict('Caes. BG 1.26.1 (Lewis &amp; Short)', 'diū', d), 'pass')
+        self.assertEqual(self.verdict('Caes. BG 1.26 (Lewis &amp; Short)', 'diū', d), 'fail')
+        self.assertEqual(self.verdict('Cic. Tusc. 3 (Lewis &amp; Short)', 'diū', d), 'fail')
+        self.assertEqual(self.verdict('Mart. Cap. 9.947 (Lewis &amp; Short)', 'system', d), 'pass')
+
+    def test_words_of_a_sense_are_checked_everywhere(self):
+        d = dictionary(van='of the wagon, <bibl><author>Fann.</author> de Pond. 8</bibl>')
+        self.assertEqual(self.verdict('Fann. de Pond. 8 (Lewis &amp; Short)', 'van', d, 'of the wagon'), 'pass')
+        self.assertEqual(self.verdict('Fann. de Pond. 8 (Lewis &amp; Short)', 'van', d, 'haec verba nusquam sunt'), 'fail')
+
+    def test_headword_supplied(self):
+        d = dictionary(calamus='quoad intinguntur calami, ' + cite('Quint.', '10, 3, 31') + ': next: veri, the reed, ' + cite('Cic.', 'Off. 1, 5, 15'))
+        self.assertEqual(self.verdict('Quint. 10.3.31: <span lang="la">quoad intinguntur calamī</span> (Lewis &amp; Short)', 'calamus', d), 'pass')
+        self.assertEqual(self.verdict('Quint. 10.3.31: <span lang="la">quoad calamī</span> (Lewis &amp; Short)', 'calamus', d), 'fail')
+        self.assertEqual(checker.check('Cic. Off. 1.15: <span lang="la">vērī calamus</span> (Lewis &amp; Short)', 'calamus', d)[:2], ('pass', 'headword supplied'))
+
+    def test_compound_filed_under_its_prefix(self):
+        d = checker.Dictionary.of('<entryFree id="n1" type="main" key="super6"><orth extent="full" lang="la">sŭpĕr -ēmĭnĕo</orth>, victor viros supereminet omnes, '
+                                  + cite('Verg.', 'A. 6, 857') + '</entryFree>')
+        line = 'Verg. A. 6.857: <span lang="la">victor virōs superēminet omnēs</span> (Lewis &amp; Short{})'
+        self.assertEqual(self.verdict(line.format(''), 'superēmineō, superēminēre', d), 'pass')
+        self.assertEqual(self.verdict(line.format(' s.v. <span lang="la">super</span>'), 'superēmineō', d), 'fail')
+
+    def test_line_of_terence(self):
+        d = dictionary(adigo='tu, homo, adigis me ad insaniam, ' + cite('Ter.', 'Ad. 1, 2, 31'), resipisco=cite('Ter.', 'Heaut. 4, 8, 3'))
+        line = 'Ter. Ad. {}: <span lang="la">adigis mē ad īnsāniam</span> (Lewis &amp; Short)'
+        self.assertEqual(self.verdict(line.format('111'), 'adigō', d), 'pass')
+        self.assertEqual(self.verdict(line.format('115'), 'adigō', d), 'fail')
+        self.assertEqual(self.verdict(line.format('7601'), 'adigō', d), 'fail')
+        self.assertEqual(self.verdict('Ter. Heaut. 842–844 (Lewis &amp; Short)', 'resipīscō', d), 'pass')
+
+    def test_more_exact_than_the_dictionary(self):
+        d = dictionary(ferox='ferox, ' + cite('Sall.', 'C. 43') + ' fin.; ' + cite('Cic.', 'Off. 1, 38') + '; ' + cite('Liv.', '1, 9, 6'))
+        self.assertEqual(checker.check('Sall. C. 43.4 (Lewis &amp; Short)', 'ferōx', d)[:2], ('pass', 'more exact than the dictionary'))
+        self.assertEqual(self.verdict('Liv. 1.9.6.7 (Lewis &amp; Short)', 'ferōx', d), 'fail')
+        self.assertEqual(self.verdict('Cic. Off. 1.38.5 (Lewis &amp; Short)', 'ferōx', d), 'fail')  # Cicero's sections run on through the chapters
+
     def test_places_after_the_first(self):
         d = dictionary(clades='accipere cladem, to be beaten, ' + cite('Liv.', '3, 26, 3') + '; 5, 11, 5; 22, 51, 11: next.')
         line = 'Liv. {}: <span lang="la">accipere clādem</span> (Lewis &amp; Short)'

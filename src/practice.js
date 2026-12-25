@@ -287,7 +287,15 @@
     if (Array.isArray(kept.authors)) lineDeck.authors = kept.authors.filter(id => typeof id === 'string');
   }
   let progress = lineDeck.on ? store.lines : store.words;
-  let lines = null, linesFailed = false;   // once fetched: {short, authors, cards, byId}
+  let lines = null, linesFailed = false;   // once fetched: {short, authors, cards, byId, moved}
+  // A line corrected in its citation or its first words has a new id (card_id in scripts/loci_cards.py), and
+  // `moved` leads from the old one to it: what the reader has done with the line goes on under the new id. A
+  // new id with a record of its own keeps that, and the old record then stays where it was.
+  function moveLines() {
+    const kept = store.lines.cards, going = Object.entries(lines.moved).filter(([from, to]) => kept[from] && !(kept[to] && kept[to].b >= 0));
+    going.forEach(([from, to]) => { kept[to] = kept[from]; delete kept[from]; });
+    if (going.length) write(KEY.lines, store.lines);
+  }
   let fetching = null;
   function fetchLines() {
     if (lines) return Promise.resolve(true);
@@ -298,13 +306,14 @@
         const found = window.lexiconQuotationCards;
         fetching = null; script.remove();
         if (found) {
-          lines = { short: found.short, authors: found.authors, cards: [], byId: new Map() };
+          lines = { short: found.short, authors: found.authors, cards: [], byId: new Map(), moved: found.moved || {} };
           found.authors.forEach(author => author.c.forEach(card => {
             const id = `${author.i}:${card.i}`, first = card.l.split(' ');
             const line = { ...card, i: id, by: author.i, author: card.a || author.n, head: fold(card.l).replace(/[^\p{L}]+/gu, ' ').trim(),
               short: first.length > 6 ? first.slice(0, 5).join(' ').replace(/[,;:.]$/, '') + ' …' : card.l, href: `loci/${author.i}.html#${card.r}` };
             lines.cards.push(line); lines.byId.set(id, line);
           }));
+          moveLines();
           lineDeck.authors = lineDeck.authors.filter(id => found.authors.some(author => author.i === id));
         }
         linesFailed = !lines;
@@ -316,7 +325,7 @@
     });
     return fetching;
   }
-  const cardOf = id => (lineDeck.on ? lines && lines.byId.get(id) : byId.get(id)) || undefined;
+  const cardOf = id => (lineDeck.on ? lines && lines.byId.get(lines.moved[id] || id) : byId.get(id)) || undefined;
   const rec = id => { const record = progress.cards[id]; return record && record.b >= 0 ? record : null; };
   const box = id => (rec(id) ? rec(id).b : -1);
   const save = () => { progress.at = Date.now(); write(progress === store.lines ? KEY.lines : KEY.progress, progress); };
@@ -632,8 +641,9 @@
     const queue = kept.queue.map(cardOf), current = kept.current ? cardOf(kept.current) : null;
     const count = value => (Number.isFinite(value) && value >= 0 ? value : 0);
     if (queue.includes(undefined) || (kept.current && !current) || (!current && !kept.done)) return false;
-    const ids = list => (Array.isArray(list) ? list.filter(cardOf) : []);
-    const undo = kept.undo && cardOf(kept.undo.id) ? { id: kept.undo.id, before: sane(kept.undo.before), got: count(kept.undo.got), again: count(kept.undo.again), missed: ids(kept.undo.missed) } : null;
+    // The ids are the cards' own: one in a round that was kept may have moved since (moveLines).
+    const ids = list => (Array.isArray(list) ? list.map(cardOf).filter(Boolean).map(card => card.i) : []);
+    const undo = kept.undo && cardOf(kept.undo.id) ? { id: cardOf(kept.undo.id).i, before: sane(kept.undo.before), got: count(kept.undo.got), again: count(kept.undo.again), missed: ids(kept.undo.missed) } : null;
     round = { queue, current, shown: !!kept.shown && !!current, done: !current, got: count(kept.got), again: count(kept.again), missed: ids(kept.missed),
       size: Math.max(count(kept.size), queue.length + (current ? 1 : 0)), last: String(kept.last || ''), undo };
     const reopen = !!kept.open && age <= ROUND_REOPENS;
@@ -929,7 +939,7 @@
     };
     take(incoming, store.words, KEY.progress, name => (name.startsWith('v:') ? name.slice(2) : name), id => byId.has(id));
     const quoted = incoming.quotations;
-    if (quoted && quoted.cards && typeof quoted.cards === 'object') take(quoted, store.lines, KEY.lines, name => name, id => /^[a-z0-9-]+:[0-9a-f]{10}$/.test(id));
+    if (quoted && quoted.cards && typeof quoted.cards === 'object') take(quoted, store.lines, KEY.lines, name => (lines && lines.moved[name]) || name, id => /^[a-z0-9-]+:[0-9a-f]{10}$/.test(id));
     let added = 0;
     (Array.isArray(incoming.lists) ? incoming.lists : []).forEach(list => {
       if (!list || typeof list.name !== 'string' || !Array.isArray(list.items)) return;

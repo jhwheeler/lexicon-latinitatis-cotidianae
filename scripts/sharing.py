@@ -72,7 +72,8 @@ def of_record(record, site, b):
 
 def of_word(info):
     """A Latin word's title and description, as render_word_page left them."""
-    return ' · '.join(info['shown']), 'Latin word: ' + '; '.join(info['meanings']) + '.'
+    said = 'Latin word: ' + '; '.join(info['meanings'])
+    return ' · '.join(info['shown']), said + ('' if re.search(r'[.?!…]”?$', said) else '.')
 
 
 def tag(outputs, site, games, b):

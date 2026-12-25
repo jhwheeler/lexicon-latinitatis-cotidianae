@@ -241,6 +241,29 @@ test('export and import carry the quotations apart from the words, and an old ex
   await next.context.close();
 });
 
+test('a card whose id has moved keeps its progress, in the round that was open and in an old export too', async () => {
+  const [one, two, three] = first(author).map(card => `${author.i}:${card.i}`), old = n => `${author.i}:${String(n).repeat(10)}`;
+  const mine = { b: 5, due: 90, t: 9 }, later = { b: 2, due: 20, t: 12 }, lost = { b: 1, due: 3, t: 1 };
+  const moved = { [old(1)]: one, [old(2)]: two, [old(3)]: three };
+  const { context, page } = await device({}, { [LINES]: { cards: { [old(1)]: mine, [old(2)]: lost, [two]: later, [old(4)]: lost }, at: 12 }, [DECK]: { on: true, authors: [author.i] },
+    [ROUND]: { queue: [three], current: old(1), size: 2, open: true, at: Date.now() } });
+  await page.route('**/quotation-cards.js', route => route.fulfill({ contentType: 'text/javascript', body: `window.lexiconQuotationCards = ${JSON.stringify({ ...data, moved })};` }));
+  for (let time = 0; time < 2; time++) {      // twice: the second time there is nothing left to move
+    await page.reload();
+    await page.locator('#p-game[open]').waitFor();
+    assert.equal(await current(page), one, 'the round goes on');
+    assert.deepEqual(await kept(page, LINES), { cards: { [one]: mine, [old(2)]: lost, [two]: later, [old(4)]: lost }, at: 12 });
+  }
+  await page.locator('#g-close').click();
+  await page.locator('#p-backup > summary').click();
+  await page.locator('#p-import-text').fill(JSON.stringify({ cards: {}, quotations: { cards: { [old(3)]: mine, [old(1)]: { b: 6, due: 95, t: 15 } } } }));
+  await page.locator('#p-import').click();
+  const { cards } = await kept(page, LINES);
+  assert.deepEqual([cards[three], cards[one].b, cards[old(3)], cards[old(1)]], [mine, 6, undefined, undefined]);
+  assert.deepEqual(page.errors, []);
+  await context.close();
+});
+
 test('when the cards cannot be fetched the page says so, keeps the round, and tries again', async () => {
   const id = `${author.i}:${first(author)[0].i}`;
   const { context, page } = await device({}, { [DECK]: { on: true, authors: [author.i] } });

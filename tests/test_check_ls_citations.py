@@ -66,6 +66,38 @@ class CitationCheck(unittest.TestCase):
         self.assertEqual(self.verdict(line.format('verbīs īnsectārī'), 'īnsector', d), 'fail')
         self.assertEqual(self.verdict(line.format('testēs īnsectārī'), 'īnsector', d), 'fail')  # another place's word
 
+    def test_page_outside_its_element(self):
+        d = dictionary(atat=cite('Charis.', 'p. 214') + ' P.: attatatae, cave cadas, <bibl><author>id.</author> ib.</bibl> p. 213 P.: next')
+        line = 'Charis. p. {} P.: <span lang="la">attatatae, cavē cadās</span> (Lewis &amp; Short)'
+        self.assertEqual(self.verdict(line.format(213), 'atat', d), 'pass')
+        self.assertEqual(self.verdict(line.format(215), 'atat', d), 'fail')
+
+    def example(self, source, terms, latin, d):
+        return checker.check_example(source, terms, d, latin)[0]
+
+    def test_example_stands_in_the_article_of_any_term(self):
+        d = dictionary(tardus='<quote>tarde percipere,</quote> ' + cite('Cic.', 'Rosc. Com. 11, 31'), lentus='slow')
+        source = 'Cic. Rosc. Com. 31 (Lewis &amp; Short)'
+        self.assertEqual(self.example(source, ['lentē', 'lentus, lenta, lentum'], 'tardē percipere', d), 'fail')
+        self.assertEqual(self.example(source, ['lentus, lenta, lentum', 'tardus, tarda, tardum'], 'tardē percipere', d), 'pass')
+        self.assertEqual(self.example(source, ['tardus, tarda, tardum'], 'tardē intellegere', d), 'fail')
+        self.assertEqual(self.example(source.replace('31', '32'), ['tardus, tarda, tardum'], 'tardē percipere', d), 'fail')
+        self.assertEqual(self.example(source, [], 'tardē percipere', d), 'fail')
+
+    def test_example_names_its_article(self):
+        d = dictionary(tardus='<quote>tarde percipere,</quote> ' + cite('Cic.', 'Rosc. Com. 11, 31'), lentus='slow')
+        source = 'Cic. Rosc. Com. 31 (Lewis &amp; Short s.v. <span lang="la">{}</span>)'
+        self.assertEqual(self.example(source.format('tardus'), ['lentē'], 'tardē percipere', d), 'pass')
+        self.assertEqual(self.example(source.format('lentus'), ['tardus, tarda, tardum'], 'tardē percipere', d), 'fail')
+
+    def test_phrase_of_a_handbook_compared_with_a_place(self):
+        d = dictionary(vinco='vincere judicio, ' + cite('Cic.', 'Rosc. Com. 18, 53'))
+        source = 'Traupman 194; {}Cic. Rosc. Com. {}{} (Lewis &amp; Short s.v. <span lang="la">vincō</span>)'
+        for cf, section, words, verdict in [
+                ('cf. ', '53', ': vincere jūdiciō', 'pass'), ('cf. ', '53', '', 'pass'), ('cf. ', '54', '', 'fail'),
+                ('cf. ', '53', ': vincere causā', 'fail'), ('', '53', '', 'fail')]:  # without "cf." the phrase itself is said to stand there
+            self.assertEqual(self.example(source.format(cf, section, words), ['causa, causae f.'], 'causā vincere', d), verdict)
+
     def test_places_after_the_first(self):
         d = dictionary(clades='accipere cladem, to be beaten, ' + cite('Liv.', '3, 26, 3') + '; 5, 11, 5; 22, 51, 11: next.')
         line = 'Liv. {}: <span lang="la">accipere clādem</span> (Lewis &amp; Short)'

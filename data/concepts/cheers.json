@@ -6,8 +6,18 @@
   "audience": "adult",
   "terms": [
     {
-      "latin": "Prōsit!",
+      "latin": "Bene tē! (Bene vōs!)",
       "status": "recommended",
+      "period": "classical",
+      "gloss": "here’s to you! (to one person; to several)",
+      "evidence": [
+        "Plaut. Stich. 709: <span lang=\"la\">bene vōs, bene nōs, bene tē</span>",
+        "Ov. F. 2.637: <span lang=\"la\">bene tē, pater optime Caesar</span> (Lewis &amp; Short)"
+      ]
+    },
+    {
+      "latin": "Prōsit!",
+      "status": "alternative",
       "period": "renaissance",
       "evidence": [
         "Schottennius, <em>Conf.</em>",
@@ -26,11 +36,12 @@
     "toast-drink"
   ],
   "sources": [
+    "<a href=\"https://logeion.uchicago.edu/bene\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: bene</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 290."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-12-25",
     "by": "Claude"
   }
 }

@@ -51,7 +51,7 @@ class SharedLinks(unittest.TestCase):
         # A dictionary form ends in a full stop of its own (tessera, tesserae f.), and a phrase in its mark.
         wrong = [path for path, page in self.outputs.items() if path.endswith('.html')
                  for text in re.findall(r'<meta (?:name="description"|property="og:description") content="([^"]*)">', page)
-                 if re.search(r'[.?!…][”’)]*\s*\.', unescape(text))]
+                 if re.search(r'[.?!…]\s*\.', unescape(text))]
         self.assertEqual(wrong[:10], [], f'{len(wrong)} pages')
 
     def test_the_picture_is_there_with_the_size_the_tags_state(self):

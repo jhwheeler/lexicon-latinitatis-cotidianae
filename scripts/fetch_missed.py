@@ -32,11 +32,11 @@ ENDPOINT = 'https://api.latinedicitur.com/v1/missed'
 WORDS = re.compile(r"[^\W\d_](?:[^\W\d_]|[\u0300-\u036f '-]){0,119}|['-](?:[^\W\d_]|[\u0300-\u036f '-]){1,119}")
 
 
-def fetch(endpoint, token, since):
+def fetch(endpoint, token, since, least=1):
     """Every row: words, times, first, last; the most wanted first."""
     rows = []
     while True:
-        answer = ask(f'{endpoint}?since={since}&skip={len(rows)}', token)
+        answer = ask(f'{endpoint}?since={since}&least={least}&skip={len(rows)}', token)
         rows += answer['missed']
         if not answer['more'] or not answer['missed']:
             return rows
@@ -54,6 +54,8 @@ def main(argv=None):
     parser.add_argument('--least', type=int, default=1, metavar='N', help='leave out what was searched for fewer times')
     parser.add_argument('--out', type=Path, metavar='FILE', help='write the list here, outside the repository, and not to standard output')
     args = parser.parse_args(argv)
+    if args.least < 1:
+        parser.error('--least must be 1 or more')
     if not re.match(r'https://|http://(?:localhost|127\.0\.0\.1)(?::\d+)?/', args.endpoint):
         parser.error('the endpoint must be https: the token goes with every request')
     if args.out and args.out.expanduser().resolve().is_relative_to(ROOT):
@@ -63,7 +65,7 @@ def main(argv=None):
         print('LEXICON_ADMIN_TOKEN is not set.', file=sys.stderr)
         return 1
     try:
-        text = lines(fetch(args.endpoint, token, args.since.isoformat()), args.least)
+        text = lines(fetch(args.endpoint, token, args.since.isoformat(), args.least), args.least)
         if args.out:
             args.out.expanduser().write_text(text, encoding='utf-8')
     except (urllib.error.URLError, OSError, ValueError, KeyError, TypeError) as error:

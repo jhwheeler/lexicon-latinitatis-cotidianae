@@ -921,13 +921,19 @@ class BuildTests(unittest.TestCase):
         # Without an endpoint nothing of it is there, not even a mark.
         self.assertNotIn('assets/missed.js', outputs)
         for name in ('index.html', 'review.html', 'assets/search.js', 'assets/review.js', 'assets/lexicon.css', 'sw.js'):
-            self.assertNotRegex(outputs[name], r'missed\.js|lexicon-missed|v1/missed|\{\{missed|(?m:^\.missed\b)|quaesīta in lexicō nōn inveniuntur', name)
+            self.assertNotRegex(outputs[name], r'missed\.js|lexicon-missed|v1/missed|\{\{missed|(?m:^\.missed\b)|about-missed|quaesīta in lexicō nōn inveniuntur|finds no entry, its words', name)
+        # A flag is sent to nobody then, and About says so; nothing tells a reader that he needs no account.
+        self.assertIn(builder.FLAG_KEPT, outputs['index.html'])
+        self.assertNotIn('you don’t need an account', outputs['index.html'])
         # With it: the script and its address, the marked lines without their marks, and the tag on two pages.
         made = builder.missed_outputs(self.root, outputs, builder.CORRECTIONS_API)
         self.assertEqual(sorted(made), ['assets/lexicon.css', 'assets/missed.js', 'assets/search.js', 'index.html', 'review.html'])
         self.assertIn("const ENDPOINT = 'https://api.latinedicitur.com/v1/missed';", made['assets/missed.js'])
         self.assertIn("missed(close && !scope ? text : '');\n", made['assets/search.js'])
         self.assertIn('quaesīta in lexicō nōn inveniuntur', builder.review_script(self.root, builder.CORRECTIONS_API))
+        self.assertIn(builder.FLAG_SENT, made['index.html'])
+        self.assertNotIn(builder.FLAG_KEPT, made['index.html'])
+        self.assertRegex(made['index.html'], r'save it</a> in the settings \(Aa\)\.</p>\n<p class="about-missed">.*review\.html#privacy')
         for name, text in made.items():
             self.assertNotIn('{{', text, name)
             if name.endswith('.html'):

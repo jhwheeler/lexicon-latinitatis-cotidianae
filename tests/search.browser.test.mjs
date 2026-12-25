@@ -3009,7 +3009,7 @@ test('an entry is flagged in one tap: a box of reasons and a line to write, kept
   assert.deepEqual({ ...saved, t: 0 }, { v: 'flag', r: ['quantity', 'example'], n: 'sāpō or sapō?', t: 0, rev });
   assert.ok(saved.t >= before);
   assert.equal(await flag.getAttribute('aria-pressed'), 'true');
-  const state = /^You flagged this, \d+ [A-Z][a-z]+: vowel length, example\. sāpō or sapō\? Kept on this device until you send it: Review\.$/;
+  const state = /^You flagged this, \d+ [A-Z][a-z]+: vowel length, example\. sāpō or sapō\? Kept on this device only; it has not been sent to anyone: Review\.$/;
   assert.match(await page.locator('.verdict-state').textContent(), state);
   assert.equal(await page.locator('.verdict-state a').getAttribute('href'), '../review.html');
   assert.equal(await overflows(), false);
@@ -3291,7 +3291,7 @@ test('the review follows the language chosen for the practice; its page fits a p
   assert.equal(await page.locator('h1').textContent(), 'Recēnsiō');
   assert.equal(await page.title(), 'Recēnsiō · Latīnē dīcitur');
   assert.equal(await page.locator('.eyebrow').textContent(), 'Nihil hīc prō certō habētur, nisi quod recēnsor lēgit et probāvit.');
-  assert.equal(await page.locator('.r-intro').textContent(), 'Sī quid in lexicō vitiōsum vidētur, in ipsā pāginā notā. Notae in hōc nāvigātrō servantur, dōnec eās hinc mittās.');
+  assert.equal(await page.locator('.r-intro').textContent(), 'Sī quid in lexicō vitiōsum vidētur, in ipsā pāginā notā. Notae in hōc tantum nāvigātrō servantur, nec per sē mittuntur. Hinc eās per GitHub mittere potes, ubi ratiōne opus est; sine ratiōne nōndum mittī possunt.');
   assert.deepEqual(await page.locator('#review h2').allTextContents(), ['Summa', 'Mitte']);
   assert.deepEqual(await page.locator('#r-counts dd').allTextContents(), ['in lexicō probāta', 'recēnsenda restant', 'notāta, nōndum missa']);
   assert.equal(await page.locator('#r-send-help').textContent(), 'Nihil mittendum est.');
@@ -3307,7 +3307,7 @@ test('the review follows the language chosen for the practice; its page fits a p
   assert.deepEqual(await page.locator('.flagbox-chip').allTextContents(), ['verbum', 'quantitās', 'sēnsus', 'exemplum', 'fōns', 'aliud']);
   await page.locator('.flagbox-chip[data-reason="quantity"]').click();
   await page.locator('.flagbox-save').click();
-  assert.match(await page.locator('.verdict-state').textContent(), /^Notāvistī diē \d+ [A-Z][a-zāī]+: quantitās\. In hōc nāvigātrō servātur, dōnec mittās: Recēnsiō\.$/);
+  assert.match(await page.locator('.verdict-state').textContent(), /^Notāvistī diē \d+ [A-Z][a-zāī]+: quantitās\. In hōc tantum nāvigātrō servātur; nēminī missum est: Recēnsiō\.$/);
   // The report is in English whatever the page's language, and Sent is "Missa".
   await openReview();
   assert.equal(await page.locator('#r-send-help').textContent(),
@@ -3329,7 +3329,7 @@ test('the review follows the language chosen for the practice; its page fits a p
   await page.locator('#r-lang button[data-lang="en"]').click();
   assert.equal(await page.locator('h1').textContent(), 'Review');
   assert.equal(await page.locator('.eyebrow').textContent(), 'Every entry is a draft until the editor has read it.');
-  assert.equal(await page.locator('.r-intro').textContent(), 'If something in the lexicon looks wrong, flag it on its own page. Flags are kept on this device until you send them from here.');
+  assert.equal(await page.locator('.r-intro').textContent(), 'If something in the lexicon looks wrong, flag it on its own page. Flags are kept on this device only, and are not sent by themselves. From here you can send them through GitHub, where you need an account; sending them without one is not possible yet.');
   assert.equal(await page.evaluate(() => localStorage.getItem('lexicon-practice-lang')), 'en');
   // Without scripts the page says how things stand and where to report a problem.
   const context = await browser.newContext({ javaScriptEnabled: false });

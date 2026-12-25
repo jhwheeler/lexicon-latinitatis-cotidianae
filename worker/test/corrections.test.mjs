@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import worker from '../src/index.js';
 
-const { MAX_BODY, isBearer, isJson, readBody, senderMark, senderOf, validateCorrection } = worker.rules;
+const { CONTACT_KEPT, MAX_BODY, isBearer, isJson, readBody, senderMark, senderOf, validateCorrection, withoutAddresses } = worker.rules;
 
 const SITE = 'https://latinedicitur.com', API = 'https://api.latinedicitur.com';
 const good = { entry: 'soap', revision: 'b5539a9e', url: `${SITE}/c/soap.html`, kind: 'wrong', note: 'sāpō', contact: '', lang: 'en', website: '' };
@@ -17,6 +17,8 @@ test('a correction is taken, cleaned, and stripped of what is not stored', () =>
   assert.deepEqual(check({}), { ok: true, value: { entry: 'soap', revision: 'b5539a9e', url: `${SITE}/c/soap.html`, kind: 'wrong', note: 'sāpō', contact: '', lang: 'en' } });
   const { value } = check({ note: '  one\r\ntwo\u0000\u202e  ', contact: ' a@b.example \n', url: `${SITE}/practice.html?q=x#y` });
   assert.deepEqual([value.note, value.contact, value.url], ['one\ntwo', 'a@b.example', `${SITE}/practice.html`]);
+  // What nobody can see goes too: tag characters (here a hidden "hi"), zero-width signs, variation selectors.
+  assert.equal(check({ note: 'so\u{e0068}\u{e0069}a\u200bp\u{e0101}\ufeff\u00ad' }).value.note, 'soap');
   const { note, contact, website, ...bare } = good;
   assert.equal(validateCorrection(bare, [SITE]).ok, true, 'the note, the contact, and the honeypot may be left out');
   assert.equal(check({ note: 'x'.repeat(2000), contact: 'x'.repeat(200) }).ok, true);
@@ -58,6 +60,9 @@ test('a sender is a keyed mark for one day, never an address', async () => {
   assert.equal(senderOf('2001:0DB8:1:2:3:4:5:6'), '2001:db8:1:2::/64');
   assert.equal(senderOf('2001:db8:1:2::9'), '2001:db8:1:2::/64');
   assert.equal(senderOf('2001:db8::1'), '2001:db8:0:0::/64');
+  assert.equal(senderOf('2001:0DB8:1:2:3:4:5:6', 3), '2001:db8:1::/48');
+  assert.equal(senderOf('2001:db8::1', 3), '2001:db8:0::/48');
+  assert.equal(senderOf(''), 'unknown');
   const mark = await senderMark('203.0.113.9', '2026-12-23', 'salt');
   assert.match(mark, /^[0-9a-f]{64}$/);
   assert.equal(await senderMark('203.0.113.9', '2026-12-23', 'salt'), mark);
@@ -99,7 +104,7 @@ test('a correction is stored as text, with no address anywhere and no cookie', a
   assert.equal(response.headers.get('Access-Control-Allow-Origin'), SITE);
   const [row] = db.prepare('SELECT * FROM corrections').all();
   assert.match(row.received_at, /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z$/);
-  assert.deepEqual({ ...row, received_at: '' }, { id: 1, received_at: '', entry: 'soap', revision: 'b5539a9e', url: `${SITE}/c/soap.html`, kind: 'wrong', note, contact: 'a@b.example', lang: 'en', status: 'new' });
+  assert.deepEqual({ ...row, received_at: '' }, { id: 1, received_at: '', entry: 'soap', revision: 'b5539a9e', url: `${SITE}/c/soap.html`, kind: 'wrong', note, contact: 'a@b.example', lang: 'en', status: 'new', handled_at: null, cleared: 0 });
   assert.doesNotMatch(JSON.stringify([row, db.prepare('SELECT * FROM senders').all()]), /203\.0\.113/);
 });
 
@@ -148,7 +153,7 @@ test('the API says what it is, and answers in JSON', async () => {
 
 test('a sender may send twenty a day, another sender still can, and the day after the marks go', async () => {
   const { db, env, post } = setUp();
-  for (let i = 0; i < 20; i += 1) assert.equal((await post(good)).status, 201);
+  for (let i = 0; i < 20; i += 1) assert.equal((await post({ ...good, note: `note ${i}` })).status, 201);
   assert.equal((await post(good)).status, 429);
   assert.equal((await post(good, { 'CF-Connecting-IP': '203.0.113.10' })).status, 201);
   assert.equal(db.prepare('SELECT count(*) AS n FROM corrections').get().n, 21);
@@ -157,6 +162,77 @@ test('a sender may send twenty a day, another sender still can, and the day afte
   db.prepare("UPDATE senders SET day = '2026-01-01'").run();
   await worker.scheduled({}, env);
   assert.equal(db.prepare('SELECT count(*) AS n FROM senders').get().n, 0);
+});
+
+const fromAddress = (post, ip, note) => post({ ...good, note }, { 'CF-Connecting-IP': ip });
+const marks = db => db.prepare('SELECT count(*) AS n FROM senders').get().n;
+
+test('one IPv6 household is one sender, and a whole network cannot use up everyone’s day', async () => {
+  const { db, post } = setUp();
+  for (let i = 0; i < 20; i += 1) assert.equal((await fromAddress(post, `2001:db8:1:1::${i + 1}`, `a ${i}`)).status, 201);
+  // Refused, and nothing is written: neither a row nor a count of the network's.
+  for (let i = 0; i < 5; i += 1) assert.equal((await fromAddress(post, `2001:db8:1:1::${i + 1}`, `b ${i}`)).status, 429);
+  assert.deepEqual(db.prepare('SELECT n FROM senders').all().map(row => row.n), [20, 20, 20]);
+  let taken = 0;
+  for (let i = 0; i < 100; i += 1) taken += (await fromAddress(post, `2001:db8:1:${(i + 2).toString(16)}::1`, `c ${i}`)).status === 201;
+  assert.equal(taken, 40, 'sixty a day from one /48');
+  assert.equal(marks(db), 1 + 40 + 2, 'no row for whoever was refused');
+  assert.equal((await fromAddress(post, '2001:db8:2:1::1', 'd')).status, 201, 'another network still can');
+  assert.equal((await fromAddress(post, '203.0.113.9', 'e')).status, 201);
+});
+
+test('once the day is full, the table of the senders grows no more', async () => {
+  const { db, post } = setUp();
+  await post(good);
+  db.prepare("UPDATE senders SET n = 500 WHERE who = '*'").run();
+  const full = marks(db);
+  for (let i = 0; i < 50; i += 1) assert.equal((await fromAddress(post, `2001:db8:${i + 1}:1::1`, 'x')).status, 429);
+  assert.equal(marks(db), full);
+});
+
+test('the same correction sent twice within a day is stored once', async () => {
+  const { db, post } = setUp();
+  const stored = () => db.prepare('SELECT count(*) AS n FROM corrections').get().n;
+  for (let i = 0; i < 2; i += 1) assert.deepEqual(await (await post(good)).json(), { ok: true });
+  assert.equal(stored(), 1);
+  await post({ ...good, note: 'something else' }); await post({ ...good, contact: 'a@b.example' });
+  assert.equal(stored(), 3);
+  db.prepare("UPDATE corrections SET received_at = '2026-01-01T00:00:00.000Z'").run();
+  await post(good);
+  assert.equal(stored(), 4);
+});
+
+test('the addresses in a note: the rules of scripts/addresses.py', () => {
+  for (const [text, left] of JSON.parse(readFileSync(new URL('../../tests/fixtures/addresses.json', import.meta.url), 'utf-8'))) assert.equal(withoutAddresses(text), left);
+  const start = Date.now();
+  for (const part of ['a', 'a ', 'a.', '@', '1 ', 'a at ', '(at)', 'a dot ', '%40', '(', ' ']) withoutAddresses(part.repeat(2000).slice(0, 2000));
+  assert.ok(Date.now() - start < 5000);
+});
+
+test('a reader’s address goes ninety days after the correction was handled, and spam the next night', async () => {
+  const { db, env, post, admin } = setUp();
+  for (const [i, note] of ['old, from maria@example.org', 'plain', 'recent, from maria@example.org', 'not handled, from maria@example.org', 'spam'].entries())
+    await post({ ...good, note, contact: `r${i}@example.org` });
+  const mark = (id, status) => admin(`/v1/corrections/${id}/status`, { method: 'POST', body: JSON.stringify({ status }) });
+  for (const id of [1, 2, 3]) await mark(id, 'handled');
+  await mark(5, 'spam');
+  const ago = days => new Date(Date.now() - days * 86400e3).toISOString();
+  const set = db.prepare('UPDATE corrections SET handled_at = ? WHERE id = ?');
+  set.run(ago(CONTACT_KEPT + 0.01), 1); set.run(ago(CONTACT_KEPT + 30), 2); set.run(ago(CONTACT_KEPT - 0.01), 3);
+  db.prepare('UPDATE corrections SET received_at = ? WHERE id = 4').run(ago(400));
+  // Marked again, it is not kept for longer.
+  await mark(1, 'handled');
+  for (let night = 0; night < 2; night += 1) {
+    await worker.scheduled({}, env);
+    assert.deepEqual(db.prepare('SELECT id, note, contact, cleared FROM corrections ORDER BY id').all().map(row => Object.values(row)), [
+      [1, 'old, from [address]', '', 1], [2, 'plain', '', 1], [3, 'recent, from maria@example.org', 'r2@example.org', 0], [4, 'not handled, from maria@example.org', 'r3@example.org', 0]]);
+  }
+  await mark(3, 'new');
+  assert.equal(db.prepare('SELECT handled_at FROM corrections WHERE id = 3').get().handled_at, null);
+});
+
+test('the site says as many days as the Worker keeps an address', () => {
+  assert.equal(Number(/const CONTACT_KEPT = \{ days: (\d+),/.exec(readFileSync(new URL('../../src/review.js', import.meta.url), 'utf-8'))[1]), CONTACT_KEPT);
 });
 
 test('without the salt nothing is stored, and the answer tells nothing', async t => {

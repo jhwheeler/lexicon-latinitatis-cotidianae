@@ -1,0 +1,21 @@
+[
+  ["Write to me: maria.petrova@example.org", "Write to me: [address]"],
+  ["(maria@example.org), please", "[address] please"],
+  ["maria @ example.org is me", "[address] is me"],
+  ["maria@ example.org", "[address]"],
+  ["maria＠example.org or mailto:maria%40example.org", "[address] or [address]"],
+  ["мария@пример.бг", "[address]"],
+  ["maria@localhost and @maria", "[address] and [address]"],
+  ["maria (at) example (dot) org, thanks", "[address] thanks"],
+  ["maria [at] example.org", "[address]"],
+  ["maria at example dot co dot uk", "[address]"],
+  ["maria at example.org", "[address]"],
+  ["one a@b.example\ntwo c@d.example", "one [address]\ntwo [address]"],
+  ["call +359 888 123 456", "call [number]"],
+  ["call 00359888123456 or (089) 123-456-78", "call [number] or [number]"],
+  ["the sign @ is missing here", "the sign @ is missing here"],
+  ["look at soap.html, at the end. Sāpō at bottom.", "look at soap.html, at the end. Sāpō at bottom."],
+  ["Cic. Att. IV 2, 4; 1908-1912; 2026-12-25; p. 1234", "Cic. Att. IV 2, 4; 1908-1912; 2026-12-25; p. 1234"],
+  ["«sāpō» an sapō? cf. Plin. NH XXVIII 191", "«sāpō» an sapō? cf. Plin. NH XXVIII 191"],
+  ["", ""]
+]

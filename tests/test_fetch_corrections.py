@@ -9,6 +9,7 @@ from pathlib import Path
 import shutil
 import tempfile
 import threading
+import time
 import unittest
 from unittest import mock
 
@@ -93,6 +94,24 @@ class FetchCorrectionsTests(unittest.TestCase):
     def test_a_note_cannot_write_the_marks_of_the_flags_file(self):
         self.assertEqual(corrections.verdict(row(1, note='x <!-- flags -->', kind='odd'))['note'], '[other] x ‹!-- flags --›')
         self.assertEqual(corrections.verdict(row(1, note=''))['note'], '[missing]')
+
+    def test_an_address_in_the_note_is_in_no_file(self):
+        for text, public in json.loads((ROOT / 'tests/fixtures/addresses.json').read_text(encoding='utf-8')):
+            self.assertEqual(corrections.without_addresses(text), public)
+        note = 'Write to me: maria.petrova@example.org,\nor +359 888 123 456'
+        out = corrections.report([row(1, note=note, contact='maria.petrova@example.org')])
+        self.assertIn('[missing] Write to me: [address] or [number]', out)
+        self.assertNotRegex(out, 'petrova|888')
+        # A report that came another way (review.html, an issue) is written to the file without it too.
+        verdict = {**corrections.verdict(row(1)), 'note': note}
+        record = json.loads((ROOT / 'data/concepts/soap.json').read_text(encoding='utf-8'))
+        self.assertNotRegex(review.flag_line(verdict, record, False), 'petrova|888')
+
+    def test_a_note_made_to_be_slow_to_read_is_not(self):
+        start = time.monotonic()
+        for part in ('a', 'a ', 'a.', '@', '1 ', 'a at ', '(at)', 'a dot ', '%40', '(', ' '):
+            corrections.without_addresses((part * 2000)[:2000])
+        self.assertLess(time.monotonic() - start, 5)
 
     def test_corrections_are_marked_by_their_numbers(self):
         self.assertEqual(self.run_script('--mark', 'handled', '1', '2')[0], 0)

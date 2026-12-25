@@ -53,7 +53,7 @@ beforeEach(async () => {
   db.exec(readFileSync(new URL('../worker/schema.sql', import.meta.url), 'utf-8'));
   const DB = { prepare: sql => ({ bind: (...values) => {
     const statement = db.prepare(sql);
-    return { first: async () => statement.get(...values) ?? null, run: async () => statement.run(...values) };
+    return { first: async () => statement.get(...values) ?? null, all: async () => ({ results: statement.all(...values) }), run: async () => statement.run(...values) };
   } }) };
   env = { DB, IP_SALT: 'salt', ADMIN_TOKEN: 'admin', ALLOWED_ORIGINS: base.slice(0, -1) };
   endpoint = `${home}v1/corrections`; answer = null; asked = []; errors = []; elsewhere = [];
@@ -79,17 +79,22 @@ test('with no endpoint the flag is what it was: no form, no request, nothing abo
   await page.locator('.verdict-flag').click();
   assert.equal(await page.locator('.flagbox-send, .flagbox textarea, .flagbox-trap').count(), 0);
   assert.equal(await page.locator('.flagbox-chip').count(), 6);
+  // The box and what it says afterwards do not suggest that anything is sent.
+  assert.equal(await page.locator('.flagbox-save').textContent(), 'Save');
+  assert.match(await page.locator('.flagbox-alt').textContent(), /^This is saved on this device only: it is not sent to anyone\. Sending it without an account is not possible yet/);
   await page.locator('.flagbox-save').click();
-  assert.match(await page.locator('.verdict-state').textContent(), /Kept on this device until you send it: Review\.$/);
+  assert.match(await page.locator('.verdict-state').textContent(), /Kept on this device only; it has not been sent to anyone: Review\.$/);
+  assert.doesNotMatch(await page.locator('.verdict').textContent(), /Sent|Thank/);
   await page.goto(base + 'review.html');
   await page.locator('#review:not([hidden])').waitFor();
   assert.equal(await page.locator('#privacy').count(), 0);
-  assert.match(await page.locator('.r-intro').textContent(), /Flags are kept on this device until you send them from here\.$/);
+  assert.match(await page.locator('.r-intro').textContent(), /Flags are kept on this device only, and are not sent by themselves\..*sending them without one is not possible yet\.$/);
   assert.deepEqual([asked, elsewhere, errors], [[], [], []]);
 });
 
 test('a correction is sent from an entry, without an account, and thanked', async () => {
   await open();
+  assert.doesNotMatch(await page.locator('.verdict').textContent(), /only|not possible/);
   assert.deepEqual(asked, [], 'nothing is asked before the reader sends');
   await page.locator('.verdict-flag').click();
   assert.deepEqual(await page.locator('.flagbox-chip').allTextContents(), ['something is wrong', 'unclear', 'something is missing', 'other']);
@@ -105,7 +110,7 @@ test('a correction is sent from an entry, without an account, and thanked', asyn
   assert.equal(await page.locator('.flagbox').count(), 0);
   const rev = await page.locator('article.concept').getAttribute('data-rev');
   assert.deepEqual(rows().map(row => ({ ...row, received_at: '' })), [{ id: 1, received_at: '', entry: 'soap', revision: rev, url: `${base}c/soap.html`,
-    kind: 'missing', note: 'sāpō?\nsecond line', contact: 'reader@example.org', lang: 'en', status: 'new' }]);
+    kind: 'missing', note: 'sāpō?\nsecond line', contact: 'reader@example.org', lang: 'en', status: 'new', handled_at: null, cleared: 0 }]);
   assert.equal(asked.length, 1);
   assert.equal(asked[0].headers.cookie, undefined);
   assert.deepEqual(elsewhere, [`POST ${home}v1/corrections`], 'one request to one other host');
@@ -154,11 +159,17 @@ test('what cannot be sent is kept, said to be kept, and sent at the next try', a
   // It waits on the review page too, for the report as it always was; the address stays out of it.
   await context.setOffline(false);
   await page.goto(base + 'review.html');
+  assert.match(await page.locator('.r-intro').textContent(), /flag it on its own page and send it from there/);
   await page.locator('#r-build').click();
   const report = await page.locator('#r-report').inputValue();
   assert.doesNotMatch(report, /reader@example\.org/);
   const [verdict] = JSON.parse(/```json\n([\s\S]*)\n```/.exec(report)[1]).verdicts;
   assert.deepEqual([verdict.id, verdict.reasons, verdict.note], ['soap', ['other'], '[unclear] a note']);
+  // Said to be sent on the review page: the flag stays, the address goes.
+  const unsent = await page.evaluate(() => localStorage.getItem('lexicon-review'));
+  await page.locator('#r-sent').click();
+  assert.deepEqual([(await kept()).soap.c, (await kept()).soap.sent > 0], [undefined, true]);
+  await page.evaluate(value => localStorage.setItem('lexicon-review', value), unsent);
   await open();
   await page.locator('.verdict-flag').click();
   assert.equal(await page.locator('.flagbox-chip[aria-pressed="true"]').textContent(), 'unclear');
@@ -166,6 +177,36 @@ test('what cannot be sent is kept, said to be kept, and sent at the next try', a
   await page.getByText('Sent. Thank you.').waitFor();
   assert.deepEqual(rows().map(row => [row.kind, row.note, row.contact]), [['unclear', 'a note', 'reader@example.org']]);
   assert.deepEqual(errors, []);
+});
+
+test('it is said to be kept only when it is; what can be neither sent nor kept stays in the box', async () => {
+  const blocks = [['full', () => { Storage.prototype.setItem = () => { throw new Error('full'); }; }], ['kept nowhere', () => { Storage.prototype.setItem = () => {}; }]];
+  for (const [what, block] of blocks) {
+    const own = await browser.newContext({ serviceWorkers: 'block' });
+    try {
+      await own.addInitScript(block);
+      page = await own.newPage();
+      endpoint = `${home}v1/corrections`; answer = () => Response.json({}, { status: 503 });
+      await open();
+      await page.locator('.verdict-flag').click();
+      await page.locator('.flagbox textarea').fill('a long note');
+      await page.locator('.flagbox-save').click();
+      await page.getByText('It could not be sent, and this browser could not keep it.').waitFor();
+      assert.equal(await page.locator('.flagbox textarea').inputValue(), 'a long note', what);
+      assert.doesNotMatch(await page.locator('article').textContent(), /kept on this device/i, what);
+      // The connection is back: the same box sends it.
+      answer = null;
+      await page.locator('.flagbox-save').click();
+      await page.getByText('Sent. Thank you.').waitFor();
+      // With no endpoint the flag does not say that it is kept either.
+      endpoint = '';
+      await open();
+      await page.locator('.verdict-flag').click();
+      await page.locator('.flagbox-save').click();
+      assert.match(await page.locator('.verdict-state').textContent(), /This browser could not keep it: it will be lost when you leave this page\.$/, what);
+    } finally { await own.close(); }
+  }
+  assert.equal(rows().length, 1, 'the same note twice within a day is stored once');
 });
 
 test('the trap is out of a reader’s way, and what fills it in is refused', async () => {
@@ -220,6 +261,10 @@ test('the form fits a phone in both languages, and says what is stored', async (
     // Rules, not boxes: a field has its lower rule and nothing else.
     assert.deepEqual(await page.locator('.flagbox textarea').evaluate(node => { const s = getComputedStyle(node); return [s.borderTopWidth, s.borderBottomWidth, s.borderRadius]; }), ['0px', '1px', '0px']);
   }
+  // What the form says is sent is what is sent, with what becomes of the address.
+  const says = await page.locator('.flagbox-alt').textContent();
+  assert.match(says, /the page and its version, the kind of correction, your note, the language you read in, and your address/);
+  assert.match(says, /never published, and it is deleted 90 days after/);
   await setLanguage('la');
   await open();
   await page.locator('.verdict-flag').click();
@@ -232,7 +277,9 @@ test('the form fits a phone in both languages, and says what is stored', async (
   await page.locator('#privacy h2').waitFor();
   assert.equal(await page.locator('#privacy h2').textContent(), 'Quid servētur');
   await page.locator('#r-lang [data-lang="en"]').click();
-  assert.match(await page.locator('#privacy').textContent(), /Your IP address is not stored/);
+  const privacy = await page.locator('#privacy').textContent();
+  for (const said of [/the page and its version, the kind of correction you chose, your note, the language you read in, the day and time, and your email address/,
+    /The address is deleted 90 days after we have dealt with the correction, also where you wrote it in the note/, /Your IP address is not stored/, /without any email address in it; your address is never published/]) assert.match(privacy, said);
   assert.equal(await overflows(), false);
   assert.deepEqual(errors, []);
 });

@@ -1,0 +1,3084 @@
+{
+ "slug": "celsus",
+ "title": "Locī ex Celsō — *Dē medicīnā*: health in the house",
+ "rows": 170,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Lines that can be said as they stand when someone in the house is well, tired, hungry, or in bed with a cold. Cite as \"(Med. III 6)\": book, chapter; \"(Med. I praef.)\" is the introduction to a book."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Celsus belongs in the house.** Aulus Cornelius Celsus wrote under Tiberius, in the generation after Livy, and his eight books on medicine are almost all that is left of a great encyclopedia. He explains in plain classical prose things that Roman writers mostly leave to the Greeks or do not mention: how a healthy person should live (book I), what the seasons do to the body, and which foods are heavy and which light (book II), how a doctor should come into a sick person's room and what to do for a fever (book III), colds, coughs, and upset stomachs (book IV), small wounds, bandages, and splinters (book V), eyes, ears, and teeth (book VI), and the names of the bones (book VIII). His sentences are short, his rules are sensible, and most of his verbs are the ones a parent needs: *oportet, dēbet, opus est, satis est*. He is kind as well: he sits down before he feels the pulse (III 6), prescribes stories and games (III 18), and says that children are not to be treated like grown men (III 7)."
+  },
+  {
+   "type": "prose",
+   "md": "**What this is not.** It is a collection of Latin, not of medical advice. Much of Celsus's treatment (bleeding, long fasts, keeping drink from the feverish) was mistaken or is dangerous; the bleeding and the harsher cures have been left out. Where a line that is good Latin stands beside such advice, or gives a view that is no longer held, the Use column says \"the ancient view, not advice\". Surgery, and whatever is not for a child's ears, was left out."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every phrase was checked by a script against the text of the Tesserae corpus (celsus.de_medicina.part.1.tess … part.8.tess): macrons removed, *u/v* and *i/j* made alike, punctuation dropped, and each stretch between ellipses searched for in order within the cited chapter; every one was found. It is the only text of Celsus that was at hand, so the whole collection rests on a single transcription, *(ūnus fōns)*, and no variants are given. That file marks book and chapter but not the sections of the modern editions, and so the places here stop at the chapter. It has slips of its own (*ali obessi* for *aliī obēsī*, I 3); lines where it looked wrong were not used, and hyphens left from line ends were ignored. Its spelling is kept (*inbēcillus, inmodicē, conlīsa, adsūmere, oportūnē*). *Edere* \"eat\" has its short forms: *hieme plūs ēsse convenit* (I 3) is \"to eat\". Only the *j* of the compounds of *jaciō* is written in as the house writes it (*ējicere* for the file's *eicere*). *Cerasium* \"cherry\" (II 24) is his form; the usual word is *cerasum*, and Lewis & Short cites this very place under *cerasum*, so other editions probably read that."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Vīta sānī hominis"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-i-1",
+     "cite": "Med. I 1",
+     "cells": [
+      "Med.",
+      "I 1",
+      "sānus homō, quī et bene valet et suae spontis est, nūllīs obligāre sē lēgibus dēbet",
+      "\"a healthy person, who is both well and his own master, ought not to tie himself to any rules\" — against every diet and regime (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-1--2",
+     "cite": "Med. I 1",
+     "cells": [
+      "Med.",
+      "I 1",
+      "hunc oportet varium habēre vītae genus",
+      "\"he ought to have a varied way of life\" — the opening rule of the book; a reason for doing something different today (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-1--3",
+     "cite": "Med. I 1",
+     "cells": [
+      "Med.",
+      "I 1",
+      "modo rūrī esse, modo in urbe, saepiusque in agrō",
+      "\"to be now in the country, now in town, and more often out in the fields\" — where to spend the day (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-1--4",
+     "cite": "Med. I 1",
+     "cells": [
+      "Med.",
+      "I 1",
+      "nāvigāre, vēnārī, quiēscere interdum, sed frequentius sē exercēre",
+      "\"to sail, to hunt, to rest sometimes, but more often to take exercise\" — the plan of a good week (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-1--5",
+     "cite": "Med. I 1",
+     "cells": [
+      "Med.",
+      "I 1",
+      "ignāvia corpus hebetat, labor firmat",
+      "\"idleness dulls the body, work strengthens it\" — getting someone off the sofa (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-2",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "habitāre vērō aedificiō lūcidō, perflātum aestīvum, hībernum sōlem habente",
+      "\"to live in a bright building that has a breeze through it in summer and the sun in winter\" — what to look for in a house (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-3",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "cum quis mūtāre aliquid volet, paulātim dēbēbit adsuēscere",
+      "\"when someone wants to change something, he will have to get used to it little by little\" — new habits, a new bed, a new school (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-3--2",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "ante omnia autem nōrit quisque nātūram suī corporis",
+      "\"but above all, let everyone know the nature of his own body\" — what suits one person need not suit another (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-3--3",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "rārō quisquam nōn aliquam partem corporis inbēcillam habet",
+      "\"hardly anyone is without some weak part of the body\" — comfort for the one who is always catching cold (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-3--4",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "tempus quoque annī cōnsīderāre oportet",
+      "\"one should think of the time of year as well\" — choosing clothes, food, or an outing (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Somnus et vigilia"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-i-2--2",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "ubi experrēctus est aliquis, paulum intermittere",
+      "\"when someone has woken up, to wait a little\" — no need to jump out of bed (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-2--3",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "sī māne surgendī necessitās fuit, redormīre",
+      "\"if there was a need to get up early, to go back to sleep\" — after an early start (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-2--4",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "longīs diēbus merīdiārī potius ante cibum; sī minus, post eum",
+      "\"on long days, to take the midday nap before eating rather; if not, after it\" — settling when the nap will be (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "mensa",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-2--5",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "per hiemem potissimum tōtīs noctibus conquiēscere",
+      "\"in winter it is best to rest the whole night through\" — long nights, early bed (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-2--6",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "tum paulisper invigilat, deinde bene dormit",
+      "\"then he stays awake for a little while, and after that he sleeps well\" — a story between supper and bed (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-3--5",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "fatīgātō cotīdiānum cubīle tūtissimum est",
+      "\"for a tired person his own everyday bed is the safest\" — home again after a journey (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-3--6",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "lassat enim quod contrā cōnsuētūdinem, seu molle seu dūrum est",
+      "\"for what goes against habit is tiring, whether it is soft or hard\" — the first night in a strange bed (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "vesper",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-3--7",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "somnus et plēnus et nōn nimis longus, molle cubīle, animī sēcūritās",
+      "\"sleep that is both sound and not too long, a soft bed, a mind free from care\" — Celsus lists them among the things that put flesh on the body; a wish at the bedside (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-ii-19",
+     "cite": "Med. II 19",
+     "cells": [
+      "Med.",
+      "II 19",
+      "quaedam somnum movent, quaedam sēnsum excitant",
+      "\"some things bring on sleep, some wake up the senses\" — warm milk and coffee (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-ii-32",
+     "cite": "Med. II 32",
+     "cells": [
+      "Med.",
+      "II 32",
+      "somnō vērō aptum est … lactūca, maximēque aestīva",
+      "\"but good for sleep is … lettuce, and summer lettuce most of all\" — salad at supper (the poppy, which he names first, is left out) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "mensa",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-iii-4",
+     "cite": "Med. III 4",
+     "cells": [
+      "Med.",
+      "III 4",
+      "noctū, sī fierī potest, conquiēscat",
+      "\"at night, if it can be managed, let him rest\" — of anyone who is ill, or just very lively at ten o'clock (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iii-18",
+     "cite": "Med. III 18",
+     "cells": [
+      "Med.",
+      "III 18",
+      "cōnfert etiam aliquid ad somnum sīlānus juxtā cadēns",
+      "\"a fountain splashing nearby also does something for sleep\" — a stream or the rain outside the window (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iii-18--2",
+     "cite": "Med. III 18",
+     "cells": [
+      "Med.",
+      "III 18",
+      "vel gestātiō post cibum et noctū, maximēque suspēnsī lectī mōtus",
+      "\"or being carried about after a meal and at night, and above all the rocking of a hanging bed\" — a pram, a cradle, a hammock, or a drive in the car (on sleep that will not come) (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-iii-22",
+     "cite": "Med. III 22",
+     "cells": [
+      "Med.",
+      "III 22",
+      "somnō indulgendum",
+      "\"one should give in to sleep\" — when the eyes are closing already (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "valetudo"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Exercitātiō, ambulātiō, quiēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-i-2--7",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "prīma autem ejus cūrātiō exercitātiō est, quae semper antecēdere cibum dēbet",
+      "\"but the first care of it is exercise, which should always come before eating\" — out to play before lunch (\"it\" is the body) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-2--8",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "commodē vērō exercent clāra lēctiō, arma, pila, cursus, ambulātiō",
+      "\"good exercise is given by reading aloud, fencing, ball games, running, and walking\" — what shall we do this afternoon? (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-i-2--9",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "melius ascēnsus quoque et dēscēnsus cum quādam varietāte corpus moveat",
+      "\"going up and coming down also moves the body better, with a certain variety\" — choosing the hill path over the flat one (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-2--10",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "melior autem est sub dīvō quam in porticū",
+      "\"but it is better in the open air than under a colonnade\" — of a walk; go outside (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-2--11",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "exercitātiōnis autem plērumque fīnis esse dēbet sūdor aut certē lassitūdō",
+      "\"the end of exercise should usually be sweat, or at any rate tiredness\" — coming home red in the face (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "ludus",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-2--12",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "post haec paulum conquiēscere opus est",
+      "\"after this one needs to rest a little\" — after the game, the climb, or the housework (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-3--8",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "surgere oportet et lentē paulum ambulāre",
+      "\"one should get up and walk a little, slowly\" — after a long rest or a long sit (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-3--9",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "levatque lassitūdinem etiam labōris mūtātiō",
+      "\"and a change of work relieves tiredness too\" — from digging to watering (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-3--10",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "omnem etiam labōrem facilius vel puer vel senex quam īnsuētus homō sustinet",
+      "\"even a child or an old man bears any work more easily than a man who is not used to it\" — when the small helper outlasts the visitor (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-3--11",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "quī vērō tōtō diē vel in vehiculō vel in spectāculīs sēdit, huic nihil currendum sed lentē ambulandum est",
+      "\"but anyone who has sat all day in a carriage or at a show should not run at all, but walk slowly\" — after a day in the car (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-8",
+     "cite": "Med. I 8",
+     "cells": [
+      "Med.",
+      "I 8",
+      "legere clārē dēbet et post lēctiōnem ambulāre",
+      "\"he should read aloud, and walk after the reading\" — a lesson, then the garden (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-9",
+     "cite": "Med. I 9",
+     "cells": [
+      "Med.",
+      "I 9",
+      "sub dīvō quiēs optima est",
+      "\"rest in the open air is best\" — a blanket under the tree (Celsus says it of aching joints) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-10",
+     "cite": "Med. I 10",
+     "cells": [
+      "Med.",
+      "I 10",
+      "ambulāre sub diū ante aestum lēniter",
+      "\"to walk gently out of doors before the heat\" — an early walk on a hot day (from his rules for keeping well when there is illness about) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mane",
+      "caelum"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Balneum et vestis"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-i-1--6",
+     "cite": "Med. I 1",
+     "cells": [
+      "Med.",
+      "I 1",
+      "prōdest etiam interdum balineō, interdum aquīs frīgidīs ūtī",
+      "\"it also does good to use sometimes the hot bath, sometimes cold water\" — bath tonight, stream tomorrow (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-2--13",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "fovēre ōs multā aquā frīgidā dēbet",
+      "\"he should bathe his face with plenty of cold water\" — the morning wash (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-3--12",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "post iter prīmum sedīle, deinde ūnctiō",
+      "\"after the journey, first a seat, then a rub with oil\" — sit down first; everything else can wait (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-3--13",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "calida lavātiō et puerīs et senibus apta est",
+      "\"a hot bath suits both children and old people\" — bath time (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-3--14",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "lenta quoque in balineō mora, deinde cēna exigua prōdesse cōnsuērunt",
+      "\"a long slow stay in the bath too, and then a small supper, usually do good\" — the evening after a day of travel (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "vesper",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-3--15",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "frīgida lavātiō, carō assa, frīgidī cibī vel quī refrīgerent",
+      "\"a cold bath, roast meat, and food that is cold or cools you\" — the programme for a hot day (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "mensa",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-3--16",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "neque sine veste neque sine calceāmentīs prōdīre oportet",
+      "\"one should not go out without clothes or without shoes\" — at the door in autumn (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-3--17",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "neque sub dīvō nocte dormīre, aut certē bene operīrī",
+      "\"nor sleep in the open at night, or at least be well covered\" — blankets for a night in the tent (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-4",
+     "cite": "Med. I 4",
+     "cells": [
+      "Med.",
+      "I 4",
+      "sī cui capillī sunt, cotīdiē pectere",
+      "\"if he has any hair, to comb it every day\" — the morning battle with the comb (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-4--2",
+     "cite": "Med. I 4",
+     "cells": [
+      "Med.",
+      "I 4",
+      "capitī nihil aequē prōdest atque aqua frīgida",
+      "\"nothing does the head as much good as cold water\" — rinsing the hair at the tap (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iii-6",
+     "cite": "Med. III 6",
+     "cells": [
+      "Med.",
+      "III 6",
+      "linteum tepefacere oportet paulātimque singula membra dētergēre",
+      "\"one should warm a towel and dry the arms and legs little by little, one at a time\" — out of the bath; Celsus says it of a patient who has been sweating (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-v-26",
+     "cite": "Med. V 26",
+     "cells": [
+      "Med.",
+      "V 26",
+      "ea sīc temperanda est, ut manū contingentī jūcunda sit",
+      "\"it should be mixed so as to be pleasant to someone touching it with a hand\" — testing the bath water (he is speaking of warm water for a wound) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mēnsa: edere et bibere"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-i-1--7",
+     "cite": "Med. I 1",
+     "cells": [
+      "Med.",
+      "I 1",
+      "nūllum genus cibī fugere, quō populus ūtātur",
+      "\"to avoid no kind of food that ordinary people eat\" — to the one who will not touch what is on the table (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-1--8",
+     "cite": "Med. I 1",
+     "cells": [
+      "Med.",
+      "I 1",
+      "bis diē potius quam semel cibum capere",
+      "\"to eat twice a day rather than once\" — in defence of lunch (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-1--9",
+     "cite": "Med. I 1",
+     "cells": [
+      "Med.",
+      "I 1",
+      "et semper quam plūrimum, dummodo hunc concoquat",
+      "\"and always as much as possible, provided that he digests it\" — second helpings (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-2--14",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "ubi ad cibum ventum est, numquam ūtilis est nimia satietās",
+      "\"when it comes to food, eating too much is never good for you\" — before the third slice (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-2--15",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "saepe inūtilis nimia abstinentia",
+      "\"going without too much is often bad for you\" — the other half of the same sentence (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-2--16",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "cibus ā salsāmentīs, holeribus similibusque rēbus melius incipit",
+      "\"a meal begins better with salt fish, vegetables, and things of that kind\" — the salad comes first (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-i-2--17",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "tum carō adsūmenda est, quae assa optima aut ēlixa est",
+      "\"then meat should be eaten, which is best roast or boiled\" — the main course (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-i-2--18",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "secunda mēnsa bonō stomachō nihil nocet",
+      "\"dessert does no harm to a good digestion\" — bringing in the pudding (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-2--19",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "post satietātem nihil agendum",
+      "\"after eating one's fill, nothing is to be done\" — Sunday after lunch (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-3--18",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "inediam facillimē sustinent mediae aetātēs, minus juvenēs, minimē puerī",
+      "\"people in middle life find it easiest to go without food, the young less so, and children least of all\" — why the children are served first (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-3--19",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "maximēque eō eget, quī incrēscit",
+      "\"and the one who is growing needs it most of all\" — of food; filling a small plate again (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-3--20",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "hieme plūs ēsse convenit",
+      "\"in winter it is right to eat more\" — dumplings and stew (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-3--21",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "aestāte vērō et pōtiōne et cibō saepius corpus eget",
+      "\"but in summer the body needs both drink and food more often\" — packing the bag for the beach (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-3--22",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "pōtiō quam dīlūtissima, ut et sitim tollat nec corpus incendat",
+      "\"a drink as watered down as possible, so that it takes away thirst and does not heat the body\" — plenty of water in the juice (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-3--23",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "pōma nocēre quīdam putant, quae inmodicē tōtō diē plērumque sīc adsūmuntur, nē quid ex dēnsiōre cibō remittātur",
+      "\"some think that fruit is bad for you, which people mostly eat without limit all day long, and in such a way that they give up none of their heavier food\" — a child up the cherry tree; the fault, he says, is in the total (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-i-6",
+     "cite": "Med. I 6",
+     "cells": [
+      "Med.",
+      "I 6",
+      "semper autem post cibum conquiēscere, ac neque intendere animum",
+      "\"but always to rest after a meal, and not to strain the mind\" — no homework straight after lunch (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iii-2",
+     "cite": "Med. III 2",
+     "cells": [
+      "Med.",
+      "III 2",
+      "sī quid bibendum est, aqua",
+      "\"if anything has to be drunk, water\" — what is there to drink? (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iii-6--2",
+     "cite": "Med. III 6",
+     "cells": [
+      "Med.",
+      "III 6",
+      "facilius etiam sānī famem quam sitim sustinent",
+      "\"even healthy people bear hunger more easily than thirst\" — remember the water bottle (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iii-18--3",
+     "cite": "Med. III 18",
+     "cells": [
+      "Med.",
+      "III 18",
+      "ad cibum quoque quōsdam nōn dēsīderantēs redūxērunt iī, quī inter epulantēs eōs conlocārunt",
+      "\"some who had no wish for food were also brought back to it by those who seated them among people at a feast\" — a child who will not eat alone eats in company (Celsus says it of patients troubled in mind) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "amicitia"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cibī valentēs et levēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-ii-18",
+     "cite": "Med. II 18",
+     "cells": [
+      "Med.",
+      "II 18",
+      "plūs alimentī est in pāne quam in ūllō aliō",
+      "\"there is more nourishment in bread than in anything else\" — cutting the loaf (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-ii-18--2",
+     "cite": "Med. II 18",
+     "cells": [
+      "Med.",
+      "II 18",
+      "ōvum dūrum valentissimae māteriae est, molle vel sorbile inbēcillissimae",
+      "\"a hard-boiled egg is the most nourishing kind of food, a soft or runny one the least\" — how would you like your egg? (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-ii-18--3",
+     "cite": "Med. II 18",
+     "cells": [
+      "Med.",
+      "II 18",
+      "inbēcillīs hominibus rēbus īnfirmissimīs opus est",
+      "\"weak people need the lightest things\" — broth for the invalid (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-ii-18--4",
+     "cite": "Med. II 18",
+     "cells": [
+      "Med.",
+      "II 18",
+      "aqua levissima pluviālis est, deinde fontāna, tum ex flūmine, tum ex puteō",
+      "\"the lightest water is rainwater, then spring water, then water from a river, then from a well\" — filling the bottles at the spring; the ancient ranking by weight, not advice on what is clean (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-ii-19--2",
+     "cite": "Med. II 19",
+     "cells": [
+      "Med.",
+      "II 19",
+      "aliud aliī vel corporī vel valētūdinī convenit",
+      "\"one thing suits one body or state of health, another suits another\" — two children, two suppers (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-ii-24",
+     "cite": "Med. II 24",
+     "cells": [
+      "Med.",
+      "II 24",
+      "stomachō autem aptissima sunt … ex pōmīs cerasium, mōrum, sorbum, pirum fragile",
+      "\"but best for the digestion are … among fruits the cherry, the mulberry, the service berry, and the crisp pear\" — at the fruit stall (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-ii-25",
+     "cite": "Med. II 25",
+     "cells": [
+      "Med.",
+      "II 25",
+      "aliēna vērō stomachō sunt omnia tepida, omnia salsa, omnia jūrulenta, omnia praedulcia, omnia pinguia",
+      "\"but bad for the digestion are all lukewarm things, all salty, all stewed, all very sweet, and all fatty things\" — reading out the party menu (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-ii-26",
+     "cite": "Med. II 26",
+     "cells": [
+      "Med.",
+      "II 26",
+      "īnflant autem omnia ferē legūmina, omnia pinguia, omnia dulcia",
+      "\"but nearly all beans and peas, all fatty things, and all sweet things cause wind\" — explaining a noise at table (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-ii-26--2",
+     "cite": "Med. II 26",
+     "cells": [
+      "Med.",
+      "II 26",
+      "fēniculum vērō et anētum īnflātiōnēs etiam levant",
+      "\"but fennel and dill actually relieve wind\" — what the two herbs were taken for; the ancient view, not advice (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "hortus",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-ii-27",
+     "cite": "Med. II 27",
+     "cells": [
+      "Med.",
+      "II 27",
+      "calfaciunt piper, sāl, carō omnis jūrulenta, ālium, cēpa",
+      "\"warmth comes from pepper, salt, any stewed meat, garlic, and onion\" — a winter stew (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "culina",
+      "caelum"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Caelum et annī tempora"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-i-2--20",
+     "cite": "Med. I 2",
+     "cells": [
+      "Med.",
+      "I 2",
+      "cavēre merīdiānum sōlem, mātūtīnum et vespertīnum frīgus",
+      "\"to beware of the midday sun, and of the morning and evening cold\" — a hat at noon, a jumper at six (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-5",
+     "cite": "Med. I 5",
+     "cells": [
+      "Med.",
+      "I 5",
+      "sī caput in sōle prōtegit, nē incendātur",
+      "\"if he covers his head in the sun, so that it does not get burnt\" — put your hat on (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-ii-1",
+     "cite": "Med. II 1",
+     "cells": [
+      "Med.",
+      "II 1",
+      "salūberrimum vēr est, proximē deinde ab hōc hiemps",
+      "\"spring is the healthiest, and then, closest to it, winter\" — the four seasons in order of health (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-ii-1--2",
+     "cite": "Med. II 1",
+     "cells": [
+      "Med.",
+      "II 1",
+      "salūberrimī sunt serēnī diēs",
+      "\"clear days are the healthiest\" — opening the shutters on a blue sky (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-ii-1--3",
+     "cite": "Med. II 1",
+     "cells": [
+      "Med.",
+      "II 1",
+      "meliōrēs pluviī quam tantum nebulōsī nūbilīve",
+      "\"rainy ones are better than merely misty or cloudy ones\" — of days; looking out at the rain (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-ii-1--4",
+     "cite": "Med. II 1",
+     "cells": [
+      "Med.",
+      "II 1",
+      "merīdiānīs temporibus calor, nocturnīs atque mātūtīnīs simulque etiam vespertīnīs frīgus est",
+      "\"at midday it is hot, at night and in the morning, and in the evening as well, it is cold\" — autumn: dress in layers (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-ii-1--5",
+     "cite": "Med. II 1",
+     "cells": [
+      "Med.",
+      "II 1",
+      "aquilō tussim movet, faucēs exasperat",
+      "\"the north wind brings on a cough and roughens the throat\" — a scarf for a bitter day (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-ii-1--6",
+     "cite": "Med. II 1",
+     "cells": [
+      "Med.",
+      "II 1",
+      "omnis calor … mentem hebetat",
+      "\"all heat … dulls the mind\" — no lessons at two o'clock in July (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "caelum",
+      "schola"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Sī quis aegrōtat"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-ii-2",
+     "cite": "Med. II 2",
+     "cells": [
+      "Med.",
+      "II 2",
+      "sī loquī et movērī piget, sī corpus torpet",
+      "\"if he does not feel like talking or moving, if the body is sluggish\" — signs that someone is sickening for something (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-ii-3",
+     "cite": "Med. II 3",
+     "cells": [
+      "Med.",
+      "II 3",
+      "sī noctū dormit, interdiū vigilat",
+      "\"if he sleeps at night and is awake by day\" — a good sign in a fever (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-ii-3--2",
+     "cite": "Med. II 3",
+     "cells": [
+      "Med.",
+      "II 3",
+      "sternūmentum etiam inter bona indicia est, et cupiditās cibī",
+      "\"sneezing too is among the good signs, and so is wanting to eat\" — when the patient asks for toast (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-ii-14",
+     "cite": "Med. II 14",
+     "cells": [
+      "Med.",
+      "II 14",
+      "potest morbus minus gravis esse quam fuerit, neque ideō tamen solvī",
+      "\"an illness can be less severe than it was, and yet not be over\" — one more day at home (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iii-1",
+     "cite": "Med. III 1",
+     "cells": [
+      "Med.",
+      "III 1",
+      "nōn omnibus aegrīs eadem auxilia conveniunt",
+      "\"the same remedies do not suit all sick people\" — what worked for his sister may not work for him (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-iii-1--2",
+     "cite": "Med. III 1",
+     "cells": [
+      "Med.",
+      "III 1",
+      "nōn statim condemnētur, sī quid nōn statim prōfuit",
+      "\"let nothing be condemned at once if it did not help at once\" — giving a treatment time, in a long illness only (in a short, sharp one, he says, change quickly what is not helping) (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iii-2--2",
+     "cite": "Med. III 2",
+     "cells": [
+      "Med.",
+      "III 2",
+      "omnium optima sunt quiēs et abstinentia",
+      "\"the best things of all are rest and going without food\" — at the first signs of an illness; the fasting is the ancient view, not advice for a child (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-iii-4--2",
+     "cite": "Med. III 4",
+     "cells": [
+      "Med.",
+      "III 4",
+      "optimum vērō medicāmentum ejus est oportūnē cibus datus",
+      "\"but the best medicine for him is food given at the right time\" — soup when he asks for it (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iii-7",
+     "cite": "Med. III 7",
+     "cells": [
+      "Med.",
+      "III 7",
+      "nōn sīc puerī ut virī cūrārī dēbent",
+      "\"children should not be treated in the same way as grown men\" — reading the children's dose on the label (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iii-7--2",
+     "cite": "Med. III 7",
+     "cells": [
+      "Med.",
+      "III 7",
+      "eō conclāvī tenendus, quō multum et pūrum āërem trahere possit",
+      "\"he should be kept in a room where he can breathe plenty of clean air\" — open the window (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iii-7--3",
+     "cite": "Med. III 7",
+     "cells": [
+      "Med.",
+      "III 7",
+      "neque multīs vestīmentīs strangulandus, sed admodum levibus tantum vēlandus est",
+      "\"nor should he be smothered in a lot of clothes, but only covered with very light ones\" — a feverish child under three quilts (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iii-10",
+     "cite": "Med. III 10",
+     "cells": [
+      "Med.",
+      "III 10",
+      "notae vērō īnflammātiōnis sunt quattuor: rubor et tumor cum calōre et dolōre",
+      "\"but the signs of inflammation are four: redness and swelling, with heat and pain\" — the famous four, for looking at a sore finger (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Gravēdō, tussis, faucēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-i-5--2",
+     "cite": "Med. I 5",
+     "cells": [
+      "Med.",
+      "I 5",
+      "vītārī etiam gravīdinēs dēstillātiōnēsque possunt",
+      "\"heavy colds and running noses can also be avoided\" — hats, scarves, and clean hands (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-iii-22--2",
+     "cite": "Med. III 22",
+     "cells": [
+      "Med.",
+      "III 22",
+      "ōs obtegendum; faucēs vēlandae; tussicula suīs remediīs fīnienda",
+      "\"the mouth should be covered; the throat wrapped up; the little cough ended with its own remedies\" — going out with a cough (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iv-5",
+     "cite": "Med. IV 5",
+     "cells": [
+      "Med.",
+      "IV 5",
+      "frequentia sternūmenta sunt",
+      "\"there is sneeze after sneeze\" — the third handkerchief (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iv-5--2",
+     "cite": "Med. IV 5",
+     "cells": [
+      "Med.",
+      "IV 5",
+      "haec nārēs claudit, vōcem obtundit, tussim siccam movet",
+      "\"it blocks the nose, dulls the voice, and brings on a dry cough\" — a heavy cold, described (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iv-5--3",
+     "cite": "Med. IV 5",
+     "cells": [
+      "Med.",
+      "IV 5",
+      "in gravēdine autem prīmō diē quiēscere",
+      "\"but with a heavy cold, to rest on the first day\" — staying at home; he goes on to forbid food and drink, which is the ancient view, not advice (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iv-5--4",
+     "cite": "Med. IV 5",
+     "cells": [
+      "Med.",
+      "IV 5",
+      "caput vēlāre, faucēs lānā circumdare",
+      "\"to cover the head, and wrap wool round the throat\" — hat and scarf (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iv-5--5",
+     "cite": "Med. IV 5",
+     "cells": [
+      "Med.",
+      "IV 5",
+      "multā calidā aquā caput et ōs fovēre",
+      "\"to bathe the head and face with plenty of warm water\" — a hot bath for a blocked nose (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iv-9",
+     "cite": "Med. IV 9",
+     "cells": [
+      "Med.",
+      "IV 9",
+      "cibī vērō esse dēbent neque nimium ācrēs neque asperī",
+      "\"but the food should be neither too sharp nor rough\" — porridge for a sore throat (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iv-9--2",
+     "cite": "Med. IV 9",
+     "cells": [
+      "Med.",
+      "IV 9",
+      "gargarīzātiōnēs quoque lēnēs … ūtilēs sunt",
+      "\"mild gargles too … are useful\" — salt water at the basin, for someone old enough to spit it out (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-iv-10",
+     "cite": "Med. IV 10",
+     "cells": [
+      "Med.",
+      "IV 10",
+      "tussis vērō ferē propter faucium exulcerātiōnem est",
+      "\"but a cough usually comes from soreness in the throat\" — looking down a throat with a torch (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iv-10--2",
+     "cite": "Med. IV 10",
+     "cells": [
+      "Med.",
+      "IV 10",
+      "et modo ārida est, modo pītuītam citat",
+      "\"and now it is dry, now it brings up phlegm\" — which kind of cough is it? (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iv-10--3",
+     "cite": "Med. IV 10",
+     "cells": [
+      "Med.",
+      "IV 10",
+      "ūtilis etiam in omnī tussī est peregrīnātiō, nāvigātiō longa, loca maritima, natātiōnēs",
+      "\"useful too in every cough are travel, a long voyage, places by the sea, and swimming\" — a case for a holiday; the ancient view, not advice for a cough that lasts (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "iter"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Caput, oculī, aurēs, dentēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-iv-2",
+     "cite": "Med. IV 2",
+     "cells": [
+      "Med.",
+      "IV 2",
+      "sī calor, aquā frīgidā multā perfundere caput expedit",
+      "\"if it is the heat, it helps to pour plenty of cold water over the head\" — a headache from the sun; the ancient view, not advice (a child needs shade, a drink, and a doctor if it does not pass) (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-vi-6",
+     "cite": "Med. VI 6",
+     "cells": [
+      "Med.",
+      "VI 6",
+      "cum magnam partem ad vītae simul et ūsum et dulcēdinem cōnferant, summā cūrā tuendī sunt",
+      "\"since they add so much to both the use and the sweetness of life, they must be guarded with the greatest care\" — of the eyes: no throwing sand, no staring at the sun (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-vi-7",
+     "cite": "Med. VI 7",
+     "cells": [
+      "Med.",
+      "VI 7",
+      "solet etiam interdum in aurem aliquid incidere, ut calculus aliquodve animal",
+      "\"now and then something also gets into the ear, such as a pebble or some creature\" — what have you put in there? (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-vi-7--2",
+     "cite": "Med. VI 7",
+     "cells": [
+      "Med.",
+      "VI 7",
+      "sī pūlex intus est, conpellendum eō lānae paulum est",
+      "\"if there is a flea inside, a little wool should be pushed in there\" — for a laugh: the ancient view, not advice; nothing is to be poked into ears (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-vi-9",
+     "cite": "Med. VI 9",
+     "cells": [
+      "Med.",
+      "VI 9",
+      "in dentium autem dolōre, quī ipse quoque maximīs tormentīs adnumerārī potest",
+      "\"but in toothache, which can itself also be counted among the greatest torments\" — sympathy for a sore tooth (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-vi-9--2",
+     "cite": "Med. VI 9",
+     "cells": [
+      "Med.",
+      "VI 9",
+      "modicō mollīque ūtendum, nē mandentis dentēs inrītet",
+      "\"a little soft food should be eaten, so that it does not hurt the teeth in chewing\" — mashed banana for a teething child (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-vi-10",
+     "cite": "Med. VI 10",
+     "cells": [
+      "Med.",
+      "VI 10",
+      "caput in lectō sublīme habendum",
+      "\"the head should be kept high in bed\" — one more pillow for a sore throat (never for a baby) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-viii-1",
+     "cite": "Med. VIII 1",
+     "cells": [
+      "Med.",
+      "VIII 1",
+      "dūriōrēs osse dentēs sunt",
+      "\"teeth are harder than bone\" — brushing time (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-viii-1--2",
+     "cite": "Med. VIII 1",
+     "cells": [
+      "Med.",
+      "VIII 1",
+      "in puerīs novus dēns subit, quī multō saepius priōrem expellit",
+      "\"in children a new tooth comes up, and far more often than not it pushes the old one out\" — the first wobbly tooth (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Venter et singultus"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-ii-8",
+     "cite": "Med. II 8",
+     "cells": [
+      "Med.",
+      "II 8",
+      "singultus sternūmentō fīnītur",
+      "\"a sneeze puts an end to hiccups\" — a sneeze that comes just in time; the ancient view, not a thing to bring on (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-i-3--24",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "quī nāvigāvit et nauseā pressus est … vel abstinēre ā cibō dēbet vel paulum aliquid adsūmere",
+      "\"one who has been at sea and has suffered from sickness … should either keep off food or take some little thing\" — after a rough crossing, or the back seat of the car (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iv-13",
+     "cite": "Med. IV 13",
+     "cells": [
+      "Med.",
+      "IV 13",
+      "initium vel ex frīgore vel ex ictū vel ex nimiō cursū vel ex morbō est",
+      "\"it begins from cold, or a blow, or too much running, or an illness\" — a stitch in the side (Celsus is speaking of every sort of pain there) (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-iv-26",
+     "cite": "Med. IV 26",
+     "cells": [
+      "Med.",
+      "IV 26",
+      "prīmō diē quiēscere satis est",
+      "\"on the first day it is enough to rest\" — an upset stomach (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iv-26--2",
+     "cite": "Med. IV 26",
+     "cells": [
+      "Med.",
+      "IV 26",
+      "pūrgātur enim corpus, et quod intus laesūrum erat, ūtiliter effunditur",
+      "\"for the body is being cleaned out, and what would have done harm inside is usefully got rid of\" — comfort after another trip to the lavatory (he is speaking of loose bowels, and only for a short time: if it goes on, he says, it is dangerous); a small child needs plenty to drink, and a doctor if it lasts (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Vulnera parva"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-v-26--2",
+     "cite": "Med. V 26",
+     "cells": [
+      "Med.",
+      "V 26",
+      "sanguis omnibus nōtus est",
+      "\"everyone knows what blood is\" — it is only a drop (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-v-26--3",
+     "cite": "Med. V 26",
+     "cells": [
+      "Med.",
+      "V 26",
+      "facilius sānēscit puer vel adulēscēns quam senior",
+      "\"a child or a young person heals more easily than an older one\" — it will soon be better (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-v-26--4",
+     "cite": "Med. V 26",
+     "cells": [
+      "Med.",
+      "V 26",
+      "levis plāga juvātur etiam, sī ex aquā frīgidā expressa spongia inpōnitur",
+      "\"a slight wound is also helped if a sponge squeezed out of cold water is laid on it\" — a wet cloth on a knee (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-v-26--5",
+     "cite": "Med. V 26",
+     "cells": [
+      "Med.",
+      "V 26",
+      "id tamen pūrgārī dēbet",
+      "\"it must still be cleaned\" — soap and water before the plaster (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-v-26--6",
+     "cite": "Med. V 26",
+     "cells": [
+      "Med.",
+      "V 26",
+      "fascia vērō ad vulnus dēligandum lintea aptissima est",
+      "\"but for binding up a wound a linen bandage is the best\" — opening the first-aid box (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-v-26--7",
+     "cite": "Med. V 26",
+     "cells": [
+      "Med.",
+      "V 26",
+      "sīc autem dēliganda est, ut et contineat neque adstringat",
+      "\"but it should be tied so that it holds and does not pinch\" — is it too tight? (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-v-26--8",
+     "cite": "Med. V 26",
+     "cells": [
+      "Med.",
+      "V 26",
+      "optimum etiam medicāmentum quiēs est",
+      "\"rest is an excellent medicine too\" — sit still a moment (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-v-26--9",
+     "cite": "Med. V 26",
+     "cells": [
+      "Med.",
+      "V 26",
+      "scīre licet mātūrē vulnus sānum fore",
+      "\"one may be sure that the wound will soon be healed\" — a promise to go with the plaster (Celsus makes it when there is no fever) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-v-26--10",
+     "cite": "Med. V 26",
+     "cells": [
+      "Med.",
+      "V 26",
+      "ubi integrā cute interior pars conlīsa est",
+      "\"when the part inside has been bruised and the skin is unbroken\" — a bump on the shin (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-v-26--11",
+     "cite": "Med. V 26",
+     "cells": [
+      "Med.",
+      "V 26",
+      "ubi dērāsum adtrītumve aliquid est",
+      "\"when something has been grazed or rubbed raw\" — knees on gravel, a new shoe (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-v-26--12",
+     "cite": "Med. V 26",
+     "cells": [
+      "Med.",
+      "V 26",
+      "ubi surculus corporī īnfīxus est",
+      "\"when a splinter is stuck in the body\" — after climbing on the woodpile (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-v-26--13",
+     "cite": "Med. V 26",
+     "cells": [
+      "Med.",
+      "V 26",
+      "surculum vērō, sī fierī potest, oportet vel manū vel etiam ferrāmentō ējicere",
+      "\"but a splinter should be got out, if possible, by hand, or even with a tool\" — fetching the tweezers (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-vii-praef",
+     "cite": "Med. VII praef.",
+     "cells": [
+      "Med.",
+      "VII praef.",
+      "manū strēnuā, stabilī, nec umquam intremēscente",
+      "\"with a hand that is quick, steady, and never shaking\" — holding the tweezers (his picture of a surgeon) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-v-27",
+     "cite": "Med. V 27",
+     "cells": [
+      "Med.",
+      "V 27",
+      "omnis autem ferē morsus habet quoddam vīrus",
+      "\"but almost every bite has some poison in it\" — a reason to wash it well at once, and to show it to the doctor (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-v-28",
+     "cite": "Med. V 28",
+     "cells": [
+      "Med.",
+      "V 28",
+      "fīunt etiam ex frīgore ulcera hīberna, maximē in puerīs",
+      "\"winter sores also come from the cold, mostly in children\" — chilblains; put your gloves on (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-i-3--25",
+     "cite": "Med. I 3",
+     "cells": [
+      "Med.",
+      "I 3",
+      "at eī, quī perfrīxit, opus est in balineō prīmum involūtō sedēre, dōnec īnsūdet",
+      "\"but one who has got chilled needs first to sit wrapped up in the bathhouse until he sweats\" — in from the snow; the wrapping up is sensible, the sweating is the ancient view, not advice (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "caelum",
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-ii-1--7",
+     "cite": "Med. II 1",
+     "cells": [
+      "Med.",
+      "II 1",
+      "sanguinis ex nāribus cursus",
+      "\"a flow of blood from the nose\" — the words for a nosebleed (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Partēs corporis"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-iv-1",
+     "cite": "Med. IV 1",
+     "cells": [
+      "Med.",
+      "IV 1",
+      "cum spīrāmus, attollitur, cum cibum pōtiōnemque adsūmimus, artēriam claudit",
+      "\"when we breathe, it lifts; when we take in food and drink, it closes the windpipe\" — why we do not talk with our mouths full (of the little flap in the throat) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iv-1--2",
+     "cite": "Med. IV 1",
+     "cells": [
+      "Med.",
+      "IV 1",
+      "illa spīritum, hic cibum recipit",
+      "\"the one takes in breath, the other food\" — the two pipes in the throat (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iv-1--3",
+     "cite": "Med. IV 1",
+     "cells": [
+      "Med.",
+      "IV 1",
+      "cor adnexum est, nātūrā mūsculōsum, in pectore sub sinistriōre mammā situm",
+      "\"the heart is attached to it, muscular by nature, set in the chest under the left breast\" — a hand on the chest to feel it beat (\"it\" is the lung) (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "corpus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-iv-1--4",
+     "cite": "Med. IV 1",
+     "cells": [
+      "Med.",
+      "IV 1",
+      "ventriculus autem, quī receptāculum cibī est",
+      "\"but the stomach, which is where food is kept\" — where does the porridge go? (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-viii-1--3",
+     "cite": "Med. VIII 1",
+     "cells": [
+      "Med.",
+      "VIII 1",
+      "forāmina autem intrā caput maxima oculōrum sunt, deinde nārium, tum quae in auribus habēmus",
+      "\"but the largest openings in the head are those of the eyes, next those of the nose, then the ones we have in our ears\" — a tour of the face with one finger (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-viii-1--4",
+     "cite": "Med. VIII 1",
+     "cells": [
+      "Med.",
+      "VIII 1",
+      "ipsī digitī oriuntur, quī ex ossibus ternīs cōnstant",
+      "\"the fingers themselves begin, which are made of three bones each\" — counting the joints; the thumb has only two (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-viii-1--5",
+     "cite": "Med. VIII 1",
+     "cells": [
+      "Med.",
+      "VIII 1",
+      "planta palmae, digitī digitīs, unguēs unguibus respondent",
+      "\"the sole matches the palm, the toes the fingers, the toenails the fingernails\" — drying hands and feet after a bath (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Medicus et aeger"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-i-praef",
+     "cite": "Med. I praef.",
+     "cells": [
+      "Med.",
+      "I praef.",
+      "ut alimenta sānīs corporibus agricultūra, sīc sānitātem aegrīs medicīna prōmittit",
+      "\"as farming promises food to healthy bodies, so doctoring promises health to sick ones\" — the first sentence of the work (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-i-praef--2",
+     "cite": "Med. I praef.",
+     "cells": [
+      "Med.",
+      "I praef.",
+      "morbōs autem nōn ēloquentiā sed remediīs cūrārī",
+      "\"but that illnesses are cured not by fine talk but by remedies\" — down with the syrup, no more discussion (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-praef--3",
+     "cite": "Med. I praef.",
+     "cells": [
+      "Med.",
+      "I praef.",
+      "nē agricolam quidem aut gubernātōrem disputātiōne sed ūsū fierī",
+      "\"that not even a farmer or a helmsman is made by argument, but by practice\" — let him try it for himself (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-praef--4",
+     "cite": "Med. I praef.",
+     "cells": [
+      "Med.",
+      "I praef.",
+      "est enim haec ars conjectūrālis",
+      "\"for this is a craft of guesswork\" — on doctors, forecasters, and parents (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-i-praef--5",
+     "cite": "Med. I praef.",
+     "cells": [
+      "Med.",
+      "I praef.",
+      "nihil omnīnō ob ūnam causam fierī",
+      "\"that nothing at all happens for one reason only\" — who started it? (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-i-praef--6",
+     "cite": "Med. I praef.",
+     "cells": [
+      "Med.",
+      "I praef.",
+      "ūtiliōrem tamen medicum esse amīcum quam extrāneum",
+      "\"that a doctor who is a friend is still more use than a stranger\" — in praise of the village doctor (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iii-4--3",
+     "cite": "Med. III 4",
+     "cells": [
+      "Med.",
+      "III 4",
+      "Asclēpiadēs officium esse medicī dīcit, ut tūtō, ut celeriter, ut jūcundē cūret",
+      "\"Asclepiades says that it is a doctor's duty to cure safely, quickly, and pleasantly\" — the three things to ask of any doctor or dentist (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iii-4--4",
+     "cite": "Med. III 4",
+     "cells": [
+      "Med.",
+      "III 4",
+      "id vōtum est, sed ferē perīculōsa esse nimia et festīnātiō et voluptās solet",
+      "\"that is what one prays for, but too much haste and too much pleasure are usually dangerous\" — his answer to the line before (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "med-iii-6--3",
+     "cite": "Med. III 6",
+     "cells": [
+      "Med.",
+      "III 6",
+      "prīmum dēsidēre hilarī vultū percontārīque, quemadmodum sē habeat",
+      "\"first to sit for a while with a cheerful face and ask how he is\" — how to come into a sick child's room (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "salutatio",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iii-6--4",
+     "cite": "Med. III 6",
+     "cells": [
+      "Med.",
+      "III 6",
+      "sī quis ejus metus est, eum probābilī sermōne lēnīre",
+      "\"if he has any fear, to calm it with convincing talk\" — before the injection or the thermometer (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "animus"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Animus aegrī"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-iii-5",
+     "cite": "Med. III 5",
+     "cells": [
+      "Med.",
+      "III 5",
+      "semper aegrōs sēcūrōs agere conveniat, ut corpore tantum, nōn etiam animō labōrent",
+      "\"it is right for the sick to be always free from worry, so that they suffer only in body, and not in mind as well\" — no bad news at the bedside (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iii-18--4",
+     "cite": "Med. III 18",
+     "cells": [
+      "Med.",
+      "III 18",
+      "removendī terrōrēs, et potius bona spēs offerenda",
+      "\"frights should be taken away, and good hope held out instead\" — the monster under the bed (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iii-18--5",
+     "cite": "Med. III 18",
+     "cells": [
+      "Med.",
+      "III 18",
+      "quaerenda dēlectātiō ex fābulīs lūdīsque, maximē quibus capī sānus adsuērat",
+      "\"amusement should be sought in stories and games, above all the ones he used to enjoy when he was well\" — a day in bed with the favourite books (Celsus says it of treating a long sadness) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "ludus",
+      "fabulae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iii-18--6",
+     "cite": "Med. III 18",
+     "cells": [
+      "Med.",
+      "III 18",
+      "laudanda, sī qua sunt, ipsīus opera et ante oculōs ejus pōnenda",
+      "\"his own works, if there are any, should be praised and set before his eyes\" — the drawings on the fridge (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iii-18--7",
+     "cite": "Med. III 18",
+     "cells": [
+      "Med.",
+      "III 18",
+      "leviter objūrganda vāna trīstitia",
+      "\"sadness without a reason should be scolded gently\" — a long face over nothing (Celsus says it of a patient in a long sadness: the ancient view, not advice) (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iii-18--8",
+     "cite": "Med. III 18",
+     "cells": [
+      "Med.",
+      "III 18",
+      "cūr potius laetitiae quam sollicitūdinis causa sit",
+      "\"why there is reason for joy rather than for worry\" — counting what went right today (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iii-18--9",
+     "cite": "Med. III 18",
+     "cells": [
+      "Med.",
+      "III 18",
+      "saepius tamen adsentiendum quam repugnandum",
+      "\"but one should agree more often than resist\" — with someone tired and cross (Celsus says it of patients troubled in mind) (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iii-24",
+     "cite": "Med. III 24",
+     "cells": [
+      "Med.",
+      "III 24",
+      "lūsū, jocō, lūdīs, lascīviā, per quae mēns exhilarētur",
+      "\"with play, jokes, games, and high spirits, to cheer up the mind\" — the best part of the treatment (he is speaking of jaundice) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animus"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cum quis convalēscit"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "med-iv-32",
+     "cite": "Med. IV 32",
+     "cells": [
+      "Med.",
+      "IV 32",
+      "vigilāre prīmā lūce dēbet; nihilō minus in lectō conquiēscere",
+      "\"he should wake at first light, but go on resting in bed all the same\" — too early to get up (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iv-32--2",
+     "cite": "Med. IV 32",
+     "cells": [
+      "Med.",
+      "IV 32",
+      "dēlectātiōnis causā, quantum juvat, ambulāre",
+      "\"to walk for pleasure, as far as one likes\" — the first outing after an illness, or any walk with no errand in it (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "med-iv-32--3",
+     "cite": "Med. IV 32",
+     "cells": [
+      "Med.",
+      "IV 32",
+      "loca, caelum, cibōs saepe mūtāre",
+      "\"to change places, air, and food often\" — a holiday after a long winter (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "med-iv-32--4",
+     "cite": "Med. IV 32",
+     "cells": [
+      "Med.",
+      "IV 32",
+      "paulātim ergō dēbēbit omissīs hīs lēgibus trānsīre, ut arbitriō suō vīvat",
+      "\"so little by little he will have to drop these rules and pass on to living as he pleases\" — the end of being an invalid (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    }
+   ]
+  }
+ ]
+}

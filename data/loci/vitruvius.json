@@ -1,0 +1,2866 @@
+{
+ "slug": "vitruvius",
+ "title": "Locī ex Vitruviō — *Dē architectūrā*",
+ "rows": 160,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Lines that can be dropped verbatim into daily spoken Latin: on a building site, at the workbench, in the bath, and at the window in the evening. Cite as \"(Arch. II 4, 1)\" — book, chapter, section — and \"(Arch. IX praef. 10)\" for the prefaces."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Vitruvius belongs in the house.** He was an architect and an engineer of Caesar's and Augustus's artillery, and his ten books (written in the 20s BC) are the only complete handbook of architecture that survives from antiquity. They hold what no other classical author gives together: which way a bedroom should face and why the west wall is hot at evening; how to choose sand by the noise it makes in the hand; when to fell timber; how to lay a floor that lets no water through; how to find a spring at sunrise; why the moon shines; how a crane, a lever, and a water mill work, and how a carriage can count its own miles. He is also a teller of stories: Archimedes leaping out of the bath, Aristippus reading geometry on the beach where he was shipwrecked, the first people round the first fire."
+  },
+  {
+   "type": "prose",
+   "md": "**His Latin.** Vitruvius says himself that he writes as an architect, not as a man of letters, and asks to be forgiven for his grammar (I 1, 18, below). His rules are in the language of the workshop, and it is a pattern worth having: the gerundive (*sīc erit faciendum*, *dē harēnā quaerendum*), and the third person of the subjunctive for a step of the work (*īnfundātur, fodiātur, exigantur*), where Cato has *-tō*. To turn a step into a word to a helper, use the imperative: *fodiātur*, \"let it be dug\", becomes *fode*. A few habits are his own and are not to be copied: *faciliter* for *facile*, *utī* very often for *ut*, and long sentences of abstract nouns, which are left out here."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** The words are those of Krohn's edition (Teubner, 1912) in the Perseus file (vitruv_lat.xml), with its spellings (*attendō, inpedīta, adportant, bybliothēcae*). Every phrase was verified by a script, not from memory: macrons stripped, *u/v* and *i/j* normalised, punctuation dropped, and each stretch between ellipses searched in order within the book, chapter, and section cited; all 160 were found. The same search was made in the Latin Library text (vitruvius1.txt to vitruvius10.txt). Where that copy differs in more than spelling or an obvious slip, the row says so (Latin Library: …). Two readings are Krohn's own: at VII 3, 4 *pūrae* goes with a noun he supplied in the sentence before, and at IX 2, 3 he moved the *nōn*, which the Latin Library has before *habēre*; the sense there is the same. At X 1, 6 the quotation begins after words he supplied. Quantities follow Lewis & Short and the house's own rulings. The mark ✓ = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Harēna, lutum, lapidēs — sand, mud, and stones"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "arch-ii-4-1",
+     "cite": "Arch. II 4, 1",
+     "cells": [
+      "Arch.",
+      "II 4, 1",
+      "prīmum est dē harēnā quaerendum",
+      "\"the first thing to ask about is the sand\" — on arriving at the sandpit or the beach, or before mixing mortar",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-ii-4-1--2",
+     "cite": "Arch. II 4, 1",
+     "cells": [
+      "Arch.",
+      "II 4, 1",
+      "quae in manū cōnfricāta fēcerit strīdōrem, erit optima",
+      "\"the sand that squeaks when you rub it in your hand will be the best\" — testing sand in the palm (harsh building sand grates, earthy sand makes no sound). (Latin Library: *cōnfricāta vel icta*)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-ii-4-1--3",
+     "cite": "Arch. II 4, 1",
+     "cells": [
+      "Arch.",
+      "II 4, 1",
+      "quae autem terrōsa fuerit, nōn habēbit asperitātem",
+      "\"but the sort that is full of earth won't feel rough\" — the other half of the test: sand too soft and dirty to build with",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-ii-5-1",
+     "cite": "Arch. II 5, 1",
+     "cells": [
+      "Arch.",
+      "II 5, 1",
+      "trēs harēnae et ūna calcis īnfundātur",
+      "\"let three parts of sand and one of lime be poured in\" — measuring out the mortar, bucket by bucket, or counting scoops into any mixture",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-6-1",
+     "cite": "Arch. II 6, 1",
+     "cells": [
+      "Arch.",
+      "II 6, 1",
+      "est etiam genus pulveris, quod efficit nātūrāliter rēs admīrandās",
+      "\"there is also a kind of powder that by its nature does wonderful things\" — cement, plaster, baking powder. (Vitruvius means the volcanic earth from round Baiae)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-3-2",
+     "cite": "Arch. II 3, 2",
+     "cells": [
+      "Arch.",
+      "II 3, 2",
+      "summum corium sōl ācriter cum praecoquit, efficit ut videātur āridum, interior autem sit nōn siccus",
+      "\"when the sun bakes the outer skin too fiercely, it makes the brick look dry, though the inside is not\" — a mud pie, a clay pot, or a coat of paint that seems ready and isn't",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-3-2--2",
+     "cite": "Arch. II 3, 2",
+     "cells": [
+      "Arch.",
+      "II 3, 2",
+      "dūcendī autem sunt per vernum tempus et autumnāle, ut ūnō tenōre siccēscant",
+      "\"bricks should be moulded in spring and in autumn, so that they dry evenly\" — when to work in clay or plaster: not in the heat. (Latin Library: *tempore* for *tenōre*)",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-ii-3-4",
+     "cite": "Arch. II 3, 4",
+     "cells": [
+      "Arch.",
+      "II 3, 4",
+      "laterēs cum sunt ductī et ārefactī, prōjectī natant in aquā",
+      "\"when the bricks have been moulded and dried, they float if they are thrown into water\" — the light pumice bricks of three ancient towns; a game of what floats and what sinks",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-ii-1-2",
+     "cite": "Arch. II 1, 2",
+     "cells": [
+      "Arch.",
+      "II 1, 2",
+      "hirundinum nīdōs et aedificātiōnēs eārum imitantēs dē lutō et virgulīs facere loca quae subīrent",
+      "\"copying the nests of swallows and the way they build, they made places to shelter in out of mud and twigs\" — building a den; the first houses. (*facere* follows *coepērunt*, \"they began\"; Krohn doubts the word *eārum*)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "animalia",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-1-3",
+     "cite": "Arch. VII 1, 3",
+     "cells": [
+      "Arch.",
+      "VII 1, 3",
+      "nē minōre saxō, quam quī possit manum implēre",
+      "\"with no stone smaller than will fill the hand\" — sending a small helper to gather stones",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-v-3-6",
+     "cite": "Arch. V 3, 6",
+     "cells": [
+      "Arch.",
+      "V 3, 6",
+      "utī sī in stantem aquam lapide inmissō nāscantur innumerābilēs undārum circulī crēscentēs ā centrō",
+      "\"as when a stone is dropped into still water and countless rings of waves arise, growing from the middle\" — throwing pebbles into a pond. (Vitruvius is explaining how the voice travels)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-x-16-7",
+     "cite": "Arch. X 16, 7",
+     "cells": [
+      "Arch.",
+      "X 16, 7",
+      "in ūmidō vorāgine factā cōnsēdit nec prōgredī nec ēgredī posteā potuit",
+      "\"it opened a hole in the wet ground, sank, and after that could go neither forward nor out\" — a wheel, a boot, or a digger stuck in the mud. (In the story, a siege tower)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "ludus",
+      "fabulae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Domus aedificanda — planning and building"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "arch-i-3-2",
+     "cite": "Arch. I 3, 2",
+     "cells": [
+      "Arch.",
+      "I 3, 2",
+      "haec autem ita fierī dēbent, ut habeātur ratiō firmitātis, ūtilitātis, venustātis",
+      "\"these things should be made with an eye to strength, usefulness, and beauty\" — the three questions to ask of a house, a shelf, or a tower of blocks: will it stand, does it work, is it lovely?",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-viii-6-13",
+     "cite": "Arch. VIII 6, 13",
+     "cells": [
+      "Arch.",
+      "VIII 6, 13",
+      "sīc erit faciendum",
+      "\"this is how it must be done\" — before showing any job, step by step. (Vitruvius says it again and again)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "schola",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-i-5-1",
+     "cite": "Arch. I 5, 1",
+     "cells": [
+      "Arch.",
+      "I 5, 1",
+      "fodiantur, sī queat invenīrī, ad solidum",
+      "\"let them be dug down to firm ground, if it can be found\" — digging foundations, or a post hole. (Latin Library: *queant*)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vi-8-5",
+     "cite": "Arch. VI 8, 5",
+     "cells": [
+      "Arch.",
+      "VI 8, 5",
+      "maxima autem esse dēbet cūra substrūctiōnum",
+      "\"but the greatest care should go into what holds it up from below\" — foundations and retaining walls; the bottom row of blocks",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vi-8-5--2",
+     "cite": "Arch. VI 8, 5",
+     "cells": [
+      "Arch.",
+      "VI 8, 5",
+      "omnēs strūctūrae perpendiculō respondeant neque habeant in ūllā parte prōclīnātiōnēs",
+      "\"let all the walls be true to the plumb line, and not lean anywhere\" — checking a wall, a fence post, or a tower of blocks",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-3-5",
+     "cite": "Arch. VII 3, 5",
+     "cells": [
+      "Arch.",
+      "VII 3, 5",
+      "longitūdinēs ad rēgulam et ad līneam, altitūdinēs ad perpendiculum, angulī ad normam respondentēs exigantur",
+      "\"let the lengths be checked by ruler and string, the heights by plumb line, and the corners by set square\" — naming the measuring tools while handing them over",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-1-3--2",
+     "cite": "Arch. VII 1, 3",
+     "cells": [
+      "Arch.",
+      "VII 1, 3",
+      "ad rēgulam et lībellam exācta pavīmenta struantur",
+      "\"let the floor be laid true to the ruler and the level\" — tiling, or setting paving stones; holding the spirit level",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-vii-1-4",
+     "cite": "Arch. VII 1, 4",
+     "cells": [
+      "Arch.",
+      "VII 1, 4",
+      "nē habeant lacūnās nec extantēs tumulōs",
+      "\"so that it has no dips and no bumps sticking up\" — smoothing a floor, a bed of sand, or an icing",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-1-7",
+     "cite": "Arch. VII 1, 7",
+     "cells": [
+      "Arch.",
+      "VII 1, 7",
+      "nōn patiētur aquam neque aliam rem per coagmenta trānsīre",
+      "\"it will let neither water nor anything else through the joints\" — sealing the tiles round a bath or a sink",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-1-7--2",
+     "cite": "Arch. VII 1, 7",
+     "cells": [
+      "Arch.",
+      "VII 1, 7",
+      "cum sīc erunt facta, nōn cito vitiābuntur",
+      "\"when they are made like this, they will not soon spoil\" — standing back from a job well done",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-8-18",
+     "cite": "Arch. II 8, 18",
+     "cells": [
+      "Arch.",
+      "II 8, 18",
+      "in tēctō tēgulae fuerint frāctae aut ā ventīs dējectae",
+      "\"tiles on the roof have been broken or thrown down by the winds\" — looking up at the roof the morning after a storm",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-vi-8-8",
+     "cite": "Arch. VI 8, 8",
+     "cells": [
+      "Arch.",
+      "VI 8, 8",
+      "quamvīs sunt vitiōsa, faciliter mūtantur",
+      "\"however faulty they are, they are easily changed\" — a cracked tile, a warped board, a dead light bulb. (*faciliter* is rare: usually *facile*)",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-8-20",
+     "cite": "Arch. II 8, 20",
+     "cells": [
+      "Arch.",
+      "II 8, 20",
+      "crāticiī vērō velim quidem nē inventī essent",
+      "\"as for wattle-and-daub walls, I could wish they had never been invented\" — of any material or gadget one has come to regret",
+      ""
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-i-2-8",
+     "cite": "Arch. I 2, 8",
+     "cells": [
+      "Arch.",
+      "I 2, 8",
+      "aliud aliō locō nāscitur",
+      "\"one thing is found in one place, another in another\" — why the shop, the garden, or the country has this and not that",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-i-5-8",
+     "cite": "Arch. I 5, 8",
+     "cells": [
+      "Arch.",
+      "I 5, 8",
+      "in omnibus locīs, quās optāmus cōpiās, eās nōn possumus habēre",
+      "\"we cannot have in every place the supplies we would like\" — making do with what is in the shed or the cupboard",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-x-praef-2",
+     "cite": "Arch. X praef. 2",
+     "cells": [
+      "Arch.",
+      "X praef. 2",
+      "quī quadringenta ad opus possunt parāre, sī adjicient centum, habendō spem perfectiōnis dēlectātiōnibus tenentur",
+      "\"those who can find four hundred thousand for the work, if they have to add a hundred, are kept happy by the hope of seeing it finished\" — a building budget overrun by a quarter",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-x-praef-2--2",
+     "cite": "Arch. X praef. 2",
+     "cells": [
+      "Arch.",
+      "X praef. 2",
+      "frāctīs rēbus et animīs dēsistere cōguntur",
+      "\"with their means and their spirits broken, they are forced to stop\" — the half-built house whose owner ran out of money",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-vi-8-10",
+     "cite": "Arch. VI 8, 10",
+     "cells": [
+      "Arch.",
+      "VI 8, 10",
+      "namque omnēs hominēs, nōn sōlum architectī, quod est bonum, possunt probāre",
+      "\"for everybody, not only architects, can recognize what is good\" — asking a visitor or a child for an opinion",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vi-8-10--2",
+     "cite": "Arch. VI 8, 10",
+     "cells": [
+      "Arch.",
+      "VI 8, 10",
+      "idiōta, nisi factum vīderit, nōn potest scīre, quid sit futūrum",
+      "\"a layman cannot know what a thing is going to be until he has seen it made\" — to someone puzzled by a heap of planks. (The word means only a person without the training)",
+      ""
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Māteria et arborēs — timber and trees"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "arch-ii-9-1",
+     "cite": "Arch. II 9, 1",
+     "cells": [
+      "Arch.",
+      "II 9, 1",
+      "māteriēs caedenda est ā prīmō autumnō ad id tempus, quod erit antequam flāre incipiat favōnius",
+      "\"timber should be felled from the beginning of autumn until just before the west wind begins to blow\" — when to cut wood: while the sap is down, before spring",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "aedificatio",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-9-2",
+     "cite": "Arch. II 9, 2",
+     "cells": [
+      "Arch.",
+      "II 9, 2",
+      "autumnālī tempore mātūritāte frūctuum flaccēscente fronde",
+      "\"in the autumn season, when the fruit is ripe and the leaves are drooping\" — a walk in October",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-9-5",
+     "cite": "Arch. II 9, 5",
+     "cells": [
+      "Arch.",
+      "II 9, 5",
+      "nōn potest id rōbur quod abiēs, nec cupressus quod ulmus",
+      "\"oak cannot do what fir can, nor cypress what elm can\" — choosing the right board; also of brothers, sisters, and friends, each good at something else",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-ii-9-6",
+     "cite": "Arch. II 9, 6",
+     "cells": [
+      "Arch.",
+      "II 9, 6",
+      "nōn cito flectitur ab onere, sed dīrēcta permanet",
+      "\"it is not quickly bent by a load, but stays straight\" — a sound plank or shelf. (Said of fir)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-9-12",
+     "cite": "Arch. II 9, 12",
+     "cells": [
+      "Arch.",
+      "II 9, 12",
+      "nōn patitur penetrāre cariem neque eās bēstiolās quae sunt nocentēs",
+      "\"it does not let in rot, nor the little creatures that do harm\" — cypress and pine, whose bitter sap keeps woodworm off; any good varnish",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-ii-9-14",
+     "cite": "Arch. II 9, 14",
+     "cells": [
+      "Arch.",
+      "II 9, 14",
+      "flammam ex ignī nōn recipit, nec ipse per sē potest ārdēre",
+      "\"it does not catch the flame from the fire, nor can it burn by itself\" — a log that refuses to light. (Said of larch)",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-9-14--2",
+     "cite": "Arch. II 9, 14",
+     "cells": [
+      "Arch.",
+      "II 9, 14",
+      "longō spatiō tardē combūritur",
+      "\"it burns away slowly, over a long time\" — the good slow log that lasts the evening",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-v-9-8",
+     "cite": "Arch. V 9, 8",
+     "cells": [
+      "Arch.",
+      "V 9, 8",
+      "et tardē comportātur et plūs cōnsūmitur",
+      "\"it is slow to bring in, and more of it gets used up\" — firewood in winter",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-7-1",
+     "cite": "Arch. II 7, 1",
+     "cells": [
+      "Arch.",
+      "II 7, 1",
+      "serrā dentātā utī lignum secātur",
+      "\"it is cut with a toothed saw, like wood\" — sawing anything soft: foam, plasterboard, a stale loaf. (Vitruvius means the soft white stone of Umbria, Picenum, and Venetia)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ubi habitēmus et quō spectent — the site, the winds, and which way rooms face"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "arch-i-4-1",
+     "cite": "Arch. I 4, 1",
+     "cells": [
+      "Arch.",
+      "I 4, 1",
+      "prīmum ēlēctiō locī salūberrimī",
+      "\"first, the choice of the healthiest place\" — looking for land, a campsite, or a spot for the picnic rug",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-i-4-1--2",
+     "cite": "Arch. I 4, 1",
+     "cells": [
+      "Arch.",
+      "I 4, 1",
+      "is autem erit excelsus et nōn nebulōsus, nōn pruīnōsus",
+      "\"it will be high up, and not foggy, and not frosty\" — what to look for in a piece of land",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-i-4-1--3",
+     "cite": "Arch. I 4, 1",
+     "cells": [
+      "Arch.",
+      "I 4, 1",
+      "sōle exortō tepēscit, merīdiē calet, vespere fervet",
+      "\"at sunrise it grows warm, at noon it is hot, and by evening it is boiling\" — a room or a wall that faces west on a summer day",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-i-4-9",
+     "cite": "Arch. I 4, 9",
+     "cells": [
+      "Arch.",
+      "I 4, 9",
+      "etiam atque etiam veterem revocandam cēnseō ratiōnem",
+      "\"again and again I say that the old way should be brought back\" — for the scythe, the wood stove, or the letter by post",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-i-6-1",
+     "cite": "Arch. I 6, 1",
+     "cells": [
+      "Arch.",
+      "I 6, 1",
+      "quī sī frīgidī sunt, laedunt; sī calidī, vitiant; sī ūmidī, nocent",
+      "\"if they are cold, they hurt; if warm, they make us sickly; if damp, they do harm\" — draughts: a reason to shut the door",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "valetudo",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-i-6-1--2",
+     "cite": "Arch. I 6, 1",
+     "cells": [
+      "Arch.",
+      "I 6, 1",
+      "auster cum flat, hominēs aegrōtant; cum cōrus, tussiunt; cum septentriō, restituuntur in salūbritātem",
+      "\"when the south wind blows, people fall ill; when the north-west wind blows, they cough; when the north wind blows, they get their health back\" — coughs and the weather. (Of Mytilene on Lesbos)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-i-6-1--3",
+     "cite": "Arch. I 6, 1",
+     "cells": [
+      "Arch.",
+      "I 6, 1",
+      "magnificenter est aedificātum et ēleganter, sed positum nōn prūdenter",
+      "\"it is splendidly and elegantly built, but not sensibly placed\" — a fine house on a bad site, or a sandcastle too near the waves. (*magnificenter* is rare: usually *magnificē*)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-i-6-2",
+     "cite": "Arch. I 6, 2",
+     "cells": [
+      "Arch.",
+      "I 6, 2",
+      "ventus autem est āëris fluēns unda",
+      "\"wind is a flowing wave of air\" — the answer to \"what is wind?\"",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-i-6-4",
+     "cite": "Arch. I 6, 4",
+     "cells": [
+      "Arch.",
+      "I 6, 4",
+      "nōnnūllīs placuit esse ventōs quattuor",
+      "\"some people have held that there are four winds\" — starting to teach the compass. (Vitruvius goes on to name eight)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vi-1-1",
+     "cite": "Arch. VI 1, 1",
+     "cells": [
+      "Arch.",
+      "VI 1, 1",
+      "aliter Aegyptō, aliter Hispāniā, nōn eōdem modō Pontō, dissimiliter Rōmae",
+      "\"one way in Egypt, another in Spain, not the same way in Pontus, and differently at Rome\" — why houses look different in every country",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-vi-1-2",
+     "cite": "Arch. VI 1, 2",
+     "cells": [
+      "Arch.",
+      "VI 1, 2",
+      "ita, quod ultrā nātūra laedit, arte erit ēmendandum",
+      "\"so where nature does us too much harm, skill will have to put it right\" — a parasol, a stove, a pair of glasses",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vi-4-1",
+     "cite": "Arch. VI 4, 1",
+     "cells": [
+      "Arch.",
+      "VI 4, 1",
+      "cubicula et bybliothēcae ad orientem spectāre dēbent",
+      "\"bedrooms and libraries ought to face the east\" — choosing rooms in a new house. (*bybliothēca*: usually *bibliothēca*)",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "aedificatio",
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vi-4-1--2",
+     "cite": "Arch. VI 4, 1",
+     "cells": [
+      "Arch.",
+      "VI 4, 1",
+      "ūsus enim mātūtīnum postulat lūmen",
+      "\"for the use we make of them calls for morning light\" — opening the shutters of a room that gets the early sun",
+      ""
+     ],
+     "occ": [
+      "mane",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vi-4-1--3",
+     "cite": "Arch. VI 4, 1",
+     "cells": [
+      "Arch.",
+      "VI 4, 1",
+      "ab tineīs et ūmōre librī vitiantur",
+      "\"books are spoiled by moths and damp\" — finding a mouldy or nibbled volume",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vi-4-2",
+     "cite": "Arch. VI 4, 2",
+     "cells": [
+      "Arch.",
+      "VI 4, 2",
+      "semper refrīgerāta et salūbritātem et voluptātem in ūsū praestat",
+      "\"always cool, it is both healthy and a pleasure to use\" — the north side of the house in summer",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "caelum"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Intrā domum — living in the house"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "arch-vi-6-6",
+     "cite": "Arch. VI 6, 6",
+     "cells": [
+      "Arch.",
+      "VI 6, 6",
+      "aedificia ut lūminōsa sint, oportet cūrārī",
+      "\"care should be taken that buildings are full of light\" — opening curtains, planning a window, washing the panes",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "aedificatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-v-10-4",
+     "cite": "Arch. V 10, 4",
+     "cells": [
+      "Arch.",
+      "V 10, 4",
+      "nē stantēs circum suīs umbrīs obscūrent lūcem",
+      "\"so that people standing round do not block the light with their shadows\" — \"you're standing in my light\", at a workbench or over a book",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "aedificatio",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vi-6-7",
+     "cite": "Arch. VI 6, 7",
+     "cells": [
+      "Arch.",
+      "VI 6, 7",
+      "aliī aliīs obviam venientēs ferentēs sarcinās solent incurrere",
+      "\"people who meet while carrying loads often bump into each other\" — on the stairs and in the passage, on moving day or on wash day. (Latin Library: *alius* for *aliī*)",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vi-5-1",
+     "cite": "Arch. VI 5, 1",
+     "cells": [
+      "Arch.",
+      "VI 5, 1",
+      "in ea nōn est potestās omnibus intrō eundī nisi invītātīs",
+      "\"not everyone is allowed to go in there, only those who are asked\" — bedrooms, the bathroom, a study: knock first",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vi-7-4",
+     "cite": "Arch. VI 7, 4",
+     "cells": [
+      "Arch.",
+      "VI 7, 4",
+      "prīmōque diē ad cēnam invītābant, posterō mittēbant pullōs, ōva, holera, pōma reliquāsque rēs agrestēs",
+      "\"on the first day they used to ask them to dinner; on the next they sent them chickens, eggs, vegetables, fruit, and other things from the farm\" — how the Greeks treated guests; a basket for visitors",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-i-4-2",
+     "cite": "Arch. I 4, 2",
+     "cells": [
+      "Arch.",
+      "I 4, 2",
+      "obsōniaque et pōma, quae nōn in eā parte caelī pōnuntur, quae est āversa ā sōlis cursū, nōn diū servantur",
+      "\"groceries and fruit do not keep long unless they are put on the side turned away from the sun\" — why the larder is on the north, and why the peaches should not sit in the window. (Latin Library: *adversa*, which would say the opposite)",
+      ""
+     ],
+     "occ": [
+      "culina",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-v-10-1",
+     "cite": "Arch. V 10, 1",
+     "cells": [
+      "Arch.",
+      "V 10, 1",
+      "maximē tempus lavandī ā merīdiānō ad vesperum est cōnstitūtum",
+      "\"the time for bathing is set, for the most part, from midday to evening\" — announcing bath time",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-3-4",
+     "cite": "Arch. VII 3, 4",
+     "cells": [
+      "Arch.",
+      "VII 3, 4",
+      "pūrae fierī dēbent, ut eō facilius extergeantur",
+      "\"they should be made plain, so that they are the easier to wipe\" — mouldings in a kitchen; also shelves, taps, and a highchair. (Latin Library: *pūra … ut ea*)",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vii-3-4--2",
+     "cite": "Arch. VII 3, 4",
+     "cells": [
+      "Arch.",
+      "VII 3, 4",
+      "semper enim album opus propter superbiam candōris … concipit fūmum",
+      "\"white work, for the pride of its whiteness, always … picks up the smoke\" — white walls, white sofas, white shirts",
+      ""
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-4-5",
+     "cite": "Arch. VII 4, 5",
+     "cells": [
+      "Arch.",
+      "VII 4, 5",
+      "etsī nūdīs pedibus fuerint, nōn recipiunt frīgus",
+      "\"even if they are barefoot, they do not feel the cold\" — a good warm floor in winter. (Latin Library: *fracēs* for *frīgus*)",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-viii-2-4",
+     "cite": "Arch. VIII 2, 4",
+     "cells": [
+      "Arch.",
+      "VIII 2, 4",
+      "semper vapor calidus in altitūdinem sē trūdit",
+      "\"hot steam always pushes its way upwards\" — steam over a pot or in the bathroom",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "corpus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-viii-2-4--2",
+     "cite": "Arch. VIII 2, 4",
+     "cells": [
+      "Arch.",
+      "VIII 2, 4",
+      "nōn potest sustinēre propter gravitātem, sed stillat suprā lavantium capita",
+      "\"it cannot hold it because of the weight, but drips on the bathers' heads\" — the steamed-up ceiling dripping into the bath",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Pavīmenta, tēctōria, colōrēs — plaster, paint, and pictures"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "arch-vii-2-2",
+     "cite": "Arch. VII 2, 2",
+     "cells": [
+      "Arch.",
+      "VII 2, 2",
+      "utī glūtinum haerēns",
+      "\"sticking like glue\" — lime on a trowel, dough on fingers, jam on everything",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vii-2-2--2",
+     "cite": "Arch. VII 2, 2",
+     "cells": [
+      "Arch.",
+      "VII 2, 2",
+      "sī ad eam offenderint calculī, nōn erit temperāta",
+      "\"if there are lumps knocking against it, it is not ready\" — stirring plaster, batter, or porridge. (Vitruvius is testing slaked lime with an adze)",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-3-6",
+     "cite": "Arch. VII 3, 6",
+     "cells": [
+      "Arch.",
+      "VII 3, 6",
+      "cum subigātur, nōn haereat ad rūtrum, sed pūrum ferrum ē mortāriō līberētur",
+      "\"when it is worked, it should not stick to the trowel, but the iron should come out of the mortar clean\" — the test of a good mix; also of a cake, with a skewer",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-3-8",
+     "cite": "Arch. VII 3, 8",
+     "cells": [
+      "Arch.",
+      "VII 3, 8",
+      "neque, cum extergentur, remittunt colōrēs",
+      "\"nor do they lose their colour when they are wiped\" — washable paint, and the wall the crayons found",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-5-1",
+     "cite": "Arch. VII 5, 1",
+     "cells": [
+      "Arch.",
+      "VII 5, 1",
+      "namque pictūra imāgō fit ejus, quod est seu potest esse",
+      "\"for a picture is an image of something that is or can be\" — \"what is it?\", over a child's drawing",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-5-4",
+     "cite": "Arch. VII 5, 4",
+     "cells": [
+      "Arch.",
+      "VII 5, 4",
+      "haec autem nec sunt nec fierī possunt nec fuērunt",
+      "\"these things do not exist, cannot exist, and never have existed\" — of monsters, on the page or under the bed",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animus",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vii-5-4--2",
+     "cite": "Arch. VII 5, 4",
+     "cells": [
+      "Arch.",
+      "VII 5, 4",
+      "quemadmodum enim potest calamus vērē sustinēre tēctum",
+      "\"for how can a reed really hold up a roof?\" — of a wobbly den, or a picture that could not stand",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-5-2",
+     "cite": "Arch. VII 5, 2",
+     "cells": [
+      "Arch.",
+      "VII 5, 2",
+      "pinguntur enim portūs, prōmunturia, lītora, flūmina, fontēs … montēs, pecora, pāstōrēs",
+      "\"they paint harbours, headlands, shores, rivers, springs … mountains, flocks, and shepherds\" — ideas when no one knows what to draw",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-14-1",
+     "cite": "Arch. VII 14, 1",
+     "cells": [
+      "Arch.",
+      "VII 14, 1",
+      "manibus exprimentēs recipiunt in mortārium aquam ex violīs colōrātam",
+      "\"they squeeze it with their hands and catch in a bowl the water coloured by the violets\" — making dye from flowers, or colouring eggs",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-14-2",
+     "cite": "Arch. VII 14, 2",
+     "cells": [
+      "Arch.",
+      "VII 14, 2",
+      "vaccīnium temperantēs et lacte miscentēs purpuram faciunt ēlegantem",
+      "\"they blend bilberries, mix them with milk, and make a lovely purple\" — berries at breakfast. (Latin Library: *lactem*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vii-10-3",
+     "cite": "Arch. VII 10, 3",
+     "cells": [
+      "Arch.",
+      "VII 10, 3",
+      "cum erunt carbōnēs, extinguantur, deinde in mortāriō cum glūtinō terantur",
+      "\"when they have turned to charcoal, let them be put out, then ground in a mortar with glue\" — making black paint from burnt twigs",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Aqua — finding it, testing it, using it"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "arch-viii-1-1",
+     "cite": "Arch. VIII 1, 1",
+     "cells": [
+      "Arch.",
+      "VIII 1, 1",
+      "est enim maximē necessāria et ad vītam et ad dēlectātiōnēs et ad ūsum cotīdiānum",
+      "\"for it is most necessary, for life, for pleasure, and for everyday use\" — of water: turning off a running tap",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-viii-1-1--2",
+     "cite": "Arch. VIII 1, 1",
+     "cells": [
+      "Arch.",
+      "VIII 1, 1",
+      "prōcumbātur in dentēs, antequam sōl exortus fuerit",
+      "\"lie flat on your face, before the sun has risen\" — how to look for the mist that shows where water is; a game for early risers",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "mane"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-viii-1-1--3",
+     "cite": "Arch. VIII 1, 1",
+     "cells": [
+      "Arch.",
+      "VIII 1, 1",
+      "in quibus locīs vidēbuntur ūmōrēs … in āëra surgentēs, ibi fodiātur",
+      "\"wherever moisture is seen … rising into the air, dig there\" — morning mist over a field; choosing where to dig",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-viii-1-3",
+     "cite": "Arch. VIII 1, 3",
+     "cells": [
+      "Arch.",
+      "VIII 1, 3",
+      "tenuis juncus, salix errātica, alnus, vītex, harundō, hedera",
+      "\"slender rush, wild willow, alder, chaste tree, reed, ivy\" — the plants that show where there is water, on a walk by a stream",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "iter"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-viii-1-4",
+     "cite": "Arch. VIII 1, 4",
+     "cells": [
+      "Arch.",
+      "VIII 1, 4",
+      "sī in vāsō stillae sūdōrēsque erunt, is locus habēbit aquam",
+      "\"if there are drops and beads of moisture in the pot, that place will have water\" — a pot buried upside down overnight, opened the next day",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-viii-1-7",
+     "cite": "Arch. VIII 1, 7",
+     "cells": [
+      "Arch.",
+      "VIII 1, 7",
+      "nivēs ab umbrīs arborum et montium ibi diūtius cōnservantur",
+      "\"the snow lasts longer there, because of the shade of the trees and the mountains\" — the last white patch in spring",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-viii-1-7--2",
+     "cite": "Arch. VIII 1, 7",
+     "cells": [
+      "Arch.",
+      "VIII 1, 7",
+      "deinde liquātae per terrae vēnās percōlantur",
+      "\"then, once melted, they filter down through the veins of the earth\" — where the snow goes, and where springs come from",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-viii-3-3",
+     "cite": "Arch. VIII 3, 3",
+     "cells": [
+      "Arch.",
+      "VIII 3, 3",
+      "spīritibus extollēns operculum et crēscēns abundat",
+      "\"lifting the lid with its steam and swelling, it boils over\" — the pan of water, the milk, the porridge",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-viii-3-3--2",
+     "cite": "Arch. VIII 3, 3",
+     "cells": [
+      "Arch.",
+      "VIII 3, 3",
+      "sublātō autem operculō … rūrsus ad suum locum resīdit",
+      "\"but when the lid is taken off … it sinks back to its place\" — what to do about it",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-viii-3-4",
+     "cite": "Arch. VIII 3, 4",
+     "cells": [
+      "Arch.",
+      "VIII 3, 4",
+      "omnis autem aqua calida … est medicāmentōsa",
+      "\"all hot water … has healing power\" — of a hot bath on a cold day. (Vitruvius means the water of hot springs; *medicāmentōsus* is found almost nowhere else)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-viii-3-18",
+     "cite": "Arch. VIII 3, 18",
+     "cells": [
+      "Arch.",
+      "VIII 3, 18",
+      "ōvum in acētō sī diūtius positum fuerit, cortex ejus mollēscet et dissolvētur",
+      "\"if an egg is left in vinegar for a good while, its shell will go soft and dissolve\" — an experiment for the kitchen table",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-viii-4-2",
+     "cite": "Arch. VIII 4, 2",
+     "cells": [
+      "Arch.",
+      "VIII 4, 2",
+      "sī fuerit limpida et perlūcida",
+      "\"if it is clear and transparent\" — looking into a spring, a stream, or a glass",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-viii-6-11",
+     "cite": "Arch. VIII 6, 11",
+     "cells": [
+      "Arch.",
+      "VIII 6, 11",
+      "minimē fistulīs plumbeīs aqua dūcī vidētur, sī volumus eam habēre salūbrem",
+      "\"water should on no account be brought in lead pipes, if we want it to be wholesome\" — changing old plumbing",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "valetudo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-viii-6-12",
+     "cite": "Arch. VIII 6, 12",
+     "cells": [
+      "Arch.",
+      "VIII 6, 12",
+      "necesse est puteōs fodere",
+      "\"we must dig wells\" — a spade, a sandpit, and an afternoon",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-viii-6-13--2",
+     "cite": "Arch. VIII 6, 13",
+     "cells": [
+      "Arch.",
+      "VIII 6, 13",
+      "lucerna accēnsa dēmittātur; quae sī permānserit ārdēns, sine perīculō dēscendētur",
+      "\"lower a lighted lamp: if it stays alight, one can go down without danger\" — going down into a cellar, a cave, or a well",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vii-8-3",
+     "cite": "Arch. VII 8, 3",
+     "cells": [
+      "Arch.",
+      "VII 8, 3",
+      "nōn natābit, sed ad īmum per sē dēprimētur",
+      "\"it will not float, but will sink to the bottom by itself\" — what floats and what sinks, in the bath. (Gold in quicksilver)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vi-2-2",
+     "cite": "Arch. VI 2, 2",
+     "cells": [
+      "Arch.",
+      "VI 2, 2",
+      "rēmī, cum sint sub aquā dīrēctī, tamen oculīs īnfrāctī videntur",
+      "\"though oars are straight under water, they still look broken to the eye\" — a straw in a glass, a stick in a stream",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Caelum, lūna, hōrae — sky, weather, and time"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "arch-ix-1-7",
+     "cite": "Arch. IX 1, 7",
+     "cells": [
+      "Arch.",
+      "IX 1, 7",
+      "post occāsum ejus appārēns in caelō clārissimēque lūcēns vesperūgō vocitātur",
+      "\"appearing in the sky after sunset, and shining very brightly, it is called the evening star\" — pointing out Venus at dusk",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-ix-1-7--2",
+     "cite": "Arch. IX 1, 7",
+     "cells": [
+      "Arch.",
+      "IX 1, 7",
+      "oriēns ante lūcem lūcifer appellātur",
+      "\"rising before daylight, it is called the morning star\" — the same planet on another day, before breakfast. (Literally \"light-bringer\")",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ix-2-3",
+     "cite": "Arch. IX 2, 3",
+     "cells": [
+      "Arch.",
+      "IX 2, 3",
+      "lūnam nōn suum propriumque habēre lūmen, sed esse utī speculum et ab sōlis impetū recipere splendōrem",
+      "\"that the moon has no light of her own, but is like a mirror and takes her brightness from the sun's rays\" — why the moon shines. (Latin Library: *suum propriumque nōn habēre lūmen*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "schola",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ix-2-3--2",
+     "cite": "Arch. IX 2, 3",
+     "cells": [
+      "Arch.",
+      "IX 2, 3",
+      "cum est cum sōle, nova vocātur",
+      "\"when she is with the sun, she is called new\" — the night without a moon",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ix-2-3--3",
+     "cite": "Arch. IX 2, 3",
+     "cells": [
+      "Arch.",
+      "IX 2, 3",
+      "crēscit et plūs inlūminātur",
+      "\"she grows, and more of her is lit\" — a waxing moon, from one evening to the next",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-ix-2-4",
+     "cite": "Arch. IX 2, 4",
+     "cells": [
+      "Arch.",
+      "IX 2, 4",
+      "perficitur plēna et oritur, cum sōl sit ad occidentem",
+      "\"she becomes full, and rises when the sun is in the west\" — the evening of a full moon",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ix-3-1",
+     "cite": "Arch. IX 3, 1",
+     "cells": [
+      "Arch.",
+      "IX 3, 1",
+      "magis crēscit suprā terram et auget spatia diērum",
+      "\"he climbs higher above the earth and makes the days longer\" — the sun in spring",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ix-3-3",
+     "cite": "Arch. IX 3, 3",
+     "cells": [
+      "Arch.",
+      "IX 3, 3",
+      "ā brevitāte diurnā brūma ac diēs brūmālēs appellantur",
+      "\"midwinter and the midwinter days have their name from the shortness of daylight\" — the shortest day of the year. (The derivation is right: from *brevissima*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ix-3-3--2",
+     "cite": "Arch. IX 3, 3",
+     "cells": [
+      "Arch.",
+      "IX 3, 3",
+      "certīs temporibus auget aut minuit diērum et hōrārum spatia",
+      "\"at fixed times he lengthens or shortens the days and the hours\" — the sun through the year; lamps at five in December, bed in daylight in June",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-viii-2-3",
+     "cite": "Arch. VIII 2, 3",
+     "cells": [
+      "Arch.",
+      "VIII 2, 3",
+      "ab ūmidīs locīs ēgrediuntur in altitūdinem nūbēs",
+      "\"the clouds go up high from damp places\" — where clouds come from",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-viii-2-5",
+     "cite": "Arch. VIII 2, 5",
+     "cells": [
+      "Arch.",
+      "VIII 2, 5",
+      "sunt ūmidissimī et semper adportant imbrēs",
+      "\"they are very wet, and always bring rain\" — the south winds, or any clouds from that side",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-v-9-1",
+     "cite": "Arch. V 9, 1",
+     "cells": [
+      "Arch.",
+      "V 9, 1",
+      "cum imbrēs repentīnī lūdōs interpellāverint, habeat populus, quō sē recipiat",
+      "\"when sudden showers interrupt the show, let the people have somewhere to take shelter\" — planning a birthday in the garden, or a day at the playground",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "ludus",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-v-9-5",
+     "cite": "Arch. V 9, 5",
+     "cells": [
+      "Arch.",
+      "V 9, 5",
+      "hypaethroe ambulātiōnēs habent magnam salūbritātem",
+      "\"walks in the open air are very good for the health\" — \"coats on, we're going out\". (A Greek word with a Greek plural: plain Latin says *sub dīvō*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-v-9-7",
+     "cite": "Arch. V 9, 7",
+     "cells": [
+      "Arch.",
+      "V 9, 7",
+      "utī sint semper siccae et nōn lutōsae, sīc erit faciendum",
+      "\"to keep them always dry and free of mud, this is what to do\" — garden paths: a drain at each side, charcoal, and sand",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-ix-8-5",
+     "cite": "Arch. IX 8, 5",
+     "cells": [
+      "Arch.",
+      "IX 8, 5",
+      "moventur sigilla, vertuntur mētae, calculī aut ōva prōjiciuntur, būcinae canunt",
+      "\"figures move, pillars turn, pebbles or eggs are dropped, trumpets sound\" — a cuckoo clock, or a town clock at noon. (An Alexandrian water clock)",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "ludus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Māchinae et īnstrūmenta — machines and tools"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "arch-x-1-3",
+     "cite": "Arch. X 1, 3",
+     "cells": [
+      "Arch.",
+      "X 1, 3",
+      "sine quibus nūlla rēs potest esse nōn inpedīta",
+      "\"without which there is nothing that can go unhindered\" — of tools, when the right screwdriver has gone missing",
+      ""
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-x-1-1",
+     "cite": "Arch. X 1, 1",
+     "cells": [
+      "Arch.",
+      "X 1, 1",
+      "sine perīculō scandātur",
+      "\"so that one can climb without danger\" — holding the ladder, or the climbing frame",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-x-1-6",
+     "cite": "Arch. X 1, 6",
+     "cells": [
+      "Arch.",
+      "X 1, 6",
+      "ad manum cotīdiānae, ut sunt molae, follēs fabrōrum, raedae, cisia, tornī",
+      "\"everyday ones, ready to hand, such as mills, smiths' bellows, carriages, gigs, and lathes\" — naming the machines one meets in a day",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-x-1-5",
+     "cite": "Arch. X 1, 5",
+     "cells": [
+      "Arch.",
+      "X 1, 5",
+      "cibī vērō nōn habuissēmus abundantiam, nisi juga et arātra … essent inventa",
+      "\"and we would not have had plenty of food if yokes and ploughs had not … been invented\" — passing a tractor",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-x-2-2",
+     "cite": "Arch. X 2, 2",
+     "cells": [
+      "Arch.",
+      "X 2, 2",
+      "ita sublevat onera ad altitūdinem",
+      "\"that is how it lifts loads up high\" — watching a crane or a pulley",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-x-2-7",
+     "cite": "Arch. X 2, 7",
+     "cells": [
+      "Arch.",
+      "X 2, 7",
+      "ita lēniter levant onera sine perīculō",
+      "\"in this way they raise the loads gently, without danger\" — a crane at work, or two people with a heavy box",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-x-2-8",
+     "cite": "Arch. X 2, 8",
+     "cells": [
+      "Arch.",
+      "X 2, 8",
+      "in eō dare operam nōn possunt nisi perītī",
+      "\"only those who know how can work with it\" — the power saw, the stove, the car: not a toy",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-x-2-9",
+     "cite": "Arch. X 2, 9",
+     "cells": [
+      "Arch.",
+      "X 2, 9",
+      "celeriter onus ad summum perdūcunt",
+      "\"they quickly bring the load to the top\" — teams pulling on ropes",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-x-3-2",
+     "cite": "Arch. X 3, 2",
+     "cells": [
+      "Arch.",
+      "X 3, 2",
+      "caput ejus ūnīus hominis vīribus pressum id onus extollit",
+      "\"its end, pressed down by one man's strength, lifts that load\" — the lever: a crowbar under a rock, or a seesaw",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-x-3-9",
+     "cite": "Arch. X 3, 9",
+     "cells": [
+      "Arch.",
+      "X 3, 9",
+      "minōrēs rotae dūriōrēs et difficiliōrēs habent mōtūs",
+      "\"smaller wheels turn more stiffly and with more trouble\" — the pushchair or the toy car on gravel",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-x-5-1",
+     "cite": "Arch. X 5, 1",
+     "cells": [
+      "Arch.",
+      "X 5, 1",
+      "fīunt etiam in flūminibus rotae",
+      "\"wheels are made in rivers too\" — coming to a water mill",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "aedificatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-x-5-2",
+     "cite": "Arch. X 5, 2",
+     "cells": [
+      "Arch.",
+      "X 5, 2",
+      "inpendēns īnfundibulum subministrat molīs frūmentum et eādem versātiōne subigitur farīna",
+      "\"the hopper hanging above feeds the grain to the millstones, and by the same turning the flour is worked\" — grinding wheat, or coffee",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-x-6-1",
+     "cite": "Arch. X 6, 1",
+     "cells": [
+      "Arch.",
+      "X 6, 1",
+      "est autem etiam cocleae ratiō, quae magnam vim haurit aquae",
+      "\"there is also the principle of the screw, which draws up a great deal of water\" — the water screw at the playground. (The word means \"snail\")",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-x-9-1",
+     "cite": "Arch. X 9, 1",
+     "cells": [
+      "Arch.",
+      "X 9, 1",
+      "in viā raedā sedentēs vel marī nāvigantēs scīre possīmus, quot mīlia numerō itineris fēcerīmus",
+      "\"sitting in a carriage on the road, or sailing on the sea, we can know how many miles of the journey we have done\" — \"how far have we come?\", with an eye on the dashboard",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-x-9-4",
+     "cite": "Arch. X 9, 4",
+     "cells": [
+      "Arch.",
+      "X 9, 4",
+      "sonandō singula mīlia exīsse monēbunt",
+      "\"by their sound they will tell us that another mile has gone by\" — the pebbles that drop one by one in his mile-counter; a voice that announces the distance",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-x-16-5",
+     "cite": "Arch. X 16, 5",
+     "cells": [
+      "Arch.",
+      "X 16, 5",
+      "nōn enim omnia eīsdem ratiōnibus agī possunt",
+      "\"for not everything can be done in the same way\" — when what worked yesterday does not work today",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "aedificatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-x-16-5--2",
+     "cite": "Arch. X 16, 5",
+     "cells": [
+      "Arch.",
+      "X 16, 5",
+      "terebrātur terebrā forāmen sēmidigitāle, digitāle, sēsquidigitāle",
+      "\"with an auger one bores a hole half a finger wide, a finger wide, or a finger and a half\" — choosing the bit",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-x-16-5--3",
+     "cite": "Arch. X 16, 5",
+     "cells": [
+      "Arch.",
+      "X 16, 5",
+      "in exemplāribus videntur vērī similia, cum autem crēscere coepērunt, dīlābantur",
+      "\"in models they seem likely enough, but when they begin to grow, they fall apart\" — a plan that worked on paper, or in blocks",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ix-praef-6",
+     "cite": "Arch. IX praef. 6",
+     "cells": [
+      "Arch.",
+      "IX praef. 6",
+      "sūmantur rēgulae trēs, ē quibus ūna sit pedēs III, altera pedēs IIII, tertia pedēs V",
+      "\"take three rods, one of them 3 feet long, the second 4 feet, and the third 5 feet\" — laying out a right angle on the ground with three sticks, as Pythagoras showed",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Fābulae — stories he tells"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "arch-ix-praef-10",
+     "cite": "Arch. IX praef. 10",
+     "cells": [
+      "Arch.",
+      "IX praef. 10",
+      "cāsū vēnit in balineum",
+      "\"he happened to go to the baths\" — how the story of Archimedes begins, on the way to the tub",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ix-praef-10--2",
+     "cite": "Arch. IX praef. 10",
+     "cells": [
+      "Arch.",
+      "IX praef. 10",
+      "quantum corporis suī in eō īnsidēret, tantum aquae extrā solium effluere",
+      "\"that as much water ran out of the tub as there was of his body sitting in it\" — getting into a bath that is too full",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "fabulae",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-ix-praef-10--3",
+     "cite": "Arch. IX praef. 10",
+     "cells": [
+      "Arch.",
+      "IX praef. 10",
+      "exsiluit gaudiō mōtus dē soliō",
+      "\"he leapt out of the tub for joy\" — a child out of the bath before the towel is ready. (Latin Library: *exiluit*)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "fabulae",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-ix-praef-10--4",
+     "cite": "Arch. IX praef. 10",
+     "cells": [
+      "Arch.",
+      "IX praef. 10",
+      "nam currēns identidem graecē clāmābat: εὕρηκα, εὕρηκα",
+      "\"for as he ran he kept shouting in Greek, 'I've found it, I've found it!'\" — when the lost shoe turns up. (The Latin Library leaves out the Greek)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animus",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vi-praef-1",
+     "cite": "Arch. VI praef. 1",
+     "cells": [
+      "Arch.",
+      "VI praef. 1",
+      "bene spērēmus! hominum enim vestīgia videō",
+      "\"let's be hopeful! I can see signs of human beings\" — Aristippus, shipwrecked, finding geometry drawn on the sand; footprints on a path where one is lost",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "iter",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vi-praef-1--2",
+     "cite": "Arch. VI praef. 1",
+     "cells": [
+      "Arch.",
+      "VI praef. 1",
+      "ejusmodī possessiōnēs et viātica līberīs oportēre parārī, quae etiam ē naufragiō ūnā possent ēnatāre",
+      "\"that children should be given the kind of belongings and travelling money that could swim ashore with them even from a shipwreck\" — why one teaches a child anything. (Latin Library: *ēnāre*)",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-vi-praef-2",
+     "cite": "Arch. VI praef. 2",
+     "cells": [
+      "Arch.",
+      "VI praef. 2",
+      "in omnī cīvitāte esse cīvem",
+      "\"that he is a citizen in every city\" — of a person who has learned something",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "iter",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-praef-3",
+     "cite": "Arch. II praef. 3",
+     "cells": [
+      "Arch.",
+      "II praef. 3",
+      "nātus īnfāns sine nūtrīcis lacte nōn potest alī",
+      "\"a newborn baby cannot be fed without his nurse's milk\" — Alexander, asking what a city on a mountain would eat; feeding time",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-ii-praef-3--2",
+     "cite": "Arch. II praef. 3",
+     "cells": [
+      "Arch.",
+      "II praef. 3",
+      "attendō ēgregiam fōrmae compositiōnem et eā dēlector",
+      "\"I am looking at an outstanding piece of design, and I am delighted with it\" — Alexander to his architect; to a child holding up a model",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "ludus",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-praef-3--3",
+     "cite": "Arch. II praef. 3",
+     "cells": [
+      "Arch.",
+      "II praef. 3",
+      "tēque volō esse mēcum",
+      "\"and I want you to be with me\" — Alexander, taking the architect into his service; choosing a helper",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-ii-praef-4",
+     "cite": "Arch. II praef. 4",
+     "cells": [
+      "Arch.",
+      "II praef. 4",
+      "statūram nōn tribuit nātūra, faciem dēfōrmāvit aetās, valētūdō dētrāxit vīrēs",
+      "\"nature gave me no height, age has spoiled my face, and ill health has taken my strength\" — the author on himself, at the mirror",
+      ""
+     ],
+     "occ": [
+      "corpus",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-1-1",
+     "cite": "Arch. II 1, 1",
+     "cells": [
+      "Arch.",
+      "II 1, 1",
+      "hominēs vetere mōre ut ferae in silvīs et spēluncīs et nemoribus nāscēbantur",
+      "\"in the old way of life, people were born like wild beasts, in woods, caves, and groves\" — the opening of the story of fire and the first houses",
+      "✓"
+     ],
+     "occ": [
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-1-3",
+     "cite": "Arch. II 1, 3",
+     "cells": [
+      "Arch.",
+      "II 1, 3",
+      "cotīdiē inventiōnibus glōriantēs alius aliī ostendēbant aedificiōrum effectūs",
+      "\"boasting of their inventions every day, they showed each other what they had built\" — two children with blocks. (Latin Library: *aliōs aliī*)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "aedificatio",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ii-1-2--2",
+     "cite": "Arch. II 1, 2",
+     "cells": [
+      "Arch.",
+      "II 1, 2",
+      "efficiēbant in diēs meliōra genera casārum",
+      "\"day by day they made better kinds of huts\" — the den, now with a door",
+      "✓"
+     ],
+     "occ": [
+      "aedificatio",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-x-2-15",
+     "cite": "Arch. X 2, 15",
+     "cells": [
+      "Arch.",
+      "X 2, 15",
+      "duo arietēs inter sē concurrentēs alius alium praeteriērunt",
+      "\"two rams charging at each other ran straight past\" — two boys, or two people in a passage, who miss; how a shepherd found the marble of Ephesus",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-ix-8-2",
+     "cite": "Arch. IX 8, 2",
+     "cells": [
+      "Arch.",
+      "IX 8, 2",
+      "ingeniō et industriā magnā praeter reliquōs excellēns",
+      "\"of great talent and hard work, outstanding beyond the rest\" — Ctesibius, the barber's son who built organs and water clocks; praise for a school report",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Discere et docēre — learning"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "arch-i-1-3",
+     "cite": "Arch. I 1, 3",
+     "cells": [
+      "Arch.",
+      "I 1, 3",
+      "neque enim ingenium sine disciplīnā aut disciplīna sine ingeniō perfectum artificem potest efficere",
+      "\"for neither talent without training nor training without talent can make a perfect craftsman\" — before practising the piano, or anything else",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-i-1-1",
+     "cite": "Arch. I 1, 1",
+     "cells": [
+      "Arch.",
+      "I 1, 1",
+      "fabrica est continuāta ac trīta ūsūs meditātiō, quae manibus perficitur",
+      "\"craft is constant, well-worn practice, carried out with the hands\" — why one planes another board",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-i-1-2",
+     "cite": "Arch. I 1, 2",
+     "cells": [
+      "Arch.",
+      "I 1, 2",
+      "umbram nōn rem persecūtī videntur",
+      "\"they seem to have chased the shadow, not the thing\" — those who have only read about it",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-i-1-4",
+     "cite": "Arch. I 1, 4",
+     "cells": [
+      "Arch.",
+      "I 1, 4",
+      "litterās architectum scīre oportet, utī commentāriīs memoriam firmiōrem efficere possit",
+      "\"an architect should know how to write, so that he can strengthen his memory with notes\" — a pencil behind the ear; writing the list down",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-i-1-7",
+     "cite": "Arch. I 1, 7",
+     "cells": [
+      "Arch.",
+      "I 1, 7",
+      "nūllum enim opus vērē sine fidē et castitāte fierī potest",
+      "\"for no work can truly be done without honesty and clean hands\" — of builders, and of homework. (Latin Library: *casitate*)",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arch-i-1-18",
+     "cite": "Arch. I 1, 18",
+     "cells": [
+      "Arch.",
+      "I 1, 18",
+      "sī quid parum ad rēgulam artis grammaticae fuerit explicātum, ignōscātur",
+      "\"if anything has been put not quite by the rules of grammar, please forgive it\" — the speaker of Latin to his hearers",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vi-praef-4",
+     "cite": "Arch. VI praef. 4",
+     "cells": [
+      "Arch.",
+      "VI praef. 4",
+      "maximās īnfīnītāsque parentibus agō atque habeō grātiās",
+      "\"to my parents I give, and I feel, the greatest and most endless thanks\" — on a birthday, or at the end of a visit",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vi-praef-3",
+     "cite": "Arch. VI praef. 3",
+     "cells": [
+      "Arch.",
+      "VI praef. 3",
+      "mūnera fortūnae cum dantur, ab eā faciliter adimuntur",
+      "\"when fortune's gifts are given, she easily takes them away again\" — money, luck, a sunny day. (*faciliter* is rare: usually *facile*)",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "arch-ix-praef-17",
+     "cite": "Arch. IX praef. 17",
+     "cells": [
+      "Arch.",
+      "IX praef. 17",
+      "multī posterōrum cum Varrōne cōnferent sermōnem dē linguā latīnā",
+      "\"many who come after us will talk with Varro about the Latin language\" — what reading an old book is",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Fōrmulae — turning the talk"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "arch-ii-1-9",
+     "cite": "Arch. II 1, 9",
+     "cells": [
+      "Arch.",
+      "II 1, 9",
+      "nunc revertar ad prōpositum",
+      "\"now I'll come back to the point\" — after a digression, or an interruption",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-x-2-15--2",
+     "cite": "Arch. X 2, 15",
+     "cells": [
+      "Arch.",
+      "X 2, 15",
+      "pusillum extrā prōgrediar",
+      "\"I'll wander off the subject for a moment\" — before the digression",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-x-3-2--2",
+     "cite": "Arch. X 3, 2",
+     "cells": [
+      "Arch.",
+      "X 3, 2",
+      "id autem ut intellegātur, expōnam",
+      "\"so that this may be understood, I'll explain\" — before an answer to \"why?\"",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-ii-1-7",
+     "cite": "Arch. II 1, 7",
+     "cells": [
+      "Arch.",
+      "II 1, 7",
+      "ut potuerō, dīcam",
+      "\"I'll tell you as best I can\" — when the question is a hard one",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vi-7-5",
+     "cite": "Arch. VI 7, 5",
+     "cells": [
+      "Arch.",
+      "VI 7, 5",
+      "sed hoc valdē est mīrandum",
+      "\"but this is very surprising\" — at something odd",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arch-vi-8-10--3",
+     "cite": "Arch. VI 8, 10",
+     "cells": [
+      "Arch.",
+      "VI 8, 10",
+      "quam apertissimē potuī, perscrīpsī",
+      "\"I've written it out as clearly as I could\" — of instructions left on the kitchen table",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 2
+    }
+   ]
+  }
+ ]
+}

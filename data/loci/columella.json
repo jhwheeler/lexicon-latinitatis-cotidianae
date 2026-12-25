@@ -1,0 +1,2931 @@
+{
+ "slug": "columella",
+ "title": "Locī ex Columellā — *Dē rē rūsticā* et *Dē arboribus*: the garden, the animals, the storeroom",
+ "rows": 160,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Lines that can be dropped word for word into daily spoken Latin, chosen from the fullest farming book the Romans left us. Cite as \"(RR XI 3, 19)\" (book, chapter, section), \"(RR X 96)\" (the poem, by line), \"(RR I pr. 23)\" (preface), and \"(Arb. 12, 2)\"."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Columella belongs in the house.** Lucius Junius Moderatus Columella, from Gades in Spain, wrote in the middle of the first century AD, and he wrote as a man who had done the work: *nōs istud saepe frūstrā temptāvimus*, he says of a trick with turnips. Where Cato barks orders, Columella explains, in the full and even prose of his century, and he explains just what a child wants to know: how far apart the seeds go, when the hens are let out, what to call a puppy, why the big lambs are kept from the small ones, how the snail sits in its shell. Book X is a garden in hexameters, written to fill the gap that Vergil left on purpose in the *Georgica*; book XI goes round the same garden again in prose, with a weather calendar for the whole year; books VI–IX are the animals, from oxen to bees; book XII is the storeroom. He believes in measure, in order, in the owner's own eyes, and in learning by example, and he says so in sentences short enough to keep."
+  },
+  {
+   "type": "prose",
+   "md": "**His forms.** The rules come as gerundives (*pōnenda sunt*), as subjunctives (*nēminem post sē relinquat*), and as future imperatives (*seritō, statuitō, secātō* \"plant\", \"set\", \"cut\"), which in casual speech are *sere, statue, secā*. Spellings are kept as the text has them: *conprehendere, conligī* beside *colligere* (= *comprehendere, colligī*), *benivolentia* (= *benevolentia*), *adgredī* (= *aggredī*). In the poem *fontīs* is accusative plural, and *campē*, a Greek word for the caterpillar that he also calls *ērūca*, keeps its Greek ending."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every phrase was searched by a script in its cited section (book X: in its cited line) in the plain text of the Latin Library (CLTK copy, files columella.rr1 to rr12 and columella.arbor), with macrons stripped and *u/v* and *i/j* levelled. Books I–IX were also compared with the text of the Tesserae project, which divides books I–IV into sections where the Latin Library gives only chapters. Where the two differ in more than spelling, the row prints the Tesserae reading and gives the Latin Library's after it in brackets (LL). The place is the Latin Library's; the other text divides the sections differently at VI 2, 5, VII 3, 18, VIII 3, 5, VIII 4, 4, VIII 5, 3, and VIII 5, 10. For books X–XII and *Dē arboribus* there was no second text at hand, and those rows carry *(ūnus fōns)*. Every whole hexameter behind a row from book X was scanned with its macrons. The lines of book XII on order, quinces, and olives that stand at the end of the Cato collection are not repeated here. Macrons follow Lewis & Short and de Vaan. ✓ in the last column = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Māne et opus: beginning the day's work, and time"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-xi-1-14",
+     "cite": "RR XI 1, 14",
+     "cells": [
+      "RR",
+      "XI 1, 14",
+      "prīmus omnium vigilet",
+      "\"let him be the first of all to be awake\" — for whoever is up before the rest of the house (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-1-14--2",
+     "cite": "RR XI 1, 14",
+     "cells": [
+      "RR",
+      "XI 1, 14",
+      "plūrimum enim rēfert colōnōs ā prīmō māne opus adgredī",
+      "\"for it makes the greatest difference that the farmhands set to work early in the morning\" — starting the garden before breakfast (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-1-17",
+     "cite": "RR XI 1, 17",
+     "cells": [
+      "RR",
+      "XI 1, 17",
+      "cum vigōre et alacritāte animī",
+      "\"with energy and an eager spirit\" — how to set out on a job, or put one's boots on (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-1-13",
+     "cite": "RR XI 1, 13",
+     "cells": [
+      "RR",
+      "XI 1, 13",
+      "somniculōsō plūrima effugiunt",
+      "\"a sleepyhead misses a great many things\" — calling someone who will not get up (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-ix-7-5",
+     "cite": "RR IX 7, 5",
+     "cells": [
+      "RR",
+      "IX 7, 5",
+      "frīgus ignāviam creat",
+      "\"cold makes for idleness\" — a winter morning when nobody wants to leave the blankets (said of bees)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-1-29",
+     "cite": "RR XI 1, 29",
+     "cells": [
+      "RR",
+      "XI 1, 29",
+      "serere nē dubitēs",
+      "\"don't hesitate to sow\" — a farmers' saying; for anything that only needs to be begun (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-1-29--2",
+     "cite": "RR XI 1, 29",
+     "cells": [
+      "RR",
+      "XI 1, 29",
+      "praelābentis vērō temporis fuga quam sit inreparābilis, quis dubitet?",
+      "\"but who could doubt how impossible it is to win back time as it slips past and flees?\" — on a birthday, or looking at last year's photographs (*ūnus fōns*)",
+      ""
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-x-159-160",
+     "cite": "RR X 159–160",
+     "cells": [
+      "RR",
+      "X 159–160",
+      "invigilāte, virī; tacitō nam tempora gressū diffugiunt nūllōque sonō convertitur annus",
+      "\"keep awake, men, for time runs off with a silent step, and the year turns round without a sound\" — when autumn is suddenly there, or a child has outgrown his shoes (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-x-164",
+     "cite": "RR X 164",
+     "cells": [
+      "RR",
+      "X 164",
+      "tempus adest",
+      "\"the time has come\" — time to go, to plant, or to eat (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-iv-18-2",
+     "cite": "RR IV 18, 2",
+     "cells": [
+      "RR",
+      "IV 18, 2",
+      "nam ferē vāstitās īnstantis labōris animōs dēbilitat",
+      "\"for the sheer size of the work ahead usually saps people's courage\" — why a big tidying is done one corner at a time",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-iv-3-1",
+     "cite": "RR IV 3, 1",
+     "cells": [
+      "RR",
+      "IV 3, 1",
+      "plērīque nova opera fortius auspicantur quam tuentur perfecta",
+      "\"most people begin new works more boldly than they look after finished ones\" — for a new hobby, a new pet, or a new flower bed",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-1-16",
+     "cite": "RR XI 1, 16",
+     "cells": [
+      "RR",
+      "XI 1, 16",
+      "umbrās arborum fonticulōrumque amoenitātem vel aurae refrīgerātiōnem captāvit",
+      "\"he went after the shade of the trees, the charm of the little springs, or the coolness of the breeze\" — why someone was so long on the way (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-1-26",
+     "cite": "RR XI 1, 26",
+     "cells": [
+      "RR",
+      "XI 1, 26",
+      "nihil agendō hominēs male agere discunt",
+      "\"by doing nothing people learn to do wrong\" — on idle hands (Cato's saying, as our author quotes it) (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Discere et docēre"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-xi-1-4",
+     "cite": "RR XI 1, 4",
+     "cells": [
+      "RR",
+      "XI 1, 4",
+      "nihil rēctē sine exemplō docētur aut discitur",
+      "\"nothing is taught or learned properly without an example\" — before showing a child how a thing is done (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-1-27",
+     "cite": "RR XI 1, 27",
+     "cells": [
+      "RR",
+      "XI 1, 27",
+      "pretiōsissimum est intellegere quemque, nescīre sē quod nesciat, semperque cupere, quod ignōret, addiscere",
+      "\"the most precious thing is for each of us to understand that he does not know what he does not know, and always to be eager to learn it\" — when nobody has the answer and we look it up (*ūnus fōns*)",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-1-9",
+     "cite": "RR XI 1, 9",
+     "cells": [
+      "RR",
+      "XI 1, 9",
+      "neque enim satis est reprehendisse peccantem, sī nōn doceat rēctī viam",
+      "\"for it is not enough to have scolded someone who goes wrong, if one does not teach him the right way\" — for the parent, after a scolding (*ūnus fōns*)",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-1-12",
+     "cite": "RR XI 1, 12",
+     "cells": [
+      "RR",
+      "XI 1, 12",
+      "magnae reī, quantulumcumque possēderis, fuisse participem, nōn minima est glōria",
+      "\"to have had a share in a great thing, however little of it you have made your own, is no small glory\" — for a small helper on a big job, or for a beginner in Greek (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-8-14",
+     "cite": "RR I 8, 14",
+     "cells": [
+      "RR",
+      "I 8, 14",
+      "cum multum prōdest perītē quid facere, tum plūs obest perperam fēcisse",
+      "\"while it does much good to do a thing with skill, it does more harm to have done it wrongly\" — before taking a machine apart",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "aedificatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-xi-3-65",
+     "cite": "RR XI 3, 65",
+     "cells": [
+      "RR",
+      "XI 3, 65",
+      "plērumque ēvenit, ut eōrum, quae didicerīmus, memoria nōs dēficiat",
+      "\"it generally happens that our recollection of the things we have learned fails us\" — why we go over the words again (*ūnus fōns*)",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-3-61",
+     "cite": "RR XI 3, 61",
+     "cells": [
+      "RR",
+      "XI 3, 61",
+      "quod vērum esse nōs experientia docuit",
+      "\"and that this is true, trial has taught us\" — when we have found a thing out for ourselves (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-3-62",
+     "cite": "RR XI 3, 62",
+     "cells": [
+      "RR",
+      "XI 3, 62",
+      "nōs istud saepe frūstrā temptāvimus",
+      "\"we have often tried that, with no success\" — when someone suggests what has already failed (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-iv-3-5",
+     "cite": "RR IV 3, 5",
+     "cells": [
+      "RR",
+      "IV 3, 5",
+      "expertō mihi crēde",
+      "\"believe me, I've tried it\" — advice from one who knows: the stove is hot",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-iv-28-2",
+     "cite": "RR IV 28, 2",
+     "cells": [
+      "RR",
+      "IV 28, 2",
+      "nōn enim nātūra quod vult satis efficit, nisi eam labōre cum studiō jūveris",
+      "\"for the natural world does not fully achieve what it wants, unless you help it along with work and enthusiasm\" — weeding, or practising an instrument",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-vii-12-6",
+     "cite": "RR VII 12, 6",
+     "cells": [
+      "RR",
+      "VII 12, 6",
+      "nōn nātūra tantum, sed etiam disciplīna mōrēs facit",
+      "\"it is not only birth but training too that makes character\" — of puppies, in our author, and just as true of children",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Modus et mōrēs: measure, patience, and the master's eye"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-i-3-8",
+     "cite": "RR I 3, 8",
+     "cells": [
+      "RR",
+      "I 3, 8",
+      "adhibendum modum mēnsūramque rēbus",
+      "\"that limit and measure must be brought to things\" — a second helping, one more story, the shopping basket",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-3-13",
+     "cite": "RR I 3, 13",
+     "cells": [
+      "RR",
+      "I 3, 13",
+      "neque enim satis est … possidēre velle, sī colere nōn possīs",
+      "\"for it is not enough … to want to own a thing if you cannot look after it\" — when a child asks for a pet",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-i-3-5",
+     "cite": "RR I 3, 5",
+     "cells": [
+      "RR",
+      "I 3, 5",
+      "dēmentis est ipsum sibi malam facere fortūnam",
+      "\"only a madman makes his own bad luck\" — climbing on a wobbly chair",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-7-2",
+     "cite": "RR I 7, 2",
+     "cells": [
+      "RR",
+      "I 7, 2",
+      "summum jūs antīquī summam putābant crucem",
+      "\"people of old thought the strictest right the worst of torments\" — when someone insists on his exact share",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-iv-18-1",
+     "cite": "RR IV 18, 1",
+     "cells": [
+      "RR",
+      "IV 18, 1",
+      "oculōs et vestīgia dominī, rēs agrō salūberrimās",
+      "\"the eyes and the footsteps of the owner, the healthiest things for a field\" — going round the garden every day to look",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-1-18",
+     "cite": "RR I 1, 18",
+     "cells": [
+      "RR",
+      "I 1, 18",
+      "cum abest imperātor, cūncta cessant officia",
+      "\"when the commander is away, every duty comes to a stop\" — when a parent leaves the room",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-vi-2-11",
+     "cite": "RR VI 2, 11",
+     "cells": [
+      "RR",
+      "VI 2, 11",
+      "nōn saevitiā, sed ratiōne cēnseō ēmendandum",
+      "\"he should be set right, I hold, not by rage but by reason\" — for the parent of a child who has sat down in the road (said of an ox that lies down in the furrow)",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-vi-2-11--2",
+     "cite": "RR VI 2, 11",
+     "cells": [
+      "RR",
+      "VI 2, 11",
+      "pervicāx contumācia plērumque saevientem fatīgat",
+      "\"stubborn defiance generally wears out the one who storms at it\" — why shouting does not help",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-ix-9-7",
+     "cite": "RR IX 9, 7",
+     "cells": [
+      "RR",
+      "IX 9, 7",
+      "manet pāx incruenta",
+      "\"peace holds, and nobody is hurt\" — when a quarrel has been settled (Tesserae marks the reading as uncertain; Latin Library: *maneat*)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Caelum et tempestās"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-i-pr-23",
+     "cite": "RR I pr. 23",
+     "cells": [
+      "RR",
+      "I pr. 23",
+      "nec omnibus annīs eōdem vultū venit aestās aut hiems",
+      "\"and summer or winter does not come with the same face every year\" — when the weather is not what it was last year",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-2-2",
+     "cite": "RR XI 2, 2",
+     "cells": [
+      "RR",
+      "XI 2, 2",
+      "jam intepēscit annus permittitque clēmentior diēs opera mōlīrī",
+      "\"the year is already growing warm, and a milder day lets us get on with the work\" — the first gardening day after winter (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-2-15",
+     "cite": "RR XI 2, 15",
+     "cells": [
+      "RR",
+      "XI 2, 15",
+      "Favōniī spīrāre incipiunt",
+      "\"the west winds are beginning to blow\" — the first soft wind of February (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-2-21",
+     "cite": "RR XI 2, 21",
+     "cells": [
+      "RR",
+      "XI 2, 21",
+      "tum et hirundō advenit",
+      "\"then the swallow comes too\" — looking out for the first one (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-x-80",
+     "cite": "RR X 80",
+     "cells": [
+      "RR",
+      "X 80",
+      "vēris et adventum nīdīs cantābit hirundō",
+      "\"and from her nest the swallow will sing that spring has come\" — under the eaves in April (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-x-282",
+     "cite": "RR X 282",
+     "cells": [
+      "RR",
+      "X 282",
+      "nunc vēr ēgelidum, nunc est mollissimus annus",
+      "\"now spring has lost its chill, now the year is at its gentlest\" — the first day without a coat (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-x-256",
+     "cite": "RR X 256",
+     "cells": [
+      "RR",
+      "X 256",
+      "jam vēr purpureum",
+      "\"now it is bright spring\" — at the first blossom (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-2-39",
+     "cite": "RR XI 2, 39",
+     "cells": [
+      "RR",
+      "XI 2, 39",
+      "aestātis initium",
+      "\"the beginning of summer\" — a date for the calendar: our author puts it on the ninth of May (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-2-48",
+     "cite": "RR XI 2, 48",
+     "cells": [
+      "RR",
+      "XI 2, 48",
+      "calor incipit",
+      "\"the heat is starting\" — in June, when the hats come out (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-2-53",
+     "cite": "RR XI 2, 53",
+     "cells": [
+      "RR",
+      "XI 2, 53",
+      "cālīgō aestuōsa",
+      "\"a sweltering haze\" — the dog days, when the hills disappear (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-xi-2-58",
+     "cite": "RR XI 2, 58",
+     "cells": [
+      "RR",
+      "XI 2, 58",
+      "interdum et tonat",
+      "\"now and then it thunders too\" — a late summer evening (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-2-57",
+     "cite": "RR XI 2, 57",
+     "cells": [
+      "RR",
+      "XI 2, 57",
+      "autumnus incipit",
+      "\"autumn is starting\" — the first yellow leaf, though our author puts it on the twelfth of August (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-2-66",
+     "cite": "RR XI 2, 66",
+     "cells": [
+      "RR",
+      "XI 2, 66",
+      "tempestātem significat, interdum et pluviam",
+      "\"it is a sign of a storm, and sometimes of rain as well\" — reading the clouds, or the forecast (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-2-76",
+     "cite": "RR XI 2, 76",
+     "cells": [
+      "RR",
+      "XI 2, 76",
+      "nōnnumquam rōrat tantummodo",
+      "\"sometimes it only drizzles\" — deciding whether to take the umbrella (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-2-84",
+     "cite": "RR XI 2, 84",
+     "cells": [
+      "RR",
+      "XI 2, 84",
+      "hiemis initium",
+      "\"the beginning of winter\" — the first frost, or the day the stove is lit (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-2-78",
+     "cite": "RR XI 2, 78",
+     "cells": [
+      "RR",
+      "XI 2, 78",
+      "hiemat cum frīgore et gelicidiīs",
+      "\"it is wintry, with cold and frosts\" — the window in the morning (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-2-20",
+     "cite": "RR XI 2, 20",
+     "cells": [
+      "RR",
+      "XI 2, 20",
+      "vehementer hiemat",
+      "\"it is fiercely wintry\" — a blizzard at the door (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-2-31",
+     "cite": "RR XI 2, 31",
+     "cells": [
+      "RR",
+      "XI 2, 31",
+      "pluvius diēs, interdum ninguit",
+      "\"a rainy day, and now and then it snows\" — sleet in March (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-2-88",
+     "cite": "RR XI 2, 88",
+     "cells": [
+      "RR",
+      "XI 2, 88",
+      "diēs incertus, saepius tamen placidus",
+      "\"an unsettled day, but more often a calm one\" — a forecast that commits itself to nothing (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Hortus: digging, sowing, watering, weeding"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-ii-21-4",
+     "cite": "RR II 21, 4",
+     "cells": [
+      "RR",
+      "II 21, 4",
+      "in hortō quicquid holerum causā faciās, omne licet",
+      "\"in the garden, whatever you do for the sake of the vegetables, all of it is allowed\" — on a Sunday or a feast day, when other field work was forbidden",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-ii-2-4",
+     "cite": "RR II 2, 4",
+     "cells": [
+      "RR",
+      "II 2, 4",
+      "neque enim aliud est colere quam resolvere et fermentāre terram",
+      "\"for tilling is nothing other than loosening the soil and making it rise like dough\" — with the fork, or with hands in the bed",
+      ""
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-xi-3-9",
+     "cite": "RR XI 3, 9",
+     "cells": [
+      "RR",
+      "XI 3, 9",
+      "nam et autumnō et vēre plūrima seruntur",
+      "\"for most things are sown both in autumn and in spring\" — sorting the seed packets (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-2-80",
+     "cite": "RR XI 2, 80",
+     "cells": [
+      "RR",
+      "XI 2, 80",
+      "mātūram satiōnem saepe dēcipere solēre, sēram numquam, quīn mala sit",
+      "\"that an early sowing often disappoints us, and a late one never fails to be bad\" — an old farmers' proverb, for anyone who keeps putting off the peas (*ūnus fōns*)",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-xi-3-43",
+     "cite": "RR XI 3, 43",
+     "cells": [
+      "RR",
+      "XI 3, 43",
+      "quantum trēs digitī sēminis conprehendere queunt",
+      "\"as much seed as three fingers can take up\" — a pinch for each hole, and also a pinch of salt (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-3-62--2",
+     "cite": "RR XI 3, 62",
+     "cells": [
+      "RR",
+      "XI 3, 62",
+      "precantur, ut et sibi et vīcīnīs nāscantur",
+      "\"they pray that these may come up both for themselves and for their neighbours\" — over the turnip seed, as it goes into the ground (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-x-49",
+     "cite": "RR X 49",
+     "cells": [
+      "RR",
+      "X 49",
+      "terra bibat fontīs et hiantia compleat ōra",
+      "\"let the earth drink the water and fill its gaping mouths\" — with the watering can, over cracked soil (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-3-19",
+     "cite": "RR XI 3, 19",
+     "cells": [
+      "RR",
+      "XI 3, 19",
+      "omnī tempore cōnsulendum esse, ut herbae exterminentur",
+      "\"that in every season one must see to it that the weeds are got rid of\" — the one rule for every bed (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-3-13",
+     "cite": "RR XI 3, 13",
+     "cells": [
+      "RR",
+      "XI 3, 13",
+      "nē … sēmina prōculcāre cōgantur, sed potius per sēmitās ingrediantur",
+      "\"so that they are not forced … to trample the seeds, but walk along the paths instead\" — to small boots in the vegetable garden (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-3-35",
+     "cite": "RR XI 3, 35",
+     "cells": [
+      "RR",
+      "XI 3, 35",
+      "quam rārissimē pōnenda sunt, ut majōra capiant incrēmenta",
+      "\"they must be set as far apart as possible, so that they grow bigger\" — sowing parsnips, or thinning any row (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arb-12-2",
+     "cite": "Arb. 12, 2",
+     "cells": [
+      "Arb.",
+      "12, 2",
+      "quantō saepius fōderis, tantō ūberiōrem frūctum reperiēs",
+      "\"the more often you dig, the richer the crop you will find\" — to a child with a spade (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "arb-30-1",
+     "cite": "Arb. 30, 1",
+     "cells": [
+      "Arb.",
+      "30, 1",
+      "ut runcētur, ut sarriātur, ut interdum etiam rigētur",
+      "\"that it be weeded, that it be hoed, and that now and then it be watered too\" — all that a bed of violets asks (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-3-51",
+     "cite": "RR XI 3, 51",
+     "cells": [
+      "RR",
+      "XI 3, 51",
+      "frīgoribus ac tempestātibus sub tēctum referat",
+      "\"in cold and storms let him bring them back under a roof\" — the potted plants on the balcony (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-ii-10-2",
+     "cite": "RR II 10, 2",
+     "cells": [
+      "RR",
+      "II 10, 2",
+      "sustinet colōnī neglegentiam",
+      "\"it puts up with the farmer's neglect\" — of any plant that lives though nobody waters it (our author's is the lupin)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Holera et flōrēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-x-96",
+     "cite": "RR X 96",
+     "cells": [
+      "RR",
+      "X 96",
+      "pingite tunc variōs, terrestria sīdera, flōrēs",
+      "\"then paint the many-coloured flowers, the stars of the earth\" — sowing a flower bed, or taking out the crayons (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-x-100",
+     "cite": "RR X 100",
+     "cells": [
+      "RR",
+      "X 100",
+      "nec nōn vel niveōs vel caeruleōs hyacinthōs",
+      "\"and hyacinths too, the snow-white or the blue\" — naming colours in the flower bed (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-x-260",
+     "cite": "RR X 260",
+     "cells": [
+      "RR",
+      "X 260",
+      "ōscitat et leō",
+      "\"the lion yawns too\" — squeezing a snapdragon to make it open its mouth: this lion is a flower (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-x-122",
+     "cite": "RR X 122",
+     "cells": [
+      "RR",
+      "X 122",
+      "sēque lacessentī flētum factūra sināpis",
+      "\"and mustard, which will bring tears to anyone who provokes it\" — before the first taste (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-x-123-124",
+     "cite": "RR X 123–124",
+     "cells": [
+      "RR",
+      "X 123–124",
+      "lacrimōsaque caepa pōnitur",
+      "\"and the tearful onion is planted\" — setting out onions, or chopping them (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-x-179",
+     "cite": "RR X 179",
+     "cells": [
+      "RR",
+      "X 179",
+      "jamque salūtārī properet lactūca sapōre",
+      "\"and now let the lettuce hurry along with its healthy flavour\" — waiting for the first leaves (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-x-234",
+     "cite": "RR X 234",
+     "cells": [
+      "RR",
+      "X 234",
+      "et tenerō cucumis fragilīque cucurbita collō",
+      "\"and the cucumber with its tender neck, and the gourd with its brittle one\" — lifting them without breaking the stalk (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-x-380",
+     "cite": "RR X 380",
+     "cells": [
+      "RR",
+      "X 380",
+      "intortus cucumis praegnāsque cucurbita serpit",
+      "\"the twisted cucumber and the big-bellied gourd creep along\" — under the leaves in August (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-3-20",
+     "cite": "RR XI 3, 20",
+     "cells": [
+      "RR",
+      "XI 3, 20",
+      "ex ūnō capite in plūra dīvidētur",
+      "\"from one head it will be split into several\" — pulling the cloves of garlic apart (said of the large kind) (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-3-23",
+     "cite": "RR XI 3, 23",
+     "cells": [
+      "RR",
+      "XI 3, 23",
+      "brassica, cum sex foliōrum erit, trānsferrī dēbet",
+      "\"the cabbage should be moved when it has six leaves\" — counting leaves before planting out (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-3-33",
+     "cite": "RR XI 3, 33",
+     "cells": [
+      "RR",
+      "XI 3, 33",
+      "praecipuē aquā laetātur",
+      "\"it delights in water above all\" — of celery in our author; also of ducks and small children (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-3-36",
+     "cite": "RR XI 3, 36",
+     "cells": [
+      "RR",
+      "XI 3, 36",
+      "et umbrā gaudet et quālicumque convalēscit locō",
+      "\"it both enjoys the shade and thrives in any place at all\" — of a plant for the dark corner by the wall (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-3-37",
+     "cite": "RR XI 3, 37",
+     "cells": [
+      "RR",
+      "XI 3, 37",
+      "menta dulcem dēsīderat ūlīginem",
+      "\"mint wants sweet, moist ground\" — planting it by the tap (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-3-51--2",
+     "cite": "RR XI 3, 51",
+     "cells": [
+      "RR",
+      "XI 3, 51",
+      "cucumis tener et jūcundissimus fit, sī, ante quam serās, sēmen ejus lacte mācerēs",
+      "\"a cucumber turns out tender and most delicious if you soak its seed in milk before you sow it\" — a trick to try with a child on a windowsill (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Bēstiolae hortī"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-x-324",
+     "cite": "RR X 324",
+     "cells": [
+      "RR",
+      "X 324",
+      "implicitus conchae līmāx hirsūtaque campē",
+      "\"the snail wrapped in its shell, and the shaggy caterpillar\" — two things to look for under a cabbage leaf (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-x-322",
+     "cite": "RR X 322",
+     "cells": [
+      "RR",
+      "X 322",
+      "neu formīca rapāx populārī sēmina possit",
+      "\"and so that the thieving ant cannot plunder the seeds\" — when the ants have found the seed tray (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-x-333",
+     "cite": "RR X 333",
+     "cells": [
+      "RR",
+      "X 333",
+      "nāscuntur volucrēs serpitque ērūca per hortōs",
+      "\"winged things are born, and the caterpillar crawls through the gardens\" — after a warm rain (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-x-366",
+     "cite": "RR X 366",
+     "cells": [
+      "RR",
+      "X 366",
+      "volvitur in terram distortō corpore campē",
+      "\"the caterpillar rolls to the ground with its body all twisted\" — one that has curled up and dropped off a leaf (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-3-63",
+     "cite": "RR XI 3, 63",
+     "cells": [
+      "RR",
+      "XI 3, 63",
+      "vel manū conligī dēbent vel mātūtīnīs temporibus fruticēs holerum concutī",
+      "\"either they must be picked off by hand, or the plants must be shaken in the mornings\" — a job for small fingers: the caterpillars on the cabbages (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "hortus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Arborēs et pōma"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-v-10-5",
+     "cite": "RR V 10, 5",
+     "cells": [
+      "RR",
+      "V 10, 5",
+      "arborēs rārīs intervallīs seritō, ut, cum crēverint, spatium habeant, quō rāmōs extendant",
+      "\"plant your trees at wide distances, so that when they have grown they have room to stretch out their branches\" — planting an orchard, or making space on the sofa",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-v-10-2",
+     "cite": "RR V 10, 2",
+     "cells": [
+      "RR",
+      "V 10, 2",
+      "nē etiam imbēcilla ā valentiōre premātur",
+      "\"so that the weak one, too, is not crowded by the stronger\" — saplings in a row, or children on a bench",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-v-10-13",
+     "cite": "RR V 10, 13",
+     "cells": [
+      "RR",
+      "V 10, 13",
+      "ternās nucēs in trigōnum statuitō",
+      "\"set the nuts in threes, in a triangle\" — planting almonds with a child who knows his shapes",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-v-10-19",
+     "cite": "RR V 10, 19",
+     "cells": [
+      "RR",
+      "V 10, 19",
+      "quae omnia nōn sōlum voluptātem, sed etiam salūbritātem afferunt",
+      "\"all of which bring not only pleasure but good health too\" — of the many kinds of apple; good over any bowl of fruit",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-v-9-15",
+     "cite": "RR V 9, 15",
+     "cells": [
+      "RR",
+      "V 9, 15",
+      "eum quī aret olīvētum, rogāre frūctum; quī stercoret, exōrāre; quī caedat, cōgere",
+      "\"that he who ploughs the olive grove asks for fruit, he who manures it begs it out of the trees, and he who prunes it forces them\" — an old proverb, for the pruning season",
+      ""
+     ],
+     "occ": [
+      "hortus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "arb-4-1",
+     "cite": "Arb. 4, 1",
+     "cells": [
+      "Arb.",
+      "4, 1",
+      "vītēs maximē gaudent arboribus",
+      "\"vines love trees best of all\" — a vine that has climbed out of reach (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-x-364-365",
+     "cite": "RR X 364–365",
+     "cells": [
+      "RR",
+      "X 364–365",
+      "dēcussā pluit arbore nimbus vel teretis mālī vel tēctae cortice glandis",
+      "\"when the tree is shaken, down rains a shower of smooth apples or of acorns in their husks\" — shaking the apple tree (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-x-401-402",
+     "cite": "RR X 401–402",
+     "cells": [
+      "RR",
+      "X 401–402",
+      "cumulātaque mōrīs candida sanguineō mānat fiscella cruōre",
+      "\"and the white basket, piled with mulberries, drips with blood-red juice\" — look at your shirt (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-x-403",
+     "cite": "RR X 403",
+     "cells": [
+      "RR",
+      "X 403",
+      "tunc praecox biferā dēscendit ab arbore fīcus",
+      "\"then the early fig comes down from the tree that bears twice\" — the first figs of the summer (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "mensa"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Gallīnae, ānserēs, anatēs, pāvōnēs"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-viii-2-7",
+     "cite": "RR VIII 2, 7",
+     "cells": [
+      "RR",
+      "VIII 2, 7",
+      "dum tamen anus sēdula vel puer adhibeātur custōs vagantium",
+      "\"so long as a careful old woman or a boy is put in charge of them as they roam\" — who minds the hens",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-viii-4-5",
+     "cite": "RR VIII 4, 5",
+     "cells": [
+      "RR",
+      "VIII 4, 5",
+      "gallīna post prīmam ēmittī, et ante hōram diēī ūndecimam claudī dēbet",
+      "\"the hen should be let out after the first hour, and shut in before the eleventh hour of the day\" — the hens' timetable, and a child's",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-viii-3-3",
+     "cite": "RR VIII 3, 3",
+     "cells": [
+      "RR",
+      "VIII 3, 3",
+      "ut semper noctibus claudantur, quō tūtius avēs maneant",
+      "\"that they always be shut in at night, so that the birds may stay safer\" — closing the henhouse at dusk",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-viii-4-6",
+     "cite": "RR VIII 4, 6",
+     "cells": [
+      "RR",
+      "VIII 4, 6",
+      "nē aquila vel accipiter involet",
+      "\"so that no eagle or hawk may swoop in\" — why there is a net over the run",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-viii-4-4",
+     "cite": "RR VIII 4, 4",
+     "cells": [
+      "RR",
+      "VIII 4, 4",
+      "suēs caenō, cohortālēs avēs pulvere vel cinere lavārī",
+      "\"that pigs wash in mud, and farmyard fowl in dust or ashes\" — a saying of Heraclitus, at bath time (Latin Library: without *vel cinere*)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-viii-5-3",
+     "cite": "RR VIII 5, 3",
+     "cells": [
+      "RR",
+      "VIII 5, 3",
+      "crēbrīs singultibus interjectā vōce acūtā",
+      "\"with a run of clucks, broken by a shrill cry\" — how a hen announces an egg",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-viii-3-5",
+     "cite": "RR VIII 3, 5",
+     "cells": [
+      "RR",
+      "VIII 3, 5",
+      "nē dum adsiliunt, pedibus ōva cōnfringant",
+      "\"so that they do not break the eggs with their feet as they jump up\" — near the nest, or near the shopping bags",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-viii-5-10",
+     "cite": "RR VIII 5, 10",
+     "cells": [
+      "RR",
+      "VIII 5, 10",
+      "ter septēnīs opus est gallīnāceō generī",
+      "\"hens' eggs need three times seven days\" — counting off the days to the hatching",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-viii-5-10--2",
+     "cite": "RR VIII 5, 10",
+     "cells": [
+      "RR",
+      "VIII 5, 10",
+      "nam ex pusillīs avēs minimae nāscuntur",
+      "\"for from tiny ones the smallest birds are hatched\" — comparing eggs in the box (Latin Library: *minūtae*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-viii-5-18",
+     "cite": "RR VIII 5, 18",
+     "cells": [
+      "RR",
+      "VIII 5, 18",
+      "longius autem nōn est permittendum tenerīs ēvagārī",
+      "\"but the little ones must not be allowed to wander too far\" — of chicks, in our author; at the playground, of ours",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-viii-5-19",
+     "cite": "RR VIII 5, 19",
+     "cells": [
+      "RR",
+      "VIII 5, 19",
+      "nam nec calōrem nec frīgus sustinent",
+      "\"for they can bear neither heat nor cold\" — chicks, babies, and seedlings",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-viii-5-20",
+     "cite": "RR VIII 5, 20",
+     "cells": [
+      "RR",
+      "VIII 5, 20",
+      "mundissimīs vāsīs et quam pūrissimam praebēbimus aquam",
+      "\"we shall give them water in very clean bowls, and as pure as can be\" — filling the bowls of any animal",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-viii-8-6",
+     "cite": "RR VIII 8, 6",
+     "cells": [
+      "RR",
+      "VIII 8, 6",
+      "locus autem subinde converrī et ēmundārī dēbet",
+      "\"and the place should be swept and cleaned out again and again\" — the dovecote, or the floor under the high chair",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-viii-10-4",
+     "cite": "RR VIII 10, 4",
+     "cells": [
+      "RR",
+      "VIII 10, 4",
+      "varietātem cibōrum, nē ūnum fastīdiant, praebendam putant",
+      "\"they think that a change of foods should be offered, so that they do not turn up their noses at a single one\" — fig paste again? (said of feeding thrushes)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-viii-13-1",
+     "cite": "RR VIII 13, 1",
+     "cells": [
+      "RR",
+      "VIII 13, 1",
+      "sollertiōrem custōdiam quam canis praebet",
+      "\"it keeps a sharper watch than a dog\" — the goose at the farm gate",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-viii-15-7",
+     "cite": "RR VIII 15, 7",
+     "cells": [
+      "RR",
+      "VIII 15, 7",
+      "festūcae surculīque in vīvāriīs passim spargendī sunt, ut colligere possint avēs, quibus nīdōs cōnstruant",
+      "\"straws and twigs must be scattered about in the enclosures, so that the birds may gather them to build their nests\" — leaving wool and straw out in spring",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-viii-11-8",
+     "cite": "RR VIII 11, 8",
+     "cells": [
+      "RR",
+      "VIII 11, 8",
+      "cum sēmetipsum velutī mīrantem caudae gemmantibus pinnīs prōtegit",
+      "\"when he covers himself, as if in admiration of himself, with the jewelled feathers of his tail\" — the peacock spreading his tail (Latin Library: *ēmīrantem*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Apēs et mel"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-ix-9-1",
+     "cite": "RR IX 9, 1",
+     "cells": [
+      "RR",
+      "IX 9, 1",
+      "neque enim ūllum tempus est, quō nōn cūram dēsīderent",
+      "\"for there is no time at all when they do not need looking after\" — of bees, in our author; also of children",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-ix-14-18",
+     "cite": "RR IX 14, 18",
+     "cells": [
+      "RR",
+      "IX 14, 18",
+      "cum diēī permittit hilaritās, prōcēdere audent in pāscua",
+      "\"when the brightness of the day allows it, they venture out to pasture\" — the first sunny day after rain",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-ix-8-4",
+     "cite": "RR IX 8, 4",
+     "cells": [
+      "RR",
+      "IX 8, 4",
+      "quod cum faciunt, fugam meditantur",
+      "\"and when they do that, they are planning an escape\" — to a child edging towards the door at bedtime (said of swarming)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-ix-8-3",
+     "cite": "RR IX 8, 3",
+     "cells": [
+      "RR",
+      "IX 8, 3",
+      "solent caelī novitāte lacessīrī",
+      "\"they are apt to be upset by a change of climate\" — the first days of a holiday abroad",
+      ""
+     ],
+     "occ": [
+      "iter",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-ix-15-2",
+     "cite": "RR IX 15, 2",
+     "cells": [
+      "RR",
+      "IX 15, 2",
+      "nam neque alimenta congerit, et ab aliīs invecta cōnsūmit",
+      "\"for he gathers no food, and eats up what others have brought in\" — the drone, and whoever eats the biscuits but never bakes",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "mores"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Canis"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-vii-12-1",
+     "cite": "RR VII 12, 1",
+     "cells": [
+      "RR",
+      "VII 12, 1",
+      "canis falsō dīcitur mūtus custōs",
+      "\"the dog is wrongly called a dumb guardian\" — when the barking will not stop (Latin Library: *falsō canis*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-vii-12-1--2",
+     "cite": "RR VII 12, 1",
+     "cells": [
+      "RR",
+      "VII 12, 1",
+      "quis famulus amantior dominī? quis fidēlior comes?",
+      "\"what servant loves his master more? what companion is more loyal?\" — patting the dog",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-vii-12-1--3",
+     "cite": "RR VII 12, 1",
+     "cells": [
+      "RR",
+      "VII 12, 1",
+      "quis excubitor invenīrī potest vigilantior?",
+      "\"what watchman can be found who is more wakeful?\" — the ears that go up at every step in the street",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-vii-12-13",
+     "cite": "RR VII 12, 13",
+     "cells": [
+      "RR",
+      "VII 12, 13",
+      "nōminibus autem nōn longissimīs appellandī sunt, quō celerius quisque vocātus exaudiat",
+      "\"but they should be given names that are not very long, so that each may hear the sooner when he is called\" — choosing a name for a puppy",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-vii-12-13--2",
+     "cite": "RR VII 12, 13",
+     "cells": [
+      "RR",
+      "VII 12, 13",
+      "nec tamen breviōribus quam quae duābus syllabīs ēnūntientur",
+      "\"yet not shorter than those said with two syllables\" — the second rule for naming a dog (Latin Library: *ēnūntiantur*)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-vii-12-13--3",
+     "cite": "RR VII 12, 13",
+     "cells": [
+      "RR",
+      "VII 12, 13",
+      "lupa, cerva, tigris",
+      "\"Wolf, Hind, Tigress\" — three good names for a female dog",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Bovēs, asinus, ovēs, capellae"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-vi-2-5",
+     "cite": "RR VI 2, 5",
+     "cells": [
+      "RR",
+      "VI 2, 5",
+      "deinde nārēs perfricātō, ut hominem discant odōrārī",
+      "\"then rub their nostrils, so that they learn to know a person by the smell\" — how to make friends with a calf",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-vi-2-8",
+     "cite": "RR VI 2, 8",
+     "cells": [
+      "RR",
+      "VI 2, 8",
+      "nē … bōs calce aut cornū quemquam contingat",
+      "\"that … no ox touch anybody with its hoof or its horn\" — keeping a child back from the hind legs",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-vi-3-1",
+     "cite": "RR VI 3, 1",
+     "cells": [
+      "RR",
+      "VI 3, 1",
+      "bovēs calōre sub dīvō, frīgoribus intrā tēctum, manēre oportet",
+      "\"oxen should stay out in the open in the heat, and under a roof in the cold\" — cows in summer and in winter",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-vii-1-1",
+     "cite": "RR VII 1, 1",
+     "cells": [
+      "RR",
+      "VII 1, 1",
+      "exiguō et quālicumque pābulō contentus",
+      "\"satisfied with a little food of any kind\" — the donkey, and the guest who eats everything",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-vii-1-2",
+     "cite": "RR VII 1, 2",
+     "cells": [
+      "RR",
+      "VII 1, 2",
+      "labōris et famis maximē patiēns",
+      "\"the best of all at bearing work and hunger\" — the donkey, or a good hiker",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-vii-3-18",
+     "cite": "RR VII 3, 18",
+     "cells": [
+      "RR",
+      "VII 3, 18",
+      "rōbustus angit imbēcillum",
+      "\"the strong one hurts the weak one\" — why the big lambs, and the big boys, are kept apart",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-vii-3-26",
+     "cite": "RR VII 3, 26",
+     "cells": [
+      "RR",
+      "VII 3, 26",
+      "nec umquam tēlum ēmittat in eās",
+      "\"and let him never throw anything at them\" — to a child with a stone in his hand near the sheep",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-vii-6-9",
+     "cite": "RR VII 6, 9",
+     "cells": [
+      "RR",
+      "VII 6, 9",
+      "compescī dēbet, nē prōcurrat",
+      "\"she must be held in check, so that she does not run ahead\" — the lead goat, or whoever is first on the pavement",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "iter"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Lūdus et ōtium"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-x-280",
+     "cite": "RR X 280",
+     "cells": [
+      "RR",
+      "X 280",
+      "omnia plēna jocīs, sēcūrō plēna cachinnō",
+      "\"everything is full of jokes, full of carefree laughter\" — a table of friends, or a garden full of children (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-x-283-284",
+     "cite": "RR X 283–284",
+     "cells": [
+      "RR",
+      "X 283–284",
+      "tenerā dēcumbere in herbā suādet",
+      "\"it invites us to lie down in the soft grass\" — a picnic in the first sun (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-x-388",
+     "cite": "RR X 388",
+     "cells": [
+      "RR",
+      "X 388",
+      "tum puerōs eadem fluviīs innāre docēbit",
+      "\"then the same one will teach boys to swim in the rivers\" — a hollow gourd as a float, the first armbands (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "corpus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Domus et vestis"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-i-3-3",
+     "cite": "RR I 3, 3",
+     "cells": [
+      "RR",
+      "I 3, 3",
+      "viam, aquam, vīcīnum",
+      "\"the road, the water, and the neighbour\" — three things to look at before buying a house (Latin Library: *viam et aquam et vīcīnum*)",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-i-4-7",
+     "cite": "RR I 4, 7",
+     "cells": [
+      "RR",
+      "I 4, 7",
+      "nōn sōlum plūris aedificāmus, sed etiam impēnsīs majōribus tuēmur",
+      "\"not only do they cost us more to build, they also cost us more to keep up\" — against too big a house",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-xii-1-5",
+     "cite": "RR XII 1, 5",
+     "cells": [
+      "RR",
+      "XII 1, 5",
+      "nē sūmptus annuus mēnstruus fīat",
+      "\"so that a year's spending does not become a month's\" — the household budget (*ūnus fōns*)",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-1-21",
+     "cite": "RR XI 1, 21",
+     "cells": [
+      "RR",
+      "XI 1, 21",
+      "mūnītam dīligenter ā frīgoribus et imbribus",
+      "\"well protected against cold and rain\" — coat, hat, and boots before going out (said of the whole household, and so feminine: of a boy the ending changes) (*ūnus fōns*)",
+      ""
+     ],
+     "occ": [
+      "corpus",
+      "caelum"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "In culīnā et in cellā"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-xii-42-2",
+     "cite": "RR XII 42, 2",
+     "cells": [
+      "RR",
+      "XII 42, 2",
+      "et sit puer, quī spathā ligneā vel harundine permisceat pōma, nē possint adūrī",
+      "\"and let there be a boy to stir the fruit with a wooden paddle or a cane, so that it cannot burn\" — a small cook with a wooden spoon (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xii-20-3",
+     "cite": "RR XII 20, 3",
+     "cells": [
+      "RR",
+      "XII 20, 3",
+      "quantō plūs dēcoquitur, sī modo nōn est adustum, melius et spissius fit",
+      "\"the more it is boiled down, as long as it is not burnt, the better and thicker it gets\" — jam, or a sauce on a low flame (said of grape juice boiled down to a syrup) (*ūnus fōns*)",
+      ""
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xii-8-2",
+     "cite": "RR XII 8, 2",
+     "cells": [
+      "RR",
+      "XII 8, 2",
+      "nōn anteā aperuerīs ōllam, quam ūsus exēgerit",
+      "\"do not open the pot before you need to\" — hands off the lid (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xii-6-2",
+     "cite": "RR XII 6, 2",
+     "cells": [
+      "RR",
+      "XII 6, 2",
+      "sī pessum ībit, sciēs esse adhūc crūdam, sī innatābit, mātūram",
+      "\"if it goes to the bottom, you will know that it is not ready yet; if it floats, that it is\" — testing brine with a piece of cheese (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xii-10-5",
+     "cite": "RR XII 10, 5",
+     "cells": [
+      "RR",
+      "XII 10, 5",
+      "nūllum esse genus pōmī, quod nōn possit melle servārī",
+      "\"that there is no kind of fruit which cannot be kept in honey\" — filling jars in autumn (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xii-29-1",
+     "cite": "RR XII 29, 1",
+     "cells": [
+      "RR",
+      "XII 29, 1",
+      "sīc ūsque in annum dulce permanēbit",
+      "\"like this it will stay sweet for up to a year\" — putting away grape juice, or any jar of something sweet (said of new grape juice, sealed up and sunk in cold water) (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xii-30-1",
+     "cite": "RR XII 30, 1",
+     "cells": [
+      "RR",
+      "XII 30, 1",
+      "quamdiū bene frīgidum erit, tamdiū rēctē manēbit",
+      "\"as long as it is good and cold, it will keep well\" — a reason to shut the refrigerator door (said of wine in its jars) (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xii-44-6",
+     "cite": "RR XII 44, 6",
+     "cells": [
+      "RR",
+      "XII 44, 6",
+      "nisi eō diē cōnsūmitur, acēscit",
+      "\"unless it is eaten the same day, it goes sour\" — once the packet is open (said of stored grapes, when they are taken out of their jar) (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-vii-8-1",
+     "cite": "RR VII 8, 1",
+     "cells": [
+      "RR",
+      "VII 8, 1",
+      "lacte fierī dēbet sincērō et quam recentissimō",
+      "\"it should be made from pure milk, as fresh as possible\" — cheese, yoghurt, or a pudding",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-vii-8-5",
+     "cite": "RR VII 8, 5",
+     "cells": [
+      "RR",
+      "VII 8, 5",
+      "sīc neque fistulōsus neque salsus neque āridus prōvenit",
+      "\"like this it comes out neither full of holes, nor salty, nor dry\" — judging a cheese",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "rr-i-8-18",
+     "cite": "RR I 8, 18",
+     "cells": [
+      "RR",
+      "I 8, 18",
+      "ipse pānis pōtiōnisque probitātem gustū suō explōrat",
+      "\"he tests the quality of the bread and the drink himself, with his own taste\" — a parent trying the soup first (said of a careful farm owner, checking what his workers are given) (Latin Library: *bonitātem* and *explōret*)",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-viii-7-3",
+     "cite": "RR VIII 7, 3",
+     "cells": [
+      "RR",
+      "VIII 7, 3",
+      "tantumque praebendum, quantum dīgerere possint",
+      "\"and only as much should be given as they can digest\" — filling a small plate (said of hens being fattened)",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Valētūdō"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-vi-7-1",
+     "cite": "RR VI 7, 1",
+     "cells": [
+      "RR",
+      "VI 7, 1",
+      "ventris quoque et intestīnōrum dolor sēdātur vīsū nantium et maximē anatis",
+      "\"pain in the belly and the bowels, too, is soothed by the sight of swimming birds, and of a duck above all\" — a cure for oxen; for a child with a tummy ache, off to the pond",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-vi-31-1",
+     "cite": "RR VI 31, 1",
+     "cells": [
+      "RR",
+      "VI 31, 1",
+      "recēns tussis celeriter sānātur",
+      "\"a new cough is quickly cured\" — the first day of a cold (said of farm animals, which are given a drink of crushed lentils)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-vi-15-2",
+     "cite": "RR VI 15, 2",
+     "cells": [
+      "RR",
+      "VI 15, 2",
+      "multā frīgidā laventur pedēs",
+      "\"let the feet be washed with plenty of cold water\" — after a long walk in sandals (said of oxen, when their work is over)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xii-1-6",
+     "cite": "RR XII 1, 6",
+     "cells": [
+      "RR",
+      "XII 1, 6",
+      "videndum erit, ut is quam commodissimē ministrētur",
+      "\"care must be taken that he is looked after as comfortably as possible\" — when someone in the house is ill (*ūnus fōns*)",
+      ""
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xii-1-6--2",
+     "cite": "RR XII 1, 6",
+     "cells": [
+      "RR",
+      "XII 1, 6",
+      "nam ex ejusmodī cūrā nāscitur benivolentia",
+      "\"for goodwill is born of care like this\" — bringing soup to a sickbed (*ūnus fōns*)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xii-3-7",
+     "cite": "RR XII 3, 7",
+     "cells": [
+      "RR",
+      "XII 3, 7",
+      "praestat enim opere fatīgātum sub custōdiā requiēscere ūnum aut alterum diem",
+      "\"for it is better for someone worn out with work to rest under care for a day or two\" — staying home before the cold gets worse (*ūnus fōns*)",
+      ""
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-3-38",
+     "cite": "RR XI 3, 38",
+     "cells": [
+      "RR",
+      "XI 3, 38",
+      "vēlātā manū dēbet runcārī",
+      "\"it must be weeded with the hand covered\" — gloves on: rue in our author, nettles for us (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "corpus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Vesper"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "rr-xi-1-18",
+     "cite": "RR XI 1, 18",
+     "cells": [
+      "RR",
+      "XI 1, 18",
+      "ubi crepusculum incesserit, nēminem post sē relinquat",
+      "\"when dusk has fallen, let him leave nobody behind\" — counting heads on the way home (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "rr-xi-1-18--2",
+     "cite": "RR XI 1, 18",
+     "cells": [
+      "RR",
+      "XI 1, 18",
+      "quī ē grege nūllam pecudem patitur in agrō relinquī",
+      "\"who lets no animal from the flock be left in the field\" — the good shepherd, bringing them all in (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-1-19",
+     "cite": "RR XI 1, 19",
+     "cells": [
+      "RR",
+      "XI 1, 19",
+      "circā larem dominī focumque familiārem semper epulārī",
+      "\"always to eat around the master's household god and the family hearth\" — supper together, by the fire (*ūnus fōns*)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "rr-xi-2-90",
+     "cite": "RR XI 2, 90",
+     "cells": [
+      "RR",
+      "XI 2, 90",
+      "nam multa sunt, quae in lūcubrātiōne rēctē agantur",
+      "\"for there are many things that can well be done by lamplight\" — mending, whittling, and stories (*ūnus fōns*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    }
+   ]
+  }
+ ]
+}

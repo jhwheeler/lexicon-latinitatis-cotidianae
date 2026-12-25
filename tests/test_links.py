@@ -72,6 +72,7 @@ class LinkTests(unittest.TestCase):
         self.assertEqual(self.head('ēst'), 'edō')              # he eats
         self.assertEqual(self.head('is'), 'is')                # the pronoun; īs is "you go"
         self.assertEqual(self.head('īs'), 'eō')
+        self.assertEqual(self.head('leŏ'), 'leō')                # a final o the verse shortens
         self.assertEqual(self.head('pedēs'), 'pēs')
         self.assertEqual(self.head('lēgit'), 'legō')
         self.assertEqual(self.head('rēgis'), 'rēx')

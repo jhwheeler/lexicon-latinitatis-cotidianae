@@ -13,7 +13,7 @@
   "domain": "culina",
   "terms": [
     {
-      "latin": "crāticula, crāticulae f.",
+      "latin": "crātīcula, crātīculae f.",
       "status": "recommended",
       "period": "classical",
       "gloss": "grill, gridiron",
@@ -21,10 +21,13 @@
         "Cato R. R. 13.1 (Lewis &amp; Short)",
         "Traupman 71, 276",
         "Traupman 324"
+      ],
+      "notes": [
+        "long-i"
       ]
     },
     {
-      "latin": "super crāticulam assāre",
+      "latin": "super crātīculam assāre",
       "status": "alternative",
       "period": "modern",
       "gloss": "to grill, barbecue",
@@ -47,11 +50,19 @@
   ],
   "phrases": [
     {
-      "latin": "rāra tibi curvā crāticula sūdet ofellā",
+      "latin": "rāra tibī curvā crātīcula sūdet ofellā",
       "english": "let the gridiron sizzle with a few chops",
       "source": "Mart. 14.221.1"
     }
   ],
+  "notes": {
+    "long-i": {
+      "form": "crātīcula",
+      "claim": "long i of -tīc-",
+      "against": "Lewis &amp; Short <span lang=\"la\">crātĭcŭla</span>",
+      "html": "Martial’s hexameter (14.221.1) needs it: the fourth foot of <span lang=\"la\">rāra tibī curvā crātīcula sūdet ofellā</span> is <span lang=\"la\">-tīcula</span>. Lewis &amp; Short prints the i short, and cites that line."
+    }
+  },
   "related": [
     "chop-meat",
     "roast-dish"
@@ -63,7 +74,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-12-25",
     "by": "Claude"
   }
 }

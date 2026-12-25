@@ -1499,6 +1499,7 @@ def form_key(word):
     search, which reads u and v alike, it keeps them apart, as the lexicon writes them: voluit is
     volō's and volvit volvō's."""
     text = unicodedata.normalize('NFD', word.lower()).replace('\u0308', '')        # āëra is āera
+    text = re.sub('o\u0306$', 'o\u0304', text)       # amŏ, shortened in the verse, is amō
     return unicodedata.normalize('NFC', text).replace('j', 'i').replace('’', "'")
 
 
@@ -2003,7 +2004,7 @@ FAMILY_SUFFIXES = (
     (_NOUNS, 'ōs', ('a12',)),                                 # -ōsus: squāmōsus
     (('n4', 'n4n'), 'uōs', ('a12',)),                         # -uōsus: aestuōsus
     (_NOUNS, 'ul', _N12), (_NOUNS, 'ol', _N12),               # -ulus, -olus: rīvulus, bēstiola
-    (_NOUNS, 'icul', _N12),                                   # -iculus: nāvicula, crāticula
+    (_NOUNS, 'icul', _N12),                                   # -iculus: nāvicula
     (_NOUNS, 'ist', ('n1',)),                                 # -ista: petaurista
     (_NOUNS, 'īn', ('a12', 'n1', 'n2')),                      # -īnus, -īna: rēgīna
     (_NOUNS, 'e', ('a12',)),                                  # -eus: ferreus

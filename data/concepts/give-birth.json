@@ -1,0 +1,55 @@
+{
+  "id": "give-birth",
+  "english": "give birth",
+  "pos": "verb",
+  "also": [
+    "have a baby",
+    "bear a child",
+    "have kittens",
+    "have puppies",
+    "be in labour"
+  ],
+  "domain": "corpus",
+  "terms": [
+    {
+      "latin": "pariō, parere, peperī, partum",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "give birth to, have a baby; of an animal, have young, lay",
+      "evidence": [
+        "Plaut. Am. 1138: <span lang=\"la\">ūnō partū duōs peperit simul</span>",
+        "Cic. de Or. 2.267: <span lang=\"la\">sī quīntum pareret māter ejus</span> (Lewis &amp; Short)"
+      ],
+      "comment": "With the child in the accusative or alone. Not <span lang=\"la\">pāreō</span>, obey, nor <span lang=\"la\">parō</span>, prepare."
+    },
+    {
+      "latin": "parturiō, parturīre",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "be in labour",
+      "evidence": [
+        "Ter. Hec. 3.3.53: <span lang=\"la\">vereor nē parturīre intellegat</span> (Lewis &amp; Short)"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Parturient montēs, nāscētur rīdiculus mūs.",
+      "english": "The mountains will be in labour, and a silly little mouse will be born.",
+      "source": "Hor. A. P. 139"
+    }
+  ],
+  "related": [
+    "childbirth",
+    "be-born",
+    "pregnant"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/pario\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: pario</a> · <a href=\"https://logeion.uchicago.edu/parturio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: parturio</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

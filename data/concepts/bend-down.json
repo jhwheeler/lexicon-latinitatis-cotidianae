@@ -1,0 +1,60 @@
+{
+  "id": "bend-down",
+  "english": "bend down",
+  "pos": "verb",
+  "also": [
+    "stoop",
+    "bend over",
+    "duck",
+    "duck your head",
+    "lean down",
+    "stoop down",
+    "mind your head"
+  ],
+  "domain": "corpus",
+  "terms": [
+    {
+      "latin": "mē dēmittō, mē dēmittere, mē dēmīsī",
+      "status": "recommended",
+      "period": "classical",
+      "grammar": "verb, third conjugation, reflexive",
+      "gloss": "let oneself down, stoop",
+      "evidence": [
+        "Hor. Ep. 1.16.64: <span lang=\"la\">cum sē dēmittit ob assem</span> (Lewis &amp; Short s.v. <span lang=\"la\">dēmittō</span>)"
+      ],
+      "comment": "With a reflexive that follows the person: <span lang=\"la\">mē dēmittō, tē dēmittis</span>. Horace’s miser stoops to pick up a coin."
+    },
+    {
+      "latin": "caput dēmittere",
+      "status": "alternative",
+      "period": "classical",
+      "grammar": "verb phrase",
+      "gloss": "bow or duck one’s head",
+      "evidence": [
+        "Crassus ap. Cic. de Or. 2.267: <span lang=\"la\">caput ad fornicem Fabiī</span> (Lewis &amp; Short s.v. <span lang=\"la\">dēmittō</span>)"
+      ],
+      "comment": "As a tall man does under a low arch."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Quī melior servō, quī līberior sit avārus, in triviīs fīxum cum sē dēmittit ob assem … nōn videō",
+      "english": "I do not see how a miser is better or freer than a slave, when he stoops at the crossroads for a penny stuck in the ground",
+      "source": "Hor. Ep. 1.16.63–65"
+    }
+  ],
+  "related": [
+    "bend-verb",
+    "bow-in-worship",
+    "squat",
+    "lean"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/demitto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: demitto</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

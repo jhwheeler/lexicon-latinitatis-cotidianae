@@ -10,9 +10,9 @@ A list of 2,270 words and phrases that parents say to small children in most wee
 
 | | before | after |
 | --- | ---: | ---: |
-| fine | 1895 | 2068 |
+| fine | 1896 | 2071 |
 | name wanting | 38 | 0 |
-| hidden | 64 | 14 |
+| hidden | 63 | 11 |
 | wrong sense first | 99 | 13 |
 | ours | 64 | 68 |
 | doubtful | 2 | 0 |
@@ -36,5 +36,5 @@ A list of 2,270 words and phrases that parents say to small children in most wee
 ## Left
 
 - The words that are missing altogether were handed to the pass on new words the same day, in a list outside the repository.
-- Still under another entry, and tolerable there: dizzy (the noun), drool, giggle, hold hands, costume, messy, be patient, hike, red light, green light, flat tire, blow out the candles, roll up your sleeves.
+- Still under another entry, and tolerable there: drool, hold hands, costume, messy, hike, red light, green light, flat tire, blow out the candles, roll up your sleeves.
 - *Knight* has only the chess piece, and *date* finds the fruit before the day.

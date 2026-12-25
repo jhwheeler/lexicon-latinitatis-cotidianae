@@ -1,0 +1,59 @@
+{
+  "id": "choke",
+  "english": "choke",
+  "pos": "verb",
+  "also": [
+    "choke on something",
+    "choke on food",
+    "choking",
+    "strangle",
+    "suffocate",
+    "smother",
+    "throttle"
+  ],
+  "domain": "corpus",
+  "terms": [
+    {
+      "latin": "strangulō, strangulāre, strangulāvī, strangulātum",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "choke, stop the breath of; in the passive, choke (on something)",
+      "evidence": [
+        "Suet. Claud. 27: <span lang=\"la\">pirō strangulātus</span> (Lewis &amp; Short)",
+        "Plin. NH 20.63: <span lang=\"la\">venēna quae strangulandō necant</span> (Lewis &amp; Short)"
+      ],
+      "comment": "English says that a child chokes; Latin says that something chokes him, or that he is choked (<span lang=\"la\">strangulātur</span>), with the ablative of what sticks in the throat. Also of choking someone with a hand or a cord."
+    },
+    {
+      "latin": "suffōcō, suffōcāre, suffōcāvī, suffōcātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "choke, stifle, cut off the air",
+      "evidence": [
+        "Sen. Q. N. 6.2.4: <span lang=\"la\">quem crassior salīva suffōcat</span> (Lewis &amp; Short)",
+        "Lucr. 3.891: <span lang=\"la\">in melle situm suffōcārī</span> (Lewis &amp; Short)"
+      ],
+      "comment": "From <span lang=\"la\">faucēs</span>, the throat: smother or stifle as well as choke."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Drūsum … āmīsit pirō per lūsum in sublīme jactātō et hiātū ōris exceptō strangulātum",
+      "english": "he lost Drusus, who choked on a pear that he had thrown up in the air in play and caught in his open mouth",
+      "source": "Suet. Claud. 27.1"
+    }
+  ],
+  "related": [
+    "swallow",
+    "throat",
+    "cough"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/strangulo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: strangulo</a> · <a href=\"https://logeion.uchicago.edu/suffoco\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: suffoco</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

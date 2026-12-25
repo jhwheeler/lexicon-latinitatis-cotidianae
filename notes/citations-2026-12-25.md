@@ -9,7 +9,7 @@ Jack asked for it: «Faciāmus … locōs veterēs ex Lewis & Short.» The pass 
 | Before | 17,276 | 14,525 | 2,510 | 241 |
 | After the first batch | 17,276 | 15,888 | 1,058 | 330 |
 | After the second | 16,811 | 16,470 | 9 | 332 |
-| After the third (with the records others added that day) | 16,840 | 16,489 | 9 | 342 |
+| After the third (with the records others added that day) | 17,057 | 16,704 | 9 | 344 |
 
 The lines marked are fewer because a line that was read in the author's text no longer bears the mark. The nine that are left stand in `citations-2026-12-25-left.tsv`, each with its reason.
 
@@ -45,7 +45,11 @@ Lewis & Short often cites Cicero by the chapter alone, and a line that copied th
 - 289 passing lines have a number that the dictionary gives alone in a work that is cited by sections. For each, the dictionary's other citations, which give both numbers, show which sections the chapter holds; the words were then looked for in those sections.
 - **131 lines** had the chapter and now have the section. The script knows the pairs (`SECTIONS_OF_CICERO`), so the lines keep the mark and pass.
 - In 33 the chapter and the section are the same number or nearly, and in 85 nothing shows whether the number is a chapter. In 40 it is a chapter, but the words were not found, mostly because the copy lacks the work (*Univ., Quint.*) or the line has only a single word. These 40 are in `citations-2026-12-25-chapters.tsv`.
-- Not looked at: the same thing in the examples of the records (`phrases`), which the script does not read, and in other authors.
+- Not looked at: the same thing in other authors.
+
+## Not done: the examples
+
+The script reads the evidence of the terms and the tables of senses, not the examples of the records (`phrases`), of which 1,833 bear the mark. Tried on them, against the articles of the record's terms, it passes 1,350, fails 396, and finds no reference to check in 87. They are of the same kind as the lines above (the article not named, a section the dictionary does not give) and want the same work.
 
 ## What the script has learnt
 

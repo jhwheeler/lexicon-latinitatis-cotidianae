@@ -1,29 +1,17 @@
 {
  "slug": "ovidius",
- "title": "Locī ex Ovidiō — Ars, Remedia, Metamorphōsēs, Fāstī, Tristia, Ex Pontō",
+ "title": "Ars amātōria, Remedia amōris, Metamorphōsēs, Fāstī, Tristia, Ex Pontō — advice, stories, and the year",
  "rows": 230,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, or quoted and alluded to in a story. Cited as \"(Ars II 197)\", \"(Rem. 91)\", \"(Met. VIII 208)\", \"(Fast. IV 87)\" — book, line; \"(Trist. IV 10, 3)\", \"(Pont. IV 10, 5)\" — book, poem, line."
-  },
-  {
-   "type": "prose",
-   "md": "**Why Ovid is the conversational poet.** Ovid writes the way a quick-witted person talks, and his elegiac couplet is a ready-made saying: two lines, one thought, closed. The *Ars* and *Remedia* are mock-didactic advice in the second person. They are full of imperatives and *fac … ut* that work just as well with a toddler as with a lover. Examples: *cēde repugnantī: cēdendō victor abībis*, *perfer et obdūrā*, *dum furor in cursū est, currentī cēde furōrī*, *fac tibi cōnsuēscat*, *prīncipiīs obstā*, *rēs age, tūtus eris*. Ovid is also the poet of gradual growth: the drop that hollows the stone (Ars I 476; Pont. IV 10, 5), the twig that becomes a shade tree (Rem. 85–88), the river that grows as it goes (Ars II 343), the calf you once stroked that is now a bull (Ars II 341). The *Metamorphōsēs* is the family storybook: Icarus playing with the feathers at his father's elbow, the boy Perdix who invented the saw from a fish's backbone, Midas's golden bread, the Lycian frogs still cursing *sub aquā, sub aquā*, the raven that was once white, the silent house of Sleep. The *Fāstī* is the calendar, and the right book for the seasons with a child: why April opens, May belongs to the old and June to the young, Janus with two faces, New Year sweets, the first swallow, beans and bacon on 1 June, the Pleiades (*Vergiliae*) rising in May, Flora's garden, Proserpina picking flowers, old Celeus coming home with acorns and blackberries. The *Tristia* and *Ex Pontō* are written from Tomis, on the Black Sea coast of modern Romania. They give homesickness and homecoming, and a Danube winter: a frozen beard, wine in chunks, walking on the ice, then violets, swallows, ball, and hoop when spring comes (Trist. III 10, III 12)."
-  },
-  {
-   "type": "prose",
-   "md": "**Why he is good for a storyteller.** The hexameter set pieces can stand in a story as a quoted verse block. Examples: the four seasons standing in the Sun's palace (Met. II 25–30); the year as a human life (Met. XV 199–213); the Flood with a fish in the top of an elm (Met. I 293–308); Pythagoras on time flowing like a river (Met. XV 177–185). The storyteller can also borrow the elegist's closing *sententia*: *omnia mūtantur, nihil interit*; *tempus edāx rērum*; *tempora lābuntur, tacitīsque senēscimus annīs*; *nesciō quā nātāle solum dulcēdine cūnctōs dūcit*."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every phrase was checked by script, not from memory, against the Latin Library text via the CLTK mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/ovid/ovid.artis1–3.txt, ovid.rem.txt, ovid.met1–15.txt, ovid.fasti1–6.txt, ovid.tristia1–5.txt, ovid.ponto1–4.txt). The script stripped macrons, normalised *u/v* and *i/j*, treated assimilation spellings as identical (*adsp-/asp-*, *inr-/irr-*, *conl-/coll-*, *volt/vult*), and searched each stretch between ellipses in the cited book. Line numbers come from the Perseus TEI texts (canonical-latinLit phi0959.phi004–009), checked against the Latin Library's own markers (which follow the line they number). That cross-check matters because the Latin Library files run several lines together in *Remedia* and *Fāstī* V, and their numbering drifts in places. Couplets are cited first line–last line. Where the Latin Library reading differs from Perseus, the Latin Library reading is printed and the Perseus reading noted beside it, for example Met. II 91 *pignora*, Met. XIV 630 *virgam*, Fast. IV 399 *nōta*, Fast. IV 440 *rhoean*. Macrons are spelling: full, with hidden quantities per Lewis & Short and Bennett. Examples: *āctus, tāctus, frūctus, jūnctus, vīnctus, lēctus, ustus, fōns, mōns, īnfāns, cōnsuēscō*; *-ēscō* inchoatives; *ānulus, vōmer, āles, ambōrum, ipsīus*. Verse quantities that differ from prose are printed as Ovid scans them (*ipsius* at Fast. I 40). *magnus, maximus, firmus* are unmarked as in Lewis. ✓ in the Parvulīs column = natural to say to or with a small child."
+   "md": "Ovid (43 BC – AD 17) writes as a quick-witted person talks, and two lines of his often make a complete saying. His mock advice to lovers works as well for patience with a child, the *Metamorphoses* are a treasury of stories, the *Fasti* go through the calendar, and the poems of his exile speak of homesickness and winter. The lines follow a public digital text; every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*, and the metre decides the length of a vowel wherever it can; a final *o* that the verse makes short is printed *ŏ*. A note that names another text in brackets gives its wording where it differs."
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Cēde repugnantī — obsequium, patientia, lēnitās"
+   "text": "Cēde repugnantī — obsequium, patientia, lēnitās — giving way, patience, and gentleness"
   },
   {
    "type": "loci",
@@ -252,7 +240,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Paulātim — cōnsuētūdō, tempus, gutta cavat lapidem"
+   "text": "Paulātim — cōnsuētūdō, tempus, gutta cavat lapidem — little by little: habit, time, and the drop that hollows the stone"
   },
   {
    "type": "loci",
@@ -690,7 +678,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Parentēs et līberī"
+   "text": "Parentēs et līberī — parents and children"
   },
   {
    "type": "loci",
@@ -1031,7 +1019,7 @@
      "cells": [
       "Met.",
       "III 586–591",
-      "pauper et ipse fuit, līnōque solēbat et hāmīs dēcipere et calamō salientīs dūcere piscēs. ars illī sua cēnsus erat. cum trāderet artem, 'accipe quās habeō, studiī successor et hērēs,' dīxit 'opēs.' moriēnsque mihi nīl ille relīquit praeter aquās: ūnum hoc possum appellāre paternum",
+      "pauper et ipse fuit, līnōque solēbat et hāmīs dēcipere et calamō salientīs dūcere piscēs. ars illī sua cēnsus erat. cum trāderet artem, 'accipe quās habeō, studiī successor et hērēs,' dīxit 'opēs.' moriēnsque mihī nīl ille relīquit praeter aquās: ūnum hoc possum appellāre paternum",
       "Acoetes: \"my father was poor himself; he used to trick leaping fish with line and hooks and rod; his craft was his wealth. Handing it on, he said, 'take what riches I have, heir and successor of my trade.' He left me nothing but the waters: that alone I can call my inheritance\" — fishing with father",
       "✓"
      ],
@@ -1111,7 +1099,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Senectūs"
+   "text": "Senectūs — old age"
   },
   {
    "type": "loci",
@@ -1389,7 +1377,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Annus, mēnsēs, sīdera"
+   "text": "Annus, mēnsēs, sīdera — the year, the months, and the stars"
   },
   {
    "type": "loci",
@@ -1541,7 +1529,7 @@
      "cells": [
       "Fast.",
       "I 163–164",
-      "brūma novī prīma est veterisque novissima sōlis: prīncipium capiunt Phoebus et annus īdem",
+      "brūma novī prīma est veterisque novissima sōlis: prīncipium capiunt Phoebus et annus idem",
       "\"midwinter is the first day of the new sun and the last of the old: sun and year begin together\"",
       ""
      ],
@@ -1557,7 +1545,7 @@
      "cells": [
       "Fast.",
       "I 185–188",
-      "'quid volt palma sibi rūgōsaque cārica,' dīxī 'et data sub niveō candida mella cadō?' 'ōmen' ait 'causa est, ut rēs sapor ille sequātur, et peragat coeptum dulcis ut annus iter'",
+      "'quid volt palma sibī rūgōsaque cārica,' dīxī 'et data sub niveō candida mella cadō?' 'ōmen' ait 'causa est, ut rēs sapor ille sequātur, et peragat coeptum dulcis ut annus iter'",
       "\"'what do the date and the wrinkled fig mean, and the white honey given in a snowy jar?' 'It's an omen,' he said, 'so that the taste goes with things, and the year runs sweet the whole way'\" — New Year sweets",
       "✓"
      ],
@@ -1573,7 +1561,7 @@
      "cells": [
       "Fast.",
       "II 853–854",
-      "fallimur, an vēris praenūntia vēnit hirundō, nec metuit, nē qua versa recurrat hiems?",
+      "fallimur, an vēris praenūntia vēnit hirundō, nec metuit, nē quā versa recurrat hiems?",
       "\"am I wrong, or has the swallow come, herald of spring, unafraid that winter may turn and run back?\" — the first swallow",
       "✓"
      ],
@@ -1887,7 +1875,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Caelum et tempestās"
+   "text": "Caelum et tempestās — the sky and the weather"
   },
   {
    "type": "loci",
@@ -1928,7 +1916,7 @@
      "cells": [
       "Met.",
       "I 270–271",
-      "nūntia Jūnōnis variōs induta colōrēs concipit Īris aquās alimentaque nūbibus adfert",
+      "nūntia Jūnōnis variōs indūta colōrēs concipit Īris aquās alimentaque nūbibus adfert",
       "\"Juno's messenger Iris, dressed in many colours, draws up water and feeds it to the clouds\" — the rainbow",
       "✓"
      ],
@@ -2257,7 +2245,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Mare et piscēs"
+   "text": "Mare et piscēs — the sea and fish"
   },
   {
    "type": "loci",
@@ -2457,7 +2445,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Avēs et animālia"
+   "text": "Avēs et animālia — birds and animals"
   },
   {
    "type": "loci",
@@ -2704,7 +2692,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Arborēs, hortus, pōma"
+   "text": "Arborēs, hortus, pōma — trees, the garden, and fruit"
   },
   {
    "type": "loci",
@@ -2823,7 +2811,7 @@
      "cells": [
       "Met.",
       "XIV 661–664",
-      "ulmus erat contrā speciōsa nitentibus ūvīs: quam socia postquam pariter cum vīte probāvit, 'at sī stāret' ait 'caelebs sine palmite truncus, nīl praeter frondēs, quārē peterētur, habēret'",
+      "ulmus erat contrā speciōsa nitentibus ūvīs: quam sociā postquam pariter cum vīte probāvit, 'at sī stāret' ait 'caelebs sine palmite truncus, nīl praeter frondēs, quārē peterētur, habēret'",
       "\"opposite stood an elm, lovely with shining grapes; praising it together with its partner vine: 'if the trunk stood single, without the vine,' she said, 'it would have nothing but leaves to make anyone seek it out'\"",
       "✓"
      ],
@@ -2951,7 +2939,7 @@
      "cells": [
       "Met.",
       "IV 89–90",
-      "arbor ibi, niveīs ūberrima pōmīs, ardua mōrus, erat, gelidō contermina fontī",
+      "arbor ibī, niveīs ūberrima pōmīs, ardua mōrus, erat, gelidō contermina fontī",
       "\"there stood a tree, a tall mulberry thick with snow-white fruit, close by a cold spring\" — the mulberry tree",
       "✓"
      ],
@@ -3141,7 +3129,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Cibus et mēnsa"
+   "text": "Cibus et mēnsa — food and the table"
   },
   {
    "type": "loci",
@@ -3293,7 +3281,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Somnus et nox"
+   "text": "Somnus et nox — sleep and night"
   },
   {
    "type": "loci",
@@ -3319,7 +3307,7 @@
       "Met.",
       "VIII 655–656",
       "concutiuntque torum dē mollī flūminis ulvā impositum lectō spondā pedibusque salignīs",
-      "Baucis and Philemon make up the bed for their guests: \"they shake out the mattress of soft river sedge, laid on a couch with frame and feet of willow\"; *sponda*, the bed frame (checked against L&S s.v. *torus*, which quotes 655, and s.v. *sponda*)",
+      "Baucis and Philemon make up the bed for their guests: \"they shake out the mattress of soft river sedge, laid on a couch with frame and feet of willow\"; *sponda*, the bed frame",
       "✓"
      ],
      "occ": [
@@ -3474,7 +3462,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Iter et reditus"
+   "text": "Iter et reditus — journeys and coming home"
   },
   {
    "type": "loci",
@@ -3547,7 +3535,7 @@
      "cells": [
       "Pont.",
       "I 3, 35–36",
-      "nesciō quā nātāle solum dulcēdine cūnctōs dūcit et immemorēs nōn sinit esse suī",
+      "nesciŏ quā nātāle solum dulcēdine cūnctōs dūcit et immemorēs nōn sinit esse suī",
       "\"by some sweetness or other our native soil draws us all and won't let us forget it\"",
       "✓"
      ],
@@ -3579,7 +3567,7 @@
      "cells": [
       "Trist.",
       "IV 10, 3",
-      "Sulmō mihi patria est, gelidīs ūberrimus undīs",
+      "Sulmŏ mihī patria est, gelidīs ūberrimus undīs",
       "\"Sulmo is my home town, rich in cold streams\" — put in the name of your own town: *… mihi patria est*",
       "✓"
      ],
@@ -3611,7 +3599,7 @@
      "cells": [
       "Trist.",
       "III 4, 25–26",
-      "crēde mihi, bene quī latuit bene vīxit, et intrā fortūnam dēbet quisque manēre suam",
+      "crēde mihī, bene quī latuit bene vīxit, et intrā fortūnam dēbet quisque manēre suam",
       "\"believe me, he lives well who hides well; each should stay within his own lot\" — the quiet life",
       ""
      ],
@@ -3673,7 +3661,7 @@
      "cells": [
       "Ars",
       "II 9–10",
-      "quid properās, juvenis? mediīs tua pīnus in undīs nāvigat, et longē quem petō portus abest",
+      "quid properās, juvenis? mediīs tua pīnus in undīs nāvigat, et longē quem petŏ portus abest",
       "\"why the hurry, young man? your ship is in mid-sea, and the harbour I'm making for is far off\" — \"are we there yet?\"",
       "✓"
      ],
@@ -3688,7 +3676,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Sententiae"
+   "text": "Sententiae — sayings"
   },
   {
    "type": "loci",
@@ -3793,7 +3781,7 @@
       "Met.",
       "XV 181–185",
       "sed ut unda impellitur undā urgēturque prior veniente urgetque priōrem, tempora sīc fugiunt pariter pariterque sequuntur et nova sunt semper; nam quod fuit ante, relictum est, fitque quod haut fuerat, mōmentaque cūncta novantur",
-      "\"as wave is driven by wave, the earlier pressed by the one coming as it presses the one before, so the times flee and follow together and are always new\" — watching the stream (the Perseus text has *urgēturque eadem*)",
+      "\"as wave is driven by wave, the earlier pressed by the one coming as it presses the one before, so the times flee and follow together and are always new; for what was before is left behind, what had not been comes to be, and every moment is made afresh\" — watching the stream (the Perseus text has *urgēturque eadem*)",
       "✓"
      ],
      "occ": [
@@ -3982,7 +3970,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Prīmum discenda"
+   "text": "Prīmum discenda — what to learn first"
   },
   {
    "type": "prose",
@@ -3995,7 +3983,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Dē mēnsibus et sīderibus"
+   "text": "Dē mēnsibus et sīderibus — on the months and the stars"
   },
   {
    "type": "prose",
@@ -4016,7 +4004,7 @@
   },
   {
    "type": "prose",
-   "md": "1. tempora cum causīs Latium dīgesta per annum lāpsaque sub terrās ortaque signa canam (Fast. I 1–2)\n2. omnia mūtantur, nihil interit (Met. XV 165)\n3. tempora sīc fugiunt pariter pariterque sequuntur et nova sunt semper (Met. XV 183–184)\n4. tempus edāx rērum (Met. XV 234)\n5. tempora lābuntur, tacitīsque senēscimus annīs (Fast. VI 771)\n6. nesciō quā nātāle solum dulcēdine cūnctōs dūcit et immemorēs nōn sinit esse suī (Pont. I 3, 35–36)\n7. nōn dubia est Ithacī prūdentia, sed tamen optat fūmum dē patriīs posse vidēre focīs (Pont. I 3, 33–34)\n8. ut sumus in Pontō, ter frīgore cōnstitit Hister (Trist. V 10, 1)\n9. jamque opus exēgī, quod nec Jovis īra nec ignis nec poterit ferrum nec edāx abolēre vetustās (Met. XV 871–872)\n10. parve — nec invideō — sine mē, liber, ībis in urbem (Trist. I 1, 1)"
+   "md": "1. tempora cum causīs Latium dīgesta per annum lāpsaque sub terrās ortaque signa canam (Fast. I 1–2)\n2. omnia mūtantur, nihil interit (Met. XV 165)\n3. tempora sīc fugiunt pariter pariterque sequuntur et nova sunt semper (Met. XV 183–184)\n4. tempus edāx rērum (Met. XV 234)\n5. tempora lābuntur, tacitīsque senēscimus annīs (Fast. VI 771)\n6. nesciŏ quā nātāle solum dulcēdine cūnctōs dūcit et immemorēs nōn sinit esse suī (Pont. I 3, 35–36)\n7. nōn dubia est Ithacī prūdentia, sed tamen optat fūmum dē patriīs posse vidēre focīs (Pont. I 3, 33–34)\n8. ut sumus in Pontō, ter frīgore cōnstitit Hister (Trist. V 10, 1)\n9. jamque opus exēgī, quod nec Jovis īra nec ignis nec poterit ferrum nec edāx abolēre vetustās (Met. XV 871–872)\n10. parve — nec invideō — sine mē, liber, ībis in urbem (Trist. I 1, 1)"
   }
  ]
 }

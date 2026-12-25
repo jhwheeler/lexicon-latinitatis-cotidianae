@@ -1,25 +1,17 @@
 {
  "slug": "tacitus",
- "title": "Locī ex Tacitō — Agricola, Germānia, Dialogus, Annālēs, Historiae",
+ "title": "Agricola, Germānia, Dialogus dē ōrātōribus, Annālēs, Historiae — the pointed remark",
  "rows": 159,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into a narrative, a remark, or daily speech. Cite as \"(Agr. 30, 7)\", \"(Germ. 20, 1)\", \"(Dial. 29, 1)\" — chapter, section — and \"(Ann. I 41)\", \"(Hist. IV 74)\" — book, chapter."
-  },
-  {
-   "type": "prose",
-   "md": "**Why Tacitus is the model for the pointed remark.** Cicero, Pliny, and Livy give the storyteller his period; Tacitus gives him the sentence that ends it. The minor works are full of short, balanced, verbless or asyndetic judgements (*ita singulī pugnant, ūniversī vincuntur*; *caelum crēbrīs imbribus ac nebulīs foedum*; *auferre trucīdāre rapere*) that can close a paragraph about a small child with the mock-gravity of history (*jam domitī ut pāreant, nōndum ut serviant*, Agr. 13, 1). And the subject matter fits family life in the country: the *Germānia* is a book about cold, forests, timber houses, cellars under dung, warm baths on waking, curdled milk, hospitality to strangers, and children *nūdī ac sordidī* raised by their own mothers (Germ. 16–23); the *Agricola* has the northern weather, the white nights, and a son-in-law writing for posterity (*Agricola posteritātī narrātus et trāditus superstes erit*, Agr. 46, 4); the *Dialogus* has the classic Roman statement of how children should be brought up — in the mother's lap, under an older kinswoman, with care for what is said in front of them (Dial. 28–29); the *Annālēs* add little Gaius in his soldier's boots, a storm in the North Sea, travellers' tales, the phoenix, and a building code. See *Brevitās Tacitea* below for the patterns."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every phrase was verified mechanically, not from memory: macrons stripped, *u/v* and *i/j* normalised, punctuation dropped, and each stretch between ellipses searched, in order, within the cited section or chapter. *Agricola*, *Germānia*, *Dialogus*: Perseus TEI (Furneaux, Oxford 1899–1900; phi1351.phi001–003), which supplies the section numbers, cross-checked chapter by chapter against the CLTK Latin Library mirror (tacitus/tac.agri.txt, tac.ger.txt, tac.dialogus.txt); the Latin Library follows a different edition, and real differences of reading are noted as (LL: …). Furneaux divides some chapters more finely than later editions (*ubi sōlitūdinem faciunt* is Agr. 30, 7 here), so cite these by chapter if in doubt. *Annālēs*, *Historiae*: Latin Library text (tac.ann1–6, 11–16, tac.hist1–5), whose bracketed chapter markers stand before the chapters they number and give the standard chapter numbers, cross-checked against the Perseus files (Fisher, Oxford 1906, for the Annals); the Perseus *Historiae* numbering drifts from the standard (*capāx imperiī* falls in its 1.50, standard I 49; *vitia erunt* in its 4.78, standard IV 74), and neither source marks sections, so these are cited by chapter only. Two Latin Library misprints in the Annals were corrected against Perseus and are noted. Spelling is normalised silently where only orthography differs (*umor/hūmor*, *di/diī*, *adspectū/aspectū*). Macrons are spelling: natural quantities per Lewis & Short, hidden quantities per Bennett (*rēctus, intellēctus, jūnctus, mōnstrō, rūrsus, trīstis, īnfāns*); *maximus, magnus* unmarked as in the other collections; *ideō, aliquandō, alibi* likewise, and *cito* with a short *o*. ✓ in the Parvulīs column = natural to say to or with a small child."
+   "md": "Tacitus, who wrote about AD 100, is the master of the short sentence that ends a story, and his books on Britain and Germany also describe cold weather, forests, wooden houses, and children who grow up out of doors. The *Agricola*, the *Germania*, and the *Dialogus* are cited by the chapters and sections of Furneaux’s editions (Oxford, 1899–1900), and the *Annals* and the *Histories*, from a public digital text, by book and chapter. Every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*. A note that names another text in brackets gives its wording where it differs."
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Agricola: domus, māter, uxor, fīlia (1–9)"
+   "text": "Agricola: domus, māter, uxor, fīlia — home, mother, wife, and daughter (1–9)"
   },
   {
    "type": "loci",
@@ -263,7 +255,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Agricola: Britannia, caelum, mare (10–13)"
+   "text": "Agricola: Britannia, caelum, mare — Britain, its weather, and the sea (10–13)"
   },
   {
    "type": "loci",
@@ -458,7 +450,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Agricola: mōrēs, Calgacus, fīnis (21–46)"
+   "text": "Agricola: mōrēs, Calgacus, fīnis — character, Calgacus’s speech, and the end (21–46)"
   },
   {
    "type": "loci",
@@ -578,7 +570,7 @@
       "30, 7",
       "auferre trucīdāre rapere falsīs nōminibus imperium, atque ubi sōlitūdinem faciunt, pācem appellant",
       "\"plunder, butchery, theft they misname empire; they make a desert and call it peace\" — after the toddler has \"tidied\" the bookshelf",
-      "✓"
+      ""
      ],
      "occ": [
       "sententiae",
@@ -758,7 +750,7 @@
       "amicitia",
       "animus"
      ],
-     "rate": 3
+     "rate": 2
     },
     {
      "id": "agr-46-4--2",
@@ -781,7 +773,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Germānia: terra, caelum, flūmina (1–5, 26, 45)"
+   "text": "Germānia: terra, caelum, flūmina — the land, the weather, and the rivers (1–5, 26, 45)"
   },
   {
    "type": "loci",
@@ -1069,7 +1061,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Germānia: domus, vestis, mēnsa (16–17, 22–25)"
+   "text": "Germānia: domus, vestis, mēnsa — houses, clothes, and food (16–17, 22–25)"
   },
   {
    "type": "loci",
@@ -1155,7 +1147,7 @@
      "cells": [
       "Germ.",
       "17, 1",
-      "tegumen omnibus sagum fībulā aut, sī dēsit, spīnā cōnsertum: cētera intēctī tōtōs diēs jūxtā focum atque ignem agunt",
+      "tegumen omnibus sagum fībulā aut, sī dēsit, spīnā cōnsertum: cētera intēctī tōtōs diēs juxtā focum atque ignem agunt",
       "\"for clothing a cloak pinned with a brooch or, failing that, a thorn; otherwise uncovered, they spend whole days by the hearth and fire\" — a winter Sunday",
       "✓"
      ],
@@ -1295,7 +1287,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Germānia: līberī, mātrēs, nūptiae, hospitium (7, 11, 15, 18–21, 27)"
+   "text": "Germānia: līberī, mātrēs, nūptiae, hospitium — children, mothers, marriage, and hospitality (7, 11, 15, 18–21, 27)"
   },
   {
    "type": "loci",
@@ -1616,7 +1608,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Germānia: ultima septentriōnis (46)"
+   "text": "Germānia: ultima septentriōnis — the far north (46)"
   },
   {
    "type": "loci",
@@ -1704,7 +1696,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Dialogus: ēducātiō līberōrum (28–30, 34)"
+   "text": "Dialogus: ēducātiō līberōrum — bringing up children (28–30, 34)"
   },
   {
    "type": "loci",
@@ -1960,7 +1952,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Dialogus: nemora et lūcī (1, 9, 12–13)"
+   "text": "Dialogus: nemora et lūcī — woods and groves (1, 9, 12–13)"
   },
   {
    "type": "loci",
@@ -2094,7 +2086,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Annālēs et Historiae: sententiae"
+   "text": "Annālēs et Historiae: sententiae — sayings"
   },
   {
    "type": "loci",
@@ -2420,14 +2412,14 @@
      "occ": [
       "sententiae"
      ],
-     "rate": 3
+     "rate": 2
     }
    ]
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Annālēs et Historiae: puerī, mare, terrae aliēnae, domus"
+   "text": "Annālēs et Historiae: puerī, mare, terrae aliēnae, domus — children, the sea, foreign lands, and houses"
   },
   {
    "type": "loci",
@@ -2770,7 +2762,7 @@
   },
   {
    "type": "prose",
-   "md": "For closing a paragraph of Ciceronian narrative with a Tacitean edge. Every example is verified in place."
+   "md": "For closing a paragraph of Ciceronian narrative with a Tacitean edge."
   },
   {
    "type": "prose",
@@ -2779,7 +2771,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Prīmum discenda"
+   "text": "Prīmum discenda — what to learn first"
   },
   {
    "type": "prose",

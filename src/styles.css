@@ -117,6 +117,7 @@ button { font:inherit; color:inherit; }
 .whole-row button:hover { text-decoration-thickness:2px; }
 .whole-row .whole-remove { color:var(--muted); }
 html:not(.js) .about-offline { display:none; }
+html:not(.js) .about-missed { display:none; } /* {{missed}} */
 
 /* Search bar ----------------------------------------------------------------------------
    One rule under the search: it runs under Clear to the edge of the column, and when the bar

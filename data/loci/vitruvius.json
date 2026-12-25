@@ -1,24 +1,12 @@
 {
  "slug": "vitruvius",
- "title": "Locī ex Vitruviō — *Dē architectūrā*",
+ "title": "Dē architectūrā — building, water, and the sky",
  "rows": 160,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Lines that can be dropped verbatim into daily spoken Latin: on a building site, at the workbench, in the bath, and at the window in the evening. Cite as \"(Arch. II 4, 1)\" — book, chapter, section — and \"(Arch. IX praef. 10)\" for the prefaces."
-  },
-  {
-   "type": "prose",
-   "md": "**Why Vitruvius belongs in the house.** He was an architect and an engineer of Caesar's and Augustus's artillery, and his ten books (written in the 20s BC) are the only complete handbook of architecture that survives from antiquity. They hold what no other classical author gives together: which way a bedroom should face and why the west wall is hot at evening; how to choose sand by the noise it makes in the hand; when to fell timber; how to lay a floor that lets no water through; how to find a spring at sunrise; why the moon shines; how a crane, a lever, and a water mill work, and how a carriage can count its own miles. He is also a teller of stories: Archimedes leaping out of the bath, Aristippus reading geometry on the beach where he was shipwrecked, the first people round the first fire."
-  },
-  {
-   "type": "prose",
-   "md": "**His Latin.** Vitruvius says himself that he writes as an architect, not as a man of letters, and asks to be forgiven for his grammar (I 1, 18, below). His rules are in the language of the workshop, and it is a pattern worth having: the gerundive (*sīc erit faciendum*, *dē harēnā quaerendum*), and the third person of the subjunctive for a step of the work (*īnfundātur, fodiātur, exigantur*), where Cato has *-tō*. To turn a step into a word to a helper, use the imperative: *fodiātur*, \"let it be dug\", becomes *fode*. A few habits are his own and are not to be copied: *faciliter* for *facile*, *utī* very often for *ut*, and long sentences of abstract nouns, which are left out here."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** The words are those of Krohn's edition (Teubner, 1912) in the Perseus file (vitruv_lat.xml), with its spellings (*attendō, inpedīta, adportant, bybliothēcae*). Every phrase was verified by a script, not from memory: macrons stripped, *u/v* and *i/j* normalised, punctuation dropped, and each stretch between ellipses searched in order within the book, chapter, and section cited; all 160 were found. The same search was made in the Latin Library text (vitruvius1.txt to vitruvius10.txt). Where that copy differs in more than spelling or an obvious slip, the row says so (Latin Library: …). Two readings are Krohn's own: at VII 3, 4 *pūrae* goes with a noun he supplied in the sentence before, and at IX 2, 3 he moved the *nōn*, which the Latin Library has before *habēre*; the sense there is the same. At X 1, 6 the quotation begins after words he supplied. Quantities follow Lewis & Short and the house's own rulings. The mark ✓ = natural to say to or with a small child."
+   "md": "Vitruvius, an architect and engineer of the time of Augustus, wrote the only complete handbook of building that survives from antiquity, and his lines suit a building site, a workshop, a bath, and a walk under the evening sky. To turn one of his rules into a request, use the command: *fodiātur* (“let it be dug”) becomes *fode* (“dig”). The text and its spelling are those of Krohn’s edition (Teubner, 1912); every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*. A note that names another text in brackets gives its wording where it differs."
   },
   {
    "type": "heading",
@@ -201,7 +189,7 @@
       "aedificatio",
       "ludus"
      ],
-     "rate": 3
+     "rate": 2
     },
     {
      "id": "arch-v-3-6",
@@ -857,7 +845,7 @@
       "aedificatio",
       "ludus"
      ],
-     "rate": 3
+     "rate": 2
     },
     {
      "id": "arch-i-6-2",
@@ -1043,7 +1031,7 @@
       "aedificatio",
       "sermo"
      ],
-     "rate": 3
+     "rate": 2
     },
     {
      "id": "arch-vi-6-7",
@@ -1585,7 +1573,7 @@
       "corpus",
       "valetudo"
      ],
-     "rate": 3
+     "rate": 1
     },
     {
      "id": "arch-viii-3-18",
@@ -1659,8 +1647,8 @@
       "Arch.",
       "VIII 6, 13",
       "lucerna accēnsa dēmittātur; quae sī permānserit ārdēns, sine perīculō dēscendētur",
-      "\"lower a lighted lamp: if it stays alight, one can go down without danger\" — going down into a cellar, a cave, or a well",
-      "✓"
+      "\"lower a lighted lamp: if it stays alight, one can go down without danger\" — how the ancients tested the air in a well: the ancient view, not advice (a flame does not prove that the air is safe)",
+      ""
      ],
      "occ": [
       "aedificatio"
@@ -2345,7 +2333,7 @@
       "fabulae",
       "schola"
      ],
-     "rate": 3
+     "rate": 2
     },
     {
      "id": "arch-ix-praef-10--3",

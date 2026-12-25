@@ -13,7 +13,8 @@
     const entry = /\/c\/([a-z0-9-]+?)(?:\.html)?$/.exec(location.pathname);
     if (entry) {
       try {
-        const kept = JSON.parse(localStorage.getItem('lexicon-seen') || '{}');
+        let kept = null;
+        try { kept = JSON.parse(localStorage.getItem('lexicon-seen')); } catch {}   // what cannot be read begins again
         const seen = kept && typeof kept === 'object' && !Array.isArray(kept) ? kept : {};
         seen[entry[1]] = Date.now();
         const recent = Object.entries(seen).filter(([, when]) => Number.isFinite(when)).sort((a, b) => b[1] - a[1]).slice(0, 500);

@@ -35,6 +35,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from addresses import without_addresses  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 _spec = importlib.util.spec_from_file_location('build', Path(__file__).resolve().parent / 'build.py')
 builder = importlib.util.module_from_spec(_spec)
@@ -111,7 +114,8 @@ def verdict_date(verdict):
 
 def flag_line(verdict, record, changed):
     reasons = ', '.join(REASONS[reason] for reason in verdict.get('reasons', [])) or 'no reason given'
-    note = re.sub(r'\s+', ' ', verdict.get('note', '')).strip()
+    # The file is public: no address of a reader's, whatever way the report came.
+    note = re.sub(r'\s+', ' ', without_addresses(verdict.get('note', ''))).strip()
     headword = record['english'] + (f' ({record["sense"]})' if 'sense' in record else '')
     return (f'- {verdict_date(verdict)} · **{headword}** · [`{verdict["id"]}`]({builder.SITE_URL}c/{verdict["id"]}.html) · '
             f'rev `{verdict["rev"]}`' + (' (the entry has changed since)' if changed else '') + f' · {reasons}'

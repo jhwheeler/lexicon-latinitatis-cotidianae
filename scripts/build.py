@@ -1431,6 +1431,7 @@ IRREGULAR_FORMS = {
     'dīcō': 'dīc', 'dūcō': 'dūc', 'faciō': 'fac', 'edō': 'ēs ēst ēsse ēstis',
     'inquam': 'inquis inquit inquimus inquiunt', 'ajō': 'ais ait ajunt ajēbam ajēbat ajēbant ajās ajat',
     'famēs': 'famē',
+    'volō': 'vīsne',        # vīs alone may be the noun; the question is always the verb
     'nēmō': 'nūllīus nūllō', 'meminī': 'mementō mementōte', 'nōscō': 'nōstī nōsse nōrunt nōram nōrim',
     # the spellings of the comic poets, which quotations keep
     'cum': 'quom', 'sum': 'siem siēs siet sient', 'libet': 'lubet', 'ut': 'utī', 'rūrsus': 'rūrsum',
@@ -1452,7 +1453,7 @@ IRREGULAR_STEMS = (
 )
 # Spellings of early Latin, tried when a word is not found as written (on the word as form_key
 # writes it): servos, servom; vortō, vorsus; optumus, maxumus; lubet; faciundus.
-_EARLY_SPELLINGS = ((r'([uv])os$', r'\1us'), (r'([uv])om$', r'\1um'), (r'vor(?=[ts])', 'ver'), (r'(?<=[tx])um(?=[aāeēiīoōu])', 'im'),
+_EARLY_SPELLINGS = ((r'([uv])os$', r'\1us'), (r'([uv])om$', r'\1um'), (r'vor(?=[ts])', 'ver'), (r'(?<=\w[tx])um(?=[aāeēiīoōu])', 'im'),
                     (r'^lub', 'lib'), (r'iund(?=[aāeēiīoōu])', 'iend'))
 # The six adjectives in -ilis with a superlative in -illimus
 _LIMUS = ('facil', 'difficil', 'simil', 'dissimil', 'gracil', 'humil')
@@ -1595,6 +1596,18 @@ def load_frequency(root):
     return table, last
 
 
+def load_names(root):
+    """data/names.json: the capitalised forms that are the common word all the same (Pater, Lūna), and
+    the forms that are names even at the head of a sentence (Balbus). See its own note."""
+    path = Path(root) / 'data/names.json'
+    if not path.is_file():
+        return frozenset(), frozenset()
+    data = json.loads(path.read_text(encoding='utf-8'))
+    common, names = frozenset(data['common']), frozenset(data['names'])
+    require(not common & names, 'data/names.json lists as a common word and as a name: ' + ', '.join(sorted(common & names)))
+    return common, names
+
+
 class FormIndex:
     """Every form the lexicon can recognise, and the word each belongs to."""
     def __init__(self, records, words, root=ROOT):
@@ -1610,6 +1623,7 @@ class FormIndex:
         self.term_stems = {}    # (record ID, a term's Latin): its stems, for the families
         self.sayings = {head for head in words if _SAYING.search(head)}
         self.frequency, self.floor = load_frequency(root)
+        self.capitals, self.names = load_names(root)
         self.by_ending = {}
         for cls, endings in _LINK_ENDINGS.items():
             for ending in dict.fromkeys(endings):
@@ -1824,7 +1838,7 @@ class FormIndex:
         found as written is tried as a question clipped of its -ne (satin’ is satis, audīn’
         audīs, tūn’ tū), without an enclitic -que, -ne or -ve, and in the spellings of early Latin."""
         if (word, marked) not in self.cache:
-            key = form_key(word)
+            key, form = form_key(word), word
             found = self.candidates(word, marked)
             if not found and key.endswith("n'"):
                 found = self.candidates(key[:-2] + 's', marked) or self.candidates(key[:-2], marked)
@@ -1832,8 +1846,9 @@ class FormIndex:
                 bare = bare_key(word)
                 tries = [key[:-len(enclitic)] for enclitic in _ENCLITICS if bare.endswith(enclitic) and len(bare) > len(enclitic) + 1]
                 tries += [early for pattern, to in _EARLY_SPELLINGS if (early := re.sub(pattern, to, key)) != key]
-                found = next((got for attempt in tries if (got := self.candidates(attempt, marked))), {})
-            head = self.choose(found, word) if found else None
+                # the choice is made for the word that was found (collum in collumque), not for the whole
+                form, found = next(((attempt, got) for attempt in tries if (got := self.candidates(attempt, marked))), (word, {}))
+            head = self.choose(found, form) if found else None
             self.cache[word, marked] = (head, 'linked' if head else 'ambiguous' if found else 'none')
         return self.cache[word, marked]
 
@@ -1845,7 +1860,8 @@ _OPENS_SENTENCE = re.compile(r'(?:^|(?<![A-Z])[.!?:…])[\s«»“”‘’()\'"
 def latin_words(text, forms):
     """The pieces of a Latin text: (piece, state, head). A word's state is 'linked' (head is the
     word it belongs to), 'ambiguous', 'none' (no entry) or 'name' (a capitalised word inside a
-    sentence that has no entry); what lies between words, a Roman numeral, an initial and the
+    sentence that has no entry, or that is spelt like a common word and is not one of the forms
+    data/names.json allows); what lies between words, a Roman numeral, an initial and the
     abbreviations of a dictionary form (+ abl.) have no state."""
     at = 0
     for match in LATIN_TOKEN.finditer(text):
@@ -1862,8 +1878,14 @@ def latin_words(text, forms):
         if word[-1] in "'’" and state == 'none':
             word, at = word[:-1], at - 1            # a closing quotation mark, not vīn’
             head, state = forms.resolve(word)
-        if state == 'none' and word[0].isupper() and not _OPENS_SENTENCE.search(text[:match.start()]):
-            state = 'name'
+        if word[0].isupper():
+            before = text[:match.start()]
+            opens = _OPENS_SENTENCE.search(before)
+            if state == 'none' and not opens:
+                state = 'name'
+            elif state == 'linked' and (word in forms.names or head[0].islower() and not opens
+                                        and not before.endswith(('«', '“', '‘')) and not word.isupper() and word not in forms.capitals):
+                state, head = 'name', None      # Crassus is not crassus, Balbe not balbus
         yield word, state, head
     if at < len(text):
         yield text[at:], '', None

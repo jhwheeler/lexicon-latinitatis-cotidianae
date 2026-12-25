@@ -848,12 +848,14 @@
     scope = ''; rendered = null; apply(); search.focus();
   });
   // The words offered under the front page's search are links that work by themselves; here they search in place.
-  document.querySelectorAll('.try a').forEach(link => link.addEventListener('click', event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+  // The listener is the line's, since src/mine.js changes the links in it.
+  document.querySelector('.try')?.addEventListener('click', event => {
+    const typed = event.target.closest('a') && new URL(event.target.closest('a').href).searchParams.get('q');
+    if (!typed || event.ctrlKey || event.metaKey || event.shiftKey) return;
     event.preventDefault();
-    search.value = new URL(link.href).searchParams.get('q');
+    search.value = typed;
     apply(); settle();
-  }));
+  });
   // A change of display (macrons, j or i) redraws the results.
   document.addEventListener('lexicon-display', () => { rendered = null; apply(); });
   if (params.get('q')) { search.value = params.get('q'); apply(); }

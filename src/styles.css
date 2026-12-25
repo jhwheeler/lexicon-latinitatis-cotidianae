@@ -151,6 +151,8 @@ html:not(.js) :is(.toolbar, .meta, #search-results, .empty, .settings) { display
 /* 44px to a thumb, without taking 44px of the page. */
 .try a { display:inline-block; margin:-10px 0; padding:10px 0; color:var(--ink); text-underline-offset:.25em; }
 html:not(.js) .try { display:none; }
+/* src/mine.js sets it once the words it chose fit the line. */
+.try.one-line { white-space:nowrap; }
 /* For a reader with a history the same line has the last entries looked up (src/mine.js): one line always. */
 .try.mine-line { display:flex; justify-content:space-between; column-gap:16px; white-space:nowrap; }
 .mine-names { min-width:0; overflow:hidden; overflow-x:clip; overflow-y:visible; text-overflow:ellipsis; }

@@ -91,7 +91,7 @@ test('the front page: Try for a newcomer; the last lookups, in one line, for a r
     const { context, page } = await device(width, height);
     const at = `${width} by ${height}`;
     await page.goto(base + 'index.html');
-    assert.match(await page.locator('.try').textContent(), /^Try: hiccup/);
+    assert.match(await page.locator('.try').textContent(), /^Try: /);
     const newcomer = await page.locator('.try').boundingBox();
     for (const id of ['leftovers', 'soap', 'how-are-you', 'hiccup']) await page.goto(base + `c/${id}.html`);
     await page.goto(base + 'index.html');

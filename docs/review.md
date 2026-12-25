@@ -132,7 +132,7 @@ The first prints the report on standard output, in the format below, and on stan
 
 ## Missed searches
 
-The words of searches on the front page that found no entry are counted by the same Worker, as the list of what the lexicon lacks (Jack, 24 December 2026). They are sent only where `CORRECTIONS_ENDPOINT` is set. What is sent, when, and how a reader turns it off is in `src/missed.js`; what is kept is in `worker/README.md`.
+The words of searches on the front page that found no entry are counted by the same Worker, as the list of what the lexicon lacks (Jack, 24 December 2026). They are sent only where `CORRECTIONS_ENDPOINT` is set. What is sent, when, and how a reader turns it off is in `src/missed.js`; what is kept is in `worker/README.md`. A count is deleted after a year, so read the list before then.
 
 ```sh
 python3 scripts/fetch_missed.py --since 2026-12-24           # times, last day, words; the most wanted first

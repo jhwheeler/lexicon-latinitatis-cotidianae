@@ -4,7 +4,8 @@
   // - a star on an entry's page and on a Latin word's page, beside "Share", that keeps the page among
   //   the reader's favourites;
   // - on the front page, for a reader who has looked something up, the line "Try:" becomes "Recent:"
-  //   with the last few entries and the way to all of them;
+  //   with the last few entries and the way to all of them; for a newcomer its words change from one
+  //   opening to the next;
   // - mine.html, the favourites and the entries looked up last.
   // Everything stays on the device. `lexicon-favourites` is {address: {t, en, la}}: the page's address
   // without .html (c/hiccup, l/caccabus), when it was starred, and its English and Latin, so that the
@@ -121,7 +122,36 @@
   // The front page's line ----------------------------------------------------------------------------
   const tried = document.querySelector('.front .try');
   if (tried) {
-    const newcomer = [...tried.childNodes];
+    // A newcomer's words (Jack, 25 December 2026, that they should not always be "hiccup et cētera"): at
+    // each opening three English ones and a Latin one, at random from the pool that the builder checked
+    // (data/try.json). A line too long for the screen gives up its longest word for a shorter one, until it
+    // fits. Without scripts, or without a pool, the page's own four stay.
+    const given = [...tried.childNodes];
+    let pool = null, chosen = null;
+    try { pool = JSON.parse(tried.dataset.pool); } catch {}
+    const shuffled = words => words.map(word => [Math.random(), word]).sort((a, b) => a[0] - b[0]).map(([, word]) => word);
+    const tryWords = () => {
+      if (!pool) { tried.replaceChildren(...given); return; }
+      if (!chosen) {
+        pool = { en: shuffled(pool.en), la: shuffled(pool.la) };
+        chosen = [...pool.en.slice(0, 3).map(word => ({ word, of: 'en' })), { word: pool.la[0], of: 'la' }];
+      }
+      tried.classList.add('one-line');
+      for (;;) {
+        tried.replaceChildren('Try: ', ...chosen.flatMap(({ word, of }, i) => {
+          const link = el('a', '', word, of === 'la' ? 'la' : '');
+          link.href = 'index.html?q=' + encodeURIComponent(word);
+          return i ? [' · ', link] : [link];
+        }));
+        polish(tried);
+        if (tried.scrollWidth <= tried.clientWidth) return;
+        // The longest that a shorter one can take the place of; the shorter one is the next in the shuffled pool.
+        const swap = [...chosen].sort((a, b) => b.word.length - a.word.length)
+          .map(old => [old, pool[old.of].find(word => word.length < old.word.length && !chosen.some(one => one.word === word))]).find(([, word]) => word);
+        if (!swap) { tried.classList.remove('one-line'); return; }   // the narrowest screens, the largest type: it wraps
+        swap[0].word = swap[1];
+      }
+    };
     let known = null;   // the names in the search data, once src/search.js has loaded it
     const draw = () => {
       const names = read(NAMES), last = recents().slice(0, LINE), starred = favourites();
@@ -129,7 +159,8 @@
       const found = last.length ? last.filter(({ id }) => typeof names[id] === 'string').map(({ id }) => ['c/' + id, names[id], 'en'])
         : starred.slice(0, LINE).map(({ address, en, la }) => (address[0] === 'c' ? [address, en, 'en'] : [address, la.split(',')[0], 'la']));
       tried.classList.toggle('mine-line', !!found.length);
-      if (!found.length) { tried.replaceChildren(...newcomer); return; }
+      if (!found.length) { tryWords(); return; }
+      tried.classList.remove('one-line');
       const links = found.map(([address, name, language]) => { const link = el('a', '', name, language); link.href = address + '.html'; return link; });
       const all = el('a', 'mine-all', t('all'), lang), row = el('span', 'mine-names');
       all.href = 'mine.html';
@@ -143,8 +174,9 @@
       }
     };
     keepDrawn(draw);
-    let width = innerWidth;
-    addEventListener('resize', () => { if (innerWidth !== width) { width = innerWidth; draw(); } });
+    // Measured again when the line's width changes, and when it is first seen: a page opened with a search hides it.
+    let width = tried.clientWidth;
+    new ResizeObserver(() => { if (tried.clientWidth !== width) { width = tried.clientWidth; draw(); } }).observe(tried);
     document.fonts?.ready.then(draw);
     // An entry opened before this script kept names has none: they come with the search data.
     document.addEventListener('load', event => {

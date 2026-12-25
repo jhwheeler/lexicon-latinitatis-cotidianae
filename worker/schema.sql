@@ -14,7 +14,7 @@ CREATE TABLE IF NOT EXISTS corrections (
 CREATE INDEX IF NOT EXISTS corrections_by_status ON corrections (status, id);
 
 -- What the lexicon lacks: the words of searches that found no entry, how many times on each day. Counts,
--- not requests: no row for a sender, no hour, and nothing that leads to one.
+-- not requests: no row for a sender, no hour, and nothing that leads to one. Kept for a year (MISSED_KEPT).
 CREATE TABLE IF NOT EXISTS missed (
   day TEXT NOT NULL,                      -- UTC, 2026-12-24
   words TEXT NOT NULL,                    -- lower case, 2 to 60 letters, spaces, apostrophes, and hyphens

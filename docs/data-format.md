@@ -74,6 +74,16 @@ Category headings, filter labels, per-category counts, and the hero entry total 
   - `loci`: `columns`, `roles` (the index of the column of the `work`, the `locus`, the `latin`, the `use`, and the `child` mark; the last two may be null), and `rows`, each with an `id` unique in its collection, `cite` (the citation as it is printed), `cells`, and optionally `occ` (ids of occasions) and `rate` (1 to 3, how commonly the line can be used). A column that no role names is shown under the quotation with its name;
   - `table`: `columns` and `rows`, any other small table.
 
+## The words after Try
+
+`data/try.json` has the words offered under the front page's search. `src/mine.js` takes three English ones and a Latin one from it at each opening; what kind of word belongs in it is said in AGENTS.md, "The front page".
+
+- `first`: the four that stand in the page as it is built, three of `english` and then one of `latin`.
+- `english`: each the headword of an entry, or one of its other English names (`also`), written as the link shows it.
+- `latin`: each the first Latin word of an entry, with its macrons, one at least.
+
+No word stands twice in a list, and no entry answers two of the words. The builder (`try_pool`) checks all of this, and that the search finds the entry first, and stops with a message that names the word. After a change run `python3 -m unittest tests.test_try` and `tests/front.browser.test.mjs`, which searches for every word.
+
 ## Entry example
 
 This abbreviated example illustrates the shape; it is not an additional vocabulary entry:

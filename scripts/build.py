@@ -3322,15 +3322,67 @@ def render_category_page(key, site):
                       f'k/{key}.html', up, body, scripts=('search',), search=False, current='topics')
 
 
-# The words under the front page's search are Jack's choice (22 December 2026): useful, not known to
-# every Latinist, and nothing peculiar. The Latin one has a macron, so that it is seen to be Latin.
-TRY = (('hiccup', 'en'), ('leftovers', 'en'), ('take turns', 'en'), ('perendiē', 'la'))
 FRONT_TOPICS = 12      # the topics on the front page, from conversation to play; topics.html has every one
 
+# The words after "Try:" under the front page's search (data/try.json). The four of "first" are Jack's (22
+# December 2026): useful, not known to every Latinist, and nothing peculiar; the Latin one has a macron, so
+# that it is seen to be Latin. They stand in the page as it is built. Since 25 December 2026, at his wish, the
+# page takes others from the pool at each opening (src/mine.js): the page itself must not change from day to day.
+TRY_LOOSE = re.compile(r'(?:^| )(?:the|a|an|some|my|your|his|her|its|our|their|ones|someones|somebodys)(?= |$)')
 
-def try_line():
-    return ('<p class="try">Try: ' + ' · '.join(f'<a href="index.html?q={quote_plus(word)}"' + (' lang="la"' if language == 'la' else '') + f'>{word}</a>'
-                                                for word, language in TRY) + '</p>')
+
+def try_key(name):
+    """An English name as src/search.js compares it (nameKey there)."""
+    text = re.sub(r"['’]", '', re.sub(r'\([^)]*\)', ' ', fold(name)))
+    return re.sub(r'^(?:to|the|a|an) (?=.)', '', re.sub(r'[^a-z0-9]+', ' ', text).strip())
+
+
+def try_pool(root, site):
+    """The pool, checked: each word is one that the search answers with its own entry first, and no two are
+    answered by the same entry, so that a line never has one word twice, nor a word beside its Latin."""
+    pool = json.loads((root / 'data/try.json').read_text(encoding='utf-8'))
+    where = 'data/try.json'
+    fields(pool, ('first', 'english', 'latin'))
+    for name, words in pool.items():
+        require(isinstance(words, list) and all(isinstance(w, str) and w and w == w.strip() for w in words), f'{where}: "{name}" must be a list of words')
+        require(len(set(words)) == len(words), f'{where}: "{name}" has a word twice')
+    require(len(pool['first']) == 4 and all(w in pool['english'] for w in pool['first'][:3]) and pool['first'][3] in pool['latin'],
+            f'{where}: "first" must be three of the English words and one of the Latin, the Latin last')
+    headwords, others, answers, heads = {}, {}, {}, set()
+    for record in site['records'].values():
+        headwords.setdefault(try_key(record['english']), []).append(record['id'])
+        for other in record.get('also', []):
+            others.setdefault(try_key(other), []).append(record['id'])
+        terms = [term_head(term['latin']) for term in ordered_terms(record)]
+        heads.update(fold(head) for head in terms)
+        answers.setdefault(fold(terms[0]), []).append((terms[0], record['id']))
+    taken = {}
+    for word in pool['english'] + pool['latin']:
+        if word in pool['latin']:
+            require(re.search('[āēīōūȳ]', word), f'{where}: the Latin “{word}” has no macron, and would not be seen to be Latin')
+            alike = answers.get(fold(word), [])
+            require(any(head == word for head, _ in alike), f'{where}: no entry has “{word}” as its first Latin word')
+            require(all(head == word for head, _ in alike), f'{where}: the search does not tell “{word}” from another word spelt alike')
+            found = [key for _, key in alike]
+        else:
+            key = try_key(word)
+            found = headwords.get(key) or others.get(key)
+            require(found, f'{where}: no entry has “{word}” as its headword or one of its other English names')
+            # A headword comes first in the search. Another name does unless a headword is the same but for "my" or "the".
+            loose = TRY_LOOSE.sub('', key).strip()
+            require(key in headwords or loose == key or loose not in headwords, f'{where}: the search for “{word}” finds the entry “{loose}” first')
+            require(fold(word) not in heads, f'{where}: “{word}” is a Latin word too, and the search may find that first')
+        for key in found:
+            require(key not in taken, f'{where}: “{word}” and “{taken.get(key)}” are answered by the same entry, {key}')
+            taken[key] = word
+    return pool
+
+
+def try_line(root, site):
+    pool = try_pool(root, site)
+    links = ' · '.join(f'<a href="index.html?q={quote_plus(word)}"' + (' lang="la"' if word in pool['latin'] else '') + f'>{escape(word)}</a>' for word in pool['first'])
+    data = json.dumps({'en': pool['english'], 'la': pool['latin']}, ensure_ascii=False, separators=(',', ':'))
+    return f'<p class="try" data-pool="{escape(data, quote=True)}">Try: {links}</p>'
 
 
 def quotations_line(site):
@@ -4199,7 +4251,7 @@ def render_index(root, site):
                 "s.src = 'assets/legacy.js'; document.head.appendChild(s); } } go(); addEventListener('hashchange', go); })();</script>")
     total = len(site['records']) + len(site['legacy'])
     replacements = {'theme': THEME_INIT, 'app': app_head(''), 'legacy': redirect, 'settings': SETTINGS, 'footer_links': footer_links('', '#about', False),
-                    'nav': site_nav('', 'search'), 'try': try_line(), 'tiles': game_tiles(root),
+                    'nav': site_nav('', 'search'), 'try': try_line(root, site), 'tiles': game_tiles(root),
                     'games_count': str(len(games)), 'quotations': quotations_shelf(site), 'topics': topics, 'topics_count': str(len(keys)),
                     'search': search_block('', None, total), 'total': f'{total:,}',
                     'record_count': f'{len(site["records"]):,}', 'about_count': about_count(len(site['records'])),

@@ -74,6 +74,14 @@ test('one sender has sixty a day, apart from the corrections, and the marks go t
   assert.deepEqual([rows('senders').length, rows('missed').length], [0, 1]);
 });
 
+test('the counts are deleted after a year, by the nightly job', async () => {
+  const { db, env, rows } = setUp();
+  const ago = days => new Date(Date.now() - days * 86400e3).toISOString().slice(0, 10);
+  for (const days of [0, 364, 365, 366, 800]) db.prepare('INSERT INTO missed (day, words, n) VALUES (?, ?, 3)').run(ago(days), `soap ${'x'.repeat(days % 7 + 1)}`);
+  await worker.scheduled({}, env);
+  assert.deepEqual(rows('missed').map(row => row.day).sort(), [ago(365), ago(364), ago(0)]);
+});
+
 test('what is refused is not counted', async t => {
   const { post, call, rows } = setUp();
   for (const [status, response] of [[403, await post({ words: 'soap' }, { Origin: 'https://evil.example' })], [403, await post({ words: 'soap' }, { Origin: 'null' })],

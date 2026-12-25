@@ -1,0 +1,1782 @@
+{
+ "slug": "macrobius",
+ "title": "Locī ex Macrobiō — Sāturnālia",
+ "rows": 98,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin. Cite as \"(Sat. II 4, 3)\": book, chapter, section."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Macrobius.** The *Sāturnālia* (about 430) is a holiday house party written down: a circle of learned friends spends the days of the feast together, serious in the morning and merry after dinner, and the author collects it all for his son Eustachius. So it has what a family table needs. The second book is the best joke collection that antiquity has left us, with the sayings of Cicero, of Augustus, and of his daughter Julia. The first explains the feast itself, with its candles and clay figures, the parts of the day, and the names of the months. The seventh begins with the manners of the table (what to talk about, what to ask, and how to tease without wounding) and goes on to the questions that children ask: why we blush, why we get dizzy, why hot food burns the hand more than the mouth, and which came first, the egg or the hen."
+  },
+  {
+   "type": "prose",
+   "md": "**The Latin** is that of a scholar of late antiquity who lived in the books of Cicero and Seneca, and much of it is theirs: whole sentences of the first book come from Seneca's letters, as the notes say. Late words are flagged. The rude jokes are left out, and so are the longer stories."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every phrase was compared mechanically with the text of the Tesserae project (`macrobius.saturnalia.part.1` to `part.7`), book, chapter, and section. No second text was at hand, so every row carries *(ūnus fōns)*. The file's spellings are kept (*ammonet, conprehendit, Kalendae, extinguitur, simulāchra*); *u* is normalised to *v* and consonantal *i* to *j*, and macrons are added. Where a sentence is quoted inside another, its capital letter is lowered. Two things about the file: II 4, 13 stands in it without a number of its own, inside section 12; and in the third book its labels give the number 17 to two chapters running, and then 19 to two. The second of each pair is chapter 18 (the nuts) and chapter 20 (the figs), as the numerals XVIII and XX that the file prints before them show, and the lines from them are cited so."
+  },
+  {
+   "type": "prose",
+   "md": "*inquit* (\"he said\") is kept wherever the text has it; in talk one leaves it out. ✓ = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Salūtātiō et sermō"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sat-i-6-2",
+     "cite": "Sat. I 6, 2",
+     "cells": [
+      "Sat.",
+      "I 6, 2",
+      "praeclārum, inquit, diem mihi fore videō, cum et vōs adestis",
+      "\"'I see I shall have a splendid day,' he said, 'since you are here too'\" — to guests at the door (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-2-12",
+     "cite": "Sat. I 2, 12",
+     "cells": [
+      "Sat.",
+      "I 2, 12",
+      "faciam, inquit, ut vīs",
+      "\"'I will do as you wish,' he said\" — agreeing with a good grace (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-i-2-16",
+     "cite": "Sat. I 2, 16",
+     "cells": [
+      "Sat.",
+      "I 2, 16",
+      "quidnī maximē velim?",
+      "\"why should I not want to, very much?\" — a warm yes to an invitation (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-i-2-14",
+     "cite": "Sat. I 2, 14",
+     "cells": [
+      "Sat.",
+      "I 2, 14",
+      "praestō sum indēfessus audītor",
+      "\"here I am, a listener who never tires\" — settling down for a story (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-i-5-4",
+     "cite": "Sat. I 5, 4",
+     "cells": [
+      "Sat.",
+      "I 5, 4",
+      "bona verba quaesō",
+      "\"kind words, please\" — to someone who is getting rude (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-i-5-2",
+     "cite": "Sat. I 5, 2",
+     "cells": [
+      "Sat.",
+      "I 5, 2",
+      "vīvāmus ergō mōribus praeteritīs, praesentibus verbīs loquāmur",
+      "\"so let us live by the manners of the past and speak in the words of the present\" — against affected talk; Avienus says it to a lover of old words (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-i-1-5",
+     "cite": "Sat. I 1, 5",
+     "cells": [
+      "Sat.",
+      "I 1, 5",
+      "apēs enim quōdammodo dēbēmus imitārī",
+      "\"for in a way we ought to copy the bees\" — gathering good things from many books (after Seneca, Epist. 84, 3) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-1-9",
+     "cite": "Sat. I 1, 9",
+     "cells": [
+      "Sat.",
+      "I 1, 9",
+      "vidēs quam multōrum vōcibus chorus cōnstet: ūna tamen ex omnibus reddētur",
+      "\"you see how many people's voices make up a choir; yet one sound will come back from them all\" — singing together (after Seneca, Epist. 84, 9) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-1-1",
+     "cite": "Sat. I 1, 1",
+     "cells": [
+      "Sat.",
+      "I 1, 1",
+      "nūlla nōs magis quam eōrum quī ē nōbīs essent prōcreātī cāritāte dēvīnxit",
+      "\"nature has bound us by no love more than by love for those who were born of us\" — a father begins his book for his son (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-i-7-6",
+     "cite": "Sat. I 7, 6",
+     "cells": [
+      "Sat.",
+      "I 7, 6",
+      "sīc loquendum esse cum hominibus, tamquam diī audiant; sīc loquendum cum diīs, tamquam hominēs audiant",
+      "\"that we should speak with people as if the gods were listening, and speak with the gods as if people were listening\" — on honest talk and honest prayer (after Seneca, Epist. 10, 5) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-11-10",
+     "cite": "Sat. I 11, 10",
+     "cells": [
+      "Sat.",
+      "I 11, 10",
+      "nōn ergō fortūnā hominēs aestimābō sed mōribus",
+      "\"so I shall judge people not by their luck but by their character\" — on how to treat everyone (after Seneca, Epist. 47, 15) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-11-13",
+     "cite": "Sat. I 11, 13",
+     "cells": [
+      "Sat.",
+      "I 11, 13",
+      "quī colitur etiam amātur: nōn potest amor cum timōre miscērī",
+      "\"whoever is respected is also loved: love cannot be mixed with fear\" — on bringing up children, or running a team (after Seneca, Epist. 47, 18) (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Sāturnālia et fēriae"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sat-i-10-3",
+     "cite": "Sat. I 10, 3",
+     "cells": [
+      "Sat.",
+      "I 10, 3",
+      "ōlim expectāta veniunt septem Sāturnālia",
+      "\"long awaited, the seven days of Saturnalia are coming\" — the week before Christmas, or any holidays (a line of the comic poet Novius) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-10-3--2",
+     "cite": "Sat. I 10, 3",
+     "cells": [
+      "Sat.",
+      "I 10, 3",
+      "ā frīgore fēcēre summō diēs septem Sāturnālia",
+      "\"in the greatest cold they made seven days of Saturnalia\" — why there is a feast in the middle of winter (from the comic poet Mummius) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-7-32",
+     "cite": "Sat. I 7, 32",
+     "cells": [
+      "Sat.",
+      "I 7, 32",
+      "inde mōs per Sāturnālia missitandīs cēreīs coepit",
+      "\"from this began the custom of sending each other candles at the Saturnalia\" — lighting or giving candles in December (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-11-1",
+     "cite": "Sat. I 11, 1",
+     "cells": [
+      "Sat.",
+      "I 11, 1",
+      "lūsum reptantī adhūc īnfantiae oscillīs fictilibus praebent",
+      "\"with little clay figures they give babies who are still crawling something to play with\" — small presents at the end of the feast (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-i-7-22",
+     "cite": "Sat. I 7, 22",
+     "cells": [
+      "Sat.",
+      "I 7, 22",
+      "puerī dēnāriōs in sublīme jactantēs capita aut nāvia … exclāmant",
+      "\"boys, throwing pennies up in the air, shout 'heads or ships' …\" — tossing a coin (*nāvia*: a by-form of *nāvis*, kept in this cry) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-7-9",
+     "cite": "Sat. I 7, 9",
+     "cells": [
+      "Sat.",
+      "I 7, 9",
+      "diem commūnibus et fābulīs et epulīs exigāmus",
+      "\"let us spend the day in stories and food shared by all\" — planning a feast day (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "festa",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-7-26",
+     "cite": "Sat. I 7, 26",
+     "cells": [
+      "Sat.",
+      "I 7, 26",
+      "Sāturnālibus tōta servīs licentia permittitur",
+      "\"at the Saturnalia slaves are allowed complete freedom\" — the day the children give the orders (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "festa",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-i-7-20",
+     "cite": "Sat. I 7, 20",
+     "cells": [
+      "Sat.",
+      "I 7, 20",
+      "geminam faciem praetulisse, ut quae ante quaeque post tergum essent intuērētur",
+      "\"to have shown a double face, so that he could look at what was before him and what was behind his back\" — Janus, on New Year's Day (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-i-7-12",
+     "cite": "Sat. I 7, 12",
+     "cells": [
+      "Sat.",
+      "I 7, 12",
+      "neque minor quam Grātiārum sit, neque quam Mūsārum numerōsior",
+      "\"neither smaller than the number of the Graces nor larger than that of the Muses\" — how many to ask to dinner: from three to nine (Varro's rule) (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-i-5-11",
+     "cite": "Sat. I 5, 11",
+     "cells": [
+      "Sat.",
+      "I 5, 11",
+      "diem sequentem, quem plērīque omnēs abacō et latrunculīs conterunt",
+      "\"the next day, which nearly everyone wastes on the gaming board and soldiers\" — board games on a holiday (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "ludus",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-i-16-2",
+     "cite": "Sat. I 16, 2",
+     "cells": [
+      "Sat.",
+      "I 16, 2",
+      "fēstī dīs dicātī sunt: profēstī hominibus ob administrandam rem prīvātam pūblicamque concessī",
+      "\"holy days are given over to the gods; working days have been granted to people to run their own business and the state's\" — telling a holiday from an ordinary day (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-i-8-5",
+     "cite": "Sat. I 8, 5",
+     "cells": [
+      "Sat.",
+      "I 8, 5",
+      "deōs lāneōs pedēs habēre",
+      "\"that the gods have woollen feet\" — punishment, or help, that comes without a sound (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Partēs diēī"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sat-i-3-12",
+     "cite": "Sat. I 3, 12",
+     "cells": [
+      "Sat.",
+      "I 3, 12",
+      "deinde gallicinium, inde conticuum, cum et gallī conticēscunt et hominēs etiam tum quiēscunt",
+      "\"then cockcrow, then the hush, when the cocks fall silent and people are still asleep even then\" — awake much too early (*conticuum*: so this text; Lewis & Short reads *conticium* here, and the older word is *conticinium*, in Plautus; *gallicinium*: from Petronius on) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-3-12--2",
+     "cite": "Sat. I 3, 12",
+     "cells": [
+      "Sat.",
+      "I 3, 12",
+      "cum incipit dīnōscī diēs",
+      "\"when the day begins to be made out\" — first light (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-3-12--3",
+     "cite": "Sat. I 3, 12",
+     "cells": [
+      "Sat.",
+      "I 3, 12",
+      "inde māne, cum diēs clārus est",
+      "\"then morning, when the day is bright\" — time to get up, and not before (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-i-3-15",
+     "cite": "Sat. I 3, 15",
+     "cells": [
+      "Sat.",
+      "I 3, 15",
+      "deinde concubia, et inde intempesta, quae nōn habet idōneum tempus rēbus gerendīs",
+      "\"then the hour of first sleep, and after it dead of night, which has no fit time for doing things\" — to whoever wants to play at midnight (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-iii-20-8",
+     "cite": "Sat. III 20, 8",
+     "cells": [
+      "Sat.",
+      "III 20, 8",
+      "hōra nōs quiētis ammonet",
+      "\"the hour reminds us of rest\" — bedtime, or the end of a party (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-i-3-2",
+     "cite": "Sat. I 3, 2",
+     "cells": [
+      "Sat.",
+      "I 3, 2",
+      "quī ex mediā nocte ad proximam mediam noctem … nātī sunt ūnō diē nātī dīcuntur",
+      "\"those who … were born between one midnight and the next are said to be born on one day\" — whose birthday is it? (Varro's rule) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-15-15",
+     "cite": "Sat. I 15, 15",
+     "cells": [
+      "Sat.",
+      "I 15, 15",
+      "cujus lūx nōn fīnītur cum sōlis occāsū",
+      "\"whose light does not end with the setting of the sun\" — a night of full moon; said of the Ides (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "caelum"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mēnsēs et caelum"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sat-i-12-14",
+     "cite": "Sat. I 12, 14",
+     "cells": [
+      "Sat.",
+      "I 12, 14",
+      "arborēs quoque … aperīre sē in germen incipiant",
+      "\"and the trees too … begin to open into bud\" — April (*incipiant*: the subjunctive belongs to the sentence it comes from) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-12-14--2",
+     "cite": "Sat. I 12, 14",
+     "cells": [
+      "Sat.",
+      "I 12, 14",
+      "ante aequinoctium vernum trīste sit caelum et nūbibus obductum",
+      "\"before the spring equinox the sky is gloomy and covered with clouds\" — March (*sit*: the subjunctive belongs to the sentence it comes from) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-i-12-33",
+     "cite": "Sat. I 12, 33",
+     "cells": [
+      "Sat.",
+      "I 12, 33",
+      "Kalendae Jūniae fabāriae vulgō vocantur",
+      "\"the first of June is commonly called the day of beans\" — when the broad beans are ripe (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-iii-20-5",
+     "cite": "Sat. III 20, 5",
+     "cells": [
+      "Sat.",
+      "III 20, 5",
+      "fīcum sōlam ex omnibus arboribus nōn flōrēre",
+      "\"that the fig alone of all trees does not flower\" — under a fig tree (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-vii-8-6",
+     "cite": "Sat. VII 8, 6",
+     "cells": [
+      "Sat.",
+      "VII 8, 6",
+      "ventō nimiō abiēs aut quercus āvellitur, cannam nūlla facile frangit procella",
+      "\"too much wind tears up a fir or an oak; no storm easily breaks a reed\" — a windy day, and a fable in one sentence (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "fabulae"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Joca Cicerōnis"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sat-ii-3-2",
+     "cite": "Sat. II 3, 2",
+     "cells": [
+      "Sat.",
+      "II 3, 2",
+      "bibite Falernum hoc, annōrum quadrāgintā est: bene, inquit, aetātem fert",
+      "\"'drink this Falernian, it is forty years old.' 'It carries its age well,' he said\" — of a poor young wine, and by now of anyone on a round birthday (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-3-3",
+     "cite": "Sat. II 3, 3",
+     "cells": [
+      "Sat.",
+      "II 3, 3",
+      "quis, inquit, generum meum ad gladium alligāvit?",
+      "\"'who,' he said, 'tied my son-in-law to that sword?'\" — to a small person with a very big stick (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-3-4",
+     "cite": "Sat. II 3, 4",
+     "cells": [
+      "Sat.",
+      "II 3, 4",
+      "frāter meus dīmidius major est quam tōtus",
+      "\"half of my brother is bigger than the whole of him\" — of a large portrait of a small man (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-3-7",
+     "cite": "Sat. II 3, 7",
+     "cells": [
+      "Sat.",
+      "II 3, 7",
+      "minimē sērō vēnī: nam nihil hīc parātum videō",
+      "\"I have not come late at all, for I see nothing ready here\" — arriving late to find that dinner is not cooked (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-ii-3-7--2",
+     "cite": "Sat. II 3, 7",
+     "cells": [
+      "Sat.",
+      "II 3, 7",
+      "ego vērō quem fugiam habeō, quem sequar nōn habeō",
+      "\"I certainly know whom to run from; whom to follow I do not know\" — a choice between two bad sides (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-ii-3-6",
+     "cite": "Sat. II 3, 6",
+     "cells": [
+      "Sat.",
+      "II 3, 6",
+      "vigilantem habēmus cōnsulem Canīnium, quī in cōnsulātū suō somnum nōn vīdit",
+      "\"we have a wakeful consul in Caninius, who saw no sleep in his whole term\" — after a night without sleep; Caninius was consul for one day (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-3-9",
+     "cite": "Sat. II 3, 9",
+     "cells": [
+      "Sat.",
+      "II 3, 9",
+      "cavē tibi illum puerum male praecīnctum",
+      "\"beware of that badly belted boy\" — trousers falling down; Sulla's warning about the young Caesar (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-3-10",
+     "cite": "Sat. II 3, 10",
+     "cells": [
+      "Sat.",
+      "II 3, 10",
+      "mīrum, sī angustē sedēs, quī solēs duābus sellīs sedēre",
+      "\"it is odd that you are short of room, when you usually sit on two chairs\" — making room on the bench; Laberius to Cicero, who sat between two parties (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-3-5",
+     "cite": "Sat. II 3, 5",
+     "cells": [
+      "Sat.",
+      "II 3, 5",
+      "voluī in cōnsulātū tuō venīre, sed nox mē conprehendit",
+      "\"I meant to come while you were consul, but night overtook me\" — an excuse for a visit put off too long (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "salutatio"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-ii-2-8",
+     "cite": "Sat. II 2, 8",
+     "cells": [
+      "Sat.",
+      "II 2, 8",
+      "aut Mūciō, inquit, nescio quid incommodī accessit, aut nescio cui aliquid bonī",
+      "\"'either something bad has happened to Mucius,' he said, 'or something good to somebody else'\" — of an envious person with a long face; a joke of Publius, not of Cicero (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "animus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Joca Augustī et Jūliae"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sat-ii-4-2",
+     "cite": "Sat. II 4, 2",
+     "cells": [
+      "Sat.",
+      "II 4, 2",
+      "in spongiam, inquit, incubuit",
+      "\"'he has fallen on his sponge,' he said\" — of a drawing or a text rubbed out; Augustus, asked how his tragedy Ajax was getting on, which he had wiped out (the hero falls on his sword) (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-ii-4-3",
+     "cite": "Sat. II 4, 3",
+     "cells": [
+      "Sat.",
+      "II 4, 3",
+      "putās, inquit, tē assem elephantō dare?",
+      "\"'do you think,' he said, 'you are giving a penny to an elephant?'\" — to a child who holds something out and pulls it back (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-4-4",
+     "cite": "Sat. II 4, 4",
+     "cells": [
+      "Sat.",
+      "II 4, 4",
+      "sed tū, inquit, nōlī crēdere",
+      "\"'but you must not believe it,' he said\" — to someone who passes on a rumour (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-ii-4-6",
+     "cite": "Sat. II 4, 6",
+     "cells": [
+      "Sat.",
+      "II 4, 6",
+      "quid patrī meō dīcam? respondit: dīc mē tibi displicuisse",
+      "\"'what shall I say to my father?' He answered: 'say that you did not like me'\" — a face-saving way to be sent home (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-ii-4-7",
+     "cite": "Sat. II 4, 7",
+     "cells": [
+      "Sat.",
+      "II 4, 7",
+      "at tū, cum fugiēs, inquit, numquam post tē respexerīs",
+      "\"'but when you run away,' he said, 'never look behind you'\" — to a boy with a bump on his forehead who boasts how he got it (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-4-8",
+     "cite": "Sat. II 4, 8",
+     "cells": [
+      "Sat.",
+      "II 4, 8",
+      "ego tē monēre possum, corrigere nōn possum",
+      "\"I can advise you; put you straight I cannot\" — when good advice does not help (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-ii-4-13",
+     "cite": "Sat. II 4, 13",
+     "cells": [
+      "Sat.",
+      "II 4, 13",
+      "nōn putābam mē tibi tam familiārem",
+      "\"I did not think I was such a close friend of yours\" — after a very plain dinner at someone's house (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-4-15",
+     "cite": "Sat. II 4, 15",
+     "cells": [
+      "Sat.",
+      "II 4, 15",
+      "accipe, inquit, commendātītiās, quia illīc nēminem nōstī",
+      "\"'take letters of introduction,' he said, 'since you know nobody there'\" — to someone who forgets every name (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-4-16",
+     "cite": "Sat. II 4, 16",
+     "cells": [
+      "Sat.",
+      "II 4, 16",
+      "nōn mīror, inquit: diēs aliquantō sunt longiōrēs",
+      "\"'I am not surprised,' he said: 'the days are rather longer now'\" — to someone who boasts of a very short walk (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "corpus",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-ii-4-17",
+     "cite": "Sat. II 4, 17",
+     "cells": [
+      "Sat.",
+      "II 4, 17",
+      "habenda est ad somnum culcita in quā ille, cum tantum dēbēret, dormīre potuit",
+      "\"for sleep, one must have the mattress on which that man could sleep when he owed so much\" — buying a bed; Augustus sent to the auction of a bankrupt's goods (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "vesper",
+      "negotium"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-ii-4-22",
+     "cite": "Sat. II 4, 22",
+     "cells": [
+      "Sat.",
+      "II 4, 22",
+      "quidnī liceat?",
+      "\"why should it not be allowed?\" — a yes to \"may I?\"; Augustus said it to a guest who asked leave to let his thin thrush go, and the guest threw it out of the window (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-ii-4-26",
+     "cite": "Sat. II 4, 26",
+     "cells": [
+      "Sat.",
+      "II 4, 26",
+      "mālō vīvat, avemque dīmīsit",
+      "\"'I would rather it lived,' and he let the bird go\" — letting a caught creature go; a soldier, and the owl that kept Augustus awake (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-4-30",
+     "cite": "Sat. II 4, 30",
+     "cells": [
+      "Sat.",
+      "II 4, 30",
+      "opera et impēnsa periit",
+      "\"the work and the money are wasted\" — when the cake burns; what the cobbler's raven learned to say (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-ii-4-30--2",
+     "cite": "Sat. II 4, 30",
+     "cells": [
+      "Sat.",
+      "II 4, 30",
+      "satis domī salūtātōrum tālium habeō",
+      "\"I have enough greeters of that kind at home\" — of a talking bird, or of a noisy welcome (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-5-5",
+     "cite": "Sat. II 5, 5",
+     "cells": [
+      "Sat.",
+      "II 5, 5",
+      "hodiē enim mē patris oculīs ōrnāvī, heri virī",
+      "\"today, you see, I dressed for my father's eyes, yesterday for my husband's\" — on what to wear (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "corpus",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-5-6",
+     "cite": "Sat. II 5, 6",
+     "cells": [
+      "Sat.",
+      "II 5, 6",
+      "et hī mēcum senēs fīent",
+      "\"these too will grow old along with me\" — of one's young friends; Julia, told that her company was too youthful (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-ii-5-7",
+     "cite": "Sat. II 5, 7",
+     "cells": [
+      "Sat.",
+      "II 5, 7",
+      "quid ergō istae tē calvam tam cito faciunt?",
+      "\"then why are those women making you bald so soon?\" — brushing hair, or pulling out grey ones (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-5-8",
+     "cite": "Sat. II 5, 8",
+     "cells": [
+      "Sat.",
+      "II 5, 8",
+      "ille oblīvīscitur Caesarem sē esse: ego meminī mē Caesaris fīliam",
+      "\"he forgets that he is Caesar: I remember that I am Caesar's daughter\" — a little princess answers back (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "animus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Alia dicta"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sat-ii-6-1",
+     "cite": "Sat. II 6, 1",
+     "cells": [
+      "Sat.",
+      "II 6, 1",
+      "sī in Vatīnium missūrus es, pōmum est",
+      "\"if you are going to throw it at Vatinius, it is a fruit\" — may one throw pine cones? The lawyer's answer, when only fruit was allowed (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-ii-6-2",
+     "cite": "Sat. II 6, 2",
+     "cells": [
+      "Sat.",
+      "II 6, 2",
+      "nāvem sī dīvidis, nec tū nec socius habēbitis",
+      "\"if you divide the ship, neither you nor your partner will have it\" — two children and one toy (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-6-5",
+     "cite": "Sat. II 6, 5",
+     "cells": [
+      "Sat.",
+      "II 6, 5",
+      "quid? ego, inquit, ūnā manū lūdō?",
+      "\"'what? do I play with one hand?' he said\" — when someone gets only half a share (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-5-2",
+     "cite": "Sat. VII 5, 2",
+     "cells": [
+      "Sat.",
+      "VII 5, 2",
+      "tamquam cornīx cornīcī oculōs effodiat",
+      "\"like one crow pecking out another crow's eyes\" — two sharp people in an argument (*effodiat*: the subjunctive belongs to the sentence it comes from) (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "sententiae"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mēnsa et convīvium"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sat-ii-8-1",
+     "cite": "Sat. II 8, 1",
+     "cells": [
+      "Sat.",
+      "II 8, 1",
+      "mēnsās secundās minister admōvit",
+      "\"the waiter brought in the dessert\" — bringing in the sweet course (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-ii-8-4",
+     "cite": "Sat. II 8, 4",
+     "cells": [
+      "Sat.",
+      "II 8, 4",
+      "agite, antequam surgendum nōbīs sit, vīnō indulgeāmus",
+      "\"come on, before we have to get up, let us enjoy the wine\" — one last glass (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-8-3",
+     "cite": "Sat. II 8, 3",
+     "cells": [
+      "Sat.",
+      "II 8, 3",
+      "bellāria ea maximē sunt mellīta quae mellīta nōn sunt",
+      "\"those sweets are the most honeyed that have no honey in them\" — fruit for dessert (Varro) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-ii-8-16",
+     "cite": "Sat. II 8, 16",
+     "cells": [
+      "Sat.",
+      "II 8, 16",
+      "multōs hominēs proptereā velle vīvere ut ederent et biberent, sē bibere atque ēsse ut vīveret",
+      "\"that many people want to live so that they may eat and drink, but that he himself drank and ate so that he might live\" — Socrates on eating (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-1-1",
+     "cite": "Sat. VII 1, 1",
+     "cells": [
+      "Sat.",
+      "VII 1, 1",
+      "solet cibus, inquit, cum sūmitur, tacitōs efficere, pōtus loquācēs",
+      "\"'food,' he said, 'usually makes people quiet while it is being eaten, and drink makes them talkative'\" — when everyone falls silent over the plates (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-vii-1-17",
+     "cite": "Sat. VII 1, 17",
+     "cells": [
+      "Sat.",
+      "VII 1, 17",
+      "nōn minus quam dulcēdō vīnī hilarent verba convīvium",
+      "\"words cheer a party no less than sweet wine does\" — good talk at dinner (*hilarent*: the subjunctive belongs to the sentence it comes from) (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-vii-1-20",
+     "cite": "Sat. VII 1, 20",
+     "cells": [
+      "Sat.",
+      "VII 1, 20",
+      "nihil tam cognātum sapientiae quam locīs et temporibus aptāre sermōnēs",
+      "\"nothing is so close to wisdom as fitting one's talk to places and times\" — what to say, and when not to (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-vii-2-4",
+     "cite": "Sat. VII 2, 4",
+     "cells": [
+      "Sat.",
+      "VII 2, 4",
+      "nēmō vult latēre quod didicit",
+      "\"nobody wants what he has learned to stay hidden\" — ask a child what happened at school (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-vii-2-3",
+     "cite": "Sat. VII 2, 3",
+     "cells": [
+      "Sat.",
+      "VII 2, 3",
+      "ea interrogat quae sunt interrogātō facilia respōnsū",
+      "\"he asks things that are easy for the person asked to answer\" — how to put a shy guest at ease (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-vii-2-14",
+     "cite": "Sat. VII 2, 14",
+     "cells": [
+      "Sat.",
+      "VII 2, 14",
+      "est enim huic aetātī loquācitās familiāris",
+      "\"for talkativeness is at home at that age\" — of the very old, and just as well of the very young (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "sermo",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-4-1",
+     "cite": "Sat. VII 4, 1",
+     "cells": [
+      "Sat.",
+      "VII 4, 1",
+      "quīn agite, omnēs quī adestis hīc, apta convīviō fābulēmur",
+      "\"come on, all of you who are here, let us talk about things that suit a party\" — changing the subject at table (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-vii-5-24",
+     "cite": "Sat. VII 5, 24",
+     "cells": [
+      "Sat.",
+      "VII 5, 24",
+      "modum vērō servat quī suī potēns est",
+      "\"but he keeps within bounds who is master of himself\" — before the second slice (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-5-32",
+     "cite": "Sat. VII 5, 32",
+     "cells": [
+      "Sat.",
+      "VII 5, 32",
+      "meminerītis tamen lepidō mē convīviō adesse, nōn ānxiō",
+      "\"but remember that I am at a cheerful party, not a worried one\" — when dinner turns into a lecture on diet (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-iii-18-8",
+     "cite": "Sat. III 18, 8",
+     "cells": [
+      "Sat.",
+      "III 18, 8",
+      "nucem Graecam, ait, favumque adde quantum libet",
+      "\"'add almonds,' he says, 'and honeycomb, as much as you like'\" — making porridge or a cake (a line of the comic poet Atta; the \"Greek nut\" is the almond) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-3-7",
+     "cite": "Sat. VII 3, 7",
+     "cells": [
+      "Sat.",
+      "VII 3, 7",
+      "nōn audiō quae dīcis",
+      "\"I cannot hear what you are saying\" — across a noisy room (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cūr? quaestiōnēs ad mēnsam"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "sat-vii-16-1",
+     "cite": "Sat. VII 16, 1",
+     "cells": [
+      "Sat.",
+      "VII 16, 1",
+      "scīre ex vōbīs volō, ōvumne prius extiterit an gallīna?",
+      "\"I want to know from you: did the egg exist first or the hen?\" — the oldest question at breakfast (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "sat-vii-16-10",
+     "cite": "Sat. VII 16, 10",
+     "cells": [
+      "Sat.",
+      "VII 16, 10",
+      "quemadmodum gallīna sine ōvō esse potuit?",
+      "\"how could there be a hen without an egg?\" — the other side of the question (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-16-7",
+     "cite": "Sat. VII 16, 7",
+     "cells": [
+      "Sat.",
+      "VII 16, 7",
+      "vespertīliō volat quidem pellītīs ālīs",
+      "\"the bat does indeed fly, on wings of skin\" — bats at dusk (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-11-6",
+     "cite": "Sat. VII 11, 6",
+     "cells": [
+      "Sat.",
+      "VII 11, 6",
+      "quī gaudent cūr rubēscunt?",
+      "\"why do people who are glad go red?\" — a happy face (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-11-7",
+     "cite": "Sat. VII 11, 7",
+     "cells": [
+      "Sat.",
+      "VII 11, 7",
+      "quī metuunt quā ratiōne pallēscunt?",
+      "\"for what reason do people who are afraid turn pale?\" — after a fright (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-11-7--2",
+     "cite": "Sat. VII 11, 7",
+     "cells": [
+      "Sat.",
+      "VII 11, 7",
+      "nōs quoque, cum timēmus, latebrās et loca nōs occulentia quaerimus",
+      "\"we too, when we are afraid, look for hiding places and spots that conceal us\" — under the blanket in a thunderstorm (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-9-2",
+     "cite": "Sat. VII 9, 2",
+     "cells": [
+      "Sat.",
+      "VII 9, 2",
+      "cūr quī ita sē vertunt ut saepe in orbem rotentur et vertīginem capitis et obscūritātem patiuntur oculōrum …?",
+      "\"why do those who turn so as to spin round and round suffer both giddiness in the head and darkness before the eyes …?\" — after spinning on the grass (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-10-4",
+     "cite": "Sat. VII 10, 4",
+     "cells": [
+      "Sat.",
+      "VII 10, 4",
+      "cūr calvum occipitium numquam vidēmus?",
+      "\"why do we never see a bald back of a head?\" — a child's question about grandfathers (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-12-21",
+     "cite": "Sat. VII 12, 21",
+     "cells": [
+      "Sat.",
+      "VII 12, 21",
+      "cūr quī avidius vorant facilius satiās capit quam quī eadem quiētius ēderint?",
+      "\"why does fullness overtake those who gobble greedily more easily than those who have eaten the same things more calmly?\" — slow down at table (*satiās*: an old word; Cicero has *satietās*) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-12-20",
+     "cite": "Sat. VII 12, 20",
+     "cells": [
+      "Sat.",
+      "VII 12, 20",
+      "cūr major voluptās est, cum sitis pōtū extinguitur, quam cum famēs sēdātur cibō?",
+      "\"why is there greater pleasure when thirst is quenched by a drink than when hunger is stilled by food?\" — the first glass of water after a walk (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-12-23",
+     "cite": "Sat. VII 12, 23",
+     "cells": [
+      "Sat.",
+      "VII 12, 23",
+      "praestat, sī quid ōrī fervidum admōveris, nōn … hiāre",
+      "\"it is better, if you have put something boiling hot in your mouth, not … to open wide\" — hot soup; close your lips instead, says the doctor (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-12-38",
+     "cite": "Sat. VII 12, 38",
+     "cells": [
+      "Sat.",
+      "VII 12, 38",
+      "cūr omne dulcium magis dulce vidētur, cum frīgidum est, quam sī caleat?",
+      "\"why does every sweet thing seem sweeter when it is cold than if it is hot?\" — cold pudding (*dulcia* \"sweets\": late; the classical word is *bellāria*) (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-12-9",
+     "cite": "Sat. VII 12, 9",
+     "cells": [
+      "Sat.",
+      "VII 12, 9",
+      "mel quod recentissimum, vīnum quod vetustissimum",
+      "\"honey when it is freshest, wine when it is oldest\" — what to buy new and what to keep (ūnus fōns)",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "sat-vii-14-1",
+     "cite": "Sat. VII 14, 1",
+     "cells": [
+      "Sat.",
+      "VII 14, 1",
+      "cūr in aquā simulāchra majōra vērīs videntur?",
+      "\"why do shapes in water look bigger than the real things?\" — feet in the bath, a spoon in a glass (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "sat-vii-13-7",
+     "cite": "Sat. VII 13, 7",
+     "cells": [
+      "Sat.",
+      "VII 13, 7",
+      "ānulum in digitō quī minimō vīcīnus est",
+      "\"a ring on the finger that is next to the smallest\" — naming the fingers (ūnus fōns)",
+      "✓"
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 1
+    }
+   ]
+  }
+ ]
+}

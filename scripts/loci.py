@@ -28,6 +28,7 @@ COLLECTIONS = {
     'varro': ('Varro', 'Varr.'),
     'cicero-epistulae': ('Cicero, Letters', 'Cic.'),
     'cicero-philosophica': ('Cicero, Philosophical works', 'Cic.'),
+    'lucretius': ('Lucretius', 'Lucr.'),
     'catullus': ('Catullus', 'Catull.'),
     'publilius': ('Publilius Syrus', 'Publ.'),
     'vergilius-eclogae': ('Vergil, Eclogues', 'Verg.'),
@@ -46,10 +47,15 @@ COLLECTIONS = {
     'plinius': ('Pliny, Letters and Natural History', 'Plin.'),
     'martialis': ('Martial', 'Mart.'),
     'tacitus': ('Tacitus', 'Tac.'),
+    'juvenalis': ('Juvenal', 'Juv.'),
     'suetonius': ('Suetonius', 'Suet.'),
     'gellius': ('Gellius', 'Gell.'),
     'vulgata': ('The Vulgate', 'Vulg.'),
     'prudentius': ('Prudentius', 'Prud.'),
+    'hieronymus': ('Jerome, Letters', 'Hier.'),
+    'benedictus': ('Benedict, Rule', 'Bened.'),       # not cited in Lewis & Short, so it has no abbreviation there
+    'ausonius': ('Ausonius', 'Aus.'),
+    'macrobius': ('Macrobius, Saturnalia', 'Macr.'),
     'vives': ('Vives', 'Vīv.'),
     'erasmus': ('Erasmus', 'Erasm.'),
     'schottenius': ('Schottennius', 'Schott.'),
@@ -58,8 +64,9 @@ COLLECTIONS = {
 # The rows of a collection that are another author's: the Columella and the Varro under Cato, the
 # Gellius and the Nonius under Varro.
 OTHER_AUTHORS = {('cato', 'Col.'): 'Col.', ('cato', 'RR'): 'Varr.', ('varro', 'Gell.'): 'Gell.', ('varro', 'Nōn.'): 'Non.'}
-# Schottennius is no source of the practice cards, so the builder's table does not know him.
-_SCHOTTENNIUS = re.compile(r'Schott')
+# The authors who are no source of the practice cards, so that the builder's table does not know them.
+MORE_AUTHORS = {'schottennius': re.compile(r'Schott'), 'jerome': re.compile(r'Hier\.|Jerome'), 'benedict': re.compile(r'Bened\.'),
+                'ausonius': re.compile(r'Aus\.|Ausonius'), 'macrobius': re.compile(r'Macr\.|Macrobius')}
 
 SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
 ROW_ID = re.compile(r'[a-z0-9][a-z0-9-]*')
@@ -423,9 +430,9 @@ _TAGS = {}
 
 
 def author_tags(citation, b):
-    """The author and the work of a citation, as the builder's table of sources names them."""
+    """The author and the work of a citation, as the builder's table of sources names them, or MORE_AUTHORS the author."""
     if citation not in _TAGS:
-        _TAGS[citation] = tuple(b.source_tags(citation)) or (('schottennius',) if _SCHOTTENNIUS.match(citation) else ())
+        _TAGS[citation] = tuple(b.source_tags(citation)) or tuple(key for key, author in MORE_AUTHORS.items() if author.match(citation))[:1]
     return _TAGS[citation]
 
 

@@ -1,0 +1,1831 @@
+{
+ "slug": "benedictus",
+ "title": "Locī ex Benedictī Rēgulā — sermō cotīdiānus",
+ "rows": 100,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Lines of the Rule of Saint Benedict that can be said word for word in the day of a family. Cite as \"(Rēg. 35)\", by chapter, or \"(Rēg. prol.)\" for the prologue."
+  },
+  {
+   "type": "prose",
+   "md": "**Why the Rule belongs in a house with children.** Benedict wrote about 540 for a monastery, but most of what he orders is what every household has to order: when people get up, who cooks this week, how much food is enough, what is read and when it is quiet, where the tools are, who looks after the sick, what is said at the door when a guest arrives at the wrong hour. He is brief, practical, and kind. The week's cook hands back the pots clean and sound (35); two dishes are cooked, so that whoever cannot eat the one may eat the other (39); the old and the very young eat before the rest (37); whoever has nothing to give gives a kind word (31); the sleepy have their excuses, and are to be gently encouraged (22); the young honour the old, and the old love the young (63); nothing is to be overdone, or in scraping off the rust one breaks the pot (64). There are many commands and rules in the third person (*lavent, serviant, surgat*), so this is also a book of exercises in the jussive subjunctive. The chapters on the order of the psalms and on punishments are left out, and the steps of humility give only single sentences."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every phrase was searched by script in the cited chapter of one text, that of the Latin Library (`benedict.txt` in the CLTK copy, headed *Regula S.P.N. Benedicti*), with macrons removed, *u/v*, *i/j*, and *ae/æ* made alike, and punctuation dropped. No second text of the Rule was at hand, so the whole collection rests on that one copy *(ūnus fōns)*, and the mark is not repeated in each row. The file `regula.txt` beside it is another work, the Rule of Serapion, Macarius, and Paphnutius, and was not used. The Latin Library copy numbers the chapters but not the sentences, so the citations give the chapter only. It has misprints (*omnimo, petanda, sandala*); lines that contain one are left out, or the word is passed over with \"…\". The Rule's Latin is not classical, and it is quoted as it stands: *Obscultā* for *auscultā*, *aliō* for the dative *aliī*, *lecta* for *lectōs*, *versū* where one expects *versum*, unassimilated *conplē, inpossibilitās*. Macrons are added after Lewis & Short, *æ* is written *ae*, and consonantal *i* and *u* are printed as *j* and *v*. Late words and senses are marked *(vōx recentior)* or *(sēnsus recentior)*, with the classical word where there is one. What Benedict himself quotes from Scripture is noted. A tick in the last column marks what is natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Surgere — getting up"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "reg-prol",
+     "cite": "Rēg. prol.",
+     "cells": [
+      "Rēg.",
+      "prol.",
+      "Hōra est jam nōs dē somnō surgere",
+      "\"it is time now for us to rise from sleep\" — at the bedside in the morning (Romans 13, 11)",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-prol--2",
+     "cite": "Rēg. prol.",
+     "cells": [
+      "Rēg.",
+      "prol.",
+      "Exurgāmus ergō tandem aliquandō",
+      "\"so let us get up at long last\" — when nobody has stirred yet",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-22",
+     "cite": "Rēg. 22",
+     "cells": [
+      "Rēg.",
+      "22",
+      "factō signō absque morā surgentēs, festīnent invicem sē praevenīre",
+      "\"when the signal is given let them get up without delay and hurry to be there before each other\" — the alarm clock as a race (*absque*: class. *sine*; *invicem sē*: class. *inter sē*)",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-22--2",
+     "cite": "Rēg. 22",
+     "cells": [
+      "Rēg.",
+      "22",
+      "invicem sē moderātē cohortentur propter somnulentōrum excūsātiōnēs",
+      "\"let them gently encourage one another, because of the excuses of the sleepy\" — waking someone kindly (*somnulentus*: vōx recentior; class. *somniculōsus*)",
+      "✓"
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-8",
+     "cite": "Rēg. 8",
+     "cells": [
+      "Rēg.",
+      "8",
+      "octāvā hōrā noctis surgendum est",
+      "\"one must get up at the eighth hour of the night\" — about two in the morning; before a very early start",
+      ""
+     ],
+     "occ": [
+      "mane"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-11",
+     "cite": "Rēg. 11",
+     "cells": [
+      "Rēg.",
+      "11",
+      "Dominicō diē temperius surgātur",
+      "\"on Sunday let us get up earlier\" — before church (*Dominicus diēs*: vōx recentior)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-43",
+     "cite": "Rēg. 43",
+     "cells": [
+      "Rēg.",
+      "43",
+      "relictīs omnibus quaelibet fuerint in manibus, summā cum festīnātiōne currātur",
+      "\"let everyone leave whatever is in his hands and run with the greatest haste\" — we are late, everything down and off we go",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "sermo"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Audīre et discere — listening and learning"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "reg-prol--3",
+     "cite": "Rēg. prol.",
+     "cells": [
+      "Rēg.",
+      "prol.",
+      "Obscultā, ō fīlī, praecepta magistrī, et inclīnā aurem cordis tuī",
+      "\"listen, my son, to the teacher's instructions, and bend the ear of your heart\" — the opening of the Rule; asking for attention (*obscultā*: class. *auscultā*)",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-prol--4",
+     "cite": "Rēg. prol.",
+     "cells": [
+      "Rēg.",
+      "prol.",
+      "admonitiōnem piī patris libenter excipe et efficāciter conplē",
+      "\"take gladly the advice of a loving father, and carry it out well\" — listen, and then do it",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-prol--5",
+     "cite": "Rēg. prol.",
+     "cells": [
+      "Rēg.",
+      "prol.",
+      "Venīte, fīliī, audīte mē",
+      "\"come, children, hear me\" — calling them together for a story (Psalm 33 (34), 12)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-prol--6",
+     "cite": "Rēg. prol.",
+     "cells": [
+      "Rēg.",
+      "prol.",
+      "Quī habet aurēs audiendī audiat",
+      "\"whoever has ears for hearing, let him hear\" — to someone who pretends not to have heard (Matthew 11, 15)",
+      "✓"
+     ],
+     "occ": [
+      "sermo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-6",
+     "cite": "Rēg. 6",
+     "cells": [
+      "Rēg.",
+      "6",
+      "loquī et docēre magistrum condecet, tacēre et audīre discipulum convenit",
+      "\"it is fitting for the teacher to speak and teach, and it suits the pupil to be quiet and listen\" — at the start of a lesson",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-7",
+     "cite": "Rēg. 7",
+     "cells": [
+      "Rēg.",
+      "7",
+      "ūsque ad interrogātiōnem nōn loquātur",
+      "\"let him not speak until he is asked\" — waiting one's turn; Benedict's ninth step of humility",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-7--2",
+     "cite": "Rēg. 7",
+     "cells": [
+      "Rēg.",
+      "7",
+      "nōn sit clāmōsus in vōce",
+      "\"let him not be loud in his voice\" — softer, please",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-48",
+     "cite": "Rēg. 48",
+     "cells": [
+      "Rēg.",
+      "48",
+      "quī voluerit legere sibi sīc legat, ut alium nōn inquiētet",
+      "\"whoever wants to read to himself, let him read so as not to disturb anyone else\" — while others are asleep",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-3",
+     "cite": "Rēg. 3",
+     "cells": [
+      "Rēg.",
+      "3",
+      "saepe jūniōrī Dominus revēlat quod melius est",
+      "\"the Lord often shows the better way to the younger one\" — when the child had the right idea (*revēlāre*: sēnsus recentior)",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-3--2",
+     "cite": "Rēg. 3",
+     "cells": [
+      "Rēg.",
+      "3",
+      "Omnia fac cum cōnsiliō, et post factum nōn paenitēberis",
+      "\"do everything after taking advice, and once it is done you will not be sorry\" — ask first (Ecclesiasticus 32, 24) (*paenitērī* as a deponent: vōx recentior; class. *nōn tē paenitēbit*)",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "mores"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Coquīna et mēnsa — the kitchen and the table"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "reg-35",
+     "cite": "Rēg. 35",
+     "cells": [
+      "Rēg.",
+      "35",
+      "Frātrēs sibi invicem serviant, ut nūllus excūsētur ā coquīnae officiō",
+      "\"let the brothers serve one another, so that nobody is let off kitchen duty\" — everyone helps with dinner (*coquīna*: class. *culīna*)",
+      "✓"
+     ],
+     "occ": [
+      "culina",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-35--2",
+     "cite": "Rēg. 35",
+     "cells": [
+      "Rēg.",
+      "35",
+      "sine murmurātiōne et gravī labōre serviant frātribus suīs",
+      "\"let them serve their brothers without grumbling and without hard toil\" — laying the table with a good grace",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "culina",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-35--3",
+     "cite": "Rēg. 35",
+     "cells": [
+      "Rēg.",
+      "35",
+      "Ēgressūrus dē septimānā, sabbatō munditiās faciat",
+      "\"whoever is finishing his week, let him do the cleaning on Saturday\" — end-of-week tidying (*septimāna*: vōx recentior)",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-35--4",
+     "cite": "Rēg. 35",
+     "cells": [
+      "Rēg.",
+      "35",
+      "Lintea cum quibus sibi frātrēs manūs aut pedēs tergunt, lavent",
+      "\"let them wash the towels with which the brothers dry their hands or feet\" — laundry day (*cum quibus*: class. *quibus*)",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-35--5",
+     "cite": "Rēg. 35",
+     "cells": [
+      "Rēg.",
+      "35",
+      "Vāsa ministeriī suī munda et sāna cellārāriō recōnsignet",
+      "\"let him give back the pots of his service clean and sound to the storekeeper\" — the washing-up, and nothing chipped (*cellārārius*: class. *cellārius*; *recōnsignāre*: vōx recentior; class. *reddere*)",
+      ""
+     ],
+     "occ": [
+      "culina",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-43--2",
+     "cite": "Rēg. 43",
+     "cells": [
+      "Rēg.",
+      "43",
+      "sub ūnō omnēs accēdant ad mēnsam",
+      "\"let all come to the table together\" — dinner is ready (*sub ūnō*: class. *simul*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-43--3",
+     "cite": "Rēg. 43",
+     "cells": [
+      "Rēg.",
+      "43",
+      "ut simul omnēs dīcant versū et ōrent",
+      "\"so that all may say the verse and pray at the same time\" — waiting for the last one before grace (*versū* for *versum*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-38",
+     "cite": "Rēg. 38",
+     "cells": [
+      "Rēg.",
+      "38",
+      "Mēnsīs frātrum lēctiō deesse nōn dēbet",
+      "\"at the brothers' meals reading should not be missing\" — a book read aloud at table",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-38--2",
+     "cite": "Rēg. 38",
+     "cells": [
+      "Rēg.",
+      "38",
+      "sīc sibi vicissim ministrent frātrēs, ut nūllus indigeat petere aliquid",
+      "\"let the brothers serve each other in turn in such a way that no one needs to ask for anything\" — passing the bread before it is asked for (*nūllus*: class. *nēmō*)",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-38--3",
+     "cite": "Rēg. 38",
+     "cells": [
+      "Rēg.",
+      "38",
+      "sonitū cujuscumque signī potius petātur quam vōce",
+      "\"let it be asked for by the sound of some signal rather than by voice\" — the game of a silent meal",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-39",
+     "cite": "Rēg. 39",
+     "cells": [
+      "Rēg.",
+      "39",
+      "ut forte quī ex illō nōn potuerit edere, ex aliō reficiātur",
+      "\"so that whoever perhaps cannot eat of the one may make his meal of the other\" — two dishes for fussy eaters",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-39--2",
+     "cite": "Rēg. 39",
+     "cells": [
+      "Rēg.",
+      "39",
+      "sī fuerit unde pōma aut nāscentia legūminum, addātur et tertium",
+      "\"if there is any fruit or fresh vegetables to be had, let a third dish be added as well\" — something extra from the garden",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "culina"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-39--3",
+     "cite": "Rēg. 39",
+     "cells": [
+      "Rēg.",
+      "39",
+      "Pānis lībra ūna prōpēnsa sufficiat in diē",
+      "\"let one full pound of bread be enough for the day\" — cutting the loaf",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-39--4",
+     "cite": "Rēg. 39",
+     "cells": [
+      "Rēg.",
+      "39",
+      "Puerīs vērō minōrī aetāte nōn eadem servētur quantitās, sed minor quam majōribus",
+      "\"for younger children let the portion not be the same, but smaller than for their elders\" — smaller plates for smaller stomachs",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-39--5",
+     "cite": "Rēg. 39",
+     "cells": [
+      "Rēg.",
+      "39",
+      "nihil sīc contrārium est omnī chrīstiānō quōmodo crāpula",
+      "\"nothing is so much against every Christian as overeating\" — no, not a fourth slice (*sīc … quōmodo*: class. *tam … quam*; *crāpula* of food: sēnsus recentior)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "sententiae"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-40",
+     "cite": "Rēg. 40",
+     "cells": [
+      "Rēg.",
+      "40",
+      "nōn ūsque ad satietātem bibāmus, sed parcius",
+      "\"let us not drink until we have had our fill, but more sparingly\" — one glass and no more",
+      ""
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-41",
+     "cite": "Rēg. 41",
+     "cells": [
+      "Rēg.",
+      "41",
+      "ut lūce fīant omnia",
+      "\"so that everything may be done by daylight\" — supper before dark",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "tempus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Opus manuum — work and chores"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "reg-48--2",
+     "cite": "Rēg. 48",
+     "cells": [
+      "Rēg.",
+      "48",
+      "Ōtiōsitās inimīca est animae",
+      "\"having nothing to do is the soul's enemy\" — come and help (*ōtiōsitās*: vōx recentior; class. *ōtium, dēsidia*)",
+      "✓"
+     ],
+     "occ": [
+      "negotium",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-48--3",
+     "cite": "Rēg. 48",
+     "cells": [
+      "Rēg.",
+      "48",
+      "certīs temporibus occupārī dēbent frātrēs in labōre manuum, certīs iterum hōrīs in lēctiōne dīvīnā",
+      "\"at fixed times the brothers ought to be busy with work of the hands, and again at fixed hours with holy reading\" — a day divided between work and books",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "schola",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-48--4",
+     "cite": "Rēg. 48",
+     "cells": [
+      "Rēg.",
+      "48",
+      "injungātur eī opus quod faciat, ut nōn vacet",
+      "\"let him be given a job to do, so that he is not idle\" — for a bored child",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-48--5",
+     "cite": "Rēg. 48",
+     "cells": [
+      "Rēg.",
+      "48",
+      "Omnia tamen mēnsūrātē fīant propter pusillanimēs",
+      "\"but let everything be done in measure, for the sake of the faint-hearted\" — that is enough for one day (*mēnsūrātē*: vōx recentior; class. *modicē*; *pusillanimis*: vōx recentior; class. *timidus*)",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-5",
+     "cite": "Rēg. 5",
+     "cells": [
+      "Rēg.",
+      "5",
+      "Prīmus humilitātis gradus est oboedientia sine morā",
+      "\"the first step of humbleness is to obey without delay\" — now, not in a minute (*humilitās* as a virtue: sēnsus recentior)",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-5--2",
+     "cite": "Rēg. 5",
+     "cells": [
+      "Rēg.",
+      "5",
+      "nōn trepidē, nōn tardē, nōn tepidē, aut cum murmuriō",
+      "\"not timidly, not slowly, not half-heartedly, nor with grumbling\" — how a thing asked for is to be done (*murmurium*: vōx recentior; class. *murmur*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-5--3",
+     "cite": "Rēg. 5",
+     "cells": [
+      "Rēg.",
+      "5",
+      "mox exoccupātīs manibus et quod agēbant imperfectum relinquentēs",
+      "\"at once with their hands freed, and leaving unfinished what they were doing\" — called to dinner in the middle of a game (*mox*: sēnsus recentior; class. *statim*; *exoccupāre*: vōx recentior)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "ludus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-5--4",
+     "cite": "Rēg. 5",
+     "cells": [
+      "Rēg.",
+      "5",
+      "hilarem datōrem dīligit Deus",
+      "\"God loves a cheerful giver\" — sharing with a smile (2 Corinthians 9, 7)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-68",
+     "cite": "Rēg. 68",
+     "cells": [
+      "Rēg.",
+      "68",
+      "patienter et oportūnē suggerat, nōn superbiendō aut resistendō vel contrādīcendō",
+      "\"let him point it out patiently and at a good moment, not being proud or stubborn or answering back\" — how to say that a task is too hard (*suggerere*: sēnsus recentior; class. *admonēre*)",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "mores"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Ferrāmenta, vestīmenta, rēs domūs — tools, clothes, and tidiness"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "reg-32",
+     "cite": "Rēg. 32",
+     "cells": [
+      "Rēg.",
+      "32",
+      "sciat quid dat aut quid recipit",
+      "\"let him know what he gives out and what he gets back\" — lending tools (in the indicative; class. *quid det aut quid recipiat*)",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "negotium"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-32--2",
+     "cite": "Rēg. 32",
+     "cells": [
+      "Rēg.",
+      "32",
+      "Sī quis autem sordidē aut neglegenter rēs monastēriī tractāverit, corripiātur",
+      "\"but if anyone handles the monastery's things in a dirty or careless way, let him be told off\" — brushes left unwashed (*monastērium*: vōx recentior)",
+      ""
+     ],
+     "occ": [
+      "aedificatio",
+      "domus",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-31",
+     "cite": "Rēg. 31",
+     "cells": [
+      "Rēg.",
+      "31",
+      "Omnia vāsa monastēriī cūnctamque substantiam ac sī altāris vāsa sacrāta cōnspiciat",
+      "\"let him look upon all the pots and the whole property of the monastery as if they were the holy vessels of the altar\" — careful with the cups (*substantia* \"property\": sēnsus recentior; class. *rēs*)",
+      ""
+     ],
+     "occ": [
+      "culina",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-31--2",
+     "cite": "Rēg. 31",
+     "cells": [
+      "Rēg.",
+      "31",
+      "Nihil dūcat neglegendum",
+      "\"let him think nothing beneath his care\" — the small jobs count too",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-52",
+     "cite": "Rēg. 52",
+     "cells": [
+      "Rēg.",
+      "52",
+      "Ōrātōrium hoc sit quod dīcitur, nec ibi quicquam aliud gerātur aut condātur",
+      "\"let the house of prayer be what it is called, and let nothing else be done or kept there\" — every room for its own purpose, no boxes in the prayer corner (*ōrātōrium*: vōx recentior)",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-33",
+     "cite": "Rēg. 33",
+     "cells": [
+      "Rēg.",
+      "33",
+      "nē quisquam suum aliquid dīcat",
+      "\"that no one should call anything his own\" — a quarrel over whose it is",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-33--2",
+     "cite": "Rēg. 33",
+     "cells": [
+      "Rēg.",
+      "33",
+      "Omniaque omnibus sint commūnia",
+      "\"and let everything belong to everyone\" — sharing the toys (Acts 4, 32)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-55",
+     "cite": "Rēg. 55",
+     "cells": [
+      "Rēg.",
+      "55",
+      "Accipientēs nova, vetera semper reddant",
+      "\"when they get new things, let them always hand back the old\" — one in, one out",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-55--2",
+     "cite": "Rēg. 55",
+     "cells": [
+      "Rēg.",
+      "55",
+      "quod suprā fuerit superfluum est",
+      "\"whatever is over and above is more than is needed\" — clearing out a cupboard (*superfluus*: post-Augustan; class. *supervacāneus*)",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-55--3",
+     "cite": "Rēg. 55",
+     "cells": [
+      "Rēg.",
+      "55",
+      "in frīgidīs regiōnibus amplius indigētur, in calidīs vērō minus",
+      "\"in cold places more is needed, but in warm ones less\" — packing clothes for a journey",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "iter",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-55--4",
+     "cite": "Rēg. 55",
+     "cells": [
+      "Rēg.",
+      "55",
+      "ut nōn sint curta ipsa vestīmenta ūtentibus ea, sed mēnsūrāta",
+      "\"so that the clothes themselves are not too short for those who wear them, but made to measure\" — trousers outgrown again (*ea* with *ūtor*: class. *eīs*; *mēnsūrātus*: vōx recentior)",
+      ""
+     ],
+     "occ": [
+      "corpus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Īnfirmī, senēs, īnfantēs — the sick, the old, and the small"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "reg-36",
+     "cite": "Rēg. 36",
+     "cells": [
+      "Rēg.",
+      "36",
+      "Īnfirmōrum cūra ante omnia et super omnia adhibenda est",
+      "\"care of the sick must come before everything and above everything\" — somebody is ill in bed",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-36--2",
+     "cite": "Rēg. 36",
+     "cells": [
+      "Rēg.",
+      "36",
+      "patienter portandī sunt",
+      "\"they must be borne with patiently\" — a cross patient (*portāre*: sēnsus recentior; class. *ferre*)",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-36--3",
+     "cite": "Rēg. 36",
+     "cells": [
+      "Rēg.",
+      "36",
+      "Īnfirmus fuī, et vīsitāstis mē",
+      "\"I was sick, and you came to see me\" — visiting a sick friend (Matthew 25, 36)",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-37",
+     "cite": "Rēg. 37",
+     "cells": [
+      "Rēg.",
+      "37",
+      "Cōnsīderētur semper in eīs inbēcillitās",
+      "\"let their weakness always be kept in mind\" — the very old and the very young",
+      ""
+     ],
+     "occ": [
+      "valetudo",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-37--2",
+     "cite": "Rēg. 37",
+     "cells": [
+      "Rēg.",
+      "37",
+      "sit in eīs pia cōnsīderātiō et praeveniant hōrās canonicās",
+      "\"let them be treated with loving thought, and let them eat before the regular hours\" — children's early supper (*pius* \"kind\": sēnsus recentior; class. *benignus*; *canonicus*: sēnsus recentior; class. *cōnstitūtus*)",
+      ""
+     ],
+     "occ": [
+      "mensa",
+      "tempus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-30",
+     "cite": "Rēg. 30",
+     "cells": [
+      "Rēg.",
+      "30",
+      "Omnis aetās vel intellēctus propriās dēbet habēre mēnsūrās",
+      "\"every age and every understanding ought to have its own measures\" — not the same rules at three and at thirteen",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-27",
+     "cite": "Rēg. 27",
+     "cells": [
+      "Rēg.",
+      "27",
+      "quī, relictīs nōnāgintā novem ovibus in montibus, abiit ūnam ovem quae errāverat quaerere",
+      "\"who left ninety-nine sheep on the hills and went off to look for one sheep that had strayed\" — the tale of the good shepherd; or looking for one lost toy (after Matthew 18, 12) (*abiit quaerere*: class. *quaesītum abiit*)",
+      "✓"
+     ],
+     "occ": [
+      "fabulae",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-4",
+     "cite": "Rēg. 4",
+     "cells": [
+      "Rēg.",
+      "4",
+      "Dolentem cōnsōlārī",
+      "\"to comfort someone who is sad\" — go and give him a hug",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-72",
+     "cite": "Rēg. 72",
+     "cells": [
+      "Rēg.",
+      "72",
+      "īnfirmitātēs suās sīve corporum sīve mōrum patientissimē tolerent",
+      "\"let them bear most patiently one another's weaknesses, whether of body or of character\" — living together",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Hospitēs — guests"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "reg-53",
+     "cite": "Rēg. 53",
+     "cells": [
+      "Rēg.",
+      "53",
+      "Omnēs supervenientēs hospitēs tamquam Chrīstus suscipiantur",
+      "\"let all guests who arrive be received as if each were Christ\" — hearing the doorbell (*suscipere*: class. *excipere*)",
+      ""
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-53--2",
+     "cite": "Rēg. 53",
+     "cells": [
+      "Rēg.",
+      "53",
+      "incertīs hōrīs supervenientēs hospitēs, quī numquam dēsunt monastēriō",
+      "\"guests who turn up at all hours, and of whom a monastery is never short\" — a house where people keep dropping in (*monastērium*: vōx recentior)",
+      ""
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-53--3",
+     "cite": "Rēg. 53",
+     "cells": [
+      "Rēg.",
+      "53",
+      "omnis eī exhibeātur hūmānitās",
+      "\"let every kindness be shown to him\" — a visitor's coat, chair, and cup of tea",
+      ""
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-53--4",
+     "cite": "Rēg. 53",
+     "cells": [
+      "Rēg.",
+      "53",
+      "ubi sint lectī strātī sufficienter",
+      "\"where there should be enough beds made up\" — getting the spare room ready (*sufficienter*: vōx recentior; class. *satis*)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-66",
+     "cite": "Rēg. 66",
+     "cells": [
+      "Rēg.",
+      "66",
+      "mox ut aliquis pulsāverit … «Deō grātiās» respondeat",
+      "\"as soon as anyone knocks … let him answer 'Thanks be to God'\" — running to open the door (*mox ut*: class. *simul ac*)",
+      "✓"
+     ],
+     "occ": [
+      "salutatio"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Inter nōs — kindness, manners, and peace"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "reg-61",
+     "cite": "Rēg. 61",
+     "cells": [
+      "Rēg.",
+      "61",
+      "Quod tibi nōn vīs fierī, aliō nē fēcerīs",
+      "\"do not do to another what you do not want done to you\" — after a push or a grab (Tobit 4, 16) (*aliō*: class. *aliī* or *alterī*)",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-31--3",
+     "cite": "Rēg. 31",
+     "cells": [
+      "Rēg.",
+      "31",
+      "sermō respōnsiōnis porrigātur bonus",
+      "\"let a kind word be held out in answer\" — when there is nothing to give",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-31--4",
+     "cite": "Rēg. 31",
+     "cells": [
+      "Rēg.",
+      "31",
+      "Sermō bonus super datum optimum",
+      "\"a kind word is better than the best gift\" — saying no nicely (Ecclesiasticus 18, 17) (*super*: class. *melior quam*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-31--5",
+     "cite": "Rēg. 31",
+     "cells": [
+      "Rēg.",
+      "31",
+      "nēmō perturbētur neque contrīstētur in domō Deī",
+      "\"let no one be upset or made sad in the house of God\" — peace at home (*contrīstāre*: class. *trīstem facere*)",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-31--6",
+     "cite": "Rēg. 31",
+     "cells": [
+      "Rēg.",
+      "31",
+      "Frātrēs nōn contrīstet",
+      "\"let him not make his brothers sad\" — be nice to the others (*contrīstāre*: class. *trīstem facere*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-34",
+     "cite": "Rēg. 34",
+     "cells": [
+      "Rēg.",
+      "34",
+      "quī minus indiget, agat Deō grātiās et nōn contrīstētur",
+      "\"whoever needs less, let him thank God and not be upset\" — when a brother or sister gets more",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-34--2",
+     "cite": "Rēg. 34",
+     "cells": [
+      "Rēg.",
+      "34",
+      "Ante omnia, nē murmurātiōnis malum … appāreat",
+      "\"above all, let the evil of grumbling … not show itself\" — no whining",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-4--2",
+     "cite": "Rēg. 4",
+     "cells": [
+      "Rēg.",
+      "4",
+      "Malum prō malō nōn reddere",
+      "\"not to give back bad for bad\" — he hit me first (1 Thessalonians 5, 15)",
+      "✓"
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-4--3",
+     "cite": "Rēg. 4",
+     "cells": [
+      "Rēg.",
+      "4",
+      "Vēritātem ex corde et ōre prōferre",
+      "\"to bring out the truth from heart and mouth\" — tell me what really happened",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-4--4",
+     "cite": "Rēg. 4",
+     "cells": [
+      "Rēg.",
+      "4",
+      "Cum discordante ante sōlis occāsum in pācem redīre",
+      "\"to make peace before sunset with the one you have quarrelled with\" — before bed (*in pācem redīre*: class. *in grātiam redīre*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-4--5",
+     "cite": "Rēg. 4",
+     "cells": [
+      "Rēg.",
+      "4",
+      "Seniōrēs venerāre. Jūniōrēs dīligere",
+      "\"to honour one's elders; to love those who are younger\" — big and little together (*venerāre* active: class. *venerārī*)",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-63",
+     "cite": "Rēg. 63",
+     "cells": [
+      "Rēg.",
+      "63",
+      "Trānseunte majōre minor surgat et det eī locum sedendī",
+      "\"when an older person goes by, let the younger one stand up and give him a place to sit\" — on the bus",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-72--2",
+     "cite": "Rēg. 72",
+     "cells": [
+      "Rēg.",
+      "72",
+      "nūllus quod sibi ūtile jūdicat sequātur, sed quod magis aliō",
+      "\"let no one go after what he thinks good for himself, but rather what is good for the other\" — who gets the last piece (*nūllus*: class. *nēmō*; *aliō*: class. *alterī*)",
+      ""
+     ],
+     "occ": [
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-4--6",
+     "cite": "Rēg. 4",
+     "cells": [
+      "Rēg.",
+      "4",
+      "Et dē Deī misericordiā numquam dēspērāre",
+      "\"and never to give up hope of God's mercy\" — the last of the good works; beginning again tomorrow",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "festa"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Modus — measure, for those in charge"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "reg-prol--7",
+     "cite": "Rēg. prol.",
+     "cells": [
+      "Rēg.",
+      "prol.",
+      "nihil asperum, nihil grave nōs cōnstitūtūrōs spērāmus",
+      "\"we hope that we shall lay down nothing harsh, nothing heavy\" — announcing the rules of the house",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "domus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-prol--8",
+     "cite": "Rēg. prol.",
+     "cells": [
+      "Rēg.",
+      "prol.",
+      "nōn īlicō pavōre perterritus refugiās",
+      "\"do not take fright straight away and run off\" — the start is always the hardest",
+      "✓"
+     ],
+     "occ": [
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-64",
+     "cite": "Rēg. 64",
+     "cells": [
+      "Rēg.",
+      "64",
+      "prōdesse magis quam praeesse",
+      "\"to be of use rather than to be in charge\" — what a parent or a leader is for",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-64--2",
+     "cite": "Rēg. 64",
+     "cells": [
+      "Rēg.",
+      "64",
+      "Ōderit vitia, dīligat frātrēs",
+      "\"let him hate the faults and love the brothers\" — cross with what was done, not with the child",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-64--3",
+     "cite": "Rēg. 64",
+     "cells": [
+      "Rēg.",
+      "64",
+      "dum nimis ērādere cupit aerūginem frangātur vās",
+      "\"while he is too eager to scrape off the rust, the pot may get broken\" — scolding too hard, or cleaning too hard (the clause depends on *nē*, \"lest\")",
+      ""
+     ],
+     "occ": [
+      "domus",
+      "mores",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-64--4",
+     "cite": "Rēg. 64",
+     "cells": [
+      "Rēg.",
+      "64",
+      "studeat plūs amārī quam timērī",
+      "\"let him try to be loved more than feared\" — advice to every father",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Silentium, ōrātiō, somnus — quiet, prayer, and sleep"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "reg-42",
+     "cite": "Rēg. 42",
+     "cells": [
+      "Rēg.",
+      "42",
+      "mox surrēxerint ā cēnā, sedeant omnēs in ūnum, et legat ūnus",
+      "\"as soon as they have got up from dinner, let them all sit down together and let one of them read\" — the evening story (*mox* \"as soon as\": sēnsus recentior; class. *simul ac*; *in ūnum*: class. *ūnā*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-38--4",
+     "cite": "Rēg. 38",
+     "cells": [
+      "Rēg.",
+      "38",
+      "summum fīat silentium",
+      "\"let there be complete quiet\" — now we begin",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-42--2",
+     "cite": "Rēg. 42",
+     "cells": [
+      "Rēg.",
+      "42",
+      "Omnī tempore silentium dēbent studēre monachī, maximē tamen nocturnīs hōrīs",
+      "\"monks ought to aim at quiet all the time, but most of all in the hours of the night\" — hush in the corridor (*silentium* with *studēre*: class. *silentiō*; *monachus*: vōx recentior)",
+      ""
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-20",
+     "cite": "Rēg. 20",
+     "cells": [
+      "Rēg.",
+      "20",
+      "brevis dēbet esse et pūra ōrātiō",
+      "\"prayer ought to be short and pure\" — evening prayers with tired children (*ōrātiō*: sēnsus recentior; class. *precēs*)",
+      "✓"
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-19",
+     "cite": "Rēg. 19",
+     "cells": [
+      "Rēg.",
+      "19",
+      "sīc stēmus ad psallendum, ut mēns nostra concordet vōcī nostrae",
+      "\"let us stand to sing psalms in such a way that our mind agrees with our voice\" — thinking of what we are singing (*psallere*: sēnsus recentior)",
+      ""
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-52--2",
+     "cite": "Rēg. 52",
+     "cells": [
+      "Rēg.",
+      "52",
+      "simpliciter intret et ōret",
+      "\"let him simply go in and pray\" — passing an open church (*ōrāre*: sēnsus recentior; class. *precārī*)",
+      ""
+     ],
+     "occ": [
+      "festa"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "reg-50",
+     "cite": "Rēg. 50",
+     "cells": [
+      "Rēg.",
+      "50",
+      "ut possunt, agant sibi",
+      "\"let them do it as best they can\" — evening prayers in a car or a tent",
+      ""
+     ],
+     "occ": [
+      "festa",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-67",
+     "cite": "Rēg. 67",
+     "cells": [
+      "Rēg.",
+      "67",
+      "commemorātiō omnium absentum fīat",
+      "\"let all who are away be remembered\" — naming the absent in our prayers",
+      ""
+     ],
+     "occ": [
+      "festa",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-48--6",
+     "cite": "Rēg. 48",
+     "cells": [
+      "Rēg.",
+      "48",
+      "surgentēs ā mēnsā pausent in lecta sua cum omnī silentiō",
+      "\"when they get up from the table let them rest on their beds in complete quiet\" — the nap after lunch (*pausāre*: vōx recentior; class. *quiēscere*; *lecta*: class. *lectīs*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-22--3",
+     "cite": "Rēg. 22",
+     "cells": [
+      "Rēg.",
+      "22",
+      "Singulī per singula lecta dormiant",
+      "\"let them sleep one to a bed\" — everyone back to his own (*lecta*: class. *lectōs*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "reg-22--4",
+     "cite": "Rēg. 22",
+     "cells": [
+      "Rēg.",
+      "22",
+      "Candēla jūgiter in eādem cellā ārdeat ūsque māne",
+      "\"let a candle burn without a break in the same room until morning\" — the night light (*jūgiter*: class. *perpetuō*)",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "reg-22--5",
+     "cite": "Rēg. 22",
+     "cells": [
+      "Rēg.",
+      "22",
+      "ut cultellōs suōs ad latus suum nōn habeant dum dormiunt",
+      "\"so that they do not have their knives at their side while they sleep\" — no toys in bed that can hurt",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    }
+   ]
+  }
+ ]
+}

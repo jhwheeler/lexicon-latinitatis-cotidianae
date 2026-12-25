@@ -127,6 +127,38 @@ class LinkTests(unittest.TestCase):
         self.assertEqual(self.head('volvit'), 'volvō')
         self.assertEqual(self.head('ac'), 'atque')
         self.assertEqual(self.head('nec'), 'neque')
+        self.assertIsNone(self.forms.resolve('tumor')[0])       # only optumus and maxumus, not a word in tum-
+
+    def test_the_word_before_an_enclitic_is_chosen_as_it_would_be_alone(self):
+        # collum is a word of its own, though collis is the commoner; so it is with -que
+        for form in ('collumque', 'sitisque', 'gemitusque', 'intrāque', 'cibōque', 'plānēque', 'longēque', 'quīque'):
+            alone = form[:-3]
+            self.assertEqual(self.forms.resolve(form)[0], self.forms.resolve(alone)[0], form)
+        for form, wrong in (('collumque', 'collis'), ('quīque', 'queō'), ('sitisque', 'sum'), ('sineque', 'sinō'), ('līberque', 'lībō')):
+            self.assertNotEqual(self.forms.resolve(form)[0], wrong, form)
+        self.assertEqual(self.head('longēque'), 'longē')
+        self.assertEqual(self.head('Vīsne'), 'volō')            # vīs alone may be the noun
+
+    def test_a_name_spelt_like_a_common_word_is_left_alone(self):
+        def state(text, word):
+            return next((s, h) for w, s, h in builder.latin_words(text, self.forms) if w == word)
+        for text, word in (('grātulor tibi, mī Balbe', 'Balbe'), ('Balbus mihi cōnfirmāvit', 'Balbus'), ('ad Crassum mittunt', 'Crassum'),
+                           ('C. Marius secābātur', 'Marius'), ('sternantur lectī: Caeciliāne, sedē', 'Caeciliāne'), ('in Pontō', 'Pontō'),
+                           ('puerō Serviō Tulliō', 'Serviō'), ('apostolum Paulum', 'Paulum')):
+            self.assertEqual(state(text, word), ('name', None), text)
+        # the same letters without the capital, or a common word that opens a sentence, are linked as before
+        for text, word, head in (('homō crassus est', 'crassus', 'crassus'), ('Paulum aquae sūme.', 'Paulum', 'paulum'),
+                                 ('audī, Lūna, puellās', 'Lūna', 'lūna'), ('Deus, Pater, Dominus', 'Pater', 'pater'),
+                                 ('pater «Aquam calidam amō» inquit', 'Aquam', 'aqua'), ('CAVĒ CANEM', 'CANEM', 'canis')):
+            self.assertEqual(state(text, word), ('linked', head), text)
+
+    def test_the_file_of_names(self):
+        names = builder.json.loads((ROOT / 'data/names.json').read_text(encoding='utf-8'))
+        for key in ('common', 'names'):
+            self.assertEqual(len(names[key]), len(set(names[key])), key)
+            for form in names[key]:
+                self.assertTrue(form[0].isupper() and builder.LATIN_TOKEN.fullmatch(form), form)
+        self.assertFalse(set(names['common']) & set(names['names']))
 
     def test_the_tables_agree_with_the_search(self):
         for cls, endings in builder._MARKED_LISTS.items():

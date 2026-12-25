@@ -42,7 +42,7 @@ There are two causes:
 2. **The pages are shared out by a hash of their path**, some 60 to a bundle, so that a new page moves no other. So
    changes fall evenly over the bundles: with a thousand changed pages of `c/` and `l/`, a bundle has on the
    average four of them, and hardly any has none. One changed line then costs its bundle, about 70 kB. (The 1,005
-   pages of the second line are nearly all in `l/`, and so half of the bundles were spared.)
+   pages of the second line are 979 in `l/`, 26 in `loci/`, and none in `c/`, and so half of the bundles were spared.)
 
 ## Ways to send only what changed
 
@@ -56,7 +56,7 @@ published before (it would fetch the published `offline/` when it builds, or kee
 | C. For each changed bundle a file of the changed lines, from the version the device holds (`<name>.<old hash>.json.gz`) | as many as now, at most 296 | 1.2 MB for 1,005 pages, 1.4 for 2,246, 0.7 for 1,203, 3.1 for 2,994, about 6 for the whole day | The builder must keep the older versions and make the files for each of them: some 250 small files for a publication, so that ten days of many publications need a limit. On the device it proves itself: the patched text must have the hash that the manifest gives, and where the file is missing or the hash is wrong, the whole bundle is fetched as now. |
 
 (Measured by comparing the pages line by line and compressing the result. The files of the last build were made
-again while this was being measured, so the figures for C have up to five pages in a hundred more than the table.)
+again while this was being measured, so the last two figures for C stand for slightly more pages than the table gives, 3,162 and 6,284.)
 
 **C is what I would choose**, if the cost matters: a quarter to a tenth of the bytes, no change in what is kept on
 the device or in how a page is opened, and at worst the present behaviour. A is not worth it. The patches would be

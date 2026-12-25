@@ -366,7 +366,7 @@ test('it fits a phone in both languages, and the review page says what is stored
     await page.reload();
     for (const query of [NONE, 'pyjamqs']) {
       await search(query, true);
-      await page.waitForFunction(pattern => new RegExp(pattern).test(document.querySelector('.missed span')?.textContent), said.source);
+      await page.waitForFunction(pattern => { const line = document.querySelector('.missed'); return line && !line.hidden && new RegExp(pattern).test(line.firstChild.textContent); }, said.source);
       assert.equal(await line().getAttribute('lang'), language);
       assert.deepEqual([await overflows(), await small()], [false, []], `${language} ${width} ${query}`);
     }

@@ -11,15 +11,18 @@
   "domain": "culina",
   "terms": [
     {
-      "latin": "crāticula, crāticulae f.",
+      "latin": "crātīcula, crātīculae f.",
       "status": "recommended",
       "period": "classical",
       "gloss": "a small grating, a gridiron: a cooling rack",
       "evidence": [
-        "Cato R. R. 13: <span lang=\"la\">crāticulās duās</span>",
-        "Mart. 14.221.1: <span lang=\"la\">rāra tibi curvā crāticula sūdet ofellā</span>"
+        "Cato R. R. 13: <span lang=\"la\">crātīculās duās</span>",
+        "Mart. 14.221.1: <span lang=\"la\">rāra tibī curvā crātīcula sūdet ofellā</span>"
       ],
-      "comment": "Classically a small gridiron set over the fire (Lewis &amp; Short: “fine hurdle-work; hence, a small gridiron”; see “grill”). Its use for the wire rack a cake cools on is modern, and ours: we have found no word for a cooling rack in Traupman, Morgan–Owens, or Levi–Bini. Columella’s cheeses were set to dry on racks made for the purpose, <span lang=\"la\">crātēs</span>, spaced so that none touched another; see the examples."
+      "comment": "Classically a small gridiron set over the fire (Lewis &amp; Short: “fine hurdle-work; hence, a small gridiron”; see “grill”). Its use for the wire rack a cake cools on is modern, and ours: we have found no word for a cooling rack in Traupman, Morgan–Owens, or Levi–Bini. Columella’s cheeses were set to dry on racks made for the purpose, <span lang=\"la\">crātēs</span>, spaced so that none touched another; see the examples.",
+      "notes": [
+        "long-i"
+      ]
     },
     {
       "latin": "crātis, crātis f.",
@@ -38,6 +41,14 @@
       "source": "Col. 7.8.5"
     }
   ],
+  "notes": {
+    "long-i": {
+      "form": "crātīcula",
+      "claim": "long i of -tīc-",
+      "against": "Lewis &amp; Short <span lang=\"la\">crātĭcŭla</span>",
+      "html": "Martial’s hexameter (14.221.1) needs it: the fourth foot of <span lang=\"la\">rāra tibī curvā crātīcula sūdet ofellā</span> is <span lang=\"la\">-tīcula</span>. Lewis &amp; Short prints the i short, and cites that line."
+    }
+  },
   "related": [
     "grill",
     "cool",
@@ -53,7 +64,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-23",
+    "date": "2026-12-25",
     "by": "Claude"
   }
 }

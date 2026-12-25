@@ -8,15 +8,26 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "vitricus, vitricī m.",
+      "latin": "vītricus, vītricī m.",
       "status": "recommended",
       "period": "classical",
       "evidence": [
         "Traupman 24",
         "Cic. Att. 15.12.2 (Lewis &amp; Short)"
+      ],
+      "notes": [
+        "long-i"
       ]
     }
   ],
+  "notes": {
+    "long-i": {
+      "form": "vītricus",
+      "claim": "long first ī",
+      "against": "Lewis &amp; Short, which marks the vowel as long or short",
+      "html": "De Vaan 684, s.v. <span lang=\"la\">vītricus</span>, gives the vowel as long, without an explanation for the length."
+    }
+  },
   "related": [
     "stepmother",
     "stepson",
@@ -28,7 +39,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-12-25",
     "by": "Claude"
   }
 }

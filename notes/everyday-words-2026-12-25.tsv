@@ -124,12 +124,12 @@ body	belly		fine	belly: venter	fine	belly: venter
 body	belly button		fine	belly button: umbilīcus	fine	belly button: umbilīcus
 body	stomach		fine	stomach: stomachus	fine	stomach: stomachus
 body	back	body	fine	back (of the body): tergum	fine	back (of the body): tergum
-body	bottom	body	fine	bottom (the lowest part): fundus	fine	bottom (the lowest part): fundus
+body	bottom	body	fine	bottom (the lowest part): fundus	fine	bottom: natēs
 body	hip		fine	hip: coxa	fine	hip: coxa
 body	leg		fine	leg: crūs	fine	leg: crūs
 body	thigh		fine	thigh: femur	fine	thigh: femur
 body	knee		fine	knee: genū	fine	knee: genū
-body	calf	leg	wrong sense first	calf (of the leg): sūra	fine	calf: vitulus
+body	calf	leg	wrong sense first	calf (of the leg): sūra	wrong sense first	calf: vitulus
 body	shin		fine	shin: tībia	fine	shin: tībia
 body	ankle		fine	ankle: tālus	fine	ankle: tālus
 body	foot		fine	foot: pēs	fine	foot: pēs
@@ -216,7 +216,7 @@ body doings	clap your hands		fine	clap (clap one’s hands): plaudō	fine	clap (
 body doings	snap your fingers		fine	snap one’s fingers: digitīs concrepāre	fine	snap one’s fingers: digitīs concrepāre
 body doings	nod		fine	nod: annuō (adnuō)	fine	nod: annuō (adnuō)
 body doings	shake your head		hidden	nod: annuō (adnuō)	fine	shake your head: abnuō
-body doings	wave	hand	fine	wave: unda	fine	wave: unda
+body doings	wave	hand	fine	wave: unda	wrong sense first	wave: unda
 body doings	point		wrong sense first	point (what matters in what is said): rēs	fine	point: digitum ad aliquem intendere
 body doings	kneel		fine	kneel: genua flectere	fine	kneel: genua flectere
 body doings	crouch		missing	sofa: torus tōmentō fartus	missing	sofa: torus tōmentō fartus
@@ -266,7 +266,7 @@ hurts and illness	where does it hurt		fine	hurt: doleō	fine	hurt: doleō
 hurts and illness	hurt		fine	hurt: doleō	fine	hurt: doleō
 hurts and illness	sick		fine	ill: aeger	fine	ill: aeger
 hurts and illness	ill		fine	ill: aeger	fine	ill: aeger
-hurts and illness	cold	illness	wrong sense first	cold (unfriendly, indifferent): frīgidus	fine	cold: frīgidus
+hurts and illness	cold	illness	wrong sense first	cold (unfriendly, indifferent): frīgidus	wrong sense first	cold: frīgidus
 hurts and illness	have a cold		fine	cold (the illness): gravēdō	fine	cold (the illness): gravēdō
 hurts and illness	fever		fine	fever: febris	fine	fever: febris
 hurts and illness	temperature		fine	temperature: calor	fine	temperature: calor
@@ -281,9 +281,9 @@ hurts and illness	vomit		fine	throw up: vomō	fine	throw up: vomō
 hurts and illness	rash		wrong sense first	foolhardy: temerārius	wrong sense first	foolhardy: temerārius
 hurts and illness	bruise		fine	bruise: contūsiō	fine	bruise: contūsiō
 hurts and illness	bump	on the head	fine	bump (a lump): tūber	fine	bump (a lump): tūber
-hurts and illness	cut	wound	fine	cut: secō	fine	cut: secō
+hurts and illness	cut	wound	fine	cut: secō	wrong sense first	cut: secō
 hurts and illness	scrape		fine	scratch: scabō	fine	scratch: scabō
-hurts and illness	graze		fine	graze (of animals): pāscor	fine	graze (of animals): pāscor
+hurts and illness	graze		fine	graze (of animals): pāscor	wrong sense first	graze (of animals): pāscor
 hurts and illness	scab		fine	scab: crusta	fine	scab: crusta
 hurts and illness	blister		fine	pimple: pustula	fine	pimple: pustula
 hurts and illness	splinter		fine	chip (a small piece broken or cut off): assula	fine	chip (a small piece broken or cut off): assula
@@ -407,7 +407,7 @@ dressing	stain		fine	stain: macula	fine	stain: macula
 dressing	hole		wrong sense first	hole: fovea	fine	hole: fovea
 dressing	patch		fine	mend: sarciō	fine	mend: sarciō
 dressing	sew		fine	sew: suō	fine	sew: suō
-dressing	watch	timepiece	fine	watch (look at, observe): spectō	fine	watch (look at, observe): spectō
+dressing	watch	timepiece	fine	watch (look at, observe): spectō	wrong sense first	watch (look at, observe): spectō
 dressing	ring		fine	ring (for the finger): ānulus	fine	ring (for the finger): ānulus
 dressing	necklace		fine	necklace: monīle	fine	necklace: monīle
 dressing	bracelet		fine	bracelet: armilla	fine	bracelet: armilla
@@ -480,7 +480,7 @@ washing and bathroom	wet		fine	wet: madidus	fine	wet: madidus
 washing and bathroom	dry		wrong sense first	dry (make dry): siccō	fine	dry: siccus
 washing and bathroom	splash		fine	splash: spargō	fine	splash: spargō
 washing and bathroom	drain		fine	drain (a sewer or house drain): cloāca	fine	drain (a sewer or house drain): cloāca
-washing and bathroom	plug	bath	fine	plug (electric): spīna contāctūs ēlectricī	fine	plug (electric): spīna contāctūs ēlectricī
+washing and bathroom	plug	bath	fine	plug (electric): spīna contāctūs ēlectricī	wrong sense first	plug (electric): spīna contāctūs ēlectricī
 washing and bathroom	the water's too hot		fine	hot water: calida (calda)	fine	hot water: calida (calda)
 washing and bathroom	wash behind your ears		fine	behind: post	fine	behind: post
 washing and bathroom	cotton ball		missing	cotton: gossypium	missing	cotton: gossypium
@@ -509,7 +509,7 @@ mealtimes	set the table		fine	set the table: mēnsam pōnere	fine	set the table:
 mealtimes	clear the table		fine	clear the table: mēnsam tollere	fine	clear the table: mēnsam tollere
 mealtimes	enjoy your meal		fine	enjoy your meal: Libenter cēnā!	fine	enjoy your meal: Libenter cēnā!
 mealtimes	bon appetit		fine	enjoy your meal: Libenter cēnā!	fine	enjoy your meal: Libenter cēnā!
-mealtimes	cheers		fine	cheers: Prōsit!	fine	cheers: Prōsit!
+mealtimes	cheers		fine	cheers: Prōsit!	fine	cheers: Bene tē! (Bene vōs!)
 mealtimes	pass the salt		fine	pass (hand something to someone): porrigō	fine	pass (hand something to someone): porrigō
 mealtimes	please		fine	please: amābō	fine	please: amābō
 mealtimes	thank you		fine	thank you: Grātiās tibi agō.	fine	thank you: Grātiās tibi agō.
@@ -612,7 +612,7 @@ food	cereal		fine	cereal: cereālia	fine	cereal: cereālia
 food	porridge		fine	porridge: puls	fine	porridge: puls
 food	oatmeal		fine	porridge: puls avēnae	fine	porridge: puls avēnae
 food	croissant		fine	croissant: pānis corniculātus	fine	croissant: pānis corniculātus
-food	roll	bread	fine	roll: volūtō	fine	roll: volūtō
+food	roll	bread	fine	roll: volūtō	wrong sense first	roll: volūtō
 food	bun		fine	bun: collȳris	fine	bun: collȳris
 food	bagel		fine	bagel: circellus pānis	fine	bagel: circellus pānis
 food	soup		fine	soup: jūs	fine	soup: jūs
@@ -796,7 +796,7 @@ kitchen	baking sheet		fine	baking tray: lāmina	fine	baking tray: lāmina
 kitchen	cupboard		fine	cupboard: armārium	fine	cupboard: armārium
 kitchen	drawer		fine	drawer: loculus	fine	drawer: loculus
 kitchen	shelf		fine	shelf: pluteus	fine	shelf: pluteus
-kitchen	counter		fine	counter (playing piece): calculus	fine	counter (playing piece): calculus
+kitchen	counter		fine	counter (playing piece): calculus	wrong sense first	counter (playing piece): calculus
 kitchen	do the dishes		fine	wash up: patinās lavāre	fine	wash up: patinās lavāre
 kitchen	dish soap		missing	soap: sāpō	missing	soap: sāpō
 kitchen	dish towel		fine	cloth (for wiping): linteum	fine	cloth (for wiping): linteum
@@ -824,7 +824,7 @@ kitchen	jug		fine	jug: urceus	fine	jug: urceus
 kitchen	wash up		fine	wash up: patinās lavāre	fine	wash up: patinās lavāre
 kitchen	batter		doubtful	batter (in baseball): clāvātor	fine	baseball batter: clāvātor
 kitchen	burn yourself		fine	burn (set fire to; hurt with heat): ūrō	fine	burn (set fire to; hurt with heat): ūrō
-kitchen	careful it's hot		fine	iron (for clothes): lēvigō	fine	iron (for clothes): lēvigō
+kitchen	careful it's hot		fine	iron (for clothes): lēvigō	fine	watch out!: Cavē!
 kitchen	taste this		fine	taste: gustō	fine	taste: gustō
 kitchen	help me cook		fine	help! (a cry for help): Subvenīte!	fine	help! (a cry for help): Subvenīte!
 house and housework	house		fine	house: domus	fine	house: domus
@@ -941,7 +941,7 @@ house and housework	plastic bag		fine	bag: saccus	fine	bag: saccus
 house and housework	plug	electric	fine	plug (electric): spīna contāctūs ēlectricī	fine	plug (electric): spīna contāctūs ēlectricī
 house and housework	socket		fine	socket: capsula contāctūs ēlectricī	fine	socket: capsula contāctūs ēlectricī
 house and housework	cable		fine	electric cable: fūniculus ēlectricus	fine	electric cable: fūniculus ēlectricus
-house and housework	fix		fine	fix (fasten in place): affīgō	fine	fix (fasten in place): affīgō
+house and housework	fix		fine	fix (fasten in place): affīgō	fine	repair: reficiō
 house and housework	broken		fine	broken: frāctus	fine	broken: frāctus
 house and housework	it's broken		fine	broken: frāctus	fine	broken: frāctus
 house and housework	break		wrong sense first	break (at school or at work): pausa	fine	break: frangō
@@ -1039,7 +1039,7 @@ play indoors	flute		fine	flute: tībia	fine	flute: tībia
 play indoors	bell		fine	bell: tintinnābulum	fine	bell: tintinnābulum
 play indoors	toy soldier		missing	soldier: mīles	missing	soldier: mīles
 play indoors	sword		fine	sword: gladius	fine	sword: gladius
-play indoors	crown		wrong sense first	crown (of the head): vertex	fine	crown: diadēma
+play indoors	crown		wrong sense first	crown (of the head): vertex	fine	crown: corōna
 play indoors	magic wand		fine	magic wand: virga	fine	magic wand: virga
 play indoors	magic		fine	magic: ars magica	fine	magic: ars magica
 play indoors	fairy		fine	fairy: dīva	fine	fairy: dīva
@@ -1077,7 +1077,7 @@ play indoors	count		fine	count: numerō	fine	count: numerō
 play indoors	count to ten		fine	count: numerō	fine	count: numerō
 play indoors	rhyme		fine	rhyme: homoeoteleuton	fine	rhyme: homoeoteleuton
 play indoors	clean up your toys		name wanting	clean the house: munditiās facere	fine	tidy up: ōrdinō
-play indoors	jump on the bed		fine	how many times do I have to tell you?: Quotiēns dīcendum est tibi?	fine	how many times do I have to tell you?: Quotiēns dīcendum est tibi?
+play indoors	jump on the bed		fine	how many times do I have to tell you?: Quotiēns dīcendum est tibi?	wrong sense first	how many times do I have to tell you?: Quotiēns dīcendum est tibi?
 play indoors	bounce		fine	bounce (a ball): resiliō	fine	bounce (a ball): resiliō
 play indoors	throw		fine	throw: jaciō	fine	throw: jaciō
 play indoors	catch		wrong sense first	catch (a hidden snag or trick): captiō	fine	catch: excipiō
@@ -1144,7 +1144,7 @@ outdoors and playground	race		fine	race: curriculum	fine	race: curriculum
 outdoors and playground	I'll race you		missing	race: curriculum	missing	race: curriculum
 outdoors and playground	win		fine	win: vincō	fine	win: vincō
 outdoors and playground	lose		fine	lose (a thing: no longer have it): āmittō	fine	lose (a thing: no longer have it): āmittō
-outdoors and playground	draw	tie	fine	draw (a picture): pingō	fine	draw (a picture): pingō
+outdoors and playground	draw	tie	fine	draw (a picture): pingō	wrong sense first	draw (a picture): pingō
 outdoors and playground	team		fine	team: turma	fine	team: turma
 outdoors and playground	on your marks		ours	ready, steady, go!: *Parātī? Currite!	ours	ready, steady, go!: *Parātī? Currite!
 outdoors and playground	ready set go		ours	ready, steady, go!: *Parātī? Currite!	ours	ready, steady, go!: *Parātī? Currite!
@@ -1187,7 +1187,7 @@ outdoors and playground	chestnut		fine	chestnut: castanea	fine	chestnut: castane
 outdoors and playground	pine cone		fine	pine cone: nux pīnea	fine	pine cone: nux pīnea
 outdoors and playground	moss		fine	moss: muscus	fine	moss: muscus
 outdoors and playground	bush		fine	bush: frutex	fine	bush: frutex
-outdoors and playground	bark	tree	fine	bark (of a dog): lātrō	fine	bark (of a dog): lātrō
+outdoors and playground	bark	tree	fine	bark (of a dog): lātrō	wrong sense first	bark (of a dog): lātrō
 outdoors and playground	root		fine	root (of a plant): rādīx	fine	root (of a plant): rādīx
 outdoors and playground	stone		fine	stone: lapis	fine	stone: lapis
 outdoors and playground	rock		fine	rock: saxum	fine	rock: saxum
@@ -1220,7 +1220,7 @@ outdoors and playground	flashlight		fine	torch (electric): īnstrūmentum micān
 outdoors and playground	torch		wrong sense first	torch (a burning brand): fax	fine	torch: īnstrūmentum micāns
 outdoors and playground	map		fine	map: tabula geōgraphica	fine	map: tabula geōgraphica
 outdoors and playground	get lost		fine	get lost: aberrō	fine	get lost: aberrō
-outdoors and playground	I'm lost		fine	I’m done for!: Periī!	fine	I’m done for!: Periī!
+outdoors and playground	I'm lost		fine	I’m done for!: Periī!	fine	I’m lost: Aberrāvī
 outdoors and playground	water gun		missing	gun: sclopētum	missing	gun: sclopētum
 outdoors and playground	hose		fine	garden hose: tubulus horticus	fine	garden hose: tubulus horticus
 outdoors and playground	sprinkler		fine	sprinkler: aspersōrium hortulānum	fine	sprinkler: aspersōrium hortulānum
@@ -1273,7 +1273,7 @@ street and car	gas station		fine	petrol station: statiō benzīnāria	fine	petro
 street and car	petrol		fine	petrol: benzīnum	fine	petrol: benzīnum
 street and car	park the car		fine	park (a car): autoraedam statuere	fine	park (a car): autoraedam statuere
 street and car	parking lot		fine	car park: ārea statīva	fine	car park: ārea statīva
-street and car	trunk	car	fine	trunk (of a tree): truncus	fine	trunk (of a tree): truncus
+street and car	trunk	car	fine	trunk (of a tree): truncus	wrong sense first	trunk (of a tree): truncus
 street and car	windshield		fine	windscreen: vitrum antiāërium	fine	windscreen: vitrum antiāërium
 street and car	windshield wipers		name wanting	windscreen: vitrum antiāërium	fine	windscreen wipers: vitritergium
 street and car	rear-view mirror		missing	mirror: speculum	missing	mirror: speculum
@@ -1348,7 +1348,7 @@ street and car	walk slowly		fine	pace (of walking): gradus	fine	pace (of walking
 street and car	road trip		missing	road: via	missing	road: via
 street and car	siren		missing	border: cōnfīnium	missing	border: cōnfīnium
 shopping	shop		fine	shop: taberna	fine	shop: taberna
-shopping	store		fine	store: condō	fine	store: condō
+shopping	store		fine	store: condō	fine	shop: taberna
 shopping	supermarket		fine	supermarket: superīnstitōrium	fine	supermarket: superīnstitōrium
 shopping	market		fine	market: mercātus	fine	market: mercātus
 shopping	go shopping		fine	go shopping: ēmptum īre	fine	go shopping: ēmptum īre
@@ -1359,7 +1359,7 @@ shopping	shopping list		ours	shopping list: *index	ours	shopping list: *index
 shopping	shopping bag		fine	bag: saccus	fine	bag: saccus
 shopping	money		fine	money: nummī	fine	money: nummī
 shopping	coin		fine	coin: nummus	fine	coin: nummus
-shopping	bill	banknote	fine	bill (what is owed): ratiō dēbitī	fine	bill (what is owed): ratiō dēbitī
+shopping	bill	banknote	fine	bill (what is owed): ratiō dēbitī	wrong sense first	bill (what is owed): ratiō dēbitī
 shopping	wallet		fine	wallet: crumēna	fine	wallet: crumēna
 shopping	buy		fine	buy: emō	fine	buy: emō
 shopping	sell		fine	sell: vēndō	fine	sell: vēndō
@@ -1368,7 +1368,7 @@ shopping	how much is it		fine	how much is it?: Quantī cōnstat?	fine	how much i
 shopping	how much does it cost		fine	how much is it?: Quantī cōnstat?	fine	how much is it?: Quantī cōnstat?
 shopping	expensive		fine	expensive: cārus	fine	expensive: cārus
 shopping	cheap		fine	cheap: vīlis	fine	cheap: vīlis
-shopping	change	money	fine	change (make or become different): mūtō	fine	change (make or become different): mūtō
+shopping	change	money	fine	change (make or become different): mūtō	wrong sense first	change (make or become different): mūtō
 shopping	cashier		fine	cashier: arcārius	fine	cashier: arcārius
 shopping	checkout		fine	till: arca	fine	till: arca
 shopping	receipt		fine	receipt: apocha	fine	receipt: apocha
@@ -1388,7 +1388,7 @@ shopping	it's a present		fine	gift: dōnum	fine	gift: dōnum
 shopping	toy store		missing	toy: lūdicrum	missing	toy: lūdicrum
 shopping	I want that		missing		missing	
 shopping	not today		missing	today (nowadays): hodiē	missing	today: hodiē
-shopping	put it in the cart		fine	give a lift: raedā tollere	fine	give a lift: raedā tollere
+shopping	put it in the cart		fine	give a lift: raedā tollere	wrong sense first	give a lift: raedā tollere
 shopping	credit card		fine	credit card: tabella tribūtāria	fine	credit card: tabella tribūtāria
 weather and seasons	weather		fine	weather: tempestās	fine	weather: tempestās
 weather and seasons	what's the weather like		fine	weather: tempestās	fine	weather: tempestās
@@ -1438,7 +1438,7 @@ weather and seasons	sunset		fine	sunset: occāsus sōlis	fine	sunset: occāsus s
 weather and seasons	spring		wrong sense first	spring (as an adjective): vernus	fine	spring: vēr
 weather and seasons	summer		fine	summer: aestās	fine	summer: aestās
 weather and seasons	autumn		fine	autumn: autumnus	fine	autumn: autumnus
-weather and seasons	fall	season	fine	fall: cadō	fine	fall: cadō
+weather and seasons	fall	season	fine	fall: cadō	wrong sense first	fall: cadō
 weather and seasons	winter		fine	winter: hiems	fine	winter: hiems
 weather and seasons	earthquake		fine	earthquake: terrae mōtus	fine	earthquake: terrae mōtus
 weather and seasons	dew		fine	dew: rōs	fine	dew: rōs
@@ -1492,9 +1492,9 @@ animals	piglet		fine	piglet: porcellus	fine	piglet: porcellus
 animals	sheep		fine	sheep: ovis	fine	sheep: ovis
 animals	lamb		wrong sense first	lamb (meat): agnīna	fine	lamb: agnus
 animals	goat		fine	goat: capra	fine	goat: capra
-animals	kid	goat	wrong sense first	kid (young goat): haedus	fine	little boy: puer parvulus
+animals	kid	goat	wrong sense first	kid (young goat): haedus	wrong sense first	little boy: puer parvulus
 animals	hen		fine	hen: gallīna	fine	hen: gallīna
-animals	chicken	bird	fine	chicken (meat): gallīnācea	fine	chicken (meat): gallīnācea
+animals	chicken	bird	fine	chicken (meat): gallīnācea	wrong sense first	chicken (meat): gallīnācea
 animals	rooster		fine	rooster: gallus	fine	rooster: gallus
 animals	cock-a-doodle-doo		fine	crow (of a rooster): canō	fine	crow (of a rooster): canō
 animals	chick		fine	chick: pullus	fine	chick: pullus
@@ -1523,7 +1523,7 @@ animals	stork		fine	stork: cicōnia	fine	stork: cicōnia
 animals	owl		fine	owl: noctua	fine	owl: noctua
 animals	eagle		fine	eagle: aquila	fine	eagle: aquila
 animals	woodpecker		fine	woodpecker: pīcus	fine	woodpecker: pīcus
-animals	swallow	bird	fine	swallow: glūtiō	fine	swallow: glūtiō
+animals	swallow	bird	fine	swallow: glūtiō	wrong sense first	swallow: glūtiō
 animals	robin		fine	robin: rubecula	fine	robin: rubecula
 animals	blackbird		fine	blackbird: merula	fine	blackbird: merula
 animals	parrot		fine	parrot: psittacus	fine	parrot: psittacus
@@ -1559,7 +1559,7 @@ animals	anthill		fine	anthill: formīcārum cavernae	fine	anthill: formīcārum 
 animals	bee		fine	bee: apis	fine	bee: apis
 animals	beehive		fine	beehive: alveus	fine	beehive: alveus
 animals	wasp		fine	wasp: vespa	fine	wasp: vespa
-animals	fly	insect	fine	fly: volō	fine	fly: volō
+animals	fly	insect	fine	fly: volō	wrong sense first	fly: volō
 animals	mosquito		fine	mosquito: culex	fine	mosquito: culex
 animals	butterfly		fine	butterfly: pāpiliō	fine	butterfly: pāpiliō
 animals	caterpillar		fine	caterpillar: ērūca	fine	caterpillar: ērūca
@@ -1577,7 +1577,7 @@ animals	cobweb		fine	cobweb: arānea	fine	cobweb: arānea
 animals	firefly		fine	glow-worm: cicindēla	fine	glow-worm: cicindēla
 animals	centipede		fine	centipede: centipeda	fine	centipede: centipeda
 animals	elephant		fine	elephant: elephantus	fine	elephant: elephantus
-animals	trunk	elephant	fine	trunk (of a tree): truncus	fine	trunk (of a tree): truncus
+animals	trunk	elephant	fine	trunk (of a tree): truncus	wrong sense first	trunk (of a tree): truncus
 animals	lion		fine	lion: leō	fine	lion: leō
 animals	tiger		fine	tiger: tigris	fine	tiger: tigris
 animals	leopard		fine	leopard: pardus	fine	leopard: pardus
@@ -1648,7 +1648,7 @@ feelings and behaviour	sulk		fine	be cross: stomachor	fine	be cross: stomachor
 feelings and behaviour	pout		missing	spout: tubus	missing	spout: tubus
 feelings and behaviour	complain		fine	complain: queror	fine	complain: queror
 feelings and behaviour	fight		fine	fight: pugnō	fine	fight: pugnō
-feelings and behaviour	stop fighting		fine	after (a time or an event): post (+ acc.)	fine	after (a time or an event): post (+ acc.)
+feelings and behaviour	stop fighting		fine	after (a time or an event): post (+ acc.)	fine	play nicely: sine rixā lūdere
 feelings and behaviour	argue		fine	quarrel: lītigō	fine	quarrel: lītigō
 feelings and behaviour	hit		wrong sense first	hit (knock against, bump): offendō	fine	hit: pulsō
 feelings and behaviour	no hitting		fine	strike (hit): pulsō	fine	hit: pulsō
@@ -1992,7 +1992,7 @@ school and learning	teach		fine	teach: doceō	fine	teach: doceō
 school and learning	write		fine	write: scrībō	fine	write: scrībō
 school and learning	spell		wrong sense first	magic: ars magica	fine	spell: scrībō
 school and learning	how do you spell it		fine	spelling: orthographia	fine	spell: scrībō
-school and learning	letter	alphabet	fine	letter (a written message sent to someone): epistula	fine	letter (a written message sent to someone): epistula
+school and learning	letter	alphabet	fine	letter (a written message sent to someone): epistula	wrong sense first	letter (a written message sent to someone): epistula
 school and learning	alphabet		fine	alphabet: elementa	fine	alphabet: elementa
 school and learning	word		fine	word: verbum	fine	word: verbum
 school and learning	sentence		fine	sentence (in grammar): sententia	fine	sentence (in grammar): sententia
@@ -2051,7 +2051,7 @@ school and learning	thick		fine	thick: crassus	fine	thick: crassus
 school and learning	thin		fine	thin: tenuis	fine	thin: tenuis
 school and learning	wide		fine	wide (measuring a lot from side to side): lātus	fine	wide (measuring a lot from side to side): lātus
 school and learning	heavy		fine	heavy: gravis	fine	heavy: gravis
-school and learning	light	weight	fine	light (brightness, as against darkness): lūx	fine	light (brightness, as against darkness): lūx
+school and learning	light	weight	fine	light (brightness, as against darkness): lūx	wrong sense first	light (brightness, as against darkness): lūx
 school and learning	hard		fine	hard (not soft): dūrus	fine	hard (not soft): dūrus
 school and learning	soft		fine	soft (to the touch): mollis	fine	soft (to the touch): mollis
 school and learning	sharp		wrong sense first	severe (of weather, pain, or hardship: harsh, hard to bear): ācer	fine	sharp: acūtus
@@ -2165,7 +2165,7 @@ family and people	give me a hug		fine	hug: amplector	fine	hug: amplector
 family and people	wedding		fine	wedding: nūptiae	fine	wedding: nūptiae
 family and people	family tree		fine	family tree: stirps	fine	family tree: stirps
 family and people	look like		fine	what does he look like?: Quā faciē est?	fine	what does he look like?: Quā faciē est?
-family and people	take after		fine	imitate: imitor	fine	imitate: imitor
+family and people	take after		fine	imitate: imitor	wrong sense first	imitate: imitor
 handling things	give		fine	give: dō	fine	give: dō
 handling things	give me		wrong sense first	share (a thing with someone): commūnicō	fine	give: dō
 handling things	take		fine	take (in the hand, for oneself): capiō	fine	take (in the hand, for oneself): capiō
@@ -2186,7 +2186,7 @@ handling things	find		fine	find: inveniō	fine	find: inveniō
 handling things	look for		fine	look for: quaerō	fine	look for: quaerō
 handling things	I can't find it		missing	able (be able to): possum	missing	able (be able to): possum
 handling things	lose	mislay	fine	lose (a thing: no longer have it): āmittō	fine	lose (a thing: no longer have it): āmittō
-handling things	hide	something	fine	hide: mē abdere	fine	hide: mē abdere
+handling things	hide	something	fine	hide: mē abdere	wrong sense first	hide: mē abdere
 handling things	open		fine	open: aperiō	fine	open: aperiō
 handling things	close		fine	close (shut): claudō	fine	close (shut): claudō
 handling things	press		fine	press: premō	fine	press: premō
@@ -2197,12 +2197,12 @@ handling things	twist		fine	twist (turn round, wind, wring): torqueō	fine	twist
 handling things	squeeze		fine	squeeze: comprimō	fine	squeeze: comprimō
 handling things	shake		fine	shake: agitō	fine	shake: agitō
 handling things	bend		fine	bend: flectō	fine	bend: flectō
-handling things	tear	rip	fine	tear (of weeping): lacrima	fine	tear (of weeping): lacrima
+handling things	tear	rip	fine	tear (of weeping): lacrima	wrong sense first	tear (of weeping): lacrima
 handling things	tie	knot	fine	tie: ligō	fine	tie: ligō
 handling things	untie		fine	untie: solvō	fine	untie: solvō
 handling things	fill		fine	fill: impleō	fine	fill: impleō
 handling things	fill up		wrong sense first	petrol tank: immissārium benzīnārium	fine	fill: impleō
-handling things	empty	verb	wrong sense first	empty: exināniō	fine	empty: inānis
+handling things	empty	verb	wrong sense first	empty: exināniō	wrong sense first	empty: inānis
 handling things	dump		fine	dump (throw down or away): abjiciō	fine	dump (throw down or away): abjiciō
 handling things	cover		fine	cover: tegumentum (tegimentum)	fine	cover: tegumentum (tegimentum)
 handling things	wrap up		fine	wrap: involvō	fine	wrap: involvō
@@ -2221,7 +2221,7 @@ handling things	tip over		fine	overturn (tip over): ēvertō	fine	overturn (tip 
 handling things	fall off		fine	fall down: dēcidō	fine	fall down: dēcidō
 handling things	get off		fine	get off: ēgredior	fine	get off: ēgredior
 handling things	get down		fine	climb down: dēscendō	fine	climb down: dēscendō
-handling things	get up there		fine	get up: surgō	fine	get up: surgō
+handling things	get up there		fine	get up: surgō	wrong sense first	get up: surgō
 handling things	get stuck		fine	stuck (caught fast): haereō	fine	stuck (caught fast): haereō
 handling things	stuck		fine	stuck (caught fast): haereō	fine	stuck (caught fast): haereō
 handling things	it's stuck		fine	stuck (caught fast): haereō	fine	stuck (caught fast): haereō
@@ -2251,7 +2251,7 @@ handling things	knock over		fine	overturn (tip over): ēvertō	fine	overturn (ti
 handling things	poke		fine	poke: fodicō	fine	poke: fodicō
 handling things	scratch	verb	fine	scratch: scabō	fine	scratch: scabō
 handling things	rub		fine	massage: fricō	fine	massage: fricō
-handling things	wind up		fine	end (bring to an end): fīnem facere	fine	end (bring to an end): fīnem facere
+handling things	wind up		fine	end (bring to an end): fīnem facere	wrong sense first	end (bring to an end): fīnem facere
 handling things	blow		fine	blow: flō	fine	blow: flō
 handling things	blow out the candles		hidden	candle: candēla	hidden	candle: candēla
 handling things	unwrap		missing	gift: dōnum	missing	gift: dōnum
@@ -2260,12 +2260,12 @@ handling things	get dressed quickly		fine	get dressed: vestiō	fine	get dressed:
 handling things	start		fine	begin: incipiō	fine	begin: incipiō
 handling things	finish		wrong sense first	end (bring to an end): fīnem facere	fine	end: fīnis
 handling things	leave		wrong sense first	leave (at one’s death, in a will): relinquō	fine	leave: relinquō
-handling things	leave it		fine	leave it to me: Ego vīderō.	fine	leave it to me: Ego vīderō.
+handling things	leave it		fine	leave it to me: Ego vīderō.	wrong sense first	leave it to me: Ego vīderō.
 handling things	come back		wrong sense first	walk back: redambulō	fine	return: redeō
 handling things	go back		wrong sense first	withdraw: recēdō	fine	return: redeō
 handling things	come with me		fine	follow (go or come after): sequor	fine	follow: sequor
 handling things	stay		fine	remain (stay, not leave): maneō	fine	remain (stay, not leave): maneō
-handling things	catch up		fine	make up for lost time: cessāta tempora corrigere	fine	make up for lost time: cessāta tempora corrigere
+handling things	catch up		fine	make up for lost time: cessāta tempora corrigere	wrong sense first	make up for lost time: cessāta tempora corrigere
 handling things	follow		wrong sense first	follow (advice, a rule, an example): sequor	fine	follow: sequor
 handling things	chase		fine	chase: persequor	fine	chase: persequor
 handling things	line up		fine	queue (a line of people waiting): agmen	fine	queue (a line of people waiting): agmen

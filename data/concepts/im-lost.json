@@ -1,0 +1,54 @@
+{
+  "id": "im-lost",
+  "english": "I’m lost",
+  "pos": "phrase",
+  "also": [
+    "we’re lost",
+    "I’ve lost my way",
+    "I don’t know where I am",
+    "I can’t find my way"
+  ],
+  "domain": "sermo",
+  "terms": [
+    {
+      "latin": "Aberrāvī.",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "I’ve lost my way, I’m lost",
+      "evidence": [
+        "Plaut. Men. 31: <span lang=\"la\">puer aberrāvit inter hominēs ā patre</span>"
+      ],
+      "comment": "The verb of the lost boy in Plautus, who strayed from his father in the crowd at the games. Of more than one, <span lang=\"la\">aberrāvimus</span>."
+    },
+    {
+      "latin": "Ubi sim nesciō.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "I don’t know where I am",
+      "evidence": [
+        "Ter. Heaut. 308: <span lang=\"la\">prae gaudiō … ubi sim nesciō</span>"
+      ],
+      "comment": "In Terence of a young man beside himself with joy; the words serve for the plain sense as well."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Aberrāvī ā patre: nesciō ubi sit.",
+      "english": "I’ve lost my dad: I don’t know where he is.",
+      "source": "composed"
+    }
+  ],
+  "related": [
+    "get-lost",
+    "where-is",
+    "lose-something"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/aberro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: aberro</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

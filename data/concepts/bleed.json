@@ -1,0 +1,53 @@
+{
+  "id": "bleed",
+  "english": "bleed",
+  "pos": "verb",
+  "also": [
+    "bleeding",
+    "it’s bleeding",
+    "you’re bleeding"
+  ],
+  "domain": "corpus",
+  "terms": [
+    {
+      "latin": "sanguis fluit (ē vulnere)",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "it bleeds, blood runs (from the cut)",
+      "evidence": [
+        "Lewis &amp; Short s.v. <span lang=\"la\">sanguis</span>"
+      ],
+      "comment": "Latin makes the blood the subject: <span lang=\"la\">sanguis mihi ē digitō fluit</span>, my finger is bleeding."
+    },
+    {
+      "latin": "sanguinō, sanguināre",
+      "status": "alternative",
+      "period": "post-classical",
+      "gloss": "be bloody, run with blood",
+      "evidence": [
+        "Quint. Decl. 10.8 (Lewis &amp; Short)"
+      ],
+      "comment": "Post-Augustan and very rare (Lewis &amp; Short)."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Sanguis tibi ē genū fluit.",
+      "english": "Your knee is bleeding.",
+      "source": "composed"
+    }
+  ],
+  "related": [
+    "blood",
+    "wound"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/sanguis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sanguis</a>",
+    "<a href=\"https://logeion.uchicago.edu/sanguino\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sanguino</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

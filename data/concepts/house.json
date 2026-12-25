@@ -2,13 +2,6 @@
   "id": "house",
   "english": "house",
   "pos": "noun",
-  "also": [
-    "home",
-    "at home",
-    "go home",
-    "home (direction)",
-    "from home"
-  ],
   "also_under": [
     "sermo"
   ],
@@ -40,27 +33,6 @@
         "Traupman 330"
       ],
       "comment": "In the singular a temple; in the plural a dwelling house, thought of as its rooms. Commoner than <span lang=\"la\">domus</span> in comedy, but not the word for “home”."
-    },
-    {
-      "latin": "domum",
-      "status": "alternative",
-      "period": "classical",
-      "gloss": "home (to one’s home)",
-      "grammar": "accusative of motion, without a preposition",
-      "evidence": [
-        "Traupman 328"
-      ],
-      "comment": "<span lang=\"la\">Domum īre</span>, to go home; <span lang=\"la\">domī</span>, at home (locative); <span lang=\"la\">domō</span>, from home. No preposition is used with any of them."
-    },
-    {
-      "latin": "domō",
-      "status": "alternative",
-      "period": "classical",
-      "gloss": "from home",
-      "grammar": "ablative of separation, without a preposition",
-      "evidence": [
-        "Traupman 328"
-      ]
     }
   ],
   "phrases": [
@@ -87,7 +59,8 @@
     "roof",
     "door",
     "window",
-    "wall"
+    "wall",
+    "home"
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/domus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: domus</a>",
@@ -101,7 +74,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-12-03",
-    "by": "Jack"
+    "date": "2026-12-25",
+    "by": "Claude"
   }
 }

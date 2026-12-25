@@ -5,11 +5,21 @@
   "domain": "natura",
   "terms": [
     {
-      "latin": "clāmō, clāmāre, clāmāvī, clāmātum",
+      "latin": "tetrinniō, tetrinnīre",
       "status": "recommended",
+      "period": "late",
+      "gloss": "quack (of ducks)",
+      "evidence": [
+        "Traupman 142, 307"
+      ],
+      "comment": "Attested only in the late <span lang=\"la\">Carmen dē Philomēlā</span>, a poem on the cries of birds and animals."
+    },
+    {
+      "latin": "clāmō, clāmāre, clāmāvī, clāmātum",
+      "status": "alternative",
       "period": "classical",
       "gloss": "cry, call (of a bird)",
-      "comment": "For geese, owls, and ducks, a plain verb such as <span lang=\"la\">clāmāre</span> or <span lang=\"la\">strīdēre</span> (Traupman 142) does the job. Lewis &amp; Short cites <span lang=\"la\">clāmāre</span> of geese (Cic. Rosc. Am. 57) and of the cicada (Phaedr. 3.16.7), but of no duck: here it is the general verb for a cry."
+      "comment": "The general verb for a cry. Lewis &amp; Short cites it of geese (Cic. Rosc. Am. 57) and of the cicada (Phaedr. 3.16.7), but of no duck."
     },
     {
       "latin": "strīdeō, strīdēre, strīdī",
@@ -18,15 +28,6 @@
       "gloss": "make a shrill cry, screech",
       "evidence": [
         "Traupman 142"
-      ]
-    },
-    {
-      "latin": "tetrinniō, tetrinnīre",
-      "status": "avoid",
-      "period": "late",
-      "comment": "Traupman’s; attested only in the late <span lang=\"la\">Carmen dē Philomēlā</span>.",
-      "evidence": [
-        "Traupman 307"
       ]
     }
   ],
@@ -38,7 +39,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-26",
+    "date": "2026-12-25",
     "by": "Claude"
   },
   "phrases": [

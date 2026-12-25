@@ -1,0 +1,52 @@
+{
+  "id": "at-night",
+  "english": "at night",
+  "pos": "adverb",
+  "also": [
+    "by night",
+    "in the night"
+  ],
+  "domain": "tempus",
+  "terms": [
+    {
+      "latin": "noctū",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "at night, by night",
+      "grammar": "adverb",
+      "evidence": [
+        "Cic. Tusc. 4.44: <span lang=\"la\">Noctū ambulābat in pūblicō Themistoclēs, quod somnum capere nōn posset</span>"
+      ],
+      "comment": "The opposite of <span lang=\"la\">interdiū</span>, by day."
+    },
+    {
+      "latin": "nocte",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "by night, at night",
+      "evidence": [
+        "Lewis &amp; Short s.v. <span lang=\"la\">nox</span>"
+      ],
+      "comment": "The ablative of <span lang=\"la\">nox</span>; late at night is <span lang=\"la\">multā nocte</span>."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Noctū ambulābat in pūblicō Themistoclēs, quod somnum capere nōn posset",
+      "english": "Themistocles used to walk about the streets at night, because he could not sleep",
+      "source": "Cic. Tusc. 4.44"
+    }
+  ],
+  "related": [
+    "night",
+    "day"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/nox\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: nox</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

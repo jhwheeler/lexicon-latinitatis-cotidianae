@@ -25,7 +25,7 @@ FABULAE = ('<span lang="la">Theodōrus et pater: Fābulae Latīnae ad vītam cot
            'Examples marked “Fābula” quote those texts word for word.')
 COMPOSED = 'The example sentences marked “composed” are ours.'
 FAB = {'II': 'Fābula II, <span lang="la">Sintra: castellum et puteus</span>', 'III': 'Fābula III, <span lang="la">Apud avum et aviam</span>',
-       'VI': 'Fābula VI, <span lang="la">Reditus: per Alpēs domum</span>', 'VII': 'Fābula VII, <span lang="la">Diēs ūnus Osoitsae</span>'}
+       'VI': 'Fābula VI, <span lang="la">Reditus: per Alpēs domum</span>', 'VII': 'Fābula VII, <span lang="la">Diēs ūnus</span>'}
 REVIEW = {'status': 'draft', 'date': '2026-11-09', 'by': 'Claude'}
 
 

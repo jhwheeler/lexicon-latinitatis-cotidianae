@@ -3,7 +3,7 @@
 
 Every example cited as "(Libellus N, Title)", in a grouped entry or as the source of a concept
 record's example, must still occur in that libellus,
-whose @title must be Title, and every example cited as "(Culīna Theodōrī)" must
+whose @title must be Title (the title may be cited without its last word), and every example cited as "(Culīna Theodōrī)" must
 occur in the cookbook. The readers live
 in the private latinitas repository, so this check is not part of the test suite;
 run it whenever the readers change:
@@ -33,6 +33,12 @@ CITE = re.compile(r'\(([^()]*?)Libellus ([IVX]+)\b([^()]*)\)')
 FORMAL = re.compile(r'Libellus ([IVX]+), <span lang="la">([^<]*)</span>\)$')
 COOK = re.compile(r'\([^()]*Culīna Theodōrī[^()]*\)')
 LATIN = re.compile(r'<(strong|em|span) lang="la">(.*?)</\1>')
+
+
+def titled(cited, title):
+    """Whether a label names its reader: by the whole title, or without its last word, which is left
+    out where it is the name of a private place (AGENTS.md, "Nothing private on the site")."""
+    return cited == title or cited == title.rsplit(' ', 1)[0]
 
 
 def norm(s):
@@ -112,7 +118,7 @@ def main():
                         body, gloss, back, title = readers[n]
                         formal = FORMAL.search(m.group(0))
                         label = f'Libellus {m.group(2)}'
-                        if formal and formal.group(2) != title:
+                        if formal and not titled(formal.group(2), title):
                             missing.append(f'WRONG TITLE for {label}: {entry["id"]}: “{formal.group(2)}” should be “{title}”')
                         if found(quote, body):
                             continue
@@ -141,7 +147,7 @@ def main():
             total += 1
             body, gloss, back, title = readers[ROMAN[m.group(1)]]
             label = f'Libellus {m.group(1)}'
-            if m.group(2) != title:
+            if not titled(m.group(2), title):
                 missing.append(f'WRONG TITLE for {label}: c/{record["id"]}: “{m.group(2)}” should be “{title}”')
             if not found(quote, body):
                 where = 'gloss' if found(quote, gloss) else 'back matter' if found(quote, back) else None

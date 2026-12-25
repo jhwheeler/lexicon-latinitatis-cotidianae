@@ -117,7 +117,7 @@ Searched: `src/fabula-*.txt` and `src/coquina-theodori.txt` in the Latinitas che
 | `fabula-04-dies-gratulationis.txt` | 242 | prōmptīs | promptīs |
 | `fabula-06-reditus.txt` | 69 | prōmptum | promptum |
 | `fabula-06-reditus.txt` | 120 | prōmptōs | promptōs |
-| `fabula-07-osoitsa.txt` | 20 | prōmptōs | promptōs |
+| `fabula-07` | 20 | prōmptōs | promptōs |
 | `coquina-theodori.txt` | 407 | viscera | vīscera |
 
 All ten *prōmpt-* are participles of *prōmō*, so they depend on the extension of the ruling to the participle. Lines 96, 176, and 242 are the three quoted in the lexicon (wardrobe, freezer, set-the-table). Outside the readers, the loci collection still has *Dēterge faciem sūdāriolō* (`loci-corderius.md`, line 278).

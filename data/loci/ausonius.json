@@ -1,33 +1,17 @@
 {
  "slug": "ausonius",
- "title": "Locī ex Ausoniō — tōtīus diēī negōtium",
+ "title": "Ephēmeris et alia carmina — a day in verse, a family, and a river",
  "rows": 99,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin. Cite as \"(Ephem. II 5–6)\", \"(Mos. 53–54)\": work, poem (where the work has several), verse. The works are *Ephēmeris* (Ephem.), *Dē hērēdiolō* (Hered.), *Epigrammata* (Epigr.), *Parentālia* (Parent.), *Commemorātiō professōrum Burdigalēnsium* (Prof.), *Protrepticus ad nepōtem* (Protr.), *Genethliacon ad Ausonium nepōtem* (Geneth.), *Lūdus septem sapientum* (Sept. Sap.), *Technopaegnion* (Techn.), *Eclogae* (Ecl.), and *Mosella* (Mos.)."
-  },
-  {
-   "type": "prose",
-   "md": "**Why Ausonius.** Decimus Magnus Ausonius of Bordeaux (about 310 to 394) taught grammar and rhetoric for thirty years, was tutor to the future emperor Gratian, and ended as consul. He is the one Latin poet who set out to write down an ordinary day: the *Ephēmeris*, \"the business of a whole day\", wakes a lazy servant, asks for shoes and water, prays, sends a boy round to the neighbours with invitations, sends the cook to taste the broth, dictates to a quick secretary, and at night orders the bad dreams out of the room. He wrote a poem for each of his dead relations and each teacher of his town, and among the laments stand short, warm portraits of grandparents, aunts, uncles, and schoolmasters. To his grandson he wrote not to be afraid of school. The *Eclogae* put the days of the week, the lengths of the months, and the seasons into lines a child can learn, and the *Mosella* looks at a river: the pebbles, the fish, the reflections, and the boys playing on the water."
-  },
-  {
-   "type": "prose",
-   "md": "**The metre** is named in the heading of each section. It decides the doubtful quantities, and Ausonius, like other poets of the Empire, shortens a final *o* that earlier poets kept long: *Parmenŏ, quaesŏ, experiundŏ, sermŏ, formīdŏ, distīnctiŏ*. Such a vowel is written with a breve here, and the note says so. Whole hexameters were checked by a scanning program, and the other lines were scanned foot by foot; only two lines of the *Lūdus* give trouble: Sept. Sap. 131 scans with a hiatus at the caesura (*sedendō, oculī*), and 133 is a syllable short as the edition prints it."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every phrase was compared mechanically with the text of H. G. Evelyn White (Loeb Classical Library, 1919–21), in the files made from the Perseus Digital Library: the Tesserae files (`ausonius.*.tess`) for most works, and the Perseus files themselves for the *Professōrēs*, the *Protrepticus*, and the *Genethliacon*, where the Tesserae files give no verse numbers or lack the poem. These are two copies of one edition, not two witnesses, so every row carries *(ūnus fōns)*. Poems and verses are numbered as in that edition; the numbers of other editions differ. The edition's spellings are kept (*set, locuntur, inbuit, inperiīs, inplent, dēlīnītūra, ballēna*); *u* is normalised to *v* and consonantal *i* to *j*, and macrons are added. Mos. 206–207 are cited with the numbers of that file, which prints two verses as its verse 206."
-  },
-  {
-   "type": "prose",
-   "md": "A word marked as late, or as found in Ausonius only, is so marked after Lewis & Short. ✓ = natural to say to or with a small child."
+   "md": "Ausonius of Bordeaux (about 310–394) set out to write down an ordinary day in verse, from waking a lazy servant to sending the bad dreams away at night. He also wrote portraits of his relations and teachers, encouragement for a grandson afraid of school, verses on the days and months, and a poem on the river Moselle. The text and its spelling are those of H. G. Evelyn White’s Loeb edition (1919–21); every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*, and a final *o* that the verse makes short is printed *ŏ*. These lines could be checked against a single transcription of the text only."
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Māne: puer excitandus (Ephēmeris I; strophae Sapphicae)"
+   "text": "Māne: puer excitandus — morning: waking the servant boy, in Sapphic stanzas (Ephēmeris I; strophae Sapphicae)"
   },
   {
    "type": "loci",
@@ -53,7 +37,7 @@
       "Ephem.",
       "I 1–2",
       "Māne jam clārum reserat fenestrās, jam strepit nīdīs vigilāx hirundō",
-      "\"bright morning is already opening the windows, already the wakeful swallow is noisy in her nest\" — drawing the curtains (ūnus fōns)",
+      "\"bright morning is already opening the windows, already the wakeful swallow is noisy in her nest\" — drawing the curtains",
       "✓"
      ],
      "occ": [
@@ -69,7 +53,7 @@
       "Ephem.",
       "I 5–6",
       "dormiunt glīrēs hiemem perennem, sed cibō parcunt",
-      "\"dormice sleep the whole winter long, but they go easy on food\" — to someone who likes both bed and breakfast (ūnus fōns)",
+      "\"dormice sleep the whole winter long, but they go easy on food\" — to someone who likes both bed and breakfast",
       "✓"
      ],
      "occ": [
@@ -85,7 +69,7 @@
       "Ephem.",
       "I 17",
       "surge, nūgātor",
-      "\"up you get, you joker\" — pulling off the blanket (ūnus fōns)",
+      "\"up you get, you joker\" — pulling off the blanket",
       "✓"
      ],
      "occ": [
@@ -101,7 +85,7 @@
       "Ephem.",
       "I 19–20",
       "rape membra mollī, Parmenŏ, lectō",
-      "\"tear your limbs, Parmeno, away from the soft bed\" — the second call in the morning (*Parmenŏ*: the metre shortens the *o*) (ūnus fōns)",
+      "\"tear your limbs, Parmeno, away from the soft bed\" — the second call in the morning (*Parmenŏ*: the metre shortens the *o*)",
       "✓"
      ],
      "occ": [
@@ -114,7 +98,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Lavārī, vestīrī, exīre (Ephēmeris II et IV; versūs iambicī)"
+   "text": "Lavārī, vestīrī, exīre — washing, dressing, and going out, in iambics (Ephēmeris II et IV; versūs iambicī)"
   },
   {
    "type": "loci",
@@ -140,7 +124,7 @@
       "Ephem.",
       "II 1–2",
       "puer, eja, surge et calceōs et linteam dā sindonem",
-      "\"come on, boy, get up, and give me my shoes and my linen wrap\" — dressing in the morning (*sindōn*: a Greek word of the Empire, first in Martial) (ūnus fōns)",
+      "\"come on, boy, get up, and give me my shoes and my linen wrap\" — dressing in the morning (*sindōn*: a Greek word of the Empire, first in Martial)",
       "✓"
      ],
      "occ": [
@@ -156,7 +140,7 @@
       "Ephem.",
       "II 3–4",
       "dā, quidquid est, amictuī quod jam parāstī, ut prōdeam",
-      "\"give me whatever you have got ready for me to put on, so that I can go out\" — clothes laid out the evening before (ūnus fōns)",
+      "\"give me whatever you have got ready for me to put on, so that I can go out\" — clothes laid out the evening before",
       "✓"
      ],
      "occ": [
@@ -171,7 +155,7 @@
       "Ephem.",
       "II 5–6",
       "dā rōre fontānō abluam manūs et ōs et lūmina",
-      "\"let me wash my hands and face and eyes with fresh spring water\" — at the basin (ūnus fōns)",
+      "\"let me wash my hands and face and eyes with fresh spring water\" — at the basin",
       "✓"
      ],
      "occ": [
@@ -187,7 +171,7 @@
       "Ephem.",
       "IV 5–6",
       "dīcendum amīcīs est havē valēque, quod fit mūtuum",
-      "\"I must say good morning and goodbye to my friends, and they do the same to me\" — going out, or stopping at every door on the way (ūnus fōns)",
+      "\"I must say good morning and goodbye to my friends, and they do the same to me\" — going out, or stopping at every door on the way",
       "✓"
      ],
      "occ": [
@@ -203,7 +187,7 @@
       "Ephem.",
       "IV 4",
       "habitum forēnsem dā, puer",
-      "\"boy, give me my outdoor clothes\" — changing out of house clothes (ūnus fōns)",
+      "\"boy, give me my outdoor clothes\" — changing out of house clothes",
       "✓"
      ],
      "occ": [
@@ -217,7 +201,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Precēs mātūtīnae (Ephēmeris II, III, et IV; iambī et hexametrī)"
+   "text": "Precēs mātūtīnae — morning prayers, in iambics and hexameters (Ephēmeris II, III, et IV; iambī et hexametrī)"
   },
   {
    "type": "loci",
@@ -243,7 +227,7 @@
       "Ephem.",
       "II 15",
       "Deus precandus est mihi",
-      "\"I must pray to God\" — before the day begins (ūnus fōns)",
+      "\"I must pray to God\" — before the day begins",
       "✓"
      ],
      "occ": [
@@ -259,7 +243,7 @@
       "Ephem.",
       "II 19",
       "et ecce jam vōta ōrdior",
-      "\"and look, now I am beginning my prayers\" — asking for quiet (ūnus fōns)",
+      "\"and look, now I am beginning my prayers\" — asking for quiet",
       "✓"
      ],
      "occ": [
@@ -274,7 +258,7 @@
       "Ephem.",
       "III 58",
       "dā, pater, haec nostrō fierī rata vōta precātū",
-      "\"grant, Father, that by our praying these wishes may come true\" — the end of any prayer (ūnus fōns)",
+      "\"grant, Father, that by our praying these wishes may come true\" — the end of any prayer",
       "✓"
      ],
      "occ": [
@@ -289,7 +273,7 @@
       "Ephem.",
       "III 59–60",
       "nīl metuam cupiamque nihil: satis hoc rear esse, quod satis est",
-      "\"may I fear nothing and want nothing; may I think that enough which is enough\" — a prayer for contentment (ūnus fōns)",
+      "\"may I fear nothing and want nothing; may I think that enough which is enough\" — a prayer for contentment",
       ""
      ],
      "occ": [
@@ -305,7 +289,7 @@
       "Ephem.",
       "III 61–62",
       "nōn faciam cuiquam, quae tempore eōdem nōlim facta mihī",
-      "\"may I not do to anyone what at the same moment I would not want done to me\" — the golden rule, after a quarrel over a toy (*mihī* with a long last syllable in this verse) (ūnus fōns)",
+      "\"may I not do to anyone what at the same moment I would not want done to me\" — the golden rule, after a quarrel over a toy (*mihī* with a long last syllable in this verse)",
       "✓"
      ],
      "occ": [
@@ -321,7 +305,7 @@
       "Ephem.",
       "III 66",
       "sim tenuī vīctū atque habitū, sim cārus amīcīs",
-      "\"may I live on plain food in plain clothes; may I be dear to my friends\" — a wish for a birthday or a new year (ūnus fōns)",
+      "\"may I live on plain food in plain clothes; may I be dear to my friends\" — a wish for a birthday or a new year",
       "✓"
      ],
      "occ": [
@@ -337,7 +321,7 @@
       "Ephem.",
       "III 71",
       "pāce fruar, sēcūrus agam",
-      "\"may I enjoy peace, may I live without worry\" — a short morning wish (ūnus fōns)",
+      "\"may I enjoy peace, may I live without worry\" — a short morning wish",
       "✓"
      ],
      "occ": [
@@ -351,7 +335,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Amīcī ad prandium vocantur (Ephēmeris V; senāriī)"
+   "text": "Amīcī ad prandium vocantur — friends invited to lunch, in iambics (Ephēmeris V; senāriī)"
   },
   {
    "type": "loci",
@@ -377,7 +361,7 @@
       "Ephem.",
       "V 3",
       "properē per aedēs curre vīcīnās, puer",
-      "\"run quickly round to the houses next door, boy\" — sending a child with a message (ūnus fōns)",
+      "\"run quickly round to the houses next door, boy\" — sending a child with a message",
       "✓"
      ],
      "occ": [
@@ -393,7 +377,7 @@
       "Ephem.",
       "V 4",
       "scīs ipse, quī sint: jamque dum loquor, redī",
-      "\"you know yourself who they are; and be back before I finish talking\" — sending someone on an errand (ūnus fōns)",
+      "\"you know yourself who they are; and be back before I finish talking\" — sending someone on an errand",
       "✓"
      ],
      "occ": [
@@ -407,7 +391,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "In culīnā (Ephēmeris VI; elegīa)"
+   "text": "In culīnā — in the kitchen, in elegiacs (Ephēmeris VI; elegīa)"
   },
   {
    "type": "loci",
@@ -433,7 +417,7 @@
       "Ephem.",
       "VI 1",
       "Sōsia, prandendum est",
-      "\"Sosia, it is time for lunch\" — calling the cook, or anyone, to the kitchen (ūnus fōns)",
+      "\"Sosia, it is time for lunch\" — calling the cook, or anyone, to the kitchen",
       "✓"
      ],
      "occ": [
@@ -448,7 +432,7 @@
       "Ephem.",
       "VI 3–4",
       "an vegetō madeant condīta opsōnia gustū (fallere namque solent), experiundŏ probā",
-      "\"test by trying whether the seasoned dishes are juicy and taste lively, for they often deceive\" — tasting before serving (*experiundŏ* has a short *o* in this verse) (ūnus fōns)",
+      "\"test by trying whether the seasoned dishes are juicy and taste lively, for they often deceive\" — tasting before serving (*experiundŏ* has a short *o* in this verse)",
       "✓"
      ],
      "occ": [
@@ -463,7 +447,7 @@
       "Ephem.",
       "VI 5",
       "concute ferventēs palmīs volventibus ōllās",
-      "\"shake the bubbling pots, turning them with your palms\" — cooking together, with care for hot handles (ūnus fōns)",
+      "\"shake the bubbling pots, turning them with your palms\" — cooking together, with care for hot handles",
       "✓"
      ],
      "occ": [
@@ -478,7 +462,7 @@
       "Ephem.",
       "VI 6",
       "tingue celer digitōs jūre calente tuōs",
-      "\"quick, dip your fingers in the warm broth\" — tasting from the pan (ūnus fōns)",
+      "\"quick, dip your fingers in the warm broth\" — tasting from the pan",
       "✓"
      ],
      "occ": [
@@ -492,7 +476,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Verba et dictāta (Ephēmeris VII; iambī)"
+   "text": "Verba et dictāta — words and dictation, in iambics (Ephēmeris VII; iambī)"
   },
   {
    "type": "loci",
@@ -518,7 +502,7 @@
       "Ephem.",
       "VII 21",
       "tū mē loquentem praevenīs",
-      "\"you get ahead of me while I am still talking\" — when someone finishes your sentence (ūnus fōns)",
+      "\"you get ahead of me while I am still talking\" — when someone finishes your sentence",
       "✓"
      ],
      "occ": [
@@ -533,7 +517,7 @@
       "Ephem.",
       "VII 22–24",
       "quis, quaesŏ, quis mē prōdidit? quis ista jam dīxit tibi, quae cōgitābam dīcere?",
-      "\"who, I ask you, who gave me away? who has already told you what I was thinking of saying?\" — when a child guesses the surprise (*quaesŏ* has a short *o* in this verse) (ūnus fōns)",
+      "\"who, I ask you, who gave me away? who has already told you what I was thinking of saying?\" — when a child guesses the surprise (*quaesŏ* has a short *o* in this verse)",
       "✓"
      ],
      "occ": [
@@ -546,7 +530,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Somnus et somnia (Ephēmeris VIII, Eclogae III; hexametrī)"
+   "text": "Somnus et somnia — sleep and dreams, in hexameters (Ephēmeris VIII, Eclogae III; hexametrī)"
   },
   {
    "type": "loci",
@@ -572,7 +556,7 @@
       "Ephem.",
       "VIII 34",
       "īte per oblīcōs caelī, mala somnia, mundōs",
-      "\"go away, bad dreams, through the slanting regions of the sky\" — after a nightmare, or before sleep to keep one off (ūnus fōns)",
+      "\"go away, bad dreams, through the slanting regions of the sky\" — after a nightmare, or before sleep to keep one off",
       "✓"
      ],
      "occ": [
@@ -587,7 +571,7 @@
       "Ephem.",
       "VIII 38",
       "mē sinite ignāvās placidum trādūcere noctēs",
-      "\"let me pass lazy nights in peace\" — at lights out (ūnus fōns)",
+      "\"let me pass lazy nights in peace\" — at lights out",
       "✓"
      ],
      "occ": [
@@ -602,7 +586,7 @@
       "Ephem.",
       "VIII 39",
       "dum redeat roseō mihi Lūcifer aureus ortū",
-      "\"until the golden morning star comes back to me with its rosy rising\" — sleep until dawn (ūnus fōns)",
+      "\"until the golden morning star comes back to me with its rosy rising\" — sleep until dawn",
       "✓"
      ],
      "occ": [
@@ -618,7 +602,7 @@
       "Ephem.",
       "VIII 31",
       "satis est bene, sī metus absit",
-      "\"things are well enough if fear stays away\" — comfort in the dark (ūnus fōns)",
+      "\"things are well enough if fear stays away\" — comfort in the dark",
       "✓"
      ],
      "occ": [
@@ -634,7 +618,7 @@
       "Ecl.",
       "III 14–15",
       "nōn prius in dulcem dēclīnāns lūmina somnum, omnia quam longī reputāverit ācta diēī",
-      "\"not letting his eyes sink into sweet sleep before he has gone over everything done in the long day\" — looking back over the day at bedtime (ūnus fōns)",
+      "\"not letting his eyes sink into sweet sleep before he has gone over everything done in the long day\" — looking back over the day at bedtime",
       ""
      ],
      "occ": [
@@ -650,7 +634,7 @@
       "Ecl.",
       "III 16",
       "quae praetergressus, quid gestum in tempore, quid nōn?",
-      "\"what did I pass over, what was done in good time, and what was not?\" — three questions for the end of the day (ūnus fōns)",
+      "\"what did I pass over, what was done in good time, and what was not?\" — three questions for the end of the day",
       "✓"
      ],
      "occ": [
@@ -664,7 +648,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Domus et rūs parvum (Dē hērēdiolō; elegīa)"
+   "text": "Domus et rūs parvum — the house and a small farm, in elegiacs (Dē hērēdiolō; elegīa)"
   },
   {
    "type": "loci",
@@ -690,7 +674,7 @@
       "Hered.",
       "1–2",
       "salvē, hērēdiolum, majōrum rēgna meōrum, quod proavus, quod avus, quod pater excoluit",
-      "\"hello, little estate, kingdom of my ancestors, which my great-grandfather, my grandfather, and my father looked after\" — coming home to a family house or garden (*hērēdiolum*: first in Columella) (ūnus fōns)",
+      "\"hello, little estate, kingdom of my ancestors, which my great-grandfather, my grandfather, and my father looked after\" — coming home to a family house or garden (*hērēdiolum*: first in Columella)",
       "✓"
      ],
      "occ": [
@@ -706,7 +690,7 @@
       "Hered.",
       "15",
       "cui nūllus fīnis cupiendī, est nūllus habendī",
-      "\"whoever sets no limit to wanting has no limit to getting\" — in the toy shop (ūnus fōns)",
+      "\"whoever sets no limit to wanting has no limit to getting\" — in the toy shop",
       "✓"
      ],
      "occ": [
@@ -722,7 +706,7 @@
       "Hered.",
       "25",
       "fōns propter puteusque brevis, tum pūrus et amnis",
-      "\"a spring close by, a small well, and a clean river besides\" — describing a good place to live or to camp (ūnus fōns)",
+      "\"a spring close by, a small well, and a clean river besides\" — describing a good place to live or to camp",
       "✓"
      ],
      "occ": [
@@ -737,7 +721,7 @@
       "Hered.",
       "29–30",
       "haec mihi nec procul urbe sita est, nec prōrsus ad urbem, nē patiar turbās utque bonīs potiar",
-      "\"this place of mine lies neither far from the city nor right beside it, so that I need not put up with crowds and can enjoy the good things\" — the case for a village near a town (ūnus fōns)",
+      "\"this place of mine lies neither far from the city nor right beside it, so that I need not put up with crowds and can enjoy the good things\" — the case for a village near a town",
       ""
      ],
      "occ": [
@@ -751,7 +735,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Conjugēs et parentēs (Epigrammata, Parentālia; elegīa)"
+   "text": "Conjugēs et parentēs — husbands and wives, parents, and relations, in elegiacs (Epigrammata, Parentālia; elegīa)"
   },
   {
    "type": "loci",
@@ -777,7 +761,7 @@
       "Epigr.",
       "XL 1–2",
       "uxor, vīvāmus quod vīximus, et teneāmus nōmina, quae prīmō sūmpsimus in thalamō",
-      "\"wife, let us go on living as we have lived, and let us keep the names we took in our first bedroom\" — a wedding anniversary; the pet names stay (ūnus fōns)",
+      "\"wife, let us go on living as we have lived, and let us keep the names we took in our first bedroom\" — a wedding anniversary; the pet names stay",
       ""
      ],
      "occ": [
@@ -792,7 +776,7 @@
       "Epigr.",
       "XL 4",
       "quīn tibi sim juvenis tūque puella mihi",
-      "\"no, let me be your young man, and you my girl\" — to a wife of many years (ūnus fōns)",
+      "\"no, let me be your young man, and you my girl\" — to a wife of many years",
       ""
      ],
      "occ": [
@@ -807,7 +791,7 @@
       "Epigr.",
       "XL 8",
       "scīre aevī meritum, nōn numerāre decet",
-      "\"one should know the worth of the years, not count them\" — on any birthday after thirty (ūnus fōns)",
+      "\"one should know the worth of the years, not count them\" — on any birthday after thirty",
       ""
      ],
      "occ": [
@@ -823,7 +807,7 @@
       "Parent.",
       "II 6",
       "et gravitās cōmis laetaque sērietās",
-      "\"and a friendly dignity, and a cheerful seriousness\" — the poet's mother, and any good mother (*sērietās*: late; Cicero has *gravitās*) (ūnus fōns)",
+      "\"and a friendly dignity, and a cheerful seriousness\" — the poet's mother, and any good mother (*sērietās*: late; Cicero has *gravitās*)",
       ""
      ],
      "occ": [
@@ -839,7 +823,7 @@
       "Parent.",
       "V 10",
       "blanda sub austērīs inbuit inperiīs",
-      "\"gentle beneath her stern orders, she gave me my first training\" — of a strict and loving grandmother (ūnus fōns)",
+      "\"gentle beneath her stern orders, she gave me my first training\" — of a strict and loving grandmother",
       ""
      ],
      "occ": [
@@ -855,7 +839,7 @@
       "Parent.",
       "VI 11",
       "quia utī māter monitīs et amōre fovēbās",
-      "\"because like a mother you cherished me with advice and love\" — thanks to an aunt, a grandmother, or a nurse (ūnus fōns)",
+      "\"because like a mother you cherished me with advice and love\" — thanks to an aunt, a grandmother, or a nurse",
       ""
      ],
      "occ": [
@@ -870,7 +854,7 @@
       "Parent.",
       "XVIII 1–2",
       "quī joca laetitiamque colis, quī trīstia damnās nec metuis quemquam nec metuendus agis",
-      "\"you who love jokes and gladness, who have no time for gloom, and neither fear anyone nor live so as to be feared\" — a toast to a cheerful friend (ūnus fōns)",
+      "\"you who love jokes and gladness, who have no time for gloom, and neither fear anyone nor live so as to be feared\" — a toast to a cheerful friend",
       "✓"
      ],
      "occ": [
@@ -886,7 +870,7 @@
       "Parent.",
       "X 3",
       "murmura quem prīmīs meditantem absolvere verbīs",
-      "\"him, as he practised letting his murmurs out in first words\" — a baby beginning to talk (from a lament, but the picture stands by itself) (ūnus fōns)",
+      "\"him, as he practised letting his murmurs out in first words\" — a baby beginning to talk (from a lament, but the picture stands by itself)",
       "✓"
      ],
      "occ": [
@@ -900,7 +884,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Magistrī et sodālēs (Professōrēs; strophae Sapphicae, dactylī, senāriī, elegīa)"
+   "text": "Magistrī et sodālēs — teachers and companions, in several metres (Professōrēs; strophae Sapphicae, dactylī, senāriī, elegīa)"
   },
   {
    "type": "loci",
@@ -926,7 +910,7 @@
       "Prof.",
       "VIII 5",
       "sēdulum cūnctīs studium docendī",
-      "\"all of them were hard-working and keen to teach\" — thanks to a school at the end of the year (ūnus fōns)",
+      "\"all of them were hard-working and keen to teach\" — thanks to a school at the end of the year",
       ""
      ],
      "occ": [
@@ -941,7 +925,7 @@
       "Prof.",
       "X 36–37",
       "rudibus puerīs prīma elementa dabat",
-      "\"he used to give beginner boys their first letters\" — learning the alphabet (ūnus fōns)",
+      "\"he used to give beginner boys their first letters\" — learning the alphabet",
       "✓"
      ],
      "occ": [
@@ -956,7 +940,7 @@
       "Prof.",
       "XV 1",
       "facēte, cōmis, animō juvenālī senex",
-      "\"witty, friendly, an old man with a young heart\" — to a grandfather on his birthday (ūnus fōns)",
+      "\"witty, friendly, an old man with a young heart\" — to a grandfather on his birthday",
       ""
      ],
      "occ": [
@@ -972,7 +956,7 @@
       "Prof.",
       "XV 2",
       "cui felle nūllō, melle multō mēns madēns",
-      "\"whose mind had no gall and was soaked in plenty of honey\" — of a sweet-tempered person (ūnus fōns)",
+      "\"whose mind had no gall and was soaked in plenty of honey\" — of a sweet-tempered person",
       ""
      ],
      "occ": [
@@ -988,7 +972,7 @@
       "Prof.",
       "XX 11–12",
       "aurea mēns, vōx suāda tibī, tum sermŏ quiētus: nec cūnctātor erat, nec properātor erat",
-      "\"you had a golden mind, a persuasive voice, and a calm way of talking: it neither dawdled nor rushed\" — praise for a good speaker or reader (*sermŏ* has a short *o* and *tibī* a long last *i* in this verse; *properātor* is not in Lewis & Short) (ūnus fōns)",
+      "\"you had a golden mind, a persuasive voice, and a calm way of talking: it neither dawdled nor rushed\" — praise for a good speaker or reader (*sermŏ* has a short *o* and *tibī* a long last *i* in this verse; *properātor* is not in Lewis & Short)",
       ""
      ],
      "occ": [
@@ -1004,7 +988,7 @@
       "Prof.",
       "VII 1–2",
       "quī colis laetōs hilarōsque mōrēs, quī diēs fēstōs, joca, vōta, lūdum",
-      "\"you who love happy and merry ways, who love feast days, jokes, good wishes, and play\" — to someone who never misses a party (ūnus fōns)",
+      "\"you who love happy and merry ways, who love feast days, jokes, good wishes, and play\" — to someone who never misses a party",
       "✓"
      ],
      "occ": [
@@ -1018,7 +1002,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Ad scholam: nē metuās (Protrepticus et Genethliacon ad nepōtem; hexametrī, ūnus versus iambicus)"
+   "text": "Ad scholam: nē metuās — going to school: do not be afraid, in hexameters and one iambic line (Protrepticus et Genethliacon ad nepōtem; hexametrī, ūnus versus iambicus)"
   },
   {
    "type": "loci",
@@ -1044,7 +1028,7 @@
       "Protr.",
       "1",
       "sunt etiam mūsīs sua lūdicra",
-      "\"the Muses have their games too\" — play belongs to learning (ūnus fōns)",
+      "\"the Muses have their games too\" — play belongs to learning",
       "✓"
      ],
      "occ": [
@@ -1060,7 +1044,7 @@
       "Protr.",
       "2–3",
       "nec semper acerbī exercet puerōs vōx imperiōsa magistrī",
-      "\"and a harsh teacher's commanding voice is not always drilling the boys\" — comfort before the first day at school (ūnus fōns)",
+      "\"and a harsh teacher's commanding voice is not always drilling the boys\" — comfort before the first day at school",
       "✓"
      ],
      "occ": [
@@ -1075,7 +1059,7 @@
       "Protr.",
       "5–6",
       "satis est puerō memorī lēgisse libenter, et cessāre licet",
-      "\"for a boy with a good memory it is enough to have read gladly, and then he may stop\" — closing the book after one good page (ūnus fōns)",
+      "\"for a boy with a good memory it is enough to have read gladly, and then he may stop\" — closing the book after one good page",
       "✓"
      ],
      "occ": [
@@ -1090,7 +1074,7 @@
       "Protr.",
       "9",
       "disce libēns",
-      "\"learn gladly\" — two words for the first day at school (ūnus fōns)",
+      "\"learn gladly\" — two words for the first day at school",
       "✓"
      ],
      "occ": [
@@ -1105,7 +1089,7 @@
       "Protr.",
       "9–10",
       "longum dēlīnītūra labōrem intervalla damus",
-      "\"we give breaks to soothe the long work\" — playtime between lessons (ūnus fōns)",
+      "\"we give breaks to soothe the long work\" — playtime between lessons",
       "✓"
      ],
      "occ": [
@@ -1121,7 +1105,7 @@
       "Protr.",
       "18–19",
       "pappōs aviāsque trementēs anteferunt patribus sērī, nova cūra, nepōtēs",
-      "\"grandchildren born late, a new love, prefer their shaky grandpas and grandmas to their fathers\" — when only the grandparents will do (*pappus* in the sense \"grandfather\": this place only in Lewis & Short; the classical word is *avus*) (ūnus fōns)",
+      "\"grandchildren born late, a new love, prefer their shaky grandpas and grandmas to their fathers\" — when only the grandparents will do (*pappus* in the sense \"grandfather\": this place only in Lewis & Short; the classical word is *avus*)",
       "✓"
      ],
      "occ": [
@@ -1136,7 +1120,7 @@
       "Protr.",
       "24–25",
       "tū quoque nē metuās, quamvīs schola verbere multō increpet",
-      "\"do not you be afraid either, even though the school rings with many a blow\" — against fear of a strict school (ūnus fōns)",
+      "\"do not you be afraid either, even though the school rings with many a blow\" — against fear of a strict school",
       ""
      ],
      "occ": [
@@ -1152,7 +1136,7 @@
       "Protr.",
       "26–27",
       "at tibi cōnstā intrepidus",
-      "\"but you, stand firm and unafraid\" — before a jump, a doctor, or a first day (ūnus fōns)",
+      "\"but you, stand firm and unafraid\" — before a jump, a doctor, or a first day",
       "✓"
      ],
      "occ": [
@@ -1167,7 +1151,7 @@
       "Protr.",
       "28",
       "nec mātūtīnīs agitet formīdŏ sub hōrīs",
-      "\"and let no fear upset you in the early hours of the morning\" — a school morning (*formīdŏ* has a short *o* in this verse) (ūnus fōns)",
+      "\"and let no fear upset you in the early hours of the morning\" — a school morning (*formīdŏ* has a short *o* in this verse)",
       "✓"
      ],
      "occ": [
@@ -1183,7 +1167,7 @@
       "Protr.",
       "45",
       "perlege, quodcumque est memorābile",
-      "\"read right through whatever is worth remembering\" — choosing the next book (ūnus fōns)",
+      "\"read right through whatever is worth remembering\" — choosing the next book",
       "✓"
      ],
      "occ": [
@@ -1198,7 +1182,7 @@
       "Protr.",
       "49–50",
       "distīnctiŏ sēnsum auget et ignāvīs dant intervalla vigōrem",
-      "\"pausing makes the sense clearer, and breaks give strength to the sluggish\" — reading aloud with pauses (*distīnctiŏ* has a short *o* in this verse) (ūnus fōns)",
+      "\"pausing makes the sense clearer, and breaks give strength to the sluggish\" — reading aloud with pauses (*distīnctiŏ* has a short *o* in this verse)",
       ""
      ],
      "occ": [
@@ -1213,7 +1197,7 @@
       "Protr.",
       "72",
       "carptūrī dulcem frūctum rādīcis amārae",
-      "\"going to pick the sweet fruit of a bitter root\" — hard lessons, good results (ūnus fōns)",
+      "\"going to pick the sweet fruit of a bitter root\" — hard lessons, good results",
       "✓"
      ],
      "occ": [
@@ -1229,7 +1213,7 @@
       "Geneth.",
       "11",
       "accipe nōn praecepta equidem, set vōta precantis",
-      "\"take from me not orders, but the wishes of one who prays for you\" — a birthday letter to a son or grandson (*set* = *sed*) (ūnus fōns)",
+      "\"take from me not orders, but the wishes of one who prays for you\" — a birthday letter to a son or grandson (*set* = *sed*)",
       ""
      ],
      "occ": [
@@ -1245,7 +1229,7 @@
       "Geneth.",
       "28",
       "valē nepōs dulcissime",
-      "\"goodbye, sweetest grandson\" — a grandparent's goodbye at the door or at the end of a letter (ūnus fōns)",
+      "\"goodbye, sweetest grandson\" — a grandparent's goodbye at the door or at the end of a letter",
       "✓"
      ],
      "occ": [
@@ -1259,7 +1243,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Septem sapientēs (senāriī) et epigramma (elegīa)"
+   "text": "Septem sapientēs (senāriī) et epigramma — the Seven Sages, in iambics, and an epigram, in elegiacs (elegīa)"
   },
   {
    "type": "loci",
@@ -1285,7 +1269,7 @@
       "Sept. Sap.",
       "53",
       "nōsce tē",
-      "\"know yourself\" — the shortest advice there is; written up at Delphi (ūnus fōns)",
+      "\"know yourself\" — the shortest advice there is; written up at Delphi",
       "✓"
      ],
      "occ": [
@@ -1300,7 +1284,7 @@
       "Sept. Sap.",
       "68",
       "optimus cūnctīs modus",
-      "\"for everyone, moderation is best\" — the third helping (ūnus fōns)",
+      "\"for everyone, moderation is best\" — the third helping",
       "✓"
      ],
      "occ": [
@@ -1316,7 +1300,7 @@
       "Sept. Sap.",
       "131",
       "lumbī sedendō, oculī spectandō dolent",
-      "\"my back aches from sitting, my eyes from watching\" — after a long drive or a long play (the verse has a pause, not an elision, after *sedendō*) (ūnus fōns)",
+      "\"my back aches from sitting, my eyes from watching\" — after a long drive or a long play (the verse has a pause, not an elision, after *sedendō*)",
       "✓"
      ],
      "occ": [
@@ -1331,7 +1315,7 @@
       "Sept. Sap.",
       "133",
       "hui, quam pauca, dī, locuntur Atticī!",
-      "\"wow, how little, by the gods, these Athenians say!\" — said by the Spartan after a very long speech, and so of any chatterbox (*locuntur* = *loquuntur*) (ūnus fōns)",
+      "\"wow, how little, by the gods, these Athenians say!\" — said by the Spartan after a very long speech, and so of any chatterbox (*locuntur* = *loquuntur*)",
       "✓"
      ],
      "occ": [
@@ -1346,7 +1330,7 @@
       "Sept. Sap.",
       "134–135",
       "ūnam trecentīs versibus sententiam tandem perēgit",
-      "\"in three hundred lines he has at last got through one saying\" — after a long-winded talk (ūnus fōns)",
+      "\"in three hundred lines he has at last got through one saying\" — after a long-winded talk",
       ""
      ],
      "occ": [
@@ -1361,7 +1345,7 @@
       "Sept. Sap.",
       "140",
       "labor molestus iste frūctī est optimī",
-      "\"that tiresome work bears excellent fruit\" — homework, weeding, and practice (ūnus fōns)",
+      "\"that tiresome work bears excellent fruit\" — homework, weeding, and practice",
       "✓"
      ],
      "occ": [
@@ -1377,7 +1361,7 @@
       "Sept. Sap.",
       "146",
       "dīxī: valēte memorēs, plausum nōn moror",
-      "\"I have finished: goodbye, remember me, I am not waiting for applause\" — at the end of a child's speech or show (ūnus fōns)",
+      "\"I have finished: goodbye, remember me, I am not waiting for applause\" — at the end of a child's speech or show",
       "✓"
      ],
      "occ": [
@@ -1393,7 +1377,7 @@
       "Sept. Sap.",
       "213",
       "tempus monet, nē sim molestus, plaudite",
-      "\"time warns me not to be a nuisance: clap!\" — ending a performance (ūnus fōns)",
+      "\"time warns me not to be a nuisance: clap!\" — ending a performance",
       "✓"
      ],
      "occ": [
@@ -1409,7 +1393,7 @@
       "Sept. Sap.",
       "206",
       "vēnī in tempore",
-      "\"I have come at the right time\" — walking in as dinner is served (after Terence, Haut. 364) (ūnus fōns)",
+      "\"I have come at the right time\" — walking in as dinner is served (after Terence, Haut. 364)",
       "✓"
      ],
      "occ": [
@@ -1425,7 +1409,7 @@
       "Sept. Sap.",
       "217–218",
       "sōlus reī gerendae est efficāx, meditātur omne quī prius negōtium",
-      "\"only he gets a thing done who thinks every job over beforehand\" — before building anything (ūnus fōns)",
+      "\"only he gets a thing done who thinks every job over beforehand\" — before building anything",
       ""
      ],
      "occ": [
@@ -1441,7 +1425,7 @@
       "Epigr.",
       "XV 2–3",
       "incipe: dīmidium factī est coepisse, superfit dīmidium: rūrsum hoc incipe et efficiēs",
-      "\"begin: to have begun is half of the deed; half is left over: begin that again, and you will finish\" — tidying a big mess (ūnus fōns)",
+      "\"begin: to have begun is half of the deed; half is left over: begin that again, and you will finish\" — tidying a big mess",
       "✓"
      ],
      "occ": [
@@ -1454,7 +1438,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Versūs quī ūnā syllabā fīniuntur (Technopaegnion; hexametrī)"
+   "text": "Versūs quī ūnā syllabā fīniuntur — lines that end in one syllable, in hexameters (Technopaegnion; hexametrī)"
   },
   {
    "type": "loci",
@@ -1480,7 +1464,7 @@
       "Techn.",
       "VI 1",
       "indicat in puerīs septennia prīma novus dēns",
-      "\"in children a new tooth shows that the first seven years are done\" — a lost milk tooth (*septennium*: a later form of *septuennium*, already in Velleius) (ūnus fōns)",
+      "\"in children a new tooth shows that the first seven years are done\" — a lost milk tooth (*septennium*: a later form of *septuennium*, already in Velleius)",
       "✓"
      ],
      "occ": [
@@ -1496,7 +1480,7 @@
       "Techn.",
       "VII 5",
       "incipe, quidquid agās: prō tōtō est prīma operis pars",
-      "\"begin, whatever you are doing: the first part of a job counts for the whole\" — getting started (ūnus fōns)",
+      "\"begin, whatever you are doing: the first part of a job counts for the whole\" — getting started",
       "✓"
      ],
      "occ": [
@@ -1512,7 +1496,7 @@
       "Techn.",
       "VII 3",
       "quī rēctē faciet, nōn quī dominātur, erit rēx",
-      "\"he who does right will be king, not he who gives the orders\" — a game of kings; compare the children's rhyme in Horace, Epist. I 1, 59 (ūnus fōns)",
+      "\"he who does right will be king, not he who gives the orders\" — a game of kings; compare the children's rhyme in Horace, Epist. I 1, 59",
       "✓"
      ],
      "occ": [
@@ -1528,7 +1512,7 @@
       "Techn.",
       "IX 11",
       "quodque cibō et pōtū placitum, labor ācer apum, mel",
-      "\"and the thing that pleases as food and as drink, the busy work of the bees: honey\" — a riddle with its answer at the breakfast table (ūnus fōns)",
+      "\"and the thing that pleases as food and as drink, the busy work of the bees: honey\" — a riddle with its answer at the breakfast table",
       "✓"
      ],
      "occ": [
@@ -1544,7 +1528,7 @@
       "Techn.",
       "XI 1–2",
       "annus ab exortū cum flōriparum reserat vēr, cūncta vigent",
-      "\"when the year from its rising opens up the flower-bearing spring, everything thrives\" — the first warm days (*flōriparus*: this place only) (ūnus fōns)",
+      "\"when the year from its rising opens up the flower-bearing spring, everything thrives\" — the first warm days (*flōriparus*: this place only)",
       "✓"
      ],
      "occ": [
@@ -1560,7 +1544,7 @@
       "Techn.",
       "XII 9",
       "dīc cessante cibō somnō quis opīmior est? glīs.",
-      "\"tell me, who gets fatter by sleeping when there is no food? the dormouse\" — a riddle for a small child (ūnus fōns)",
+      "\"tell me, who gets fatter by sleeping when there is no food? the dormouse\" — a riddle for a small child",
       "✓"
      ],
      "occ": [
@@ -1574,7 +1558,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Diēs, mēnsēs, tempora annī (Eclogae; hexametrī et elegīa)"
+   "text": "Diēs, mēnsēs, tempora annī — days, months, and seasons, in hexameters and elegiacs (Eclogae; hexametrī et elegīa)"
   },
   {
    "type": "loci",
@@ -1600,7 +1584,7 @@
       "Ecl.",
       "IV 1",
       "est et nōn cūnctī monosyllaba nōta frequentant",
-      "\"everyone uses the familiar little words 'yes' and 'no'\" — a child in the season of 'no' (ūnus fōns)",
+      "\"everyone uses the familiar little words 'yes' and 'no'\" — a child in the season of 'no'",
       "✓"
      ],
      "occ": [
@@ -1615,7 +1599,7 @@
       "Ecl.",
       "VIII 5",
       "prīmum suprēmumque diem radiātus habet Sōl",
-      "\"the Sun with his rays has the first day and the last\" — Sunday; the poem goes through the week, and comes round again to its beginning (ūnus fōns)",
+      "\"the Sun with his rays has the first day and the last\" — Sunday; the poem goes through the week, and comes round again to its beginning",
       "✓"
      ],
      "occ": [
@@ -1630,7 +1614,7 @@
       "Ecl.",
       "VIII 6",
       "proxima frāternae succēdit Lūna corōnae",
-      "\"the Moon comes next after her brother's crown\" — Monday (ūnus fōns)",
+      "\"the Moon comes next after her brother's crown\" — Monday",
       "✓"
      ],
      "occ": [
@@ -1645,7 +1629,7 @@
       "Ecl.",
       "XII 1–2",
       "inplent trīcēnās per singula mēnstrua lūcēs Jūnius Aprīlisque et cum Septembre November",
-      "\"June and April, and November with September, each fill thirty days in their monthly course\" — the Roman \"thirty days hath September\" (ūnus fōns)",
+      "\"June and April, and November with September, each fill thirty days in their monthly course\" — the Roman \"thirty days hath September\"",
       "✓"
      ],
      "occ": [
@@ -1660,7 +1644,7 @@
       "Ecl.",
       "XVIII 3",
       "Mārtius, Aprīlis, Majus sunt tempora vēris",
-      "\"March, April, and May are the season of spring\" — the seasons, one line to each (ūnus fōns)",
+      "\"March, April, and May are the season of spring\" — the seasons, one line to each",
       "✓"
      ],
      "occ": [
@@ -1676,7 +1660,7 @@
       "Ecl.",
       "XVIII 4",
       "Jūlius, Augustus nec nōn et Jūnius aestās",
-      "\"July, August, and June as well are summer\" — the seasons, one line to each (ūnus fōns)",
+      "\"July, August, and June as well are summer\" — the seasons, one line to each",
       "✓"
      ],
      "occ": [
@@ -1692,7 +1676,7 @@
       "Ecl.",
       "XVIII 5",
       "Septembrī, Octōbrī autumnat tōtōque Novembrī",
-      "\"it is autumn in September, in October, and in all of November\" — the seasons, one line to each (*autumnat*: rare) (ūnus fōns)",
+      "\"it is autumn in September, in October, and in all of November\" — the seasons, one line to each (*autumnat*: rare)",
       "✓"
      ],
      "occ": [
@@ -1708,7 +1692,7 @@
       "Ecl.",
       "XVIII 6",
       "brūmālēs Jānus, Februārius atque December",
-      "\"January, February, and December are the winter ones\" — the seasons, one line to each (ūnus fōns)",
+      "\"January, February, and December are the winter ones\" — the seasons, one line to each",
       "✓"
      ],
      "occ": [
@@ -1724,7 +1708,7 @@
       "Ecl.",
       "IX 12",
       "tū geniālem hiemem, fēste December, agis",
-      "\"you, festive December, keep the merry winter\" — hanging up the decorations (ūnus fōns)",
+      "\"you, festive December, keep the merry winter\" — hanging up the decorations",
       "✓"
      ],
      "occ": [
@@ -1740,7 +1724,7 @@
       "Ecl.",
       "XXVI 1",
       "unguēs Mercuriō, barbam Jove, Cypride crīnēs",
-      "\"your nails on Mercury's day, your beard on Jupiter's, your hair on Venus's\" — an old rule for Wednesday, Thursday, and Friday, for whoever hates having nails cut (ūnus fōns)",
+      "\"your nails on Mercury's day, your beard on Jupiter's, your hair on Venus's\" — an old rule for Wednesday, Thursday, and Friday, for whoever hates having nails cut",
       "✓"
      ],
      "occ": [
@@ -1753,7 +1737,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Flūmen, piscēs, nāvēs (Mosella; hexametrī)"
+   "text": "Flūmen, piscēs, nāvēs — river, fish, and boats, in hexameters (Mosella; hexametrī)"
   },
   {
    "type": "loci",
@@ -1779,7 +1763,7 @@
       "Mos.",
       "23",
       "salvē, amnis laudāte agrīs, laudāte colōnīs",
-      "\"hello, river, praised by the fields, praised by the farmers\" — greeting a river from the bridge (ūnus fōns)",
+      "\"hello, river, praised by the fields, praised by the farmers\" — greeting a river from the bridge",
       "✓"
      ],
      "occ": [
@@ -1795,7 +1779,7 @@
       "Mos.",
       "53–54",
       "hīc solidae sternunt ūmentia lītora harēnae, nec retinent memorēs vestīgia pressa figūrās",
-      "\"here firm sands cover the wet shore, and footprints pressed there keep no shape to be remembered by\" — walking on hard wet sand (ūnus fōns)",
+      "\"here firm sands cover the wet shore, and footprints pressed there keep no shape to be remembered by\" — walking on hard wet sand",
       "✓"
      ],
      "occ": [
@@ -1811,7 +1795,7 @@
       "Mos.",
       "66–67",
       "lūcetque latetque calculus",
-      "\"the pebble shines and hides\" — looking into clear running water (ūnus fōns)",
+      "\"the pebble shines and hides\" — looking into clear running water",
       "✓"
      ],
      "occ": [
@@ -1826,7 +1810,7 @@
       "Mos.",
       "88",
       "purpureīsque salar stēllātus tergora guttīs",
-      "\"and the trout, its back starred with crimson spots\" — a trout, in the water or on the fishmonger's slab (*salar*: Ausonius and Sidonius only) (ūnus fōns)",
+      "\"and the trout, its back starred with crimson spots\" — a trout, in the water or on the fishmonger's slab (*salar*: Ausonius and Sidonius only)",
       "✓"
      ],
      "occ": [
@@ -1841,7 +1825,7 @@
       "Mos.",
       "148",
       "hic nostrae mītis ballēna Mosellae",
-      "\"this gentle whale of our Moselle\" — the great catfish, or a large child in a small bath (ūnus fōns)",
+      "\"this gentle whale of our Moselle\" — the great catfish, or a large child in a small bath",
       "✓"
      ],
      "occ": [
@@ -1856,7 +1840,7 @@
       "Mos.",
       "192–193",
       "quis color ille vadīs, sērās cum prōpulit umbrās Hesperus",
-      "\"what a colour is on the shallows, when the evening star has brought on the late shadows\" — a river at dusk (ūnus fōns)",
+      "\"what a colour is on the shallows, when the evening star has brought on the late shadows\" — a river at dusk",
       "✓"
      ],
      "occ": [
@@ -1871,7 +1855,7 @@
       "Mos.",
       "206–207",
       "nōn sentit trānsīre diem, sua sēria lūdō posthabet",
-      "\"he does not notice the day going by; he puts his serious business second to the game\" — a child, or a father, at play (ūnus fōns)",
+      "\"he does not notice the day going by; he puts his serious business second to the game\" — a child, or a father, at play",
       "✓"
      ],
      "occ": [
@@ -1886,7 +1870,7 @@
       "Mos.",
       "207",
       "exclūdit veterēs nova grātia cūrās",
-      "\"a new delight shuts out old worries\" — a day out after a bad week (ūnus fōns)",
+      "\"a new delight shuts out old worries\" — a day out after a bad week",
       ""
      ],
      "occ": [
@@ -1902,7 +1886,7 @@
       "Mos.",
       "235",
       "ōscula fulgentī dat nōn referenda metallō",
-      "\"she gives the shining mirror kisses that will not be returned\" — a small child kissing the looking-glass (ūnus fōns)",
+      "\"she gives the shining mirror kisses that will not be returned\" — a small child kissing the looking-glass",
       "✓"
      ],
      "occ": [
@@ -1918,7 +1902,7 @@
       "Mos.",
       "253–254",
       "crīspōque tremōrī vibrantis saetae nūtāns cōnsentit harundō",
-      "\"and the nodding rod answers the quick shiver of the trembling line\" — a bite (ūnus fōns)",
+      "\"and the nodding rod answers the quick shiver of the trembling line\" — a bite",
       "✓"
      ],
      "occ": [

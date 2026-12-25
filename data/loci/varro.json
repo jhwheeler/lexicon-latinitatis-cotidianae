@@ -1,33 +1,21 @@
 {
  "slug": "varro",
- "title": "Locī ex Varrōne — \"cūr hoc vocātur?\"",
+ "title": "Dē linguā Latīnā, Rērum rūsticārum librī — “why is it called that?”",
  "rows": 213,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be said at the moment a word comes up — under the walnut, at the hen-house, at the window when the first star appears — or dropped verbatim into daily speech. Cite as \"(LL V 102)\" (*Dē linguā Latīnā*, book and section), \"(RR III 16, 4)\" (*Rērum rūsticārum*, book, chapter, section), \"(RR II praef. 1)\", and \"(Gell. XIII 11, 3)\" for fragments preserved by Gellius."
+   "md": "Varro (116–27 BC), the most learned of the Romans, explained where Latin words come from, which is what a child asks all day, and wrote about life on a farm as talk among friends. Many of his explanations are wrong, so the note on a word says whether he is right, partly right, or repeating a folk etymology; these verdicts follow Michiel de Vaan’s etymological dictionary of Latin (2008). The book on words was compared with the edition of Goetz and Schoell, and the one on farming with the Loeb edition of Hooper and Ash (1934); every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*. A note that names another text in brackets gives its wording where it differs."
   },
   {
    "type": "prose",
-   "md": "**Why Varro is the \"why is it called that?\" author.** Marcus Terentius Varro (116–27 BC), the most learned of the Romans, wrote the two books a parent who explains words in a garden would want. *Dē linguā Latīnā* V–X (the surviving books of a work in twenty-five) answer, item by item, the question a small child asks all day: why is the walnut *jūglāns*? why is the moon *lūna*, the bed *lectus*, the morning *māne*, the stool by the bed *scabellum*? Book V goes from sky and earth through rivers, fields, and the hills of Rome to animals, food, dishes, tools, walls, gates, the house and its rooms; book VI does the times of day and year, the months and festivals, and the verbs of thinking, speaking, reading, seeing, and hearing; book VII the stars and animal noises of the poets; VIII–X argue about regular and irregular forms, with examples from the farmyard. *Rērum rūsticārum* (37 BC, written at eighty for his wife Fundania, who had just bought a farm) is the other half: three dialogues among friends, full of greetings, teasing, and jokes on names — a Scrofa (\"Sow\") who must explain his pigs, a Vaccius who must do the cows, an aviary of senators called Merula, Pāvō, Pīca, and Passer — and it covers exactly the life of the country: the villa and its yard, the farmer's year, sheep, goats, pigs, cows, donkeys, horses and sheepdogs, hens, geese, ducks, pigeons, hares, dormice and snails, and the long chapter on bees (III 16). Varro's own aviary at Casinum, with its duck-pond, revolving dinner-table, and star-clock (III 5, 9–17), is the most charming building description in Latin."
-  },
-  {
-   "type": "prose",
-   "md": "**Telling the truth about the etymologies.** Varro is right surprisingly often (*jūglāns* < *Jovis glāns*, *merīdiēs* < *medius diēs*, *brūma* < *brevissima*, *īnfāns* \"not yet speaking\", *Juppiter* = *diēs pater*, *septentriōnēs* \"seven plough-oxen\", *cella* < *cēlāre*) and wrong just as often, usually because he guesses from a Latin word that sounds alike (*lūna* \"because she shines alone\", *pater* \"because he makes the seed manifest\", *capra* \"the cropper\", *vulpēs* \"because it flies on its feet\"). Every LL row therefore ends with a short verdict in the Use column: **right**, **partly right**, **folk etymology; actually …**, or **unknown**. The verdicts follow de Vaan, *Etymological Dictionary of Latin and the other Italic Languages* (2008), which takes precedence, and Walde–Hofmann and Ernout–Meillet where de Vaan is silent; \"cognate\" means descended from the same Indo-European word, not borrowed. Where Varro is wrong the true story is often better for a child: *lāna* is the same word as English *wool*; *amnis* the same as the Celtic river-name *Avon*; *cāseus* is where *cheese* and *Käse* come from."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every phrase was checked mechanically, not from memory: macrons stripped, *u/v* and *i/j* normalised, punctuation dropped, Greek words treated as gaps, and each stretch between ellipses searched, in order, within the cited section. *Dē linguā Latīnā* was checked against two texts: the Latin Library (CLTK mirror, *varro.ll5–10.txt*; the Goetz–Schoell text, without section numbers) and the Remacle text in the LASCIVA Roma lemmatised corpus (github.com/lascivaroma/latin-lemmatized-texts, *phi0684.phi001.remacle-lat1*), which supplies the section numbers (the standard ones, as in Kent's Loeb). Where the two differ, the Goetz–Schoell reading is printed and the other noted as (Rem.: …), or the reverse as (LL: …). *Rērum rūsticārum* was checked against three: the Latin Library (*varro.rr1–3.txt*), and the LASCIVA Roma texts *phi0684.phi002.ogl-lat1* (Open Greek and Latin) and *phi0684.phi002.thayer-lat1* (Bill Thayer's LacusCurtius transcription of the Loeb, Hooper–Ash 1934), whose chapter and section numbers are used; differences are noted (OGL: …), (Thayer: …), (LL: …). The OGL file breaks off inside III 16, 34, so III 16, 35–38 rest on the other two. The Gellius rows were checked against the Perseus Rolfe text (*phi1254.phi001.perseus-lat2*, in the same corpus); its OCR doublets are noted (Pers. OCR: …). Perseus *canonical-latinLit* has no Varro, so it could not be used. The text of *Dē linguā Latīnā* rests on one damaged manuscript (Florence, Laurentianus 51.10, 11th c.) and editors' corrections are frequent; where a row depends on a corrupt place, it says so. Varro's spellings are kept where they are his (*incipunt, secuntur, relincunt, neclegēmus, quojus, tibe, rīvolō, calvos, Satiris*); only *quom, maxumus, proxumus, rutundus* are given in the house forms *cum, maximus, proximus, rotundus*. *u* is normalised to *v* and consonantal *i* to *j* (*jūglāns, Juppiter, Jovis, ejus, major, jūmentum, objiciat*); full macrons are added as part of the spelling — natural quantities per Lewis & Short, hidden quantities per Lewis & Short and Bennett (*āctus, frūctus, lēctus, scrīptus, jūnctus, quīntus, mēnsis*). *maximus, magnus* are unmarked and no macron is written before intervocalic *j* (*ejus, major*), as elsewhere in these collections; where there is a house spelling, it is used. One row (the *tata* fragment from Nonius) could not be checked against any available text and is marked (nōn collātum). The RR rows already printed in the Varro appendix to the Cato collection (I 1, 1–4; I 55–59; III 1, 4) are not repeated. ✓ in the Parvulīs column = natural to say to or with a small child."
-  },
-  {
-   "type": "prose",
-   "md": "# (a) Dē linguā Latīnā — cūr ita vocātur?"
+   "md": "# (a) Dē linguā Latīnā — cūr ita vocātur? — on the Latin language: why is it called that?"
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Caelum, sōl, lūna, stēllae"
+   "text": "Caelum, sōl, lūna, stēllae — sky, sun, moon, and stars"
   },
   {
    "type": "loci",
@@ -116,7 +104,7 @@
       "LL",
       "V 70",
       "ab eō quod ignis propter splendōrem fulget, fulgur et fulmen",
-      "lightning, from *fulgeō* \"flash\" — right (Rem.: *fulget, et fulgor et fulmen*); his *ignis ā gnāscendō* just before is wrong: *ignis* is cognate with Sanskrit *agni*",
+      "lightning, from *fulgeō* \"flash\" — right (Remacle's text: *fulget, et fulgor et fulmen*); his *ignis ā gnāscendō* just before is wrong: *ignis* is cognate with Sanskrit *agni*",
       "✓"
      ],
      "occ": [
@@ -163,7 +151,7 @@
       "LL",
       "VII 74",
       "nostrī eās septem stēllās … et tēmōnem et prope eās axem … triōnēs enim … bovēs appellantur ā bubulcīs etiam nunc, maximē cum arant terram",
-      "the Plough: the seven stars are oxen with the pole and the axle; *triōnēs* is the ploughmen's word for oxen — right (*septentriōnēs* \"the north\" comes from it); his *triō* < *terra* is a guess (LL: *triōnēs et tēmōnem … triōnēs enim et bovēs*; Rem.: *bovēs et tēmōnem … triōnēs enim bovēs*)",
+      "the Plough: the seven stars are oxen with the pole and the axle; *triōnēs* is the ploughmen's word for oxen — right (*septentriōnēs* \"the north\" comes from it); his *triō* < *terra* is a guess (Latin Library: *triōnēs et tēmōnem … triōnēs enim et bovēs*; Remacle's text: *bovēs et tēmōnem … triōnēs enim bovēs*)",
       "✓"
      ],
      "occ": [
@@ -177,7 +165,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Terra, aqua, ager"
+   "text": "Terra, aqua, ager — earth, water, and fields"
   },
   {
    "type": "loci",
@@ -362,7 +350,7 @@
       "LL",
       "V 123",
       "orīgō pōtiōnis aqua, quod aequa summa",
-      "\"water, because its top is level\" — folk etymology (*aqua* matches Gothic *ahwa*, though both may be an old borrowed word); a nice thing to notice in a glass",
+      "\"water is the source of drink, because its top is level\" — folk etymology (*aqua* matches Gothic *ahwa*, though both may be an old borrowed word); a nice thing to notice in a glass",
       "✓"
      ],
      "occ": [
@@ -376,7 +364,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Animālia — avēs, piscēs, pecus, ferae"
+   "text": "Animālia — avēs, piscēs, pecus, ferae — birds, fish, farm animals, and wild animals"
   },
   {
    "type": "loci",
@@ -424,7 +412,7 @@
       "animalia",
       "ludus"
      ],
-     "rate": 3
+     "rate": 2
     },
     {
      "id": "ll-v-76",
@@ -739,7 +727,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Hortus, arborēs, frūgēs, cibus"
+   "text": "Hortus, arborēs, frūgēs, cibus — garden, trees, crops, and food"
   },
   {
    "type": "loci",
@@ -860,7 +848,7 @@
       "LL",
       "V 103",
       "item haec Graecīs vocābulīs: serpyllum, rosa, ūnā litterā commūtātā",
-      "thyme and the rose (*rhodon*) are Greek too — right for *serpyllum* (Greek *herpyllos*, given an *s-* from *serpō*); *rosa* and *rhodon* rather share an eastern source (Rem.: *serpillum*)",
+      "thyme and the rose (*rhodon*) are Greek too — right for *serpyllum* (Greek *herpyllos*, given an *s-* from *serpō*); *rosa* and *rhodon* rather share an eastern source (Remacle's text: *serpillum*)",
       "✓"
      ],
      "occ": [
@@ -875,7 +863,7 @@
       "LL",
       "V 104",
       "vernācula: lactūca ā lacte, quod holus id habet lac",
-      "lettuce from *lac*, because it has milk in it — right; break a stalk and look (Rem.: *olus*)",
+      "lettuce from *lac*, because it has milk in it — right; break a stalk and look (Remacle's text: *olus*)",
       "✓"
      ],
      "occ": [
@@ -955,7 +943,7 @@
       "LL",
       "V 108",
       "hoc prīmum dēfuit pāstōribus. cāseus, ā coāctō lacte ut coāxeus dictus",
-      "cheese, \"pressed milk\" — folk etymology; origin unknown, but *cāseus* is where *cheese* and *Käse* come from (Rem.: *dēfuit pāstōribus cāseus*)",
+      "cheese, \"pressed milk\" — folk etymology; origin unknown, but *cāseus* is where *cheese* and *Käse* come from (Remacle's text: *dēfuit pāstōribus cāseus*)",
       "✓"
      ],
      "occ": [
@@ -1080,7 +1068,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Domus et īnstrūmenta"
+   "text": "Domus et īnstrūmenta — the house and its tools"
   },
   {
    "type": "loci",
@@ -1185,7 +1173,7 @@
       "LL",
       "V 166",
       "lectī … nē essent in terrā, sublīmīs in hīs pōnēbant; nisi ab eō quod Graecī antīquī dīcēbant λέκτρον, lectum potius",
-      "the bed raises you off the ground; or from Greek *lektron* — the second is right: cognates, from \"lie down\" (LL: *lectīcās, nē essent …*)",
+      "the bed raises you off the ground; or from Greek *lektron* — the second is right: cognates, from \"lie down\" (Latin Library: *lectīcās, nē essent …*)",
       "✓"
      ],
      "occ": [
@@ -1327,7 +1315,7 @@
       "LL",
       "V 136",
       "… homō in prātīs, per fēnisecia … fēstūcās corrādit, quō ab rāsū rāstellī dictī",
-      "the man raking up stalks after haymaking: rakes \"scrape\" — right (*rādō*) (LL: *itaque homō … per fēnisecia eō*; Rem.: *ita quī homō … eundō*)",
+      "the man raking up stalks after haymaking: rakes \"scrape\" — right (*rādō*) (Latin Library: *itaque homō … per fēnisecia eō*; Remacle's text: *ita quī homō … eundō*)",
       "✓"
      ],
      "occ": [
@@ -1356,7 +1344,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Tempora — diēs, annus, mēnsēs"
+   "text": "Tempora — diēs, annus, mēnsēs — day, year, and months"
   },
   {
    "type": "loci",
@@ -1614,7 +1602,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Rōma — loca et nōmina"
+   "text": "Rōma — loca et nōmina — places in Rome and their names"
   },
   {
    "type": "loci",
@@ -1672,7 +1660,7 @@
       "LL",
       "V 54",
       "Germalum ā germānīs Rōmulō et Remō, quod ad fīcum Rūminālem … ibi inventī",
-      "the Germalus, \"Twins' hill\", where the twins were found by the fig tree — legend (LL: *et iī ibi inventī*)",
+      "the Germalus, \"Twins' hill\", where the twins were found by the fig tree — legend (Latin Library: *et iī ibi inventī*)",
       "✓"
      ],
      "occ": [
@@ -1736,7 +1724,7 @@
       "LL",
       "V 152",
       "ut Aesculētum ab aesculō dictum et Fagūtal ā fāgō, unde etiam Jovis Fagūtālis, quod ibi sacellum",
-      "places named after their trees: Oak-wood, Beech-place — right (Rem.: *Esculētum ab esculō*)",
+      "places named after their trees: Oak-wood, Beech-place — right (Remacle's text: *Esculētum ab esculō*)",
       "✓"
      ],
      "occ": [
@@ -1766,7 +1754,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Hominēs et verba hominum"
+   "text": "Hominēs et verba hominum — people and what they say"
   },
   {
    "type": "loci",
@@ -1998,7 +1986,7 @@
       "LL",
       "VI 82",
       "hinc speculum, quod in eō specimus imāginem. specula, dē quō prōspicimus",
-      "the mirror where we see our image; the lookout from which we look out — right (LL: *hinc speculor*; Rem.: *hinc specula*)",
+      "the mirror where we see our image; the lookout from which we look out — right (Latin Library: *hinc speculor*; Remacle's text: *hinc specula*)",
       "✓"
      ],
      "occ": [
@@ -2037,7 +2025,7 @@
       "sententiae",
       "animalia"
      ],
-     "rate": 3
+     "rate": 2
     },
     {
      "id": "ll-vii-101",
@@ -2089,12 +2077,12 @@
   },
   {
    "type": "prose",
-   "md": "# (b) Rērum rūsticārum — sermōnēs"
+   "md": "# (b) Rērum rūsticārum — sermōnēs — talk about farming"
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber I — in aede Tellūris"
+   "text": "Liber I — in aede Tellūris — book I, in the temple of Earth"
   },
   {
    "type": "loci",
@@ -2143,7 +2131,7 @@
       "salutatio",
       "festa"
      ],
-     "rate": 3
+     "rate": 2
     },
     {
      "id": "rr-i-2-2",
@@ -2371,7 +2359,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Calendārium rūsticum (RR I 29–54)"
+   "text": "Calendārium rūsticum — the farmer’s year (RR I 29–54)"
   },
   {
    "type": "loci",
@@ -2397,7 +2385,7 @@
       "RR",
       "I 29, 1",
       "sēmināria omne genus ut serantur, putārī arbusta, stercorārī in prātīs",
-      "February–March: sow every kind of seed-bed, prune the trees, manure the meadows (OGL: a gap after *putārī*)",
+      "February–March: sow every kind of seed-bed, prune the trees, manure the meadows (Open Greek and Latin text: a gap after *putārī*)",
       "✓"
      ],
      "occ": [
@@ -2595,7 +2583,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber II — dē pecore (in Ēpīrō)"
+   "text": "Liber II — dē pecore (in Ēpīrō) — book II, on livestock"
   },
   {
    "type": "loci",
@@ -2716,7 +2704,7 @@
       "RR",
       "II 1, 19",
       "in Lūsitāniā ad ōceanum in eā regiōne, ubi est oppidum Olisīpō, monte Tagrō quaedam ē ventō concipiunt certō tempore equae",
-      "near Lisbon, they said, mares conceived from the wind — a famous ancient tale (Pliny repeats it), not true (OGL: *Olisippō*)",
+      "near Lisbon, they said, mares conceived from the wind — a famous ancient tale (Pliny repeats it), not true (Open Greek and Latin text: *Olisippō*)",
       "✓"
      ],
      "occ": [
@@ -2968,7 +2956,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber III — in vīllā pūblicā: aviāria, leporāria, apēs"
+   "text": "Liber III — in vīllā pūblicā: aviāria, leporāria, apēs — book III, on aviaries, game parks, and bees"
   },
   {
    "type": "loci",
@@ -3074,7 +3062,7 @@
       "RR",
       "III 2, 18",
       "Merula mī, inquit, recipe mē quaesō discipulum vīllāticae pāstiōnis. ille: quīn simul ac prōmīseris minerval, incipiam",
-      "\"Merula, take me on as a pupil\" — \"the moment you promise my school-fee, I'll start\" (OGL: *quī*)",
+      "\"Merula, take me on as a pupil\" — \"the moment you promise my school-fee, I'll start\" (Open Greek and Latin text: *quī*)",
       "✓"
      ],
      "occ": [
@@ -3122,7 +3110,7 @@
       "RR",
       "III 5, 11",
       "hae sunt avibus omnigenus opplētae, quibus cibus ministrātur per rētem et aqua rīvolō tenuī affluit",
-      "the colonnades are full of every kind of bird, fed through the netting, with a little stream for water — the bird-feeder (OGL: *adfluit*)",
+      "the colonnades are full of every kind of bird, fed through the netting, with a little stream for water — the bird-feeder (Open Greek and Latin text: *adfluit*)",
       "✓"
      ],
      "occ": [
@@ -3341,7 +3329,7 @@
       "RR",
       "III 14, 2",
       "aquā, inquam, fīniendae, nē fugitīvārius sit parandus",
-      "\"with water, I said, or you'll need a runaway-catcher\" — for snails (OGL: in § 1)",
+      "\"with water, I said, or you'll need a runaway-catcher\" — for snails (Open Greek and Latin text: in § 1)",
       "✓"
      ],
      "occ": [
@@ -3495,7 +3483,7 @@
       "RR",
       "III 16, 35",
       "quae crēbrius inter sē pugnābunt, aspargī eās oportet aquā mulsā. quō factō nōn modo dēsistunt pugnā, sed etiam conferciunt sē lingentēs",
-      "if they keep fighting, sprinkle them with honey-water: they stop and huddle together licking each other (LL: *pugnābant*)",
+      "if they keep fighting, sprinkle them with honey-water: they stop and huddle together licking each other (Latin Library: *pugnābant*)",
       "✓"
      ],
      "occ": [
@@ -3542,7 +3530,7 @@
       "RR",
       "III 17, 10",
       "ille inde endo suam domum, nōs nostram",
-      "\"then he went off home, and we to ours\" — the end of the day (LL: *illī*)",
+      "\"then he went off home, and we to ours\" — the end of the day (Latin Library: *illī*)",
       "✓"
      ],
      "occ": [
@@ -3555,7 +3543,7 @@
   },
   {
    "type": "prose",
-   "md": "# (c) Fragmenta"
+   "md": "# (c) Fragmenta — fragments"
   },
   {
    "type": "loci",
@@ -3691,11 +3679,11 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Notae"
+   "text": "Notae — notes"
   },
   {
    "type": "prose",
-   "md": "**Varro's method in *Dē linguā Latīnā*.** He sets it out himself (V 7–8): there are four levels of explaining a word — the first, which even the common people reach (anyone sees where *arēnifodīnae* \"sand-pits\" comes from); the second, the old grammarians', who explain the poets' coinages; the third, philosophy's, which explains everyday words such as *oppidum, vīcus, via*; and the fourth, \"where the sanctuary is and the mysteries of the king\" (*ubi est adytum et initia rēgis*; Rem.: *aditus et initia rērum*). If he cannot reach that, he says, he will go for a likely opinion, as a doctor does with a patient. In practice he works by *dēclīnātiō*: a word is \"turned\" out of another by adding, dropping, or changing letters (VI 2), and, following Cosconius, he reckons that the whole vocabulary grows from about a thousand primary words (VI 36–37). He goes by subject: places and the things in them (V), times and actions (VI), the poets' words (VII), then three books against and for *analogia*, regularity in inflection (VIII–X). He often gives several explanations side by side and says which he prefers (*ego magis putō*, *ego arbitror*), and he admits loss: *vetustās quāsdam dēlēvit* (V 3). For a parent the method is the useful part: look at the word, look at the thing, find another word that sounds related, and ask whether the thing fits."
+   "md": "**Varro's method in *Dē linguā Latīnā*.** He sets it out himself (V 7–8): there are four levels of explaining a word — the first, which even the common people reach (anyone sees where *arēnifodīnae* \"sand-pits\" comes from); the second, the old grammarians', who explain the poets' coinages; the third, philosophy's, which explains everyday words such as *oppidum, vīcus, via*; and the fourth, \"where the sanctuary is and the mysteries of the king\" (*ubi est adytum et initia rēgis*; another text has *aditus et initia rērum*). If he cannot reach that, he says, he will go for a likely opinion, as a doctor does with a patient. In practice he works by *dēclīnātiō*: a word is \"turned\" out of another by adding, dropping, or changing letters (VI 2), and, following Cosconius, he reckons that the whole vocabulary grows from about a thousand primary words (VI 36–37). He goes by subject: places and the things in them (V), times and actions (VI), the poets' words (VII), then three books against and for *analogia*, regularity in inflection (VIII–X). He often gives several explanations side by side and says which he prefers (*ego magis putō*, *ego arbitror*), and he admits loss: *vetustās quāsdam dēlēvit* (V 3). For a parent the method is the useful part: look at the word, look at the thing, find another word that sounds related, and ask whether the thing fits."
   },
   {
    "type": "prose",

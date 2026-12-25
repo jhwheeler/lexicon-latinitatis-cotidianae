@@ -1,25 +1,17 @@
 {
  "slug": "gellius",
- "title": "Locī ex Gelliō — Noctēs Atticae",
+ "title": "Noctēs Atticae — evenings on words, numbers, and customs",
  "rows": 191,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into a story, a learned aside, or daily speech. Cite as \"(Gell. X 1, 6)\" — book, chapter, section — and \"(Gell. praef. 4)\"."
-  },
-  {
-   "type": "prose",
-   "md": "**Why Gellius is the model for the learned digression.** The *Noctēs Atticae* are a father's notebook: begun on winter nights in a country house in Attica, written so that *līberīs quoque meīs partae istīusmodī remissiōnēs essent* (praef. 1), and continued in whatever hours were left *ā tuendā rē familiārī prōcūrandōque cultū līberōrum meōrum* (praef. 23). Each chapter is a small scene — a dinner at Taurus' house, a visit to a new mother, a bookstall at Brindisi, a storm at sea — that turns on a question: is it *tertium* or *tertiō*? what does *vestibulum* really mean? why is the Plough called *septentriōnēs*? which day is your birthday if you were born at night? That is exactly the register of a good learned aside: an elevated Ciceronian sentence that stops, looks at a word, a number, or a custom, cites an authority, and comes back to the child (*dum haec Taurus, intereā puer vēnerat … tempusque esse coeperat edendī et tacendī*, XVII 8, 17). Gellius also preserves much old Latin worth quoting — Cato on hurrying and rushing, on wind, and on rust, the Ennian moral of the lark, Varro on dinner guests and on children's diet, Augustus' birthday letter to his grandson — and he gives the formulas for opening and closing an aside (see *Dē dīgressiōne* below)."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every phrase was verified mechanically, not from memory: macrons stripped, *u/v* and *i/j* normalised, punctuation dropped, and each stretch between ellipses searched, in order, within the cited section. Primary text and section numbers: Perseus TEI (Rolfe, Loeb 1927; github.com/PerseusDL/canonical-latinLit, phi1254.phi001.perseus-lat2), the only complete source — the CLTK Latin Library mirror has *gelliuspraef.txt*, *gellius1–11.txt*, *13.txt*, and *20.txt* but no files for books XII and XIV–XIX. Wherever the Latin Library file exists, the phrase was also checked against it: a real difference of reading is noted as (LL: …); spelling (*inp-/imp-*, *expectēs/exspectēs*, word division) is not. The Perseus file has OCR doublets (*memoriamemorial*, *semperselmper*); sixteen were corrected where the Latin Library or the sense confirms the word, and the row says so (Pers. OCR: …). Macrons are spelling: natural quantities per Lewis & Short, hidden quantities per Bennett (*lēctus, rēctus, scrīpsī, dīxī, mōnstrō, quārtus, stēlla, cōnsul, īnfāns*); *maximus, magnus* are unmarked as in Lewis; where L&S marks a final vowel (*fermē, repentē*) it is followed, except *octō, ergō*, which keep the house spelling (*cito* is short, as L&S has it). Greek is printed as in the Perseus text. ✓ in the Parvulīs column = natural to say to or with a small child."
+   "md": "Aulus Gellius began his *Attic Nights* on winter evenings in a country house near Athens, in the second century AD, as a notebook for himself and his children. Each short chapter turns on a question, such as what a word means, how the days are counted, or how a guest should behave, so its lines suit a learned aside, a story, or a child’s “why?”. The text and the sections are those of J. C. Rolfe’s Loeb edition (1927); every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*. A note that names another text in brackets gives its wording where it differs."
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Praefātiō: dē librō et dē commentāriīs"
+   "text": "Praefātiō: dē librō et dē commentāriīs — the preface: on the book and his notebooks"
   },
   {
    "type": "loci",
@@ -788,7 +780,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Numerī, diēs, hōrae, aetātēs, lūna"
+   "text": "Numerī, diēs, hōrae, aetātēs, lūna — numbers, days, hours, ages, and the moon"
   },
   {
    "type": "loci",
@@ -1110,7 +1102,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Caelum, mare, nix"
+   "text": "Caelum, mare, nix — sky, sea, and snow"
   },
   {
    "type": "loci",
@@ -1307,7 +1299,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Puerī, mātrēs, nūtrīcēs, patrēs"
+   "text": "Puerī, mātrēs, nūtrīcēs, patrēs — children, mothers, nurses, and fathers"
   },
   {
    "type": "loci",
@@ -1642,7 +1634,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Catō apud Gellium"
+   "text": "Catō apud Gellium — Cato, as Gellius quotes him"
   },
   {
    "type": "loci",
@@ -1870,7 +1862,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Fābulae puerīs narrandae"
+   "text": "Fābulae puerīs narrandae — stories to tell children"
   },
   {
    "type": "loci",
@@ -2122,7 +2114,7 @@
       "Gell.",
       "XVI 19, 23",
       "simulācra duo aēnea ad Taenarum vīserentur, delphīnus vehēns et homō īnsidēns",
-      "the proof: two bronze statues at Taenarum, a dolphin carrying and a man riding",
+      "the proof of Arion's story: two bronze statues at Taenarum, a dolphin carrying and a man riding",
       "✓"
      ],
      "occ": [
@@ -2293,7 +2285,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Mēnsa et convīvium"
+   "text": "Mēnsa et convīvium — the table and dinner parties"
   },
   {
    "type": "loci",
@@ -2517,7 +2509,7 @@
       "mensa",
       "salutatio"
      ],
-     "rate": 3
+     "rate": 2
     },
     {
      "id": "gell-xiii-11-3",
@@ -2666,7 +2658,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Sententiae"
+   "text": "Sententiae — sayings"
   },
   {
    "type": "loci",
@@ -2967,7 +2959,7 @@
       "sententiae",
       "animus"
      ],
-     "rate": 3
+     "rate": 2
     },
     {
      "id": "gell-xvii-14-4--3",
@@ -3090,7 +3082,7 @@
   },
   {
    "type": "prose",
-   "md": "Ten formulas, each verified in place. The usual shape: an opening that states the question or the occasion (*quaerī solitum est …*; *meminī … in hunc fermē modum disserere*), a transition that excuses the detour (*nōn praetereundum / nōn praetermittendum est quod …*; *nōn ab rē est*), the matter itself with its authority quoted, and a closing that either apologises (*tenuit nōs … taedium*) or justifies (*nē nōs forte fugeret …*) or simply goes back (*sed redeō ad …*)."
+   "md": "Ten formulas. The usual shape: an opening that states the question or the occasion (*quaerī solitum est …*; *meminī … in hunc fermē modum disserere*), a transition that excuses the detour (*nōn praetereundum / nōn praetermittendum est quod …*; *nōn ab rē est*), the matter itself with its authority quoted, and a closing that either apologises (*tenuit nōs … taedium*) or justifies (*nē nōs forte fugeret …*) or simply goes back (*sed redeō ad …*)."
   },
   {
    "type": "loci",
@@ -3272,7 +3264,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Prīmum discenda"
+   "text": "Prīmum discenda — what to learn first"
   },
   {
    "type": "prose",

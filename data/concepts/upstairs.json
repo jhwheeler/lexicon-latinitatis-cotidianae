@@ -1,0 +1,54 @@
+{
+  "id": "upstairs",
+  "english": "upstairs",
+  "pos": "adverb",
+  "also": [
+    "the upstairs"
+  ],
+  "domain": "domus-structura",
+  "terms": [
+    {
+      "latin": "in superiōre parte aedium",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "upstairs, on the upper floor",
+      "evidence": [
+        "Liv. 1.41.4: <span lang=\"la\">ex superiōre parte aedium per fenestrās</span>"
+      ],
+      "comment": "Of being there. On which floor, <span lang=\"la\">in superiōre tabulātō</span> (Traupman 401)."
+    },
+    {
+      "latin": "sūrsum",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "upstairs (going there)",
+      "evidence": [
+        "Traupman 401"
+      ],
+      "comment": "Classically “up, upward” (Lewis &amp; Short), which is enough at the foot of the stairs. To go upstairs is <span lang=\"la\">scālās ascendere</span> (see go up)."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "ego ipsa sūrsum veniam et eam excitābō",
+      "english": "I’ll come upstairs myself and wake her up",
+      "source": "Traupman 36"
+    }
+  ],
+  "related": [
+    "go-up",
+    "downstairs",
+    "stairs"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/superus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: superus</a>",
+    "<a href=\"https://logeion.uchicago.edu/sursum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sursum</a>",
+    "Livy 1.41.4.",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 36, 401."
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

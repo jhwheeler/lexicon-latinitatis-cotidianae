@@ -1,0 +1,63 @@
+{
+  "id": "cross-verb",
+  "english": "cross",
+  "pos": "verb",
+  "also": [
+    "cross the street",
+    "cross the road",
+    "cross over",
+    "cross over (the road)",
+    "cross the river",
+    "go across"
+  ],
+  "domain": "verba",
+  "terms": [
+    {
+      "latin": "trānseō, trānsīre, trānsiī (trānsīvī), trānsitum",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "go across, cross",
+      "grammar": "verb, irregular (like eō), with the accusative",
+      "evidence": [
+        "Plin. NH 8.11: <span lang=\"la\">amnem trānsitūrī</span>"
+      ],
+      "comment": "The thing crossed is in the accusative: <span lang=\"la\">flūmen trānsīre</span>, cross the river, <span lang=\"la\">viam trānsīre</span>, cross the street."
+    },
+    {
+      "latin": "trānsgredior, trānsgredī, trānsgressus sum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "step across, step over, climb over, cross",
+      "evidence": [
+        "Caes. BG 2.19 (Lewis &amp; Short)",
+        "Cic. Div. 1.33 (Lewis &amp; Short)"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "amnem trānsitūrī minimōs praemittunt",
+      "english": "when they are about to cross a river, they send the smallest ahead",
+      "source": "Plin. NH 8.11"
+    },
+    {
+      "latin": "Circumspice, tum viam trānseāmus.",
+      "english": "Look around you, and then let’s cross the street.",
+      "source": "composed"
+    }
+  ],
+  "related": [
+    "across",
+    "look-both-ways",
+    "crossing"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/transeo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: transeo</a>",
+    "<a href=\"https://logeion.uchicago.edu/transgredior\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: transgredior</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

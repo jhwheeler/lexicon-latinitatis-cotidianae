@@ -1,0 +1,55 @@
+{
+  "id": "downstairs",
+  "english": "downstairs",
+  "pos": "adverb",
+  "domain": "domus-structura",
+  "terms": [
+    {
+      "latin": "deorsum",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "downstairs (going there)",
+      "evidence": [
+        "Traupman 306"
+      ],
+      "comment": "Classically “down, downward” (Lewis &amp; Short), which is enough at the head of the stairs."
+    },
+    {
+      "latin": "in īmō tabulātō",
+      "status": "recommended",
+      "period": "modern",
+      "gloss": "downstairs, on the ground floor",
+      "evidence": [
+        "Traupman 123"
+      ],
+      "comment": "Of being there. <span lang=\"la\">Īmus</span> is the lowest."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Venīte deorsum.",
+      "english": "Come downstairs.",
+      "source": "Traupman 36"
+    },
+    {
+      "latin": "In īmō tabulātō est.",
+      "english": "He is downstairs.",
+      "source": "Traupman 123"
+    }
+  ],
+  "related": [
+    "go-down",
+    "upstairs",
+    "stairs"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/deorsum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: deorsum</a>",
+    "<a href=\"https://logeion.uchicago.edu/inferus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: inferus</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 36, 123, 306."
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

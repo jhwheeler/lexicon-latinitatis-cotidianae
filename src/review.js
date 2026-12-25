@@ -71,7 +71,7 @@
       privacyH: 'Quid servētur',
       privacy: ['Cum ēmendātiōnem mittis, servāmus pāginam ejusque fōrmam, verba tua, linguam, diem et hōram, et īnscrīptiōnem tuam, sī dedistī. Ratiōne nōn opus est, nec crustula (cookies) adhibentur.',
         // Missed searches (src/missed.js): Claude's wording, for Jack's review.   // {{missed}}
-        'Cum verba in prīmā pāginā quaesīta in lexicō nōn inveniuntur, ipsa quoque mittuntur, etiamsī nihil tangis: servāmus verba et diem et quotiēns quaesīta sint, nihil dē eō quī quaesīvit. Quae numerum vel signum continent, ut īnscrīptiō ēlectronica, nōn mittuntur. In hōc nāvigātrō servātur quae verba missa sint, nē bis mittantur. Haec sub ipsō respōnsō vel sub «Aa» in summā pāginā prohibēre potes; nec quidquam mittitur, sī nāvigātrum tuum petit nē vestīgēris.',   // {{missed}}
+        'Cum verba in prīmā pāginā quaesīta in lexicō nōn inveniuntur, ipsa quoque mittuntur, etiamsī nihil tangis: servāmus verba et diem et quotiēns quaesīta sint, nihil dē eō quī quaesīvit; post annum haec dēlentur. Quae numerum vel signum continent, ut īnscrīptiō ēlectronica, nōn mittuntur. In hōc nāvigātrō servātur quae verba missa sint, nē bis mittantur. Haec sub ipsō respōnsō vel sub «Aa» in summā pāginā prohibēre potes; nec quidquam mittitur, sī nāvigātrum tuum petit nē vestīgēris.',   // {{missed}}
         'Īnscrīptiō IP nōn servātur: nota ex eā facta, quae cotīdiē mūtātur et postrīdiē dēlētur, id tantum cavet, nē quis nimis multa mittat.',
         'Verba tua in commentāriīs lexicī, quae omnibus patent, referrī possunt; īnscrīptiō tua numquam ēdētur.']
     },
@@ -103,7 +103,7 @@
       introForm: 'If something in the lexicon looks wrong, flag it on its own page and send it from there. What could not be sent is kept on this device, and can be sent from here too.',
       privacyH: 'What is stored',
       privacy: ['When you send a correction, we store the page and its version, your note, the language you read in, the day and time, and your email address if you gave one. There is no account, and there are no cookies.',
-        'When a search on the front page finds no entry, the words searched for are sent too, without a button: we keep the words, the day, and how many times they were searched for, and nothing about who searched. Anything with a digit or a sign in it, such as an address or a number, is not sent. Which words were sent is kept on this device, so that they are not sent twice. You can turn this off under the result itself, or behind “Aa” at the top of the page, and nothing is sent if your browser asks not to be tracked.',   // {{missed}}
+        'When a search on the front page finds no entry, the words searched for are sent too, without a button: we keep the words, the day, and how many times they were searched for, and nothing about who searched; these counts are deleted after a year. Anything with a digit or a sign in it, such as an address or a number, is not sent. Which words were sent is kept on this device, so that they are not sent twice. You can turn this off under the result itself, or behind “Aa” at the top of the page, and nothing is sent if your browser asks not to be tracked.',   // {{missed}}
         'Your IP address is not stored: a mark made from it, which changes every day and is deleted the next, only keeps anyone from sending too many.',
         'Your note may be quoted in the lexicon’s working notes, which are public; your email address is never published.']
     }

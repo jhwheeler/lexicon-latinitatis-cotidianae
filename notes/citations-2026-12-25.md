@@ -9,6 +9,7 @@ Jack asked for it: «Faciāmus … locōs veterēs ex Lewis & Short.» The pass 
 | Before | 17,276 | 14,525 | 2,510 | 241 |
 | After the first batch | 17,276 | 15,888 | 1,058 | 330 |
 | After the second | 16,811 | 16,470 | 9 | 332 |
+| After the third (with the records others added that day) | 16,840 | 16,489 | 9 | 342 |
 
 The lines marked are fewer because a line that was read in the author's text no longer bears the mark. The nine that are left stand in `citations-2026-12-25-left.tsv`, each with its reason.
 
@@ -32,9 +33,23 @@ The lines marked are fewer because a line that was read in the author's text no 
 - One reviewed record, `remember`, went back to draft: its quotation had followed the edition while bearing the dictionary's mark, and the mark is gone.
 - No term's period or status was changed.
 
+## Sense
+
+- Of the 2,032 lines this pass had written or changed, 200 were drawn by lot (seed 25) and read in the article or the text. One cited a place for another use of the word (0.5%), below the 2% at which all must be read.
+- The bare places, which only the article can judge, were read all the same (384 more). Eight in all were wrong and are put right. In `doctor`, `ghost`, `cheer-up`, `parliament`, and `steep` the place was right, but the first batch had named an article that cites it for another word; under `nun` this pass had put a wrong place for a right one; under `mile` and `monosyllable` the place shows another use of the word, and the line is gone (others stay).
+
+## Chapters taken for sections
+
+Lewis & Short often cites Cicero by the chapter alone, and a line that copied the number passed the check while a reader would look in the wrong section: *Cic. Brut. 79* is section 275. This was not among the failures; it showed when the places were read in the text.
+
+- 289 passing lines have a number that the dictionary gives alone in a work that is cited by sections. For each, the dictionary's other citations, which give both numbers, show which sections the chapter holds; the words were then looked for in those sections.
+- **131 lines** had the chapter and now have the section. The script knows the pairs (`SECTIONS_OF_CICERO`), so the lines keep the mark and pass.
+- In 33 the chapter and the section are the same number or nearly, and in 85 nothing shows whether the number is a chapter. In 40 it is a chapter, but the words were not found, mostly because the copy lacks the work (*Univ., Quint.*) or the line has only a single word. These 40 are in `citations-2026-12-25-chapters.tsv`.
+- Not looked at: the same thing in the examples of the records (`phrases`), which the script does not read, and in other authors.
+
 ## What the script has learnt
 
-What a line must have is what it was: the author, the work, all the numbers in order, and the quoted words beside them. To see that the new rules did not loosen it, the last number of 2,445 passing lines was made false by one: 52 still passed (2.1%, because the article also cites the next line or section), against 49 of 2,375 (2.1%) with the script as it was.
+What a line must have is what it was: the author, the work, all the numbers in order, and the quoted words beside them. To see that the new rules did not loosen it, the last number of passing lines was made false by one, in the same sample of 2,500 lines: 78 of 2,450 still passed (3.2%, because the article also cites the next line or section), against 71 of 2,388 (3.0%) with the script as it was.
 
 - The headword after "s.v." ends before a division of the article ("classis I B 2"), a colon, or a remark in brackets, and two articles may be named ("ōs and sublinō").
 - *Dējiciō, conjiciō, trājiciō* are looked up under the dictionary's *deicio, conicio, traicio* too, and *carduus* under the misprinted key of its article.

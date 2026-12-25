@@ -59,6 +59,32 @@ class CitationCheck(unittest.TestCase):
         self.assertEqual(checker.ours(line)[0][:3], ('cic', 'fam', ['10', '31', '4']))
         self.assertEqual(self.verdict(line, 'alter', d), 'fail')
 
+    def test_headword_left_out(self):
+        d = dictionary(insector='flagito testes, ' + cite('id.', 'Font. 1') + ': aliquem maledictis, ' + cite('Cic.', 'Fin. 2, 25, 80'))
+        line = 'Cic. Fin. 2.80: <span lang="la">aliquem {}</span> (Lewis &amp; Short)'
+        self.assertEqual(self.verdict(line.format('maledictīs īnsectārī'), 'īnsector', d), 'pass')
+        self.assertEqual(self.verdict(line.format('verbīs īnsectārī'), 'īnsector', d), 'fail')
+        self.assertEqual(self.verdict(line.format('testēs īnsectārī'), 'īnsector', d), 'fail')  # another place's word
+
+    def test_places_after_the_first(self):
+        d = dictionary(clades='accipere cladem, to be beaten, ' + cite('Liv.', '3, 26, 3') + '; 5, 11, 5; 22, 51, 11: next.')
+        line = 'Liv. {}: <span lang="la">accipere clādem</span> (Lewis &amp; Short)'
+        self.assertEqual(self.verdict(line.format('22.51.11'), 'clādēs', d), 'pass')
+        self.assertEqual(self.verdict(line.format('22.51.12'), 'clādēs', d), 'fail')
+
+    def test_ciceros_works_are_ciceros(self):
+        d = dictionary(erumpo='breaks away, ' + cite('Quint.', '4, 3, 17') + ': repente erumpat, ' + cite('id.', 'de Or. 2, 58, 235'))
+        self.assertEqual(self.verdict('Cic. de Or. 2.235: <span lang="la">repente ērumpat</span> (Lewis &amp; Short)', 'ērumpō', d), 'pass')
+
+    def test_prologue_outside_the_element(self):
+        d = dictionary(dedico='illum librum tuis, ' + cite('Phaedr.', '3') + ' prol. 30; next')
+        self.assertEqual(self.verdict('Phaedr. 3 prol. 30 (Lewis &amp; Short)', 'dēdicō', d), 'pass')
+        self.assertEqual(self.verdict('Phaedr. 3.30 (Lewis &amp; Short)', 'dēdicō', d), 'fail')
+
+    def test_speakers_between_the_words(self):
+        d = dictionary(tantus='<i>Lo.</i> Numquid amplius? <i>Ly.</i> Tantum est, ' + cite('Plaut.', 'Merc. 2, 2, 12'))
+        self.assertEqual(self.verdict('Plaut. Merc. 2.2.12: <span lang="la">Numquid amplius? — Tantum est.</span> (Lewis &amp; Short)', 'tantus', d), 'pass')
+
 
 if __name__ == '__main__':
     unittest.main()

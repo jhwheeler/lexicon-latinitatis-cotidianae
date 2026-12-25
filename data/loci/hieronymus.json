@@ -1,20 +1,12 @@
 {
  "slug": "hieronymus",
- "title": "Locī ex Hieronymī epistulīs — sermō cotīdiānus",
+ "title": "Epistulae — letters on children, books, and friends",
  "rows": 99,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Lines of Jerome's letters that can be said word for word in the day of a family. Cite as \"(Ep. 107, 4, 2)\": letter, chapter, section."
-  },
-  {
-   "type": "prose",
-   "md": "**Why the letters are the household Jerome.** Jerome is known as the translator of the Bible and as a man of sharp temper, but two of his letters are about bringing up a small girl, and no Latin author is closer to the child on the floor with her letters. To Laeta (Ep. 107) he writes how her daughter Paula is to learn: letters of boxwood or ivory to play with, their names turned into a song, their order shuffled, a hand laid over the small hand that holds the pen, syllables joined for a prize, friends to learn with, praise and never scolding, and above all no hatred of learning. The same child jumps onto her grandfather, hangs on his neck, and sings to him whether he likes it or not. She spins wool, wears clothes that keep out the cold, eats a little so that she can read after dinner, and Jerome, an old man, offers to carry her on his shoulders. The letter to Gaudentius about Pacatula (Ep. 128) has the child who finds honey sweeter than words, slaps her laughing mother, and is won with cakes and flowers. The other letters give the rest of the house: reading and falling asleep over the book (22), a bad day at Hebrew and a new start (125), baskets, beehives, and garden beds (125), milk and coarse bread in the country (43), a basket of cherries and a shawl received with thanks (31, 85), letters written and letters that ought to have been answered (5, 7, 8), and a stock of proverbs, some his own and some he calls the talk of the people. His attacks on persons, and all that he wrote for and against marriage, are left out."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every phrase was searched by script in the cited section of the Tesserae file `jerome.epistulae.tess`, with macrons removed, *u/v* and *i/j* made alike, and punctuation dropped; that file gives all the letters, cited by letter, chapter, and section; it does not name the edition it was made from. A second text was compared where there is one on hand: the Latin Library for Letters 1–10, and the Perseus text of Wright's Loeb selection (1933) for Letters 1, 7, 14, 22, 38, 40, 43–45, 52, 54, 60, 77, 107, 117, 125, 127, and 128. Real differences are noted as (Loeb: …) or (Latin Library: …). A row marked *(ūnus fōns)* rests on the Tesserae file alone. Evident slips of the digital copies (*in. tenero, sommo*) are corrected without a note, and the edition's spellings are kept (*inrigātum, cottīdiē* beside *cotīdiē, calatum, holusculum*). Letter 46 was sent in the names of Paula and Eustochium and is commonly held to be Jerome's work. Macrons are added after Lewis & Short, and consonantal *i* and *u* are printed as *j* and *v*. Christian Latin of about 400 has words and senses that Cicero did not use; they are marked *(vōx recentior)* or *(sēnsus recentior)*, with the classical word where there is one. A tick in the last column marks what is natural to say to or with a small child."
+   "md": "Two of Jerome’s letters, written after the year 400, tell parents how to bring up a small girl, with letters of the alphabet to play with and praise rather than scolding, and the others speak of reading late, tired journeys, gardens, and presents received. The lines follow a public digital text, and many were compared with F. A. Wright’s Loeb selection (1933), which a note names where it differs; every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*. *Vōx recentior* in a note marks a word later than classical Latin, and *sēnsus recentior* a classical word in a later sense. Some of these lines could be checked against a single transcription of the text only."
   },
   {
    "type": "heading",
@@ -443,7 +435,7 @@
       "Ep.",
       "107, 13, 6",
       "gestābō humerīs, balbūtientia senex verba fōrmābō",
-      "\"I will carry her on my shoulders and, old man that I am, shape her stammering words\" — a grandfather's offer (ūnus fōns for *gestābō humerīs*, which the Loeb copy lacks)",
+      "\"I will carry her on my shoulders and, old man that I am, shape her stammering words\" — a grandfather's offer (the Loeb text lacks *gestābō humerīs*)",
       "✓"
      ],
      "occ": [
@@ -506,7 +498,7 @@
       "Ep.",
       "79, 6, 2",
       "certātim ad sē omnēs rapiunt: pendet ex collō, haeret in brāchiīs singulōrum",
-      "\"they all compete to snatch her to themselves: she hangs on their necks, she clings in the arms of each in turn\" — a small child at a party (ūnus fōns)",
+      "\"they all compete to snatch her to themselves: she hangs on their necks, she clings in the arms of each in turn\" — a small child at a party",
       "✓"
      ],
      "occ": [
@@ -522,7 +514,7 @@
       "Ep.",
       "79, 6, 2",
       "garrula atque balbūtiēns linguae offēnsiōne fit dulcior",
-      "\"chattering and stammering, she becomes all the sweeter for the stumbling of her tongue\" — on a child's mistakes in speaking (ūnus fōns)",
+      "\"chattering and stammering, she becomes all the sweeter for the stumbling of her tongue\" — on a child's mistakes in speaking",
       "✓"
      ],
      "occ": [
@@ -640,7 +632,7 @@
       "Ep.",
       "85, 6, 1",
       "palliolum textūrā breve, cāritāte lātissimum",
-      "\"a little cloak, small in the weaving, very wide in love\" — thanks for something knitted (ūnus fōns)",
+      "\"a little cloak, small in the weaving, very wide in love\" — thanks for something knitted",
       "✓"
      ],
      "occ": [
@@ -656,7 +648,7 @@
       "Ep.",
       "130, 15, 2",
       "quae texta sunt, perspice; quae errāta, reprehende; quae facienda, cōnstitue",
-      "\"look over what has been woven; find fault with what has gone wrong; settle what is still to be done\" — checking any piece of work (ūnus fōns)",
+      "\"look over what has been woven; find fault with what has gone wrong; settle what is still to be done\" — checking any piece of work",
       ""
      ],
      "occ": [
@@ -775,7 +767,7 @@
       "Ep.",
       "58, 2, 2",
       "plēnus venter facile dē jejūniīs disputat",
-      "\"a full belly finds it easy to argue about fasting\" — advice from someone who has just eaten (ūnus fōns)",
+      "\"a full belly finds it easy to argue about fasting\" — advice from someone who has just eaten",
       ""
      ],
      "occ": [
@@ -807,7 +799,7 @@
       "Ep.",
       "31, 3, 1",
       "accēpimus et canistrum cerasiīs refertum",
-      "\"we have received a basket too, crammed with cherries\" — thanks for fruit from a neighbour (*cerasium*: vōx recentior; class. *cerasum*) (ūnus fōns)",
+      "\"we have received a basket too, crammed with cherries\" — thanks for fruit from a neighbour (*cerasium*: vōx recentior; class. *cerasum*)",
       "✓"
      ],
      "occ": [
@@ -940,7 +932,7 @@
       "Ep.",
       "46, 12, 3",
       "arātor stīvam tenēns alleluja dēcantat, sūdāns messor psalmīs sē āvocat",
-      "\"the ploughman sings hallelujah with his hand on the plough, the sweating reaper keeps himself amused with psalms\" — singing at work out of doors (*alleluja, psalmus*: vōcēs recentiōrēs) (ūnus fōns)",
+      "\"the ploughman sings hallelujah with his hand on the plough, the sweating reaper keeps himself amused with psalms\" — singing at work out of doors (*alleluja, psalmus*: vōcēs recentiōrēs)",
       "✓"
      ],
      "occ": [
@@ -1103,7 +1095,7 @@
       "Ep.",
       "102, 2, 2",
       "bōs lassus fortius fīgat pedem",
-      "\"a tired ox plants his foot more firmly\" — Jerome calls it a common proverb: the old hand goes slowly but does not slip (subjunctive because it depends on \"remember the proverb that\") (ūnus fōns)",
+      "\"a tired ox plants his foot more firmly\" — Jerome calls it a common proverb: the old hand goes slowly but does not slip (subjunctive because it depends on \"remember the proverb that\")",
       "✓"
      ],
      "occ": [
@@ -1283,7 +1275,7 @@
       "Ep.",
       "53, 9, 1",
       "hoc tantum sciō, quod nesciō",
-      "\"this alone I know: that I do not know\" — an honest answer to a hard question; Jerome gives it as a saying of Socrates (*sciō quod*: class. *sciō mē nescīre*) (ūnus fōns)",
+      "\"this alone I know: that I do not know\" — an honest answer to a hard question; Jerome gives it as a saying of Socrates (*sciō quod*: class. *sciō mē nescīre*)",
       "✓"
      ],
      "occ": [
@@ -1369,7 +1361,7 @@
       "Ep.",
       "66, 9, 2",
       "sat cito, sī sat bene",
-      "\"soon enough, if well enough\" — do not hurry it; Jerome quotes it as Cato's (ūnus fōns)",
+      "\"soon enough, if well enough\" — do not hurry it; Jerome quotes it as Cato's",
       "✓"
      ],
      "occ": [
@@ -1385,7 +1377,7 @@
       "Ep.",
       "58, 9, 1",
       "quī ēsse vult nuculeum, frangit nucem",
-      "\"whoever wants to eat the kernel cracks the shell\" — with the nutcracker, or before a hard job (after Plautus, Curc. 55) (ūnus fōns)",
+      "\"whoever wants to eat the kernel cracks the shell\" — with the nutcracker, or before a hard job (after Plautus, Curc. 55)",
       "✓"
      ],
      "occ": [
@@ -1489,7 +1481,7 @@
       "Ep.",
       "68, 1, 1",
       "in amīcīs enim nōn rēs quaeritur, sed voluntās",
-      "\"for among friends it is not the thing that counts but the good will\" — a small present, given or received (ūnus fōns)",
+      "\"for among friends it is not the thing that counts but the good will\" — a small present, given or received",
       "✓"
      ],
      "occ": [
@@ -1673,7 +1665,7 @@
       "Ep.",
       "66, 1, 2",
       "quid bonī habeat sānitās, languor ostendit",
-      "\"being ill shows what good there is in being well\" — the first day out of bed (ūnus fōns)",
+      "\"being ill shows what good there is in being well\" — the first day out of bed",
       "✓"
      ],
      "occ": [

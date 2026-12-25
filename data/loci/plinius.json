@@ -1,29 +1,21 @@
 {
  "slug": "plinius",
- "title": "Locī ex Plīniō — Epistulae et Nātūrālis Historia",
+ "title": "Epistulae, Nātūrālis historia — letters from a country house, and the wonders of nature",
  "rows": 221,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, a letter, or a narrative. Cite as \"(Ep. IX 36, 4)\" — book, letter, section — and \"(NH IX 86)\" — book, section."
+   "md": "Pliny the Younger wrote letters about his house, his garden, his day, and the people he loved, in a Latin that is easy to imitate for one’s own family news; his uncle, Pliny the Elder, described the whole natural world, from elephants to bread. The letters follow a public digital text, and the *Natural History* follows Mayhoff’s edition (Teubner); every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*."
   },
   {
    "type": "prose",
-   "md": "**Why Pliny the Younger is the model for writing about one's own household.** No Roman wrote so much good Latin about his own house and people. The letters walk a friend through the villa room by room (*omnēs angulōs tēcum epistulā circumīre*, V 6, 41), set out the day from waking to the evening walk (IX 36), describe a spring, a lake, a dolphin, and a boy, and speak of wife, in-laws, a schoolboy's questions, the vintage, the gift of a chicken. The style is Cicero's period made lighter — short members, lists without conjunctions (*ambulō ungor exerceor lavor*), balanced antitheses (*neuter timet, neuter timētur*), the verb held to the end — so it can be imitated for plain family matter without sounding like a textbook or like a speech."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every phrase was verified mechanically, not from memory: macrons stripped, *u/v* and *i/j* normalised, punctuation dropped, and each stretch between ellipses searched in the cited letter and section (or NH book and section); a script flagged any miss, and each flag was resolved and is noted in the row. *Epistulae*: Latin Library text via the CLTK mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.ep1.txt … ep9.txt, and ep10.txt for the one row from Book X), standard section numbers. *Nātūrālis Historia*: Perseus TEI text (Mayhoff, Teubner) with Mayhoff's section numbers; books III–IV also against the Latin Library mirror (pliny.nh3.txt, pliny.nh4.txt), whose reading is printed where the Perseus file is damaged. Slips of the scan in the Perseus file and misprints of the Latin Library text are corrected; *cottīdiē* is normalised to *cotīdiē*. Macrons are spelling (hidden quantities per Lewis's *Elementary Latin Dictionary*: *lēctus, ūnctus, scrīpsī, dīxī, juxtā, fōns, mōns*; *maximus, magnus* unmarked as in Lewis). ✓ in the Parvulīs column = natural to say to or with a small child."
-  },
-  {
-   "type": "prose",
-   "md": "# Pars prīma — C. Plīnius Caecilius Secundus, *Epistulae* I–IX"
+   "md": "# Pars prīma — C. Plīnius Caecilius Secundus, *Epistulae* I–IX — the letters of Pliny the Younger"
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Fōrmulae: salūtātiōnēs, invītātiōnēs, grātiae, excūsātiōnēs"
+   "text": "Fōrmulae: salūtātiōnēs, invītātiōnēs, grātiae, excūsātiōnēs — greetings, invitations, thanks, and excuses"
   },
   {
    "type": "loci",
@@ -519,7 +511,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Domus et vīlla (II 17, V 6, IX 7, I 24)"
+   "text": "Domus et vīlla — the house and the villa (II 17, V 6, IX 7, I 24)"
   },
   {
    "type": "loci",
@@ -872,7 +864,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Aqua et fontēs (VIII 8, IV 30, V 6)"
+   "text": "Aqua et fontēs — water and springs (VIII 8, IV 30, V 6)"
   },
   {
    "type": "loci",
@@ -1100,7 +1092,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Puerī et līberī; lēctiō et doctrīna"
+   "text": "Puerī et līberī; lēctiō et doctrīna — children, reading, and learning"
   },
   {
    "type": "loci",
@@ -1311,7 +1303,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Diēs in vīllā (IX 36, IX 40, III 1, VII 3, I 9, IX 20)"
+   "text": "Diēs in vīllā — a day at the villa (IX 36, IX 40, III 1, VII 3, I 9, IX 20)"
   },
   {
    "type": "loci",
@@ -1604,7 +1596,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Vēnātiō cum pugillāribus (I 6, IX 36)"
+   "text": "Vēnātiō cum pugillāribus — hunting with a notebook (I 6, IX 36)"
   },
   {
    "type": "loci",
@@ -1723,7 +1715,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Delphīnus Hippōnēnsis (IX 33)"
+   "text": "Delphīnus Hippōnēnsis — the dolphin of Hippo (IX 33)"
   },
   {
    "type": "loci",
@@ -1891,7 +1883,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Iter et caelum (VI 16, VI 20, VIII 17, VIII 20)"
+   "text": "Iter et caelum — journeys and the weather (VI 16, VI 20, VIII 17, VIII 20)"
   },
   {
    "type": "loci",
@@ -2038,7 +2030,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Sententiae"
+   "text": "Sententiae — sayings"
   },
   {
    "type": "loci",
@@ -2190,7 +2182,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Exempla periodī"
+   "text": "Exempla periodī — model sentences"
   },
   {
    "type": "prose",
@@ -2202,12 +2194,12 @@
   },
   {
    "type": "prose",
-   "md": "# Pars altera — C. Plīnius Secundus, *Nātūrālis Historia*"
+   "md": "# Pars altera — C. Plīnius Secundus, *Nātūrālis Historia* — the Natural History of Pliny the Elder"
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Mundus, aestus, ventī (II, VI)"
+   "text": "Mundus, aestus, ventī — the world, the tides, and the winds (II, VI)"
   },
   {
    "type": "loci",
@@ -2278,7 +2270,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Elephantī (VIII)"
+   "text": "Elephantī — elephants (VIII)"
   },
   {
    "type": "loci",
@@ -2458,7 +2450,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Ferae: tigris, leō, crocodīlus, sīmiae (VIII)"
+   "text": "Ferae: tigris, leō, crocodīlus, sīmiae — wild animals: tiger, lion, crocodile, and monkeys (VIII)"
   },
   {
    "type": "loci",
@@ -2667,7 +2659,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Equae Lūsitānae (VIII 166)"
+   "text": "Equae Lūsitānae — the mares of Lusitania (VIII 166)"
   },
   {
    "type": "loci",
@@ -2722,7 +2714,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Pāvō et gallus (X)"
+   "text": "Pāvō et gallus — the peacock and the cock (X)"
   },
   {
    "type": "loci",
@@ -2792,7 +2784,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Onocrotalus et aquila (X)"
+   "text": "Onocrotalus et aquila — the pelican and the eagle (X)"
   },
   {
    "type": "loci",
@@ -2847,7 +2839,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Vespertīliō (X)"
+   "text": "Vespertīliō — the bat (X)"
   },
   {
    "type": "loci",
@@ -2887,7 +2879,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Dē piscibus et bēluīs marīnīs (IX)"
+   "text": "Dē piscibus et bēluīs marīnīs — on fish and sea creatures (IX)"
   },
   {
    "type": "loci",
@@ -3314,7 +3306,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Hispānia et Lūsitānia (III, IV, XXXVII)"
+   "text": "Hispānia et Lūsitānia — Spain and Lusitania (III, IV, XXXVII)"
   },
   {
    "type": "prose",
@@ -3478,7 +3470,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Arborēs et pōma (XII, XIV–XVII)"
+   "text": "Arborēs et pōma — trees and fruit (XII, XIV–XVII)"
   },
   {
    "type": "loci",
@@ -3719,7 +3711,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Frūmentum et pānis (XVIII)"
+   "text": "Frūmentum et pānis — grain and bread (XVIII)"
   },
   {
    "type": "loci",
@@ -3869,7 +3861,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Hortus (XIX)"
+   "text": "Hortus — the garden (XIX)"
   },
   {
    "type": "loci",
@@ -4002,7 +3994,7 @@
   },
   {
    "type": "prose",
-   "md": "# Prīmum discenda"
+   "md": "# Prīmum discenda — what to learn first"
   },
   {
    "type": "prose",
@@ -4014,7 +4006,7 @@
   },
   {
    "type": "prose",
-   "md": "# Dē cibō et animālibus"
+   "md": "# Dē cibō et animālibus — on food and animals"
   },
   {
    "type": "prose",

@@ -1,20 +1,12 @@
 {
  "slug": "benedictus",
- "title": "Locī ex Benedictī Rēgulā — sermō cotīdiānus",
+ "title": "Rēgula — the daily life of a household",
  "rows": 100,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Lines of the Rule of Saint Benedict that can be said word for word in the day of a family. Cite as \"(Rēg. 35)\", by chapter, or \"(Rēg. prol.)\" for the prologue."
-  },
-  {
-   "type": "prose",
-   "md": "**Why the Rule belongs in a house with children.** Benedict wrote about 540 for a monastery, but most of what he orders is what every household has to order: when people get up, who cooks this week, how much food is enough, what is read and when it is quiet, where the tools are, who looks after the sick, what is said at the door when a guest arrives at the wrong hour. He is brief, practical, and kind. The week's cook hands back the pots clean and sound (35); two dishes are cooked, so that whoever cannot eat the one may eat the other (39); the old and the very young eat before the rest (37); whoever has nothing to give gives a kind word (31); the sleepy have their excuses, and are to be gently encouraged (22); the young honour the old, and the old love the young (63); nothing is to be overdone, or in scraping off the rust one breaks the pot (64). There are many commands and rules in the third person (*lavent, serviant, surgat*), so this is also a book of exercises in the jussive subjunctive. The chapters on the order of the psalms and on punishments are left out, and the steps of humility give only single sentences."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every phrase was searched by script in the cited chapter of one text, that of the Latin Library (`benedict.txt` in the CLTK copy, headed *Regula S.P.N. Benedicti*), with macrons removed, *u/v*, *i/j*, and *ae/æ* made alike, and punctuation dropped. No second text of the Rule was at hand, so the whole collection rests on that one copy *(ūnus fōns)*, and the mark is not repeated in each row. The file `regula.txt` beside it is another work, the Rule of Serapion, Macarius, and Paphnutius, and was not used. The Latin Library copy numbers the chapters but not the sentences, so the citations give the chapter only. It has misprints (*omnimo, petanda, sandala*); lines that contain one are left out, or the word is passed over with \"…\". The Rule's Latin is not classical, and it is quoted as it stands: *Obscultā* for *auscultā*, *aliō* for the dative *aliī*, *lecta* for *lectōs*, *versū* where one expects *versum*, unassimilated *conplē, inpossibilitās*. Macrons are added after Lewis & Short, *æ* is written *ae*, and consonantal *i* and *u* are printed as *j* and *v*. Late words and senses are marked *(vōx recentior)* or *(sēnsus recentior)*, with the classical word where there is one. What Benedict himself quotes from Scripture is noted. A tick in the last column marks what is natural to say to or with a small child."
+   "md": "Benedict wrote his Rule for monks about 540, but most of what he orders is what every household has to order: when to get up, who cooks this week, how much food is enough, where the tools are kept, and what to say to a guest at the door. The lines could be checked against a single transcription of the text only; every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*. The Latin is not always classical, and it is quoted as it stands: *vōx recentior* in a note marks a word later than classical Latin, and *sēnsus recentior* a classical word in a later sense."
   },
   {
    "type": "heading",

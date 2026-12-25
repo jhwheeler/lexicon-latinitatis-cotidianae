@@ -1,29 +1,17 @@
 {
  "slug": "cicero-epistulae",
- "title": "Locī ex epistulīs Cicerōnis — sermō cotīdiānus et epistulāris",
+ "title": "Epistulae — letters to friends and family",
  "rows": 165,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, a message, or a diary. Cite as \"(Att. XII 1, 1)\", \"(Fam. XIV 4, 3)\", \"(Q.fr. II 4, 2)\" — collection, book, letter, section."
-  },
-  {
-   "type": "prose",
-   "md": "**Why the letters are the only real Latin conversation we have.** Everything else that survives is performance: speeches, poems, dialogues composed for the page. The letters to Atticus, to the family, and to Quintus were written fast, often *ante lūcem* or *inter cēnam* dictated to Tiro, sometimes with nothing to say (*nihil erat quod scrīberem*, Att. XII 41, 1) — and Cicero says what they are: *quid, cum cōram sumus et garrīmus quicquid in buccam?* (Att. XII 1, 2); *ego tēcum tamquam mēcum loquor* (Att. VIII 14, 2); *scrībō tamen quia tēcum loquī videor* (Att. XII 53, 1). He defines the genre himself: the plain news-letter *ut certiōrēs facerēmus absentīs*, and beside it the two kinds he likes, *ūnum familiāre et jocōsum, alterum sevērum et grave* (Fam. II 4, 1). The *familiāre et jocōsum* kind is the nearest thing to a recording of a Roman talking."
-  },
-  {
-   "type": "prose",
-   "md": "**Epistolary tense.** The writer puts himself at the reader's moment: what is present to him is written as past, because by the time it is read it will be. So *haec scrīpsī nāvigāns* (Att. XVI 7, 8) = \"I'm writing this on the boat\"; *cum haec scrībēbam* = \"as I write\"; *haec inter cēnam Tīrōnī dictāvī* (Q.fr. III 1, 19) = \"I'm dictating this over dinner\"; *Pompejus erat apud mē, cum haec scrībēbam* (Fam. XVI 10, 2) = \"Pompey is here with me as I write\". Likewise *dederam litterās* = \"I sent a letter\" (past from the reader's standpoint), and *crās* / *hodiē* are from the writer's day. A diary entry written in the evening about the day is the same device: *accubueram hōrā nōnā, cum ad tē … exarāvī* (Fam. IX 26, 1)."
-  },
-  {
-   "type": "prose",
-   "md": "Text checked word by word against the Latin Library mirror (raw.githubusercontent.com/cltk/lat_text_latin_library, the files of the three collections in the folder cicero) with section numbers from the Perseus edition (Purser, OCT); *u* normalised to *v*, macrons added (hidden quantities per Lewis). The Latin Library's *coena*, *quotīdiē*, *quum*, *paullō*, *otii*, *affero*, *mehercule* are silently normalised to *cēna*, *cotīdiē*, *cum*, *paulō*, *ōtī*, *adferō*, *me hercule*; a real difference of reading is printed from the Latin Library and the Perseus reading given in the row; obvious misprints of either are passed over. Att. IV 4a and IX 10 are missing from the Latin Library file and are quoted from Perseus. ✓ in the Parvulīs column = natural to say to or with a small child."
+   "md": "Cicero’s letters to his friend Atticus, to his family, and to his brother Quintus, often written in haste, are the nearest thing we have to the ordinary talk of an educated Roman, and they suit a message, a diary, or a conversation. A Roman letter-writer often puts what he is doing into the past, because it will be past when the letter is read: *haec scrīpsī nāvigāns* is “I am writing this on the boat”. Sections are numbered as in L. C. Purser’s Oxford edition; every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*, and a few old spellings are made regular. A note that names another text in brackets gives its wording where it differs."
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Ad Atticum"
+   "text": "Ad Atticum — to Atticus"
   },
   {
    "type": "loci",
@@ -1116,7 +1104,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Ad familiārēs"
+   "text": "Ad familiārēs — to family and friends"
   },
   {
    "type": "loci",
@@ -2175,7 +2163,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Ad Quīntum frātrem"
+   "text": "Ad Quīntum frātrem — to his brother Quintus"
   },
   {
    "type": "loci",
@@ -2482,7 +2470,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Exempla periodī"
+   "text": "Exempla periodī — model sentences"
   },
   {
    "type": "prose",
@@ -2714,7 +2702,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Prīmum discenda"
+   "text": "Prīmum discenda — what to learn first"
   },
   {
    "type": "prose",
@@ -2727,7 +2715,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Ad ephēmeridem"
+   "text": "Ad ephēmeridem — for a diary"
   },
   {
    "type": "prose",

@@ -1,24 +1,12 @@
 {
  "slug": "lucretius",
- "title": "Locī ex Lucrētiō — *Dē rērum nātūrā*: looking at the world",
+ "title": "Dē rērum nātūrā — looking at the world",
  "rows": 100,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Lines that can be said word for word in front of the thing itself. Cite as \"(Lucr. I 936–938)\": book and line."
-  },
-  {
-   "type": "prose",
-   "md": "**Why Lucretius is the poet of looking at things with a child.** The six books of the *Dē rērum nātūrā* (about 55 BC) set out to free people from fear by explaining the world, and the method is to stop and look: at the dust in a sunbeam, washing drying on the shore, a ring worn thin on the finger, a stone hollowed by drops, the sky in a puddle, one's own shadow. He asks what a child asks: where the thunder comes from and why it is later than the flash, why the mirror swaps right and left, what answers us in the hills, why the magnet pulls, what dogs dream of. Children themselves are often his example: they fear the dark (II 55), get honey round the rim of the medicine cup (I 936), spin until the room turns (IV 400), and point before they can speak (V 1030). *Nōnne vidēs …?* and *nunc age* are his way of taking you by the sleeve. The collection leaves out his quarrel with religion and his arguments about death; what stands here is what he saw."
-  },
-  {
-   "type": "prose",
-   "md": "**Old forms (kept as they stand).** The genitive in two long syllables, *aquāī, viāī, vītāī* = *aquae, viae, vītae*; the passive infinitive in *-ier*, *imitārier, vertier, miserērier* = *imitārī, vertī, miserērī*; *est* fused with the word before it, *suāvest, necessest, fatendumst* = *suāve est, necesse est, fatendum est*; plurals in *-īs*, *vestīs, montīs, volantīs* = *vestēs, montēs, volantēs*; *existit, extent, quoquere, inpete, optunditur* = *exsistit, exstent, coquere, impetū, obtunditur*. In a few lines a final *s* after a short vowel is not sounded before a consonant, as in Ennius: *pugnantibus ventīs* (VI 98), *ārdentibus sōlem* (VI 618), *rēbus loquuntur* (IV 1018); the *s* is written, as the text has it, and the row says so."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every row was compared by program, letter for letter apart from macrons, *j*, *v*, and punctuation, with the Latin Library text (lucretius1.txt to lucretius6.txt), and again with the text of the Tesserae corpus (lucretius.de_rerum_natura.part.1 to 6), which also gives the line numbers. The two are not independent witnesses: they share at least one slip (IV 575 *com* for *cum*, corrected here), so their agreement shows that a line is copied correctly from that edition, not that editors agree on it. Word division follows modern use (*interdum, superest, velutī*). **The metre decides the quantities**: every whole line was scanned as it is written here with a hexameter checker, and every part of a line was tried against the pattern of the verse. Six lines need a remark before they scan, and have it in their row: the three with the unsounded *s*, *eaedem* as two syllables (I 306), *dum* unelided before *abest* (III 1082), and the first *aliīs* as two syllables (IV 637). Two forms have a short *e* that the verse shows: *fulgere* (VI 165) and *dēsierunt* (IV 402). Quantities that the metre cannot show follow Lewis & Short and de Vaan. ✓ in the last column = natural to say to or with a small child."
+   "md": "Lucretius wrote his poem *On the Nature of Things* about 55 BC to free people from fear by explaining the world, and his lines can be said in front of the thing itself: dust in a sunbeam, the sky in a puddle, or one’s own shadow. They follow a public digital text; every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*, and the metre decides the length of a vowel wherever it can. His old forms are kept: *aquāī* is *aquae* (“of water”), *imitārier* is *imitārī* (“to imitate”), and *necessest* is *necesse est* (“it is necessary”)."
   },
   {
    "type": "heading",

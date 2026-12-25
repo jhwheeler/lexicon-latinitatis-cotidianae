@@ -1,24 +1,12 @@
 {
  "slug": "phaedrus",
- "title": "Locī ex Phaedrō — Fābulae Aesōpiae",
+ "title": "Fābulae — the fables of Aesop in verse",
  "rows": 210,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: verses that can be read aloud at story time, retold at bedtime, or dropped verbatim into daily speech. Cited as \"(Phaedr. I 1, 1–3)\" (book, fable, line), \"(Phaedr. III prol. 33–37)\", \"(Phaedr. IV epil. 7)\" and, for the Appendix Perottīna, \"(App. Per. 12)\" or \"(App. Per. 12, 15)\"."
-  },
-  {
-   "type": "prose",
-   "md": "**Why Phaedrus is the bedtime fabulist.** Phaedrus, a freedman of Augustus, put Aesop into Latin iambic verse, and his five books are the only ancient Latin collection of the fables a child still hears today: the wolf and the lamb at the stream (*superior stābat lupus*), the frogs who asked Jupiter for a king and got a log, then a water-snake, the dog who dropped his meat for its reflection, the lion's four shares, the crow with the cheese, the fox and the stork with the narrow jar, the frog who puffed herself up to the size of an ox, the fox and the grapes (*nōndum mātūra est*), the mountain in labour that gave birth to a mouse, the fly on the mule's pole, the bald man who slapped his own head. His fables are short (four to fifteen lines is normal), and the plot is usually in the first lines and the moral at one end or the other, so a parent can read the verses after telling the story in simple Latin. He also has many lines that work as household sayings: *nōn semper ea sunt quae videntur*, *nōn est quod timeās*, *dīc sōdēs*, *quid multa?*, *facit parentēs bonitās, nōn necessitās*, and his prologues and epilogues say why fables exist and why they should be short. Hence the two halves below: (a) *Fābulae*, one or more rows per fable, book by book, with the title as editions print it, the verses to read aloud, and in the Use column a one-line plot a parent can retell, and the moral; (b) *Sermō cotīdiānus*, the prologues and epilogues, the morals as sayings, and the lines for daily speech."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every phrase was checked mechanically, not from memory. Macrons were stripped, *u/v* and *i/j* normalised, and punctuation dropped, and each stretch between ellipses was searched, in order, in two texts: (1) the Perseus text of Lucian Müller's Teubner (Leipzig 1876; PerseusDL *canonical-latinLit*, phi0975.phi001.perseus-lat2), searched within the cited lines, and (2) the Latin Library text (from the GitHub mirror *cltk/lat_text_latin_library*), searched within the whole fable, because the Latin Library prints the fables as prose without line numbers. The two texts usually agree. Where they differ, the phrase follows one of them and the other is given in the Use column as (Müll.: …) or (LL: …). Fable numbers follow the usual modern numbering, that of the Latin Library. In book IV Müller does not count *Sīmius tyrannus* (IV 13), so his IV 13–25 are IV 14–26 here. In the Appendix he joins and drops some pieces, so his 5–30 are App. 7–32 here, and App. 2 is his closing *Epilogus*. Line numbers follow Müller. *u* is normalised to *v* and consonantal *i* to *j*, and full macrons are added: natural quantities per Lewis & Short, hidden quantities per Lewis & Short and Bennett, as in the other collections (*tāctus, cūnctus, rēctē, tēctum, sēnsim, ēlāpsus*). Words that Lewis & Short leave unmarked stay unmarked (*signum, dignus, doctus, pactum, magnus, maximus*), and no macron is written before intervocalic *j* (*ejus, major, pejor*), though a long prefix keeps its mark (*dējectus*). The house spelling is used throughout (*cotīdiē*; *terrāneola* follows *subterrāneus*). The editions' unassimilated prefixes (*adpetit, adnatant, inmiscuit, adtingere*) are kept as printed. No line in the collection is unverified."
-  },
-  {
-   "type": "prose",
-   "md": "✓ in the Parvulīs column = suitable to tell a small child. Where a fable ends badly for the hero (eaten, killed, starved), the Use column says so, and the ✓ is given only where the ending can be softened or stopped early without spoiling the moral."
+   "md": "Phaedrus, a freedman of Augustus, put the fables of Aesop into short Latin poems; the first part gives each fable’s story in brief with verses to read aloud, and the second gives sayings and lines for daily talk. The lines are numbered as in Lucian Müller’s edition (Leipzig, 1876); every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*. A note that names another text in brackets gives its wording where it differs. A fable that ends badly has the mark for small children only where the end can be softened or left out."
   },
   {
    "type": "prose",
@@ -27,7 +15,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber I"
+   "text": "Liber I — book I"
   },
   {
    "type": "loci",
@@ -773,7 +761,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber II"
+   "text": "Liber II — book II"
   },
   {
    "type": "loci",
@@ -957,7 +945,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber III"
+   "text": "Liber III — book III"
   },
   {
    "type": "loci",
@@ -1414,7 +1402,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber IV"
+   "text": "Liber IV — book IV"
   },
   {
    "type": "loci",
@@ -1777,7 +1765,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber V"
+   "text": "Liber V — book V"
   },
   {
    "type": "loci",
@@ -1962,7 +1950,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Appendix Perottīna"
+   "text": "Appendix Perottīna — the fables from Perotti’s copy"
   },
   {
    "type": "loci",
@@ -2349,7 +2337,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Dē fābulīs: prologī et epilogī"
+   "text": "Dē fābulīs: prologī et epilogī — on fables: the prologues and epilogues"
   },
   {
    "type": "loci",
@@ -2802,7 +2790,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Sententiae et morālia"
+   "text": "Sententiae et morālia — sayings and morals"
   },
   {
    "type": "loci",
@@ -3255,7 +3243,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Imperia, quaestiōnēs, salūtātiōnēs"
+   "text": "Imperia, quaestiōnēs, salūtātiōnēs — commands, questions, and greetings"
   },
   {
    "type": "loci",
@@ -3613,7 +3601,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Prīmum discenda"
+   "text": "Prīmum discenda — what to learn first"
   },
   {
    "type": "prose",
@@ -3626,7 +3614,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Notae"
+   "text": "Notae — notes"
   },
   {
    "type": "prose",
@@ -3646,7 +3634,7 @@
   },
   {
    "type": "prose",
-   "md": "**Orthography of the text.** Müller and the Latin Library both keep a few unassimilated prefixes (*adpetit, adnatant*), and Müller has *assequī, assiluit, assuēvī* where the Latin Library has *ad-*, while the Latin Library is fonder of *ad-, in-, con-* generally (*adfectāre, inprūdēns, conrōdere*); such spelling differences are not noted, and the phrase keeps the spelling of the text it follows. Müller's title to I 7 uses the old nominative *vulpis* (the text has *vulpēs*), and Phaedrus has *gruis* for *grūs* (I 8, 7), the contracted *parturībat* (IV 24, 1), and *reccidat* (III 18, 15); these are kept. The accusative plural in *-īs* is kept where Müller prints it (*fortīs*, I 21, 10; *plūrīs*, IV 21, 2). In compounds of *jaciō* our spelling has *j* and keeps the long prefix vowel (*dējectum*, *objectō*, *abjēcit*, *adjēcit*). Phaedrus's *perīclum* (for *perīculum*) is kept where he has it."
+   "md": "**Old forms.** The text keeps some forms that differ from the usual ones: *vulpis* for *vulpēs* (in the title of I 7), *gruis* for *grūs* (I 8, 7), *parturībat* for *parturiēbat* (IV 24, 1), *perīclum* for *perīculum*, and accusative plurals in *-īs* (*fortīs*, I 21, 10; *plūrīs*, IV 21, 2)."
   }
  ]
 }

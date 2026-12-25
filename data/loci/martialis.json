@@ -1,25 +1,17 @@
 {
  "slug": "martialis",
- "title": "Locī ex Mārtiāle — sermō cotīdiānus",
+ "title": "Epigrammata — short poems on food, presents, and friends",
  "rows": 148,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin. Cite as \"(Mart. V 78, 9–10)\", \"(Mart. XIII 30)\", \"(Mart. XIV 223, 1)\"."
-  },
-  {
-   "type": "prose",
-   "md": "**Why Martial is the kitchen-table Latin.** Martial (c. 40–104) wrote the first books of gift-tags: *Xenia* (XIII, food and drink sent as presents) and *Apophoreta* (XIV, \"take-aways\" drawn by lot at the Saturnalia dinner, rich and poor gifts alternating). Each object gets a title (*lemma*) and one elegiac couplet: a caption and a punchline, the two-line meme in its original form, as he says himself: *versibus explicitumst omne duobus opus* (XIV 2, 2), *addita per titulōs sua nōmina rēbus habēbis* (XIII 3, 7). The same eye for cheese, leeks, lamps, and spoons runs through the dinner invitations (V 78, X 48, XI 52) and the country-house poems (III 58, X 47, XII 57). So you can label the pantry, the toy box, and the dinner table in his words."
-  },
-  {
-   "type": "prose",
-   "md": "Text checked mechanically against the Latin Library text in the CLTK plain-text mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/martial/, files mart1–mart14.txt), not quoted from memory. The method: a script parsed each book into numbered epigrams and lines, then stripped macrons, normalised *u/v* and *i/j*, removed punctuation, and searched for every phrase below (and every item in the two lists at the end) in the cited epigram, with segments separated by \"…\" found in order. It also checked that the matched span falls within the cited lines, and checked each Xenia/Apophoreta lemma against the title in the text. All rows pass except three places, where the Latin Library has a misprint and the standard reading is given (V 78, 6 *digitīs*; XII 28, 1 *Pontice*; lemma XIV 163). Numbering follows the Latin Library (= Lindsay's OCT). Where it diverges from other editions, the alternative is given as (al. …). Book XIV is badly line-wrapped in the mirror, so its couplets were re-split at the verse-initial capitals. Macrons are added throughout (hidden quantities per Lewis); *u* is normalised to *v*, and Latin Library spellings such as *inprobe*, *adtulit*, *spongea*, *laxast* are kept. Nothing obscene is included: whole epigrams were skipped, and only tender lines are taken from the Erotion poems (V 34, V 37), Martial's laments for a little slave girl who died just before her sixth birthday. ✓ in the Parvulīs column = natural to say to or with a small child. In verse the metre decides a vowel that can be either: a final *o* that the line shortens is written *-ŏ*, and *mihī, tibī, sibī, ibī* are written where it needs them long."
+   "md": "Martial (about AD 40–104) wrote short, pointed poems about daily life in Rome, and two of his books are made of labels for presents, two lines for each thing, so his words can be put on almost anything in a kitchen or a toy box. Other poems invite friends to dinner or praise a house in the country; nothing obscene is included. The lines follow a public digital text; every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*, and the spelling is otherwise that of the text, with poems and lines numbered as in W. M. Lindsay’s Oxford edition; a final *o* that the verse makes short is printed *ŏ*."
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber I"
+   "text": "Liber I — book I"
   },
   {
    "type": "loci",
@@ -202,7 +194,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber II"
+   "text": "Liber II — book II"
   },
   {
    "type": "loci",
@@ -273,7 +265,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber III"
+   "text": "Liber III — book III"
   },
   {
    "type": "loci",
@@ -438,7 +430,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber IV"
+   "text": "Liber IV — book IV"
   },
   {
    "type": "loci",
@@ -539,7 +531,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber V"
+   "text": "Liber V — book V"
   },
   {
    "type": "loci",
@@ -824,7 +816,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber VI"
+   "text": "Liber VI — book VI"
   },
   {
    "type": "loci",
@@ -895,7 +887,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber VII"
+   "text": "Liber VII — book VII"
   },
   {
    "type": "loci",
@@ -983,7 +975,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber VIII"
+   "text": "Liber VIII — book VIII"
   },
   {
    "type": "loci",
@@ -1054,7 +1046,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber IX"
+   "text": "Liber IX — book IX"
   },
   {
    "type": "loci",
@@ -1094,7 +1086,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber X"
+   "text": "Liber X — book X"
   },
   {
    "type": "loci",
@@ -1416,7 +1408,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber XI"
+   "text": "Liber XI — book XI"
   },
   {
    "type": "loci",
@@ -1612,7 +1604,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber XII"
+   "text": "Liber XII — book XII"
   },
   {
    "type": "loci",
@@ -1746,11 +1738,11 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber XIII — Xenia"
+   "text": "Liber XIII — Xenia — book XIII, presents of food and drink"
   },
   {
    "type": "prose",
-   "md": "Each tag is given with its lemma (in bold in the Use column), which is the vocabulary word."
+   "md": "Each label is given with its title, in bold in the note: that is the name of the thing."
   },
   {
    "type": "loci",
@@ -2173,7 +2165,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Liber XIV — Apophoreta"
+   "text": "Liber XIV — Apophoreta — book XIV, presents for guests to take home"
   },
   {
    "type": "loci",
@@ -2656,7 +2648,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Prīmum discenda"
+   "text": "Prīmum discenda — what to learn first"
   },
   {
    "type": "prose",
@@ -2669,7 +2661,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Dē cibō"
+   "text": "Dē cibō — on food"
   },
   {
    "type": "prose",

@@ -58,10 +58,10 @@ published before (it would fetch the published `offline/` when it builds, or kee
 (Measured by comparing the pages line by line and compressing the result. The files of the last build were made
 again while this was being measured, so the last two figures for C stand for slightly more pages than the table gives, 3,162 and 6,284.)
 
-**C is what I would choose**, if the cost matters: a quarter to a tenth of the bytes, no change in what is kept on
+**C is what I would choose**, if the cost matters: between a twenty-fifth and three tenths of the bytes, no change in what is kept on
 the device or in how a page is opened, and at worst the present behaviour. A is not worth it. The patches would be
-made from the last version of each of the past seven days or so and from the most recent publications. It is some
-days' care with tests, not a small change; until then a limit above which the update asks first ("A newer version:
+made from the last version of each of the past seven days or so and from the most recent publications. It is a
+new design with its own tests, not a small change; until then a limit above which the update asks first ("A newer version:
 19 MB") would be the cheap remedy, if Jack wants one.
 
 ## Beside it: the core

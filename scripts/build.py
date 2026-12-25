@@ -2767,7 +2767,7 @@ def render_concept_page(record, site, categories):
     english, heading = record['english'], record_heading(record)
     lemma = term_head(ordered_terms(record)[0]['latin'])
     return page_shell(f'{english} in Latin: {lemma} · {SITE_NAME}',
-                      f'How to say “{english}” in Latin: {heading}. With the period of each form, its sources and examples.',
+                      f'How to say “{english}” in Latin: {heading}{"" if heading[-1] in ".?!…" else "."} With the period of each form, its sources, and examples.',
                       f'c/{record["id"]}.html', '../', resolve_anchors(render_concept(record, site), site, '../', f'c/{record["id"]}.html'),
                       scripts=('review', 'mine'))
 
@@ -3334,7 +3334,7 @@ TRY_LOOSE = re.compile(r'(?:^| )(?:the|a|an|some|my|your|his|her|its|our|their|o
 def try_key(name):
     """An English name as src/search.js compares it (nameKey there)."""
     text = re.sub(r"['’]", '', re.sub(r'\([^)]*\)', ' ', fold(name)))
-    return re.sub(r'^(?:to|the|a|an) (?=.)', '', re.sub(r'[^a-z0-9]+', ' ', text).strip())
+    return re.sub(r'^(?:to|the|a|an|its(?= (?:my|your|his|her|our|their) )) (?=.)', '', re.sub(r'[^a-z0-9]+', ' ', text).strip())
 
 
 def try_pool(root, site):
@@ -4222,8 +4222,8 @@ def verbum_deest_data(root, site):
 
 
 def about_count(records):
-    """The number in About's own words, "With about 8,200 of them": the entries, rounded down to a hundred."""
-    return f'{records // 100 * 100 or records:,}'
+    """The number in About's own words, "With about 8,200 of them": the entries, to the nearest hundred."""
+    return f'{(records + 50) // 100 * 100 or records:,}'
 
 
 def updated(root):
@@ -4918,7 +4918,7 @@ def build_site(root=ROOT):
     outputs['assets/chartae-data.js'] = chartae
     outputs.update(pictures)
     outputs['assets/practice-data.js'] = practice_data(site)
-    outputs['assets/quotation-cards.js'] = loci_cards.data(quotations, builder)
+    outputs['assets/quotation-cards.js'] = loci_cards.data(quotations, builder, loci_cards.gone(root)[0])
     outputs.update(page_games)
     outputs['review.html'] = render_review_page(root, site)
     outputs['assets/review.js'] = review_script(root)

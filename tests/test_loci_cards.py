@@ -10,7 +10,8 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'tests'))
+sys.path[:0] = [str(ROOT / 'tests'), str(ROOT / 'scripts')]
+import quotation_ids  # noqa: E402
 from test_build import build_site, builder  # noqa: E402  (the build the other tests share)
 
 loci, cards = builder.loci, builder.loci_cards
@@ -104,6 +105,50 @@ class Chosen(unittest.TestCase):
         row = {'slug': 'x', 'cite': 'Verg. Ecl. I 1', 'latin': 'Tityre, tu patulae recubans sub tegmine fagi'}
         self.assertEqual(cards.card_id(row, builder), cards.card_id({**row, 'latin': 'Tītyre, tū patulae recubāns sub tegmine fāgī!'}, builder))
         self.assertNotEqual(cards.card_id(row, builder), cards.card_id({**row, 'cite': 'Verg. Ecl. I 2'}, builder))
+
+
+class Lost(unittest.TestCase):
+    A, B, C, D = (f'plautus:{letter * 10}' for letter in 'abcd')
+
+    def gone(self, moved, removed=()):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / cards.GONE
+            path.parent.mkdir(parents=True)
+            path.write_text(json.dumps({'moved': moved, 'removed': list(removed)}), encoding='utf-8')
+            return cards.gone(temp)
+
+    def test_no_card_has_lost_its_id_with_nothing_said(self):
+        before = quotation_ids.published((ROOT / quotation_ids.IDS).read_text(encoding='utf-8'))
+        now = quotation_ids.current(loci.load(ROOT))
+        self.assertEqual(quotation_ids.problems(before, now, *cards.gone(ROOT)), [])
+        # An id that is not in the list could be lost later with nothing said.
+        self.assertEqual(sorted(now.keys() - before.keys())[:5], [], 'new cards: run python3 scripts/quotation_ids.py --write and commit data/quotation-cards/ids.txt')
+
+    def test_an_id_that_is_gone_must_be_moved_or_removed(self):
+        before = {self.A: ('Asin. 40', 'fiat geratur mos tibi'), self.B: ('Rud. 687', 'bonum animum habete')}
+        now = {self.B: before[self.B], self.C: ('Asin. 41', 'fiat geratur mos tibi')}
+        found = '\n'.join(quotation_ids.problems(before, now, {}, set()))
+        self.assertIn(f'"{self.A}": "{self.C}"', found)      # the pair is offered
+        self.assertIn(cards.GONE, found)
+        self.assertEqual(quotation_ids.problems(before, now, {self.A: self.C}, set()), [])
+        self.assertEqual(quotation_ids.problems(before, now, {}, {self.A}), [])
+        self.assertIn('under "removed"', quotation_ids.problems(before, {self.B: before[self.B]}, {}, set())[0])
+        self.assertIn('is no card', quotation_ids.problems(before, now, {self.A: self.D}, set())[0])
+        self.assertIn('is a card again', quotation_ids.problems(before, {**now, **before}, {self.A: self.C}, set())[0])
+        # A line that moved and was then removed.
+        self.assertEqual(quotation_ids.problems(before, now, {self.A: self.D}, {self.D}), [])
+
+    def test_the_list_of_what_is_gone(self):
+        self.assertEqual(self.gone({self.A: self.B, self.B: self.C}, [self.D]), ({self.A: self.C, self.B: self.C}, {self.D}))
+        for moved, removed in (({self.A: self.B, self.B: self.A}, []), ({self.A: self.B}, [self.A]), ({'plautus': self.B}, []), ({self.A: self.B}, ['aaaaaaaaaa'])):
+            with self.subTest(moved=moved, removed=removed), self.assertRaises(ValueError):
+                self.gone(moved, removed)
+        script = cards.data(loci.load(ROOT), builder, {self.A: self.B})
+        self.assertEqual(json.loads(script[script.index('{'):script.rindex('}') + 1])['moved'], {self.A: self.B})
+
+    def test_the_list_of_ids_is_read_as_it_was_written(self):
+        ids = {self.B: ('Rud. 687–688', 'bonum animum'), self.A: ('Asin. 40', 'fiat')}
+        self.assertEqual(quotation_ids.published(quotation_ids.written(ids)), ids)
 
 
 class Built(unittest.TestCase):

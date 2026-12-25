@@ -222,8 +222,42 @@ test('macrons, decomposed accents and i/j share matching and visible highlights'
   assert.deepEqual(await resultIds(), ids);
   await search('jam'); const withJ = await resultIds();
   await search('iam');
-  assert.deepEqual(await resultIds(), withJ);
+  // The same entries; jam may put the English jam first, which iam never does (ENGLISH_FIRST).
+  assert.deepEqual((await resultIds()).sort(), withJ.sort());
   assert.equal(await page.locator('.search-result mark').count() > 0, true);
+});
+
+test('it’s my turn is my turn, not the verb turn', async () => {
+  for (const [typed, entry] of [["it's my turn", 'my turn'], ['its my turn', 'my turn'], ['It’s your turn!', 'your turn'], ['my turn', 'my turn'], ['your turn', 'your turn'], ['turn', 'turn']]) {
+    await search(typed);
+    assert.equal((await page.locator('.search-result').first().locator('h3').textContent()).replace(/ \(.*/, ''), entry, typed);
+  }
+});
+
+test('ENGLISH_FIRST, on or off, says whether jam is first jam or already', async () => {
+  // The choice between the two is Jack's (src/search.js); each is tried here, whichever is on.
+  const context = await browser.newContext({ serviceWorkers: 'block' }), tab = await context.newPage();
+  const script = readFileSync(new URL('../assets/search.js', import.meta.url), 'utf-8'), constant = /const ENGLISH_FIRST = (?:true|false);/;
+  assert.match(script, constant);
+  for (const on of [true, false]) {
+    await tab.unroute('**/assets/search.js');
+    await tab.route('**/assets/search.js', route => route.fulfill({ contentType: 'text/javascript', body: script.replace(constant, `const ENGLISH_FIRST = ${on};`) }));
+    await tab.goto(url);
+    const first = async typed => {
+      await tab.locator('#search').fill(typed);
+      await tab.waitForFunction(text => document.getElementById('search-results').dataset.for === text, typed);
+      return tab.locator('.search-result').first().evaluate(card => [card.dataset.resultFor, ...[...card.querySelectorAll('[data-sense-for]')].map(line => line.dataset.senseFor)]);
+    };
+    const english = { jam: 'jam', plane: 'plane', sum: 'sum', post: 'post' };
+    for (const [typed, start] of Object.entries(english)) {
+      const ids = await first(typed), own = ids.some(id => new RegExp(`^c-${start}(?:-|$)`).test(id || ''));
+      assert.equal(own, on, `${typed}, ${on}: ${ids}`);
+    }
+    // What is typed with a macron, or can only be Latin, is the Latin word either way.
+    assert.ok((await first('plānē')).includes('c-clearly'), String(on));
+    assert.ok((await first('mons')).includes('c-mountain'), String(on));
+  }
+  await context.close();
 });
 
 test('a Latin word typed whole finds its own entry first, before the entries that quote it', async () => {

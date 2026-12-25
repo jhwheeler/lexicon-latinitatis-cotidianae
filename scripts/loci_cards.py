@@ -13,6 +13,7 @@ rows, and nothing reads a row's own id, which is not kept from one export to the
 from collections import Counter
 import hashlib
 import json
+from pathlib import Path
 import re
 
 import loci
@@ -28,6 +29,10 @@ OTHERS = {('cato', 'Col.'): 'Columella', ('cato', 'Varr.'): 'Varro', ('varro', '
 # Words that are spelt alike in English and in Latin but are not the same word: they give nothing away.
 ALIKE = {'a', 'ad', 'an', 'at', 'die', 'dies', 'do', 'es', 'fare', 'has', 'hic', 'his', 'i', 'in', 'is', 'it', 'late', 'male',
          'me', 'more', 'no', 'o', 'one', 'per', 'quit', 're', 'si', 'sit', 'sum', 'sole', 'tot', 'use', 'us', 'vice'}
+# The ids that are gone, and what became of them: {"moved": {old: new}, "removed": [old]}, each "<collection>:<id>".
+# scripts/quotation_ids.py finds an id that is gone without a line here.
+GONE = 'data/quotation-cards/gone.json'
+CARD = re.compile(r'[a-z0-9-]+:[0-9a-f]{10}')
 REASONS = ('no translation', 'only a part', 'gives the Latin away', 'not one plain line', 'the same line again')
 
 _WORD = re.compile(r"[^\W\d_]+(?:['’-][^\W\d_]+)*")
@@ -129,13 +134,36 @@ def choose(quotations, b):
     return chosen
 
 
-def data(quotations, b):
+def gone(root):
+    """(moved, removed) of GONE, checked in its form; moved leads straight to the last id of a line that has
+    moved more than once."""
+    found = json.loads((Path(root) / GONE).read_text(encoding='utf-8'))
+    loci.require(isinstance(found, dict) and set(found) == {'moved', 'removed'} and isinstance(found['moved'], dict) and isinstance(found['removed'], list),
+                 f'{GONE}: expected "moved" (an object) and "removed" (a list)')
+    moved, removed = found['moved'], found['removed']
+    for key in (*moved, *moved.values(), *removed):
+        loci.require(isinstance(key, str) and CARD.fullmatch(key), f'{GONE}: not a card, <collection>:<id>: {key}')
+    both = sorted(moved.keys() & set(removed))
+    loci.require(not both, f'{GONE}: both moved and removed: {", ".join(both)}')
+    last = {}
+    for old, new in moved.items():
+        way = {old}
+        while new in moved and new not in way:
+            way.add(new)
+            new = moved[new]
+        loci.require(new not in way, f'{GONE}: {old} moves in a circle')
+        last[old] = new
+    return last, set(removed)
+
+
+def data(quotations, b, moved=None):
     """The cards as a script, so that they work from disk as the vocabulary's do. `short` is SHORT, for the
     page to say. Each author (a collection, in reading order; one without cards is left out) has i (its
     slug), n (its name in English), and c, its cards: i (card_id), e (the English), w (when to say it),
     l (the Latin), c (the citation), r (the row's id, for the link to its place), a (the author, where it is not
     the collection's), and u, g, and k, each 1 or not there: among the most usable, long, natural with
-    a small child."""
+    a small child. `moved` has the ids that have moved ({old: new}, from gone): the page takes a reader's
+    progress from the one to the other."""
     authors = []
     for slug, (chosen, _) in choose(quotations, b).items():
         cards = []
@@ -147,4 +175,4 @@ def data(quotations, b):
         if cards:
             authors.append({'i': slug, 'n': quotations['collections'][slug]['english'], 'c': cards})
     return ('window.lexiconQuotationCards = '
-            + json.dumps({'short': SHORT, 'authors': authors}, ensure_ascii=False, separators=(',', ':')) + ';\n')
+            + json.dumps({'short': SHORT, 'moved': moved or {}, 'authors': authors}, ensure_ascii=False, separators=(',', ':')) + ';\n')

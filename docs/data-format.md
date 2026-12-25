@@ -65,7 +65,7 @@ Category headings, filter labels, per-category counts, and the hero entry total 
 
 ## Quotations
 
-`data/loci/` has the quotations (*Locī*): `index.json` and one `<slug>.json` for each collection. The files are exported from the editor's own files; put a new export in whole and never edit one here. `scripts/loci.py` checks them before anything else is built and refuses what does not fit.
+`data/quotation-cards/` keeps readers' progress safe when a quotation is corrected (`ids.txt`, written by `scripts/quotation_ids.py`, and `gone.json`; see AGENTS.md, Quotations). `data/loci/` has the quotations (*Locī*): `index.json` and one `<slug>.json` for each collection. The files are exported from the editor's own files; put a new export in whole and never edit one here. `scripts/loci.py` checks them before anything else is built and refuses what does not fit.
 
 - `index.json`: `groups`, in reading order, each with `latin`, `english`, and `collections` (`slug`, `title`, `rows`: the number of quotations, which must be right); and `occasions` (`id`, `latin`, `english`). A file that is not listed, and a collection without a line in `COLLECTIONS` in `scripts/loci.py` (its English name and its author), are refused.
 - `<slug>.json`: `slug`, `title`, `rows`, an optional `child`, and `blocks`, in order:

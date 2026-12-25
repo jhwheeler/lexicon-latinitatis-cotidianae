@@ -58,6 +58,14 @@ test('a Latin word is found in any of its forms in every collection, by the link
   assert.ok(having('video').every(line => loose.includes(line.id)));
   await type(page, 'mālum');
   assert.ok((await page.locator('#lq-list mark').allTextContents()).every(word => /^māl/i.test(word)));
+  // Nor does a word with a wrong macron fall back on the lines that have it without: the beginning of a word is read with its macrons too.
+  await type(page, 'jam');
+  assert.ok(await total(page) > 0);
+  await type(page, 'jām');
+  assert.equal(await total(page), 0);
+  await type(page, 'vidēb');
+  assert.ok((await page.locator('#lq-list mark').allTextContents()).every(word => /^vidēb/i.test(word)));
+  assert.ok(await total(page) > 0);
   // Every word typed must be in the line.
   await type(page, 'bene ambulatis');
   for (const id of await ids(page)) assert.ok(lines.find(line => line.id === id).words.includes('ambulo'), id);

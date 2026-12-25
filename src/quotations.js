@@ -107,8 +107,15 @@
     }
     return found;
   }
+  // The words looked up already: while a line is typed, or a pasted one mended, only the word that changes is new.
+  const known = new Map();
+  const lookup = typed => {
+    if (known.size > 200) known.clear();
+    if (!known.has(typed)) known.set(typed, lookUp(typed));
+    return known.get(typed);
+  };
   // Where one typed word stands, and which words of a line it is: { at, heads, keys, notes }.
-  function lookup(typed) {
+  function lookUp(typed) {
     const word = fold(typed), long = MACRON.test(typed.normalize('NFC')), wanted = marked(typed);
     const hit = { at: new Set(), heads: new Set(), keys: new Set(), notes: new Set(), latin: false };
     const add = list => { for (const n of list || []) hit.at.add(n); };
@@ -125,11 +132,14 @@
     if (!long) {
       for (const [map, key] of [[noted, word], [kin, stem(word)]]) if (map.has(key)) { add(map.get(key)); hit.notes.add(key); }
     }
-    // Nothing has the word whole: the words that begin so, as it is being typed.
+    // Nothing has the word whole: the words that begin so, as it is being typed, with its macrons if it has any (jām is not jam).
     if (!hit.at.size) {
-      hit.start = word;
-      for (const [key, list] of spelt) if (fold(key).startsWith(word)) add(list);
-      for (const [key, list] of noted) if (key.startsWith(word)) add(list);
+      hit.begins = long ? form => marked(form).startsWith(wanted) : form => fold(form).startsWith(word);
+      for (const [key, list] of spelt) if (hit.begins(key)) add(list);
+      if (!long) {
+        hit.start = word;
+        for (const [key, list] of noted) if (key.startsWith(word)) add(list);
+      }
     }
     hit.latin ||= hit.heads.size > 0;
     return hit;
@@ -179,7 +189,7 @@
     node.innerHTML = unpack(row.latin);
     rewrite(node, LATIN, word => {
       const head = headOf(word), key = marked(word);
-      const found = hits.some(hit => (head && hit.heads.has(head)) || hit.keys.has(key) || (hit.start && fold(word).startsWith(hit.start)));
+      const found = hits.some(hit => (head && hit.heads.has(head)) || hit.keys.has(key) || hit.begins?.(word));
       const link = linked && head ? make('a') : null;
       if (link) link.href = `l/${words.get(head)}.html`;
       if (!found) { if (link) link.textContent = word; return link; }

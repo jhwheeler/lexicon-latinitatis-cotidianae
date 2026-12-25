@@ -25,6 +25,10 @@
   let data = null, loading = null, rendered = null;
   // How many results are drawn at a time; the count line always gives the full number.
   const PAGE = 30;
+  // Where a word typed without macrons is an English headword and a Latin one too (jam and jam, plane and
+  // plānē), whether the English word comes first. Off, the order of the entries decides: the choice is
+  // Jack's. A browser test tries it both ways.
+  const ENGLISH_FIRST = false;
   let current = null, drawn = 0;
   const more = document.createElement('button');
   more.type = 'button'; more.id = 'more-results'; more.className = 'more-results'; more.hidden = true;
@@ -44,9 +48,10 @@
 
   // English ------------------------------------------------------------------------------------
   // An English name as it is compared: without what stands in brackets, punctuation, or apostrophes
-  // (I'm hungry, im hungry), and without the "to" or the article it opens with.
+  // (I'm hungry, im hungry), and without the "to" or the article it opens with. The "it's" of "it's my
+  // turn" goes too, where a possessive follows (so that it is none itself): that is "my turn".
   const plainWords = s => /^[a-z]+(?: [a-z]+)*$/.test(s) ? s : squeeze(strict(s).replace(/\([^)]*\)/g, ' ').replace(/'/g, '').replace(/[^a-z0-9]+/g, ' '));
-  const nameKey = s => { const key = plainWords(s); return key.replace(/^(?:to|the|a|an) (?=.)/, ''); };
+  const nameKey = s => { const key = plainWords(s); return key.replace(/^(?:to|the|a|an|its(?= (?:my|your|his|her|our|their) )) (?=.)/, ''); };
   // More loosely still, without any article or possessive: brush my teeth, brush one’s teeth.
   const LOOSE = /(?:^| )(?:the|a|an|some|my|your|his|her|its|our|their|ones|someones|somebodys)(?= |$)/g;
   const looseKey = key => key.replace(LOOSE, '').trim() || key;
@@ -641,6 +646,7 @@
       // answer, then where it is one of the record's other words.
       // A word found only by reading a typed v as u (tv, tū) comes after the English word typed whole (TV).
       if (word) item.rank = Math.min(item.rank, (word === answer ? 0 : 0.5) + (typedAs(word) ? 0 : 0.6));
+      if (ENGLISH_FIRST && item.named && item.named.own && item.named.tier === 0) item.rank -= 0.02;
       // The word itself (ship) before the entries that only have it inside a longer word (relationship, worship).
       item.whole = Boolean(item.form || item.named || relative) || whole.test(item.text);
     });

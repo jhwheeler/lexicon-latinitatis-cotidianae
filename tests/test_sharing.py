@@ -47,6 +47,13 @@ class SharedLinks(unittest.TestCase):
                 wrong.append(path)
         self.assertEqual(wrong[:10], [], f'{len(wrong)} pages')
 
+    def test_no_description_has_two_stops_together(self):
+        # A dictionary form ends in a full stop of its own (tessera, tesserae f.), and a phrase in its mark.
+        wrong = [path for path, page in self.outputs.items() if path.endswith('.html')
+                 for text in re.findall(r'<meta (?:name="description"|property="og:description") content="([^"]*)">', page)
+                 if re.search(r'[.?!…][”’)]*\s*\.', unescape(text))]
+        self.assertEqual(wrong[:10], [], f'{len(wrong)} pages')
+
     def test_the_picture_is_there_with_the_size_the_tags_state(self):
         picture = self.outputs[sharing.IMAGE]
         self.assertTrue(picture.startswith(b'\x89PNG\r\n\x1a\n'))
@@ -89,8 +96,8 @@ class SharedLinks(unittest.TestCase):
 
 
 class FrontPage(unittest.TestCase):
-    def test_abouts_number_is_the_count_of_the_entries_rounded_down(self):
-        self.assertEqual([builder.about_count(n) for n in (42, 100, 8199, 8232, 12345)], ['42', '100', '8,100', '8,200', '12,300'])
+    def test_abouts_number_is_the_count_of_the_entries_to_the_nearest_hundred(self):
+        self.assertEqual([builder.about_count(n) for n in (42, 100, 8232, 8250, 8495, 12345)], ['42', '100', '8,200', '8,300', '8,500', '12,300'])
         front = build_site(ROOT)['index.html']
         count = len(list((ROOT / 'data/concepts').glob('*.json')))
         self.assertIn(f'With about {builder.about_count(count)} of them, I review whatever I can', front)

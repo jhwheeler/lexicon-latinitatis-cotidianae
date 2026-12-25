@@ -14,7 +14,8 @@ Lewis & Short's own notation: the author ("id." is the author named before it), 
 the work named before it), and all the numbers in order. The one number that may be missing is
 the chapter that the records leave out before a section (Cic. Off. 1, 12, 38 is Off. 1.38; Plin.
 35, 6, 23, § 41 is NH 35.41). If the line quotes Latin, the words must stand beside the reference,
-macrons and the spelling of i/j and u/v apart. Exit status 1 if any line fails."""
+macrons and the spelling apart (i/j, u/v, "literas", "convitium"); the article's own headword may be missing
+there, as the dictionary leaves it out ("res, Cic. de Or. 1, 16, 69" under rusticus). Exit status 1 if any line fails."""
 import argparse
 import gzip
 import html
@@ -33,10 +34,22 @@ ROOT = Path(__file__).resolve().parents[1]
 REFS = (ROOT.parent / 'latinitas/refs', Path('/home/claude/latinitas/refs'))
 MARK = re.compile(r'Lewis (?:&amp;|&) Short')
 # Lewis & Short's other names for a work -> the records' (docs/records.md, abbreviations).
-WORKS = {'cic': {'desen': 'sen', 'vatin': 'vat', 'partor': 'part', 'divincaecil': 'divcaec', 'divincaec': 'divcaec', 'marcell': 'marc',
-                 'deimppomp': 'imppomp', 'tim': 'univ', 'deor': 'deor', 'catil': 'cat', 'amic': 'lael', 'deamic': 'lael', 'acad': 'ac', 'qfr': 'qfr', 'adqfr': 'qfr'},
-         'ter': {'phorm': 'ph'}, 'tac': {'or': 'dial', 'ann': 'a'}, 'plin': {'': 'nh', 'hn': 'nh'}, 'caes': {'bg': 'bg', 'bc': 'bc'},
-         'front': {'aquaed': 'aq'}, 'ov': {'remam': 'ram', 'pont': 'p', 'met': 'm', 'fast': 'f'}, 'isid': {'': 'orig'}, 'mart': {'epigr': ''}, 'app': {'met': 'm'}}
+WORKS = {'cic': {'desen': 'sen', 'vatin': 'vat', 'partor': 'part', 'divincaecil': 'divcaec', 'divincaec': 'divcaec', 'caecil': 'divcaec', 'marcell': 'marc',
+                 'deimppomp': 'imppomp', 'tim': 'univ', 'deor': 'deor', 'catil': 'cat', 'amic': 'lael', 'am': 'lael', 'deamic': 'lael', 'acad': 'ac', 'qfr': 'qfr', 'adqfr': 'qfr',
+                 'quinct': 'quint', 'caec': 'caecin', 'flacc': 'fl', 'sexrosc': 'roscam', 'harusp': 'harresp', 'haruspresp': 'harresp', 'prodom': 'dom', 'divin': 'div',
+                 'redinsen': 'redsen', 'postredinsen': 'redsen', 'postredsen': 'redsen', 'redadquir': 'redquir', 'postredadquir': 'redquir', 'epadbrut': 'adbrut'},
+         'ter': {'phorm': 'ph', 'andr': 'and'}, 'tac': {'or': 'dial', 'ann': 'a', 'am': 'a', 'germ': 'g', 'hist': 'h'}, 'plin': {'': 'nh', 'hn': 'nh'}, 'caes': {'bg': 'bg', 'bc': 'bc'},
+         'front': {'aquaed': 'aq'}, 'hor': {'od': 'c'}, 'serv': {'adverga': 'a', 'verga': 'a', 'advergg': 'g', 'vergg': 'g', 'adverge': 'e', 'verge': 'e'}, 'veg': {'m': 'mil'}, 'ov': {'remam': 'ram', 'pont': 'p', 'met': 'm', 'fast': 'f', 'her': 'h', 'trist': 'tr'}, 'isid': {'': 'orig'},
+         'prud': {'stef': 'perist', 'peristeph': 'perist'}, 'qcic': {'petitcons': 'pet'}, 'mart': {'epigr': ''}, 'app': {'met': 'm'}, 'petr': {'s': '', 'sat': '', 'poet': ''}, 'hier': {'epvestmul': 'ep'}, 'sall': {'cat': 'c', 'jug': 'j'},
+         'plaut': {'epid': 'ep', 'bac': 'bacch', 'asin': 'as', 'amph': 'am', 'casin': 'cas'},
+         'suet': {'cal': 'calig', 'gramm': 'gram', 'vitell': 'vit', 'vitter': 'vitter'},
+         'nep': {'alcib': 'alc', 'pel': 'pelop', 'han': 'hann', 'iph': 'iphicr', 'iphic': 'iphicr', 'hamilc': 'ham', 'cat': 'cato', 'tim': 'timoth'},
+         'sen': {'consadhelv': 'helv', 'conshelv': 'helv', 'adhelv': 'helv', 'consadmarc': 'marc', 'consmarc': 'marc', 'admarc': 'marc', 'constsap': 'const',
+                 'tranqan': 'tranq', 'nq': 'qn', 'hipp': 'hippol', 'oed': 'oedip', 'apocol': 'apoc'},
+         'tert': {'depall': 'pall', 'prax': 'advprax', 'scap': 'adscap', 'adscapul': 'adscap', 'praescrhaeret': 'praescr', 'depraescr': 'praescr', 'poen': 'paen', 'poenit': 'paen',
+                  'depudic': 'pud', 'pudic': 'pud', 'deanim': 'anim'},
+         'vulg': {'psa': 'ps', 'sirach': 'sir', 'eccli': 'sir', 'ecclus': 'sir', 'joan': 'johan', 'joh': 'johan', 'ex': 'exod', 'levit': 'lev', 'ephes': 'eph', 'jerem': 'jer'},
+         'macr': {'somnscip': 'somn', 'sat': 's'}, 'aug': {'civd': 'civ', 'civdei': 'civ', 'cd': 'civ', 'enarrinpsa': 'inpsa'}, 'cassiod': {'varr': 'var'}, 'aus': {'edyll': 'idyll'}}
 AUTHORS = {'cat': 'catull', 'marcemp': 'marcemp'}
 # The dictionary gives the chapter only; the section was read in the text of the work.
 SECTIONS = {('cic', 'tusc', '2.52'): '2.22', ('cic', 'cat', '1.27'): '1.11', ('cic', 'cat', '2.23'): '2.10', ('cic', 'off', '3.68'): '3.17', ('cic', 'clu', '138'): '49'}
@@ -58,9 +71,19 @@ def plain(xml):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', xml))).strip()
 
 
+# Spellings of the dictionary that the records write otherwise; both sides are brought to one before they are compared.
+SPELLINGS = [(re.compile(a), b) for a, b in (
+    (r'\bliter(?=[ai])', 'litter'), (r'\bbrachi', 'bracchi'), (r'\bpulcr', 'pulchr'), (r'\bher(?=us\b|um\b|a\b|ae\b|am\b)', 'er'), (r'\bdelini', 'deleni'), (r'\bcrat\b', 'erat'), (r'intellig', 'intelleg'), (r'\bneglig', 'negleg'), (r'\bconuiti', 'conuici'), (r'\bsolati', 'solaci'),
+    (r'\bepistol', 'epistul'), (r'\bnunci', 'nunti'), (r'\bcoen', 'cen'), (r'\bcauss', 'caus'), (r'lacrym', 'lacrim'), (r'\bquum\b', 'cum'), (r'\bsylu', 'silu'),
+    (r'\bfoemin', 'femin'), (r'\bmoest', 'maest'), (r'\bconditio(?=n|\b)', 'condicio'), (r'iic', 'ic'), (r'\bad(?=([cfglnpt])[aeiou])', r'a\1'), (r'\bad(?=([cfgp])[lr])', r'a\1'),
+    (r'\bad(?=s[aeiou])', 'as'), (r'\bin(?=[mp])', 'im'), (r'\bin(?=[lr][aeiou])', 'i'), (r'\bcon(?=[mp])', 'com'), (r'\bconl', 'coll'))]
+
+
 def words(text):
     text = re.sub(r'[^a-z]+', ' ', fold(text)).strip()
-    return re.sub(r'\bliter(?=a)', 'litter', re.sub(r'\bcrat\b', 'erat', text))  # "literas"; "crat", a misprint
+    for wrong, right in SPELLINGS:
+        text = wrong.sub(right, text)
+    return text
 
 
 def head_key(word):
@@ -90,29 +113,41 @@ author_page = re.compile(r'(?:^|\s)p\.\s*$')
 
 def split_ref(text):
     """'N. D. 2, 48, 124' -> ('nd', ['2', '48', '124'], prologue?)."""
+    text = re.sub(r'(?<=\d) \(\d+\)', '', text)  # "Q. Fr. 2, 13 (15), 4", "Prop. 3 (4), 11, 21": a second numbering in brackets
     m = re.match(r'\W*((?:[^\d§]|\d(?=st|nd))*)', text)
     work = re.sub(r'\b(prooem|praef|prol|fin|init|al|sq|sqq|s)\b\.?', '', m[1])
+    work = re.sub(r'\bpp?\.\s*$', '', work)
     return re.sub(r'p$', '', key(work)) if author_page.search(work) else key(work), re.findall(r'\d+', text[m.end():]), re.findall(r'\b(prooem|praef|prol)\b', text)
 
 
-BARE = re.compile(r"((?:[A-Z][a-z]+\.|Ov|Cato|Varro|id\.),? )(?:((?:(?:de |in |ad |[A-Z][A-Za-z]{0,6}\. ?)*|ib\. ))((?:(?:prol|praef|prooem)\. )?(?:§ ?)?\d+(?:, ?(?:§ ?)?\d+)*)|(l\. l\.))")
+BARE = re.compile(r"((?:[A-Z][a-z]+\.?|id\.?),? )(?:((?:(?:de |in |ad |pro |et |stef\. |[A-Z][A-Za-z]{0,6}(?:[.:] ?|, (?=\d)| )|pp?\. )*|ib\. ))((?:(?:prol|praef|prooem)\. )?(?:§ ?)?\d+(?:(?:, ?|\. (?=\d))(?:§ ?)?\d+)*)|(l\. l\.))")
 
 
 def citations(xml):
     """The article's text, and its citations: (author, work, numbers, start, end) in that text."""
-    text, out, author, work, pos = '', [], '', '', 0
+    text, out, author, work, pos, behind = '', [], '', '', 0, ''
     for m in re.finditer(r'<bibl\b[^>]*>(.*?)</bibl>', xml, re.S):
         before = len(text)
         text = join(text, xml[pos:m.start()])
         a = re.search(r'<author>(.*?)</author>', m[1], re.S)
         rest = plain(m[1][a.end():] if a else m[1])
         name = key(plain(a[1])) if a else ''
+        rest = re.sub(r'^\W*poët\. ', '', rest)
+        before_it = plain_keep(xml[pos:m.start()])
+        split = re.search(r'\bCic\. ((?:Div\. )?(?:in |pro |de |ad )?)$', before_it)
+        if split and name not in ('cic', 'id'):  # "Cic. <bibl><author>Cat.</author> 3, 10, 25": the XML takes the work for an author
+            name, rest = 'cic', split[1] + (plain(a[1]) + ' ' if a else '') + rest
+        inside = re.match(r'\W*(Cic)\. (?=[A-Z])', rest)
+        if inside:  # "<author>id.</author> Cic. Att. 4, 2"
+            name, rest = 'cic', rest[inside.end():]
         # citations that the XML leaves outside its elements
         author, work = bare(plain_keep(xml[pos:m.start()]), before, author, work, out)
         start = len(text)
         text = join(text, m[1])
         pos = m.end()
         w, numbers, pro = split_ref(rest)
+        if name == 'id' and behind and w and not w.startswith('ib'):
+            author, work, behind = behind, '', ''
         if name and name not in ('id', 'idib'):
             if name != author:
                 work = ''
@@ -120,16 +155,48 @@ def citations(xml):
         if w.startswith('ib') or (not w and numbers and name in ('', 'idib') and work):
             w = work
         w = WORKS.get(author, {}).get(w, w)
+        if name in ('id', 'idib') and author != 'cic':
+            meant = w if w == 'am' else WORKS['cic'].get(w, w)
+            if meant in ONLY_CICERO and (author, meant) not in {('nep', 'att'), ('caes', 'fam')}:
+                author, w = 'cic', meant  # "Quint. 4, 3, 17: ..., id. de Or. 2, 58, 235": an author between them has fallen out
+            elif w in PLAYS and author not in ('ter', 'plaut') and len(numbers) == 3:
+                author, w = 'plaut', PLAYS[w]
         if re.match(r'(?:dig|cod(?:th|iust|just))$', w):  # a law book, which the dictionary names without an author
             author, w = w, ''
         work = w
-        after = re.match(r',? ?§ ?(\d+)', plain_keep(xml[pos:pos + 40]))
-        if after and pro:
+        behind_it = plain_keep(xml[pos:pos + 160])[:40]
+        cut = re.match(r' (prol|praef|prooem)\.(?: (?:§ )?(\d+))?', behind_it) if len(numbers) == 1 else None
+        if cut:  # "<bibl>Phaedr. 3</bibl> prol. 30"
+            pro, numbers = pro + [cut[1]], numbers + ([cut[2]] if cut[2] else [])
+        rest_of_it = re.match(r'(?: \(\d+\), (\d+)|, no?\. (\d+)(?:, § (\d+))?)', behind_it)
+        if rest_of_it:  # "Q. Fr. 2, 13</bibl> (15), 4", "Ep. 22</bibl>, no. 35", "34, 8, 19</bibl>, no. 29, § 88"
+            numbers = numbers + [rest_of_it[1] or rest_of_it[3] or rest_of_it[2]]
+        after = re.match(r',? ?§§? ?(\d+)', behind_it)
+        if after and (pro or author == 'plin' and w == 'nh' and '§' not in rest):
             numbers = numbers + [after[1]]
-        letter = re.match(r', ?[aA], ?(\d+)', plain_keep(xml[pos:pos + 40]))
+        more = re.match(r', (\d+)(?=[,;:.]| )', behind_it)
+        most_of_it = re.match(r',? (\d+), (?:§ )?(\d+)(?:, § (\d+))?(?=[,;:.]| |$)', behind_it)
+        if most_of_it and len(numbers) == 1 and author in ('plaut', 'ter', 'plin') and not pro:  # "Ep. 3</bibl>, 3, 22"; "9</bibl> 30, 48, § 91"
+            numbers = numbers + [n for n in most_of_it.groups() if n]
+        if more and len(numbers) == 2 and author in ('plaut', 'ter', 'cic', 'caes', 'hor', 'mart'):  # the XML closes the element before the last number
+            numbers = numbers + [more[1]]
+        book = re.match(r' ([A-Z][a-z]+)\. (\d+), (\d+)', plain_keep(xml[pos:pos + 40]))
+        if author == 'vulg' and not w and len(numbers) == 1 and book:  # "<bibl>Vulg. 2</bibl> Pet. 1, 21"
+            w, numbers = key(numbers[0] + book[1]), numbers + [book[2], book[3]]
+        letter = re.match(r', ?[a-dA-D][,.] ?(\d+)', plain_keep(xml[pos:pos + 40]))
         if letter:  # an enclosed letter, Cic. Att. 9, 2, a, 1, which the XML cuts after the 2
             numbers = numbers + [letter[1]]
+        two = re.match(r'(.*?§ ?\d+), (\d+(?:, ?(?:§ ?)?\d+){2,})$', rest)
+        if two:  # "16, 18, 30, § 73, 16, 43, 84, § 230": two places in one element
+            out.append((author, w, re.findall(r'\d+', two[1]), start, len(text), pro))
+            numbers = re.findall(r'\d+', two[2])
         out.append((author, w, numbers, start, len(text), pro))
+        chain(plain_keep(xml[pos:pos + 200])[:80], len(text), out)
+        quoted = re.search(r'\b([A-Z][a-z]+)\.,? [A-Za-z. ]{0,30}ap\. $', before_it)
+        if quoted and author in GRAMMARIANS and key(quoted[1]) in KNOWN:
+            behind = key(quoted[1])  # "Cic. Fragm. ap. Non. 37, 25; id. Att. 2, 12, 4": this "id." is Cicero, not Nonius
+        elif name not in ('id', 'idib', ''):
+            behind = ''
     bare(plain_keep(xml[pos:]), len(text), author, work, out)
     text = join(text, xml[pos:])
     return text, out
@@ -140,25 +207,61 @@ def plain_keep(xml):
 
 
 def bare(text, offset, author, work, out):
-    for m in BARE.finditer(text):
+    at = 0
+    while m := BARE.search(text, at):
         name = key(m[1])
+        if name in PLAYS and len(re.findall(r'\d+', m[3] or '')) == 3 and not m[2]:  # "Stich. 2, 1, 6": the author has fallen out
+            out.append(('plaut', PLAYS[name], re.findall(r'\d+', m[3]), offset + m.start(), offset + m.end(), []))
+            at = m.end()
+            continue
+        if name == 'ac' and not m[2] and len(re.findall(r'\d+', m[3] or '')) == 3:  # "Ac. 2, 20, 66"
+            out.append(('cic', 'ac', re.findall(r'\d+', m[3]), offset + m.start(), offset + m.end(), []))
+            at = m.end()
+            continue
+        if name == 'ann' and not m[2] and m[3] and re.search(r'\bTac\.', text[max(0, m.start() - 160):m.start()]):  # "So in Tac.: ..., Ann. 2, 30"
+            name, author, work = 'id', 'tac', 'a'
+            out.append((author, work, re.findall(r'\d+', m[3]), offset + m.start(), offset + m.end(), []))
+            at = m.end()
+            continue
+        if name != 'id' and name not in KNOWN:  # "Auster, Ov M. 2, 853": the author may be the next word
+            at = m.start() + len(m[1])
+            continue
+        at = m.end()
         if name != 'id':
-            if name not in KNOWN:
-                continue
             author, work = AUTHORS.get(name, name), ''
         if m[4]:
             continue
         w, numbers, pro = split_ref((m[2] or '') + m[3])
         w = work if w.startswith('ib') else WORKS.get(author, {}).get(w, w)
         work = w
-        out.append((author, w, numbers, offset + m.start(), offset + m.end(), pro))
+        for listed in [[page] for page in numbers] if 'pp.' in (m[2] or '') else [numbers]:  # "Diom. pp. 288, 289 P."
+            out.append((author, w, listed, offset + m.start(), offset + m.end(), pro))
+        chain(text[m.end():m.end() + 80], offset + m.end(), out)
     return author, work
+
+
+def chain(text, offset, out):
+    """The places that follow a citation without a name: "Liv. 3, 26, 3; 5, 11, 5; 8, 12, 17", "Trin. 2, 2, 39 and 40"."""
+    at = 0
+    while m := re.match(r'(; | and )(?:§ ?)?(\d+(?:, ?(?:§ ?)?\d+)*)(?=[ ;:.,)—]|$)', text[at:]):
+        author, w, numbers = out[-1][:3]
+        new = re.findall(r'\d+', m[2])
+        if len(new) < len(numbers):
+            if m[1] != ' and ' or len(new) != 1:
+                return
+            new = numbers[:-1] + new
+        out.append((author, w, new, offset + at + m.start(), offset + at + m.end(), []))
+        at += m.end()
 
 
 def join(text, xml):
     return text + re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', xml)))
 
 
+ONLY_CICERO = {'ac', 'att', 'fam', 'deor', 'off', 'phil', 'tusc', 'verr', 'div', 'fin', 'nd', 'roscam', 'rosccom', 'leg', 'rep', 'brut', 'sest', 'planc', 'mur', 'cael', 'clu', 'lael'}
+PLAYS = {'stich': 'stich', 'aul': 'aul', 'bacch': 'bacch', 'capt': 'capt', 'cas': 'cas', 'cist': 'cist', 'curc': 'curc', 'merc': 'merc', 'mil': 'mil', 'most': 'most',
+         'poen': 'poen', 'ps': 'ps', 'rud': 'rud', 'trin': 'trin', 'truc': 'truc'}
+GRAMMARIANS = {'non', 'gell', 'fest', 'macr', 'prisc', 'charis', 'diom', 'serv', 'quint', 'suet', 'paul', 'don', 'isid', 'lact', 'aug'}
 ONE = re.compile(r'(?P<a>[A-Z][a-z]+\.?(?: Emp\.| Fl\.| Max\.)?)? ?(?P<w>(?:(?:de|Q\.|[A-Z][A-Za-z]*\.?|in|ad)(?: |$))*)(?P<p>(?:prol|praef|prooem)\. ?)?(?P<n>\d+(?:\.\d+)*(?:[–-]\d+)?)')
 
 
@@ -184,25 +287,27 @@ def ours(line):
         pro = re.findall(r'\b(prooem|praef|prol)\b', piece)
         parts = re.sub(r'\b(prooem|praef|prol)\b\.?', '', before).split()
         if parts:
-            if key(parts[0]) in KNOWN:
+            if key(parts[0]) == 'pers' and author == 'plaut' and m[0] and len(re.findall(r'\d+', piece)) == 3:
+                work, parts = 'pers', []  # "Plaut. Aul. 3.3.11; Pers. 4.4.25" is the Persa, not Persius
+            elif key(parts[0]) in KNOWN:
                 author, parts = key(parts[0]), parts[1:]
                 if author in ('val', 'marc', 'cod', 'treb') and parts:
                     author, parts = author + key(parts[0]), parts[1:]
                 work = ''
             if parts and parts != ['p.']:
-                work = key(''.join(parts))
+                work = key(''.join(parts[:-1] if parts[-1] in ('p.', 'pp.') else parts))
         out.append((author, WORKS.get(author, {}).get(work, work), re.findall(r'\d+', re.split('[–-]', piece[m.start():])[0]), pro, key(via[1].split()[0]) if via else ''))
     return out
 
 
 KNOWN = set('cic caes liv plaut plin uerg verg hor ov varr quint cato col suet tac nep sall sen mart petr vitr cels gell juv lucr phaedr curt catull prop tib '
-            'stat ter vulg apul app dig just luc val flor vell pers sil pall front isid tert aug aus scrib marc cod claud macr auct enn fest amm lact cassiod prud hier treb non prisc charis diom apic colum'.split())
+            'stat ter vulg apul app dig just luc val flor vell pers sil pall front isid tert aug aus scrib marc cod claud macr auct enn fest amm lact cassiod prud hier treb non prisc charis diom apic colum mel serv arn eutr hyg veg ambros firm'.split())
 
 
 def same(a, b, dtext=''):
     """Our numbers against the dictionary's."""
     (author, _, n, pro, _), (_, _, d, _, _, dpro) = a, b
-    if bool(pro) != bool(dpro):
+    if bool(pro) != bool(dpro) and not (author in ('plaut', 'ter') and len(d) == 1 and n == d):  # "Plaut. Cas. prol. 9" is line 9
         return False
     if SECTIONS.get((author, a[1], '.'.join(n))) == '.'.join(d):
         return True
@@ -260,7 +365,7 @@ def check(line, latin, dictionary, quoted=''):
     quotes = quoted_words(line)
     if quoted:
         quotes = [quoted]
-    context, last = '', ''
+    context, shown = '', False
     for number, ref in enumerate(refs):
         found = [(name, text, c) for name, text, cs in arts for c in cs
                  if named(ref, c, text) and same(ref, c, text[c[3]:c[4]])
@@ -269,29 +374,50 @@ def check(line, latin, dictionary, quoted=''):
             return 'pass', '', heads[0], ''
         if not found:
             return 'fail', 'reference not in the article: ' + ' '.join([ref[0], ref[1], *ref[2]]), heads[0], context
-        if number == 0 and quotes:
+        if quotes and not shown:
             def beside(hit):
                 name, text, c = hit
                 near = ' ' + words(text[max(0, c[3] - 420):c[4] + 60]) + ' '
-                pieces = [words(p) for q in quotes[:1] for p in re.split(r'…|\.\.\.|\([^)]*\)|\[[^\]]*\]', plain(q))]
+                pieces = [words(p) for q in quotes[:1] for p in re.split(r'…|\.\.\.|—|\([^)]*\)|\[[^\]]*\]', plain(q))]
                 bare = ' ' + words(re.sub(r'\([^)]*\)', ' ', text[max(0, c[3] - 420):c[4] + 60])) + ' '
-                return all(' ' + p + ' ' in near or ' ' + p + ' ' in bare for p in pieces if p)
+                return all(' ' + p + ' ' in near or ' ' + p + ' ' in bare for p in pieces if p) or headword_left_out(name, text, c, pieces)
             hits = [h for h in found if beside(h)]
-            if not hits:
+            if not hits and number == len(refs) - 1:  # of several places, the words may be those of any one
                 return 'fail', 'the words are not beside the reference', heads[0], show(found[0])
-            found = hits
+            if hits:
+                found, shown = hits, True
         context = context or show(found[0])
     return 'pass', '', heads[0], context
 
 
+def headword_left_out(name, text, c, pieces):
+    """The dictionary leaves its headword out of a quotation where the reader can supply it: "res, Cic. de Or. 1, 16, 69" in the
+    article rusticus is rēs rūstica, "aliquem maledictis, id. Fin. 2, 25, 80" under insector is aliquem maledictīs īnsectārī.
+    All the other words must stand together, as the last words before this reference and after the one before it."""
+    stem = re.sub(r'(?:[aeiou]s|um|[aeio]r|[aeio])$', '', head_key(name))
+    if len(stem) < 3 or len(pieces) != 1:
+        return False
+    own = words(stem)[:max(3, len(stem) - 1)]
+    rest = [w for w in pieces[0].split() if not w.startswith(own)]
+    if not rest or len(rest) == len(pieces[0].split()):
+        return False
+    before = re.split(r'\d[^A-Za-z]*(?:[:;.—]|al\.)', text[max(0, c[3] - 200):c[3]])[-1]
+    return words(before.split(':')[-1]).split()[:len(rest)] == rest or words(before).split()[-len(rest):] == rest
+
+
 def literally(line, text):
-    """A line that gives one reference to an author the script has no table for (Fann. de Pond. 8): the same
-    words and numbers, one after another, in the article."""
-    ref = re.sub(r'\s*\(Lewis.*', '', plain(line))
-    if ':' in ref or ';' in ref or not re.search(r'\d', ref):
-        return None
+    """A line that gives one reference to an author the script has no table for (Fann. de Pond. 8, XII Tab. 10.9): the same
+    words and numbers, one after another, in the article; and the words it quotes, if any, before them."""
+    ref = re.sub(r'\s*\(Lewis.*', '', plain(line)).split(':')[0]
+    if ';' in ref or not re.search(r'\d', ref):
+        return False
     parts = re.findall(r'[a-z]+|\d+', fold(ref))
-    return re.search(r'\b' + r'[ ,.§]+'.join(map(re.escape, parts)) + r'\b', fold(text))
+    pieces = [words(p) for q in quoted_words(line)[:1] for p in re.split(r'…|\.\.\.|—|\([^)]*\)', plain(q))]
+    for m in re.finditer(r'\b' + r'[ ,.§]+'.join(map(re.escape, parts)) + r'\b', fold(text)):
+        before = ' ' + words(fold(text)[max(0, m.start() - 300):m.start()]) + ' '
+        if all(' ' + p + ' ' in before for p in pieces if p):
+            return True
+    return False
 
 
 def show(hit):

@@ -1,0 +1,76 @@
+{
+  "id": "boat",
+  "english": "boat",
+  "pos": "noun",
+  "also": [
+    "boats",
+    "small boat",
+    "little boat (to sail in)"
+  ],
+  "domain": "vectura",
+  "terms": [
+    {
+      "latin": "scapha, scaphae f.",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "a small boat, a skiff; a ship’s boat",
+      "evidence": [
+        "Plaut. Rud. 75: <span lang=\"la\">dē nāvī timidae dēsuluērunt in scapham</span>",
+        "Cic. Inv. 2.154"
+      ],
+      "comment": "A boat as against a ship, <span lang=\"la\">nāvis</span>, though <span lang=\"la\">nāvis</span> too may be said of any vessel."
+    },
+    {
+      "latin": "nāvicula, nāviculae f.",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "a small ship, a boat",
+      "evidence": [
+        "Cic. Ac. 2.148: <span lang=\"la\">nōs ad nāviculās nostrās dēscendimus</span> (Lewis &amp; Short)"
+      ]
+    },
+    {
+      "latin": "cumba (cymba), cumbae f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a skiff, a rowing boat, a fishing boat",
+      "evidence": [
+        "Cic. Off. 3.59 (Lewis &amp; Short s.v. <span lang=\"la\">cymba</span>)"
+      ],
+      "comment": "Also the boat of Charon."
+    },
+    {
+      "latin": "linter, lintris f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a boat hollowed out of a tree trunk, a dugout, a punt",
+      "evidence": [
+        "Caes. BG 1.12 (Lewis &amp; Short)"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "nōs ad nāviculās nostrās dēscendimus",
+      "english": "we went down to our boats",
+      "source": "Cic. Ac. 2.148 (Lewis &amp; Short)"
+    }
+  ],
+  "related": [
+    "ship",
+    "rowing-boat",
+    "toy-boat",
+    "motorboat"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/scapha\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: scapha</a>",
+    "<a href=\"https://logeion.uchicago.edu/navicula\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: navicula</a>",
+    "<a href=\"https://logeion.uchicago.edu/cymba\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: cymba</a>",
+    "<a href=\"https://logeion.uchicago.edu/linter\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: linter</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

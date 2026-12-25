@@ -1,0 +1,85 @@
+{
+  "id": "home",
+  "english": "home",
+  "pos": "noun",
+  "also": [
+    "at home",
+    "my home",
+    "home (direction)",
+    "from home",
+    "go home"
+  ],
+  "domain": "domus",
+  "terms": [
+    {
+      "latin": "domus, domūs f.",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "house, home",
+      "evidence": [
+        "Lewis &amp; Short s.v. <span lang=\"la\">domus</span>",
+        "Traupman 328"
+      ],
+      "comment": "The house as the place where one belongs. The three cases below need no preposition."
+    },
+    {
+      "latin": "domī",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "at home",
+      "grammar": "locative, without a preposition",
+      "evidence": [
+        "Plaut. As. 452: <span lang=\"la\">sed sī domī est, Dēmaenetum volēbam</span>",
+        "Traupman 330"
+      ]
+    },
+    {
+      "latin": "domum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "home, to one’s home",
+      "grammar": "accusative of motion, without a preposition",
+      "evidence": [
+        "Plaut. As. 921: <span lang=\"la\">Surge, amātor, ī domum</span>",
+        "Traupman 328"
+      ]
+    },
+    {
+      "latin": "domō",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "from home",
+      "grammar": "ablative of separation, without a preposition",
+      "evidence": [
+        "Caes. BG 1.6: <span lang=\"la\">itinera duo, quibus itineribus domō exīre possent</span>",
+        "Traupman 328"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Surge, amātor, ī domum.",
+      "english": "Get up, lover boy, go home.",
+      "source": "Plaut. As. 921"
+    },
+    {
+      "latin": "Domī sumus.",
+      "english": "We’re at home.",
+      "source": "composed"
+    }
+  ],
+  "related": [
+    "house",
+    "come-home",
+    "hearth-home"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/domus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: domus</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 328, 330."
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

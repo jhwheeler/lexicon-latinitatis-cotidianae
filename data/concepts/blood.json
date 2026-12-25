@@ -2,10 +2,6 @@
   "id": "blood",
   "english": "blood",
   "pos": "noun",
-  "also": [
-    "bleed",
-    "bleeding"
-  ],
   "domain": "corpus",
   "terms": [
     {
@@ -29,15 +25,9 @@
       ]
     }
   ],
-  "phrases": [
-    {
-      "latin": "Sanguis fluit.",
-      "english": "It’s bleeding.",
-      "source": "composed"
-    }
-  ],
   "related": [
-    "wound"
+    "wound",
+    "bleed"
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/sanguis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sanguis</a>",
@@ -46,7 +36,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-12-25",
     "by": "Claude"
   }
 }

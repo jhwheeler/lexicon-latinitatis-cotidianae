@@ -1,0 +1,65 @@
+{
+  "id": "string",
+  "english": "string",
+  "pos": "noun",
+  "also": [
+    "piece of string",
+    "twine"
+  ],
+  "domain": "domus",
+  "terms": [
+    {
+      "latin": "līnum, līnī n.",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "a string, a thread: first flax, then what is made of it",
+      "evidence": [
+        "Cic. Cat. 3.10: <span lang=\"la\">nōs līnum incīdimus, lēgimus</span>",
+        "Plaut. Bacch. 4.4.64: <span lang=\"la\">cēram et tabellās et līnum</span> (Lewis &amp; Short)"
+      ],
+      "comment": "The string that tied up a Roman letter; the thread for sewing is the same word."
+    },
+    {
+      "latin": "fīlum, fīlī n.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a thread; a string",
+      "evidence": [
+        "Traupman 386"
+      ],
+      "comment": "Finer than <span lang=\"la\">līnum</span>: what is spun."
+    },
+    {
+      "latin": "fūniculus, fūniculī m.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a cord, a thin rope",
+      "evidence": [
+        "Cic. Inv. 2.154 (Lewis &amp; Short)"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "nōs līnum incīdimus, lēgimus.",
+      "english": "we cut the string and read it.",
+      "source": "Cic. Cat. 3.10"
+    }
+  ],
+  "related": [
+    "cord",
+    "thread",
+    "rope"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/linum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: linum</a>",
+    "<a href=\"https://logeion.uchicago.edu/filum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: filum</a>",
+    "<a href=\"https://logeion.uchicago.edu/funiculus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: funiculus</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 386."
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

@@ -304,7 +304,7 @@ Jack's rulings (22 December 2026), made so that the lexicon can be shared with a
 - **No names of our own files or workings**: no "grouped card", no "loci collections" (cite the author and the place), no *Precēs*. "Not found in Lewis & Short" is enough.
 - **The owner is not named** where a reader sees it.
 - An example from the readers that is changed for one of these reasons is no longer a quotation of them, and its `source` becomes `composed`.
-- `tests/test_private.py` builds the site and refuses these words in every page and in the data of the search, the practice, and the games. It is a list of words, not a proof: read what you write. `notes/sharing-cleanup-2026-12-22.md` lists what was done and what was left for Jack.
+- `tests/test_private.py` builds the site and refuses these words in every page and in the data of the search, the practice, and the games. It also reads the repository's own files, which are as open as the site, and refuses there the names of the family's places, a pet name, and any word that says who the character is; the names of places are kept in it as hashes. So the seventh reader is cited `Libellus VII, <span lang="la">Diēs ūnus</span>`, without the last word of its title. It is a list of words, not a proof: read what you write. `notes/sharing-cleanup-2026-12-22.md` lists what was done and what was left for Jack.
 
 ## Sources are citations
 

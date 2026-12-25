@@ -6,13 +6,15 @@ some of them say too much. Theodōrus stays, as the name of a character in the e
 title of a game; in the English of an example he is Theo (Jack, 23 December 2026), and nothing
 explains him. So the name in English may stand in an example's English and nowhere else. See AGENTS.md,
 "Nothing private on the site". The test reads what the builder writes, since that is what a reader
-gets: every page, and the data of the search, the practice, and the games.
+gets: every page, and the data of the search, the practice, and the games. And since the repository is
+open, a second test reads its own files: the records, the notes, the documents, the code, and the tests.
 """
 import hashlib
 import html
 import json
 import re
 import sys
+import unicodedata
 import unittest
 from pathlib import Path
 
@@ -33,7 +35,9 @@ PRIVATE = {
 }
 # Names that this file should not spell out either, since the repository is open: the SHA-256 of the
 # first six letters of the word, in lower case.
-UNSAID = {'d311cc3cc1438918ef60b140ec6999acdfa95f6c5f34832fcbe0d210199b5f25'}
+UNSAID = {'d311cc3cc1438918ef60b140ec6999acdfa95f6c5f34832fcbe0d210199b5f25',
+          'e007cde43e5b38419b0166f60a79d88e120edd3376509e099da507973b6da3cb',
+          'a10af5f7acb6d3f21b8382be32f32f7328f633f16a7f21e5b77a88c57eeea3b5'}
 CAPITALISED = re.compile(r'\b[A-Z][a-z]{5}')
 # The owner's name: comments in the pages and the scripts carry it, and no reader sees those. A
 # photographer's name on a picture card is another man's.
@@ -74,6 +78,28 @@ def visible(name, content):
     return content
 
 
+# The repository's own files, which anyone can read as well as the site. Of the list above, what is
+# private in itself may not stand there either: a pet name, who the character is, and the names that
+# are not spelt out. The rest is only out of place on the site: an example keeps the name of its
+# reader as its source, and the instructions name the owner and the files they are about.
+SOURCES = ('data', 'notes', 'docs', 'src', 'scripts', 'tests', 'worker', 'refs', '.github', 'AGENTS.md', 'README.md')
+IN_THE_SOURCES = ('a pet name', 'who the character is')
+STATE_THE_RULE = {'AGENTS.md', 'tests/test_private.py', 'notes/sharing-cleanup-2026-12-22.md'}
+WORD = re.compile(r'[^\W\d_]{6,}')
+
+
+def source_files():
+    for name in SOURCES:
+        path = ROOT / name
+        for file in [path] if path.is_file() else sorted(path.rglob('*')):
+            if file.is_file() and not {'node_modules', '__pycache__', '.wrangler'} & set(file.parts):
+                yield file.relative_to(ROOT).as_posix(), file
+
+
+def unaccented(text):
+    return ''.join(c for c in unicodedata.normalize('NFD', text) if not unicodedata.combining(c))
+
+
 _known = {}
 
 
@@ -97,6 +123,22 @@ class NothingPrivate(unittest.TestCase):
             for what, pattern in [*PRIVATE.items(), ('the owner’s name', OWNER)]:
                 for match in re.finditer(pattern, bare if 'outside an example' in what else text):
                     found.append(f'{name}: {what}: {match.string[max(0, match.start() - 40):match.end() + 40]!r}')
+        self.assertEqual(found[:20], [], f'{len(found)} places; see "Nothing private on the site" in AGENTS.md')
+
+    def test_no_file_of_the_repository_carries_what_is_private(self):
+        found = []
+        for name, path in source_files():
+            try:
+                text = path.read_text(encoding='utf-8')
+            except UnicodeDecodeError:
+                text = ''                       # a picture or a font: only its name is read
+            words = set(WORD.findall(text)) | set(WORD.findall(name))
+            if any(unsaid(start) for word in words for start in {word[:6].lower(), unaccented(word)[:6].lower()}):
+                found.append(f'{name}: a name that is not to be given')
+            if name not in STATE_THE_RULE:
+                for what in IN_THE_SOURCES:
+                    for match in re.finditer(PRIVATE[what], text):
+                        found.append(f'{name}: {what}: {text[max(0, match.start() - 40):match.end() + 40]!r}')
         self.assertEqual(found[:20], [], f'{len(found)} places; see "Nothing private on the site" in AGENTS.md')
 
     def test_the_patterns_find_what_they_are_for(self):

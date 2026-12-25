@@ -40,7 +40,7 @@ WORKS = {'cic': {'desen': 'sen', 'vatin': 'vat', 'partor': 'part', 'divincaecil'
                  'redinsen': 'redsen', 'postredinsen': 'redsen', 'postredsen': 'redsen', 'redadquir': 'redquir', 'postredadquir': 'redquir', 'epadbrut': 'adbrut'},
          'ter': {'phorm': 'ph', 'andr': 'and'}, 'tac': {'or': 'dial', 'ann': 'a', 'am': 'a', 'germ': 'g', 'hist': 'h'}, 'plin': {'': 'nh', 'hn': 'nh'}, 'caes': {'bg': 'bg', 'bc': 'bc'},
          'front': {'aquaed': 'aq'}, 'hor': {'od': 'c'}, 'serv': {'adverga': 'a', 'verga': 'a', 'advergg': 'g', 'vergg': 'g', 'adverge': 'e', 'verge': 'e'}, 'veg': {'m': 'mil'}, 'ov': {'remam': 'ram', 'pont': 'p', 'met': 'm', 'fast': 'f', 'her': 'h', 'trist': 'tr'}, 'isid': {'': 'orig'},
-         'prud': {'stef': 'perist', 'peristeph': 'perist'}, 'qcic': {'petitcons': 'pet'}, 'mart': {'epigr': ''}, 'app': {'met': 'm'}, 'petr': {'s': '', 'sat': '', 'poet': ''}, 'hier': {'epvestmul': 'ep'}, 'sall': {'cat': 'c', 'jug': 'j'},
+         'prud': {'stef': 'perist', 'peristeph': 'perist'}, 'qcic': {'petitcons': 'pet'}, 'mart': {'epigr': ''}, 'app': {'met': 'm'}, 'col': {'rr': ''}, 'petr': {'s': '', 'sat': '', 'poet': ''}, 'hier': {'epvestmul': 'ep'}, 'sall': {'cat': 'c', 'jug': 'j'},
          'plaut': {'epid': 'ep', 'bac': 'bacch', 'asin': 'as', 'amph': 'am', 'casin': 'cas'},
          'suet': {'cal': 'calig', 'gramm': 'gram', 'vitell': 'vit', 'vitter': 'vitter'},
          'nep': {'alcib': 'alc', 'pel': 'pelop', 'han': 'hann', 'iph': 'iphicr', 'iphic': 'iphicr', 'hamilc': 'ham', 'cat': 'cato', 'tim': 'timoth'},
@@ -53,6 +53,49 @@ WORKS = {'cic': {'desen': 'sen', 'vatin': 'vat', 'partor': 'part', 'divincaecil'
 AUTHORS = {'cat': 'catull', 'marcemp': 'marcemp'}
 # The dictionary gives the chapter only; the section was read in the text of the work.
 SECTIONS = {('cic', 'tusc', '2.52'): '2.22', ('cic', 'cat', '1.27'): '1.11', ('cic', 'cat', '2.23'): '2.10', ('cic', 'off', '3.68'): '3.17', ('cic', 'clu', '138'): '49'}
+# The same, for the lines that had taken a chapter of the dictionary for a section: "off 2.49=2.14" is Off. 2.49, in chapter 14.
+SECTIONS_OF_CICERO = """
+agr: 1.7=1.3 3.4=3.2
+arch: 17=8
+balb: 57=26
+brut: 183=49 275=79
+caecin: 11=4 17=6 21=8 39=13 5=2 60=21
+cael: 14=6 16=7 28=12 9=4
+cat: 2.12=2.6 2.20=2.9
+clu: 158=58 179=64
+deor: 1.207=1.48 1.219=1.51 1.6=1.2 1.93=1.20 2.147=2.34 2.14=2.3 2.364=2.89 2.36=2.9
+div: 1.79=1.36 1.94=1.42 2.124=2.60 2.36=2.15 2.57=2.26
+divcaec: 46=14 58=18
+dom: 115=44
+fat: 28=12
+fl: 14=6 26=11 65=27 9=4
+imppomp: 19=7
+inv: 1.35=1.25 2.55=2.18
+lael: 61=17 88=24 99=26
+leg: 1.14=1.4 3.25=3.11
+mil: 27=10 41=15 72=27
+mur: 13=6
+nd: 2.131=2.53 2.164=2.66 3.35=3.14
+off: 1.29=1.9 1.33=1.10 2.49=2.14 2.5=2.2
+par: 34=5.1 51=6.3
+part: 139=40
+phil: 2.30=2.12 2.44=2.18 4.5=4.2
+planc: 96=40
+provcons: 5=3
+rabpost: 8=4
+rep: 1.23=1.15 1.31=1.19 1.37=1.23 1.56=1.36 1.7=1.4 1.8=1.4 2.21=2.11 2.23=2.12 2.24=2.12 2.38=2.21 2.39=2.22 2.6=2.3 2.70=2.44 3.47=3.35 6.29=6.26
+roscam: 135=46 146=50
+rosccom: 36=12
+sest: 24=10 61=28
+top: 58=14
+tusc: 1.12=1.6 2.60=2.25 4.48=4.21
+verr: 2.1.11=2.1.4 2.1.126=2.1.48 2.1.5=2.1.2 2.1.60=2.1.23 2.1.66=2.1.26 2.2.131=2.2.53 2.2.15=2.2.5 2.2.161=2.2.67 2.2.162=2.2.67 2.2.50=2.2.21
+    2.2.55=2.2.23 2.2.66=2.2.27 2.2.74=2.2.30 2.3.187=2.3.80 2.3.195=2.3.84 2.4.107=2.4.48 2.4.109=2.4.49 2.4.134=2.4.60 2.4.146=2.4.65 2.5.46=2.5.18
+    2.5.63=2.5.25
+"""
+for _line in re.sub(r'\n    ', ' ', SECTIONS_OF_CICERO).strip().split('\n'):
+    _work, _pairs = _line.split(': ')
+    SECTIONS.update({('cic', _work, pair.split('=')[0]): pair.split('=')[1] for pair in _pairs.split()})
 # A headword that the XML misprints: its key for carduus is "cardu .s".
 HEADS = {'carduus': 'cardus'}
 CHAPTERS = {'cic', 'plin', 'varr', 'auct', 'liv', 'gell', 'quint', 'sen'}
@@ -120,7 +163,7 @@ def split_ref(text):
     return re.sub(r'p$', '', key(work)) if author_page.search(work) else key(work), re.findall(r'\d+', text[m.end():]), re.findall(r'\b(prooem|praef|prol)\b', text)
 
 
-BARE = re.compile(r"((?:[A-Z][a-z]+\.?|id\.?),? )(?:((?:(?:de |in |ad |pro |et |stef\. |[A-Z][A-Za-z]{0,6}(?:[.:] ?|, (?=\d)| )|pp?\. )*|ib\. ))((?:(?:prol|praef|prooem)\. )?(?:§ ?)?\d+(?:(?:, ?|\. (?=\d))(?:§ ?)?\d+)*)|(l\. l\.))")
+BARE = re.compile(r"((?:[A-Z][a-z]+\.?|id\.?|ib\.(?= \d)),? )(?:((?:(?:de |in |ad |pro |et |stef\. |[A-Z][A-Za-z]{0,6}(?:[.:] ?|, (?=\d)| )|pp?\. )*|ib\. ))((?:(?:prol|praef|prooem)\. )?(?:§ ?)?\d+(?:(?:, ?|\. (?=\d))(?:§ ?)?\d+)*)|(l\. l\.))")
 
 
 def citations(xml):
@@ -131,7 +174,7 @@ def citations(xml):
         text = join(text, xml[pos:m.start()])
         a = re.search(r'<author>(.*?)</author>', m[1], re.S)
         rest = plain(m[1][a.end():] if a else m[1])
-        name = key(plain(a[1])) if a else ''
+        name = {'ib': 'idib'}.get(key(plain(a[1])), key(plain(a[1]))) if a else ''  # "<author>ib.</author> 1, 2, 13"
         rest = re.sub(r'^\W*poët\. ', '', rest)
         before_it = plain_keep(xml[pos:m.start()])
         split = re.search(r'\bCic\. ((?:Div\. )?(?:in |pro |de |ad )?)$', before_it)
@@ -220,6 +263,10 @@ def bare(text, offset, author, work, out):
             continue
         if name == 'ann' and not m[2] and m[3] and re.search(r'\bTac\.', text[max(0, m.start() - 160):m.start()]):  # "So in Tac.: ..., Ann. 2, 30"
             name, author, work = 'id', 'tac', 'a'
+            out.append((author, work, re.findall(r'\d+', m[3]), offset + m.start(), offset + m.end(), []))
+            at = m.end()
+            continue
+        if name == 'ib' and work + author:  # "Cod. Just. 1, 3, 56: mulier, ib. 1, 2, 13"
             out.append((author, work, re.findall(r'\d+', m[3]), offset + m.start(), offset + m.end(), []))
             at = m.end()
             continue

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check every citation marked "(Lewis & Short)" against the article it is said to come from.
 
-    python3 scripts/check_ls_citations.py                       # every record and table of senses
+    python3 scripts/check_ls_citations.py                       # every record (terms and examples) and table of senses
     python3 scripts/check_ls_citations.py --since REV           # only the lines that REV did not have
     python3 scripts/check_ls_citations.py --since REV --until R # the lines that R has and REV had not
     python3 scripts/check_ls_citations.py --sample 0.1 --seed 1 # and print passing lines with their context
@@ -15,7 +15,9 @@ the work named before it), and all the numbers in order. The one number that may
 the chapter that the records leave out before a section (Cic. Off. 1, 12, 38 is Off. 1.38; Plin.
 35, 6, 23, § 41 is NH 35.41). If the line quotes Latin, the words must stand beside the reference,
 macrons and the spelling apart (i/j, u/v, "literas", "convitium"); the article's own headword may be missing
-there, as the dictionary leaves it out ("res, Cic. de Or. 1, 16, 69" under rusticus). Exit status 1 if any line fails."""
+there, as the dictionary leaves it out ("res, Cic. de Or. 1, 16, 69" under rusticus). The examples of a
+record (phrases) are checked in the same way: the article is that of any of its terms, and the
+example's Latin is what must stand beside the reference. Exit status 1 if any line fails."""
 import argparse
 import gzip
 import html
@@ -214,6 +216,9 @@ def citations(xml):
         rest_of_it = re.match(r'(?: \(\d+\), (\d+)|, no?\. (\d+)(?:, § (\d+))?)', behind_it)
         if rest_of_it:  # "Q. Fr. 2, 13</bibl> (15), 4", "Ep. 22</bibl>, no. 35", "34, 8, 19</bibl>, no. 29, § 88"
             numbers = numbers + [rest_of_it[1] or rest_of_it[3] or rest_of_it[2]]
+        page = re.match(r' p\. (\d+) P\.', behind_it) if not numbers else None
+        if page:  # "<bibl>id. ib.</bibl> p. 213 P."
+            numbers = [page[1]]
         after = re.match(r',? ?§§? ?(\d+)', behind_it)
         if after and (pro or author == 'plin' and w == 'nh' and '§' not in rest):
             numbers = numbers + [after[1]]
@@ -437,6 +442,26 @@ def check(line, latin, dictionary, quoted=''):
     return 'pass', '', heads[0], context
 
 
+def check_example(source, terms, dictionary, latin):
+    """An example of a record: its Latin must stand beside its reference in the article of one of the record's terms, or in the
+    article that the source names after "s.v.". Where the source quotes other words itself ("Traupman 186; cf. Cic. Rep. 2.51: …"),
+    the mark is on those, and they are what must stand there."""
+    handbook = re.match(r'(?:Traupman|M-O|Levi)[^;]*(?:;|,(?= cf\.))\s*(cf\. )?(?=.*\d.*\(Lewis)', source)
+    if handbook:  # the phrase is the handbook's; "cf." compares a place and does not say that the phrase stands there
+        source = source[handbook.end():]
+        latin = '' if handbook[1] else latin
+    own = re.search(r'\d:\s*(?!<span)([^<(]+?)\s*\(Lewis', source)
+    if own:
+        source = source.replace(own[1], f'<span lang="la">{own[1]}</span>')
+    if own or quoted_words(source):
+        latin = ''
+    if article_named(source):
+        return check(source, '', dictionary, latin)
+    verdicts = [check(source, term, dictionary, latin) for term in dict.fromkeys(terms)]
+    return next((v for wanted in (('pass',), ('none',), ('fail', 'the words are not beside the reference'), ()) for v in verdicts if v[:len(wanted)] == wanted),
+                ('fail', 'the record has no term', '', ''))
+
+
 def headword_left_out(name, text, c, pieces):
     """The dictionary leaves its headword out of a quotation where the reader can supply it: "res, Cic. de Or. 1, 16, 69" in the
     article rusticus is rēs rūstica, "aliquem maledictis, id. Fin. 2, 25, 80" under insector is aliquem maledictīs īnsectārī.
@@ -487,6 +512,10 @@ def load(revision=None):
                 for line in term.get('evidence', []):
                     if MARK.search(line):
                         out[(name, term['latin'], line, '')] = term.get('gloss') or record['english']
+            terms = tuple(term['latin'] for term in record['terms'])
+            for example in record.get('phrases', []):
+                if MARK.search(example['source']):
+                    out[(name, terms, example['source'], example['latin'])] = example['english']
         else:
             for sense in record['senses']:
                 e = sense.get('example')
@@ -512,7 +541,9 @@ def main():
         before = load(args.since)
         lines = {k: v for k, v in lines.items() if k not in before}
     dictionary = Dictionary(refs)
-    rows = [(k, gloss, check(k[2], k[1], dictionary, k[3])) for k, gloss in lines.items()]
+    rows = [(k, gloss, (check_example if isinstance(k[1], tuple) else check)(k[2], k[1], dictionary, k[3])) for k, gloss in lines.items()]
+    # An example is shown by its own words, a line of evidence by its term's.
+    rows = [((k[0], 'example: ' + k[3], k[2], k[3]) if isinstance(k[1], tuple) else k, gloss, verdict) for k, gloss, verdict in rows]
     if args.out:
         args.out.write_text(''.join('\t'.join([r[0], k[0], k[1], plain(k[2]), g, r[1], r[2], r[3]]) + '\n' for k, g, r in rows), encoding='utf-8')
     failed = [(k, g, r) for k, g, r in rows if r[0] == 'fail']

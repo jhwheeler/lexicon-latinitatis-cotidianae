@@ -18,7 +18,7 @@
   },
   {
    "type": "prose",
-   "md": "**How the text was checked.** Every phrase was checked by script, not from memory, against the Latin Library text via the CLTK mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/ovid/ovid.artis1–3.txt, ovid.rem.txt, ovid.met1–15.txt, ovid.fasti1–6.txt, ovid.tristia1–5.txt, ovid.ponto1–4.txt). The script stripped macrons, normalised *u/v* and *i/j*, treated assimilation spellings as identical (*adsp-/asp-*, *inr-/irr-*, *conl-/coll-*, *volt/vult*), and searched each stretch between ellipses in the cited book. Line numbers come from the Perseus TEI texts (canonical-latinLit phi0959.phi004–009), checked against the Latin Library's own markers (which follow the line they number). That cross-check matters because the Latin Library files run several lines together in *Remedia* and *Fāstī* V, and their numbering drifts in places. Couplets are cited first line–last line. Where the Latin Library reading differs from Perseus, the Latin Library reading is printed and the Perseus reading noted beside it, for example Met. II 91 *pignora*, Met. XIV 630 *virgam*, Fast. IV 399 *nōta*, Fast. IV 440 *rhoean*. Macrons are spelling: full, with hidden quantities per Lewis & Short and Bennett. Examples: *āctus, tāctus, frūctus, jūnctus, vīnctus, lēctus, ustus, fōns, mōns, īnfāns, cōnsuēscō*; *-ēscō* inchoatives; *ānulus, vōmer, āles, ambōrum, ipsīus*. Verse quantities that differ from prose are printed as Ovid scans them (*ipsius* at Fast. I 40). *magnus, maximus, firmus* are unmarked as in Lewis. ✓ in the Parvulīs column = natural to say to or with a small child."
+   "md": "**How the text was checked.** Every phrase was checked by script, not from memory, against the Latin Library text via the CLTK mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/ovid/ovid.artis1–3.txt, ovid.rem.txt, ovid.met1–15.txt, ovid.fasti1–6.txt, ovid.tristia1–5.txt, ovid.ponto1–4.txt). The script stripped macrons, normalised *u/v* and *i/j*, treated assimilation spellings as identical (*adsp-/asp-*, *inr-/irr-*, *conl-/coll-*, *volt/vult*), and searched each stretch between ellipses in the cited book. Line numbers come from the Perseus TEI texts (canonical-latinLit phi0959.phi004–009), checked against the Latin Library's own markers (which follow the line they number). That cross-check matters because the Latin Library files run several lines together in *Remedia* and *Fāstī* V, and their numbering drifts in places. Couplets are cited first line–last line. Where the Latin Library reading differs from Perseus, the Latin Library reading is printed and the Perseus reading noted beside it, for example Met. II 91 *pignora*, Met. XIV 630 *virgam*, Fast. IV 399 *nōta*, Fast. IV 440 *rhoean*. Macrons are spelling: full, with hidden quantities per Lewis & Short and Bennett. Examples: *āctus, tāctus, frūctus, jūnctus, vīnctus, lēctus, ustus, fōns, mōns, īnfāns, cōnsuēscō*; *-ēscō* inchoatives; *ānulus, vōmer, āles, ambōrum, ipsīus*. Verse quantities that differ from prose are printed as Ovid scans them (*ipsius* at Fast. I 40). *magnus, maximus, firmus* are unmarked as in Lewis. ✓ in the Parvulīs column = natural to say to or with a small child. In verse the metre decides a vowel that can be either: a final *o* that the line shortens is written *-ŏ*, and *mihī, tibī, sibī, ibī* are written where it needs them long."
   },
   {
    "type": "heading",
@@ -1031,7 +1031,7 @@
      "cells": [
       "Met.",
       "III 586–591",
-      "pauper et ipse fuit, līnōque solēbat et hāmīs dēcipere et calamō salientīs dūcere piscēs. ars illī sua cēnsus erat. cum trāderet artem, 'accipe quās habeō, studiī successor et hērēs,' dīxit 'opēs.' moriēnsque mihi nīl ille relīquit praeter aquās: ūnum hoc possum appellāre paternum",
+      "pauper et ipse fuit, līnōque solēbat et hāmīs dēcipere et calamō salientīs dūcere piscēs. ars illī sua cēnsus erat. cum trāderet artem, 'accipe quās habeō, studiī successor et hērēs,' dīxit 'opēs.' moriēnsque mihī nīl ille relīquit praeter aquās: ūnum hoc possum appellāre paternum",
       "Acoetes: \"my father was poor himself; he used to trick leaping fish with line and hooks and rod; his craft was his wealth. Handing it on, he said, 'take what riches I have, heir and successor of my trade.' He left me nothing but the waters: that alone I can call my inheritance\" — fishing with father",
       "✓"
      ],
@@ -1541,7 +1541,7 @@
      "cells": [
       "Fast.",
       "I 163–164",
-      "brūma novī prīma est veterisque novissima sōlis: prīncipium capiunt Phoebus et annus īdem",
+      "brūma novī prīma est veterisque novissima sōlis: prīncipium capiunt Phoebus et annus idem",
       "\"midwinter is the first day of the new sun and the last of the old: sun and year begin together\"",
       ""
      ],
@@ -1557,7 +1557,7 @@
      "cells": [
       "Fast.",
       "I 185–188",
-      "'quid volt palma sibi rūgōsaque cārica,' dīxī 'et data sub niveō candida mella cadō?' 'ōmen' ait 'causa est, ut rēs sapor ille sequātur, et peragat coeptum dulcis ut annus iter'",
+      "'quid volt palma sibī rūgōsaque cārica,' dīxī 'et data sub niveō candida mella cadō?' 'ōmen' ait 'causa est, ut rēs sapor ille sequātur, et peragat coeptum dulcis ut annus iter'",
       "\"'what do the date and the wrinkled fig mean, and the white honey given in a snowy jar?' 'It's an omen,' he said, 'so that the taste goes with things, and the year runs sweet the whole way'\" — New Year sweets",
       "✓"
      ],
@@ -1573,7 +1573,7 @@
      "cells": [
       "Fast.",
       "II 853–854",
-      "fallimur, an vēris praenūntia vēnit hirundō, nec metuit, nē qua versa recurrat hiems?",
+      "fallimur, an vēris praenūntia vēnit hirundō, nec metuit, nē quā versa recurrat hiems?",
       "\"am I wrong, or has the swallow come, herald of spring, unafraid that winter may turn and run back?\" — the first swallow",
       "✓"
      ],
@@ -1928,7 +1928,7 @@
      "cells": [
       "Met.",
       "I 270–271",
-      "nūntia Jūnōnis variōs induta colōrēs concipit Īris aquās alimentaque nūbibus adfert",
+      "nūntia Jūnōnis variōs indūta colōrēs concipit Īris aquās alimentaque nūbibus adfert",
       "\"Juno's messenger Iris, dressed in many colours, draws up water and feeds it to the clouds\" — the rainbow",
       "✓"
      ],
@@ -2823,7 +2823,7 @@
      "cells": [
       "Met.",
       "XIV 661–664",
-      "ulmus erat contrā speciōsa nitentibus ūvīs: quam socia postquam pariter cum vīte probāvit, 'at sī stāret' ait 'caelebs sine palmite truncus, nīl praeter frondēs, quārē peterētur, habēret'",
+      "ulmus erat contrā speciōsa nitentibus ūvīs: quam sociā postquam pariter cum vīte probāvit, 'at sī stāret' ait 'caelebs sine palmite truncus, nīl praeter frondēs, quārē peterētur, habēret'",
       "\"opposite stood an elm, lovely with shining grapes; praising it together with its partner vine: 'if the trunk stood single, without the vine,' she said, 'it would have nothing but leaves to make anyone seek it out'\"",
       "✓"
      ],
@@ -2951,7 +2951,7 @@
      "cells": [
       "Met.",
       "IV 89–90",
-      "arbor ibi, niveīs ūberrima pōmīs, ardua mōrus, erat, gelidō contermina fontī",
+      "arbor ibī, niveīs ūberrima pōmīs, ardua mōrus, erat, gelidō contermina fontī",
       "\"there stood a tree, a tall mulberry thick with snow-white fruit, close by a cold spring\" — the mulberry tree",
       "✓"
      ],
@@ -3319,7 +3319,7 @@
       "Met.",
       "VIII 655–656",
       "concutiuntque torum dē mollī flūminis ulvā impositum lectō spondā pedibusque salignīs",
-      "Baucis and Philemon make up the bed for their guests: \"they shake out the mattress of soft river sedge, laid on a couch with frame and feet of willow\"; *sponda*, the bed frame (checked against L&S s.v. *torus*, which quotes 655, and s.v. *sponda*)",
+      "Baucis and Philemon make up the bed for their guests: \"they shake out the mattress of soft river sedge, laid on a couch with frame and feet of willow\"; *sponda*, the bed frame",
       "✓"
      ],
      "occ": [
@@ -3547,7 +3547,7 @@
      "cells": [
       "Pont.",
       "I 3, 35–36",
-      "nesciō quā nātāle solum dulcēdine cūnctōs dūcit et immemorēs nōn sinit esse suī",
+      "nesciŏ quā nātāle solum dulcēdine cūnctōs dūcit et immemorēs nōn sinit esse suī",
       "\"by some sweetness or other our native soil draws us all and won't let us forget it\"",
       "✓"
      ],
@@ -3579,7 +3579,7 @@
      "cells": [
       "Trist.",
       "IV 10, 3",
-      "Sulmō mihi patria est, gelidīs ūberrimus undīs",
+      "Sulmŏ mihī patria est, gelidīs ūberrimus undīs",
       "\"Sulmo is my home town, rich in cold streams\" — put in the name of your own town: *… mihi patria est*",
       "✓"
      ],
@@ -3611,7 +3611,7 @@
      "cells": [
       "Trist.",
       "III 4, 25–26",
-      "crēde mihi, bene quī latuit bene vīxit, et intrā fortūnam dēbet quisque manēre suam",
+      "crēde mihī, bene quī latuit bene vīxit, et intrā fortūnam dēbet quisque manēre suam",
       "\"believe me, he lives well who hides well; each should stay within his own lot\" — the quiet life",
       ""
      ],
@@ -3673,7 +3673,7 @@
      "cells": [
       "Ars",
       "II 9–10",
-      "quid properās, juvenis? mediīs tua pīnus in undīs nāvigat, et longē quem petō portus abest",
+      "quid properās, juvenis? mediīs tua pīnus in undīs nāvigat, et longē quem petŏ portus abest",
       "\"why the hurry, young man? your ship is in mid-sea, and the harbour I'm making for is far off\" — \"are we there yet?\"",
       "✓"
      ],
@@ -3793,7 +3793,7 @@
       "Met.",
       "XV 181–185",
       "sed ut unda impellitur undā urgēturque prior veniente urgetque priōrem, tempora sīc fugiunt pariter pariterque sequuntur et nova sunt semper; nam quod fuit ante, relictum est, fitque quod haut fuerat, mōmentaque cūncta novantur",
-      "\"as wave is driven by wave, the earlier pressed by the one coming as it presses the one before, so the times flee and follow together and are always new\" — watching the stream (the Perseus text has *urgēturque eadem*)",
+      "\"as wave is driven by wave, the earlier pressed by the one coming as it presses the one before, so the times flee and follow together and are always new; for what was before is left behind, what had not been comes to be, and every moment is made afresh\" — watching the stream (the Perseus text has *urgēturque eadem*)",
       "✓"
      ],
      "occ": [
@@ -4016,7 +4016,7 @@
   },
   {
    "type": "prose",
-   "md": "1. tempora cum causīs Latium dīgesta per annum lāpsaque sub terrās ortaque signa canam (Fast. I 1–2)\n2. omnia mūtantur, nihil interit (Met. XV 165)\n3. tempora sīc fugiunt pariter pariterque sequuntur et nova sunt semper (Met. XV 183–184)\n4. tempus edāx rērum (Met. XV 234)\n5. tempora lābuntur, tacitīsque senēscimus annīs (Fast. VI 771)\n6. nesciō quā nātāle solum dulcēdine cūnctōs dūcit et immemorēs nōn sinit esse suī (Pont. I 3, 35–36)\n7. nōn dubia est Ithacī prūdentia, sed tamen optat fūmum dē patriīs posse vidēre focīs (Pont. I 3, 33–34)\n8. ut sumus in Pontō, ter frīgore cōnstitit Hister (Trist. V 10, 1)\n9. jamque opus exēgī, quod nec Jovis īra nec ignis nec poterit ferrum nec edāx abolēre vetustās (Met. XV 871–872)\n10. parve — nec invideō — sine mē, liber, ībis in urbem (Trist. I 1, 1)"
+   "md": "1. tempora cum causīs Latium dīgesta per annum lāpsaque sub terrās ortaque signa canam (Fast. I 1–2)\n2. omnia mūtantur, nihil interit (Met. XV 165)\n3. tempora sīc fugiunt pariter pariterque sequuntur et nova sunt semper (Met. XV 183–184)\n4. tempus edāx rērum (Met. XV 234)\n5. tempora lābuntur, tacitīsque senēscimus annīs (Fast. VI 771)\n6. nesciŏ quā nātāle solum dulcēdine cūnctōs dūcit et immemorēs nōn sinit esse suī (Pont. I 3, 35–36)\n7. nōn dubia est Ithacī prūdentia, sed tamen optat fūmum dē patriīs posse vidēre focīs (Pont. I 3, 33–34)\n8. ut sumus in Pontō, ter frīgore cōnstitit Hister (Trist. V 10, 1)\n9. jamque opus exēgī, quod nec Jovis īra nec ignis nec poterit ferrum nec edāx abolēre vetustās (Met. XV 871–872)\n10. parve — nec invideō — sine mē, liber, ībis in urbem (Trist. I 1, 1)"
   }
  ]
 }

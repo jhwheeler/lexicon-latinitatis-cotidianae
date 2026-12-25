@@ -53,7 +53,7 @@ COLLECTIONS = {
     'vulgata': ('The Vulgate', 'Vulg.'),
     'prudentius': ('Prudentius', 'Prud.'),
     'hieronymus': ('Jerome, Letters', 'Hier.'),
-    'benedictus': ('Benedict, Rule', 'Bened.'),       # not cited in Lewis & Short, so it has no abbreviation there
+    'benedictus': ('Benedict, Rule', 'Bened.'),       # Lewis & Short has "Reg. Bened. 35" (s.v. septimanus)
     'ausonius': ('Ausonius', 'Aus.'),
     'macrobius': ('Macrobius, Saturnalia', 'Macr.'),
     'vives': ('Vives', 'Vīv.'),

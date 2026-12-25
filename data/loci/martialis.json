@@ -14,7 +14,7 @@
   },
   {
    "type": "prose",
-   "md": "Text checked mechanically against the Latin Library text in the CLTK plain-text mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/martial/, files mart1–mart14.txt), not quoted from memory. The method: a script parsed each book into numbered epigrams and lines, then stripped macrons, normalised *u/v* and *i/j*, removed punctuation, and searched for every phrase below (and every item in the two lists at the end) in the cited epigram, with segments separated by \"…\" found in order. It also checked that the matched span falls within the cited lines, and checked each Xenia/Apophoreta lemma against the title in the text. All rows pass except three places, where the Latin Library has a misprint and the standard reading is given (V 78, 6 *digitīs*; XII 28, 1 *Pontice*; lemma XIV 163). Numbering follows the Latin Library (= Lindsay's OCT). Where it diverges from other editions, the alternative is given as (al. …). Book XIV is badly line-wrapped in the mirror, so its couplets were re-split at the verse-initial capitals. Macrons are added throughout (hidden quantities per Lewis); *u* is normalised to *v*, and Latin Library spellings such as *inprobe*, *adtulit*, *spongea*, *laxast* are kept. Nothing obscene is included: whole epigrams were skipped, and only tender lines are taken from the Erotion poems (V 34, V 37), Martial's laments for a little slave girl who died just before her sixth birthday. ✓ in the Parvulīs column = natural to say to or with a small child."
+   "md": "Text checked mechanically against the Latin Library text in the CLTK plain-text mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/martial/, files mart1–mart14.txt), not quoted from memory. The method: a script parsed each book into numbered epigrams and lines, then stripped macrons, normalised *u/v* and *i/j*, removed punctuation, and searched for every phrase below (and every item in the two lists at the end) in the cited epigram, with segments separated by \"…\" found in order. It also checked that the matched span falls within the cited lines, and checked each Xenia/Apophoreta lemma against the title in the text. All rows pass except three places, where the Latin Library has a misprint and the standard reading is given (V 78, 6 *digitīs*; XII 28, 1 *Pontice*; lemma XIV 163). Numbering follows the Latin Library (= Lindsay's OCT). Where it diverges from other editions, the alternative is given as (al. …). Book XIV is badly line-wrapped in the mirror, so its couplets were re-split at the verse-initial capitals. Macrons are added throughout (hidden quantities per Lewis); *u* is normalised to *v*, and Latin Library spellings such as *inprobe*, *adtulit*, *spongea*, *laxast* are kept. Nothing obscene is included: whole epigrams were skipped, and only tender lines are taken from the Erotion poems (V 34, V 37), Martial's laments for a little slave girl who died just before her sixth birthday. ✓ in the Parvulīs column = natural to say to or with a small child. In verse the metre decides a vowel that can be either: a final *o* that the line shortens is written *-ŏ*, and *mihī, tibī, sibī, ibī* are written where it needs them long."
   },
   {
    "type": "heading",
@@ -44,7 +44,7 @@
      "cells": [
       "I",
       "15, 11–12",
-      "nōn est, crēde mihi, sapientis dīcere \"vīvam\": sēra nimis vīta est crāstina: vīve hodiē",
+      "nōn est, crēde mihī, sapientis dīcere \"vīvam\": sēra nimis vīta est crāstina: vīve hodiē",
       "\"don't say 'tomorrow I'll live' — live today\": the free-afternoon motto; *vīve hodiē!* on its own",
       "✓"
      ],
@@ -108,8 +108,8 @@
      "cells": [
       "I",
       "32, 1–2",
-      "nōn amō tē, Sabidī, nec possum dīcere quārē: hoc tantum possum dīcere, nōn amō tē",
-      "the famous dislike: of a food, a chore, the bath (*nōn amō tē, brassica…*)",
+      "nōn amŏ tē, Sabidī, nec possum dīcere quārē: hoc tantum possum dīcere, nōn amŏ tē",
+      "\"I don't like you, Sabidius, and I can't say why; all I can say is this: I don't like you\" — the famous dislike: of a food, a chore, the bath (*nōn amō tē, brassica…*)",
       "✓"
      ],
      "occ": [
@@ -298,7 +298,7 @@
      "cells": [
       "III",
       "45, 5–6",
-      "nōlō mihi pōnās rhombōs mullumve bilībrem nec volō bōlētōs, ostrea nōlō: tacē",
+      "nōlŏ mihī pōnās rhombōs mullumve bilībrem nec volŏ bōlētōs, ostrea nōlŏ: tacē",
       "refusing the whole menu: \"no turbot, no two-pound mullet, no mushrooms, no oysters — just be quiet\" (the host was reciting)",
       "✓"
      ],
@@ -524,7 +524,7 @@
      "cells": [
       "IV",
       "89, 1",
-      "ōhē, jam satis est, ōhē, libelle",
+      "ōhē, jam satis est, ohē, libelle",
       "\"whoa, that's enough now, little book!\" — end of story-time",
       "✓"
      ],
@@ -579,7 +579,7 @@
      "cells": [
       "V",
       "20, 8–10",
-      "sed gestātiō, fābulae, libellī, campus, porticus, umbra, Virgō, thermae, haec essent loca semper, hī labōrēs",
+      "sed gestātiŏ, fābulae, libellī, campus, porticus, umbra, Virgŏ, thermae, haec essent loca semper, hī labōrēs",
       "the ideal day as a list: a drive, stories, books, the park, the arcade, shade, the Aqua Virgo pool, the baths",
       "✓"
      ],
@@ -642,7 +642,7 @@
      "cells": [
       "V",
       "37, 1–3",
-      "puella senibus dulcior mihi cycnīs, agnō Galaesī mollior Phalantīnī, conchā Lucrīnī dēlicātior stāgnī",
+      "puella senibus dulcior mihī cycnīs, agnō Galaesī mollior Phalantīnī, conchā Lucrīnī dēlicātior stāgnī",
       "\"sweeter to me than old swans, softer than a lamb of Galaesus, daintier than a Lucrine shell\": from Martial's lament for the little girl Erotion, who died at five (*puer … dulcior* to a boy)",
       "✓"
      ],
@@ -687,7 +687,7 @@
      "cells": [
       "V",
       "58, 1–2",
-      "crās tē vīctūrum, crās dīcis, Postume, semper: dīc mihi, crās istud, Postume, quandō venit?",
+      "crās tē vīctūrum, crās dīcis, Postume, semper: dīc mihi, crās istud, Postume, quandŏ venit?",
       "answering *crās!*: \"'tomorrow,' you always say — tell me, when does this tomorrow come?\"",
       "✓"
      ],
@@ -849,7 +849,7 @@
      "cells": [
       "VI",
       "15, 1–2",
-      "dum Phaethontēa formīca vagātur in umbrā, inplicuit tenuem sūcina gutta feram",
+      "dum Phaethontēā formīca vagātur in umbrā, inplicuit tenuem sūcina gutta feram",
       "an ant in amber: \"while it wandered in the poplar shade, a drop of amber caught the tiny beast\"",
       "✓"
      ],
@@ -968,7 +968,7 @@
      "cells": [
       "VII",
       "91, 1–2",
-      "dē nostrō, fācunde, tibi, Juvenālis, agellō Sāturnāliciās mittimus, ecce, nucēs",
+      "dē nostrō, fācunde, tibī, Juvenālis, agellō Sāturnāliciās mittimus, ecce, nucēs",
       "sending nuts from our own plot (substitute the name)",
       "✓"
      ],
@@ -1276,7 +1276,7 @@
      "cells": [
       "X",
       "48, 5–6",
-      "Stella, Nepōs, Canī, Ceriālis, Flacce, venītis? septem sigma capit, sex sumus, adde Lupum",
+      "Stella, Nepōs, Cānī, Ceriālis, Flacce, venītis? septem sigma capit, sex sumus, adde Lupum",
       "counting guests: \"are you all coming? the couch takes seven, we're six — add Lupus\"",
       "✓"
      ],
@@ -1323,7 +1323,7 @@
      "cells": [
       "X",
       "48, 13–18",
-      "gustus in hīs; ūna pōnētur cēnula mēnsā, haedus, … et quae nōn egeant ferrō strūctōris ofellae, et faba fabrōrum prōtotomīque rudēs; pullus ad haec cēnīsque tribus jam perna superstes addētur. saturīs mītia pōma dabō",
+      "gustus in hīs; ūnā pōnētur cēnula mēnsā, haedus, … et quae nōn egeant ferrō strūctōris ofellae, et faba fabrōrum prōtotomīque rudēs; pullus ad haec cēnīsque tribus jam perna superstes addētur. saturīs mītia pōma dabō",
       "main course on one table: kid, meatballs that need no carver's knife, workman's beans, fresh sprouts, a chicken, a ham that has survived three dinners; soft fruit for the full",
       "✓"
      ],
@@ -1387,7 +1387,7 @@
       "X",
       "62, 12",
       "aestāte puerī sī valent, satis discunt",
-      "the holiday rule: \"in summer, if children are healthy, they've learned enough\"",
+      "the holiday rule: \"in summer, if children are healthy, they learn enough\"",
       "✓"
      ],
      "occ": [
@@ -1457,7 +1457,7 @@
      "cells": [
       "XI",
       "18, 25–27",
-      "errāstī, Lupe, littera sed ūnā: nam quō tempore praedium dedistī, māllem tū mihi prandium dedissēs",
+      "errāstī, Lupe, litterā sed ūnā: nam quō tempore praedium dedistī, māllem tū mihi prandium dedissēs",
       "the pun *praedium/prandium*: \"one letter wrong — I'd rather you'd given me lunch\"",
       "✓"
      ],
@@ -1489,7 +1489,7 @@
      "cells": [
       "XI",
       "35, 4",
-      "sōlus cēnō, Fabulle, nōn libenter",
+      "sōlus cēnŏ, Fabulle, nōn libenter",
       "\"I don't like eating alone\" — come and sit with me",
       "✓"
      ],
@@ -1536,7 +1536,7 @@
      "cells": [
       "XI",
       "52, 5–6",
-      "prīma tibi dabitur ventrī lactūca movendō ūtilis, et porrīs fīla resecta suīs",
+      "prīma tibī dabitur ventrī lactūca movendō ūtilis, et porrīs fīla resecta suīs",
       "first course: lettuce, good for the bowels, and leek-threads cut from the heads",
       "✓"
      ],
@@ -1597,7 +1597,7 @@
      "cells": [
       "XI",
       "52, 16",
-      "plūs ego polliceor: nīl recitābō tibi",
+      "plūs ego polliceor: nīl recitābŏ tibi",
       "\"I promise more: I won't read you a thing\"",
       ""
      ],
@@ -1654,7 +1654,7 @@
       "XII",
       "28, 1",
       "Hermogenēs tantus mappārum … fūr est",
-      "the napkin thief: \"Hermogenes is such a thief of napkins…\" (al. 29)",
+      "the napkin thief: \"Hermogenes is such a thief of napkins…\" (in other editions 29)",
       "✓"
      ],
      "occ": [
@@ -1668,7 +1668,7 @@
      "cells": [
       "XII",
       "31, 9–10",
-      "sī mihi Nausicaa patriōs concēderet hortōs, Alcinoō possem dīcere \"mālō meōs\"",
+      "sī mihi Nausicaā patriōs concēderet hortōs, Alcinoō possem dīcere \"mālŏ meōs\"",
       "one's own garden: \"if Nausicaa offered me her father's gardens, I could tell Alcinous: 'I prefer mine'\"",
       "✓"
      ],
@@ -1684,7 +1684,7 @@
       "XII",
       "46, 1–2",
       "difficilis facilis, jūcundus acerbus es īdem: nec tēcum possum vīvere, nec sine tē",
-      "to a toddler: \"difficult and easy, sweet and sour all at once: I can't live with you, or without you\" (al. 47)",
+      "to a toddler: \"difficult and easy, sweet and sour all at once: I can't live with you, or without you\" (in other editions 47)",
       "✓"
      ],
      "occ": [
@@ -1731,7 +1731,7 @@
      "cells": [
       "XII",
       "92, 4",
-      "dīc mihi, sī fīās tū leō, quālis eris?",
+      "dīc mihi, sī fīās tū leŏ, quālis eris?",
       "the game: \"tell me, if you turned into a lion, what kind would you be?\"",
       "✓"
      ],
@@ -1820,7 +1820,7 @@
      "cells": [
       "XIII",
       "17, 1–2",
-      "nē tibi pallentēs moveant fastīdia caulēs, nitrāta viridis brassica fīat aquā",
+      "nē tibi pallentēs moveant fastīdia caulēs, nitrātā viridis brassica fīat aquā",
       "**Fascis cōliculī.** a kitchen tip: \"so pale stalks don't put you off, make the cabbage green in soda water\"",
       "✓"
      ],
@@ -1958,7 +1958,7 @@
      "cells": [
       "XIII",
       "36, 1–2",
-      "haec quae Pīcēnīs venit subducta trapētīs inchoat atque eadem fīnit olīva dapēs",
+      "haec quae Pīcēnīs vēnit subducta trapētīs inchoat atque eadem fīnit olīva dapēs",
       "**Cistella olīvārum.** \"the olive starts the meal, and the same olive ends it\"",
       "✓"
      ],
@@ -2018,7 +2018,7 @@
      "cells": [
       "XIII",
       "53, 1–2",
-      "cum pinguis mihi turtur erit, lactūca, valēbis; et cocleās tibi habē. perdere nōlō famem",
+      "cum pinguis mihi turtur erit, lactūca, valēbis; et cocleās tibi habē. perdere nōlŏ famem",
       "**Turturēs.** \"when I've a fat dove, goodbye lettuce; keep your snails. I won't waste my appetite\"",
       "✓"
      ],
@@ -2048,7 +2048,7 @@
      "cells": [
       "XIII",
       "58, 1–2",
-      "aspice quam tumeat magnō jecur ānsere majus! mīrātus dīcēs: \"hoc, rogō, crēvit ubi?\"",
+      "aspice quam tumeat magnō jecur ānsere majus! mīrātus dīcēs: \"hoc, rogŏ, crēvit ubi?\"",
       "**Jecur ānserīnum.** \"look how it swells, bigger than a big goose! You'll gasp: 'where, I ask you, did this grow?'\" — any giant vegetable",
       "✓"
      ],
@@ -2064,7 +2064,7 @@
      "cells": [
       "XIII",
       "59, 1–2",
-      "tōta mihi dormītur hiems et pinguior illō tempore sum quō mē nīl nisi somnus alit",
+      "tōta mihī dormītur hiems et pinguior illō tempore sum quō mē nīl nisi somnus alit",
       "**Glīrēs.** the dormouse, at bedtime: \"I sleep all winter, and I'm fattest when only sleep feeds me\"",
       "✓"
      ],
@@ -2127,7 +2127,7 @@
       "XIII",
       "98, 1–2",
       "pendentem summā capream dē rūpe vidēbis: cāsūram spērēs; dēspicit illa canēs",
-      "**Caprea.** on the mountain: \"you'll see the goat hanging from the top of a cliff; you'd expect it to fall — it looks down on the dogs\" (al. 99)",
+      "**Caprea.** on the mountain: \"you'll see the goat hanging from the top of a cliff; you'd expect it to fall — it looks down on the dogs\" (in other editions 99)",
       "✓"
      ],
      "occ": [
@@ -2143,7 +2143,7 @@
       "XIII",
       "99, 1",
       "dēlicium parvō dōnābis dorcada nātō",
-      "**Dorcas.** \"you'll give a gazelle to your little son as his pet\" (al. 98)",
+      "**Dorcas.** \"you'll give a gazelle to your little son as his pet\" (in other editions 98)",
       "✓"
      ],
      "occ": [
@@ -2396,7 +2396,7 @@
      "cells": [
       "XIV",
       "105, 1–2",
-      "frīgida nōn deerit, nōn deerit calda petentī. sed tū mōrōsa lūdere parce sitī",
+      "frīgida nōn deerit, nōn deerit calda petentī. sed tū mōrōsā lūdere parce sitī",
       "**Urceolī ministrātōriī.** the water jugs: \"cold won't be lacking, nor hot, if you ask; but don't play games with a fussy thirst\"",
       "✓"
      ],
@@ -2443,7 +2443,7 @@
       "XIV",
       "139, 1–2",
       "nōbilius villōsa tegant tibi lintea citrum: orbibus in nostrīs circulus esse potest",
-      "**Mantēle.** napkin/tablecloth: \"let fluffy linen cover your fine citron-wood; on my tables a ring can stay\" (al. 138)",
+      "**Mantēle.** napkin/tablecloth: \"let fluffy linen cover your fine citron-wood; on my tables a ring can stay\" (in other editions 138)",
       "✓"
      ],
      "occ": [
@@ -2597,7 +2597,7 @@
      "cells": [
       "XIV",
       "220, 1–2",
-      "nōn satis est ars sōla cocō: servīre palātum nōlō: cocus dominī dēbet habēre gulam",
+      "nōn satis est ars sōla cocō: servīre palātum nōlŏ: cocus dominī dēbet habēre gulam",
       "**Cocus.** tasting while cooking: \"skill isn't enough: a cook must have his master's palate\"",
       "✓"
      ],
@@ -2612,7 +2612,7 @@
      "cells": [
       "XIV",
       "221, 1–2",
-      "rāra tibi curvā crāticula sūdet ofellā; spūmeus in longā cuspide fūmet aper",
+      "rāra tibī curvā crātīcula sūdet ofellā; spūmeus in longā cuspide fūmet aper",
       "**Crāticula cum veribus.** the grill: \"let the gridiron sizzle with a few chops; let the boar smoke on the long spit\"",
       "✓"
      ],
@@ -2627,7 +2627,7 @@
      "cells": [
       "XIV",
       "222, 1–2",
-      "mīlle tibi dulcēs operum manus ista figūrās extruet: huic ūnī parca labōrat apis",
+      "mīlle tibī dulcēs operum manus ista figūrās extruet: huic ūnī parca labōrat apis",
       "**Pistor dulciārius.** baking biscuits: \"this hand will build you a thousand sweet shapes; for him alone the thrifty bee works\"",
       "✓"
      ],
@@ -2664,7 +2664,7 @@
   },
   {
    "type": "prose",
-   "md": "1. nōn amō tē, Sabidī, nec possum dīcere quārē (I 32, 1)\n2. ōhē, jam satis est, ōhē, libelle (IV 89, 1)\n3. quae tua sunt, tibi habē: quae mea, redde mihi (X 51, 16)\n4. rūstice, redde pilam (XIV 46, 2)\n5. redde pilam: sonat aes thermārum. lūdere pergis? (XIV 163, 1)\n6. surgite: jam vēndit puerīs jentācula pistor (XIV 223, 1)\n7. sūme, tolle, dōnō (VI 30, 2)\n8. curre, age (VIII 67, 5)\n9. māne venī potius (VIII 67, 9)\n10. dīc mihi, crās istud, Postume, quandō venit? (V 58, 2)\n11. dīc mihi, sī fīās tū leō, quālis eris? (XII 92, 4)\n12. nec tēcum possum vīvere, nec sine tē (XII 46, 2)\n13. haec satis in gustū. cētera nōsse cupis? (XI 52, 12)\n14. perdere nōlō famem (XIII 53, 2)\n15. vīve hodiē (I 15, 12)"
+   "md": "1. nōn amŏ tē, Sabidī, nec possum dīcere quārē (I 32, 1)\n2. ōhē, jam satis est, ohē, libelle (IV 89, 1)\n3. quae tua sunt, tibi habē: quae mea, redde mihi (X 51, 16)\n4. rūstice, redde pilam (XIV 46, 2)\n5. redde pilam: sonat aes thermārum. lūdere pergis? (XIV 163, 1)\n6. surgite: jam vēndit puerīs jentācula pistor (XIV 223, 1)\n7. sūme, tolle, dōnō (VI 30, 2)\n8. curre, age (VIII 67, 5)\n9. māne venī potius (VIII 67, 9)\n10. dīc mihi, crās istud, Postume, quandŏ venit? (V 58, 2)\n11. dīc mihi, sī fīās tū leŏ, quālis eris? (XII 92, 4)\n12. nec tēcum possum vīvere, nec sine tē (XII 46, 2)\n13. haec satis in gustū. cētera nōsse cupis? (XI 52, 12)\n14. perdere nōlŏ famem (XIII 53, 2)\n15. vīve hodiē (I 15, 12)"
   },
   {
    "type": "heading",
@@ -2677,7 +2677,7 @@
   },
   {
    "type": "prose",
-   "md": "- cāseus Etruscae signātus imāgine Lūnae praestābit puerīs prandia mīlle tuīs (XIII 30)\n- sī sine carne volēs jentācula sūmere frūgī (XIII 31, 1) — breakfast\n- Pīcentīna Cerēs niveō sīc nectare crēscit ut levis acceptā spongea turget aquā (XIII 47) — bread in milk\n- candida sī croceōs circumfluit unda vitellōs (XIII 40, 1) — a fried egg\n- inchoat atque eadem fīnit olīva dapēs (XIII 36, 2)\n- clūdere quae cēnās lactūca solēbat avōrum, dīc mihi, cūr nostrās inchoat illa dapēs? (XIII 14)\n- nitrāta viridis brassica fīat aquā (XIII 17, 2) — keep the cabbage green\n- ēdistī quotiēns, ōscula clūsa datō (XIII 18, 2) — after leeks\n- sed nōn pōtantī mē tibi nectar erō (XIII 22, 2) — grapes\n- ipsa merum sēcum portat et ipsa salem (XIII 23, 2) — figs\n- haec melimēla placent (XIII 24, 2) — quinces in honey\n- pōma sumus Cybelēs: procul hinc discēde, viātor (XIII 25, 1) — pine nuts\n- pultibus hinc niveīs grāta corōna datur (XIII 35, 2) — sausage on polenta\n- cētera redde cocō (XIII 52, 2)\n- cum pinguis mihi turtur erit, lactūca, valēbis (XIII 53, 1)\n- musteus est: properā, cārōs nec differ amīcōs (XIII 55, 1) — \"come and eat, it's fresh\"\n- hoc, rogō, crēvit ubi? (XIII 58, 2)\n- vīvum dā mare: fortis erit (XIII 79, 2)\n- rhombus lātior est tamen patellā (XIII 81, 2)\n- cortice dēpositā mollis echīnus erit (XIII 86, 2)\n- Pallados ā silvīs nōbile nectar apis (XIII 104, 2) — honey\n- sī sapis, adde piper (XIII 5, 2)\n- sum cocleīs habilis, sed nec minus ūtilis ōvīs (XIV 121, 1) — the spoon\n- rāra tibi curvā crāticula sūdet ofellā (XIV 221, 1) — the grill\n- mīlle tibi dulcēs operum manus ista figūrās extruet (XIV 222, 1–2) — biscuit shapes"
+   "md": "- cāseus Etruscae signātus imāgine Lūnae praestābit puerīs prandia mīlle tuīs (XIII 30)\n- sī sine carne volēs jentācula sūmere frūgī (XIII 31, 1) — breakfast\n- Pīcentīna Cerēs niveō sīc nectare crēscit ut levis acceptā spongea turget aquā (XIII 47) — bread in milk\n- candida sī croceōs circumfluit unda vitellōs (XIII 40, 1) — a fried egg\n- inchoat atque eadem fīnit olīva dapēs (XIII 36, 2)\n- clūdere quae cēnās lactūca solēbat avōrum, dīc mihi, cūr nostrās inchoat illa dapēs? (XIII 14)\n- nitrātā viridis brassica fīat aquā (XIII 17, 2) — keep the cabbage green\n- ēdistī quotiēns, ōscula clūsa datō (XIII 18, 2) — after leeks\n- sed nōn pōtantī mē tibi nectar erō (XIII 22, 2) — grapes\n- ipsa merum sēcum portat et ipsa salem (XIII 23, 2) — figs\n- haec melimēla placent (XIII 24, 2) — quinces in honey\n- pōma sumus Cybelēs: procul hinc discēde, viātor (XIII 25, 1) — pine nuts\n- pultibus hinc niveīs grāta corōna datur (XIII 35, 2) — sausage on polenta\n- cētera redde cocō (XIII 52, 2)\n- cum pinguis mihi turtur erit, lactūca, valēbis (XIII 53, 1)\n- musteus est: properā, cārōs nec differ amīcōs (XIII 55, 1) — \"come and eat, it's fresh\"\n- hoc, rogŏ, crēvit ubi? (XIII 58, 2)\n- vīvum dā mare: fortis erit (XIII 79, 2)\n- rhombus lātior est tamen patellā (XIII 81, 2)\n- cortice dēpositā mollis echīnus erit (XIII 86, 2)\n- Pallados ā silvīs nōbile nectar apis (XIII 104, 2) — honey\n- sī sapis, adde piper (XIII 5, 2)\n- sum cocleīs habilis, sed nec minus ūtilis ōvīs (XIV 121, 1) — the spoon\n- rāra tibī curvā crātīcula sūdet ofellā (XIV 221, 1) — the grill\n- mīlle tibī dulcēs operum manus ista figūrās extruet (XIV 222, 1–2) — biscuit shapes"
   }
  ]
 }

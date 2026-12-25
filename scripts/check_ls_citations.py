@@ -107,6 +107,15 @@ for _line in re.sub(r'\n    ', ' ', SECTIONS_OF_CICERO).strip().split('\n'):
     _work, _pairs = _line.split(': ')
     SECTIONS.update({('cic', _work, pair.split('=')[0]): pair.split('=')[1] for pair in _pairs.split()})
 SECTIONS['auct', 'her', '4.29'] = '4.21'
+# How many verses of Terence stand before each scene, in the Oxford text's numbers.
+TERENCE = {
+    'ad': '1.1=25 1.2=80 2.1=154 2.2=208 2.3=253 2.4=264 3.1=287 3.2=298 3.3=354 3.4=446 3.5=510 4.1=516 4.2=539 4.3=591 4.4=609 4.5=634 4.6=712 4.7=718 5.1=762 5.2=775 5.3=786 5.4=854 5.5=881 5.6=888 5.7=898 5.8=923 5.9=957',
+    'and': '1.1=27 1.2=171 1.3=205 1.4=227 1.5=235 2.1=300 2.2=337 2.3=374 2.4=403 2.5=411 2.6=431 3.1=458 3.2=480 3.3=532 3.4=579 3.5=607 4.1=624 4.2=683 4.3=715 4.4=739 4.5=795 5.1=819 5.2=841 5.3=871 5.4=903 5.5=956 5.6=964',
+    'eun': '1.1=45 1.2=80 2.1=206 2.2=231 2.3=292 3.1=390 3.2=453 3.3=506 3.4=538 3.5=548 4.1=614 4.2=628 4.3=642 4.4=667 4.5=726 4.6=738 4.7=770 5.1=816 5.2=839 5.3=909 5.4=922 5.5=970 5.6=1001 5.7=1024 5.8=1030',
+    'heaut': '1.1=52 1.2=174 2.1=212 2.2=228 2.3=241 2.4=380 3.1=409 3.2=511 3.3=561 4.1=613 4.2=667 4.3=678 4.4=722 4.5=748 4.6=804 4.7=828 4.8=841 5.1=873 5.2=953 5.3=1002 5.4=1023 5.5=1044',
+    'hec': '1.1=57 1.2=75 2.1=197 2.2=242 2.3=273 3.1=280 3.2=335 3.3=360 3.4=414 3.5=450 4.1=515 4.2=576 4.3=606 4.4=622 5.1=726 5.2=766 5.3=798 5.4=840',
+    'ph': '1.1=34 1.2=50 1.3=152 1.4=178 2.1=230 2.2=314 2.3=347 2.4=440 3.1=464 3.2=484 3.3=533 4.1=566 4.2=590 4.3=605 4.4=681 4.5=712 5.1=727 5.2=765 5.3=783 5.4=819 5.5=828 5.6=840 5.7=893 5.8=989'}
+TERENCE = {play: {scene.split('=')[0]: int(scene.split('=')[1]) for scene in scenes.split()} for play, scenes in TERENCE.items()}
 # A headword that the XML misprints: its key for carduus is "cardu .s".
 HEADS = {'carduus': 'cardus'}
 CHAPTERS = {'cic', 'plin', 'varr', 'auct', 'liv', 'gell', 'quint', 'sen'}
@@ -147,11 +156,21 @@ def head_key(word):
 class Dictionary:
     def __init__(self, refs):
         with gzip.open(refs / 'lewis-short.xml.gz', 'rt', encoding='utf-8') as f:
-            xml = f.read()
-        self.raw = defaultdict(list)
+            self.read(f.read())
+
+    @classmethod
+    def of(cls, xml):
+        dictionary = cls.__new__(cls)
+        dictionary.read(xml)
+        return dictionary
+
+    def read(self, xml):
+        self.raw, self.cache = defaultdict(list), {}
         for m in re.finditer(r'<entryFree[^>]*\bkey="([^"]+)"[^>]*>(.*?)</entryFree>', xml, re.S):
-            self.raw[head_key(m[1])].append((m[1], m[2]))
-        self.cache = {}
+            # The XML files some compounds under the prefix, with a number: its super6 is "sŭpĕr -ēmĭnĕo", its re2 "rĕ -nāvĭgo".
+            whole = re.match(r'\s*<orth[^>]*>([^<\s]+) -([^<\s,]+)</orth>', m[2])
+            name = plain(whole[1] + whole[2]) if whole else m[1]
+            self.raw[head_key(name)].append((name, m[2]))
 
     def articles(self, word):
         k = head_key(word)
@@ -357,7 +376,8 @@ def ours(line):
                 work = ''
             if parts and parts != ['p.']:
                 work = key(''.join(parts[:-1] if parts[-1] in ('p.', 'pp.') else parts))
-        out.append((author, WORKS.get(author, {}).get(work, work), re.findall(r'\d+', re.split('[–-]', piece[m.start():])[0]), pro, key(via[1].split()[0]) if via else ''))
+        out.append((author, WORKS.get(author, {}).get(work, work), re.findall(r'\d+', re.split('[–-]', piece[m.start():])[0]), pro, key(via[1].split()[0]) if via else '',
+                    (re.search(r'[–-](\d+)$', piece) or ['', ''])[1]))  # the end of a range, "842–844"
     return out
 
 
@@ -367,13 +387,14 @@ KNOWN = set('cic caes liv plaut plin uerg verg hor ov varr quint cato col suet t
 
 def same(a, b, dtext=''):
     """Our numbers against the dictionary's."""
-    (author, _, n, pro, _), (_, _, d, _, _, dpro) = a, b
+    author, n, pro, d, dpro = a[0], a[2], a[3], b[2], b[5]
     if bool(pro) != bool(dpro) and not (author in ('plaut', 'ter') and len(d) == 1 and n == d):  # "Plaut. Cas. prol. 9" is line 9
         return False
     if SECTIONS.get((author, a[1], '.'.join(n))) == '.'.join(d):
         return True
-    if author == 'ter' and len(n) == 1 and len(d) == 3:
-        return True  # Terence is cited by the line, where the dictionary has act, scene, and verse
+    if author == 'ter' and len(n) == 1 and len(d) == 3:  # Terence is cited by the line, where the dictionary has act, scene, and verse
+        before = TERENCE.get(a[1], {}).get('.'.join(d[:2]))
+        return before is not None and int(n[0]) - 1 <= before + int(d[2]) <= int(a[5] or n[0]) + 1  # editions divide some verses differently
     if (author, a[1]) == ('cic', 'par') and d[-1:] == n:
         return True
     if author == 'plin' and a[1] == 'nh' and len(d) == 4 and [d[0], d[-1]] == n:
@@ -382,7 +403,20 @@ def same(a, b, dtext=''):
         return True  # De agri cultura has one book, which the dictionary sometimes counts
     if ', p. ' in dtext and len(d) > len(n) and d[:len(re.findall(r'\d+', dtext.split(', p. ')[0]))] == n:
         return True  # the page of an edition, after the whole reference
+    if more_exact(author, a[1], n, d):
+        return True
     return n == d or (author in CHAPTERS and len(d) == len(n) + 1 and len(d) >= 2 and d[:-2] + d[-1:] == n)
+
+
+# How many numbers a full place has, in the works whose chapters are divided into sections of their own.
+DEPTH = {'caes': 3, 'liv': 3, 'quint': 3, 'gell': 3, 'curt': 3, 'vell': 3, 'just': 3, 'val': 3, 'valmax': 3, 'col': 3, 'vitr': 3, 'cels': 3, 'plinep': 3,
+         'tac': 3, 'tacagr': 2, 'tacg': 2, 'tacdial': 2, 'suet': 2, 'sall': 2, 'nep': 2, 'senep': 2, 'senben': 3, 'senira': 3, 'cicatt': 3, 'cicfam': 3, 'cicqfr': 3}
+
+
+def more_exact(author, work, n, d):
+    """The line has the section where the dictionary gives the chapter only ("Sall. C. 43 fin." is our C. 43.4). Whether it is the
+    right section only the text can say, so these lines are counted apart."""
+    return len(d) >= 1 and n[:-1] == d and len(n) == DEPTH.get(author + work, 0 if author in ('cic', 'plin', 'sen') else DEPTH.get(author, 0))
 
 
 def author_same(a, b):
@@ -426,12 +460,12 @@ def check(line, latin, dictionary, quoted=''):
     quotes = quoted_words(line)
     if quoted:
         quotes = [quoted]
-    context, shown = '', False
+    context, shown, note = '', False, ''
     for number, ref in enumerate(refs):
         found = [(name, text, c) for name, text, cs in arts for c in cs
                  if named(ref, c, text) and same(ref, c, text[c[3]:c[4]])
                  and (not ref[4] or ref[4] in key(text[max(0, c[3] - 60):c[3] + 12]))]
-        if not found and len(refs) == 1 and any(literally(line, text) for _, text, _ in arts):
+        if not found and len(refs) == 1 and any(literally(line, text, quotes) for _, text, _ in arts):
             return 'pass', '', heads[0], ''
         if not found:
             return 'fail', 'reference not in the article: ' + ' '.join([ref[0], ref[1], *ref[2]]), heads[0], context
@@ -441,14 +475,23 @@ def check(line, latin, dictionary, quoted=''):
                 near = ' ' + words(text[max(0, c[3] - 420):c[4] + 60]) + ' '
                 pieces = [words(p) for q in quotes[:1] for p in re.split(r'…|\.\.\.|—|\([^)]*\)|\[[^\]]*\]', plain(q))]
                 bare = ' ' + words(re.sub(r'\([^)]*\)', ' ', text[max(0, c[3] - 420):c[4] + 60])) + ' '
-                return all(' ' + p + ' ' in near or ' ' + p + ' ' in bare for p in pieces if p) or headword_left_out(name, text, c, pieces)
+                return all(' ' + p + ' ' in near or ' ' + p + ' ' in bare for p in pieces if p)
+
+            def supplied(hit):
+                name, text, c = hit
+                return headword_left_out(name, text, c, [words(p) for q in quotes[:1] for p in re.split(r'…|\.\.\.|—|\([^)]*\)|\[[^\]]*\]', plain(q))])
             hits = [h for h in found if beside(h)]
+            if not hits:
+                hits = [h for h in found if supplied(h)]
+                note = 'headword supplied' if hits else note
             if not hits and number == len(refs) - 1:  # of several places, the words may be those of any one
                 return 'fail', 'the words are not beside the reference', heads[0], show(found[0])
             if hits:
                 found, shown = hits, True
+        if all(more_exact(ref[0], ref[1], ref[2], c[2]) for _, _, c in found):
+            note = note or 'more exact than the dictionary'
         context = context or show(found[0])
-    return 'pass', '', heads[0], context
+    return 'pass', note, heads[0], context
 
 
 def check_example(source, terms, dictionary, latin):
@@ -483,18 +526,24 @@ def headword_left_out(name, text, c, pieces):
     if not rest or len(rest) == len(pieces[0].split()):
         return False
     before = re.split(r'\d[^A-Za-z]*(?:[:;.—]|al\.)', text[max(0, c[3] - 200):c[3]])[-1]
-    return words(before.split(':')[-1]).split()[:len(rest)] == rest or words(before).split()[-len(rest):] == rest
+    last = before.split(':')[-1]
+    cuts = [0] + [m.end() for m in re.finditer(r'[,;:.()—]', last)] + [len(last)]
+    # The words must be a whole clause, from its beginning or up to the reference: where the dictionary prints the headword
+    # among them ("quoad intinguntur calami"), or another word, they must agree as they stand.
+    return any(words(last[:cut]).split() == rest for cut in cuts) or any(words(last[cut:]).split() == rest for cut in cuts)
 
 
-def literally(line, text):
+def literally(line, text, quotes):
     """A line that gives one reference to an author the script has no table for (Fann. de Pond. 8, XII Tab. 10.9): the same
     words and numbers, one after another, in the article; and the words it quotes, if any, before them."""
     ref = re.sub(r'\s*\(Lewis.*', '', plain(line)).split(':')[0]
     if ';' in ref or not re.search(r'\d', ref):
         return False
     parts = re.findall(r'[a-z]+|\d+', fold(ref))
-    pieces = [words(p) for q in quoted_words(line)[:1] for p in re.split(r'…|\.\.\.|—|\([^)]*\)', plain(q))]
+    pieces = [words(p) for q in quotes[:1] for p in re.split(r'…|\.\.\.|—|\([^)]*\)', plain(q))]
     for m in re.finditer(r'\b' + r'[ ,.§]+'.join(map(re.escape, parts)) + r'\b', fold(text)):
+        if '§§' not in m[0] and re.match(r'[ ,.§]+\d', fold(text)[m.end():]):
+            continue  # the beginning of a longer place
         before = ' ' + words(fold(text)[max(0, m.start() - 300):m.start()]) + ' '
         if all(' ' + p + ' ' in before for p in pieces if p):
             return True
@@ -563,6 +612,8 @@ def main():
         for k, g, r in random.Random(args.seed).sample(passed, round(len(passed) * args.sample)):
             print(f'\n{Path(k[0]).stem} | {k[1]} | {plain(g)} | {plain(k[2])}\n    …{r[3]}')
     print(f'{len(rows)} lines, {len(passed)} pass, {len(failed)} fail, {len(rows) - len(passed) - len(failed)} name the article only')
+    for note in ('headword supplied', 'more exact than the dictionary'):  # these pass on the reader's word: --out lists them
+        print(f'    of those that pass, {note}: {sum(r[1] == note for _, _, r in passed)}')
     return bool(failed)
 
 

@@ -1,0 +1,1927 @@
+{
+ "slug": "lucretius",
+ "title": "Locī ex Lucrētiō — *Dē rērum nātūrā*: looking at the world",
+ "rows": 100,
+ "child": "Parvulīs",
+ "blocks": [
+  {
+   "type": "prose",
+   "md": "Lines that can be said word for word in front of the thing itself. Cite as \"(Lucr. I 936–938)\": book and line."
+  },
+  {
+   "type": "prose",
+   "md": "**Why Lucretius is the poet of looking at things with a child.** The six books of the *Dē rērum nātūrā* (about 55 BC) set out to free people from fear by explaining the world, and the method is to stop and look: at the dust in a sunbeam, washing drying on the shore, a ring worn thin on the finger, a stone hollowed by drops, the sky in a puddle, one's own shadow. He asks what a child asks: where the thunder comes from and why it is later than the flash, why the mirror swaps right and left, what answers us in the hills, why the magnet pulls, what dogs dream of. Children themselves are often his example: they fear the dark (II 55), get honey round the rim of the medicine cup (I 936), spin until the room turns (IV 400), and point before they can speak (V 1030). *Nōnne vidēs …?* and *nunc age* are his way of taking you by the sleeve. The collection leaves out his quarrel with religion and his arguments about death; what stands here is what he saw."
+  },
+  {
+   "type": "prose",
+   "md": "**Old forms (kept as they stand).** The genitive in two long syllables, *aquāī, viāī, vītāī* = *aquae, viae, vītae*; the passive infinitive in *-ier*, *imitārier, vertier, miserērier* = *imitārī, vertī, miserērī*; *est* fused with the word before it, *suāvest, necessest, fatendumst* = *suāve est, necesse est, fatendum est*; plurals in *-īs*, *vestīs, montīs, volantīs* = *vestēs, montēs, volantēs*; *existit, extent, quoquere, inpete, optunditur* = *exsistit, exstent, coquere, impetū, obtunditur*. In a few lines a final *s* after a short vowel is not sounded before a consonant, as in Ennius: *pugnantibus ventīs* (VI 98), *ārdentibus sōlem* (VI 618), *rēbus loquuntur* (IV 1018); the *s* is written, as the text has it, and the row says so."
+  },
+  {
+   "type": "prose",
+   "md": "**How the text was checked.** Every row was compared by program, letter for letter apart from macrons, *j*, *v*, and punctuation, with the Latin Library text (lucretius1.txt to lucretius6.txt), and again with the text of the Tesserae corpus (lucretius.de_rerum_natura.part.1 to 6), which also gives the line numbers. The two are not independent witnesses: they share at least one slip (IV 575 *com* for *cum*, corrected here), so their agreement shows that a line is copied correctly from that edition, not that editors agree on it. Word division follows modern use (*interdum, superest, velutī*). **The metre decides the quantities**: every whole line was scanned as it is written here with a hexameter checker, and every part of a line was tried against the pattern of the verse. Six lines need a remark before they scan, and have it in their row: the three with the unsounded *s*, *eaedem* as two syllables (I 306), *dum* unelided before *abest* (III 1082), and the first *aliīs* as two syllables (IV 637). Two forms have a short *e* that the verse shows: *fulgere* (VI 165) and *dēsierunt* (IV 402). Quantities that the metre cannot show follow Lewis & Short and de Vaan. ✓ in the last column = natural to say to or with a small child."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Lūx, sōl, umbra — light, sun, and shadow"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-ii-114-115",
+     "cite": "Lucr. II 114–115",
+     "cells": [
+      "Lucr.",
+      "II 114–115",
+      "contemplātor enim, cum sōlis lūmina cumque īnsertī fundunt radiī per opāca domōrum",
+      "\"just watch, whenever the rays that get in pour the sun's light through the dark of a house\" — the shaft of light through the shutters, before you point at the dust in it",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-ii-116-117",
+     "cite": "Lucr. II 116–117",
+     "cells": [
+      "Lucr.",
+      "II 116–117",
+      "multa minūta modīs multīs per ināne vidēbis corpora miscērī radiōrum lūmine in ipsō",
+      "\"you will see many tiny bodies mingling in many ways through the empty air, right in the light of the rays\" — the motes of dust dancing in a sunbeam",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-ii-801-802",
+     "cite": "Lucr. II 801–802",
+     "cells": [
+      "Lucr.",
+      "II 801–802",
+      "plūma columbārum quō pactō in sōle vidētur, quae sita cervīcēs circum collumque corōnat",
+      "\"the way the down of doves looks in the sun, the down that lies round the nape and rings the neck\" — a pigeon in the street whose neck turns green and purple as it walks",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-364-365",
+     "cite": "Lucr. IV 364–365",
+     "cells": [
+      "Lucr.",
+      "IV 364–365",
+      "umbra vidētur item nōbīs in sōle movērī et vestīgia nostra sequī gestumque imitārī",
+      "\"our shadow, too, seems to us to move in the sunshine, to follow our footsteps, and to copy our gestures\" — the first game with one's own shadow on a wall",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "iter"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-iv-324-325",
+     "cite": "Lucr. IV 324–325",
+     "cells": [
+      "Lucr.",
+      "IV 324–325",
+      "splendida porrō oculī fugitant vītantque tuērī. sōl etiam caecat, contrā sī tendere pergās",
+      "\"eyes run away from dazzling things and avoid looking at them; the sun even blinds you if you go on staring at it\" — sunglasses, and why one does not look at the sun",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-ii-206-207",
+     "cite": "Lucr. II 206–207",
+     "cells": [
+      "Lucr.",
+      "II 206–207",
+      "nocturnāsque facēs caelī sublīme volantīs nōnne vidēs longōs flammārum dūcere tractūs …?",
+      "\"and don't you see how the torches of the night, flying high in the sky, draw long trails of flame …?\" — shooting stars on a summer night",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-212-213",
+     "cite": "Lucr. IV 212–213",
+     "cells": [
+      "Lucr.",
+      "IV 212–213",
+      "extemplō caelō stēllante serēna sīdera respondent in aquā radiantia mundī",
+      "\"at once, when the sky is full of stars, the calm constellations of the heavens answer, shining in the water\" — a bucket or a puddle at night with the stars in it",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-705",
+     "cite": "Lucr. V 705",
+     "cells": [
+      "Lucr.",
+      "V 705",
+      "lūna potest sōlis radiīs percussa nitēre",
+      "\"the moon may shine because the sun's rays strike it\" — the answer when a child asks where the moon gets its light",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "schola"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Caelum et tempestās — wind, clouds, rain, thunder, and frost"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-i-277",
+     "cite": "Lucr. I 277",
+     "cells": [
+      "Lucr.",
+      "I 277",
+      "sunt igitur ventī nīmīrum corpora caeca",
+      "\"so winds, no doubt, are bodies that nobody can see\" — a gust that slams the door",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-168-169",
+     "cite": "Lucr. IV 168–169",
+     "cells": [
+      "Lucr.",
+      "IV 168–169",
+      "modo cum fuerit liquidissima caelī tempestās, perquam subitō fit turbida foedē",
+      "\"when only just now the weather was perfectly clear, it turns horribly stormy all of a sudden\" — the picnic interrupted",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-iv-136-137",
+     "cite": "Lucr. IV 136–137",
+     "cells": [
+      "Lucr.",
+      "IV 136–137",
+      "nam saepe Gigantum ōra volāre videntur et umbram dūcere lātē",
+      "\"for often the faces of Giants seem to fly past and to trail their shadow far and wide\" — lying on the grass and finding faces in the clouds",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-vi-96-98",
+     "cite": "Lucr. VI 96–98",
+     "cells": [
+      "Lucr.",
+      "VI 96–98",
+      "prīncipiō tonitrū quatiuntur caerula caelī proptereā quia concurrunt sublīme volantēs aetheriae nūbēs contrā pugnantibus ventīs",
+      "\"first of all, the blue of the sky is shaken by thunder because the clouds, flying high in the air, run into each other when the winds are fighting one another\" — the old explanation of thunder, for a child under a blanket (the *s* of *pugnantibus* is not sounded, for the metre)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "animus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-vi-164-165",
+     "cite": "Lucr. VI 164–165",
+     "cells": [
+      "Lucr.",
+      "VI 164–165",
+      "sed tonitrum fit utī post auribus accipiāmus, fulgere quam cernant oculī",
+      "\"but it happens that we hear the thunder with our ears only after our eyes see the flash\" — counting the seconds between lightning and thunder (*fulgere* with a short second *e*, from the older *fulgō*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-vi-290-291",
+     "cite": "Lucr. VI 290–291",
+     "cells": [
+      "Lucr.",
+      "VI 290–291",
+      "sequitur gravis imber et ūber, omnis utī videātur in imbrem vertier aethēr",
+      "\"a heavy, plentiful shower follows, so that the whole sky seems to be turning into rain\" — a cloudburst, watched from the doorway (*vertier* = *vertī*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-vi-526",
+     "cite": "Lucr. VI 526",
+     "cells": [
+      "Lucr.",
+      "VI 526",
+      "tum color in nigrīs existit nūbibus arquī",
+      "\"then the colour of the rainbow comes out in the black clouds\" — the moment the rainbow appears",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-vi-529-530",
+     "cite": "Lucr. VI 529–530",
+     "cells": [
+      "Lucr.",
+      "VI 529–530",
+      "nix, ventī, grandō gelidaeque pruīnae et vīs magna gelī, magnum dūrāmen aquārum",
+      "\"snow, winds, hail, icy frosts, and the great force of cold, the great hardener of waters\" — naming the winter weather; the first ice on a puddle",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iii-22",
+     "cite": "Lucr. III 22",
+     "cells": [
+      "Lucr.",
+      "III 22",
+      "largē diffūsō lūmine rīdet",
+      "\"it smiles, with its light spread far and wide\" — said of the sky on a fine morning",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "mane"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-vi-624-626",
+     "cite": "Lucr. VI 624–626",
+     "cells": [
+      "Lucr.",
+      "VI 624–626",
+      "ventīs ūnā nocte viās quoniam persaepe vidēmus siccārī mollīsque lutī concrēscere crustās",
+      "\"since we very often see roads dried by the winds in a single night and soft crusts of mud harden\" — the path is dry again: out without rubber boots",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Tempora annī — the procession of the seasons"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-v-737-738",
+     "cite": "Lucr. V 737–738",
+     "cells": [
+      "Lucr.",
+      "V 737–738",
+      "it Vēr et Venus, et Veneris praenūntius ante pennātus graditur",
+      "\"along come Spring and Venus, and ahead of them walks Venus's winged messenger\" — the first of March; the year as a parade of people",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-738-740",
+     "cite": "Lucr. V 738–740",
+     "cells": [
+      "Lucr.",
+      "V 738–740",
+      "Zephyrī vestīgia propter Flōra quibus māter praespargēns ante viāī cūncta colōribus ēgregiīs et odōribus opplet",
+      "\"close on the West Wind's footsteps mother Flora strews the road before them and fills everything with glorious hues and scents\" — a meadow in full flower (*viāī* = *viae*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-741-742",
+     "cite": "Lucr. V 741–742",
+     "cells": [
+      "Lucr.",
+      "V 741–742",
+      "inde locī sequitur Calor āridus et comes ūnā pulverulenta Cerēs",
+      "\"next in line is dry Heat, and with him, for company, dusty Ceres\" — summer and the harvest",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "hortus"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "lucr-v-743",
+     "cite": "Lucr. V 743",
+     "cells": [
+      "Lucr.",
+      "V 743",
+      "inde Autumnus adit",
+      "\"then Autumn comes up\" — the first yellow leaf",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "tempus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-v-746-747",
+     "cite": "Lucr. V 746–747",
+     "cells": [
+      "Lucr.",
+      "V 746–747",
+      "tandem Brūma nivēs adfert pigrumque rigōrem reddit. Hiemps sequitur crepitāns hanc dentibus algū",
+      "\"at last Midwinter brings the snows and gives us back the sluggish cold; Winter follows her, teeth chattering with the chill\" — the first day of real frost (*Hiemps* = *Hiems*)",
+      "✓"
+     ],
+     "occ": [
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-699-700",
+     "cite": "Lucr. V 699–700",
+     "cells": [
+      "Lucr.",
+      "V 699–700",
+      "proptereā noctēs hībernō tempore longae cessant, dum veniat radiātum īnsigne diēī",
+      "\"that is why the long nights dawdle in wintertime until the day's shining badge arrives\" — getting up in the dark (the badge is the sun)",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-ii-32-33",
+     "cite": "Lucr. II 32–33",
+     "cells": [
+      "Lucr.",
+      "II 32–33",
+      "praesertim cum tempestās adrīdet et annī tempora cōnspergunt viridantīs flōribus herbās",
+      "\"above all when the weather smiles and the season of the year sprinkles the green grass with flowers\" — the best days for a picnic",
+      "✓"
+     ],
+     "occ": [
+      "caelum",
+      "iter"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Aqua et mare — water, puddles, and the shore"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-i-313",
+     "cite": "Lucr. I 313",
+     "cells": [
+      "Lucr.",
+      "I 313",
+      "stīlicidī cāsus lapidem cavat",
+      "\"the falling of dripping water hollows out the stone\" — patience and practice; a leaking gutter (*stīlicidī* = *stillicidiī*; with one *l* the first vowel has to be long)",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-iv-1286-1287",
+     "cite": "Lucr. IV 1286–1287",
+     "cells": [
+      "Lucr.",
+      "IV 1286–1287",
+      "nōnne vidēs etiam guttās in saxa cadentīs ūmōris longō in spatiō pertundere saxa?",
+      "\"don't you see, too, that drops of water falling on rocks bore through the rocks in the long run?\" — the worn stone under a spout",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-414-417",
+     "cite": "Lucr. IV 414–417",
+     "cells": [
+      "Lucr.",
+      "IV 414–417",
+      "at conjectus aquae digitum nōn altior ūnum … dēspectum praebet sub terrās inpete tantō, ā terrīs quantum caelī patet altus hiātus",
+      "\"but a puddle of water no deeper than one finger … gives a view down under the ground as far as the high gulf of the sky opens above the ground\" — the sky in a puddle (*inpete* = *impetū*; Lachmann's edition has *conlectus*, a gathering, for *conjectus*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "caelum"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-v-602-603",
+     "cite": "Lucr. V 602–603",
+     "cells": [
+      "Lucr.",
+      "V 602–603",
+      "nōnne vidēs etiam quam lātē parvus aquāī prāta riget fōns interdum campīsque redundet?",
+      "\"don't you see, too, how widely a small spring of water sometimes soaks the meadows and overflows the fields?\" — at a spring on a walk (*aquāī* = *aquae*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-222-223",
+     "cite": "Lucr. IV 222–223",
+     "cells": [
+      "Lucr.",
+      "IV 222–223",
+      "dēnique in ōs salsī venit ūmor saepe sapōris, cum mare versāmur propter",
+      "\"and then moisture with a salty taste often gets into our mouth when we are about near the sea\" — licking one's lips on the beach",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-387-388",
+     "cite": "Lucr. IV 387–388",
+     "cells": [
+      "Lucr.",
+      "IV 387–388",
+      "quā vehimur nāvī, fertur, cum stāre vidētur; quae manet in statiōne, ea praeter crēditur īre",
+      "\"the ship we travel on is moving while it seems to stand still; the one that stays at its mooring is thought to be going past\" — two trains side by side at the platform",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-389-390",
+     "cite": "Lucr. IV 389–390",
+     "cells": [
+      "Lucr.",
+      "IV 389–390",
+      "et fugere ad puppim collēs campīque videntur, quōs agimus praeter nāvem vēlīsque volāmus",
+      "\"and the hills and plains that we steer our ship past, flying under sail, seem to run away astern\" — out of the car window",
+      "✓"
+     ],
+     "occ": [
+      "iter"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Māne; avēs et animālia — daybreak, birds, and animals"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-ii-144-146",
+     "cite": "Lucr. II 144–146",
+     "cells": [
+      "Lucr.",
+      "II 144–146",
+      "prīmum aurōra novō cum spargit lūmine terrās et variae volucrēs nemora āvia pervolitantēs āëra per tenerum liquidīs loca vōcibus opplent",
+      "\"when dawn first sprinkles the earth with new light and birds of every kind, flitting through the trackless woods in the soft air, fill the place with their clear songs\" — the window open at first light",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-710-711",
+     "cite": "Lucr. IV 710–711",
+     "cells": [
+      "Lucr.",
+      "IV 710–711",
+      "gallum noctem explaudentibus ālīs aurōram clārā cōnsuētum vōce vocāre",
+      "\"the cock, used to calling the dawn in a clear voice as he claps the night away with his wings\" — cock-crow",
+      "✓"
+     ],
+     "occ": [
+      "mane",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-ii-320",
+     "cite": "Lucr. II 320",
+     "cells": [
+      "Lucr.",
+      "II 320",
+      "et satiātī agnī lūdunt blandēque coruscant",
+      "\"and the lambs, their bellies full, play and butt each other sweetly\" — lambs, or children after supper",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-ii-355-356",
+     "cite": "Lucr. II 355–356",
+     "cells": [
+      "Lucr.",
+      "II 355–356",
+      "at māter viridīs saltūs orbāta peragrāns nōvit humī pedibus vestīgia pressa bisulcīs",
+      "\"but the mother, bereft, wandering through the green glades, knows the prints pressed on the ground by the cloven feet\" — the story of the cow who looks for her calf",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-ii-367-369",
+     "cite": "Lucr. II 367–369",
+     "cells": [
+      "Lucr.",
+      "II 367–369",
+      "praetereā tenerī tremulīs cum vōcibus haedī cornigerās nōrunt mātrēs agnīque petulcī bālantum pecudēs",
+      "\"besides, the tender kids with their quavering voices know their horned mothers, and the butting lambs know the flocks of bleating ewes\" — every child knows its mother's voice",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "amicitia"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "lucr-v-1067",
+     "cite": "Lucr. V 1067",
+     "cells": [
+      "Lucr.",
+      "V 1067",
+      "at catulōs blandē cum linguā lambere temptant",
+      "\"but when they set about licking their puppies lovingly with their tongue\" — a dog with her litter",
+      "✓"
+     ],
+     "occ": [
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-1071",
+     "cite": "Lucr. V 1071",
+     "cells": [
+      "Lucr.",
+      "V 1071",
+      "et cum dēsertī baubantur in aedibus",
+      "\"and when they howl, left alone in the house\" — the neighbours' dog",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "domus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-682-683",
+     "cite": "Lucr. IV 682–683",
+     "cells": [
+      "Lucr.",
+      "IV 682–683",
+      "hūmānum longē praesentit odōrem Rōmulidārum arcis servātor, candidus ānser",
+      "\"the saviour of the Romans' citadel, the white goose, smells a human being from far away\" — geese in a farmyard, and the story of the Capitol",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "fabulae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-1034-1035",
+     "cite": "Lucr. V 1034–1035",
+     "cells": [
+      "Lucr.",
+      "V 1034–1035",
+      "cornua nāta prius vitulō quam frontibus extent, illīs īrātus petit atque īnfestus inurget",
+      "\"before a calf's horns have grown and stand out on his forehead, he attacks with them when he is angry and pushes fiercely\" — a very small person in a very great rage",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "mores"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Īnfāns et puer — the baby and the child"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-v-222-224",
+     "cite": "Lucr. V 222–224",
+     "cells": [
+      "Lucr.",
+      "V 222–224",
+      "tum porrō puer, ut saevīs prōjectus ab undīs nāvita, nūdus humī jacet, īnfāns, indigus omnī vītālī auxiliō",
+      "\"then again a baby, like a sailor thrown up by the cruel waves, lies naked on the ground, speechless, in need of every help to live\" — a newborn",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "corpus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-231",
+     "cite": "Lucr. V 231",
+     "cells": [
+      "Lucr.",
+      "V 231",
+      "nec variās quaerunt vestēs prō tempore caelī",
+      "\"nor do they look for different clothes to suit the weather\" — animals are dressed already; you are not",
+      "✓"
+     ],
+     "occ": [
+      "corpus",
+      "animalia"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-v-1017-1018",
+     "cite": "Lucr. V 1017–1018",
+     "cells": [
+      "Lucr.",
+      "V 1017–1018",
+      "puerīque parentum blanditiīs facile ingenium frēgēre superbum",
+      "\"and children, with their sweet ways, easily broke their parents' proud nature\" — the stern father who gives in",
+      ""
+     ],
+     "occ": [
+      "amicitia",
+      "mores"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-1022-1023",
+     "cite": "Lucr. V 1022–1023",
+     "cells": [
+      "Lucr.",
+      "V 1022–1023",
+      "vōcibus et gestū cum balbē significārent imbēcillōrum esse aequum miserērier omnīs",
+      "\"when with sounds and gestures they stammered out the message that it is right for everyone to pity the weak\" — the first rule of living together (*miserērier* = *miserērī*)",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "amicitia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-1030-1032",
+     "cite": "Lucr. V 1030–1032",
+     "cells": [
+      "Lucr.",
+      "V 1030–1032",
+      "ipsa vidētur prōtrahere ad gestum puerōs īnfantia linguae, cum facit ut digitō quae sint praesentia mōnstrent",
+      "\"their tongue's very inability to speak is seen to draw children on to gesture, when it makes them point a finger at the things in front of them\" — a baby pointing at everything",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "sermo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-400-402",
+     "cite": "Lucr. IV 400–402",
+     "cells": [
+      "Lucr.",
+      "IV 400–402",
+      "ātria versārī et circumcursāre columnae ūsque adeō fit utī puerīs videantur, ubi ipsī dēsierunt vertī",
+      "\"so much do the rooms seem to children to turn and the columns to run round them when they themselves have stopped spinning\" — spinning until one is dizzy (*dēsierunt* with a short *e*, for the metre)",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-v-1401-1402",
+     "cite": "Lucr. V 1401–1402",
+     "cells": [
+      "Lucr.",
+      "V 1401–1402",
+      "atque extrā numerum prōcēdere membra moventēs dūriter et dūrō terram pede pellere mātrem",
+      "\"and to step forward out of time, moving their limbs stiffly, and to strike mother earth with a hard foot\" — the first dances of mankind, and of anyone aged three",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Cibus, pōtiō, medicāmentum — food, drink, and medicine"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-i-936-938",
+     "cite": "Lucr. I 936–938",
+     "cells": [
+      "Lucr.",
+      "I 936–938",
+      "sed velutī puerīs absinthia taetra medentēs cum dare cōnantur, prius ōrās pōcula circum contingunt mellis dulcī flāvōque liquōre",
+      "\"but as doctors, when they try to give children foul wormwood, first touch the rims round the cups with the sweet golden liquid of honey\" — a spoonful of something nice with the medicine",
+      "✓"
+     ],
+     "occ": [
+      "valetudo"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-ii-400-401",
+     "cite": "Lucr. II 400–401",
+     "cells": [
+      "Lucr.",
+      "II 400–401",
+      "at contrā taetra absinthī nātūra ferīque centaurī foedō pertorquent ōra sapōre",
+      "\"but the foul nature of wormwood, on the other hand, and of wild centaury twists our faces with its nasty taste\" — the face one makes at the cough syrup",
+      "✓"
+     ],
+     "occ": [
+      "valetudo",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-617-618",
+     "cite": "Lucr. IV 617–618",
+     "cells": [
+      "Lucr.",
+      "IV 617–618",
+      "sūcum sentīmus in ōre, cibum cum mandendō exprimimus",
+      "\"we taste the juice in our mouth when we squeeze it out of our food by chewing\" — chew it well",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-iv-637",
+     "cite": "Lucr. IV 637",
+     "cells": [
+      "Lucr.",
+      "IV 637",
+      "quod aliīs cibus est aliīs fuat ācre venēnum",
+      "\"what is food to some may be bitter poison to others\" — one likes olives and another does not (*fuat* = *sit*; the first *aliīs* is read as two syllables)",
+      "✓"
+     ],
+     "occ": [
+      "mensa",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-iv-867-868",
+     "cite": "Lucr. IV 867–868",
+     "cells": [
+      "Lucr.",
+      "IV 867–868",
+      "proptereā capitur cibus, ut suffulciat artūs et recreet vīrēs interdatus",
+      "\"we take food for this reason: so that, given at intervals, it may prop up our limbs and restore our strength\" — eat up, there is a long walk ahead",
+      "✓"
+     ],
+     "occ": [
+      "mensa"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-v-937-938",
+     "cite": "Lucr. V 937–938",
+     "cells": [
+      "Lucr.",
+      "V 937–938",
+      "quod sōl atque imbrēs dederant, quod terra creārat sponte suā, satis id plācābat pectora dōnum",
+      "\"what sun and rain had given, what the earth had made of its own accord, was gift enough to content their hearts\" — blackberries from the hedge",
+      "✓"
+     ],
+     "occ": [
+      "hortus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-679",
+     "cite": "Lucr. IV 679",
+     "cells": [
+      "Lucr.",
+      "IV 679",
+      "mellis apēs quamvīs longē dūcuntur odōre",
+      "\"bees are drawn by the smell of honey from however far away\" — wasps and children round the jam",
+      "✓"
+     ],
+     "occ": [
+      "animalia",
+      "mensa"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Domus, ignis, opera — clothes, house, fire, and work"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-i-305-306",
+     "cite": "Lucr. I 305–306",
+     "cells": [
+      "Lucr.",
+      "I 305–306",
+      "suspēnsae in lītore vestīs ūvēscunt, eaedem dispānsae in sōle serēscunt",
+      "\"clothes hung up on the shore get damp, and the same clothes, spread out in the sun, get dry\" — bringing in the washing (*vestīs* = *vestēs*; *eaedem* is read as two syllables)",
+      "✓"
+     ],
+     "occ": [
+      "domus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-vi-617-618",
+     "cite": "Lucr. VI 617–618",
+     "cells": [
+      "Lucr.",
+      "VI 617–618",
+      "quippe vidēmus enim vestīs ūmōre madentīs exsiccāre suīs radiīs ārdentibus sōlem",
+      "\"for we see the sun dry out dripping wet clothes with its burning rays\" — swimming things on the line (the *s* of *ārdentibus* is not sounded, for the metre)",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-i-311-312",
+     "cite": "Lucr. I 311–312",
+     "cells": [
+      "Lucr.",
+      "I 311–312",
+      "quīn etiam multīs sōlis redeuntibus annīs ānulus in digitō subter tenuātur habendō",
+      "\"what is more, as the sun's years come round, a ring on the finger grows thin underneath from being worn\" — a grandmother's wedding ring",
+      ""
+     ],
+     "occ": [
+      "corpus",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-206-207",
+     "cite": "Lucr. V 206–207",
+     "cells": [
+      "Lucr.",
+      "V 206–207",
+      "quod superest arvī, tamen id nātūra suā vī sentibus obdūcat, nī vīs hūmāna resistat",
+      "\"what is left of the farmland nature would still, by its own strength, cover with thorns if human strength did not hold out against it\" — weeding, once more, the bed that was clean last week",
+      ""
+     ],
+     "occ": [
+      "hortus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-v-1102-1103",
+     "cite": "Lucr. V 1102–1103",
+     "cells": [
+      "Lucr.",
+      "V 1102–1103",
+      "inde cibum quoquere ac flammae mollīre vapōre sōl docuit",
+      "\"after that the sun taught us to cook food and to soften it with the heat of a flame\" — lighting the stove (*quoquere* = *coquere*)",
+      "✓"
+     ],
+     "occ": [
+      "culina"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-609",
+     "cite": "Lucr. V 609",
+     "cells": [
+      "Lucr.",
+      "V 609",
+      "accidere ex ūnā scintillā incendia passim",
+      "\"that from a single spark fires break out everywhere\" — put the campfire out properly",
+      "✓"
+     ],
+     "occ": [
+      "domus",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-613-614",
+     "cite": "Lucr. IV 613–614",
+     "cells": [
+      "Lucr.",
+      "IV 613–614",
+      "vōx optunditur atque aurīs cōnfūsa penetrat et sonitum potius quam verba audīre vidēmur",
+      "\"the voice is blunted and enters our ears blurred, and we seem to hear a noise rather than words\" — shouting from one room to another",
+      "✓"
+     ],
+     "occ": [
+      "sermo",
+      "domus"
+     ],
+     "rate": 3
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Speculum, imāgō vōcis, lapis Magnēs — mirrors, echoes, and magnets"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-iv-155-156",
+     "cite": "Lucr. IV 155–156",
+     "cells": [
+      "Lucr.",
+      "IV 155–156",
+      "et quamvīs subitō quōvīs in tempore quamque rem contrā speculum pōnās, appāret imāgō",
+      "\"and however suddenly, and at whatever time, you put a thing in front of the mirror, its likeness appears\" — trying to catch the mirror out",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-iv-292-293",
+     "cite": "Lucr. IV 292–293",
+     "cells": [
+      "Lucr.",
+      "IV 292–293",
+      "nunc ea quae nōbīs membrōrum dextera pars est, in speculīs fit ut in laevā videātur",
+      "\"now, the part of our body that is on the right comes to be seen on the left in mirrors\" — which hand is it waving with?",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "corpus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-iv-450",
+     "cite": "Lucr. IV 450",
+     "cells": [
+      "Lucr.",
+      "IV 450",
+      "bīna lucernārum flōrentia lūmina flammīs",
+      "\"the lights of the lamps, blooming with flame, are two instead of one\" — pressing one eye with a finger to see double",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-577-578",
+     "cite": "Lucr. IV 577–578",
+     "cells": [
+      "Lucr.",
+      "IV 577–578",
+      "sex etiam aut septem loca vīdī reddere vōcīs, ūnam cum jacerēs",
+      "\"I have even seen places give back six or seven calls when you threw out one\" — at a good spot for echoes",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "iter"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-575-576",
+     "cite": "Lucr. IV 575–576",
+     "cells": [
+      "Lucr.",
+      "IV 575–576",
+      "pālantīs comitēs cum montīs inter opācōs quaerimus et magnā dispersōs vōce ciēmus",
+      "\"when we look for companions straying among the shady mountains and call to them in a loud voice, scattered as they are\" — calling the others on a walk in the woods (both copies of the text have *com*, a slip for *cum*)",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-vi-910-911",
+     "cite": "Lucr. VI 910–911",
+     "cells": [
+      "Lucr.",
+      "VI 910–911",
+      "hunc hominēs lapidem mīrantur; quippe catēnam saepe ex ānellīs reddit pendentibus ex sē",
+      "\"people marvel at this stone, for it often makes a chain out of little rings that hang from it\" — a magnet and a box of paper clips",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Mūsica et lūdus — music and play"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-v-1379-1381",
+     "cite": "Lucr. V 1379–1381",
+     "cells": [
+      "Lucr.",
+      "V 1379–1381",
+      "at liquidās avium vōcēs imitārier ōre ante fuit multō quam lēvia carmina cantū concelebrāre hominēs possent",
+      "\"but people copied the clear voices of birds with their mouths long before they could join in singing smooth songs\" — whistling back at a blackbird (*imitārier* = *imitārī*)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-1382-1383",
+     "cite": "Lucr. V 1382–1383",
+     "cells": [
+      "Lucr.",
+      "V 1382–1383",
+      "et zephyrī cava per calamōrum sībila prīmum agrestīs docuēre cavās īnflāre cicūtās",
+      "\"and the whistling of the west wind through hollow reeds first taught country people to blow into hollow stalks\" — a grass whistle; the first flute",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-1397",
+     "cite": "Lucr. V 1397",
+     "cells": [
+      "Lucr.",
+      "V 1397",
+      "tum joca, tum sermō, tum dulcēs esse cachinnī",
+      "\"then there were jokes, then talk, then sweet peals of laughter\" — the best part of an evening with friends",
+      "✓"
+     ],
+     "occ": [
+      "amicitia",
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-v-1399-1400",
+     "cite": "Lucr. V 1399–1400",
+     "cells": [
+      "Lucr.",
+      "V 1399–1400",
+      "tum caput atque umerōs plexīs redimīre corōnīs flōribus et foliīs lascīvia laeta movēbat",
+      "\"then merry playfulness moved them to ring their heads and shoulders with plaited garlands of flowers and leaves\" — daisy chains",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "festa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-ii-618-619",
+     "cite": "Lucr. II 618–619",
+     "cells": [
+      "Lucr.",
+      "II 618–619",
+      "tympana tenta tonant palmīs et cymbala circum concava",
+      "\"taut drums thunder under the palms of the hands, and hollow cymbals all round\" — pots, pans, and lids",
+      "✓"
+     ],
+     "occ": [
+      "ludus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-ii-29-31",
+     "cite": "Lucr. II 29–31",
+     "cells": [
+      "Lucr.",
+      "II 29–31",
+      "prōstrātī in grāmine mollī propter aquae rīvum sub rāmīs arboris altae nōn magnīs opibus jūcundē corpora cūrant",
+      "\"stretched out on the soft grass by a stream of water, under the branches of a tall tree, they refresh themselves pleasantly at no great cost\" — a picnic that needs nothing but bread and a blanket",
+      "✓"
+     ],
+     "occ": [
+      "iter",
+      "mensa"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-ii-79",
+     "cite": "Lucr. II 79",
+     "cells": [
+      "Lucr.",
+      "II 79",
+      "et quasi cursōrēs vītāī lampada trādunt",
+      "\"and like runners they hand on the torch of life\" — a relay race; children and grandparents (*vītāī* = *vītae*)",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "ludus"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Timor, aequus animus — fear, calm, and contentment"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-ii-55-56",
+     "cite": "Lucr. II 55–56",
+     "cells": [
+      "Lucr.",
+      "II 55–56",
+      "nam velutī puerī trepidant atque omnia caecīs in tenebrīs metuunt, sīc nōs in lūce timēmus",
+      "\"for as children tremble and fear everything in the blind dark, so we are afraid in the light\" — fear of the dark, and grown-up fears",
+      "✓"
+     ],
+     "occ": [
+      "animus",
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-ii-59-61",
+     "cite": "Lucr. II 59–61",
+     "cells": [
+      "Lucr.",
+      "II 59–61",
+      "hunc igitur terrōrem animī tenebrāsque necessest nōn radiī sōlis neque lūcida tēla diēī discutiant, sed nātūrae speciēs ratiōque",
+      "\"so this fright and darkness of the mind must be scattered not by the sun's rays or the bright shafts of day, but by looking at nature and understanding it\" — let us go and see what made the noise (*necessest* = *necesse est*)",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "schola"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "lucr-ii-1-2",
+     "cite": "Lucr. II 1–2",
+     "cells": [
+      "Lucr.",
+      "II 1–2",
+      "suāve, marī magnō turbantibus aequora ventīs, ē terrā magnum alterius spectāre labōrem",
+      "\"it is pleasant, when the winds are churning up the waters on the great sea, to watch another's great struggle from land\" — indoors in a storm, with someone else out in it",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "caelum"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-ii-3-4",
+     "cite": "Lucr. II 3–4",
+     "cells": [
+      "Lucr.",
+      "II 3–4",
+      "nōn quia vexārī quemquamst jūcunda voluptās, sed quibus ipse malīs careās quia cernere suāvest",
+      "\"not because it is a delight that anyone should be in trouble, but because it is pleasant to see what misfortunes you are free of yourself\" — the second half of the thought, which should not be left out (*suāvest* = *suāve est*)",
+      ""
+     ],
+     "occ": [
+      "animus",
+      "mores"
+     ],
+     "rate": 1
+    },
+    {
+     "id": "lucr-v-1118-1119",
+     "cite": "Lucr. V 1118–1119",
+     "cells": [
+      "Lucr.",
+      "V 1118–1119",
+      "dīvitiae grandēs hominī sunt vīvere parcē aequō animō; neque enim est umquam pēnūria parvī",
+      "\"it is great wealth for a person to live thriftily with a calm mind, for there is never a shortage of a little\" — the household budget",
+      ""
+     ],
+     "occ": [
+      "negotium",
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-iii-957",
+     "cite": "Lucr. III 957",
+     "cells": [
+      "Lucr.",
+      "III 957",
+      "semper avēs quod abest, praesentia temnis",
+      "\"you always long for what isn't there and look down on what is\" — the other child's toy",
+      "✓"
+     ],
+     "occ": [
+      "mores",
+      "animus"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-iii-1082-1083",
+     "cite": "Lucr. III 1082–1083",
+     "cells": [
+      "Lucr.",
+      "III 1082–1083",
+      "sed dum abest quod avēmus, id exsuperāre vidētur cētera; post aliud, cum contigit illud, avēmus",
+      "\"but as long as what we long for is missing, it seems better than everything else; afterwards, when we have got it, we long for something new\" — a birthday list (*dum* keeps its vowel before *abest*, and is short)",
+      ""
+     ],
+     "occ": [
+      "mores",
+      "animus"
+     ],
+     "rate": 1
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Discere — learning and finding out"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-i-921",
+     "cite": "Lucr. I 921",
+     "cells": [
+      "Lucr.",
+      "I 921",
+      "nunc age, quod superest, cognōsce et clārius audī",
+      "\"come now, learn the rest, and listen more closely\" — the second half of a lesson or a story",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-iv-912",
+     "cite": "Lucr. IV 912",
+     "cells": [
+      "Lucr.",
+      "IV 912",
+      "tū mihi dā tenuīs aurīs animumque sagācem",
+      "\"give me keen ears and a quick mind\" — before a story or an explanation",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-i-402-403",
+     "cite": "Lucr. I 402–403",
+     "cells": [
+      "Lucr.",
+      "I 402–403",
+      "animō satis haec vestīgia parva sagācī sunt, per quae possīs cognōscere cētera tūte",
+      "\"for a keen mind these small tracks are enough, and by them you can find out the rest for yourself\" — a hint instead of the answer",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-i-1117",
+     "cite": "Lucr. I 1117",
+     "cells": [
+      "Lucr.",
+      "I 1117",
+      "ita rēs accendent lūmina rēbus",
+      "\"so things will kindle light for other things\" — one question that answers the next",
+      ""
+     ],
+     "occ": [
+      "schola",
+      "sententiae"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-i-823-824",
+     "cite": "Lucr. I 823–824",
+     "cells": [
+      "Lucr.",
+      "I 823–824",
+      "quīn etiam passim nostrīs in versibus ipsīs multa elementa vidēs multīs commūnia verbīs",
+      "\"what is more, all through these very lines of mine you see many letters shared by many words\" — hunting for the same letter on a page",
+      "✓"
+     ],
+     "occ": [
+      "schola",
+      "ludus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-572-573",
+     "cite": "Lucr. IV 572–573",
+     "cells": [
+      "Lucr.",
+      "IV 572–573",
+      "ratiōnem reddere possīs tūte tibi atque aliīs",
+      "\"you could give an explanation to yourself and to others\" — now you tell me why",
+      "✓"
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iii-3-4",
+     "cite": "Lucr. III 3–4",
+     "cells": [
+      "Lucr.",
+      "III 3–4",
+      "inque tuīs nunc fīcta pedum pōnō pressīs vestīgia signīs",
+      "\"and in the marks you have pressed I now plant the prints of my feet\" — stepping in someone's footprints in the snow (*fīcta* = *fīxa*)",
+      "✓"
+     ],
+     "occ": [
+      "ludus",
+      "schola"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iii-11-12",
+     "cite": "Lucr. III 11–12",
+     "cells": [
+      "Lucr.",
+      "III 11–12",
+      "flōriferīs ut apēs in saltibus omnia lībant, omnia nōs itidem dēpāscimur aurea dicta",
+      "\"as bees sip everything in the flowery glades, so we feed on all the golden sayings\" — an anthology, and this one too",
+      ""
+     ],
+     "occ": [
+      "schola"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Vesper et somnus — evening, sleep, and dreams"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-iv-907-908",
+     "cite": "Lucr. IV 907–908",
+     "cells": [
+      "Lucr.",
+      "IV 907–908",
+      "somnus per membra quiētem inriget atque animī cūrās ē pectore solvat",
+      "\"may sleep pour rest through the limbs and loosen the mind's worries from the breast\" — a goodnight wish (the wish is ours: in the poem the words are part of a question, in what ways sleep pours rest and loosens worries)",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-iv-951-952",
+     "cite": "Lucr. IV 951–952",
+     "cells": [
+      "Lucr.",
+      "IV 951–952",
+      "languēscuntque omnia membra, bracchia palpebraeque cadunt",
+      "\"and all the limbs grow faint, the arms and the eyelids droop\" — asleep on someone's shoulder",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-iv-962-965",
+     "cite": "Lucr. IV 962–965",
+     "cells": [
+      "Lucr.",
+      "IV 962–965",
+      "et quō quisque ferē studiō dēvīnctus adhaeret … in somnīs eadem plērumque vidēmur obīre",
+      "\"and whatever pursuit each of us is bound to and clings to, … in our dreams we mostly seem to be going about the same things\" — what did you dream?",
+      ""
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-991-993",
+     "cite": "Lucr. IV 991–993",
+     "cells": [
+      "Lucr.",
+      "IV 991–993",
+      "vēnantumque canēs in mollī saepe quiēte jactant crūra tamen subitō vōcīsque repente mittunt",
+      "\"and hunters' dogs, in the midst of soft rest, often toss their legs all at once and suddenly bark\" — the dog running in its sleep",
+      "✓"
+     ],
+     "occ": [
+      "vesper",
+      "animalia"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iv-1018",
+     "cite": "Lucr. IV 1018",
+     "cells": [
+      "Lucr.",
+      "IV 1018",
+      "multī dē magnīs per somnum rēbus loquuntur",
+      "\"many people talk about great matters in their sleep\" — someone was talking last night (the *s* of *rēbus* is not sounded, for the metre)",
+      "✓"
+     ],
+     "occ": [
+      "vesper"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-680",
+     "cite": "Lucr. V 680",
+     "cells": [
+      "Lucr.",
+      "V 680",
+      "crēscere itemque diēs licet et tābēscere noctēs",
+      "\"the days, too, may grow and the nights may dwindle\" — after the winter solstice",
+      "✓"
+     ],
+     "occ": [
+      "tempus",
+      "caelum"
+     ],
+     "rate": 2
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Sententiae — short sayings"
+  },
+  {
+   "type": "loci",
+   "columns": [
+    "Op.",
+    "Locus",
+    "Phrase",
+    "Use",
+    "Parvulīs"
+   ],
+   "roles": {
+    "work": 0,
+    "locus": 1,
+    "latin": 2,
+    "use": 3,
+    "child": 4
+   },
+   "rows": [
+    {
+     "id": "lucr-i-205",
+     "cite": "Lucr. I 205",
+     "cells": [
+      "Lucr.",
+      "I 205",
+      "nīl igitur fierī dē nīlō posse fatendumst",
+      "\"so we must admit that nothing can come from nothing\" — the cake does not bake itself (*fatendumst* = *fatendum est*)",
+      "✓"
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 3
+    },
+    {
+     "id": "lucr-i-248",
+     "cite": "Lucr. I 248",
+     "cells": [
+      "Lucr.",
+      "I 248",
+      "haud igitur redit ad nihilum rēs ūlla",
+      "\"so nothing at all goes back to nothing\" — the compost heap",
+      "✓"
+     ],
+     "occ": [
+      "sententiae",
+      "hortus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-v-830-831",
+     "cite": "Lucr. V 830–831",
+     "cells": [
+      "Lucr.",
+      "V 830–831",
+      "omnia migrant, omnia commūtat nātūra et vertere cōgit",
+      "\"everything moves on; nature changes everything and makes it turn\" — outgrown shoes",
+      ""
+     ],
+     "occ": [
+      "sententiae",
+      "tempus"
+     ],
+     "rate": 2
+    },
+    {
+     "id": "lucr-iii-971",
+     "cite": "Lucr. III 971",
+     "cells": [
+      "Lucr.",
+      "III 971",
+      "vītaque mancipiō nūllī datur, omnibus ūsū",
+      "\"and life is given to nobody as property, to everyone on loan\" — a birthday late in life",
+      ""
+     ],
+     "occ": [
+      "sententiae"
+     ],
+     "rate": 2
+    }
+   ]
+  }
+ ]
+}

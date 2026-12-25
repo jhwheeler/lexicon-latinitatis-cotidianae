@@ -40,6 +40,8 @@ WORKS = {'cic': {'desen': 'sen', 'vatin': 'vat', 'partor': 'part', 'divincaecil'
 AUTHORS = {'cat': 'catull', 'marcemp': 'marcemp'}
 # The dictionary gives the chapter only; the section was read in the text of the work.
 SECTIONS = {('cic', 'tusc', '2.52'): '2.22', ('cic', 'cat', '1.27'): '1.11', ('cic', 'cat', '2.23'): '2.10', ('cic', 'off', '3.68'): '3.17', ('cic', 'clu', '138'): '49'}
+# A headword that the XML misprints: its key for carduus is "cardu .s".
+HEADS = {'carduus': 'cardus'}
 CHAPTERS = {'cic', 'plin', 'varr', 'auct', 'liv', 'gell', 'quint', 'sen'}
 
 
@@ -77,7 +79,9 @@ class Dictionary:
     def articles(self, word):
         k = head_key(word)
         if k not in self.cache:
-            self.cache[k] = [(name, *citations(xml)) for name, xml in self.raw.get(k, [])]
+            # The records write dējiciō, conjiciō; the dictionary has some of these compounds under deicio, conicio.
+            keys = dict.fromkeys([k, k.replace('iici', 'ici'), HEADS.get(k, k)])
+            self.cache[k] = [(name, *citations(xml)) for key_ in keys for name, xml in self.raw.get(key_, [])]
         return self.cache[k]
 
 
@@ -165,8 +169,8 @@ def ours(line):
     out, author, work = [], '', ''
     for piece in re.split(r'[;,] ?', head):
         piece = piece.strip(' .')
-        via = re.match(r'(.+?) ap\. (?=[A-Z])', piece)
-        if via:  # "Varr. ap. Non. 176.31": the reference is Nonius's, and Varro stands before it
+        via = re.match(r'(.+?) (?:ap\.|in(?= (?:Cic|Non|Gell|Serv|Rhet|Liv)\.)) (?=[A-Z])', piece)
+        if via:  # "Varr. ap. Non. 176.31", "Cael. in Cic. Fam. 8.12.2": the reference is Nonius's, and Varro stands before it
             piece, author, work = piece[via.end():], '', ''
         m = re.search(r'\d', piece)
         if not m:
@@ -227,20 +231,33 @@ def named(ref, c, text):
     return ours_ == theirs or bool(theirs) and ours_.endswith(theirs) and ours_ in key(text[max(0, c[3] - 12):c[4]])
 
 
+def article_named(line):
+    """The headword after "s.v.", without what follows it: a division of the article ("fēlīcitās II", "classis I B 2"),
+    a colon and the dictionary's words, a remark in brackets. Two articles may be named ("ōs and sublinō")."""
+    m = re.search(r's\.\s?v\. ([^,:;()]+)', plain(line))
+    return re.sub(r' [IVX]+\b.*$', '', m[1]).strip(' .') if m else ''
+
+
+def quoted_words(line):
+    """The Latin that follows the reference and a colon; the mark may stand between ("Cic. Rep. 1.16 (Lewis & Short): …")."""
+    m = re.search(r'(?:\d|Short(?:,? s\.\s?v\. (?:<span lang="la">)?[^<()]+(?:</span>)?)?\)):\s*(?=<span)', line)
+    return re.findall(r'<span lang="la">(.*?)</span>', line[m.end():]) if m else []
+
+
 def check(line, latin, dictionary, quoted=''):
     """(verdict, detail, article, context)."""
-    sv = re.search(r's\.\s?v\. (.+?)(?:\)|$|, )', plain(line))
+    sv = article_named(line)
     if sv:
-        heads = [sv[1].strip(' .;:')]
+        heads = [sv]
     else:
         heads = [re.sub(r'\(.*?\)', ' ', latin).replace('/', ' ').split(',')[0].split()[0].strip('.!?…')] if latin.strip() else ['']
-    arts = dictionary.articles(heads[0])
+    arts = [a for word in heads[0].split(' and ') for a in dictionary.articles(word)]
     if not arts:
         return 'fail', f'no article {heads[0]}', heads[0], ''
     refs = [] if re.match(r'(?:Traupman|M-O|Levi)', line) else ours(line)
     if not refs:
         return 'none', 'no reference in the line', heads[0], ''
-    quotes = re.findall(r'<span lang="la">(.*?)</span>', re.split(r':\s*', line, maxsplit=1)[1]) if re.search(r'\d:\s*<span', line) else []
+    quotes = quoted_words(line)
     if quoted:
         quotes = [quoted]
     context, last = '', ''

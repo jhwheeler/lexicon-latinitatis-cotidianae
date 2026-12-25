@@ -222,7 +222,7 @@ test('macrons, decomposed accents and i/j share matching and visible highlights'
   assert.deepEqual(await resultIds(), ids);
   await search('jam'); const withJ = await resultIds();
   await search('iam');
-  // The same entries; jam may put the English jam first, which iam never does (ENGLISH_FIRST).
+  // The same entries; jam may put the English jam first, which iam never does in an English interface.
   assert.deepEqual((await resultIds()).sort(), withJ.sort());
   assert.equal(await page.locator('.search-result mark').count() > 0, true);
 });
@@ -234,29 +234,32 @@ test('it’s my turn is my turn, not the verb turn', async () => {
   }
 });
 
-test('ENGLISH_FIRST, on or off, says whether jam is first jam or already', async () => {
-  // The choice between the two is Jack's (src/search.js); each is tried here, whichever is on.
+test('a word both English and Latin: the language of the interface says which comes first', async () => {
+  // Jack, 25 December 2026: English first in the English interface, Latin first in the Latin one.
   const context = await browser.newContext({ serviceWorkers: 'block' }), tab = await context.newPage();
-  const script = readFileSync(new URL('../assets/search.js', import.meta.url), 'utf-8'), constant = /const ENGLISH_FIRST = (?:true|false);/;
-  assert.match(script, constant);
-  for (const on of [true, false]) {
-    await tab.unroute('**/assets/search.js');
-    await tab.route('**/assets/search.js', route => route.fulfill({ contentType: 'text/javascript', body: script.replace(constant, `const ENGLISH_FIRST = ${on};`) }));
+  await tab.goto(url);
+  const first = async typed => {
+    await tab.locator('#search').fill(typed);
+    await tab.waitForFunction(text => document.getElementById('search-results').dataset.for === text, typed);
+    return tab.locator('.search-result').first().evaluate(card => [card.dataset.resultFor, ...[...card.querySelectorAll('[data-sense-for]')].map(line => line.dataset.senseFor)]);
+  };
+  const english = async (typed, language) => {
+    const ids = await first(typed);
+    assert.equal(ids.some(id => new RegExp(`^c-${typed}(?:-|$)`).test(id || '')), language === 'en', `${typed}, ${language}: ${ids}`);
+  };
+  for (const language of ['en', 'la']) {
+    await tab.evaluate(chosen => localStorage.setItem('lexicon-practice-lang', chosen), language);
     await tab.goto(url);
-    const first = async typed => {
-      await tab.locator('#search').fill(typed);
-      await tab.waitForFunction(text => document.getElementById('search-results').dataset.for === text, typed);
-      return tab.locator('.search-result').first().evaluate(card => [card.dataset.resultFor, ...[...card.querySelectorAll('[data-sense-for]')].map(line => line.dataset.senseFor)]);
-    };
-    const english = { jam: 'jam', plane: 'plane', sum: 'sum', post: 'post' };
-    for (const [typed, start] of Object.entries(english)) {
-      const ids = await first(typed), own = ids.some(id => new RegExp(`^c-${start}(?:-|$)`).test(id || ''));
-      assert.equal(own, on, `${typed}, ${on}: ${ids}`);
-    }
-    // What is typed with a macron, or can only be Latin, is the Latin word either way.
-    assert.ok((await first('plānē')).includes('c-clearly'), String(on));
-    assert.ok((await first('mons')).includes('c-mountain'), String(on));
+    for (const typed of ['jam', 'plane', 'sum', 'post', 'cave', 'via', 'video']) await english(typed, language);
+    // What is typed with a macron, or can only be one of the two, is the same either way.
+    assert.ok((await first('plānē')).includes('c-clearly'), language);
+    assert.ok((await first('mons')).includes('c-mountain'), language);
+    assert.ok((await first('spoon')).includes('c-spoon'), language);
   }
+  // A change of the switch is heard at once, with the word still in the field.
+  await first('jam');
+  await tab.evaluate(() => document.dispatchEvent(new CustomEvent('lexicon-lang', { detail: 'en' })));
+  await tab.waitForFunction(() => /^c-jam/.test(document.querySelector('.search-result')?.dataset.resultFor || ''));
   await context.close();
 });
 

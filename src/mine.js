@@ -20,7 +20,7 @@
   const LINE = 6, PAGE = 30;   // the names kept for the front page's line; the recents drawn at a time
   const T = {
     en: {
-      star: 'Favourite', recent: 'Recent:', favourites: 'Favourites:', all: 'All ›', allLabel: 'All favourites and recents',
+      star: 'Favourite', unkept: 'Not kept', recent: 'Recent:', favourites: 'Favourites:', all: 'All ›', allLabel: 'All favourites and recents',
       title: 'Favourites and recents', lead: 'The words you have starred, and the entries you looked up last. Both lists are kept on this device only.',
       favouritesHead: 'Favourites', recentHead: 'Recent',
       noFavourites: 'None yet. Open an entry and tap the star above its headword.', noRecent: 'None yet. Every entry you open is listed here.',
@@ -28,7 +28,7 @@
       remove: 'Remove', clear: 'Clear the recents', clearAgain: 'Tap again to clear', more: n => `Show ${n} more`
     },
     la: {
-      star: 'Dīlēctum', recent: 'Recentia:', favourites: 'Dīlēcta:', all: 'Omnia ›', allLabel: 'Omnia dīlēcta et recentia',
+      star: 'Dīlēctum', unkept: 'Nōn servātum', recent: 'Recentia:', favourites: 'Dīlēcta:', all: 'Omnia ›', allLabel: 'Omnia dīlēcta et recentia',
       title: 'Dīlēcta et recentia', lead: 'Verba quae stēllā notāvistī, et ea quae nūper quaesīvistī. Uterque index in hōc tantum nāvigātrō servātur.',
       favouritesHead: 'Dīlēcta', recentHead: 'Recentia',
       noFavourites: 'Nūlla adhūc. Aperī verbum et stēllam suprā titulum tange.', noRecent: 'Nūlla adhūc. Quodcumque verbum aperueris, hīc scrībētur.',
@@ -100,8 +100,10 @@
       const star = button('star', label, () => {
         const kept = read(FAVOURITES);
         if (kept[address]) delete kept[address]; else kept[address] = { t: Date.now(), ...name };
-        write(FAVOURITES, kept);
+        const done = write(FAVOURITES, kept);
         draw();
+        // A full storage: the star says for a moment that nothing was kept.
+        if (!done) { label.textContent = t('unkept'); polish(star); setTimeout(draw, 4000); }
       });
       star.insertAdjacentHTML('afterbegin', '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M9 1.9l2.2 4.6 5 .6-3.7 3.5 1 5L9 13.1l-4.5 2.5 1-5L1.8 7.1l5-.6z"/></svg>');
       const draw = () => {

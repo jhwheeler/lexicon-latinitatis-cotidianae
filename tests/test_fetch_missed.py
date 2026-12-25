@@ -56,10 +56,11 @@ class FetchMissedTests(unittest.TestCase):
     def test_a_plain_list_by_count_with_nothing_but_words(self):
         code, out, err = self.run_script('--since', '2026-12-24')
         self.assertEqual(code, 0)
-        self.assertEqual(Worker.asked, ['/v1/missed?since=2026-12-24&skip=0', '/v1/missed?since=2026-12-24&skip=2'])
+        self.assertEqual(Worker.asked, ['/v1/missed?since=2026-12-24&least=1&skip=0', '/v1/missed?since=2026-12-24&least=1&skip=2'])
         self.assertEqual(out, "3\t2026-12-25\thot-water bottle\n2\t2026-12-25\tcat's cradle\n1\t2026-12-25\tperendinō\n")
         self.assertIn('3 words', err)
         self.assertEqual(self.run_script('--least', '3')[1], '3\t2026-12-25\thot-water bottle\n')
+        self.assertIn('&least=3&', Worker.asked[0], 'the Worker leaves out the rest itself')
 
     def test_it_is_written_outside_the_repository_or_not_at_all(self):
         with tempfile.TemporaryDirectory() as folder:

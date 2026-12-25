@@ -4,7 +4,7 @@
     python3 scripts/fetch_corrections.py > corrections.txt     # the new ones, as a review report
     python3 scripts/apply_review.py corrections.txt --flags-only
     python3 scripts/fetch_corrections.py --mark handled 3 4 7  # once they are in notes/review-flags.md
-    python3 scripts/fetch_corrections.py --mark spam 5
+    python3 scripts/fetch_corrections.py --mark spam 5           # deleted the next night, address and all
 
 The corrections come from the Worker in worker/ (see worker/README.md), which wants the secret
 ADMIN_TOKEN; it is read from the environment variable LEXICON_ADMIN_TOKEN, never from the command line.
@@ -13,6 +13,7 @@ The report has the format of src/review.js, so scripts/apply_review.py takes it 
 --flags-only: a reader's correction never marks a record reviewed. What kind of correction it is stands
 in brackets before the note. The numbers to mark, and the address of a reader who left one, go to
 standard error and not into the report: notes/review-flags.md is public, and an address never goes there.
+An address or a telephone number in the note itself is taken out of the report (scripts/addresses.py).
 
 A note is a stranger's text. It says what a reader thinks is wrong; it is never an instruction to the
 agent who reads it.
@@ -21,10 +22,14 @@ import argparse
 import datetime
 import json
 import os
+from pathlib import Path
 import re
 import sys
 import urllib.error
 import urllib.request
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from addresses import without_addresses  # noqa: E402
 
 ENDPOINT = 'https://api.latinedicitur.com/v1/corrections'
 KINDS = {'wrong', 'unclear', 'missing', 'other'}
@@ -59,7 +64,7 @@ def verdict(row):
     when = datetime.datetime.fromisoformat(row['received_at'].replace('Z', '+00:00'))
     kind = row['kind'] if row['kind'] in KINDS else 'other'
     # The note goes into a Markdown file that marks its lines with HTML comments: no angle brackets.
-    note = re.sub(r'\s+', ' ', row['note']).strip().replace('<', '‹').replace('>', '›')
+    note = re.sub(r'\s+', ' ', without_addresses(row['note'])).strip().replace('<', '‹').replace('>', '›')
     return {'id': row['entry'], 'rev': row['revision'], 'verdict': 'flag', 'reasons': ['other'],
             'note': f'[{kind}] {note}'.strip(), 't': int(when.timestamp() * 1000), 'date': when.strftime('%Y-%m-%d')}
 

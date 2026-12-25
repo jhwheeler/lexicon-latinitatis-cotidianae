@@ -74,6 +74,14 @@ test('one sender has sixty a day, apart from the corrections, and the marks go t
   assert.deepEqual([rows('senders').length, rows('missed').length], [0, 1]);
 });
 
+test('a network of IPv6 has one hundred and eighty a day, and who is refused leaves no row', async () => {
+  const { post, rows } = setUp();
+  let taken = 0;
+  for (let i = 0; i < 250; i += 1) taken += (await post({ words: 'soap' }, { 'CF-Connecting-IP': `2001:db8:1:${i.toString(16)}::1` })).status === 201;
+  assert.deepEqual([taken, rows('missed')[0].n, rows('senders').length], [180, 180, 182]);
+  assert.equal((await post({ words: 'soap' }, { 'CF-Connecting-IP': '2001:db8:2::1' })).status, 201);
+});
+
 test('the counts are deleted after a year, by the nightly job', async () => {
   const { db, env, rows } = setUp();
   const ago = days => new Date(Date.now() - days * 86400e3).toISOString().slice(0, 10);
@@ -116,7 +124,9 @@ test('only the token reads the counts, the most wanted first, since a day', asyn
   assert.deepEqual((await read('?since=2026-12-24')).missed.map(row => [row.words, row.times]), [['zebra crossing', 5], ['abacus', 1], ['old', 1]]);
   assert.deepEqual((await read('?skip=2')).missed.map(row => row.words), ['abacus']);
   assert.deepEqual([(await read("?since=2026'")).error, (await read('?skip=-1')).error], ['since', 'skip']);
-  for (let i = 0; i < 200; i += 1) put.run('2026-12-26', 'x'.repeat(2 + i), 1);
+  assert.deepEqual((await read('?least=5')).missed.map(row => row.words), ['old', 'zebra crossing']);
+  for (const least of ['0', '-1', 'x']) assert.equal((await read(`?least=${least}`)).error, 'least');
+  for (let i = 0; i < 1000; i += 1) put.run('2026-12-26', 'x'.repeat(2 + i), 1);
   const page = await read();
-  assert.deepEqual([page.missed.length, page.more], [200, true]);
+  assert.deepEqual([page.missed.length, page.more], [1000, true]);
 });

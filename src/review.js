@@ -10,7 +10,8 @@
   // Without an account (Jack, 16 November and 23 December 2026): where the builder names an endpoint
   // (CORRECTIONS_ENDPOINT in scripts/build.py; the Worker is in worker/), the flag's box is a small form
   // that sends the correction at once. It is kept on the device first and marked as sent only when the
-  // endpoint has taken it, so nothing is lost offline. With no endpoint, everything is as it was.
+  // endpoint has taken it, so nothing is lost offline. With no endpoint a flag goes nowhere by itself, and every
+  // string that a reader then meets says so (the ones named …Here).
   //
   // The editor does not review here (Jack, 15 November 2026): he reads the drafts and marks them
   // right in a private page of his own, built by scripts/editor_review.py, which writes its
@@ -26,6 +27,9 @@
   const ENDPOINT = '{{corrections}}';
   const KINDS = ['wrong', 'unclear', 'missing', 'other'];
   const NOTE_MAX = 2000, CONTACT_MAX = 200, PATIENCE = 15000;   // the Worker's limits; how long an answer is waited for
+  // How long the address of a reader is kept after his correction was marked handled: provisional, until
+  // Jack rules on it. The Worker does it (CONTACT_KEPT in worker/src/index.js); a test compares the two.
+  const CONTACT_KEPT = { days: 90, la: 'nōnāgintā' };
   const REASONS = ['word', 'quantity', 'meaning', 'example', 'source', 'other'];
   // A link can carry only so much: past this, a report is copied, not opened as an issue.
   const LINK_LIMIT = 6000;
@@ -45,13 +49,13 @@
       flag: 'Notā', title: 'Recēnsiō', send: 'Mitte', sent: 'Missa',
       reasons: { word: 'verbum', quantity: 'quantitās', meaning: 'sēnsus', example: 'exemplum', source: 'fōns', other: 'aliud' },
       langLabel: 'Lingua', copy: 'Exscrībe', copied: 'Exscrīptum',
-      ask: 'Quid vitiī est?', note: 'Paucīs verbīs, sī vīs', save: 'Servā', cancel: 'Omitte', withdraw: 'Notam tolle', alt: 'Vel per GitHub mitte',
+      ask: 'Quid vitiī est?', note: 'Paucīs verbīs, sī vīs', save: 'Servā', cancel: 'Omitte', withdraw: 'Notam tolle', alt: 'Per GitHub mitte', saveHere: 'Haec in hōc tantum nāvigātrō servantur: nēminī mittuntur. Sine ratiōne nōndum mittī possunt; sī ratiōnem apud GitHub habēs:',
       flagState: (reasons, date) => `Notāvistī ${date}${reasons ? ': ' + reasons : ''}.`,
       stale: date => `Haec pāgina mūtāta est postquam notāvistī (${date}).`,
-      unsent: 'In hōc nāvigātrō servātur, dōnec mittās:', isSent: 'Missum.',
+      unsent: 'In hōc nāvigātrō servātur, dōnec mittās:', unsentHere: 'In hōc tantum nāvigātrō servātur; nēminī missum est:', unkept: 'Hoc nāvigātrum id servāre nōn potuit: cum pāginam relīqueris, peribit.', isSent: 'Missum.',
       date: when => `diē ${when.getDate()} ${MONTHS.la[when.getMonth()]}`,
       sub: 'Nihil hīc prō certō habētur, nisi quod recēnsor lēgit et probāvit.',
-      intro: 'Sī quid in lexicō vitiōsum vidētur, in ipsā pāginā notā. Notae in hōc nāvigātrō servantur, dōnec eās hinc mittās.',
+      introHere: 'Sī quid in lexicō vitiōsum vidētur, in ipsā pāginā notā. Notae in hōc tantum nāvigātrō servantur, nec per sē mittuntur. Hinc eās per GitHub mittere potes, ubi ratiōne opus est; sine ratiōne nōndum mittī possunt.',
       countH: 'Summa',
       counts: { done: 'in lexicō probāta', drafts: 'recēnsenda restant', flag: 'notāta, nōndum missa', waiting: 'missa, nōndum in lexicō' },
       sendH: 'Mitte',
@@ -66,26 +70,29 @@
       contact: 'Īnscrīptiō ēlectronica, sī respōnsum vīs', sending: 'Mittitur…', close: 'Claude',
       thanks: 'Missum est. Grātiās agimus.',
       kept: 'Mittī nōn potuit. In hōc nāvigātrō servātur: ut posteā mittās, «Notā» iterum tange.',
-      sends: 'Mittuntur haec pāgina, verba tua, et īnscrīptiō, sī dederis.', more: 'Quid servētur',
+      lost: 'Mittī nōn potuit, nec hoc nāvigātrum id servāre potuit. Iterum mitte, aut verba tua exscrībe antequam pāginam relinquis.',
+      sends: 'Mittuntur haec pāgina ejusque fōrma, genus ēmendātiōnis, verba tua, lingua, et īnscrīptiō, sī dederis.',
+      address: `Īnscrīptiō ad respondendum tantum adhibētur: numquam ēdētur, et ${CONTACT_KEPT.la} diēbus postquam ēmendātiōnem absolvimus dēlētur. Verba tua palam referrī possunt, sed sine īnscrīptiōne ēlectronicā.`, more: 'Quid servētur',
       introForm: 'Sī quid in lexicō vitiōsum vidētur, in ipsā pāginā notā et mitte. Quod mittī nōn potuit in hōc nāvigātrō servātur; hinc quoque mittī potest.',
       privacyH: 'Quid servētur',
-      privacy: ['Cum ēmendātiōnem mittis, servāmus pāginam ejusque fōrmam, verba tua, linguam, diem et hōram, et īnscrīptiōnem tuam, sī dedistī. Ratiōne nōn opus est, nec crustula (cookies) adhibentur.',
+      privacy: [`Cum ēmendātiōnem mittis, servāmus pāginam ejusque fōrmam, genus ēmendātiōnis quod ēlēgistī, verba tua, linguam, diem et hōram, et īnscrīptiōnem tuam, sī dedistī. Īnscrīptiōnem ${CONTACT_KEPT.la} diēbus postquam ēmendātiōnem absolvimus dēlēmus, etiam sī in ipsīs verbīs tuīs est. Ratiōne nōn opus est, nec crustula (cookies) adhibentur.`,
         // Missed searches (src/missed.js): Claude's wording, for Jack's review.   // {{missed}}
-        'Cum verba in prīmā pāginā quaesīta in lexicō nōn inveniuntur, ipsa quoque mittuntur, etiamsī nihil tangis: servāmus verba et diem et quotiēns quaesīta sint, nihil dē eō quī quaesīvit; post annum haec dēlentur. Quae numerum vel signum continent, ut īnscrīptiō ēlectronica, nōn mittuntur. In hōc nāvigātrō servātur quae verba missa sint, nē bis mittantur. Haec sub ipsō respōnsō vel sub «Aa» in summā pāginā prohibēre potes; nec quidquam mittitur, sī nāvigātrum tuum petit nē vestīgēris.',   // {{missed}}
-        'Īnscrīptiō IP nōn servātur: nota ex eā facta, quae cotīdiē mūtātur et postrīdiē dēlētur, id tantum cavet, nē quis nimis multa mittat.',
-        'Verba tua in commentāriīs lexicī, quae omnibus patent, referrī possunt; īnscrīptiō tua numquam ēdētur.']
+        'Cum verba in prīmā pāginā quaesīta in lexicō nōn inveniuntur, ipsa quoque mittuntur, postquam «Enter» pressistī vel locum quaerendī relīquistī; plūra quam quīnque verba nōn mittuntur. Quicquid scrīpsistī mittitur, etiam nōmen aut sententia: nē scrīpserīs ibi quod cēlātum vīs. Prīmum id pāgina praedīcit et paulum exspectat. Verba et diem servāmus et quotiēns eō diē missa sint, nihil aliud; post annum haec dēlentur.',   // {{missed}}
+        'Quae numerum vel signum continent, ut @ vel /, nōn mittuntur. In hōc nāvigātrō servātur quae verba missa sint, nē bis mittantur. Haec sub ipsō respōnsō vel sub «Aa» in summā pāginā prohibēre potes; nec quicquam mittitur, sī nāvigātrum tuum petit nē vestīgēris.',   // {{missed}}
+        'Īnscrīptiō IP nōn servātur: notae ex eā factae, quae cotīdiē mūtantur et postrīdiē dēlentur, id tantum cavent, nē quis nimis multa mittat.',
+        'Verba tua in commentāriīs lexicī, quī omnibus patent, referrī possunt, sed sine īnscrīptiōne ēlectronicā; īnscrīptiō tua numquam ēdētur.']
     },
     en: {
       flag: 'Flag', title: 'Review', send: 'Send', sent: 'Sent',
       reasons: { word: 'wrong word', quantity: 'vowel length', meaning: 'meaning', example: 'example', source: 'source', other: 'other' },
       langLabel: 'Language', copy: 'Copy', copied: 'Copied',
-      ask: 'What looks wrong?', note: 'A few words, if you like', save: 'Save', cancel: 'Cancel', withdraw: 'Withdraw the flag', alt: 'Or send it as a GitHub issue',
+      ask: 'What looks wrong?', note: 'A few words, if you like', save: 'Save', cancel: 'Cancel', withdraw: 'Withdraw the flag', alt: 'Send it as a GitHub issue', saveHere: 'This is saved on this device only: it is not sent to anyone. Sending it without an account is not possible yet; if you have one at GitHub:',
       flagState: (reasons, date) => `You flagged this, ${date}${reasons ? ': ' + reasons : ''}.`,
       stale: date => `This entry has changed since you flagged it (${date}).`,
-      unsent: 'Kept on this device until you send it:', isSent: 'Sent.',
+      unsent: 'Kept on this device until you send it:', unsentHere: 'Kept on this device only; it has not been sent to anyone:', unkept: 'This browser could not keep it: it will be lost when you leave this page.', isSent: 'Sent.',
       date: when => `${when.getDate()} ${MONTHS.en[when.getMonth()]}`,
       sub: 'Every entry is a draft until the editor has read it.',
-      intro: 'If something in the lexicon looks wrong, flag it on its own page. Flags are kept on this device until you send them from here.',
+      introHere: 'If something in the lexicon looks wrong, flag it on its own page. Flags are kept on this device only, and are not sent by themselves. From here you can send them through GitHub, where you need an account; sending them without one is not possible yet.',
       countH: 'Where it stands',
       counts: { done: 'reviewed by the editor', drafts: 'drafts, not yet reviewed', flag: 'flagged, not yet sent', waiting: 'sent, not yet on the site' },
       sendH: 'Send',
@@ -99,13 +106,16 @@
       contact: 'Your email address, if you want an answer', sending: 'Sending…', close: 'Close',
       thanks: 'Sent. Thank you.',
       kept: 'It could not be sent. It is kept on this device: tap “Flag” again to send it later.',
-      sends: 'This sends the page, your note, and your address if you give one.', more: 'What is stored',
+      lost: 'It could not be sent, and this browser could not keep it. Send it again, or copy your note before you leave this page.',
+      sends: 'This sends the page and its version, the kind of correction, your note, the language you read in, and your address if you give one.',
+      address: `Your address is used only to answer you: it is never published, and it is deleted ${CONTACT_KEPT.days} days after we have dealt with the correction. Your note may be quoted publicly, but without any email address in it.`, more: 'What is stored',
       introForm: 'If something in the lexicon looks wrong, flag it on its own page and send it from there. What could not be sent is kept on this device, and can be sent from here too.',
       privacyH: 'What is stored',
-      privacy: ['When you send a correction, we store the page and its version, your note, the language you read in, the day and time, and your email address if you gave one. There is no account, and there are no cookies.',
-        'When a search on the front page finds no entry, the words searched for are sent too, without a button: we keep the words, the day, and how many times they were searched for, and nothing about who searched; these counts are deleted after a year. Anything with a digit or a sign in it, such as an address or a number, is not sent. Which words were sent is kept on this device, so that they are not sent twice. You can turn this off under the result itself, or behind “Aa” at the top of the page, and nothing is sent if your browser asks not to be tracked.',   // {{missed}}
-        'Your IP address is not stored: a mark made from it, which changes every day and is deleted the next, only keeps anyone from sending too many.',
-        'Your note may be quoted in the lexicon’s working notes, which are public; your email address is never published.']
+      privacy: [`When you send a correction, we store the page and its version, the kind of correction you chose, your note, the language you read in, the day and time, and your email address if you gave one. The address is deleted ${CONTACT_KEPT.days} days after we have dealt with the correction, also where you wrote it in the note. There is no account, and there are no cookies.`,
+        'When a search that you type on the front page finds no entry, its words are sent too, without a button, once you have pressed Enter or left the search field; more than five words are not sent. Whatever you typed is sent, a name or a sentence too, so type nothing private there. The first time, the page tells you and waits before it sends. We keep the words, the day, and how many times they were sent that day, and nothing else; these counts are deleted after a year.',   // {{missed}}
+        'Words with a digit in them, or a sign such as @ or /, are not sent. Which words were sent is kept on this device, so that they are not sent twice. You can turn this off under the result itself, or behind “Aa” at the top of the page, and nothing is sent if your browser asks not to be tracked.',   // {{missed}}
+        'Your IP address is not stored: marks made from it, which change every day and are deleted the next, only keep anyone from sending too many.',
+        'Your note may be quoted in the lexicon’s working notes, which are public, but without any email address in it; your address is never published.']
     }
   };
   function language() {
@@ -158,14 +168,17 @@
     });
     return state;
   }
+  // True only if it is there when it is read back: nothing is said to be kept that is not.
   function save(state) {
-    try { localStorage.setItem(KEY, JSON.stringify(state)); memory = null; } catch { memory = state; }
+    const text = JSON.stringify(state);
+    try { localStorage.setItem(KEY, text); memory = localStorage.getItem(KEY) === text ? null : state; } catch { memory = state; }
+    return !memory;
   }
   const verdictOf = id => load().verdicts[id] || null;
   function give(id, verdict) {
     const state = load();
     if (verdict) state.verdicts[id] = verdict; else delete state.verdicts[id];
-    save(state);
+    return save(state);
   }
 
   // The flag box: reasons to tap, a line to write, Save -------------------------------------------------
@@ -205,7 +218,7 @@
     issue.href = `${REPO}/issues`;
     issue.addEventListener('click', () => { issue.href = address(); });
     const form = el('form', 'flagbox', [el('p', 'flagbox-ask', t('ask')), group, label, field,
-      el('div', 'flagbox-row', [saveButton, cancel, ...(withdraw ? [withdraw] : [])]), el('p', 'flagbox-alt', issue)]);
+      el('div', 'flagbox-row', [saveButton, cancel, ...(withdraw ? [withdraw] : [])]), el('p', 'flagbox-alt', [t('saveHere') + ' ', issue])]);
     form.addEventListener('submit', event => {
       event.preventDefault();
       give(id, { v: 'flag', r: REASONS.filter(reason => chosen.has(reason)), n: field.value.replace(/\s+/g, ' ').trim(), t: Date.now(), rev });
@@ -259,7 +272,7 @@
     const status = el('p', 'flagbox-status');
     status.setAttribute('role', 'status');
     const form = el('form', 'flagbox flagbox-send', [el('p', 'flagbox-ask', t('ask')), group, ...labelled(t('note'), note), ...labelled(t('contact'), contact), hidden,
-      el('div', 'flagbox-row', [send, cancel, ...(withdraw ? [withdraw] : [])]), status, el('p', 'flagbox-alt', [t('sends') + ' ', more])]);
+      el('div', 'flagbox-row', [send, cancel, ...(withdraw ? [withdraw] : [])]), status, el('p', 'flagbox-alt', [t('sends') + ' ' + t('address') + ' ', more])]);
     let busy = false;
     form.addEventListener('submit', async event => {
       event.preventDefault();
@@ -270,13 +283,20 @@
       polish(status);
       const verdict = { v: 'flag', r: mine ? mine.r : [], n: note.value.trim(), t: Date.now(), rev, k: kind || 'other', ...(contact.value.trim() ? { c: contact.value.trim() } : {}) };
       // On the device first: whatever happens to the request, or to the page, it is not lost.
-      give(id, verdict);
+      const stored = give(id, verdict);
       const taken = await post({ entry: id, revision: rev, url: location.origin + location.pathname, kind: verdict.k, note: verdict.n,
         contact: verdict.c || '', lang: language(), website: trap.value });
       const now = verdictOf(id);
       if (taken && now && now.t === verdict.t) {
         const { c, ...rest } = verdict;   // the address has no more use here
         give(id, { ...rest, sent: Date.now() });
+      }
+      // Neither sent nor kept: the box stays as it is, with the only copy.
+      if (!taken && !stored && form.isConnected) {
+        status.textContent = t('lost');
+        polish(status);
+        busy = send.disabled = false;
+        return;
       }
       sent(taken, form);
     });
@@ -308,10 +328,11 @@
     const pieces = [t('flagState')(reasons, date)];
     if (verdict.n) pieces.push(' ', el('q', '', verdict.n, ''));
     if (verdict.sent) pieces.push(' ', t('isSent'));
+    else if (memory) pieces.push(' ', t('unkept'));
     else {
       const link = el('a', '', t('title'));
       link.href = `${up}review.html`;
-      pieces.push(' ', t('unsent'), ' ', link, '.');
+      pieces.push(' ', t(ENDPOINT ? 'unsent' : 'unsentHere'), ' ', link, '.');
     }
     return el('p', 'verdict-state', pieces);
   }
@@ -544,7 +565,7 @@
     q('r-sent').addEventListener('click', () => {
       if (!report) return;
       const state = load(), now = Date.now();
-      report.ids.forEach(id => { if (state.verdicts[id]) state.verdicts[id].sent = now; });
+      report.ids.forEach(id => { if (!state.verdicts[id]) return; state.verdicts[id].sent = now; delete state.verdicts[id].c; });
       save(state);
       report = null;
       draw();

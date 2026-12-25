@@ -9,9 +9,12 @@ CREATE TABLE IF NOT EXISTS corrections (
   note TEXT NOT NULL DEFAULT '',
   contact TEXT NOT NULL DEFAULT '',
   lang TEXT NOT NULL CHECK (lang IN ('en', 'la')),
-  status TEXT NOT NULL DEFAULT 'new' CHECK (status IN ('new', 'handled', 'spam'))
+  status TEXT NOT NULL DEFAULT 'new' CHECK (status IN ('new', 'handled', 'spam')),
+  handled_at TEXT,                        -- when it was first marked handled or spam; null while it is new
+  cleared INTEGER NOT NULL DEFAULT 0      -- 1 once the reader's address is gone, CONTACT_KEPT days after that
 );
 CREATE INDEX IF NOT EXISTS corrections_by_status ON corrections (status, id);
+CREATE INDEX IF NOT EXISTS corrections_by_entry ON corrections (entry, received_at);
 
 -- What the lexicon lacks: the words of searches that found no entry, how many times on each day. Counts,
 -- not requests: no row for a sender, no hour, and nothing that leads to one. Kept for a year (MISSED_KEPT).
@@ -23,7 +26,7 @@ CREATE TABLE IF NOT EXISTS missed (
 ) WITHOUT ROWID;
 
 -- How many corrections a sender has sent today, and, under another mark, how many missed searches. `who`
--- is a keyed hash that changes every day, never an address; '*' and 'missed *' count everyone together.
+-- is a keyed hash that changes every day, never an address, and for IPv6 one of the /64 and one of the /48; '*' and 'missed *' count everyone together.
 -- Nothing links it to a correction or to a search; the rows go the next day.
 CREATE TABLE IF NOT EXISTS senders (
   day TEXT NOT NULL,

@@ -9,24 +9,32 @@
 //   POST /v1/corrections/:id/status    {"status": "handled"}              (bearer token)
 //   POST /v1/missed                    the words of a search that found nothing
 //   GET  /v1/missed?since=2026-12-24   those words, the most wanted first (bearer token)
+//                                      (&least=3: only what was sent three times or more; &skip=1000)
 //
 // It sets no cookie, writes no log, and keeps no IP address. See README.md.
 //
 // One module with nothing to build: it is uploaded as it stands. A Worker's other named exports would be
 // taken for entry points, so the rules reach worker/test/ as `rules` on the default export.
 
-const PER_SENDER = 20;   // corrections a day from one sender
-const PER_DAY = 500;     // corrections a day from everyone, so that a flood cannot fill the database
-const PAGE = 200;        // rows in one answer
+// A day's limits: from one sender (an IPv4 address, or a /64 of IPv6, which one household has), from one
+// network (a /48, which one customer of a hosting company can have, with 65,536 of those), and from everyone,
+// so that a flood cannot fill the database.
+const CORRECTIONS = { name: '', sender: 20, network: 60, everyone: 500 };
+const PAGE = 200;        // corrections in one answer
 // Missed searches are sent without a button, so there are more of them: a reader who looks up a whole
 // text is within the first limit. They have marks and limits of their own, and never use up a correction.
-const MISSED_PER_SENDER = 60, MISSED_PER_DAY = 3000;
+const MISSED = { name: 'missed ', sender: 60, network: 180, everyone: 3000 };
+const MISSED_PAGE = 1000;  // missed searches in one answer: each answer reads the whole table
 const MISSED_KEPT = 365;   // days that a count of missed searches is kept; the nightly job deletes what is older
+// Provisional, until Jack rules on it: days that a reader's address is kept after his correction was marked
+// handled. The site says the number (CONTACT_KEPT in src/review.js; a test compares them).
+const CONTACT_KEPT = 90;
 
 const HEADERS = { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer' };
 const answer = (status, body, headers = {}) => Response.json(body, { status, headers: { ...HEADERS, ...headers } });
 const today = () => new Date().toISOString().slice(0, 10);
-const daysAgo = n => new Date(Date.now() - n * 86400e3).toISOString().slice(0, 10);
+const before = days => new Date(Date.now() - days * 86400e3).toISOString();
+const daysAgo = n => before(n).slice(0, 10);
 
 // The routes ---------------------------------------------------------------------------------------------
 // Method, path (":id" is a number), handler. A handler gets { request, env, url, params, origin }. `cors`
@@ -90,17 +98,35 @@ async function receive({ request, env, origin }) {
   if (!env.IP_SALT) throw new Error('IP_SALT is not set');
   const ip = request.headers.get('CF-Connecting-IP') || '';
   if (env.TURNSTILE_SECRET && !(await human(read.body.turnstile, env))) return answer(403, { ok: false, error: 'turnstile' });
-  const day = today();
-  if (!(await count(env, day, await senderMark(ip, day, env.IP_SALT), PER_SENDER)) || !(await count(env, day, '*', PER_DAY)))
-    return answer(429, { ok: false, error: 'too many' });
+  if (!(await admit(env, ip, CORRECTIONS))) return answer(429, { ok: false, error: 'too many' });
   const row = checked.value;
-  await env.DB.prepare('INSERT INTO corrections (received_at, entry, revision, url, kind, note, contact, lang) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
-    .bind(new Date().toISOString(), row.entry, row.revision, row.url, row.kind, row.note, row.contact, row.lang).run();
+  // A reader whose answer was lost on the way sends the same again: within a day it is stored once.
+  await env.DB.prepare(`INSERT INTO corrections (received_at, entry, revision, url, kind, note, contact, lang) SELECT ?, ?, ?, ?, ?, ?, ?, ?
+    WHERE NOT EXISTS (SELECT 1 FROM corrections WHERE entry = ? AND received_at > ? AND revision = ? AND kind = ? AND note = ? AND contact = ?)`)
+    .bind(new Date().toISOString(), row.entry, row.revision, row.url, row.kind, row.note, row.contact, row.lang,
+      row.entry, before(1), row.revision, row.kind, row.note, row.contact).run();
   return answer(201, { ok: true });
 }
 
-// One more from this sender today; false when there have been enough. One statement, so that requests
-// that come together are all counted.
+// May this sender send one more today? The counts are read first, and nothing is written for whoever is
+// refused: so the table has no more rows than were accepted, whatever comes, and a sender who has had enough
+// uses up nothing of his network's or of everyone's. Then each is counted.
+async function admit(env, ip, limits) {
+  const day = today(), marks = [];
+  for (const [groups, most] of [[4, limits.sender], ...(isIPv6(ip) ? [[3, limits.network]] : [])])
+    // The kind goes into the hash, so that not even the counts of one day show that a correction and a
+    // search came from one place.
+    marks.push([await senderMark(senderOf(ip, groups), limits.name + day, env.IP_SALT), most]);
+  marks.push([`${limits.name}*`, limits.everyone]);
+  const { results } = await env.DB.prepare(`SELECT who, n FROM senders WHERE day = ? AND who IN (${marks.map(() => '?').join(', ')})`)
+    .bind(day, ...marks.map(([who]) => who)).all();
+  if (results.some(({ who, n }) => n >= marks.find(mark => mark[0] === who)[1])) return false;
+  for (const [who, most] of marks) if (!(await count(env, day, who, most))) return false;
+  return true;
+}
+
+// One more under this mark today; false when there have been enough. One statement, so that requests that
+// come together are all counted.
 async function count(env, day, who, most) {
   const row = await env.DB.prepare('INSERT INTO senders (day, who, n) VALUES (?, ?, 1) ON CONFLICT (day, who) DO UPDATE SET n = n + 1 WHERE n < ? RETURNING n')
     .bind(day, who, most).first();
@@ -137,7 +163,8 @@ async function mark({ request, env, params }) {
   if (read.error) return answer(read.status, { ok: false, error: read.error });
   const status = read.body?.status;
   if (!STATUSES.includes(status)) return answer(400, { ok: false, error: 'status' });
-  const row = await env.DB.prepare('UPDATE corrections SET status = ? WHERE id = ? RETURNING id, status').bind(status, Number(params.id)).first();
+  const row = await env.DB.prepare("UPDATE corrections SET status = ?1, handled_at = CASE WHEN ?1 = 'new' THEN NULL ELSE COALESCE(handled_at, ?2) END WHERE id = ?3 RETURNING id, status")
+    .bind(status, new Date().toISOString(), Number(params.id)).first();
   return row ? answer(200, { ok: true, ...row }) : answer(404, { ok: false, error: 'not found' });
 }
 
@@ -151,24 +178,20 @@ async function miss({ request, env, origin }) {
   const checked = validateMissed(read.body);
   if (!checked.ok) return answer(400, { ok: false, error: checked.error });
   if (!env.IP_SALT) throw new Error('IP_SALT is not set');
-  const day = today();
-  // Another mark than the one the same sender's corrections are counted under, so that not even the
-  // counts of one day show that the two came from one place.
-  const who = await senderMark(request.headers.get('CF-Connecting-IP') || '', `missed ${day}`, env.IP_SALT);
-  if (!(await count(env, day, who, MISSED_PER_SENDER)) || !(await count(env, day, 'missed *', MISSED_PER_DAY)))
-    return answer(429, { ok: false, error: 'too many' });
+  if (!(await admit(env, request.headers.get('CF-Connecting-IP') || '', MISSED))) return answer(429, { ok: false, error: 'too many' });
   await env.DB.prepare('INSERT INTO missed (day, words, n) VALUES (?, ?, 1) ON CONFLICT (day, words) DO UPDATE SET n = n + 1')
-    .bind(day, checked.value).run();
+    .bind(today(), checked.value).run();
   return answer(201, { ok: true });
 }
 
 async function listMissed({ url, env }) {
-  const since = url.searchParams.get('since') || '2026-01-01', skip = url.searchParams.get('skip') || '0';
+  const since = url.searchParams.get('since') || '2026-01-01', skip = url.searchParams.get('skip') || '0', least = url.searchParams.get('least') || '1';
   if (!/^20[0-9]{2}-[0-9]{2}-[0-9]{2}$/.test(since)) return answer(400, { ok: false, error: 'since' });
   if (!/^[0-9]{1,9}$/.test(skip)) return answer(400, { ok: false, error: 'skip' });
-  const { results } = await env.DB.prepare('SELECT words, sum(n) AS times, min(day) AS first, max(day) AS last FROM missed WHERE day >= ? GROUP BY words ORDER BY times DESC, words LIMIT ? OFFSET ?')
-    .bind(since, PAGE + 1, Number(skip)).all();
-  return answer(200, { ok: true, missed: results.slice(0, PAGE), more: results.length > PAGE });
+  if (!/^[1-9][0-9]{0,8}$/.test(least)) return answer(400, { ok: false, error: 'least' });
+  const { results } = await env.DB.prepare('SELECT words, sum(n) AS times, min(day) AS first, max(day) AS last FROM missed WHERE day >= ? GROUP BY words HAVING sum(n) >= ? ORDER BY times DESC, words LIMIT ? OFFSET ?')
+    .bind(since, Number(least), MISSED_PAGE + 1, Number(skip)).all();
+  return answer(200, { ok: true, missed: results.slice(0, MISSED_PAGE), more: results.length > MISSED_PAGE });
 }
 
 // The body of POST /v1/missed: { words } and nothing else.
@@ -198,8 +221,10 @@ const STATUSES = ['new', 'handled', 'spam'];
 const MAX_BODY = 8 * 1024, MAX_NOTE = 2000, MAX_CONTACT = 200, MAX_ENTRY = 120, MAX_URL = 300;
 
 const FIELDS = new Set(['entry', 'revision', 'url', 'kind', 'note', 'contact', 'lang', 'website', 'turnstile']);
-// Control characters have no place in a note; a line break and a tab do.
-const CONTROL = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/g;
+// Control characters have no place in a note, nor has what nobody can see, in which a text could be hidden
+// from whoever reads the note (\p{Cf}: tag characters, zero-width signs, changes of direction; and the second
+// set of variation selectors). A line break and a tab have.
+const CONTROL = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\p{Cf}\u{e0100}-\u{e01ef}]/gu;
 
 // The body of POST /v1/corrections, already parsed. Gives { ok: true, value } with the row to store,
 // or { ok: false, error } with a short code that says which field was refused.
@@ -235,6 +260,20 @@ function pageOf(text, origins) {
   return url.origin + url.pathname;
 }
 
+// The addresses in a note, taken out: the rules of scripts/addresses.py, where they are explained, and a
+// test holds both to tests/fixtures/addresses.json. Here they are for the night when a reader's address goes.
+const AT = '(?:[@＠﹫]|%40)', OPEN = '\\s{0,3}[\\[({<‹]\\s{0,3}', SHUT = '\\s{0,3}[\\])}>›]\\s{0,3}', PLAIN = '[^\\s.\\[({<‹]+';
+const EMAIL = [
+  `\\S+\\s+${AT}\\s*[^\\s.]+(?:\\.[^\\s.]+)+`,
+  `\\S*${AT}\\s+[^\\s.]+(?:\\.[^\\s.]+)+`,
+  `(?=\\S*${AT})\\S\\S+`,
+  `\\S*${OPEN}at${SHUT}${PLAIN}(?:(?:\\s{0,3}\\.\\s{0,3}|${OPEN}dot${SHUT}|\\s{1,3}dot\\s{1,3})${PLAIN})*`,
+  '\\S+\\s+at\\s+[^\\s.]+(?:\\s+dot\\s+[^\\s.]+)+',
+  '\\S+\\s+at\\s+(?:[a-z0-9-]+\\.)+(?!html?\\b)[a-z]{2,}\\b'
+].map(rule => new RegExp(`(?<!\\S)${rule}`, 'giu'));
+const PHONE = /(?:\+|\b00)\s*(?:[0-9][ ()./-]{0,3}){7,}[0-9]|(?<![0-9])\(?(?:[0-9][ ()./-]{0,3}){8,}[0-9]/gu;
+const withoutAddresses = text => EMAIL.reduce((left, rule) => left.replace(rule, '[address]'), text).replace(PHONE, '[number]');
+
 const originsOf = text => String(text || '').split(',').map(origin => origin.trim()).filter(Boolean);
 const isJson = type => /^application\/json\s*(?:;\s*charset=utf-8\s*)?$/i.test(type || '');
 
@@ -257,15 +296,16 @@ async function readBody(request, limit = MAX_BODY) {
   return new TextDecoder('utf-8', { fatal: true }).decode(whole);
 }
 
-// One household has a whole /64 of IPv6 addresses, so the first four groups stand for the sender.
-function senderOf(ip) {
+// One household has a whole /64 of IPv6 addresses, so the first four groups stand for the sender, and the
+// first three for his network.
+const isIPv6 = ip => ip.includes(':') && !/^::ffff:\d+\.\d+\.\d+\.\d+$/i.test(ip);
+function senderOf(ip, wanted = 4) {
   const text = String(ip || '').toLowerCase();
-  if (!text.includes(':')) return text || 'unknown';
-  if (/^::ffff:\d+\.\d+\.\d+\.\d+$/.test(text)) return text.slice(7);
+  if (!isIPv6(text)) return text.replace(/^::ffff:/, '') || 'unknown';
   const [head, tail] = text.split('::');
   const left = head ? head.split(':') : [], right = tail ? tail.split(':') : [];
   const groups = tail === undefined ? left : [...left, ...Array(Math.max(0, 8 - left.length - right.length)).fill('0'), ...right];
-  return groups.slice(0, 4).map(group => group.replace(/^0+(?=.)/, '')).join(':') + '::/64';
+  return `${groups.slice(0, wanted).map(group => group.replace(/^0+(?=.)/, '')).join(':')}::/${wanted * 16}`;
 }
 
 const bytes = text => new TextEncoder().encode(text);
@@ -273,9 +313,9 @@ const hex = buffer => [...new Uint8Array(buffer)].map(byte => byte.toString(16).
 
 // The mark of a sender for one day: a keyed hash, so that it cannot be turned back into an address
 // without the secret, and the same sender has another mark tomorrow.
-async function senderMark(ip, day, salt) {
+async function senderMark(sender, day, salt) {
   const key = await crypto.subtle.importKey('raw', bytes(salt), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
-  return hex(await crypto.subtle.sign('HMAC', key, bytes(`${day}\n${senderOf(ip)}`)));
+  return hex(await crypto.subtle.sign('HMAC', key, bytes(`${day}\n${sender}`)));
 }
 
 // Is this the header "Authorization: Bearer <secret>"? Both sides are hashed first, so that neither the
@@ -304,6 +344,16 @@ export default {
   async scheduled(event, env) {
     await env.DB.prepare('DELETE FROM senders WHERE day < ?').bind(today()).run();
     await env.DB.prepare('DELETE FROM missed WHERE day < ?').bind(daysAgo(MISSED_KEPT)).run();
+    await env.DB.prepare("DELETE FROM corrections WHERE status = 'spam'").bind().run();
+    // The reader's address goes, from its own column and from the note. The notes are read once: `cleared`.
+    const due = "status = 'handled' AND handled_at < ? AND cleared = 0", since = before(CONTACT_KEPT);
+    await env.DB.prepare(`UPDATE corrections SET contact = '' WHERE ${due}`).bind(since).run();
+    const { results } = await env.DB.prepare(`SELECT id, note FROM corrections WHERE ${due}`).bind(since).all();
+    for (const { id, note } of results) {
+      const left = withoutAddresses(note);
+      if (left !== note) await env.DB.prepare('UPDATE corrections SET note = ?, cleared = 1 WHERE id = ?').bind(left, id).run();
+    }
+    await env.DB.prepare(`UPDATE corrections SET cleared = 1 WHERE ${due}`).bind(since).run();
   },
-  rules: { MAX_BODY, isBearer, isJson, readBody, senderMark, senderOf, validateCorrection, validateMissed, wordsOf }
+  rules: { CONTACT_KEPT, MAX_BODY, isBearer, isJson, readBody, senderMark, senderOf, validateCorrection, validateMissed, withoutAddresses, wordsOf }
 };

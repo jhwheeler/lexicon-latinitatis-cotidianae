@@ -25,6 +25,7 @@ root = Path('.')
 pages = {name: (root / name).read_text(encoding='utf-8') for name in ('index.html', 'review.html')}
 print(json.dumps({**build.missed_outputs(root, pages, build.CORRECTIONS_API), 'assets/review.js': build.review_script(root, build.CORRECTIONS_API)}))`;
 const LOOKED = Number(/const LOOKED = (\d+);/.exec(readFileSync(`${ROOT}src/search.js`, 'utf-8'))[1]);
+let notice = 0;   // how long the first notice stands in a test: NOTICE in src/missed.js
 let browser, context, page, server, api, base, home, made, db, env, on, answer, asked, errors, elsewhere;
 
 before(async () => {
@@ -43,10 +44,12 @@ before(async () => {
   home = `http://127.0.0.1:${api.address().port}/`;
   assert.ok(made['assets/missed.js'].includes(`'${API}'`));
   made['assets/missed.js'] = made['assets/missed.js'].replace(API, `${home}v1/missed`);
+  assert.ok(Number(/const NOTICE = (\d+);/.exec(made['assets/missed.js'])[1]) >= 5000, 'long enough to be read');
   server = createServer(async (request, response) => {
     const path = decodeURIComponent(new URL(request.url, base).pathname).slice(1) || 'index.html';
     try {
-      const file = on && made[path] !== undefined ? made[path] : await readFile(ROOT + path);
+      let file = on && made[path] !== undefined ? made[path] : await readFile(ROOT + path);
+      if (path === 'assets/missed.js') file = file.replace(/const NOTICE = \d+;/, `const NOTICE = ${notice};`);
       response.writeHead(200, { 'Content-Type': TYPES[path.split('.').pop()] || 'application/octet-stream', 'Cache-Control': 'no-store' });
       response.end(file);
     } catch { response.writeHead(404); response.end(); }
@@ -68,10 +71,10 @@ beforeEach(async () => {
   db.exec(readFileSync(new URL('../worker/schema.sql', import.meta.url), 'utf-8'));
   const DB = { prepare: sql => ({ bind: (...values) => {
     const statement = db.prepare(sql);
-    return { first: async () => statement.get(...values) ?? null, run: async () => statement.run(...values) };
+    return { first: async () => statement.get(...values) ?? null, all: async () => ({ results: statement.all(...values) }), run: async () => statement.run(...values) };
   } }) };
   env = { DB, IP_SALT: 'salt', ADMIN_TOKEN: 'admin', ALLOWED_ORIGINS: base.slice(0, -1) };
-  on = true; answer = null; asked = []; errors = []; elsewhere = [];
+  on = true; notice = 0; answer = null; asked = []; errors = []; elsewhere = [];
   await visit();
 });
 after(async () => { await browser?.close(); server?.close(); api?.close(); });
@@ -80,8 +83,10 @@ const NONE = 'zyzzyx';   // nothing in the lexicon is spelt like it
 const words = () => db.prepare('SELECT words, n FROM missed ORDER BY words').all().map(row => [row.words, row.n]);
 const kept = () => page.evaluate(() => JSON.parse(localStorage.getItem('lexicon-missed')));
 const line = () => page.locator('.missed');
-const noted = () => page.getByText('These words were noted as missing from the lexicon. Nothing about you is kept with them.').waitFor();
-// The search as it was typed, drawn; `enter` looks at it at once.
+const noted = () => page.getByText('These words were sent and noted as missing from the lexicon. With them only the day and a count are kept, for a year.').waitFor();
+// A device whose reader has seen the notice.
+const told = () => context.addInitScript(() => { if (!localStorage.getItem('lexicon-missed')) localStorage.setItem('lexicon-missed', JSON.stringify({ off: false, told: true, sent: [] })); });
+// The search as it was typed, drawn; `enter` finishes it.
 const search = async (query, enter = false) => {
   await page.locator('#search').fill(query);
   if (query) await page.waitForFunction(typed => document.getElementById('search-results').dataset.for === typed, query);
@@ -95,7 +100,7 @@ test('as it is built, with no endpoint, there is nothing of this on the site and
   on = false;
   assert.equal(existsSync(`${ROOT}assets/missed.js`), false);
   for (const file of ['index.html', 'review.html', 'sw.js', ...readdirSync(`${ROOT}assets`).filter(name => /\.(?:js|css)$/.test(name) && !/-data\.js$/.test(name)).map(name => `assets/${name}`)])
-    assert.doesNotMatch(readFileSync(ROOT + file, 'utf-8'), /missed\.js|lexicon-missed|v1\/missed|\{\{missed|^\.missed\b/m, file);
+    assert.doesNotMatch(readFileSync(ROOT + file, 'utf-8'), /missed\.js|lexicon-missed|v1\/missed|\{\{missed|about-missed|^\.missed\b/m, file);
   await page.goto(base);
   await search(NONE, true);
   await quiet();
@@ -103,36 +108,124 @@ test('as it is built, with no endpoint, there is nothing of this on the site and
   assert.deepEqual([await kept(), asked, elsewhere, errors], [null, [], [], []]);
 });
 
-test('nothing while typing; once the search is looked at, one request with the words and no more', async () => {
+test('nothing while typing, however long it pauses; once the search is finished, one request with the words and no more', async () => {
+  await told();
   await page.goto(base);
   await page.locator('#search').focus();
   await search('soap');
   for (let end = 1; end <= NONE.length; end += 1) { await page.locator('#search').fill(NONE.slice(0, end)); await page.waitForTimeout(60); }
+  // Half a word, or the whole of it, left standing with the reader still in the field: nothing.
+  await quiet();
   assert.deepEqual([asked, await line().isVisible()], [[], false]);
+  // Leaving the field finishes the search; going on with it before it has stood does not send it.
+  await page.locator('#search').blur();
+  await page.locator('#search').press('End');
+  await page.keyboard.type('q');
+  await quiet();
+  assert.deepEqual(asked, []);
+  await page.keyboard.press('Backspace');
+  await page.locator('#search').blur();
   await noted();
   assert.equal(asked.length, 1);
   assert.deepEqual(elsewhere, [`POST ${home}v1/missed`]);
   assert.equal(asked[0].body, JSON.stringify({ words: NONE }));
   assert.deepEqual([asked[0].headers.cookie, asked[0].headers.referer, asked[0].headers.origin], [undefined, undefined, base.slice(0, -1)]);
   assert.deepEqual(words(), [[NONE, 1]]);
-  assert.deepEqual(await kept(), { off: false, sent: [NONE] });
+  assert.deepEqual(await kept(), { off: false, told: true, sent: [NONE] });
   assert.equal(await page.locator('#empty .missed').count(), 1, 'in the empty result itself');
   // The same words again, on this page or the next, however they are typed: noted already, not sent.
   await search('soap', true);
   assert.equal(await line().isVisible(), false);
   await search(NONE.toUpperCase(), true);
   await noted();
-  await page.goto(`${base}?q=${NONE}`);
+  await page.goto(base);
+  await search(NONE, true);
   await noted();
   await search('');
   assert.equal(await line().isVisible(), false);
   assert.deepEqual([asked.length, errors], [1, []]);
 });
 
-test('Enter sends at once; a question is counted by what it asks about; close spellings are still a miss', async () => {
+test('a search that came with the address, or that a script put there, is never sent', async () => {
+  await told();
+  await page.goto(`${base}?q=${NONE}`);
+  await page.locator('#empty').waitFor();
+  await page.locator('#search').press('Enter');
+  await page.locator('#search').blur();
+  await quiet();
+  await page.evaluate(typed => { const field = document.getElementById('search'); field.value = typed; field.dispatchEvent(new Event('input', { bubbles: true })); field.form.requestSubmit(); }, `${NONE}s`);
+  await page.waitForFunction(typed => document.getElementById('search-results').dataset.for === typed, `${NONE}s`);
+  await page.locator('#search').blur();
+  await quiet();
+  // Back to a search of the address after one that the reader typed.
+  await page.goto(`${base}?q=${NONE}`);
+  await search('soap', true);
+  await page.goBack();
+  await page.waitForFunction(typed => document.getElementById('search').value === typed, NONE);
+  await page.locator('#search').blur();
+  await quiet();
+  assert.deepEqual([asked, await line().isVisible(), errors], [[], false, []]);
+  // Changed by the reader, it is his own.
+  await search(`${NONE}t`, true);
+  await noted();
+  assert.deepEqual(words(), [[`${NONE}t`, 1]]);
+});
+
+test('inside another page nothing is sent, whatever is typed', async () => {
+  await told();
+  await page.goto(`${base}review.html`);
+  await page.evaluate(() => { document.body.innerHTML = '<iframe src="index.html" width="390" height="700"></iframe>'; });
+  const frame = page.frameLocator('iframe');
+  await frame.locator('#search').fill(NONE);
+  await frame.locator('#search').press('Enter');
+  await frame.locator('#empty').waitFor();
+  await quiet();
+  assert.deepEqual([asked, await frame.locator('.missed, #missed-setting').count()], [[], 0]);
+});
+
+test('the first time the notice comes first, and stands in view before anything is sent', async () => {
+  notice = 1500;
   await page.goto(base);
   await search(NONE, true);
-  await page.waitForFunction(() => !document.querySelector('.missed').hidden, null, { timeout: LOOKED - 200 });
+  await page.getByText(/^When a short search finds nothing, its words are sent to us, a name or a sentence too/).waitFor();
+  assert.deepEqual([asked, (await kept()).told], [[], false]);
+  assert.deepEqual([await small(), await overflows()], [[], false]);
+  // Declined: neither these words nor any after them.
+  await line().getByRole('button', { name: 'Don’t send any' }).click();
+  await page.getByText('Searches that find nothing are not sent from this device.').waitFor();
+  await page.waitForTimeout(notice + 500);
+  await search(`${NONE}a`, true);
+  await quiet(); await page.waitForTimeout(notice);
+  assert.deepEqual([asked, (await kept()).off], [[], true]);
+  // Another device: typing on takes the notice away and sends nothing; the notice comes again with the next.
+  await visit();
+  await page.goto(base);
+  await search(NONE, true);
+  await line().waitFor();
+  await page.locator('#search').press('End');
+  await page.keyboard.type(' ');
+  assert.equal(await line().isVisible(), false);
+  await page.waitForTimeout(notice + 500);
+  assert.deepEqual([asked, (await kept()).told], [[], false]);
+  // Out of view its time stands still.
+  await search(`${NONE}b`, true);
+  await line().waitFor();
+  await page.evaluate(() => { document.querySelector('.missed').style.setProperty('margin-top', '3000px', 'important'); });
+  await page.waitForTimeout(notice + 700);
+  assert.deepEqual(asked, []);
+  await page.evaluate(() => { document.querySelector('.missed').style.removeProperty('margin-top'); });
+  await noted();
+  assert.deepEqual([words(), await kept()], [[[`${NONE}b`, 1]], { off: false, told: true, sent: [`${NONE}b`] }]);
+  // After that the line comes with the sending.
+  notice = 1e6;
+  await search(`${NONE}c`, true);
+  await noted();
+  assert.deepEqual([asked.length, errors], [2, []]);
+});
+
+test('Enter finishes a search; a question is counted by what it asks about; close spellings are still a miss', async () => {
+  await told();
+  await page.goto(base);
   await search(`How do I say ${NONE}q in Latin?`, true);
   await noted();
   // A slip of the pen: other entries are shown, and the line stands above them.
@@ -140,11 +233,25 @@ test('Enter sends at once; a question is counted by what it asks about; close sp
   await noted();
   assert.match(await page.locator('#results').textContent(), /^No entry for “pyjamqs”/);
   assert.equal(await page.locator('.meta + .missed').count(), 1);
-  assert.deepEqual(words(), [['pyjamqs', 1], [NONE, 1], [`${NONE}q`, 1]].sort((a, b) => a[0] < b[0] ? -1 : 1));
+  assert.deepEqual(words(), [['pyjamqs', 1], [`${NONE}q`, 1]]);
   // What the lexicon has is not missed.
   await search('soap', true); await search('sapo', true);
   await quiet();
-  assert.equal(asked.length, 3);
+  assert.equal(asked.length, 2);
+});
+
+test('more than five words are not sent', async () => {
+  await told();
+  await page.goto(base);
+  await search(`${NONE} zub zuc zud zuf zug`, true);
+  await quiet();
+  assert.deepEqual([asked, await line().isVisible()], [[], false]);
+  await search(`${NONE} zub zuc zud zuf`, true);
+  await noted();
+  assert.deepEqual(words(), [[`${NONE} zub zuc zud zuf`, 1]]);
+  // The review page says the number, and it is the script's.
+  assert.match(readFileSync(`${ROOT}src/missed.js`, 'utf-8'), /const WORDS_MAX = 5;/);
+  assert.match(made['assets/review.js'], /plūra quam quīnque verba nōn mittuntur[\s\S]*more than five words are not sent/);
 });
 
 test('what is not a word or a phrase never leaves the device', async () => {
@@ -164,19 +271,20 @@ test('it can be turned off where it happens, and in the settings, and stays off'
   const off = () => page.locator('#missed-setting [aria-pressed="true"]').evaluate(node => node.textContent);
   assert.equal(await off(), 'Sent');
   await line().getByRole('button', { name: 'Don’t send any more' }).click();
-  await page.getByText('Searches that find nothing are no longer sent.').waitFor();
+  await page.getByText('Searches that find nothing are not sent from this device.').waitFor();
   assert.deepEqual([await off(), (await kept()).off], ['Not sent', true]);
   await search(`${NONE}a`, true);
   await quiet();
   assert.equal(await line().isVisible(), false);
-  await page.goto(`${base}?q=${NONE}b`);
+  await page.goto(base);
+  await search(`${NONE}b`, true);
   await quiet();
   assert.equal(asked.length, 1);
   // Back on, behind "Aa"; and off again there, before what was just typed is sent.
   await page.locator('.settings summary').click();
   await page.locator('#missed-setting button', { hasText: /^Sent$/ }).click();
   await page.locator('.settings summary').click();
-  await search(`${NONE}c`);
+  await search(`${NONE}c`, true);
   await page.locator('.settings summary').click();
   await page.locator('#missed-setting button', { hasText: 'Not sent' }).click();
   await quiet();
@@ -251,14 +359,14 @@ test('no other page and no game loads it, and no page sends anything by being op
 });
 
 test('it fits a phone in both languages, and the review page says what is stored', async () => {
-  for (const [language, said, stop, start] of [['en', /^These words were noted/, 'Don’t send any more', 'Send them again'], ['la', /^Haec verba notāta sunt/, 'Nōlī plūra mittere', 'Iterum mitte']]) for (const width of [320, 390]) {
+  for (const [language, said, stop, start] of [['en', /^These words were sent/, 'Don’t send any more', 'Allow sending'], ['la', /^Haec verba missa et notāta sunt/, 'Nōlī plūra mittere', 'Sine mittī']]) for (const width of [320, 390]) {
     await page.setViewportSize({ width, height: 568 });
     await page.goto(base);
     await page.evaluate(value => { localStorage.setItem('lexicon-practice-lang', value); localStorage.removeItem('lexicon-missed'); }, language);
     await page.reload();
     for (const query of [NONE, 'pyjamqs']) {
       await search(query, true);
-      await page.waitForFunction(pattern => new RegExp(pattern).test(document.querySelector('.missed span').textContent), said.source);
+      await page.waitForFunction(pattern => new RegExp(pattern).test(document.querySelector('.missed span')?.textContent), said.source);
       assert.equal(await line().getAttribute('lang'), language);
       assert.deepEqual([await overflows(), await small()], [false, []], `${language} ${width} ${query}`);
     }
@@ -272,9 +380,13 @@ test('it fits a phone in both languages, and the review page says what is stored
   }
   await page.goto(`${base}review.html`);
   await page.locator('#privacy').waitFor();
-  assert.match(await page.locator('#privacy').textContent(), /quaesīta in lexicō nōn inveniuntur.* post annum haec dēlentur/);
+  assert.match(await page.locator('#privacy').textContent(), /quaesīta in lexicō nōn inveniuntur.* etiam nōmen aut sententia.* post annum haec dēlentur/);
   await page.locator('#r-lang [data-lang="en"]').click();
-  assert.match(await page.locator('#privacy').textContent(), /the words, the day, and how many times .* nothing about who searched; these counts are deleted after a year\..* turn this off/);
+  assert.match(await page.locator('#privacy').textContent(), /a name or a sentence too.* the words, the day, and how many times .* nothing else; these counts are deleted after a year\..* turn this off/);
   assert.equal(await page.locator('#missed-setting').count(), 1);
+  // About says the same, with the way to the rest.
+  await page.goto(`${base}#about`);
+  assert.match(await page.locator('.about-missed').textContent(), /a name or a sentence too.*for a year, and nothing else\. You can turn this off/);
+  assert.equal(await page.locator('.about-missed a').getAttribute('href'), 'review.html#privacy');
   assert.deepEqual(errors, []);
 });

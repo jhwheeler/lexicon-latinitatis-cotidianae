@@ -72,6 +72,21 @@ test('the star on an entry and on a Latin word keeps the page and lets it go', a
   await bare.context.close();
 });
 
+test('a full storage: the star says that nothing was kept; a list of lookups that cannot be read begins again', async () => {
+  const { context, page } = await device(320, 568);
+  await page.goto(base + 'c/hiccup.html');
+  await page.evaluate(() => localStorage.setItem('lexicon-seen', '{"soap":17'));
+  await page.goto(base + 'c/soap.html');
+  assert.deepEqual(Object.keys(await kept(page, 'lexicon-seen')), ['soap']);
+  await page.evaluate(() => { Storage.prototype.setItem = () => { throw new Error('full'); }; });
+  await page.locator('.star').click();
+  assert.equal(await page.locator('.star-word').textContent(), 'Not kept');
+  assert.equal(await page.locator('.star').getAttribute('aria-pressed'), 'false');
+  assert.equal(await sideways(page), false);
+  await page.getByRole('button', { name: 'Favourite' }).waitFor();
+  await context.close();
+});
+
 test('where nothing can be stored there is no star, and the pages still work', async () => {
   const { context, page } = await device(390, 844);
   const errors = [];

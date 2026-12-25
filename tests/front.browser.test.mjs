@@ -1,6 +1,7 @@
 import { before, after, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
 
@@ -59,22 +60,82 @@ test('the first screen of a phone: what it is, the search, four games, the topic
   }
 });
 
-test('the words under the search are the four chosen, and each runs its search', async () => {
+const POOL = JSON.parse(readFileSync(new URL('../data/try.json', import.meta.url), 'utf-8'));
+
+test('the words after "Try:" change from one opening to the next: three English, one Latin, in one line', async () => {
+  for (const [width, height] of PHONES) {
+    const { context, page } = await device(width, height);
+    const seen = new Set(), at = `at ${width}px`;
+    await page.goto(base + 'index.html');
+    // The height of a line that has one word.
+    const tall = await page.locator('.try').evaluate(line => { const kept = [...line.childNodes]; line.textContent = 'Try'; const { height } = line.getBoundingClientRect(); line.replaceChildren(...kept); return height; });
+    for (let i = 0; i < 40; i++) {
+      await page.reload();
+      await page.evaluate(() => document.fonts.ready.then(() => new Promise(done => requestAnimationFrame(done))));
+      const line = await page.locator('.try').evaluate(node => ({ text: node.textContent, height: node.getBoundingClientRect().height, wide: node.scrollWidth - node.clientWidth,
+        ends: [...node.querySelectorAll('a')].map(a => a.getBoundingClientRect().right), size: getComputedStyle(node).fontSize, words: [...node.querySelectorAll('a')].map(a => [a.textContent, a.lang]) }));
+      const words = line.words.map(([word]) => word);
+      assert.equal(line.text, 'Try: ' + words.join(' · '), at);
+      assert.deepEqual(line.words.map(([, lang]) => lang), ['', '', '', 'la'], `${at}: ${line.text}`);
+      assert.ok(words.slice(0, 3).every(word => POOL.english.includes(word)) && POOL.latin.includes(words[3]), `${at}: ${line.text}`);
+      assert.equal(new Set(words).size, 4, `${at}: ${line.text}`);
+      assert.ok(line.height <= tall && line.wide <= 0 && line.ends.every(end => end <= width - 15), `${at}, one line: ${JSON.stringify(line)}`);
+      assert.equal(line.size, '16px');
+      seen.add(line.text);
+    }
+    assert.ok(seen.size > 30, `${at}: ${seen.size} lines in 40 openings`);
+    assert.equal(await sideways(page), false);
+    await context.close();
+  }
+});
+
+test('the longest words give way to shorter ones, and a page opened with a search has its line when it is cleared', async () => {
+  const { context, page } = await device(320, 568);
+  // Every draw begins with the longest words of the pool.
+  await page.addInitScript(() => {
+    const parse = JSON.parse;
+    JSON.parse = text => { const value = parse(text); if (value?.en && value?.la) { value.en.sort((a, b) => b.length - a.length); value.la.sort((a, b) => b.length - a.length); } return value; };
+    let n = 0; Math.random = () => (n += 1) / 1e6;
+  });
+  const longest = words => [...words].sort((a, b) => b.length - a.length);
+  await page.goto(base + 'index.html?q=soap');
+  assert.equal(await page.locator('.try').isVisible(), false);
+  await page.locator('#clear').click();
+  await page.waitForFunction(() => { const line = document.querySelector('.try'); return line.clientWidth && line.scrollWidth <= line.clientWidth; });
+  const words = await page.locator('.try a').allTextContents();
+  assert.equal(new Set(words).size, 4);
+  assert.notDeepEqual(words, [...longest(POOL.english).slice(0, 3), longest(POOL.latin)[0]]);
+  // Turned on its side the phone has room for the same words, and they stay.
+  await page.setViewportSize({ width: 568, height: 320 });
+  assert.deepEqual(await page.locator('.try a').allTextContents(), words);
+  await context.close();
+});
+
+test('every word of the pool finds its own entry first, and a link of the line runs its search', async () => {
   const { context, page } = await device(390, 844);
   await page.goto(base + 'index.html');
-  const words = ['hiccup', 'leftovers', 'take turns', 'perendiē'];
-  assert.equal(await page.locator('.try').textContent(), 'Try: ' + words.join(' · '));
-  assert.deepEqual(await page.locator('.try a').evaluateAll(nodes => nodes.map(n => n.lang)), ['', '', '', 'la']);
-  for (const word of words) {
+  const key = text => text.toLowerCase().replace(/\([^)]*\)/g, '').replace(/[^\p{L} ]/gu, '').trim();
+  for (const word of [...POOL.english, ...POOL.latin]) {
+    await page.locator('#search').fill(word);
+    await page.waitForFunction(typed => document.getElementById('search-results').dataset.for === typed, word);
+    const found = await page.evaluate(() => {
+      const card = document.querySelector('.search-result'), first = card.querySelector('[data-sense-for]')?.dataset.senseFor || card.dataset.resultFor;
+      const item = window.lexiconData.items.find(one => one.id === first);
+      return { names: [item.en, ...item.al.split('; ')], latin: item.l.find(line => line[0] === 'd')[1], heading: card.querySelector('h3').textContent };
+    });
+    if (POOL.latin.includes(word)) assert.ok(found.latin.startsWith(word) && found.heading.startsWith(word), `${word}: ${JSON.stringify(found)}`);
+    else assert.ok(found.names.map(key).includes(key(word)), `${word}: ${JSON.stringify(found)}`);
+  }
+  for (const place of [0, 1, 2, 3]) {
     await page.goto(base + 'index.html');
-    await page.locator('.try a', { hasText: word }).click();
+    const link = page.locator('.try a').nth(place), word = await link.textContent();
+    await link.click();
     await page.waitForFunction(typed => document.getElementById('search-results').dataset.for === typed, word);
     assert.equal(new URL(page.url()).searchParams.get('q'), word);
-    assert.ok((await page.locator('.search-result').first().locator('h3').textContent()).startsWith(word), word);
     // The link leads there by itself too.
     await page.goto(base + 'index.html');
-    await page.goto(await page.locator('.try a', { hasText: word }).evaluate(n => n.href));
-    assert.equal(await page.locator('#search').inputValue(), word);
+    await page.goto(await page.locator('.try a').nth(place).evaluate(node => node.href));
+    assert.ok([...POOL.english, ...POOL.latin].includes(await page.locator('#search').inputValue()));
   }
   await context.close();
 });
@@ -206,6 +267,7 @@ test('without scripts the navigation, the tiles, and the topics are plain links'
   await page.goto(base + 'index.html');
   assert.equal(await page.locator('.gtile').count(), 4);
   assert.equal(await page.locator('.try').isVisible(), false, 'the search needs scripts');
+  assert.equal(await page.locator('.try').textContent(), 'Try: hiccup · leftovers · take turns · perendiē', 'the page as built has the four words of Jack’s');
   for (const [key, path] of [['topics', 'topics.html'], ['play', 'games.html'], ['search', 'index.html']]) {
     await page.locator(`[data-nav="${key}"]`).click();
     await page.waitForURL(base + path);

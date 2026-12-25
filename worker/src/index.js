@@ -21,10 +21,12 @@ const PAGE = 200;        // rows in one answer
 // Missed searches are sent without a button, so there are more of them: a reader who looks up a whole
 // text is within the first limit. They have marks and limits of their own, and never use up a correction.
 const MISSED_PER_SENDER = 60, MISSED_PER_DAY = 3000;
+const MISSED_KEPT = 365;   // days that a count of missed searches is kept; the nightly job deletes what is older
 
 const HEADERS = { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer' };
 const answer = (status, body, headers = {}) => Response.json(body, { status, headers: { ...HEADERS, ...headers } });
 const today = () => new Date().toISOString().slice(0, 10);
+const daysAgo = n => new Date(Date.now() - n * 86400e3).toISOString().slice(0, 10);
 
 // The routes ---------------------------------------------------------------------------------------------
 // Method, path (":id" is a number), handler. A handler gets { request, env, url, params, origin }. `cors`
@@ -301,6 +303,7 @@ export default {
   },
   async scheduled(event, env) {
     await env.DB.prepare('DELETE FROM senders WHERE day < ?').bind(today()).run();
+    await env.DB.prepare('DELETE FROM missed WHERE day < ?').bind(daysAgo(MISSED_KEPT)).run();
   },
   rules: { MAX_BODY, isBearer, isJson, readBody, senderMark, senderOf, validateCorrection, validateMissed, wordsOf }
 };

@@ -272,9 +272,9 @@ test('it fits a phone in both languages, and the review page says what is stored
   }
   await page.goto(`${base}review.html`);
   await page.locator('#privacy').waitFor();
-  assert.match(await page.locator('#privacy').textContent(), /quaesīta in lexicō nōn inveniuntur/);
+  assert.match(await page.locator('#privacy').textContent(), /quaesīta in lexicō nōn inveniuntur.* post annum haec dēlentur/);
   await page.locator('#r-lang [data-lang="en"]').click();
-  assert.match(await page.locator('#privacy').textContent(), /the words, the day, and how many times .* nothing about who searched\..* turn this off/);
+  assert.match(await page.locator('#privacy').textContent(), /the words, the day, and how many times .* nothing about who searched; these counts are deleted after a year\..* turn this off/);
   assert.equal(await page.locator('#missed-setting').count(), 1);
   assert.deepEqual(errors, []);
 });

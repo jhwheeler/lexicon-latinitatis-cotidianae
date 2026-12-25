@@ -228,9 +228,9 @@ test('macrons, decomposed accents and i/j share matching and visible highlights'
 });
 
 test('it’s my turn is my turn, not the verb turn', async () => {
-  for (const [typed, entry] of [["it's my turn", 'my turn'], ['its my turn', 'my turn'], ['It’s your turn!', 'your turn'], ['my turn', 'my turn'], ['your turn', 'your turn'], ['turn', 'turn']]) {
+  for (const [typed, entry] of [["it's my turn", 'c-my-turn'], ['its my turn', 'c-my-turn'], ['It’s your turn!', 'c-your-turn'], ['my turn', 'c-my-turn'], ['your turn', 'c-your-turn'], ['turn', 'c-turn-rotate']]) {
     await search(typed);
-    assert.equal((await page.locator('.search-result').first().locator('h3').textContent()).replace(/ \(.*/, ''), entry, typed);
+    assert.equal((await resultIds())[0], entry, typed);
   }
 });
 

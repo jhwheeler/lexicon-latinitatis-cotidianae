@@ -1,0 +1,52 @@
+{
+  "id": "drop",
+  "english": "drop",
+  "pos": "verb",
+  "also": [
+    "drop (let fall by accident)",
+    "I dropped it",
+    "don’t drop it"
+  ],
+  "domain": "verba",
+  "terms": [
+    {
+      "latin": "excidō, excidere, excidī",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "fall, slip (out of the hand)",
+      "evidence": [
+        "Cic. Pis. 21: <span lang=\"la\">gladiī dē manibus … excidērunt</span>"
+      ],
+      "comment": "What English says of the person, Latin says of the thing: <span lang=\"la\">excidit mihi dē manibus</span>, I dropped it."
+    },
+    {
+      "latin": "dēmittō, dēmittere, dēmīsī, dēmissum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "let fall, let down (on purpose)",
+      "evidence": [
+        "Lewis &amp; Short s.v. <span lang=\"la\">dēmittō</span>"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Cavē nē tibi dē manibus excidat.",
+      "english": "Mind you don’t drop it.",
+      "source": "composed"
+    }
+  ],
+  "related": [
+    "fall-down",
+    "lower"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/excido\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: excido</a>",
+    "<a href=\"https://logeion.uchicago.edu/demitto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: demitto</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

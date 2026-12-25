@@ -1,0 +1,58 @@
+{
+  "id": "bedtime",
+  "english": "bedtime",
+  "pos": "noun",
+  "also": [
+    "time for bed",
+    "it’s bedtime"
+  ],
+  "domain": "tempus",
+  "terms": [
+    {
+      "latin": "tempus somnī, temporis somnī n.",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "the time for sleep",
+      "evidence": [
+        "Sen. Ep. 122.9: <span lang=\"la\">Lūcet: somnī tempus est</span>"
+      ],
+      "comment": "The thing there is time for stands in the genitive. The time itself is <span lang=\"la\">cum cubitum eundum est</span>, when one has to go to bed."
+    },
+    {
+      "latin": "concubium, concubiī n.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "the first hours of sleep, when the household has gone to bed",
+      "evidence": [
+        "Plaut. Trin. 886: <span lang=\"la\">concubium sit noctis</span>"
+      ],
+      "comment": "Also as an adjective, <span lang=\"la\">concubiā nocte</span>, at the time of the first sleep (Cic. Div. 1.57, Liv. 25.9.8, Lewis &amp; Short)."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Lūcet: somnī tempus est.",
+      "english": "It’s getting light: time for bed!",
+      "source": "Sen. Ep. 122.9"
+    },
+    {
+      "latin": "Jam somnī tempus est, mī ocelle.",
+      "english": "It’s bedtime now, my darling.",
+      "source": "composed"
+    }
+  ],
+  "related": [
+    "its-time-to-sleep",
+    "go-to-bed",
+    "its-time-to"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/tempus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: tempus</a>",
+    "<a href=\"https://logeion.uchicago.edu/concubius\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: concubius</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

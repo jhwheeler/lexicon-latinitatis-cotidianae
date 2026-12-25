@@ -1,0 +1,86 @@
+{
+  "id": "whisper",
+  "english": "whisper",
+  "pos": [
+    "verb",
+    "noun"
+  ],
+  "also": [
+    "whispering",
+    "whisper in someone’s ear"
+  ],
+  "domain": "sermo",
+  "terms": [
+    {
+      "latin": "īnsusurrō, īnsusurrāre, īnsusurrāvī, īnsusurrātum",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "whisper (to someone, in someone’s ear)",
+      "evidence": [
+        "Cic. Verr. 2.5.107: <span lang=\"la\">ad aurem familiāriter, ut solitus erat, īnsusurrāre</span>",
+        "Cic. Tusc. 5.103"
+      ],
+      "comment": "Cicero’s word. The person is in the dative, or one says <span lang=\"la\">ad aurem</span> or <span lang=\"la\">in aurem alicui</span>."
+    },
+    {
+      "latin": "susurrus, susurrī m.",
+      "status": "recommended",
+      "period": "classical",
+      "gloss": "a whisper, a low murmur",
+      "evidence": [
+        "Cic. Tusc. 5.103 (Lewis &amp; Short)",
+        "Traupman 406"
+      ]
+    },
+    {
+      "latin": "susurrō, susurrāre",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "to whisper, murmur",
+      "evidence": [
+        "Verg. G. 4.260 (of bees; Lewis &amp; Short)",
+        "Traupman 406"
+      ],
+      "comment": "Lewis &amp; Short: poetic and post-classical."
+    },
+    {
+      "latin": "in aurem dīcere",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "say in someone’s ear, whisper to someone",
+      "evidence": [
+        "Cic. Fragm. ap. Macr. S. 3.12: <span lang=\"la\">in aurem Pontius, Scīpiō, inquit, vidē quid agās</span> (Lewis &amp; Short s.v. <span lang=\"la\">auris</span>)",
+        "Hor. S. 1.9.9 (Lewis &amp; Short s.v. <span lang=\"la\">auris</span>)"
+      ],
+      "comment": "To one person, close to the ear; <span lang=\"la\">ad aurem</span> is said the same way (Cic. Fin. 2.69 <span lang=\"la\">ad aurem admonērent</span>)."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "eum vident sedēre ad latus praetōris et ad aurem familiāriter, ut solitus erat, īnsusurrāre",
+      "english": "they see him sitting at the governor’s side and whispering in his ear like an old friend, as he always did",
+      "source": "Cic. Verr. 2.5.107"
+    },
+    {
+      "latin": "Īnsusurrā mihi in aurem.",
+      "english": "Whisper it in my ear.",
+      "source": "composed"
+    }
+  ],
+  "related": [
+    "in-a-low-voice",
+    "lower-your-voice"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/insusurro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: insusurro</a>",
+    "<a href=\"https://logeion.uchicago.edu/susurrus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: susurrus</a>",
+    "<a href=\"https://logeion.uchicago.edu/susurro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: susurro</a>",
+    "<a href=\"https://logeion.uchicago.edu/auris\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: auris</a>",
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 406."
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

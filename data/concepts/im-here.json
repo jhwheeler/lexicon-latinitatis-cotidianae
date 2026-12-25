@@ -10,14 +10,20 @@
   "domain": "sermo",
   "terms": [
     {
-      "latin": "Hīc sum.",
+      "latin": "Adsum.",
       "status": "recommended",
-      "period": "ours",
-      "comment": "A sentence of ours made of classical words, said on arriving or to reassure. Plautus has the words in another sense, <span lang=\"la\">Illīc sum atque hīc sum</span>, “I’ll be there and back” (Trin. 1109)."
+      "period": "classical",
+      "gloss": "I’m here, present; at your service",
+      "grammar": "first person of adsum",
+      "evidence": [
+        "Plaut. Mil. 1031: <span lang=\"la\">Adsum, imperā, sī quid vīs.</span>",
+        "Traupman 25: present!, answering the roll"
+      ],
+      "comment": "The answer to one’s name, and to a call for help."
     },
     {
       "latin": "Ecce mē!",
-      "status": "alternative",
+      "status": "recommended",
       "period": "classical",
       "gloss": "here I am!",
       "register": "vōx cōmica: Plaut., Ter.",
@@ -28,18 +34,6 @@
         "Traupman 327"
       ],
       "comment": "Lewis &amp; Short (s.v. <span lang=\"la\">ecce</span>): “here I am”; the answer in hide-and-seek."
-    },
-    {
-      "latin": "Adsum.",
-      "status": "alternative",
-      "period": "classical",
-      "gloss": "I’m here, present; at your service",
-      "grammar": "first person of adsum",
-      "evidence": [
-        "Plaut. Mil. 1031: <span lang=\"la\">Adsum, imperā, sī quid vīs.</span>",
-        "Traupman 25: present!, answering the roll"
-      ],
-      "comment": "The answer to one’s name, and to a call for help."
     }
   ],
   "phrases": [
@@ -52,6 +46,11 @@
       "latin": "Adsum, imperā, sī quid vīs.",
       "english": "Here I am; give your orders, if you want anything.",
       "source": "Plaut. Mil. 1031"
+    },
+    {
+      "latin": "Hīc sum, mī ocelle; nōlī timēre.",
+      "english": "I’m here, my darling; don’t be afraid.",
+      "source": "composed"
     }
   ],
   "related": [
@@ -65,7 +64,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-12-25",
     "by": "Claude"
   }
 }

@@ -26,9 +26,11 @@
   // How many results are drawn at a time; the count line always gives the full number.
   const PAGE = 30;
   // Where a word typed without macrons is an English headword and a Latin one too (jam and jam, plane and
-  // plānē), whether the English word comes first. Off, the order of the entries decides: the choice is
-  // Jack's. A browser test tries it both ways.
-  const ENGLISH_FIRST = false;
+  // plānē), the language of the interface decides which comes first (Jack, 25 December 2026): the English
+  // word in English, the Latin word in Latin. It is the one choice behind "Aa" (src/page.js).
+  let latinFirst = false;
+  const readLanguage = () => { try { latinFirst = localStorage.getItem('lexicon-practice-lang') === 'la'; } catch {} };
+  readLanguage();
   let current = null, drawn = 0;
   const more = document.createElement('button');
   more.type = 'button'; more.id = 'more-results'; more.className = 'more-results'; more.hidden = true;
@@ -646,7 +648,7 @@
       // answer, then where it is one of the record's other words.
       // A word found only by reading a typed v as u (tv, tū) comes after the English word typed whole (TV).
       if (word) item.rank = Math.min(item.rank, (word === answer ? 0 : 0.5) + (typedAs(word) ? 0 : 0.6));
-      if (ENGLISH_FIRST && item.named && item.named.own && item.named.tier === 0) item.rank -= 0.02;
+      if (latinFirst ? word && word === answer && typedAs(word) : item.named && item.named.own && item.named.tier === 0) item.rank -= 0.02;
       // The word itself (ship) before the entries that only have it inside a longer word (relationship, worship).
       item.whole = Boolean(item.form || item.named || relative) || whole.test(item.text);
     });
@@ -864,5 +866,8 @@
   });
   // A change of display (macrons, j or i) redraws the results.
   document.addEventListener('lexicon-display', () => { rendered = null; apply(); });
+  // The language may have been changed on another page before coming Back to this one.
+  addEventListener('pageshow', event => { if (event.persisted) { readLanguage(); rendered = null; apply(); } });
+  document.addEventListener('lexicon-lang', event => { latinFirst = event.detail === 'la'; rendered = null; apply(); });
   if (params.get('q')) { search.value = params.get('q'); apply(); }
 })();

@@ -1,5 +1,7 @@
 # The older citations of Lewis & Short, 25 December 2026
 
+> **Corrected the same day after two independent auditors had read this work** (the corrections are in `examples-2026-12-25.md`, "What the auditors found"). What was untrue here: evidence that was right had been removed without a word (`shirt`, `abridge`, `fir`, `secretary`), and is back; some right places had been changed (`tyrrhenian-sea`, `plait`, `channel-water`), or a wrong number left standing without the mark (`immigrant`, `instructions`, `policy`, `resign`); about 60 sections had been dropped to match the dictionary, and are back where the text confirms them. The auditor who read the lines whose words or place had changed puts the errors among them at about 1 to 3%, not the 0.5% of the sample below. The script had become looser in two ways that the test below could not see, and has been mended.
+
 Jack asked for it: «Faciāmus … locōs veterēs ex Lewis & Short.» The pass of 23 December had checked only the evidence lines it had itself added (`quality-pass-2026-12-23.md`). This one takes the older lines, which `scripts/check_ls_citations.py` failed.
 
 ## Count
@@ -43,7 +45,7 @@ The lines marked are fewer because a line that was read in the author's text no 
 Lewis & Short often cites Cicero by the chapter alone, and a line that copied the number passed the check while a reader would look in the wrong section: *Cic. Brut. 79* is section 275. This was not among the failures; it showed when the places were read in the text.
 
 - 289 passing lines have a number that the dictionary gives alone in a work that is cited by sections. For each, the dictionary's other citations, which give both numbers, show which sections the chapter holds; the words were then looked for in those sections.
-- **131 lines** had the chapter and now have the section. The script knows the pairs (`SECTIONS_OF_CICERO`), so the lines keep the mark and pass.
+- **131 lines** by the count of this pass (an auditor finds about 110 in the changes themselves) had the chapter and now have the section. The script knows the pairs (`SECTIONS_OF_CICERO`), so the lines keep the mark and pass.
 - In 33 the chapter and the section are the same number or nearly, and in 85 nothing shows whether the number is a chapter. In 40 it is a chapter, but the words were not found, mostly because the copy lacks the work (*Univ., Quint.*) or the line has only a single word. These 40 are in `citations-2026-12-25-chapters.tsv`.
 - Not looked at: the same thing in other authors.
 

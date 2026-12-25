@@ -1,24 +1,12 @@
 {
  "slug": "publilius",
- "title": "Locī ex Pūbliliō Syrō — Sententiae",
+ "title": "Sententiae — sayings from the stage",
  "rows": 249,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, into a story, or into a diary. Cite as \"(Publ. A 22)\", \"(Ps.-Publ. A 5)\", \"(Publ. Tur. H 1)\"."
-  },
-  {
-   "type": "prose",
-   "md": "**Why Publilius is the proverb-Latin of the household.** Publilius was a Syrian freedman who wrote and acted mimes in Rome in the 40s BC. The plays are lost; what survives is single lines cut out of them and arranged by their first letter as a school book — one line, one thought, complete in itself, in the iambic and trochaic rhythms of the stage. Seneca already treats them as common property, too good for the low stage they came from: *quam multa Pūbliliī nōn excalceātīs sed coturnātīs dīcenda sunt!* (Ep. 8, 8), and he says why such lines are given to children: *ideō puerīs et sententiās ēdiscendās damus … quia complectī illās puerīlis animus potest, quī plūs adhūc nōn capit* (Ep. 33, 7). They are the Latin counterpart of the proverbs said at the stove: short enough for a small child to repeat (*Discipulus est priōris posterior diēs*; *Ferās, nōn culpēs, quod mūtārī nōn potest*), weighty enough for a storyteller to set into a period (*ut ait Pūblilius, …*). The mime's stock subjects — the miser, the angry man, the gift, the friend, fortune, delay — fall almost exactly on the moments of family life: sharing and grabbing, temper and making up, waiting, putting things right, rain on the picnic, the crack in the wall of an old house. Love and the courtesan, which fill a good part of the collection, are left out. Seneca quotes several of the lines below (A 1 in Ep. 8, 9; A 2 in Ep. 94, 43; I 7 and I 57 in Ep. 108, 9–11; see the collection from Seneca's letters)."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every line was matched mechanically, not from memory, against the Latin Library text in the CLTK mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/syrus.txt): macrons stripped, *u/v* and *i/j* normalised, punctuation and spacing ignored, the whole line compared; a script flagged any miss, and each is resolved in the row. All 249 lines were found. The Latin Library's spellings are kept (*expectēs, adparandum, inprobē, reprendimus, benivolī, opteritur*); obvious misprints are corrected; *Iocundum* (I 10) is normalised to *jūcundum*. Macrons are spelling (hidden quantities per Lewis and Lewis & Short: *dīxeris, rēctē, cōnsilium, īnfāns, jūstus, lūx, sānctus, rēgnum*; *maximus* unmarked as in Lewis; the perfect subjunctive takes long *-erīs, -erīmus, -erītis* and the future perfect short *-eris*, after Bennett, as in the other collections; where a line could be either, as in a general condition with a timeless present, it is left short)."
-  },
-  {
-   "type": "prose",
-   "md": "**The numbering — read before citing.** The Latin Library file prints no line numbers, so the reference given is the line's position within its initial letter in the Latin Library's series (U and V counted as one letter, as in the manuscripts; bracketed lines counted): *A 22* = the twenty-second A-line in the file. In A–M, where the file runs in the traditional order with no insertions, this should agree with the standard Meyer/Duff numbering (e.g. A 22 *Amāre et sapere*, D 1 *Discipulus est priōris*, I 6 *Inopī beneficium bis dat*), but the numbers have **not** been verified against Meyer or Duff, so check them before printing a citation. From N onwards the file interleaves about a hundred **prose** sentences that are not Publilian verse (N 11–28, O 1–17, P 1–22, Q 1–24, R 1–13, S 1–20, T 1–14, V 2–18); letter numbers from N on will therefore diverge from Meyer's. The stray digits \"0\" before some lines are leftovers of the source edition's continuous line-count, which included the prose; they do not give Meyer's letter numbers. The prose sentences that are used here have their own section, marked *prōsa*. The file's two appendices are cited the same way: *Tur.* = \"Sententiae Turicēnsēs\", *Ps.-Publ.* = \"Sententiae falsō inter Pūbliliānās receptae\" (lines wrongly attributed to Publilius; some are sentences of Seneca's, e.g. Ps. P 4 = Ep. 17, 4, and Ps. S 16 = Ep. 9, 6, where Seneca gives it to Hecaton). ✓ in the Parvulīs column = natural to say to or with a small child."
+   "md": "Publilius, a freedman from Syria, wrote farces for the Roman stage in the 40s BC, and single lines from them were collected as a school book: one line, one complete thought, on patience, anger, giving, friends, or luck. Seneca says that such sayings are given to children to learn, because a child’s mind can hold them. The letter and number count the lines that begin with the same letter in the text followed, so they may differ from those of other editions. Every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*, and the spelling is otherwise that of the text."
   },
   {
    "type": "heading",
@@ -808,7 +796,7 @@
       "amicitia",
       "animus"
      ],
-     "rate": 3
+     "rate": 2
     },
     {
      "id": "sent-b-31",
@@ -3404,7 +3392,7 @@
       "Sent.",
       "V 37",
       "Virtūtis vultus partem habet victōriae.",
-      "\"a brave face is half the victory\"",
+      "\"a brave face is part of the victory\"",
       "✓"
      ],
      "occ": [
@@ -3432,7 +3420,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Sententiae prōsae — prose maxims in the Latin Library's sequence (not Publilian verse)"
+   "text": "Sententiae prōsae — maxims in prose, not by Publilius"
   },
   {
    "type": "loci",
@@ -4168,7 +4156,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Sententiae Turicēnsēs"
+   "text": "Sententiae Turicēnsēs — the Zurich sayings"
   },
   {
    "type": "loci",
@@ -4240,7 +4228,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Prīmum discenda"
+   "text": "Prīmum discenda — what to learn first"
   },
   {
    "type": "prose",
@@ -4253,7 +4241,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Narrātōrī"
+   "text": "Narrātōrī — for a storyteller"
   },
   {
    "type": "prose",

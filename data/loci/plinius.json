@@ -1,29 +1,21 @@
 {
  "slug": "plinius",
- "title": "Locī ex Plīniō — Epistulae et Nātūrālis Historia",
+ "title": "Epistulae, Nātūrālis historia — letters from a country house, and the wonders of nature",
  "rows": 221,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, a letter, or a narrative. Cite as \"(Ep. IX 36, 4)\" — book, letter, section — and \"(NH IX 86)\" — book, section."
+   "md": "Pliny the Younger wrote letters about his house, his garden, his day, and the people he loved, in a Latin that is easy to imitate for one’s own family news; his uncle, Pliny the Elder, described the whole natural world, from elephants to bread. The letters follow a public digital text, and the *Natural History* follows Mayhoff’s edition (Teubner); every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*."
   },
   {
    "type": "prose",
-   "md": "**Why Pliny the Younger is the model for writing about one's own household.** No Roman wrote so much good Latin about his own house and people. The letters walk a friend through the villa room by room (*omnēs angulōs tēcum epistulā circumīre*, V 6, 41), set out the day from waking to the evening walk (IX 36), describe a spring, a lake, a dolphin, and a boy, and speak of wife, in-laws, a schoolboy's questions, the vintage, the gift of a chicken. The style is Cicero's period made lighter — short members, lists without conjunctions (*ambulō ungor exerceor lavor*), balanced antitheses (*neuter timet, neuter timētur*), the verb held to the end — so it can be imitated for plain family matter without sounding like a textbook or like a speech."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every phrase was verified mechanically, not from memory: macrons stripped, *u/v* and *i/j* normalised, punctuation dropped, and each stretch between ellipses searched in the cited letter and section (or NH book and section); a script flagged any miss, and each flag was resolved and is noted in the row. *Epistulae*: Latin Library text via the CLTK mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/pliny.ep1.txt … ep9.txt, and ep10.txt for the one row from Book X), standard section numbers. *Nātūrālis Historia*: Perseus TEI text (Mayhoff, Teubner) with Mayhoff's section numbers; books III–IV also against the Latin Library mirror (pliny.nh3.txt, pliny.nh4.txt), whose reading is printed where the Perseus file is damaged. Slips of the scan in the Perseus file and misprints of the Latin Library text are corrected; *cottīdiē* is normalised to *cotīdiē*. Macrons are spelling (hidden quantities per Lewis's *Elementary Latin Dictionary*: *lēctus, ūnctus, scrīpsī, dīxī, jūxtā, fōns, mōns*; *maximus, magnus* unmarked as in Lewis). ✓ in the Parvulīs column = natural to say to or with a small child."
-  },
-  {
-   "type": "prose",
-   "md": "# Pars prīma — C. Plīnius Caecilius Secundus, *Epistulae* I–IX"
+   "md": "# Pars prīma — C. Plīnius Caecilius Secundus, *Epistulae* I–IX — the letters of Pliny the Younger"
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Fōrmulae: salūtātiōnēs, invītātiōnēs, grātiae, excūsātiōnēs"
+   "text": "Fōrmulae: salūtātiōnēs, invītātiōnēs, grātiae, excūsātiōnēs — greetings, invitations, thanks, and excuses"
   },
   {
    "type": "loci",
@@ -519,7 +511,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Domus et vīlla (II 17, V 6, IX 7, I 24)"
+   "text": "Domus et vīlla — the house and the villa (II 17, V 6, IX 7, I 24)"
   },
   {
    "type": "loci",
@@ -872,7 +864,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Aqua et fontēs (VIII 8, IV 30, V 6)"
+   "text": "Aqua et fontēs — water and springs (VIII 8, IV 30, V 6)"
   },
   {
    "type": "loci",
@@ -1038,7 +1030,7 @@
      "cells": [
       "Ep.",
       "IV 30, 3",
-      "jūxtā recumbis et vēsceris, atque etiam ex ipsō fonte — nam est frīgidissimus — pōtās",
+      "juxtā recumbis et vēsceris, atque etiam ex ipsō fonte — nam est frīgidissimus — pōtās",
       "picnic: \"you lie beside it and eat, and drink straight from the spring — it's ice-cold\"",
       "✓"
      ],
@@ -1100,7 +1092,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Puerī et līberī; lēctiō et doctrīna"
+   "text": "Puerī et līberī; lēctiō et doctrīna — children, reading, and learning"
   },
   {
    "type": "loci",
@@ -1224,8 +1216,7 @@
       ""
      ],
      "occ": [
-      "schola",
-      "ludus"
+      "amicitia"
      ],
      "rate": 2
     },
@@ -1312,7 +1303,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Diēs in vīllā (IX 36, IX 40, III 1, VII 3, I 9, IX 20)"
+   "text": "Diēs in vīllā — a day at the villa (IX 36, IX 40, III 1, VII 3, I 9, IX 20)"
   },
   {
    "type": "loci",
@@ -1605,7 +1596,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Vēnātiō cum pugillāribus (I 6, IX 36)"
+   "text": "Vēnātiō cum pugillāribus — hunting with a notebook (I 6, IX 36)"
   },
   {
    "type": "loci",
@@ -1724,7 +1715,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Delphīnus Hippōnēnsis (IX 33)"
+   "text": "Delphīnus Hippōnēnsis — the dolphin of Hippo (IX 33)"
   },
   {
    "type": "loci",
@@ -1892,7 +1883,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Iter et caelum (VI 16, VI 20, VIII 17, VIII 20)"
+   "text": "Iter et caelum — journeys and the weather (VI 16, VI 20, VIII 17, VIII 20)"
   },
   {
    "type": "loci",
@@ -2039,7 +2030,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Sententiae"
+   "text": "Sententiae — sayings"
   },
   {
    "type": "loci",
@@ -2191,7 +2182,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Exempla periodī"
+   "text": "Exempla periodī — model sentences"
   },
   {
    "type": "prose",
@@ -2199,16 +2190,16 @@
   },
   {
    "type": "prose",
-   "md": "1. **Ep. II 17, 1** — *Mīrāris cūr mē Laurentīnum vel — sī ita māvīs — Laurēns meum tantō opere dēlectet; dēsinēs mīrārī, cum cognōveris grātiam vīllae, opportūnitātem locī, lītoris spatium.* — question answered by a promise, closed by three nouns with genitives (substitute the name of your own place).\n2. **Ep. II 17, 24** — *In hanc ego diaetam cum mē recēpī, abesse mihi etiam ā vīllā meā videor, magnamque ejus voluptātem praecipuē Sāturnālibus capiō, cum reliqua pars tēctī licentiā diērum fēstīsque clāmōribus personat; nam nec ipse meōrum lūsibus nec illī studiīs meīs obstrepunt.* — the *cum*-clause frame, then a balanced *nec … nec* explanation.\n3. **Ep. V 6, 13** — *Magnam capiēs voluptātem, sī hunc regiōnis situm ex monte prōspexeris. Neque enim terrās tibi sed fōrmam aliquam ad eximiam pulchritūdinem pictam vidēberis cernere: ea varietāte, ea dēscrīptiōne, quōcumque inciderint oculī, reficientur.* — future-more-vivid promise, *nōn … sed* correction, anaphora (*ea … ea*).\n4. **Ep. V 6, 14** — *Vīlla in colle īmō sita prōspicit quasi ex summō: ita leviter et sēnsim clīvō fallente cōnsurgit, ut cum ascendere tē nōn putēs, sentiās ascendisse.* — paradox stated, then explained by *ita … ut*.\n5. **Ep. VIII 8, 2** — *Modicus collis assurgit, antīquā cupressū nemorōsus et opācus. Hunc subter exit fōns et exprimitur plūribus vēnīs sed imparibus, ēluctātusque quem facit gurgitem lātō gremiō patēscit, pūrus et vitreus, ut numerāre jactās stipēs et relūcentēs calculōs possīs.* — landscape in the present tense, adjectives placed after the noun, result clause in the second person.\n6. **Ep. IV 30, 2–3** — *Fōns oritur in monte, per saxa dēcurrit, excipitur cēnātiunculā manū factā; ibi paulum retentus in Lārium lacum dēcidit. … Jūxtā recumbis et vēsceris, atque etiam ex ipsō fonte — nam est frīgidissimus — pōtās; interim ille certīs dīmēnsīsque mōmentīs vel subtrahitur vel assurgit.* — a chain of short verbs following the water downhill; the parenthesis.\n7. **Ep. IX 36, 4** — *Iterum ambulō ungor exerceor lavor. Cēnantī mihi, sī cum uxōre vel paucīs, liber legitur; post cēnam cōmoedia aut lyristēs; mox cum meīs ambulō, quōrum in numerō sunt ērudītī. Ita variīs sermōnibus vespera extenditur, et quamquam longissimus diēs bene conditur.* — the day as asyndeton, verbless members, a summarising *ita*.\n8. **Ep. IX 33, 6** — *Maximē puer, quī prīmus expertus est, adnatat nantī, īnsilit tergō, fertur referturque, agnōscī sē amārī putat, amat ipse; neuter timet, neuter timētur; hujus fīdūcia, mānsuētūdō illīus augētur.* — historic present, mirrored pairs (*amārī … amat; timet … timētur; hujus … illīus*).\n9. **Ep. IX 12, 2** — *Cōgitā et illum puerum esse et tē fuisse, atque ita hōc quod es pater ūtere, ut meminerīs et hominem esse tē et hominis patrem.* — *et … et* twice, *ita … ut* — the father's maxim.\n10. **Ep. IV 13, 4** — *Ubi enim aut jūcundius morārentur quam in patriā aut pudīcius continērentur quam sub oculīs parentum aut minōre sūmptū quam domī?* — triple *aut … quam* rhetorical question.\n11. **Ep. I 6, 1** — *Ad rētia sedēbam; erat in proximō nōn vēnābulum aut lancea, sed stilus et pugillārēs; meditābar aliquid ēnotābamque, ut sī manūs vacuās, plēnās tamen cērās reportārem.* — imperfects of scene-setting, *nōn … sed*, chiastic *vacuās … plēnās*.\n12. **Ep. VI 16, 12** — *Quō tunc avunculus meus secundissimō invectus, complectitur trepidantem cōnsōlātur hortātur, utque timōrem ejus suā sēcūritāte lēnīret, dēferrī in balineum jubet; lōtus accubat cēnat, aut hilaris aut — quod aequē magnum — similis hilarī.* — calm in a crisis: three verbs of comfort, purpose clause, and the final witty correction."
+   "md": "1. **Ep. II 17, 1** — *Mīrāris cūr mē Laurentīnum vel — sī ita māvīs — Laurēns meum tantō opere dēlectet; dēsinēs mīrārī, cum cognōveris grātiam vīllae, opportūnitātem locī, lītoris spatium.* — question answered by a promise, closed by three nouns with genitives (substitute the name of your own place).\n2. **Ep. II 17, 24** — *In hanc ego diaetam cum mē recēpī, abesse mihi etiam ā vīllā meā videor, magnamque ejus voluptātem praecipuē Sāturnālibus capiō, cum reliqua pars tēctī licentiā diērum fēstīsque clāmōribus personat; nam nec ipse meōrum lūsibus nec illī studiīs meīs obstrepunt.* — the *cum*-clause frame, then a balanced *nec … nec* explanation.\n3. **Ep. V 6, 13** — *Magnam capiēs voluptātem, sī hunc regiōnis situm ex monte prōspexeris. Neque enim terrās tibi sed fōrmam aliquam ad eximiam pulchritūdinem pictam vidēberis cernere: ea varietāte, ea dēscrīptiōne, quōcumque inciderint oculī, reficientur.* — future-more-vivid promise, *nōn … sed* correction, anaphora (*ea … ea*).\n4. **Ep. V 6, 14** — *Vīlla in colle īmō sita prōspicit quasi ex summō: ita leviter et sēnsim clīvō fallente cōnsurgit, ut cum ascendere tē nōn putēs, sentiās ascendisse.* — paradox stated, then explained by *ita … ut*.\n5. **Ep. VIII 8, 2** — *Modicus collis assurgit, antīquā cupressū nemorōsus et opācus. Hunc subter exit fōns et exprimitur plūribus vēnīs sed imparibus, ēluctātusque quem facit gurgitem lātō gremiō patēscit, pūrus et vitreus, ut numerāre jactās stipēs et relūcentēs calculōs possīs.* — landscape in the present tense, adjectives placed after the noun, result clause in the second person.\n6. **Ep. IV 30, 2–3** — *Fōns oritur in monte, per saxa dēcurrit, excipitur cēnātiunculā manū factā; ibi paulum retentus in Lārium lacum dēcidit. … Juxtā recumbis et vēsceris, atque etiam ex ipsō fonte — nam est frīgidissimus — pōtās; interim ille certīs dīmēnsīsque mōmentīs vel subtrahitur vel assurgit.* — a chain of short verbs following the water downhill; the parenthesis.\n7. **Ep. IX 36, 4** — *Iterum ambulō ungor exerceor lavor. Cēnantī mihi, sī cum uxōre vel paucīs, liber legitur; post cēnam cōmoedia aut lyristēs; mox cum meīs ambulō, quōrum in numerō sunt ērudītī. Ita variīs sermōnibus vespera extenditur, et quamquam longissimus diēs bene conditur.* — the day as asyndeton, verbless members, a summarising *ita*.\n8. **Ep. IX 33, 6** — *Maximē puer, quī prīmus expertus est, adnatat nantī, īnsilit tergō, fertur referturque, agnōscī sē amārī putat, amat ipse; neuter timet, neuter timētur; hujus fīdūcia, mānsuētūdō illīus augētur.* — historic present, mirrored pairs (*amārī … amat; timet … timētur; hujus … illīus*).\n9. **Ep. IX 12, 2** — *Cōgitā et illum puerum esse et tē fuisse, atque ita hōc quod es pater ūtere, ut meminerīs et hominem esse tē et hominis patrem.* — *et … et* twice, *ita … ut* — the father's maxim.\n10. **Ep. IV 13, 4** — *Ubi enim aut jūcundius morārentur quam in patriā aut pudīcius continērentur quam sub oculīs parentum aut minōre sūmptū quam domī?* — triple *aut … quam* rhetorical question.\n11. **Ep. I 6, 1** — *Ad rētia sedēbam; erat in proximō nōn vēnābulum aut lancea, sed stilus et pugillārēs; meditābar aliquid ēnotābamque, ut sī manūs vacuās, plēnās tamen cērās reportārem.* — imperfects of scene-setting, *nōn … sed*, chiastic *vacuās … plēnās*.\n12. **Ep. VI 16, 12** — *Quō tunc avunculus meus secundissimō invectus, complectitur trepidantem cōnsōlātur hortātur, utque timōrem ejus suā sēcūritāte lēnīret, dēferrī in balineum jubet; lōtus accubat cēnat, aut hilaris aut — quod aequē magnum — similis hilarī.* — calm in a crisis: three verbs of comfort, purpose clause, and the final witty correction."
   },
   {
    "type": "prose",
-   "md": "# Pars altera — C. Plīnius Secundus, *Nātūrālis Historia*"
+   "md": "# Pars altera — C. Plīnius Secundus, *Nātūrālis Historia* — the Natural History of Pliny the Elder"
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Mundus, aestus, ventī (II, VI)"
+   "text": "Mundus, aestus, ventī — the world, the tides, and the winds (II, VI)"
   },
   {
    "type": "loci",
@@ -2279,7 +2270,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Elephantī (VIII)"
+   "text": "Elephantī — elephants (VIII)"
   },
   {
    "type": "loci",
@@ -2459,7 +2450,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Ferae: tigris, leō, crocodīlus, sīmiae (VIII)"
+   "text": "Ferae: tigris, leō, crocodīlus, sīmiae — wild animals: tiger, lion, crocodile, and monkeys (VIII)"
   },
   {
    "type": "loci",
@@ -2668,7 +2659,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Equae Lūsitānae (VIII 166)"
+   "text": "Equae Lūsitānae — the mares of Lusitania (VIII 166)"
   },
   {
    "type": "loci",
@@ -2723,7 +2714,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Pāvō et gallus (X)"
+   "text": "Pāvō et gallus — the peacock and the cock (X)"
   },
   {
    "type": "loci",
@@ -2793,7 +2784,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Onocrotalus et aquila (X)"
+   "text": "Onocrotalus et aquila — the pelican and the eagle (X)"
   },
   {
    "type": "loci",
@@ -2848,7 +2839,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Vespertīliō (X)"
+   "text": "Vespertīliō — the bat (X)"
   },
   {
    "type": "loci",
@@ -2888,7 +2879,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Dē piscibus et bēluīs marīnīs (IX)"
+   "text": "Dē piscibus et bēluīs marīnīs — on fish and sea creatures (IX)"
   },
   {
    "type": "loci",
@@ -3315,7 +3306,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Hispānia et Lūsitānia (III, IV, XXXVII)"
+   "text": "Hispānia et Lūsitānia — Spain and Lusitania (III, IV, XXXVII)"
   },
   {
    "type": "prose",
@@ -3479,7 +3470,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Arborēs et pōma (XII, XIV–XVII)"
+   "text": "Arborēs et pōma — trees and fruit (XII, XIV–XVII)"
   },
   {
    "type": "loci",
@@ -3643,7 +3634,7 @@
       "NH",
       "XV 92",
       "torrēre hās in cibīs grātius",
-      "they're nicer roasted",
+      "\"roasting them makes them nicer to eat\" — chestnuts by the fire",
       "✓"
      ],
      "occ": [
@@ -3720,7 +3711,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Frūmentum et pānis (XVIII)"
+   "text": "Frūmentum et pānis — grain and bread (XVIII)"
   },
   {
    "type": "loci",
@@ -3870,7 +3861,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Hortus (XIX)"
+   "text": "Hortus — the garden (XIX)"
   },
   {
    "type": "loci",
@@ -4003,7 +3994,7 @@
   },
   {
    "type": "prose",
-   "md": "# Prīmum discenda"
+   "md": "# Prīmum discenda — what to learn first"
   },
   {
    "type": "prose",
@@ -4015,7 +4006,7 @@
   },
   {
    "type": "prose",
-   "md": "# Dē cibō et animālibus"
+   "md": "# Dē cibō et animālibus — on food and animals"
   },
   {
    "type": "prose",

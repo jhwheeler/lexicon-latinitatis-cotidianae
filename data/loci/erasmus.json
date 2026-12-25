@@ -1,24 +1,12 @@
 {
  "slug": "erasmus",
- "title": "Locī ex Erasmō — Colloquia familiāria",
+ "title": "Colloquia familiāria — conversations for every occasion",
  "rows": 237,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Cited as \"(Erasm. Coll., Herīlia, I 33)\". *Op.* is always *Erasm. Coll.*; *Locus* gives the colloquy's title, or for the opening *Familiārium colloquiōrum fōrmulae* \"Fōrm.\" and the sub-heading printed above the passage, followed by the volume and page of the Leipzig 1829 edition (I, II = Tomus I, II). Three sections of the later, fuller *Fōrmulae* that the 1829 edition does not print (*Auspicantī quippiam*, *Sternūtantī*, *Convīvīs*) are cited by title alone. Columns of the Leiden *Opera omnia* (LB I) and pages of ASD I-3 could not be checked and are not given."
-  },
-  {
-   "type": "prose",
-   "md": "**Why Erasmus.** Desiderius Erasmus of Rotterdam (1466–1536) first wrote these dialogues in Paris in the 1490s as conversation drills for the boys he tutored; a copy printed without his leave (Basel, Froben, 1518) made them famous, he revised it himself the next year (*per Erasmum recognita*: the text Wynkyn de Worde reprinted in London in 1519), and from 1522 to 1533 kept adding whole colloquies. The early part is a true phrasebook: how to greet father, mother, brother, and teacher, how to ask after someone's health and answer, wish a good journey, send greetings, welcome someone home, thank, excuse yourself, invite, and refuse, each said five or ten ways. The 1522 additions are the boys' colloquies: a master waking his servant and sending him on errands (*Herīlia*), a tutor teaching a boy to stand, look, and answer (*Monitōria paedagōgica*), schoolboys begging the master for playtime and then playing ball, bowls, jumping, running, and swimming (*Lūsus puerīlēs*), a devout boy's day from waking to bedtime (*Pietās puerīlis*, printed in 1829 as *Cōnfābulātiō pia*), rabbits, butterflies, fishing, and a trick for calling up worms (*Vēnātiō*), and the run to school with damp paper and a blunt quill (*Euntēs in lūdum litterārium*). Later come the table talk of *Convīvium profānum* (washing hands, finding places, carving the chicken, dessert, grace), the inns of *Dīversōria*, and the case for getting up early in *Dīlūculum*. It is the Latin a household needs every day — hello and goodbye, how are you, wake up, wash your hands, sit down, catch the ball, mind the ink, good night — written for boys to say aloud, by a man who spoke Latin all his life."
-  },
-  {
-   "type": "prose",
-   "md": "**Latinitās.** Erasmus' Latin is easy, quick, and Terentian: short cola, vocatives and particles (*heus, hem, euge, hui, age, agedum, immō, nae*), proverbs, and the elliptical answers of comedy. He borrows freely from Terence, Plautus, Cicero's letters, and Horace, and since the book was written to teach variety (*cōpia*), one idea is often turned several ways. Things to watch for. (1) Renaissance things under classical words in new senses: *pila palmāria* \"hand-tennis\", *hōrologium* a mechanical clock with a hand, *hypocaustum* \"heated room, stove\", *penna* \"quill pen\", *gladiolus scrīptōrius* \"penknife\", *campāna* \"bell\", *indūsium* \"shirt\", *ocreae* \"riding boots\". (2) Church Latin and Christian usage: *dīvī* \"the saints\", *cōnsecrāre cēnam* and *cōnsecrātiō* \"say grace\", *sacrum* \"Mass\", *īnscrūtābilis*; and *bonīs avibus* used playfully of God's providence. (3) Diminutives of his own (*sānctulus, stultulus, obēsulus, ferōculus*) and a late word (*vegetō*); each is flagged in the Use column as (vōx recentior) or (nōn class.) with the classical equivalent where there is one. (4) Spellings of his age (*quum, coena, literae, isthuc, imo, nunquam*), normalised here (see below). The syntax is classical throughout; what is modern is the world it describes."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every row was checked against an actual edition. The base text is *Desiderii Erasmi Roterodami Colloquia familiaria et Encomium Moriae, ad optimarum editionum fidem diligenter emendata, cum succincta difficiliorum explanatione* (Lipsiae, sumtibus et typis Caroli Tauchnitii, 1829; stereotype, two volumes, no editor named), read in the Google scans of both volumes (archive.org *desideriierasmi00erasgoog*, *desideriierasmi01erasgoog*) as OCR'd by the Duke latin-ocr project (github.com/latin-ocr). Because that OCR is noisy, every phrase was located mechanically: both texts were folded (macrons, u/v, i/j, ae/oe, *quum/cum*, h, double consonants), each phrase was split at \"…\" and at changes of speaker, each segment was aligned (rapidfuzz) in its page and the pages either side, and every word that did not match was read against the OCR by hand; words the scan does not let one read were cut with \"…\" or the row was dropped (see Notae). The scan lacks vol. I pp. 26–27, 66, and 98–99, and p. 46 is blank. Second witnesses: (1) the London reprint of Erasmus' own revision of the *Fōrmulae* (*Familiarium colloquiorum formulae. Et alia quaedam per Erasmum recognita*, Londini, apud Wynandum de Worde, 1519; STC 10450.6), in the EEBO-TCP transcription A00325 (CC0, github.com/textcreationpartnership/A00325), checked mechanically like the OCR; it is the early text and confirms the short formulas and the early form of *Convīvium profānum* wherever the wording had not changed, its differences given as (1519: …); (2) the Latin Library's *Colloquia* (CLTK mirror, *erasmus/coll.txt*: *In prīmō congressū* and *Auspicantī quippiam* only; no edition named); (3) the LingQ course *Erasmi Colloquia Familiaria*, lessons 1–3 and 5 (the opening *Fōrmulae*, in the later arrangement with *Convīvīs*, *Sternūtantī*, and *Auspicantī quippiam*; no edition named); (4) colloquialatina.org's macronised text of *Herīlia* (J. Terneus, 2025; no edition named), its differences given as (Coll. Lat.: …). Sources (3) and (4) were checked phrase by phrase. A row checked against the 1829 OCR alone is marked (ūnus fōns) in the Use column; this covers everything after *Herīlia* except the parts of *Convīvium profānum* that are also in the 1519 text, because no other copy of those colloquies could be consulted (see Notae). The *Auspicantī quippiam* rows rest on (2) and (3), which may share an origin; *Sternūtantī* and *Convīvīs* rest on (3) alone and are marked (ūnus fōns). Spelling is classical: *quum → cum, coena → cēna, coelum → caelum, literae → litterae, nuncius → nūntius, annuncio → annūntiō, isthuc → istuc, imo → immō, ocyus → ōcius, nunquam → numquam, utcunque → utcumque, humerus → umerus, clypeus → clipeus, brachium → bracchium, pileus → pilleus, humidus → ūmidus, herus → erus, Iesus → Jēsūs*; *-ij-* would become *-ii-* (no case occurs); classical variants that Erasmus uses are kept (*opsōnium, dīversōrium, cēpe, arundine, Calendās, quicquid*), and so are his genuine archaisms (*siēs*). *U* is *v* and consonantal *i* is *j* (*jam, jubeō, ejus, pejus, Jōannēs*), with no macron before intervocalic *j*. Macrons follow Lewis & Short, with hidden quantities after L&S and Bennett (*distīnctē, pūnctum, jūnctī, lēctiō, contrāxistī*); where our other collections already spell a word, their form is used (*jamdūdum, juxtā, bīduum, cucūlus*); Greek loans that L&S leaves unmarked are marked from the Greek (*oenopōlīum, sphaeristērium*), and words not in L&S by etymology (*campāna* from *Campānus*, *gesticulōsus, obēsulus, ferōculus, reprecor*). Punctuation is the 1829 edition's, with capitals normalised at the start of sentences; \"…\" marks an omission and \"—\" a change of speaker. ✓ in the Parvulīs column = natural to say to or with a small child."
+   "md": "Erasmus of Rotterdam (1466–1536) began his *Colloquies* as conversation exercises for the boys he taught: ten ways to greet a friend, to ask after his health, or to wish him a good journey, and then whole scenes of boys at play, at school, and at table. Most of the lines follow the Leipzig edition of 1829, and are cited by the title of the colloquy, the volume, and the page (*Fōrm.* is the opening list of phrases); every long vowel is marked, and the spelling of the Renaissance is replaced by the classical one. In a note, *vōx recentior* marks a word later than classical Latin, *nōn class.* anything else that is not classical; the 1519 edition that some notes name is that of London. Some of these lines could be checked against a single transcription of the text only."
   },
   {
    "type": "heading",
@@ -222,7 +210,7 @@
       "Erasm. Coll.",
       "Fōrm., Alia in congressū, I 22",
       "Salvē et tū, sodālis exoptātissime. — Jam dēspērābāmus reditum tuum. Ubi tam diū peregrīnātus es? — Apud īnferōs.",
-      "meeting after a long absence: \"hello, dearest friend\" — \"we'd given up on you; where have you been all this time?\" — \"in the underworld\" (ūnus fōns)",
+      "meeting after a long absence: \"hello, dearest friend\" — \"we'd given up on you; where have you been all this time?\" — \"in the underworld\"",
       "✓"
      ],
      "occ": [
@@ -358,7 +346,7 @@
       "Erasm. Coll.",
       "Fōrm., Sternūtantī",
       "Sit faustum ac fēlīx. Servet tē Deus. Sit salūtiferum. Bene vertat Deus.",
-      "to someone who sneezes: \"bless you!\" — four ways (ūnus fōns)",
+      "to someone who sneezes: \"bless you!\" — four ways",
       "✓"
      ],
      "occ": [
@@ -452,7 +440,7 @@
       "Erasm. Coll.",
       "Fōrm., Percontandī dē valētūdine, I 14",
       "Nōn tē remorābor diūtius. Aliās lātius nūgābimur, cum erit utrīque commodum.",
-      "\"I won't keep you; we'll chat at more length some other time, when it suits us both\" (ūnus fōns)",
+      "\"I won't keep you; we'll chat at more length some other time, when it suits us both\"",
       ""
      ],
      "occ": [
@@ -468,7 +456,7 @@
       "Erasm. Coll.",
       "Fōrm., Alia, I 18",
       "… tibi multam fēlīcitātem. — Et ego tibi duplicātum optō, quicquid optēs mihi.",
-      "\"(I wish) you every happiness\" — \"and twice over whatever you wish me\" (ūnus fōns)",
+      "\"(I wish) you every happiness\" — \"and twice over whatever you wish me\"",
       "✓"
      ],
      "occ": [
@@ -484,7 +472,7 @@
       "Erasm. Coll.",
       "Fōrm., In culpā, in causā, in morā, I 68",
       "Valē, mī Chrīstiāne. — Valē in crāstinum et tū, mī Petre.",
-      "\"bye\" — \"bye till tomorrow\" (put in the names) (1519: *mī Augustīne*)",
+      "\"bye\" — \"bye till tomorrow\" (put in the names) (the 1519 edition: *mī Augustīne*)",
       "✓"
      ],
      "occ": [
@@ -516,7 +504,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 71",
       "Sed numquid mē aliud vīs?",
-      "\"is there anything else you want?\" — the polite end of a conversation (Terence, Plautus) (1519: *numquid aliud mē vīs*)",
+      "\"is there anything else you want?\" — the polite end of a conversation (Terence, Plautus) (the 1519 edition: *numquid aliud mē vīs*)",
       "✓"
      ],
      "occ": [
@@ -617,7 +605,7 @@
       "Erasm. Coll.",
       "Herīlia, I 32",
       "Ut aegrē dīvellitur ē nīdō tepefactō cucūlus! Dum scalpit caput, dum distendit nervōs, dum ōscitat, tōta abit hōra.",
-      "\"how hard it is to tear the cuckoo out of his warm nest! scratching his head, stretching, yawning — there goes a whole hour\" (Coll. Lat.: *ā nīdō*)",
+      "\"how hard it is to tear the cuckoo out of his warm nest! scratching his head, stretching, yawning — there goes a whole hour\" (Colloquia Latina: *ā nīdō*)",
       "✓"
      ],
      "occ": [
@@ -662,7 +650,7 @@
       "Erasm. Coll.",
       "Herīlia, I 32",
       "verre pilleum ac pallium: exterge soleās et crepidās.",
-      "getting dressed: \"brush the cap and the cloak, wipe the shoes and sandals\" (Coll. Lat.: *calceōs* for *soleās*)",
+      "getting dressed: \"brush the cap and the cloak, wipe the shoes and sandals\" (Colloquia Latina: *calceōs* for *soleās*)",
       "✓"
      ],
      "occ": [
@@ -757,7 +745,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 45",
       "Māne, simul atque sum expergēfactus (id ferē fit ad sextam, aut quīntam), pollice signum crucis pingō in fronte …",
-      "the boy's morning: \"as soon as I wake (usually at six or five), I make the sign of the cross on my forehead with my thumb …\" (the rest falls on p. 46, missing from the scan) (ūnus fōns)",
+      "the boy's morning: \"as soon as I wake (usually at six or five), I make the sign of the cross on my forehead with my thumb …\" (the rest falls on p. 46, missing from the scan)",
       "✓"
      ],
      "occ": [
@@ -773,7 +761,7 @@
       "Erasm. Coll.",
       "Dīlūculum, II 140",
       "Quid istuc aenigmatis est?",
-      "\"what's this riddle?\" (ūnus fōns)",
+      "\"what's this riddle?\"",
       "✓"
      ],
      "occ": [
@@ -788,7 +776,7 @@
       "Erasm. Coll.",
       "Dīlūculum, II 140",
       "Mihi quidem sōlī līberum est vel mediā nocte surgere, modo mihi liceat ad satietātem ūsque dormīre.",
-      "\"for my part, I'm free to get up at midnight if I like — as long as I can sleep as much as I want\" (ūnus fōns)",
+      "\"for my part, I'm free to get up at midnight if I like — as long as I can sleep as much as I want\"",
       "✓"
      ],
      "occ": [
@@ -804,7 +792,7 @@
       "Erasm. Coll.",
       "Dīlūculum, II 140",
       "Satis amplum spatium: vix tot hōrīs cōmuntur rēgīnae.",
-      "to the boy who gets up \"between four and …\": \"that's a wide window — queens don't take that many hours over their hair\" (ūnus fōns)",
+      "to the boy who gets up \"between four and …\": \"that's a wide window — queens don't take that many hours over their hair\"",
       "✓"
      ],
      "occ": [
@@ -820,7 +808,7 @@
       "Erasm. Coll.",
       "Dīlūculum, II 141",
       "Sed dulce est dormīre.",
-      "\"but sleeping is lovely\" — the child's objection at seven a.m. (ūnus fōns)",
+      "\"but sleeping is lovely\" — the child's objection at seven a.m.",
       "✓"
      ],
      "occ": [
@@ -836,7 +824,7 @@
       "Erasm. Coll.",
       "Dīlūculum, II 142",
       "Nēmō lucernam accendit, ut dormiat, sed ut aliquid operis agat",
-      "\"nobody lights a lamp to go to sleep, but to get some work done\" — at the window at sunrise (ūnus fōns)",
+      "\"nobody lights a lamp to go to sleep, but to get some work done\" — at the window at sunrise",
       ""
      ],
      "occ": [
@@ -852,7 +840,7 @@
       "Erasm. Coll.",
       "Dīlūculum, II 146",
       "Clāvus clāvō pellitur, cōnsuētūdō cōnsuētūdine vincitur.",
-      "\"one nail drives out another, and one habit beats another\" — changing a bedtime or a habit (proverb; Erasmus, *Adagia* I 2, 4) (ūnus fōns)",
+      "\"one nail drives out another, and one habit beats another\" — changing a bedtime or a habit (proverb; Erasmus, *Adagia* I 2, 4)",
       ""
      ],
      "occ": [
@@ -956,7 +944,7 @@
       "Erasm. Coll.",
       "Fōrm., Percontandī dē valētūdine, I 8",
       "Rēctēne valēs? — Vellem quidem. Nōn admodum ex sententiā. Equidem utcumque valeō. Sīc satis.",
-      "\"are you well?\" — \"I wish I were\"; \"not quite as I'd like\"; \"so-so\"; \"well enough\" (ūnus fōns)",
+      "\"are you well?\" — \"I wish I were\"; \"not quite as I'd like\"; \"so-so\"; \"well enough\"",
       "✓"
      ],
      "occ": [
@@ -972,7 +960,7 @@
       "Erasm. Coll.",
       "Fōrm., Percontandī dē valētūdine, I 8",
       "Valeō ut possum, quandō, ut volō, nōn licet.",
-      "\"as well as I can, since I can't as well as I'd like\" — after Ter. *Andr.* 805 (*ut quīmus, ajunt, quandō ut volumus nōn licet*) (1519: *ut volumus*)",
+      "\"as well as I can, since I can't as well as I'd like\" — after Ter. *Andr.* 805 (*ut quīmus, ajunt, quandō ut volumus nōn licet*) (the 1519 edition: *ut volumus*)",
       ""
      ],
      "occ": [
@@ -987,7 +975,7 @@
       "Erasm. Coll.",
       "Fōrm., Percontandī dē valētūdine, I 9",
       "Rem mihi sānē quam acerbam narrās. … Bonō sīs animō oportet. … Quid morbī est? Quod malī genus est? Quis tē morbus habet?",
-      "\"that's sad news\"; \"you must keep your spirits up\"; \"what's the matter? what kind of illness? what's wrong with you?\" — a child who says he feels ill (ūnus fōns)",
+      "\"that's sad news\"; \"you must keep your spirits up\"; \"what's the matter? what kind of illness? what's wrong with you?\" — a child who says he feels ill",
       "✓"
      ],
      "occ": [
@@ -1003,7 +991,7 @@
       "Erasm. Coll.",
       "Fōrm., Percontandī dē valētūdine, I 9",
       "Quam prīdem habet tē hoc malī? … Diēs plūs minus vīgintī. … Mihi quidem saeculum vidētur, quod aegrōtāre coepī.",
-      "\"how long have you had it?\" — \"about twenty days\"; \"it feels like a century since I fell ill\" (ūnus fōns)",
+      "\"how long have you had it?\" — \"about twenty days\"; \"it feels like a century since I fell ill\"",
       "✓"
      ],
      "occ": [
@@ -1018,7 +1006,7 @@
       "Erasm. Coll.",
       "Fōrm., Percontandī dē valētūdine, I 10",
       "Unde contrāxistī morbum? … Ē frīgore nātum arbitror. … Ē crūdīs mālīs contracta est stomachī crūditās.",
-      "\"how did you catch it?\" — \"from the cold, I think\"; \"the tummy-ache came from unripe apples\" (*crūdus* \"unripe, raw\") (ūnus fōns)",
+      "\"how did you catch it?\" — \"from the cold, I think\"; \"the tummy-ache came from unripe apples\" (*crūdus* \"unripe, raw\")",
       "✓"
      ],
      "occ": [
@@ -1033,7 +1021,7 @@
       "Erasm. Coll.",
       "Fōrm., Percontandī dē valētūdine, I 10",
       "Fac igitur, ut ipse tibi sīs medicus.",
-      "\"then be your own doctor\" (ūnus fōns)",
+      "\"then be your own doctor\"",
       "✓"
      ],
      "occ": [
@@ -1072,7 +1060,7 @@
       "Erasm. Coll.",
       "Fōrm., Domestica cōnfābulātiō, I 14",
       "Heus, heus puer. Nēmōn' hūc prōdit? — Iste, opīnor, effringet forēs. Familiārem oportet esse.",
-      "knocking: \"hello, hello! isn't anyone coming out?\"; \"he'll break the door down, I think — must be one of the family\" (ūnus fōns)",
+      "knocking: \"hello, hello! isn't anyone coming out?\"; \"he'll break the door down, I think — must be one of the family\"",
       "✓"
      ],
      "occ": [
@@ -1088,7 +1076,7 @@
       "Erasm. Coll.",
       "Fōrm., Domestica cōnfābulātiō, I 14",
       "Atquī magnō cōnstitī patrī meō.",
-      "the child's reply to \"you've brought nothing worth much\": \"but I cost my father a lot!\" (ūnus fōns)",
+      "the child's reply to \"you've brought nothing worth much\": \"but I cost my father a lot!\"",
       "✓"
      ],
      "occ": [
@@ -1104,7 +1092,7 @@
       "Erasm. Coll.",
       "Fōrm., Domestica cōnfābulātiō, I 14",
       "Abī tū potius, sīsque tibi ipsī Mercurius.",
-      "\"go yourself, and be your own messenger\" — the idiomatic \"go and ask him yourself\" (cf. *Ī, ipsum rogā*) (ūnus fōns)",
+      "\"go yourself, and be your own messenger\" — the idiomatic \"go and ask him yourself\" (cf. *Ī, ipsum rogā*)",
       "✓"
      ],
      "occ": [
@@ -1119,7 +1107,7 @@
       "Erasm. Coll.",
       "Fōrm., Domestica cōnfābulātiō, I 14",
       "Heus Jodoce, num es domī? — Nōn sum. — Impudēns, nōn ego audiō tē loquentem? — Immō tū impudentior. Nūper ancillae tuae crēdidī tē nōn esse domī, et tū nōn crēdis mihi ipsī?",
-      "the joke of Nasica and Ennius (Cic. *De or.* II 276): \"are you at home?\" — \"no\" — \"I can hear you talking!\" — \"I believed your maid; won't you believe me?\" (ūnus fōns)",
+      "the joke of Nasica and Ennius (Cic. *De or.* II 276): \"are you at home?\" — \"no\" — \"I can hear you talking!\" — \"I believed your maid; won't you believe me?\"",
       "✓"
      ],
      "occ": [
@@ -1135,7 +1123,7 @@
       "Erasm. Coll.",
       "Fōrm., Domestica cōnfābulātiō, I 15",
       "Sed tū mihi vidēre cochleae vītam agere. — Quī sīc? — Quia perpetuō domī latitās, nec usquam prōrēpis.",
-      "\"you live like a snail\" — \"how so?\" — \"you always hide at home and never creep out\" (ūnus fōns)",
+      "\"you live like a snail\" — \"how so?\" — \"you always hide at home and never creep out\"",
       "✓"
      ],
      "occ": [
@@ -1151,7 +1139,7 @@
       "Erasm. Coll.",
       "Fōrm., Domestica cōnfābulātiō, I 15",
       "At nunc sūdum est, et invītat ad deambulandum. Vidē, ut blanditur. … Plānē vidētur hōc ūtendum caelō. … Ascīscendus est ūnus aut alter congerrō.",
-      "\"but now it's clear and it's calling us out for a walk; look how it smiles at us\" (*sūdum* \"clear sky\"); \"we really must make the most of this weather\"; \"let's take a friend or two along\" (ūnus fōns)",
+      "\"but now it's clear and it's calling us out for a walk; look how it smiles at us\" (*sūdum* \"clear sky\"); \"we really must make the most of this weather\"; \"let's take a friend or two along\"",
       "✓"
      ],
      "occ": [
@@ -1167,7 +1155,7 @@
       "Erasm. Coll.",
       "Fōrm., Domestica cōnfābulātiō, I 15",
       "Ecquid voluptātī fuit haec deambulātiō? — Mē quidem vehementer oblectāvit.",
-      "back from a walk: \"did you enjoy the walk?\" — \"I loved it\" (ūnus fōns)",
+      "back from a walk: \"did you enjoy the walk?\" — \"I loved it\"",
       "✓"
      ],
      "occ": [
@@ -1182,7 +1170,7 @@
       "Erasm. Coll.",
       "Fōrm., Alia, I 17",
       "Equidem ōtium agō; id quod vidēs, nīmīrum nihil.",
-      "\"I'm taking it easy — doing what you see, which is nothing\" (ūnus fōns)",
+      "\"I'm taking it easy — doing what you see, which is nothing\"",
       "✓"
      ],
      "occ": [
@@ -1197,7 +1185,7 @@
       "Erasm. Coll.",
       "Fōrm., Alia, I 17",
       "Praestat ōtiōsum esse, quam nihil agere.",
-      "\"better to be at leisure than to be doing nothing\" — Atilius' saying, quoted by Pliny (*Ep.* I 9, 8: *satius est … ōtiōsum esse quam nihil agere*) (ūnus fōns)",
+      "\"better to be at leisure than to be doing nothing\" — Atilius' saying, quoted by Pliny (*Ep.* I 9, 8: *satius est … ōtiōsum esse quam nihil agere*)",
       ""
      ],
      "occ": [
@@ -1212,7 +1200,7 @@
       "Erasm. Coll.",
       "Fōrm., Alia, I 17",
       "Opportūnē tē hūc attulistī. Optātus ades. Interventus tuus est mihi vehementer grātus.",
-      "\"you've come just at the right moment; you're very welcome\" — a visitor at the door (ūnus fōns)",
+      "\"you've come just at the right moment; you're very welcome\" — a visitor at the door",
       "✓"
      ],
      "occ": [
@@ -1227,7 +1215,7 @@
       "Erasm. Coll.",
       "Fōrm., Alia, I 17",
       "nam mihi hūc venientī mīrē tinniēbant aurēs.",
-      "\"my ears were ringing all the way here\" — they must have been talking about me (ūnus fōns)",
+      "\"my ears were ringing all the way here\" — they must have been talking about me",
       "✓"
      ],
      "occ": [
@@ -1266,7 +1254,7 @@
       "Erasm. Coll.",
       "Fōrm., Convīvīs",
       "Sit fēlīx convīvium. Bene sit ūniversō coetuī. Precor omnia laeta vōbīs omnibus.",
-      "coming upon people at table: \"enjoy your meal, everyone\" (ūnus fōns)",
+      "coming upon people at table: \"enjoy your meal, everyone\"",
       "✓"
      ],
      "occ": [
@@ -1313,7 +1301,7 @@
       "Erasm. Coll.",
       "Fōrm., Invītandī ad convīvium, I 63",
       "Domī mē esse oportet. — Tum quidem mihi domī manendum est.",
-      "\"I have to be at home\"; \"then I'll have to stay in\" (ūnus fōns)",
+      "\"I have to be at home\"; \"then I'll have to stay in\"",
       "✓"
      ],
      "occ": [
@@ -1360,7 +1348,7 @@
       "Erasm. Coll.",
       "Fōrm., Invītandī ad convīvium, I 65",
       "Sed quō comite veniēs? — Umbrā. — Nec secus possīs, sī modo lūce veniās.",
-      "\"who'll come with you?\" — \"my shadow\" — \"well, so you must, if you come by daylight\" (*umbra* is also the uninvited guest a guest brings) (ūnus fōns)",
+      "\"who'll come with you?\" — \"my shadow\" — \"well, so you must, if you come by daylight\" (*umbra* is also the uninvited guest a guest brings)",
       "✓"
      ],
      "occ": [
@@ -1455,7 +1443,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 71",
       "Num mē lupum exīstimās? … Num mē vulturem putās? — Nōn vulturem, sed tamen nec cicādam, ut rōre vīvās.",
-      "a heaped plate: \"do you take me for a wolf? for a vulture?\" — \"not a vulture, but not a cicada either, living on dew\" (ūnus fōns)",
+      "a heaped plate: \"do you take me for a wolf? for a vulture?\" — \"not a vulture, but not a cicada either, living on dew\"",
       "✓"
      ],
      "occ": [
@@ -1470,7 +1458,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 71–72",
       "Munditiēs mihi semper placuit, sordēs dētestor. … Praestat aliquid superesse, quam deesse. … Nec omnia sapiunt omnibus. Itaque mihi placet moderāta varietās.",
-      "\"I've always liked things neat; I can't bear mess\"; \"better too much than too little\"; \"not everyone likes everything, so I like a modest variety\" (ūnus fōns)",
+      "\"I've always liked things neat; I can't bear mess\"; \"better too much than too little\"; \"not everyone likes everything, so I like a modest variety\"",
       "✓"
      ],
      "occ": [
@@ -1486,7 +1474,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 72",
       "Lavēmus ac discumbāmus. Heus tū, puer, cape guttum ac patinam, linteum ex umerō suspende, ministrā aquam; quid cessās?",
-      "\"let's wash our hands and sit down\"; \"boy, take the jug and the basin, hang the towel over your shoulder, pour the water — what are you waiting for?\" (*guttus* \"jug\") (ūnus fōns)",
+      "\"let's wash our hands and sit down\"; \"boy, take the jug and the basin, hang the towel over your shoulder, pour the water — what are you waiting for?\" (*guttus* \"jug\")",
       "✓"
      ],
      "occ": [
@@ -1502,7 +1490,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 72",
       "Lavā, Augustīne. — Lavā tū prior.",
-      "\"wash, Augustine\" — \"you first\" (1519: *Lavā prior*)",
+      "\"wash, Augustine\" — \"you first\" (the 1519 edition: *Lavā prior*)",
       "✓"
      ],
      "occ": [
@@ -1518,7 +1506,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 72",
       "Ego nūllī dēsignābō locum; sūmat sibi quisque, quem volet. Quī dēlectātur ignī, hīc commodius accumbet. Quī offenditur lūce, dēligat hunc angulum. Quem dēlectat prōspectus, hīc sedeat.",
-      "\"I won't tell anyone where to sit; take whatever place you like\"; \"if you like the fire, you'll be cosier here; if the light bothers you, take this corner; if you like the view, sit here\" (ūnus fōns)",
+      "\"I won't tell anyone where to sit; take whatever place you like\"; \"if you like the fire, you'll be cosier here; if the light bothers you, take this corner; if you like the view, sit here\"",
       "✓"
      ],
      "occ": [
@@ -1534,7 +1522,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 72",
       "Agite, satis morārum. Dēcumbite.",
-      "\"come on, enough dawdling; sit down\" (ūnus fōns)",
+      "\"come on, enough dawdling; sit down\"",
       "✓"
      ],
      "occ": [
@@ -1550,7 +1538,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 72",
       "Valeant cūrae. Absit omnis līvor … Sit mēns laeta, frōns hilaris, sermō lepidus.",
-      "\"away with cares; no envy, no backbiting; let's have cheerful minds, smiling faces, good talk\" (ūnus fōns)",
+      "\"away with cares; no envy, no backbiting; let's have cheerful minds, smiling faces, good talk\"",
       "✓"
      ],
      "occ": [
@@ -1612,7 +1600,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 73",
       "Proinde agitō, ac sī domī sīs tuae.",
-      "\"so make yourself at home\" (1519: *Perinde*)",
+      "\"so make yourself at home\" (the 1519 edition: *Perinde*)",
       "✓"
      ],
      "occ": [
@@ -1674,7 +1662,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 81",
       "Vīdistīne umquam leporem candidum? — Saepenumerō.",
-      "\"have you ever seen a white hare?\" — \"often\" (Pliny's Alpine hares, *NH* VIII 217) (ūnus fōns)",
+      "\"have you ever seen a white hare?\" — \"often\" (Pliny's Alpine hares, *NH* VIII 217)",
       "✓"
      ],
      "occ": [
@@ -1690,7 +1678,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 82",
       "Nōn sum rejectūrus, quod ā tuā manū vēnerit.",
-      "\"I won't refuse anything that comes from your hand\" (ūnus fōns)",
+      "\"I won't refuse anything that comes from your hand\"",
       "✓"
      ],
      "occ": [
@@ -1706,7 +1694,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 82",
       "Istīs omnibus ego vel rāpam praeferam.",
-      "\"I'd rather have a turnip than all those (delicacies)\" (ūnus fōns)",
+      "\"I'd rather have a turnip than all those (delicacies)\"",
       "✓"
      ],
      "occ": [
@@ -1768,7 +1756,7 @@
       "Erasm. Coll.",
       "Convīvium poēticum, I 213",
       "Habētis pepones in hortō nostrō nātōs.",
-      "\"here are melons grown in our garden\" (*pepō* \"melon\") (ūnus fōns)",
+      "\"here are melons grown in our garden\" (*pepō* \"melon\")",
       "✓"
      ],
      "occ": [
@@ -1784,7 +1772,7 @@
       "Erasm. Coll.",
       "Convīvium poēticum, I 215",
       "Ēn fīcūs recentēs, modo dēcerptōs ā mātre: testātur lac in pedunculō.",
-      "\"here are fresh figs, just picked from the tree — look, there's milk on the stalk\" (ūnus fōns)",
+      "\"here are fresh figs, just picked from the tree — look, there's milk on the stalk\"",
       "✓"
      ],
      "occ": [
@@ -1824,7 +1812,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, I 37",
       "Jamdūdum et animus, et caelum, et diēs invītat ad lūdendum. — Invītant quidem haec omnia, sed sōlus praeceptor nōn invītat.",
-      "\"everything's inviting us to play — our mood, the sky, the day\" — \"everything except the teacher\" (ūnus fōns)",
+      "\"everything's inviting us to play — our mood, the sky, the day\" — \"everything except the teacher\"",
       "✓"
      ],
      "occ": [
@@ -1840,7 +1828,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, I 38",
       "Salvē praeceptor observande. … Tōtus discipulōrum tuōrum grex ōrat lūdendī veniam.",
-      "asking for playtime: \"the whole class begs leave to play\" (ūnus fōns)",
+      "asking for playtime: \"the whole class begs leave to play\"",
       "✓"
      ],
      "occ": [
@@ -1856,7 +1844,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, I 38",
       "Nihil aliud quam lūditis, etiam absque veniā.",
-      "\"you do nothing but play anyway, leave or no leave\" (ūnus fōns)",
+      "\"you do nothing but play anyway, leave or no leave\"",
       "✓"
      ],
      "occ": [
@@ -1872,7 +1860,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, I 38",
       "Lūdant, sed gregātim in campō. … Mātūrē sē recipiant domum ante sōlis occubitum.",
-      "\"let them play — but all together, out in the field\"; \"they must be home early, before sunset\" (ūnus fōns)",
+      "\"let them play — but all together, out in the field\"; \"they must be home early, before sunset\"",
       "✓"
      ],
      "occ": [
@@ -1888,7 +1876,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, I 38",
       "Ō lepidum caput! omnēs amāmus tē plūrimum.",
-      "\"you're wonderful! we all love you to bits\" (*lepidum caput*, Terence) (ūnus fōns)",
+      "\"you're wonderful! we all love you to bits\" (*lepidum caput*, Terence)",
       "✓"
      ],
      "occ": [
@@ -1904,7 +1892,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, I 38",
       "Sed quod lūsūs genus potissimum placet? — Dē hōc in campō cōnsultābimus.",
-      "\"which game shall we play?\" — \"we'll decide outside\" (ūnus fōns)",
+      "\"which game shall we play?\" — \"we'll decide outside\"",
       "✓"
      ],
      "occ": [
@@ -1919,7 +1907,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Pila, I 38",
       "Nūlla rēs melius exercet omnēs corporis partēs, quam pila palmāria; sed aptior hiemī, quam aestātī.",
-      "\"nothing exercises every part of the body like hand-ball — but it's better for winter than summer\" (*pila palmāria* (vōx recentior), the *jeu de paume*) (ūnus fōns)",
+      "\"nothing exercises every part of the body like hand-ball — but it's better for winter than summer\" (*pila palmāria* (vōx recentior), the *jeu de paume*)",
       "✓"
      ],
      "occ": [
@@ -1934,7 +1922,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Pila, I 38",
       "Nūllum annī tempus nōbīs parum accommodum est ad lūdendum.",
-      "\"no time of year is wrong for play, for us\" (ūnus fōns)",
+      "\"no time of year is wrong for play, for us\"",
       "✓"
      ],
      "occ": [
@@ -1950,7 +1938,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Pila, I 39",
       "Age fīat sortītiō. Euge, bene cecidit: contigēre quōs volēbam.",
-      "picking teams: \"let's draw lots — hooray, it fell out well: I got the ones I wanted\" (ūnus fōns)",
+      "picking teams: \"let's draw lots — hooray, it fell out well: I got the ones I wanted\"",
       "✓"
      ],
      "occ": [
@@ -1965,7 +1953,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Pila, I 39",
       "Agedum, sīmus virī. … Suum quisque locum gnāviter tueātur. Tū mihi cōnsiste ā tergō, exceptūrus pilam, sī mē trānsvolet. … — Nē musca quidem hāc praetervolārit impūne.",
-      "\"come on, let's be men; everyone keep to his place\"; \"stand behind me, to catch the ball if it flies over me\"; \"not even a fly will get past here!\" — the goalkeeper's boast (ūnus fōns)",
+      "\"come on, let's be men; everyone keep to his place\"; \"stand behind me, to catch the ball if it flies over me\"; \"not even a fly will get past here!\" — the goalkeeper's boast",
       "✓"
      ],
      "occ": [
@@ -1980,7 +1968,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Pila, I 39",
       "Hem, accipe igitur.",
-      "\"here — catch!\" (ūnus fōns)",
+      "\"here — catch!\"",
       "✓"
      ],
      "occ": [
@@ -1995,7 +1983,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Pila, I 39",
       "Ut mīseris, ita remittam. Pār parī referam. Sed praestat ingenuē lēgitimēque lūdere. … In lūdō pulchrum est arte vincere.",
-      "\"as you throw it, so I'll send it back; tit for tat\"; \"but it's better to play fair and by the rules; in a game the fine thing is to win by skill\" (ūnus fōns)",
+      "\"as you throw it, so I'll send it back; tit for tat\"; \"but it's better to play fair and by the rules; in a game the fine thing is to win by skill\"",
       "✓"
      ],
      "occ": [
@@ -2011,7 +1999,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Pila, I 39",
       "Rūrsus accipe pilam. — Mitte.",
-      "\"catch the ball again!\" — \"throw it!\" (ūnus fōns)",
+      "\"catch the ball again!\" — \"throw it!\"",
       "✓"
      ],
      "occ": [
@@ -2026,7 +2014,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Pila, I 40",
       "Euge, … Sumus igitur parēs. — Nōn diū futūrī. … Nunc sēriō rēs agitur. Euge, successit",
-      "keeping score: \"good, so we're level\" — \"not for long!\"; \"now it's serious; hooray, that worked!\" (ūnus fōns)",
+      "keeping score: \"good, so we're level\" — \"not for long!\"; \"now it's serious; hooray, that worked!\"",
       "✓"
      ],
      "occ": [
@@ -2041,7 +2029,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Pila, I 40",
       "Jam appetit vespera, et sūdātum est satis: praestat ā lūdendō dēsistere; nē quid nimis.",
-      "\"it's getting late and we've sweated enough; better stop playing; nothing in excess\" (ūnus fōns)",
+      "\"it's getting late and we've sweated enough; better stop playing; nothing in excess\"",
       "✓"
      ],
      "occ": [
@@ -2057,7 +2045,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Globī, I 40",
       "Age, libet experīrī, quī vir siēs. — Nihil dētrectō",
-      "a challenge at bowls: \"come on, let's see what sort of man you are\" — \"I'm game\" (*siēs* = *sīs*, Plautine) (ūnus fōns)",
+      "a challenge at bowls: \"come on, let's see what sort of man you are\" — \"I'm game\" (*siēs* = *sīs*, Plautine)",
       "✓"
      ],
      "occ": [
@@ -2072,7 +2060,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Globī, I 41",
       "Heus, tū mihi nōn bracchium, sed ballistam habēre vidēris, ita torquēs globum. — Satis momordistī labrum, satis rotāstī bracchium; tandem mitte.",
-      "\"you don't have an arm, you have a catapult, the way you hurl that ball!\"; \"you've bitten your lip enough and swung your arm enough — throw it at last!\" (ūnus fōns)",
+      "\"you don't have an arm, you have a catapult, the way you hurl that ball!\"; \"you've bitten your lip enough and swung your arm enough — throw it at last!\"",
       "✓"
      ],
      "occ": [
@@ -2087,7 +2075,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Globī, I 41",
       "Cupiō virtūte, nōn fraude vincere … — Ingēns profectō jactus.",
-      "\"I want to win by skill, not by cheating\"; \"what a throw!\" (ūnus fōns)",
+      "\"I want to win by skill, not by cheating\"; \"what a throw!\"",
       "✓"
      ],
      "occ": [
@@ -2103,7 +2091,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Sphaera per ānulum, I 42",
       "Vīsne sortiāmur, uter prior incipiat? — Estō tū prior, sī libet",
-      "\"shall we draw lots for who goes first?\" — \"you go first, if you like\" (ūnus fōns)",
+      "\"shall we draw lots for who goes first?\" — \"you go first, if you like\"",
       "✓"
      ],
      "occ": [
@@ -2118,7 +2106,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Sphaera per ānulum, I 42",
       "Lūditō lēgitimē, absque technīs ac dolō malō. — Dīcēs tibi rem esse cum homine probō.",
-      "\"play fair, no tricks or cheating\" — \"you'll say you were dealing with an honest man\" (*dolus malus*, the lawyers' \"fraud\") (ūnus fōns)",
+      "\"play fair, no tricks or cheating\" — \"you'll say you were dealing with an honest man\" (*dolus malus*, the lawyers' \"fraud\")",
       "✓"
      ],
      "occ": [
@@ -2134,7 +2122,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Saltus, I 43",
       "Libetne dēcertāre saltū? — Lūdus iste nōn convenit prānsīs. — Quam ob rem? — Quia ventris saburra gravat corpus.",
-      "\"shall we have a jumping match?\" — \"jumping's no game straight after lunch\" — \"why not?\" — \"the ballast in your stomach weighs you down\" (ūnus fōns)",
+      "\"shall we have a jumping match?\" — \"jumping's no game straight after lunch\" — \"why not?\" — \"the ballast in your stomach weighs you down\"",
       "✓"
      ],
      "occ": [
@@ -2149,7 +2137,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Saltus, I 43",
       "Quod igitur saliendī genus placet? — Auspicēmur ab eō, quod est simplicissimum, ā saltū locustārum, sīve magis rānārum, utrāque tībiā, sed jūnctīs pedibus.",
-      "\"what kind of jump, then?\" — \"let's start with the simplest: the grasshopper's jump, or rather the frog's — both legs, feet together\" (ūnus fōns)",
+      "\"what kind of jump, then?\" — \"let's start with the simplest: the grasshopper's jump, or rather the frog's — both legs, feet together\"",
       "✓"
      ],
      "occ": [
@@ -2165,7 +2153,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Cursus, I 44",
       "Hic locus sit carcer, quercus ista sit mēta. … — Victōrī abundē magnum praemium est glōria.",
-      "setting up a race: \"this is the start, that oak is the finish\" (*carcer* \"starting gate\"); \"the winner's prize is the glory — that's plenty\" (ūnus fōns)",
+      "setting up a race: \"this is the start, that oak is the finish\" (*carcer* \"starting gate\"); \"the winner's prize is the glory — that's plenty\"",
       "✓"
      ],
      "occ": [
@@ -2180,7 +2168,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Natātiō, I 44",
       "Est ingēns aestus. — Nec mīrum, cum sit sōlstitium aestīvum. — Praestiterit natāre. — Mihi nōn placet rānārum vīta. Animal sum terrestre, nōn amphibion.",
-      "\"it's terribly hot\" — \"no wonder, it's midsummer\" — \"we'd do better to swim\"; \"I don't fancy the frog's life: I'm a land animal, not an amphibian\" (ūnus fōns)",
+      "\"it's terribly hot\" — \"no wonder, it's midsummer\" — \"we'd do better to swim\"; \"I don't fancy the frog's life: I'm a land animal, not an amphibian\"",
       "✓"
      ],
      "occ": [
@@ -2196,7 +2184,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Natātiō, I 44",
       "Sed assuēscere oportet: nēmō nāscitur artifex.",
-      "\"you have to get used to it: nobody's born an expert\" — learning to swim, or anything (ūnus fōns)",
+      "\"you have to get used to it: nobody's born an expert\" — learning to swim, or anything",
       "✓"
      ],
      "occ": [
@@ -2212,7 +2200,7 @@
       "Erasm. Coll.",
       "Lūsus puerīlēs, Natātiō, I 44",
       "Experiēris prīmum innīxus sūberī.",
-      "\"you'll try first leaning on a cork float\" (Hor. *Sat.* I 4, 120 *nābis sine cortice*) (ūnus fōns)",
+      "\"you'll try first leaning on a cork float\" (Hor. *Sat.* I 4, 120 *nābis sine cortice*)",
       "✓"
      ],
      "occ": [
@@ -2228,7 +2216,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 48",
       "sī quid vacat, lūsū quōpiam honestō laxō animum cum sodālibus, dōnec hōra revocat in lūdum ā lūsū.",
-      "\"if there's time, I relax with my friends at some decent game, till the clock calls me back from play to school\" (the *lūsus/lūdus* jingle) (ūnus fōns)",
+      "\"if there's time, I relax with my friends at some decent game, till the clock calls me back from play to school\" (the *lūsus/lūdus* jingle)",
       "✓"
      ],
      "occ": [
@@ -2244,7 +2232,7 @@
       "Erasm. Coll.",
       "Vēnātiō, I 55",
       "Trahit sua quemque voluptās; mihi placet vēnātiō. … — Valeant aprī, ursī, cervī et vulpēs: nōs īnsidiābimur cunīculīs.",
-      "\"everyone has his own delight (Verg. *Ecl.* 2, 65); mine is hunting\"; \"forget boars, bears, deer, and foxes: we'll go after rabbits\" (ūnus fōns)",
+      "\"everyone has his own delight (Verg. *Ecl.* 2, 65); mine is hunting\"; \"forget boars, bears, deer, and foxes: we'll go after rabbits\"",
       "✓"
      ],
      "occ": [
@@ -2260,7 +2248,7 @@
       "Erasm. Coll.",
       "Vēnātiō, I 55",
       "Ego papiliōnēs vēnābor. — Difficile est sectārī volantia.",
-      "\"I'll hunt butterflies\" — \"it's hard to chase things that fly\" (ūnus fōns)",
+      "\"I'll hunt butterflies\" — \"it's hard to chase things that fly\"",
       "✓"
      ],
      "occ": [
@@ -2276,7 +2264,7 @@
       "Erasm. Coll.",
       "Vēnātiō, I 55",
       "Equidem mālō īnsidiārī piscibus; est mihi hāmus ēlegāns. — Sed unde parābis ēscam? — Lumbrīcōrum ubīque magna est cōpia.",
-      "fishing: \"I'd rather fish; I've a fine hook\" — \"where will you get bait?\" — \"there are worms everywhere\" (ūnus fōns)",
+      "fishing: \"I'd rather fish; I've a fine hook\" — \"where will you get bait?\" — \"there are worms everywhere\"",
       "✓"
      ],
      "occ": [
@@ -2292,7 +2280,7 @@
       "Erasm. Coll.",
       "Vēnātiō, I 55–56",
       "Implē hanc situlam aquā. Hōs jūglandium summōs corticēs virentēs cōnfrāctōs immittitō. Hāc aquā perfunde solum. Nunc observā paulisper. … — Rem prōdigiōsam videō.",
-      "calling up worms: \"fill this bucket with water; crush the green outer husks of these walnuts and put them in; pour the water on the ground; now watch a moment\" — under a walnut tree; \"what a marvel!\" — the worms come up (ūnus fōns)",
+      "calling up worms: \"fill this bucket with water; crush the green outer husks of these walnuts and put them in; pour the water on the ground; now watch a moment\" — under a walnut tree; \"what a marvel!\" — the worms come up",
       "✓"
      ],
      "occ": [
@@ -2308,7 +2296,7 @@
       "Erasm. Coll.",
       "Vēnātiō, I 56",
       "Quid sī nōs duo micēmus digitīs? — Ignāvum est ac rūsticum lūsūs genus.",
-      "\"shall we two flash fingers (*micāre digitīs*, morra)?\" — \"that's a lazy peasant game\" (ūnus fōns)",
+      "\"shall we two flash fingers (*micāre digitīs*, morra)?\" — \"that's a lazy peasant game\"",
       "✓"
      ],
      "occ": [
@@ -2323,7 +2311,7 @@
       "Erasm. Coll.",
       "Vēnātiō, I 56",
       "Quid sī certēmus nucibus? — Nucēs admodum puerīs relinquāmus; nōs grandiusculī sumus. — Et tamen nihil aliud adhūc, quam puerī sumus.",
-      "\"shall we play nuts?\" — \"let's leave nuts to the little ones; we're too big\" — \"and yet we're still nothing but boys\" (ūnus fōns)",
+      "\"shall we play nuts?\" — \"let's leave nuts to the little ones; we're too big\" — \"and yet we're still nothing but boys\"",
       "✓"
      ],
      "occ": [
@@ -2338,7 +2326,7 @@
       "Erasm. Coll.",
       "Vēnātiō, I 56",
       "Sed quibus decōrum est lūdere nucibus, iīsdem nōn indecōrum equitāre in arundine longā.",
-      "\"those who can decently play nuts can decently ride a hobby-horse too\" (Hor. *Sat.* II 3, 248) (ūnus fōns)",
+      "\"those who can decently play nuts can decently ride a hobby-horse too\" (Hor. *Sat.* II 3, 248)",
       "✓"
      ],
      "occ": [
@@ -2353,7 +2341,7 @@
       "Erasm. Coll.",
       "Vēnātiō, I 56",
       "Tū igitur praescrībitō lūsūs genus, sequar quōcumque vocāris. — Et ego futūrus sum omnium hōrārum homō.",
-      "\"you choose the game, I'll follow wherever you call\" — \"and I'll be up for anything\" (*omnium hōrārum homō*, an old Roman phrase for a companion fit for any hour, in Erasmus' *Adagia*) (ūnus fōns)",
+      "\"you choose the game, I'll follow wherever you call\" — \"and I'll be up for anything\" (*omnium hōrārum homō*, an old Roman phrase for a companion fit for any hour, in Erasmus' *Adagia*)",
       "✓"
      ],
      "occ": [
@@ -2392,7 +2380,7 @@
       "Erasm. Coll.",
       "Fōrm., Percontandī dē valētūdine, I 13–14",
       "Magistrīs haudquāquam mūtīs. — Quibus? — Mulierculīs, quōvīs turture loquācioribus. In tālī lūdō facile discimus loquī.",
-      "how he learned French: \"from teachers who were anything but dumb\" — \"who?\" — \"women, chattier than any turtle-dove; in a school like that, you learn to speak in no time\" (ūnus fōns)",
+      "how he learned French: \"from teachers who were anything but dumb\" — \"who?\" — \"women, chattier than any turtle-dove; in a school like that, you learn to speak in no time\"",
       ""
      ],
      "occ": [
@@ -2407,7 +2395,7 @@
       "Erasm. Coll.",
       "Fōrm., Percontandī dē valētūdine, I 14",
       "Sonāsne probē sermōnem Gallicum? — Immō et Latīnum sonō Gallicē. — Numquam igitur scrībēs bona carmina. — Cūr ita? — Quia periit tibi syllabārum quantitās.",
-      "\"do you pronounce French properly?\" — \"I pronounce Latin the French way too\" — \"then you'll never write good verse\" — \"why?\" — \"because you've lost the length of syllables\" — on vowel quantity (ūnus fōns)",
+      "\"do you pronounce French properly?\" — \"I pronounce Latin the French way too\" — \"then you'll never write good verse\" — \"why?\" — \"because you've lost the length of syllables\" — on vowel quantity",
       ""
      ],
      "occ": [
@@ -2422,7 +2410,7 @@
       "Erasm. Coll.",
       "Fōrm., Domestica cōnfābulātiō, I 15",
       "At nōn ideō vīvimus, ut studeāmus: sed ideō studēmus, ut suāviter vīvāmus.",
-      "\"we don't live to study; we study to live well\" (ūnus fōns)",
+      "\"we don't live to study; we study to live well\"",
       ""
      ],
      "occ": [
@@ -2438,7 +2426,7 @@
       "Erasm. Coll.",
       "Fōrm., Alia, I 18",
       "Nōn omittenda quidem sunt studia, sed tamen intermittenda nōnnumquam. Nōn abjicienda sunt, sed relaxanda. Nihil suāve, quod perpetuum.",
-      "\"don't give up your studies, but break off now and then; don't throw them away, slacken them; nothing's pleasant that never stops\" — time for a break (ūnus fōns)",
+      "\"don't give up your studies, but break off now and then; don't throw them away, slacken them; nothing's pleasant that never stops\" — time for a break",
       "✓"
      ],
      "occ": [
@@ -2453,7 +2441,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 56",
       "Cūr adeō curris, Jōannēs? — Cūr lepus, ut ajunt, prō canibus?",
-      "\"why are you running so, John?\" — \"why does the hare run before the hounds, as they say?\" — late for school (ūnus fōns)",
+      "\"why are you running so, John?\" — \"why does the hare run before the hounds, as they say?\" — late for school",
       "✓"
      ],
      "occ": [
@@ -2469,7 +2457,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 56",
       "Īnspice hōrologium, manus nōndum attigit pūnctum",
-      "\"look at the clock: the hand hasn't reached the hour yet\" (ūnus fōns)",
+      "\"look at the clock: the hand hasn't reached the hour yet\"",
       "✓"
      ],
      "occ": [
@@ -2484,7 +2472,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 56",
       "At ego vix habeō fidem hōrologiīs: mentiuntur nōnnumquam. — At mihi fīde, quī campānae vōcem audīvī.",
-      "\"I hardly trust clocks: they lie sometimes\" — \"then trust me: I heard the bell\" (*campāna* (vōx recentior), class. *tintinnābulum*) (ūnus fōns)",
+      "\"I hardly trust clocks: they lie sometimes\" — \"then trust me: I heard the bell\" (*campāna* (vōx recentior), class. *tintinnābulum*)",
       "✓"
      ],
      "occ": [
@@ -2499,7 +2487,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 57",
       "Reddenda est memoriter hesterna lēctiō, satis prōlixa. Vereor ut possim. — Commūne perīculum narrās. Nam et ipse vix satis teneō.",
-      "\"we have to recite yesterday's lesson by heart, and it's long; I'm afraid I can't\" — \"we're in the same boat: I hardly know it myself\" (ūnus fōns)",
+      "\"we have to recite yesterday's lesson by heart, and it's long; I'm afraid I can't\" — \"we're in the same boat: I hardly know it myself\"",
       "✓"
      ],
      "occ": [
@@ -2514,7 +2502,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 57",
       "Reddāmus inter nōs vicissim, alterō recitante, alterō cōdicem īnspiciente. — Pulchrē monēs.",
-      "\"let's take turns hearing each other, one reciting and one holding the book\" — \"good idea\" (ūnus fōns)",
+      "\"let's take turns hearing each other, one reciting and one holding the book\" — \"good idea\"",
       "✓"
      ],
      "occ": [
@@ -2529,7 +2517,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 57",
       "Fac praesentī sīs animō. Nam metus officit memoriae.",
-      "\"keep calm: fear gets in the way of memory\" (ūnus fōns)",
+      "\"keep calm: fear gets in the way of memory\"",
       "✓"
      ],
      "occ": [
@@ -2545,7 +2533,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 57",
       "Charta subūmida est, ac trānsmittit ātrāmentum.",
-      "\"the paper's damp and lets the ink through\" (ūnus fōns)",
+      "\"the paper's damp and lets the ink through\"",
       "✓"
      ],
      "occ": [
@@ -2560,7 +2548,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 57",
       "Quaesō, ut apparēs mihi pennam hanc. — Deest mihi gladiolus scrīptōrius. — Ēn tibi. — Hui, quam obtūsus! — Accipe cōticulam.",
-      "\"would you trim this pen for me?\" — \"I've no penknife\" — \"here you are\" (*penna* \"quill\" (vōx recentior), class. *calamus*; *gladiolus scrīptōrius* (locūtiō Erasmī), the penknife); \"ooh, how blunt!\" — \"here's a whetstone\" (ūnus fōns)",
+      "\"would you trim this pen for me?\" — \"I've no penknife\" — \"here you are\" (*penna* \"quill\" (vōx recentior), class. *calamus*; *gladiolus scrīptōrius* (locūtiō Erasmī), the penknife); \"ooh, how blunt!\" — \"here's a whetstone\"",
       "✓"
      ],
      "occ": [
@@ -2575,7 +2563,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 57",
       "Utrum amās scrībere cuspide dūriusculā, an molliōre? — Attemperā ad manum tuam.",
-      "\"do you like a stiffer nib or a softer one?\" — \"suit it to your hand\" (ūnus fōns)",
+      "\"do you like a stiffer nib or a softer one?\" — \"suit it to your hand\"",
       "✓"
      ],
      "occ": [
@@ -2590,7 +2578,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 57",
       "Quaesō, ut mihi dēscrībās ōrdine figūrās elementōrum. — Graecās an Latīnās? — Latīnās prīmum cōnābor imitārī. — Suppeditā chartam. — Accipe.",
-      "\"please write out the letters of the alphabet for me in order\" — \"Greek or Latin?\" — \"Latin first; I'll try to copy them\"; \"pass me some paper\" — \"here\" (ūnus fōns)",
+      "\"please write out the letters of the alphabet for me in order\" — \"Greek or Latin?\" — \"Latin first; I'll try to copy them\"; \"pass me some paper\" — \"here\"",
       "✓"
      ],
      "occ": [
@@ -2605,7 +2593,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 57",
       "Praestat habēre domī, quam rogāre commodātō.",
-      "\"better to have your own at home than to keep borrowing\" (ūnus fōns)",
+      "\"better to have your own at home than to keep borrowing\"",
       "✓"
      ],
      "occ": [
@@ -2621,7 +2609,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 57–58",
       "Quid est scholasticus absque calamō et ātrāmentō? — Quod mīles absque clipeō et gladiō.",
-      "\"what's a schoolboy without pen and ink?\" — \"what a soldier is without shield and sword\" (ūnus fōns)",
+      "\"what's a schoolboy without pen and ink?\" — \"what a soldier is without shield and sword\"",
       "✓"
      ],
      "occ": [
@@ -2636,7 +2624,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 58",
       "Utinam mihi essent articulī tam celerēs. Equidem nōn possum dictantis vōcem scrībendō assequī.",
-      "\"I wish my fingers were that quick: I can't keep up with dictation\" (ūnus fōns)",
+      "\"I wish my fingers were that quick: I can't keep up with dictation\"",
       "✓"
      ],
      "occ": [
@@ -2651,7 +2639,7 @@
       "Erasm. Coll.",
       "Euntēs in lūdum litterārium, I 58",
       "… proxima, ut celeriter. Sat cito, sī sat bene. — Bellē: sed istam cantiōnem cane praeceptōrī, cum dictat, Sat cito, sī sat bene.",
-      "\"(first good,) then quick: quick enough, if good enough\" — \"nice: sing that song to the teacher when he dictates!\" (Cato's saying, in Jerome, *Ep.* 66, 9) (ūnus fōns)",
+      "\"(first good,) then quick: quick enough, if good enough\" — \"nice: sing that song to the teacher when he dictates!\" (Cato's saying, in Jerome, *Ep.* 66, 9)",
       "✓"
      ],
      "occ": [
@@ -2691,7 +2679,7 @@
       "Erasm. Coll.",
       "Monitōria paedagōgica, I 35",
       "Tū mihi vidēre nōn in aulā nātus, sed in caulā, adeō mōribus es agrestibus.",
-      "\"you look to me as if you were born not in a hall but in a sheep-pen, your manners are so rustic\" — the *aula/caula* rhyme makes it a tease (ūnus fōns)",
+      "\"you look to me as if you were born not in a hall but in a sheep-pen, your manners are so rustic\" — the *aula/caula* rhyme makes it a tease",
       "✓"
      ],
      "occ": [
@@ -2706,7 +2694,7 @@
       "Erasm. Coll.",
       "Monitōria paedagōgica, I 35",
       "Puerum ingenuum decent ingenuī mōrēs.",
-      "\"a well-born boy should have good manners\" (ūnus fōns)",
+      "\"a well-born boy should have good manners\"",
       "✓"
      ],
      "occ": [
@@ -2721,7 +2709,7 @@
       "Erasm. Coll.",
       "Monitōria paedagōgica, I 35",
       "Quotiēs alloquitur tē quispiam, cui dēbēs honōrem, compōne tē in rēctum corporis statum, aperī caput. … oculī verēcundī, semper intentī in eum, cui loqueris: jūnctī pedēs, quiētae manūs.",
-      "\"whenever someone you owe respect speaks to you, stand up straight and take your cap off\"; \"eyes modest, always on the person you're speaking to; feet together, hands still\" (ūnus fōns)",
+      "\"whenever someone you owe respect speaks to you, stand up straight and take your cap off\"; \"eyes modest, always on the person you're speaking to; feet together, hands still\"",
       "✓"
      ],
      "occ": [
@@ -2736,7 +2724,7 @@
       "Erasm. Coll.",
       "Monitōria paedagōgica, I 35",
       "Nec vacillēs alternīs tībiīs, nec sint gesticulōsae manūs, nec mordētō labrum, nec scabitō caput, nec foditō aurēs.",
-      "\"don't shift from leg to leg, don't wave your hands about, don't bite your lip, don't scratch your head, don't pick your ears\" (*gesticulōsus* (vōx recentior)) (ūnus fōns)",
+      "\"don't shift from leg to leg, don't wave your hands about, don't bite your lip, don't scratch your head, don't pick your ears\" (*gesticulōsus* (vōx recentior))",
       "✓"
      ],
      "occ": [
@@ -2752,7 +2740,7 @@
       "Erasm. Coll.",
       "Monitōria paedagōgica, I 36",
       "Quid sī meditor? — Fac. — Sīcine satis? — Nōndum. — Quid sī sīc? — Propemodum. — Quid sī sīc? — Hem satis est; istuc tenē",
-      "practising: \"may I try?\" — \"go on\" — \"like this?\" — \"not yet\" — \"like this?\" — \"nearly\" — \"like this?\" — \"that's it; keep it like that\" (ūnus fōns)",
+      "practising: \"may I try?\" — \"go on\" — \"like this?\" — \"not yet\" — \"like this?\" — \"nearly\" — \"like this?\" — \"that's it; keep it like that\"",
       "✓"
      ],
      "occ": [
@@ -2768,7 +2756,7 @@
       "Erasm. Coll.",
       "Monitōria paedagōgica, I 36",
       "nec sīs ineptē loquāx aut praeceps.",
-      "\"don't chatter or blurt things out\" (ūnus fōns)",
+      "\"don't chatter or blurt things out\"",
       "✓"
      ],
      "occ": [
@@ -2783,7 +2771,7 @@
       "Erasm. Coll.",
       "Monitōria paedagōgica, I 36",
       "Sī quid erit respondendum, id facitō paucīs ac prūdenter",
-      "\"if you have to answer, do it in few words and sensibly\" (ūnus fōns)",
+      "\"if you have to answer, do it in few words and sensibly\"",
       "✓"
      ],
      "occ": [
@@ -2799,7 +2787,7 @@
       "Erasm. Coll.",
       "Monitōria paedagōgica, I 36",
       "Nōn tangeris dēsīderiō mātris? — Nōnnumquam sānē. — Cupis eam revīsere? — Cupiō, domine, sī id pāce liceat tuā.",
-      "\"don't you miss your mother?\" — \"sometimes, yes\" — \"would you like to go and see her?\" — \"I would, sir, if you'll allow it\" (ūnus fōns)",
+      "\"don't you miss your mother?\" — \"sometimes, yes\" — \"would you like to go and see her?\" — \"I would, sir, if you'll allow it\"",
       "✓"
      ],
      "occ": [
@@ -2815,7 +2803,7 @@
       "Erasm. Coll.",
       "Monitōria paedagōgica, I 36",
       "Cum loqueris, cavē nē praecipitēs sermōnem, aut haesitēs linguā, aut palātō immurmurēs, sed distīnctē, clārē, articulātē cōnsuēscitō prōferre verba tua.",
-      "\"when you speak, don't rush, or stumble, or mumble into your palate; get used to saying your words distinctly, clearly, every syllable\" — for reading Latin aloud (ūnus fōns)",
+      "\"when you speak, don't rush, or stumble, or mumble into your palate; get used to saying your words distinctly, clearly, every syllable\" — for reading Latin aloud",
       "✓"
      ],
      "occ": [
@@ -2831,7 +2819,7 @@
       "Erasm. Coll.",
       "Monitōria paedagōgica, I 36",
       "In convīviō sīc tē praebēbis hilarem, ut semper meminerīs, quid deceat aetātem tuam: postrēmus omnium admovētō manum patinae.",
-      "\"at table be cheerful, but remember what suits your age; be the last to reach for the dish\" (ūnus fōns)",
+      "\"at table be cheerful, but remember what suits your age; be the last to reach for the dish\"",
       "✓"
      ],
      "occ": [
@@ -2847,7 +2835,7 @@
       "Erasm. Coll.",
       "Monitōria paedagōgica, I 36",
       "Sī quid datur lautius, recūsātō modestē; sī īnstābitur, accipe, et age grātiās",
-      "\"if you're offered something special, say no politely; if they insist, take it and say thank you\" (ūnus fōns)",
+      "\"if you're offered something special, say no politely; if they insist, take it and say thank you\"",
       "✓"
      ],
      "occ": [
@@ -2863,7 +2851,7 @@
       "Erasm. Coll.",
       "Monitōria paedagōgica, I 37",
       "Nē loquāris, nisi rogātus. … Estō cōmis, etiam ergā tenuis fortūnae sodālēs.",
-      "\"don't speak unless you're spoken to\"; \"be friendly to everyone, poorer playmates too\" (ūnus fōns)",
+      "\"don't speak unless you're spoken to\"; \"be friendly to everyone, poorer playmates too\"",
       "✓"
      ],
      "occ": [
@@ -2878,7 +2866,7 @@
       "Erasm. Coll.",
       "Monitōria paedagōgica, I 37",
       "Vidē, ut hōrum meminerīs. — Dabitur opera, mī praeceptor. Numquid aliud vīs?",
-      "\"mind you remember all this\" — \"I'll do my best, sir; anything else?\" (ūnus fōns)",
+      "\"mind you remember all this\" — \"I'll do my best, sir; anything else?\"",
       "✓"
      ],
      "occ": [
@@ -2894,7 +2882,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 44",
       "Unde nōbīs prōdīs? Ē popīnā quāpiam? — Bona verba. — Ē sphaeristēriō? — Nē hoc quidem. — Ex oenopōlīō? — Nēquāquam. — Quandō nōn assequor dīvīnandō, dīc ipse.",
-      "a guessing game on coming in: \"where have you sprung from? a pub?\" — \"heavens, no!\" — \"the ball-court?\" — \"not that either\" — \"the wine-shop?\" — \"no\" — \"I can't guess: you tell me\" (ūnus fōns)",
+      "a guessing game on coming in: \"where have you sprung from? a pub?\" — \"heavens, no!\" — \"the ball-court?\" — \"not that either\" — \"the wine-shop?\" — \"no\" — \"I can't guess: you tell me\"",
       "✓"
      ],
      "occ": [
@@ -2910,7 +2898,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 44",
       "Quid illīc tibi negōtiī est? — Salūtem dīxī nōnnūllīs. — Quibusnam? — Chrīstō et dīvīs aliquot.",
-      "\"what were you doing there?\" — \"saying hello to some people\" — \"who?\" — \"to Christ and some of the saints\" — coming out of church (ūnus fōns)",
+      "\"what were you doing there?\" — \"saying hello to some people\" — \"who?\" — \"to Christ and some of the saints\" — coming out of church",
       "✓"
      ],
      "occ": [
@@ -2926,7 +2914,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 44–45",
       "Religiōsior tū quidem es, quam prō aetāte. — Immō nūllam aetātem nōn decet religiō.",
-      "\"you're very devout for your age\" — \"but devotion suits every age\" (ūnus fōns)",
+      "\"you're very devout for your age\" — \"but devotion suits every age\"",
       "✓"
      ],
      "occ": [
@@ -2941,7 +2929,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 45",
       "Sed age, dīc mihi, quibus studiīs tōtum trānsigis diem? — Nihil cēlābō tam fīdum sodālem.",
-      "\"tell me, how do you spend your whole day?\" — \"I'll hide nothing from so true a friend\" (ūnus fōns)",
+      "\"tell me, how do you spend your whole day?\" — \"I'll hide nothing from so true a friend\"",
       "✓"
      ],
      "occ": [
@@ -2957,7 +2945,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 47",
       "Sī quid est obsequiī praestandum parentibus, obeō. Quod sī quid etiam superest temporis, mēcum aut cum sodālī repetō, quod praelēctum est in scholā.",
-      "\"if there's anything to do for my parents, I do it; if there's any time over, I go over the day's lesson, alone or with a friend\" (ūnus fōns)",
+      "\"if there's anything to do for my parents, I do it; if there's any time over, I go over the day's lesson, alone or with a friend\"",
       "✓"
      ],
      "occ": [
@@ -2973,7 +2961,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 47",
       "Adōrnātā ā parentibus mēnsā, recitō cōnsecrātiōnem, deinde prandentibus ministrō, dōnec jubeor et ipse prandium sūmere.",
-      "\"when my parents have laid the table, I say grace; then I wait on them at lunch until I'm told to eat too\" (*cōnsecrātiō* \"grace\" (nōn class. in this sense)) (ūnus fōns)",
+      "\"when my parents have laid the table, I say grace; then I wait on them at lunch until I'm told to eat too\" (*cōnsecrātiō* \"grace\" (nōn class. in this sense))",
       "✓"
      ],
      "occ": [
@@ -2989,7 +2977,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 53",
       "Ōtium ceu pestem quandam fugiō. — Nec mīrum: nam nihil malōrum nōn docet ōtium.",
-      "\"I run from idleness as from the plague\" — \"quite right: idleness teaches every kind of mischief\" (ūnus fōns)",
+      "\"I run from idleness as from the plague\" — \"quite right: idleness teaches every kind of mischief\"",
       ""
      ],
      "occ": [
@@ -3005,7 +2993,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 55",
       "Fortassis assequar tē. — Utinam et praecurrās.",
-      "\"maybe I'll catch up with you\" — \"I hope you overtake me!\" — a parent's answer (ūnus fōns)",
+      "\"maybe I'll catch up with you\" — \"I hope you overtake me!\" — a parent's answer",
       "✓"
      ],
      "occ": [
@@ -3045,7 +3033,7 @@
       "Erasm. Coll.",
       "Fōrm., Alia, I 18",
       "Voluptātēs commendat rārior ūsus.",
-      "\"pleasures are sweeter for being rare\" (Juv. XI 208) — one sweet, not five (ūnus fōns)",
+      "\"pleasures are sweeter for being rare\" (Juv. XI 208) — one sweet, not five",
       ""
      ],
      "occ": [
@@ -3061,7 +3049,7 @@
       "Erasm. Coll.",
       "Fōrm., Alia, I 19",
       "Ēmoriar, nī loquor ex animō. … Loquor id, quod sentiō. … Sēriō loquor. Ex animō loquor.",
-      "\"cross my heart, I mean it\"; \"I'm saying what I think\"; \"I'm serious\" (ūnus fōns)",
+      "\"cross my heart, I mean it\"; \"I'm saying what I think\"; \"I'm serious\"",
       "✓"
      ],
      "occ": [
@@ -3076,7 +3064,7 @@
       "Erasm. Coll.",
       "Fōrm., Cūr nōn vīsis?, I 19",
       "Quid causae est, quod tam diū nōs nōn invīserīs?",
-      "\"why haven't you come to see us for so long?\" (ūnus fōns)",
+      "\"why haven't you come to see us for so long?\"",
       "✓"
      ],
      "occ": [
@@ -3092,7 +3080,7 @@
       "Erasm. Coll.",
       "Fōrm., Cūr nōn vīsis?, I 19",
       "Nōn licuit per occupātiōnēs. … Nōn dēfuit voluntās, sed vetuit necessitās. … Nōn licuit per tempestātem.",
-      "excuses: \"I was too busy\"; \"it wasn't that I didn't want to — I couldn't\"; \"the weather wouldn't let me\" (ūnus fōns)",
+      "excuses: \"I was too busy\"; \"it wasn't that I didn't want to — I couldn't\"; \"the weather wouldn't let me\"",
       "✓"
      ],
      "occ": [
@@ -3108,7 +3096,7 @@
       "Erasm. Coll.",
       "Fōrm., Mandandī et pollicendī, I 20",
       "Sī mē amās, causam hanc tractābis dīligenter.",
-      "\"if you love me, you'll do this carefully\" — Cicero's *sī mē amās*, \"please\" (ūnus fōns)",
+      "\"if you love me, you'll do this carefully\" — Cicero's *sī mē amās*, \"please\"",
       "✓"
      ],
      "occ": [
@@ -3124,7 +3112,7 @@
       "Erasm. Coll.",
       "Fōrm., Mandandī et pollicendī, I 20",
       "Dēsine; ego tibi hoc effectum reddam, et quidem propediem. … Tū quiētus estō, in mē recipiō prōvinciam omnem.",
-      "\"say no more; I'll get it done for you, and soon\"; \"don't worry; I'll take the whole job on myself\" (ūnus fōns)",
+      "\"say no more; I'll get it done for you, and soon\"; \"don't worry; I'll take the whole job on myself\"",
       "✓"
      ],
      "occ": [
@@ -3140,7 +3128,7 @@
       "Erasm. Coll.",
       "Fōrm., Successus, I 21",
       "Rēs omnis cecidit ex sententiā. … Plūs impetrāvī, quam fuissem ausus optāre.",
-      "\"it all turned out just as we wanted\"; \"I got more than I'd have dared to wish for\" (ūnus fōns)",
+      "\"it all turned out just as we wanted\"; \"I got more than I'd have dared to wish for\"",
       "✓"
      ],
      "occ": [
@@ -3156,7 +3144,7 @@
       "Erasm. Coll.",
       "Fōrm., Grātiārum āctiō, I 21",
       "Equidem et grātiam habeō, et habitūrus sum, quoad vīvam, maximam.",
-      "\"I'm very grateful, and I always will be, as long as I live\" (ūnus fōns)",
+      "\"I'm very grateful, and I always will be, as long as I live\"",
       "✓"
      ],
      "occ": [
@@ -3172,7 +3160,7 @@
       "Erasm. Coll.",
       "Fōrm., Grātiārum āctiō, I 22",
       "Aufer mihi ista. … Mihi quidem abundē relātam grātiam arbitror, sī grātum est, quod fēcī sēdulō. … Nōn est, cūr mihi grātiās agās",
-      "the answer to thanks: \"oh, stop it\" / \"don't mention it\"; \"I'm more than repaid if you liked what I did\"; \"there's no need to thank me\" (ūnus fōns)",
+      "the answer to thanks: \"oh, stop it\" / \"don't mention it\"; \"I'm more than repaid if you liked what I did\"; \"there's no need to thank me\"",
       "✓"
      ],
      "occ": [
@@ -3187,7 +3175,7 @@
       "Erasm. Coll.",
       "Fōrm., Grātiārum āctiō, I 22",
       "Sibi benefacit, quī benefacit amīcō.",
-      "\"who does good to a friend does good to himself\" (ūnus fōns)",
+      "\"who does good to a friend does good to himself\"",
       "✓"
      ],
      "occ": [
@@ -3203,7 +3191,7 @@
       "Erasm. Coll.",
       "Fōrm., Alia, I 29",
       "Minimē rīdeō: id, quod rēs est, dīcō.",
-      "\"I'm not laughing: I'm telling you how it is\" (ūnus fōns)",
+      "\"I'm not laughing: I'm telling you how it is\"",
       "✓"
      ],
      "occ": [
@@ -3218,7 +3206,7 @@
       "Erasm. Coll.",
       "Fōrm., Nova rogandī, I 58–59",
       "Nihilne novārum rērum adfertur ē patriā? … Num quid novī? … Ecquid novārum rērum apportās? — Novī quidem permultum, et nihil vērī. … Nihil adfertur novī.",
-      "\"any news from home? anything new? what news have you brought?\"; \"plenty of news, and none of it true\"; \"no news\" (ūnus fōns)",
+      "\"any news from home? anything new? what news have you brought?\"; \"plenty of news, and none of it true\"; \"no news\"",
       "✓"
      ],
      "occ": [
@@ -3234,7 +3222,7 @@
       "Erasm. Coll.",
       "Fōrm., Respōnsiō, I 59",
       "Sī vāna tē capiunt, adferō tōta plaustra mendāciōrum.",
-      "\"if you like idle tales, I've brought whole cartloads of lies\" — the storyteller's opening (ūnus fōns)",
+      "\"if you like idle tales, I've brought whole cartloads of lies\" — the storyteller's opening",
       "✓"
      ],
      "occ": [
@@ -3250,7 +3238,7 @@
       "Erasm. Coll.",
       "Fōrm., Respōnsiō, I 59",
       "Exonerā tē quam prīmum, nē succumbās tantō onerī.",
-      "\"unload it all at once before you sink under the weight\" — \"go on, tell me\" (ūnus fōns)",
+      "\"unload it all at once before you sink under the weight\" — \"go on, tell me\"",
       "✓"
      ],
      "occ": [
@@ -3266,7 +3254,7 @@
       "Erasm. Coll.",
       "Fōrm., Crēdō, I 59–60",
       "Facile crēdō. Haud difficile crēditū est. … Crēdō tibi vel injūrātō. Vērī simile dīcis.",
-      "\"I can well believe it\"; \"I believe you without your swearing it; that sounds likely\" (ūnus fōns)",
+      "\"I can well believe it\"; \"I believe you without your swearing it; that sounds likely\"",
       "✓"
      ],
      "occ": [
@@ -3281,7 +3269,7 @@
       "Erasm. Coll.",
       "Fōrm., Nova omnia, I 61",
       "Nihil nōn novum. Mūtāta omnia. … Vidēbar mihi in alium venīre mundum.",
-      "after a long time away: \"everything's new, everything's changed\"; \"I felt I'd come into another world\" (ūnus fōns)",
+      "after a long time away: \"everything's new, everything's changed\"; \"I felt I'd come into another world\"",
       "✓"
      ],
      "occ": [
@@ -3463,7 +3451,7 @@
       "Erasm. Coll.",
       "Fōrm., Percontandī dē valētūdine, I 11",
       "Pedes advenīs, an equō? — Partim pedestrī itinere, partim vehiculō, partim equō, partim nāvigiō.",
-      "\"did you come on foot or on horseback?\" — \"partly on foot, partly by coach, partly riding, partly by ship\"; for car, plane, and bus see Notae (ūnus fōns)",
+      "\"did you come on foot or on horseback?\" — \"partly on foot, partly by coach, partly riding, partly by ship\"; for car, plane, and bus see Notae",
       "✓"
      ],
      "occ": [
@@ -3478,7 +3466,7 @@
       "Erasm. Coll.",
       "Fōrm., Percontandī dē valētūdine, I 12",
       "Quō nunc hinc abīs? — Rēctā domum, salūtātūrus penātēs jam diū nōn vīsōs. — Precor, ut illīc offendās omnia laeta.",
-      "\"where are you off to now?\" — \"straight home, to greet the household gods I haven't seen for so long\"; \"I hope you find everything well at home\" (ūnus fōns)",
+      "\"where are you off to now?\" — \"straight home, to greet the household gods I haven't seen for so long\"; \"I hope you find everything well at home\"",
       "✓"
      ],
      "occ": [
@@ -3494,7 +3482,7 @@
       "Erasm. Coll.",
       "Fōrm., Percontandī dē valētūdine, I 12",
       "Nihil interim exstitit novī domī nostrae? — Nihil, nisi quod reperiēs auctam familiam. Nam tua Catulla peperit tibi catulum absentī. Tua gallīna peperit tibi ōvum. — Bene nūntiās. Grāta nūntiās.",
-      "\"anything new at home while I was away?\" — \"only that the family's bigger: your Catulla had a puppy while you were gone, and your hen has laid you an egg\"; \"good news!\" (ūnus fōns)",
+      "\"anything new at home while I was away?\" — \"only that the family's bigger: your Catulla had a puppy while you were gone, and your hen has laid you an egg\"; \"good news!\"",
       "✓"
      ],
      "occ": [
@@ -3510,7 +3498,7 @@
       "Erasm. Coll.",
       "Fōrm., Percontandī dē valētūdine, I 12",
       "Redīstī nōbīs obēsior solitō. Redīstī prōcērior. — At equidem māllem prūdentior, aut doctior.",
-      "\"you've come back plumper than before — and taller!\" — \"I'd rather have come back wiser, or cleverer\" (ūnus fōns)",
+      "\"you've come back plumper than before — and taller!\" — \"I'd rather have come back wiser, or cleverer\"",
       "✓"
      ],
      "occ": [
@@ -3526,7 +3514,7 @@
       "Erasm. Coll.",
       "Fōrm., Alia, I 29",
       "Hoc quoque commoditātis adferet utrīque nostrum sua peregrīnātiō, quod dulcior erit posthāc domus.",
-      "\"our travels will do us both this good too: home will be sweeter afterwards\" — coming home from a long trip (ūnus fōns)",
+      "\"our travels will do us both this good too: home will be sweeter afterwards\" — coming home from a long trip",
       ""
      ],
      "occ": [
@@ -3574,7 +3562,7 @@
       "Erasm. Coll.",
       "Herīlia, I 34",
       "Etiam hīc stās, cessātor? Jam redīsse oportuit.",
-      "\"still standing there, slowcoach? you should be back already\" (Coll. Lat.: *rediisse*)",
+      "\"still standing there, slowcoach? you should be back already\" (Colloquia Latina: *rediisse*)",
       "✓"
      ],
      "occ": [
@@ -3622,7 +3610,7 @@
       "Erasm. Coll.",
       "Herīlia, I 35",
       "Quam macilentī sunt equī, quamque strigōsī! Quotiēs abstergēs aut pectis illōs in annō? — Immō cotīdiē. — Nīmīrum rēs ipsa loquitur.",
-      "\"how thin the horses are, how scrawny!\"; \"how often a year do you rub them down or comb them?\" — \"every day!\" — \"yes, it shows\" (*rēs ipsa loquitur*, Cic. *Mil.* 53) (ūnus fōns)",
+      "\"how thin the horses are, how scrawny!\"; \"how often a year do you rub them down or comb them?\" — \"every day!\" — \"yes, it shows\" (*rēs ipsa loquitur*, Cic. *Mil.* 53)",
       "✓"
      ],
      "occ": [
@@ -3652,7 +3640,7 @@
       "Erasm. Coll.",
       "Dīversōria, I 202",
       "Mihi vidēbar domī esse, nōn peregrē.",
-      "at a friendly inn: \"I felt at home, not abroad\" (ūnus fōns)",
+      "at a friendly inn: \"I felt at home, not abroad\"",
       "✓"
      ],
      "occ": [
@@ -3668,7 +3656,7 @@
       "Erasm. Coll.",
       "Dīversōria, I 203",
       "Abeuntēs complectuntur, tantōque affectū dīmittunt, ac sī frātrēs essent omnēs",
-      "\"when you leave they hug you and see you off as warmly as if you were all their brothers\" (ūnus fōns)",
+      "\"when you leave they hug you and see you off as warmly as if you were all their brothers\"",
       "✓"
      ],
      "occ": [
@@ -3684,7 +3672,7 @@
       "Erasm. Coll.",
       "Dīversōria, I 204",
       "In hypocaustō exuis ocreās; induis calceum; mūtās, sī volēs, indūsium; vestēs pluviā madidās suspendis juxtā hypocaustum; ipse tē admovēs, ut siccēris.",
-      "coming in from the rain: \"in the warm room you take off your boots and put on shoes, change your shirt if you like, hang your wet clothes by the stove, and sit close to dry off\" (*hypocaustum* \"heated room, stove\" (nōn class. in this sense: L&S \"a bathing-room heated from below\"); *indūsium* \"shirt\", classically a woman's undergarment) (ūnus fōns)",
+      "coming in from the rain: \"in the warm room you take off your boots and put on shoes, change your shirt if you like, hang your wet clothes by the stove, and sit close to dry off\" (*hypocaustum* \"heated room, stove\" (nōn class. in this sense: L&S \"a bathing-room heated from below\"); *indūsium* \"shirt\", classically a woman's undergarment)",
       "✓"
      ],
      "occ": [
@@ -3700,7 +3688,7 @@
       "Erasm. Coll.",
       "Dīversōria, I 208",
       "Tum suus cuique nīdus ostenditur",
-      "\"then each is shown his own little nest\" — bedtime at an inn or at the grandparents' (ūnus fōns)",
+      "\"then each is shown his own little nest\" — bedtime at an inn or at the grandparents'",
       "✓"
      ],
      "occ": [
@@ -3716,7 +3704,7 @@
       "Erasm. Coll.",
       "Hippoplanus, I 297",
       "Mīrā alacritāte gestiēbat equus in ēgressū: dīxissēs ferōculum esse: nam erat obēsulus et pulchellus.",
-      "the horse at the start: \"it pranced off so eagerly you'd have called it fiery: it was plump and pretty\" (and then it tired after a mile) (*ferōculus, obēsulus* (vōx recentior): diminutives not in L&S) (ūnus fōns)",
+      "the horse at the start: \"it pranced off so eagerly you'd have called it fiery: it was plump and pretty\" (and then it tired after a mile) (*ferōculus, obēsulus* (vōx recentior): diminutives not in L&S)",
       "✓"
      ],
      "occ": [
@@ -3756,7 +3744,7 @@
       "Erasm. Coll.",
       "Fōrm., Alia, I 16",
       "Sed jamne peperit uxor? — Jamdūdum, et quidem gemellōs. — Quid ego audiō?",
-      "news of a baby: \"has your wife had the baby?\" — \"long since — twins!\" — \"what's that I hear?\" (ūnus fōns)",
+      "news of a baby: \"has your wife had the baby?\" — \"long since — twins!\" — \"what's that I hear?\"",
       ""
      ],
      "occ": [
@@ -3873,7 +3861,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 48",
       "Ā cēnā suāvibus fābulīs mēmet oblectō: mox prosperam noctem precātus parentibus ac familiae, mātūrē mē cōnferō ad nīdum.",
-      "\"after supper I enjoy some nice stories; then I wish my parents and the household good night and take myself off early to my nest\" (ūnus fōns)",
+      "\"after supper I enjoy some nice stories; then I wish my parents and the household good night and take myself off early to my nest\"",
       "✓"
      ],
      "occ": [
@@ -3888,7 +3876,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 48",
       "Illīc flexīs ante lectum genibus, mēcum, ut dīxī, reputō, quibus studiīs is diēs perāctus sit.",
-      "\"there, kneeling by the bed, I think over how the day was spent\" — the bedtime look back at the day (ūnus fōns)",
+      "\"there, kneeling by the bed, I think over how the day was spent\" — the bedtime look back at the day",
       "✓"
      ],
      "occ": [
@@ -3904,7 +3892,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 48",
       "Sī quid est graviōris admissī, Chrīstī clēmentiam implōrō, ut ignōscat, polliceorque meliōra: sī nihil est, agō grātiās illīus beneficentiae, quod mē servārit ab omnī vitiō.",
-      "bedtime prayer: \"if I've done something bad, I ask Christ to forgive me and promise to do better; if not, I thank him for keeping me from all harm\" (ūnus fōns)",
+      "bedtime prayer: \"if I've done something bad, I ask Christ to forgive me and promise to do better; if not, I thank him for keeping me from all harm\"",
       "✓"
      ],
      "occ": [
@@ -3920,7 +3908,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 48",
       "Deinde mē tōtum illī tōtō pectore commendō, ut mē prōtegat ab īnsidiīs malī geniī … Hīs factīs, lectum ingressus, … mē compōnō ad somnum.",
-      "\"then I commend myself wholly to him, with all my heart, to guard me from the snares of the evil one\"; \"that done, I get into bed and settle down to sleep\" (ūnus fōns)",
+      "\"then I commend myself wholly to him, with all my heart, to guard me from the snares of the evil one\"; \"that done, I get into bed and settle down to sleep\"",
       "✓"
      ],
      "occ": [
@@ -3936,7 +3924,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 48",
       "Quō pactō tē compōnis? — Nec prōnus cubō, nec supīnus, sed prīmum laterī dextrō innītēns … dormiō suāviter, dōnec aut expergīscar ipse, aut excitor.",
-      "\"how do you lie?\" — \"not on my front or my back, but on my right side first\"; \"I sleep sweetly till I wake up or someone wakes me\" (ūnus fōns)",
+      "\"how do you lie?\" — \"not on my front or my back, but on my right side first\"; \"I sleep sweetly till I wake up or someone wakes me\"",
       "✓"
      ],
      "occ": [
@@ -3951,7 +3939,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 48",
       "Sānctulus es, quī ista possīs. — Immō stultulus es, quī ista dīcās.",
-      "\"you're a little saint, to manage all that\" — \"and you're a little silly, to say so\" (*sānctulus, stultulus* (vōx recentior): Erasmus' diminutives) (ūnus fōns)",
+      "\"you're a little saint, to manage all that\" — \"and you're a little silly, to say so\" (*sānctulus, stultulus* (vōx recentior): Erasmus' diminutives)",
       "✓"
      ],
      "occ": [
@@ -3967,7 +3955,7 @@
       "Erasm. Coll.",
       "Pietās puerīlis, I 48",
       "Laudō īnstitūtum, sī queam assequī. — Velīs tantummodo.",
-      "\"I like the plan, if only I could keep it up\" — \"you've only to want to\" (ūnus fōns)",
+      "\"I like the plan, if only I could keep it up\" — \"you've only to want to\"",
       "✓"
      ],
      "occ": [
@@ -3983,7 +3971,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 93",
       "Agāmus grātiās benignitātī dīvīnae, deinde paulisper deambulātūrī. — Pulchrē dīcis. Nihil enim hōc vespertīnō caelō amoenius, nihil salūbrius.",
-      "after supper: \"let's give thanks to God's kindness, and then go for a little walk\"; \"well said: nothing's lovelier or healthier than this evening air\" (1519: *Agāmus Deō grātiās immortālī*)",
+      "after supper: \"let's give thanks to God's kindness, and then go for a little walk\"; \"well said: nothing's lovelier or healthier than this evening air\" (the 1519 edition: *Agāmus Deō grātiās immortālī*)",
       "✓"
      ],
      "occ": [
@@ -3999,7 +3987,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 93",
       "Jubēsne agī grātiās? — Age.",
-      "\"shall we say grace?\" — \"go ahead\" (ūnus fōns)",
+      "\"shall we say grace?\" — \"go ahead\"",
       "✓"
      ],
      "occ": [
@@ -4015,7 +4003,7 @@
       "Erasm. Coll.",
       "Convīvium profānum, I 93",
       "Grātiās agimus tibi, pater caelestis, quī tuā ineffābilī potentiā condidistī omnia, tuā īnscrūtābilī sapientiā gubernās ūniversa, tuā inexhaustā bonitāte cūncta pāscis ac vegetās: largīre fīliīs tuīs, ut aliquandō tēcum bibant in rēgnō tuō nectar illud immortālitātis, quod prōmīsistī ac praeparāstī vērē dīligentibus tē, per Jēsum Chrīstum. Āmēn.",
-      "grace after meals: \"we thank you, heavenly Father, who made all things by your power … grant your children to drink one day with you in your kingdom that nectar of immortality …\"; *īnscrūtābilis* is Church Latin (Aug., Hil.) and *vegetō* post-classical (nōn class.) (ūnus fōns)",
+      "grace after meals: \"we thank you, heavenly Father, who made all things by your power … grant your children to drink one day with you in your kingdom that nectar of immortality …\"; *īnscrūtābilis* is Church Latin (Aug., Hil.) and *vegetō* post-classical (nōn class.)",
       "✓"
      ],
      "occ": [
@@ -4045,7 +4033,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Prīmum discenda"
+   "text": "Prīmum discenda — what to learn first"
   },
   {
    "type": "prose",
@@ -4054,11 +4042,11 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Notae"
+   "text": "Notae — notes"
   },
   {
    "type": "prose",
-   "md": "- **The edition and its gaps.** The 1829 Leipzig text prints the opening *Fōrmulae* in the shorter arrangement of the early editions: it has no *Auspicantī quippiam*, *Convīvīs*, or *Sternūtantī*, and those rows come from the Latin Library and LingQ transcriptions of the later, fuller text. The Google scan lacks vol. I pp. 26–27 (in the pilgrims' dialogue of the *Fōrmulae*), 66 (invitations), and 98–99 (*Brevis dē cōpiā praeceptiō*), and p. 46 is blank: that page is the middle of the boy's day in *Pietās puerīlis* (washing, dressing, breakfast, the walk to school), so none of it is here. Vol. I p. 31 is too badly OCR'd to use. LB I columns and ASD I-3 pages could not be checked.\n- **Readings settled by the check.** These were settled by comparing every word with the scan and the second texts: *Sī vāna tē capiunt* (not *Sī vacat*), *Crās ergō* and *nē nōn licuerit* (both also 1519), *quō comite veniēs*, *Sellam igitur ūnā cum pulvīnō* (1519 *vna cum*), *mī hūmānissime Chrīstiāne* (also 1519), *mē nūntiō* (also LingQ), *Munditiēs mihi semper placuit*, *Dēcumbite*, *quī vir siēs*, *absque technīs ac dolō malō* and *Dīcēs tibi rem esse …*, *manus nōndum attigit pūnctum*, *ut apparēs mihi pennam*, *cēpe* and *abstergēs* (colloquialatina).\n- **Cut or dropped where the scan cannot be read.** Cut with \"…\": the hours in *Dīlūculum* (*jam praeterierat …*; the boy who rises *inter quārtam et …*), the first word of *… tibi multam fēlīcitātem*, the clause after *Absit omnis līvor* (*exulat* or *exulet*), and the middle of the boy's prayer (*ab obscēnīs somniīs* and the sign of the cross at bedtime). Dropped: Philypnus' answer *tibi quidem nōn eram, sed mihi tum eram maximē*, *Altum dormiēbam*, *Somnium (mihi) narrās*, *Scītē tū quidem pingis, sed charta tua …*, and the table blessing *Quicquid appositum est …* (1829 seems to end *pāscit omnia*, 1519 has *pāscit ūniversa*).\n- **One doubtful reading kept.** In the grace after meals (*Convīvium profānum*, I 93) the scan reads *lerum diluat* where the sense needs *tēcum bibant*; the Greek version printed after it has *μετὰ σοῦ* \"with you\", so *tēcum bibant* is printed, but those two words are reconstructed.\n- **Differences between the texts.** 1829 against 1519: *Lavā tū prior* (1519 *Laua prior*), *Proinde agitō* (1519 *Perinde*), *Valē in crāstinum et tū, mī Petre* (1519 *mī Augustīne*), *Sed numquid mē aliud vīs?* (1519 *nunquid aliud me vis?*). The 1519 text lacks the jug-and-towel order, *Munditiēs …*, *Nōn vulturem …*, and *Absit omnis līvor …*; rows that rest on such 1829 additions are marked (ūnus fōns). 1829 against colloquialatina: *ē nīdō / ā nīdō*, *soleās / calceōs*, *redīsse / rediisse*, all noted in the rows.\n- **Left out on purpose.** The satirical and anticlerical colloquies (*Abbātis et ērudītae*, *Adolēscentis et scortī*, *Senātulus*, *Peregrīnātiō religiōnis ergō*, *Ichthyophagia*, *Funus*, and the like), the pilgrims of *Alia in congressū* apart from the greeting, *Mīlitāria*, and *Mīlitis cōnfessiō*; the master's insults and threats in *Herīlia* (*furcifer*, *fūste somnum istum excutiam*, *vapulābis*); the boys' fear of the flogging master in *Euntēs in lūdum* (*āctum est dē pelle meā*, *nātibus*); the passages in *Pietās puerīlis* on confession, Mass, and monastic vocations; the wine-tasting and the Lenten debate of *Convīvium profānum*; and the crude lines (*in ructū crepitūve ventris*, *immingitō*, what empty letters are good for). *Ichthyophagia*, *Amīcitia* (animal lore), and *Puerpera* also have good material but are not represented here.\n- **Non-classical words** (flagged in the rows): *pila palmāria*, *hōrologium* with a *manus*, *hypocaustum* \"stove\", *indūsium* \"shirt\", *penna* \"quill\", *gladiolus scrīptōrius*, *campāna* \"bell\" (class. *tintinnābulum*), *gesticulōsus*, *sānctulus, stultulus, obēsulus, ferōculus*, *reprecor*, *vegetō*, *īnscrūtābilis*, *cōnsecrāre cēnam* and *cōnsecrātiō* \"grace\". Erasmus' *vehiculum, equus, nāvigium* cover coach, horse, and ship; for car, plane, and bus a modern coinage is needed.\n- **Other copies**, not consulted here, against which the (ūnus fōns) rows could be checked: la.wikisource (proofread pages of the djvu *Erasmi Colloquia Familiaria Et Encomium Moriae*), IntraText (LAT0674), ASD I-3 (open access on OAPEN), the archive.org full texts of the 1829 and 1888 Leipzig printings and of John Clarke's *Erasmi Colloquia selecta* (Worcester, Mass., 1801), alcuinus.net and via-neolatina.fr, and colloquialatina.org's pages other than *Herīlia*. In EEBO-TCP, A00325 is the only Latin printing of the *Colloquia* (the other Erasmus items are English translations, and the *Colloquia familiaria* in James Shirley's *Eisagōgē*, 1636, are Shirley's own)."
+   "md": "- **Left out on purpose.** The satirical colloquies and those against the clergy, the master’s insults and threats in *Herīlia*, the boys’ fear of the flogging master in *Euntēs in lūdum litterārium*, the passages of *Pietās puerīlis* on confession and Mass, and the crude lines.\n- **One doubtful reading.** In the grace after meals (*Convīvium profānum*, I 93) the words *tēcum bibant* cannot be read with certainty in the edition; they are supplied from the Greek version printed after it, which has *μετὰ σοῦ*, “with you”.\n- **Words that are not classical** (marked in the notes): *pila palmāria* “hand-tennis”, *hōrologium* for a clock with a hand, *hypocaustum* “stove”, *indūsium* “shirt”, *penna* “quill pen”, *gladiolus scrīptōrius* “penknife”, *campāna* “bell” (classical *tintinnābulum*), some diminutives of his own (*sānctulus, stultulus, obēsulus, ferōculus*), and *cōnsecrāre cēnam* “to say grace”. Erasmus’ *vehiculum, equus, nāvigium* cover coach, horse, and ship; for car, plane, and bus a modern word is needed."
   }
  ]
 }

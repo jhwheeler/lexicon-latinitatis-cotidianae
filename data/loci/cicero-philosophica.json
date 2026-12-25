@@ -1,29 +1,17 @@
 {
  "slug": "cicero-philosophica",
- "title": "Locī ex Cicerōnis philosophicīs — Catō major, Laelius, Dē officiīs, Tusculānae, Dē fīnibus",
+ "title": "Dē senectūte, Dē amīcitiā, Dē officiīs, Tusculānae disputātiōnēs, Dē fīnibus — on old age, friendship, duties, and the good life",
  "rows": 270,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, or quoted and alluded to in telling a story. Cited as \"(Sen. 24)\", \"(Amic. 64)\" — section; \"(Off. I 22)\", \"(Tusc. V 97)\", \"(Fin. V 42)\" — book, section."
-  },
-  {
-   "type": "prose",
-   "md": "**Why the dialogues are good for conversation.** The philosophical works are staged conversations, and Cicero sets them in houses and gardens: old Cato talking to two young men at home (*Catō major*), Laelius on the garden seat with his sons-in-law (*Laelius*), friends strolling through the Academy in the afternoon (*Dē fīnibus* V), a holiday at the villa (*Tusculānae*). So they are full of the things people say aloud: proverbs (*parēs cum paribus facillimē congregantur*; *multōs modiōs salis simul edendōs esse*; *ācta agimus*), short exclamations (*dī meliōra!*), anecdotes in the first person (*redeuntem ā cēnā senem saepe vidēbam puer*), and a ready store of one-line *sententiae* (*amīcus certus in rē incertā cernitur*; *nōn nōbīs sōlum nātī sumus*; *patria est, ubicumque est bene*). *Dē officiīs* is a father writing to his son and ends *habēs ā patre mūnus, Mārce fīlī*. It also has the small duties of the household: take turns in conversation (I 134), stop a game at the right moment (I 135), don't dawdle or rush in the street (I 131), return a loan with something extra (I 48), let anyone draw water and take a light from your fire (I 52). *Dē fīnibus* V has the best surviving Roman description of small children. They try to stand, want to know everyone's name, can't keep still, are carried away by a parade, cry when they lose, and long to be praised (V 42, 48, 55, 61). Few classical texts are as useful to someone bringing up a small child."
-  },
-  {
-   "type": "prose",
-   "md": "**Why they are good for a storyteller.** For stories told in the register of Cicero, Pliny, or Livy, these works offer three things. First, the anecdote told as a single period: Canius and the fishermen of Syracuse (Off. III 58–59), Archimedes' tomb found in the brambles (Tusc. V 64–65), Damocles and the sword (Tusc. V 61–62), the old man given a seat by the Spartans (Sen. 63). Second, the *sententia* that rounds off an episode (*tanta vīs admonitiōnis inest in locīs*; *quācumque enim ingredimur, in aliquā historiā vestīgium pōnimus*). Third, the seasons read as the ages of life (Sen. 70–71: spring is youth; ripe apples fall of themselves). *Catō major* is central to this collection. Its speaker is eighty-four, talks about gardening, memory, guests, and the pleasures of old age, and names Masinissa, still bareheaded in the rain at ninety (Sen. 34). It is the natural voice for writing about old age."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every phrase was checked by script, not from memory, against the Latin Library text via the CLTK mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/senectute.txt, amic.txt, off1–3.txt, tusc1–5.txt, fin1–5.txt). The script stripped macrons, normalised *u/v* and *i/j*, treated assimilation spellings as identical (*adf-/aff-*, *inm-/imm-*, *conl-/coll-*, *exs-/ex-*, *quum/cum*, *quicq-/quidq-*), and searched each stretch between ellipses in the cited book. One line from *Dē nātūrā deōrum* (ND I 97, Ennius on the ape) was checked against the Latin Library text, nd1.txt. Section numbers come from the Perseus TEI texts (canonical-latinLit phi0474.phi048, 049, 051, 052, 055), with the Latin Library's section markers as a cross-check. Where the two readings differ, the Latin Library reading is printed and a real difference is noted in the row. Misprints of the Latin Library copy (*perduxise*, *coviviis*, *voluptatam*, *accurisse*, *0 vitae*, *lnmissi*) are corrected or left out. The Latin Library lacks the verse *ō domus antīqua* at Off. I 139, so it is not quoted. Macrons are spelling: full, with hidden quantities per Lewis & Short and Bennett. Examples: *āctus, lēctus, rēctus, frūctus, jūnctus, tāctus, cōnsul, īnfāns, quīntus, quārtus, pūrgō*; *-ēscō* inchoatives (*senēscō, adulēscēns, crēscō, quiēscō*); perfect subjunctive *-erīs* is kept distinct from future perfect *-eris*. *magnus, maximus, firmus* are unmarked as in Lewis; *penus, penārius* have a short *e* as in L&S; *pōtiō* has a long *ō*. ✓ in the Parvulīs column = natural to say to or with a small child. Three rows come from outside these five works, since there is no collection for Cicero's rhetorical works or speeches: *dē Ōr.* II 22 (two rows, in the *Dē officiīs* II table beside Scipio's leisure, Off. III 1) and *Mur.* 13 (in the *convīvium* table), checked word for word against the Latin Library texts (*dē Ōrātōre* II, *prō Mūrēnā*)."
+   "md": "Many of Cicero’s philosophical works are staged as conversations in houses and gardens, so they are full of things that people say aloud: proverbs, short stories, advice on manners, and a famous description of small children. The lines come from his books on old age, friendship, and duties, from the *Tusculan Disputations*, and from *On Ends*, with a few from other works. They follow a public digital text; every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*. A note that names another text in brackets gives its wording where it differs."
   },
   {
    "type": "heading",
    "level": 2,
-   "text": "Catō major dē senectūte I — onus et levāmen (§§ 2–38)"
+   "text": "Catō major dē senectūte I — onus et levāmen — on old age: its burden and what lightens it (§§ 2–38)"
   },
   {
    "type": "loci",
@@ -808,7 +796,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Catō major dē senectūte II — convīvium, hortus, auctōritās (§§ 44–66)"
+   "text": "Catō major dē senectūte II — convīvium, hortus, auctōritās — on old age: dinner parties, the garden, and respect (§§ 44–66)"
   },
   {
    "type": "loci",
@@ -1394,7 +1382,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Catō major dē senectūte III — tempora annī et vītae (§§ 67–85)"
+   "text": "Catō major dē senectūte III — tempora annī et vītae — on old age: the seasons of the year and of life (§§ 67–85)"
   },
   {
    "type": "loci",
@@ -1701,7 +1689,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Laelius dē amīcitiā"
+   "text": "Laelius dē amīcitiā — on friendship"
   },
   {
    "type": "loci",
@@ -2353,7 +2341,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Dē officiīs I — domus, parentēs, līberī"
+   "text": "Dē officiīs I — domus, parentēs, līberī — on duties: home, parents, and children"
   },
   {
    "type": "loci",
@@ -2803,7 +2791,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Dē officiīs II — officia minōra: sermō, jocus, gressus, vīcīnī"
+   "text": "Dē officiīs II — officia minōra: sermō, jocus, gressus, vīcīnī — on duties: talk, jokes, walking, and neighbours"
   },
   {
    "type": "loci",
@@ -3272,7 +3260,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Dē officiīs III — fābulae: Canius et piscātōrēs, Catō"
+   "text": "Dē officiīs III — fābulae: Canius et piscātōrēs, Catō — on duties: stories of Canius and the fishermen, and of Cato"
   },
   {
    "type": "loci",
@@ -3422,7 +3410,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Tusculānae disputātiōnēs"
+   "text": "Tusculānae disputātiōnēs — the Tusculan Disputations"
   },
   {
    "type": "loci",
@@ -3902,7 +3890,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Dē fīnibus bonōrum et malōrum"
+   "text": "Dē fīnibus bonōrum et malōrum — on the ends of good and evil"
   },
   {
    "type": "loci",
@@ -4317,7 +4305,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Exempla periodī"
+   "text": "Exempla periodī — model sentences"
   },
   {
    "type": "prose",
@@ -4518,7 +4506,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Prīmum discenda"
+   "text": "Prīmum discenda — what to learn first"
   },
   {
    "type": "prose",
@@ -4531,7 +4519,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Dē senectūte"
+   "text": "Dē senectūte — on old age"
   },
   {
    "type": "prose",
@@ -4544,7 +4532,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Ad narrātōrem"
+   "text": "Ad narrātōrem — for a storyteller"
   },
   {
    "type": "prose",

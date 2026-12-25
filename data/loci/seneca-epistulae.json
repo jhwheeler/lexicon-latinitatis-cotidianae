@@ -1,20 +1,12 @@
 {
  "slug": "seneca-epistulae",
- "title": "Locī ex Senecae Epistulīs mōrālibus ad Lūcīlium",
+ "title": "Epistulae mōrālēs ad Lūcīlium — letters on living well",
  "rows": 210,
  "child": "Parvulīs",
  "blocks": [
   {
    "type": "prose",
-   "md": "Modelled on Ranieri, *The Conversational Latin of Virgil's Eclogues*: lines that can be dropped verbatim into daily spoken Latin, into a story you are telling, or into a diary. Cite as \"(Ep. 56, 1)\" — letter, section."
-  },
-  {
-   "type": "prose",
-   "md": "**Why the Letters are the conversational Seneca.** The 124 letters to Lucilius, written in Seneca's last years, are a correspondence that pretends to be talk, and Seneca says so: *quālis sermō meus esset sī ūnā dēsidērēmus aut ambulārēmus, inlabōrātus et facilis, tālēs esse epistulās meās volō* (Ep. 75, 1). Nearly every letter starts from something that happened that day — a visit to his crumbling country house and the old slave at the door he used to bring toys to (12), the din of the baths under his flat (56), a seasick crossing and a swim ashore (53), a muddy road and a black tunnel (57), a race with a little boy followed by a cold bath and dry bread for lunch (83), arriving late at a house where nothing is ready and the baker has no bread (123), the December holidays (18), dried figs and a mattress on the floor on a road trip (87) — and ends with the day's *mercēdula*, one maxim to take away: *ūnum excerpe quod illō diē concoquās* (Ep. 2, 4; cf. *diurnam tibi mercēdulam dēbeō*, 6, 7). The style is the opposite of Cicero's period: short clauses, antithesis, a point at the end (*dūcunt volentem fāta, nōlentem trahunt*; *nōn quia difficilia sunt nōn audēmus, sed quia nōn audēmus difficilia sunt*). That makes the Letters the best quarry for whole sentences a parent can say to a small child, and for a storyteller a voice that moves in one paragraph from a muddy road to the nature of time. They also carry Publilius: Seneca quotes him (8, 8–9; 94, 43; 108, 9–11) and says why such lines suit children — *ideō puerīs et sententiās ēdiscendās damus … quia complectī illās puerīlis animus potest* (33, 7). See the Publilius collection."
-  },
-  {
-   "type": "prose",
-   "md": "**How the text was checked.** Every passage was verified mechanically, not from memory: macrons stripped, *u/v* and *i/j* normalised, punctuation and word-spacing ignored (the Latin Library files for books XIX–XX print *u* for *v* and run words together), and each stretch between ellipses searched in order within the cited letter of the Latin Library text in the CLTK mirror (raw.githubusercontent.com/cltk/lat_text_latin_library/master/sen/seneca.ep1.txt … ep10, ep11-13, ep14-15, ep16, ep17-18, ep19, ep20). All 210 passages were found. **Section numbers** are those of the Perseus TEI text (PerseusDL canonical-latinLit, phi1017.phi015 — Gummere's Loeb divisions), located by the same search, because the Latin Library places some of its bracketed numbers differently or omits them (e.g. *dum differtur vīta trānscurrit* is §3 in the Latin Library, §2 in Perseus; *nihil contemnit ēsuriēns* 119, 4 in the Latin Library, 119, 5 in Perseus). The words printed are the Latin Library's; where Perseus reads differently in substance the variant is noted beside the English; differences of spelling only (*expectō/exspectō, adsuēscō/assuēscō, inp-/imp-, conp-/comp-, hiemps/hiems, faelēs/fēlēs, here/heri*) are not noted, and the Latin Library spelling is kept. Macrons are spelling (hidden quantities per Lewis and Lewis & Short: *dīxit, rēctus, lūx, fōns, cōnsilium, īnfāns, sānctus, frūctus, ūnctus*; *maximus* unmarked as in Lewis); *ēst* \"eats\" (Ep. 47, 2) is marked as the form of *edō*. ✓ in the Parvulīs column = natural to say to or with a small child."
+   "md": "Seneca wrote these 124 letters to his friend Lucilius in the last years of his life, and says that he wants them to sound like his talk when the two are sitting or walking together. Many begin with something that happened that day, such as a noisy bath, a muddy road, or a late arrival, and end with a short saying to take away. The lines follow a public digital text; every long vowel is marked, and *j* and *v* are printed for consonantal *i* and *u*, and the spelling is otherwise that of the text, with sections numbered as in R. M. Gummere’s Loeb edition. A note that names another text in brackets gives its wording where it differs."
   },
   {
    "type": "heading",
@@ -3119,7 +3111,7 @@
      "occ": [
       "sententiae"
      ],
-     "rate": 3
+     "rate": 2
     }
    ]
   },
@@ -3637,7 +3629,7 @@
   {
    "type": "heading",
    "level": 2,
-   "text": "Prīmum discenda"
+   "text": "Prīmum discenda — what to learn first"
   },
   {
    "type": "prose",

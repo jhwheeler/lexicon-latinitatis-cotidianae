@@ -1,0 +1,56 @@
+{
+  "id": "stomach-rumble",
+  "english": "my stomach is rumbling",
+  "pos": "phrase",
+  "also": [
+    "my tummy is rumbling",
+    "my stomach is growling",
+    "rumbling stomach",
+    "growling stomach",
+    "tummy rumble",
+    "stomach rumbles"
+  ],
+  "domain": "corpus",
+  "terms": [
+    {
+      "latin": "Intestīna mihi crepant.",
+      "status": "recommended",
+      "period": "classical",
+      "register": "<span lang=\"la\">vōx cōmica: Plaut.</span>",
+      "gloss": "my stomach is rumbling",
+      "evidence": [
+        "Plaut. Men. 925: <span lang=\"la\">ēn umquam intestīna tibi crepant?</span>"
+      ],
+      "comment": "Literally “my guts are creaking”. <span lang=\"la\">Venter mihi crepat</span> is as good."
+    },
+    {
+      "latin": "murmurō, murmurāre, murmurāvī",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "rumble, of the bowels",
+      "evidence": [
+        "Plaut. Cas. 4.3.6: <span lang=\"la\">intestīna</span> (Lewis &amp; Short)"
+      ],
+      "comment": "As a hungry stomach does."
+    }
+  ],
+  "phrases": [
+    {
+      "latin": "Ubi satur sum, nūlla crepitant; quandō ēsuriō, tum crepant.",
+      "english": "When I’m full they don’t rumble at all; when I’m hungry, then they do.",
+      "source": "Plaut. Men. 926"
+    }
+  ],
+  "related": [
+    "belly",
+    "hum"
+  ],
+  "sources": [
+    "<a href=\"https://logeion.uchicago.edu/crepo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: crepo</a> · <a href=\"https://logeion.uchicago.edu/murmuro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: murmuro</a>"
+  ],
+  "review": {
+    "status": "draft",
+    "date": "2026-12-25",
+    "by": "Claude"
+  }
+}

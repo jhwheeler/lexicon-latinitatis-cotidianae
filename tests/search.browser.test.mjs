@@ -1905,7 +1905,7 @@ test('the round’s layer covers the page; X and Escape close it; a round left o
 
 test('the back of a card: where the answer comes from, the other words, and an example only if it has the answer', async () => {
   await openPractice();
-  await listDeck(['train', 'concern', 'play-dough', 'perhaps', 'bone']);
+  await listDeck(['train', 'concern', 'play-dough', 'perhaps', 'ankle']);
   await startRound();
   const backs = {};
   while (await page.locator('#g-show').isVisible()) {
@@ -1926,7 +1926,7 @@ test('the back of a card: where the answer comes from, the other words, and an e
   assert.deepEqual([backs['play-dough'].star, backs.train.star], [true, false]);
   // The record's other words.
   assert.equal(backs.train.also, 'Also: trāmen ferriviārium, hamaxostichus, trāmen commūne');
-  assert.equal(backs.bone.also, null);
+  assert.equal(backs.ankle.also, null);
   // The example has the answer in it, or there is none.
   assert.match(backs.train.example, /[Tt]rām(en|ine)/);
   assert.equal(backs.perhaps.example, 'Fortasse.');

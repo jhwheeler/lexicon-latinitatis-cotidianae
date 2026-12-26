@@ -1439,7 +1439,9 @@ class BuildTests(unittest.TestCase):
         others = [builder.term_head(t['latin']) for t in builder.ordered_terms(record)[1:] if t['status'] != 'avoid']
         self.assertEqual(cards['perhaps']['a'], others[:3])
         self.assertTrue(all(len(card.get('a', [])) <= 3 for card in data['cards']))
-        self.assertNotIn('a', cards['bone'])
+        alone = next(path.stem for path in sorted((self.root / 'data/concepts').glob('*.json'))
+                     if len(json.loads(path.read_text(encoding='utf-8'))['terms']) == 1)
+        self.assertNotIn('a', cards[alone])                # a record with one word (any: a word is often added to one)
         # An example is on a card only if it contains the card's answer, in any of its forms.
         self.assertEqual([example[0] for example in cards['perhaps']['q']], ['Fortasse.', 'Fortasse pluet; paenulam indue.'])
         self.assertNotIn('q', cards['concern'])            # cūra: its record's examples are of its other words

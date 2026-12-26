@@ -26,6 +26,27 @@
       "evidence": [
         "Varr. R. R. 2.7.4 (Lewis &amp; Short)"
       ]
+    },
+    {
+      "latin": "caballus, caballī m.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a nag, a workhorse",
+      "evidence": [
+        "Hor. Ep. 1.7.88 (Lewis &amp; Short)"
+      ],
+      "comment": "The everyday word from which <span lang=\"la\">cavallo</span>, <span lang=\"la\">cheval</span>, and <span lang=\"la\">caballo</span> come."
+    },
+    {
+      "latin": "equīnus, equīna, equīnum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "of a horse (adjective)",
+      "evidence": [
+        "Hor. Ep. 2.1.45: <span lang=\"la\">cauda</span> (Lewis &amp; Short)",
+        "Cic. Tusc. 5.21.62 (Lewis &amp; Short)"
+      ],
+      "comment": "<span lang=\"la\">Saeta equīna</span> is horsehair."
     }
   ],
   "related": [
@@ -36,11 +57,20 @@
   ],
   "sources": [
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author.",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 143, 166, 329."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 143, 166, 329.",
+    "<a href=\"https://logeion.uchicago.edu/caballus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: caballus</a>",
+    "<a href=\"https://logeion.uchicago.edu/equinus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: equinus</a>"
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-12-26",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "hominis operās locāvī, nōn caballī",
+      "english": "I hired myself out as a man, not as a horse",
+      "source": "Petr. 117.12"
+    }
+  ]
 }

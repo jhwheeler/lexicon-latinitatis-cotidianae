@@ -31,6 +31,26 @@
         "Cic. Div. 2.73: <span lang=\"la\">pultis</span>, a lump of porridge (Lewis &amp; Short)",
         "Verg. A. 6.420: <span lang=\"la\">offam objicit</span> (Lewis &amp; Short)"
       ]
+    },
+    {
+      "latin": "offula, offulae f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a little bite, a morsel (above all of meat)",
+      "evidence": [
+        "Varr. L. L. 5.110 (Lewis &amp; Short)",
+        "Col. 12.53.4 (Lewis &amp; Short)"
+      ]
+    },
+    {
+      "latin": "buccella, buccellae f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a small mouthful",
+      "evidence": [
+        "Mart. 6.75.3 (Lewis &amp; Short)",
+        "Vulg. Gen. 18.5: <span lang=\"la\">pānis</span> (Lewis &amp; Short)"
+      ]
     }
   ],
   "related": [
@@ -39,11 +59,26 @@
   ],
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/bucca\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: bucca</a> · <a href=\"https://logeion.uchicago.edu/offa\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: offa</a>",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 348."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 348.",
+    "<a href=\"https://logeion.uchicago.edu/offula\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: offula</a>",
+    "<a href=\"https://logeion.uchicago.edu/buccella\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: buccella</a>",
+    "Hermannus Schottennius, <em>Confabulationes tironum litterariorum</em>."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-12-26",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "rogō vōs, quis potest sine offulā vīvere?",
+      "english": "I ask you, who can live without a bite of meat?",
+      "source": "Suet. Claud. 40.1"
+    },
+    {
+      "latin": "Attamen buccellam minimam edite.",
+      "english": "Still, have just a tiny bite.",
+      "source": "Schott. Conf."
+    }
+  ]
 }

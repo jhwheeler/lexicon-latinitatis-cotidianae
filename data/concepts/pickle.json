@@ -1,50 +1,69 @@
 {
   "id": "pickle",
   "english": "pickle",
+  "sense": "food kept in brine, vinegar, or spices",
   "pos": "noun",
   "also": [
-    "gherkin",
-    "pickled cucumber"
+    "pickles",
+    "pickled vegetables",
+    "pickled fruit",
+    "mixed pickle",
+    "Indian pickle",
+    "achar"
   ],
   "domain": "culina",
   "terms": [
     {
-      "latin": "cucumis muriāticus",
+      "latin": "salgama, salgamōrum n. pl.",
       "status": "recommended",
-      "period": "modern",
-      "gloss": "pickled cucumber, pickle",
+      "period": "classical",
+      "gloss": "pickles: vegetables, herbs, or fruit put up in brine or vinegar",
       "evidence": [
-        "M-O s.v. cucumber: pickle"
+        "Col. 12.4.4: <span lang=\"la\">vāsa idōnea salgamīs</span>",
+        "Col. 12.9.2",
+        "Col. 10.117 (Lewis &amp; Short)"
       ],
-      "comment": "<span lang=\"la\">muria</span> is brine (Cato)."
-    },
-    {
-      "latin": "cucumis muriā conditus",
-      "status": "alternative",
-      "period": "modern",
-      "gloss": "pickled cucumber, pickle",
-      "evidence": [
-        "M-O s.v. cucumber: pickle"
-      ]
+      "comment": "The general word, whatever is pickled: Columella’s <span lang=\"la\">salgama</span> are lettuce stalks and beans in two parts of vinegar to one of brine (12.9), and he pickles turnips as well (12.56). From the Greek ἅλμη, brine. An Indian pickle, fruit or vegetables in oil and spices, can be called <span lang=\"la\">salgama Indica</span>: the use of the word for it is ours."
     },
     {
       "latin": "salgamum, salgamī n.",
-      "status": "avoid",
+      "status": "alternative",
       "period": "modern",
+      "gloss": "a pickle (one of them)",
       "evidence": [
         "Traupman 72"
       ],
-      "comment": "Traupman 72 gives it, but Lewis &amp; Short has <span lang=\"la\">salgamum</span> only as “food, sustenance” (Cod. Just.)."
+      "comment": "In ancient Latin the singular is found only later, of food in general (Lewis &amp; Short, from the law codes)."
     }
   ],
+  "phrases": [
+    {
+      "latin": "neque patī sitīre salgama",
+      "english": "and not to let the pickles go dry (keep them topped up with liquid)",
+      "source": "Col. 12.9.2"
+    },
+    {
+      "latin": "Salgama Indica acria sunt: pōma viridia in oleō et arōmatibus condiuntur.",
+      "english": "Indian pickles are hot: unripe fruit is preserved in oil and spices.",
+      "source": "composed"
+    }
+  ],
+  "related": [
+    "pickle-verb",
+    "gherkin",
+    "brine",
+    "sauerkraut",
+    "vinegar",
+    "olive"
+  ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/muria\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: muria</a> · <a href=\"https://logeion.uchicago.edu/muriaticus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: muriaticus</a> · <a href=\"https://logeion.uchicago.edu/salgamum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: salgamum</a>",
-    "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. cucumber: pickle.",
+    "<a href=\"https://logeion.uchicago.edu/salgama\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: salgama</a> · <a href=\"https://logeion.uchicago.edu/salgamum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: salgamum</a>",
+    "Columella, <em>De re rustica</em> 12.4, 12.9, 12.56.",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, p. 72."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-26",
+    "date": "2026-12-26",
     "by": "Claude"
   }
 }

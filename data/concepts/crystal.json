@@ -18,6 +18,17 @@
         "Plin. NH 37.23 (Lewis &amp; Short)",
         "Curt. 3.3.8 (Lewis &amp; Short)"
       ]
+    },
+    {
+      "latin": "crystallinus, crystallina, crystallinum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "made of crystal",
+      "evidence": [
+        "Plin. NH 37.28: <span lang=\"la\">pila</span> (Lewis &amp; Short)",
+        "Sen. Ira 3.40.2 (Lewis &amp; Short)"
+      ],
+      "comment": "<span lang=\"la\">Crystallina</span> are glasses and cups of crystal."
     }
   ],
   "related": [
@@ -26,11 +37,19 @@
     "gem"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/crystallum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: crystallum</a>"
+    "<a href=\"https://logeion.uchicago.edu/crystallum\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: crystallum</a>",
+    "<a href=\"https://logeion.uchicago.edu/crystallinus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: crystallinus</a>"
   ],
   "review": {
     "status": "draft",
     "date": "2026-12-26",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "frangere dum metuis, frangēs crystallina",
+      "english": "while you fear to break them, you will break the crystal glasses",
+      "source": "Mart. 14.111"
+    }
+  ]
 }

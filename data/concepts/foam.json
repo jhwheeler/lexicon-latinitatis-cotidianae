@@ -16,6 +16,26 @@
       "evidence": [
         "Cic. Verr. 2.4.148 (Lewis &amp; Short)"
       ]
+    },
+    {
+      "latin": "spūmeus, spūmea, spūmeum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "foaming, foamy (adjective)",
+      "evidence": [
+        "Verg. A. 10.212: <span lang=\"la\">unda</span> (Lewis &amp; Short)",
+        "Ov. M. 3.571: <span lang=\"la\">torrēns</span> (Lewis &amp; Short)"
+      ],
+      "comment": "Poetic, and in later prose."
+    },
+    {
+      "latin": "spūmō, spūmāre, spūmāvī, spūmātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "foam, froth (the verb)",
+      "evidence": [
+        "Verg. A. 8.672 (Lewis &amp; Short)"
+      ]
     }
   ],
   "related": [
@@ -23,11 +43,20 @@
     "cappuccino"
   ],
   "sources": [
-    "<a href=\"https://alatius.com/ls/index.php?l=spuma\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: spuma</a>"
+    "<a href=\"https://alatius.com/ls/index.php?l=spuma\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: spuma</a>",
+    "<a href=\"https://logeion.uchicago.edu/spumeus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: spumeus</a>",
+    "<a href=\"https://logeion.uchicago.edu/spumo\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: spumo</a>"
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-09",
+    "date": "2026-12-26",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "pōcula bīna novō spūmantia lacte",
+      "english": "two cups foaming with fresh milk",
+      "source": "Verg. E. 5.67"
+    }
+  ]
 }

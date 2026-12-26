@@ -1934,7 +1934,7 @@ test('the back of a card: where the answer comes from, the other words, and an e
   assert.match(backs['play-dough'].example, /massā lūsōriā/);
   assert.equal(backs.concern.la, 'cūra, cūrae f.');
   assert.equal(backs.concern.example, null, 'none of its record’s examples has cūra in it');
-  assert.equal(backs.bone.example, null);
+  assert.equal(backs.ankle.example, null);
   // With a source chosen, its sentence is the one shown.
   await page.locator('#g-exit').click();
   await forgetPractice();

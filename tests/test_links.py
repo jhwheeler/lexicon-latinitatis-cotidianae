@@ -128,7 +128,7 @@ class LinkTests(unittest.TestCase):
         self.assertEqual(self.head('volvit'), 'volvō')
         self.assertEqual(self.head('ac'), 'atque')
         self.assertEqual(self.head('nec'), 'neque')
-        self.assertIsNone(self.forms.resolve('tumor')[0])       # only optumus and maxumus, not a word in tum-
+        self.assertEqual(self.head('tumor'), 'tumor')           # only optumus and maxumus: tumor is not read as timor
 
     def test_the_word_before_an_enclitic_is_chosen_as_it_would_be_alone(self):
         # collum is a word of its own, though collis is the commoner; so it is with -que

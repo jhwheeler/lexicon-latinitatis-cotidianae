@@ -19,6 +19,25 @@
         "Ter. Ad. 975: <span lang=\"la\">hodiē prīma mammam dedit haec</span>"
       ],
       "comment": "The baby is in the dative. Of the mother’s milk as food, <span lang=\"la\">lacte suō alere</span>."
+    },
+    {
+      "latin": "nūtrīcō, nūtrīcāre, nūtrīcāvī, nūtrīcātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "suckle, nurse, bring up",
+      "evidence": [
+        "Plaut. Merc. 3.1.11: <span lang=\"la\">puerōs</span> (Lewis &amp; Short)",
+        "Varr. R. R. 2.4.13"
+      ]
+    },
+    {
+      "latin": "lactō, lactāre, lactāvī, lactātum",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "give milk, suckle",
+      "evidence": [
+        "Ov. M. 6.342: <span lang=\"la\">ūbera</span> (Lewis &amp; Short)"
+      ]
     }
   ],
   "phrases": [
@@ -26,6 +45,11 @@
       "latin": "Puerō istī date mammam.",
       "english": "Give that baby the breast.",
       "source": "Plaut. Truc. 2.5.1 (Lewis &amp; Short s.v. <span lang=\"la\">mamma</span>)"
+    },
+    {
+      "latin": "ā mātre lactātur ūberibus, et nūtrītur pappīs",
+      "english": "his mother feeds him at the breast, and he is brought up on pap",
+      "source": "Comen. OP 120"
     }
   ],
   "related": [
@@ -33,11 +57,14 @@
     "baby-bottle"
   ],
   "sources": [
-    "<a href=\"https://logeion.uchicago.edu/mamma\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: mamma</a>"
+    "<a href=\"https://logeion.uchicago.edu/mamma\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: mamma</a>",
+    "<a href=\"https://logeion.uchicago.edu/nutrico\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: nutrico</a>",
+    "<a href=\"https://logeion.uchicago.edu/lacto\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: lacto</a>",
+    "Comenius, <em>Orbis pictus</em>."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "by": "Claude"
   }
 }

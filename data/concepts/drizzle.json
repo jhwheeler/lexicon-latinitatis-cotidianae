@@ -10,8 +10,21 @@
   "domain": "natura",
   "terms": [
     {
-      "latin": "lēniter pluit",
+      "latin": "rōrō, rōrāre, rōrāvī, rōrātum",
       "status": "recommended",
+      "period": "classical",
+      "gloss": "drizzle, fall in fine drops",
+      "grammar": "impersonal: rōrat, it is drizzling",
+      "evidence": [
+        "Varr. L. L. 7.58: <span lang=\"la\">ante rōrat quam pluit</span>",
+        "Col. 11.2.76",
+        "Suet. Aug. 92.1"
+      ],
+      "comment": "From <span lang=\"la\">rōs</span>, dew: <span lang=\"la\">rōrat</span> is said of falling dew as well as of the first fine drops of rain."
+    },
+    {
+      "latin": "lēniter pluit",
+      "status": "alternative",
       "period": "modern",
       "gloss": "it is drizzling",
       "evidence": [
@@ -32,6 +45,16 @@
   ],
   "phrases": [
     {
+      "latin": "ante rōrat quam pluit",
+      "english": "it drizzles before it rains",
+      "source": "Varr. L. L. 7.58"
+    },
+    {
+      "latin": "nōnnumquam rōrat tantummodo",
+      "english": "sometimes it only drizzles",
+      "source": "Col. 11.2.76"
+    },
+    {
       "latin": "Extrā fenestrās lēniter pluēbat",
       "english": "Outside the windows it was drizzling",
       "source": "Libellus I, <span lang=\"la\">Iter in Lūsitāniam</span>"
@@ -43,15 +66,19 @@
     }
   ],
   "related": [
-    "shower-rain"
+    "shower-rain",
+    "dew",
+    "drip",
+    "rain-verb"
   ],
   "sources": [
+    "<a href=\"https://logeion.uchicago.edu/roro\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: roro</a>",
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 135, 307.",
     "<span lang=\"la\">Theodōrus et pater · Ad Larem avītum</span>, Libellī I–VII, as they stood on 7 November 2026, with their glosses. Examples marked “Libellus” quote those texts word for word; classical passages are cited by author."
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-22",
+    "date": "2026-12-26",
     "by": "Claude"
   }
 }

@@ -26,6 +26,17 @@
       "evidence": [
         "M-O s.v. egg: boiled: soft-boiled egg"
       ]
+    },
+    {
+      "latin": "sorbilis, sorbile",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "soft enough to sip (of an egg)",
+      "evidence": [
+        "Cels. 2.18: <span lang=\"la\">ōvum</span> (Lewis &amp; Short)",
+        "Petr. 33.5 (Lewis &amp; Short)"
+      ],
+      "comment": "From <span lang=\"la\">sorbeō</span>."
     }
   ],
   "notes": {
@@ -43,11 +54,19 @@
   "sources": [
     "<a href=\"https://logeion.uchicago.edu/hapalus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: hapalus</a>",
     "<a href=\"https://neolatinlexicon.org/adumbratio-old/\" rel=\"noopener noreferrer\" target=\"_blank\">Morgan–Owens, Adumbratio</a>: s.v. egg.",
-    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 67, 71."
+    "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 67, 71.",
+    "<a href=\"https://logeion.uchicago.edu/sorbilis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: sorbilis</a>"
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-12",
+    "date": "2026-12-26",
     "by": "Claude"
-  }
+  },
+  "phrases": [
+    {
+      "latin": "temptēmus tamen, sī adhūc sorbilia sunt",
+      "english": "let’s see, though, whether they are still soft enough to suck",
+      "source": "Petr. 33.5"
+    }
+  ]
 }

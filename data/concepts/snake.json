@@ -50,6 +50,25 @@
         "Cic. Ac. 2.120: <span lang=\"la\">cūr deus tantam vim natrīcum vīperārumque fēcerit?</span> (Lewis &amp; Short)"
       ],
       "comment": "From <span lang=\"la\">nō</span>, to swim. Zoologists name the grass snake <em>Natrix natrix</em>."
+    },
+    {
+      "latin": "colubra, colubrae f.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a snake, a female snake",
+      "evidence": [
+        "Hor. C. 1.17.8 (Lewis &amp; Short)",
+        "Cels. 5.27.3 (Lewis &amp; Short)"
+      ]
+    },
+    {
+      "latin": "anguiculus, anguiculī m.",
+      "status": "alternative",
+      "period": "classical",
+      "gloss": "a little snake",
+      "evidence": [
+        "Cic. Fin. 5.15.42 (Lewis &amp; Short)"
+      ]
     }
   ],
   "phrases": [
@@ -57,6 +76,16 @@
       "latin": "Serpentēs icunt (serpunt, sībilant).",
       "english": "Serpents bite (crawl, hiss).",
       "source": "Traupman 376"
+    },
+    {
+      "latin": "gelū rigentem quīdam colubram sustulit",
+      "english": "a man picked up a snake that was stiff with cold",
+      "source": "Phaedr. 4.20.1"
+    },
+    {
+      "latin": "serpere anguiculōs, nāre anaticulās, ēvolāre merulās … vidēmus",
+      "english": "we see little snakes crawl, ducklings swim, and blackbirds fly off",
+      "source": "Cic. Fin. 5.42"
     }
   ],
   "related": [
@@ -67,11 +96,13 @@
   "sources": [
     "John C. Traupman, <em>Conversational Latin for Oral Proficiency</em>, pp. 144, 376.",
     "<a href=\"https://logeion.uchicago.edu/anguis\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: anguis</a>",
-    "<a href=\"https://logeion.uchicago.edu/coluber\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: coluber</a> · <a href=\"https://logeion.uchicago.edu/natrix\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: natrix</a>"
+    "<a href=\"https://logeion.uchicago.edu/coluber\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: coluber</a> · <a href=\"https://logeion.uchicago.edu/natrix\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: natrix</a>",
+    "<a href=\"https://logeion.uchicago.edu/colubra\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: colubra</a>",
+    "<a href=\"https://logeion.uchicago.edu/anguiculus\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: anguiculus</a>"
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-15",
+    "date": "2026-12-26",
     "by": "Claude"
   }
 }

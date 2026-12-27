@@ -468,8 +468,10 @@ p.kind.has-share { display:flex; align-items:center; justify-content:space-betwe
 @media (max-width:599.98px) { .star-word { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); } }
 .hw { margin:0; font:700 clamp(2.2rem,9vw,3rem)/1.08 var(--serif); overflow-wrap:anywhere; }
 .hw .pos { margin-left:.35em; color:var(--muted); font-size:.46em; font-weight:400; font-style:italic; white-space:nowrap; }
-.sense, .also { margin:4px 0 0; color:var(--soft); font-style:italic; }
-.also { color:var(--muted); }
+.sense { margin:4px 0 0; color:var(--soft); font-style:italic; }
+/* The entry's other English names, at the foot of the page before the sources. */
+.also { margin:22px 0 0; color:var(--soft); font-style:italic; }
+.also .sc { margin-right:.5em; color:var(--muted); font-family:var(--sans); font-style:normal; font-variant-caps:all-small-caps; letter-spacing:.05em; }
 /* The other senses of the headword, each an entry of its own. */
 .senses { margin:8px 0 0; color:var(--soft); font:400 .98rem/1.5 var(--sans); }
 .senses .sc { margin-right:.5em; color:var(--muted); font-variant-caps:all-small-caps; letter-spacing:.05em; }

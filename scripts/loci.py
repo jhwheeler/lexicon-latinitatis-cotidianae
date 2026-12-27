@@ -54,6 +54,7 @@ COLLECTIONS = {
     'fronto': ('Fronto and Marcus Aurelius, Letters', 'Front.'),
     'apuleius': ('Apuleius', 'Apul.'),
     'vulgata': ('The Vulgate', 'Vulg.'),
+    'minucius': ('Minucius Felix, Octavius', 'Min. Fel.'),
     'ambrosius': ('Ambrose, Hexameron', 'Ambr.'),
     'prudentius': ('Prudentius', 'Prud.'),
     'hieronymus': ('Jerome, Letters', 'Hier.'),
@@ -64,18 +65,27 @@ COLLECTIONS = {
     'disticha-catonis': ('Distichs of Cato', 'Dist. Cat.'),
     'ausonius': ('Ausonius', 'Aus.'),
     'macrobius': ('Macrobius, Saturnalia', 'Macr.'),
+    'patricius-beda-anselmus': ('Patrick, Bede, and Anselm', 'Beda'),
+    'aquinas': ('Thomas Aquinas', 'Aquin.'),
+    'kempis': ('Thomas a Kempis, The Imitation of Christ', 'Kemp.'),
     'vives': ('Vives', 'Vīv.'),
     'erasmus': ('Erasmus', 'Erasm.'),
     'schottenius': ('Schottennius', 'Schott.'),
     'comenius': ('Comenius', 'Comen.'),
 }
 # The rows of a collection that are another author's: the Columella and the Varro under Cato, the
-# Gellius and the Nonius under Varro, the hymns of Ambrose under Augustine.
+# Gellius and the Nonius under Varro, the hymns of Ambrose under Augustine,
+# Patrick, Anselm, and Eadmer beside Bede, and the letter that is wrongly called Aquinas's.
 OTHER_AUTHORS = {('cato', 'Col.'): 'Col.', ('cato', 'RR'): 'Varr.', ('varro', 'Gell.'): 'Gell.', ('varro', 'Nōn.'): 'Non.',
-                 ('augustinus', 'Ambr. hymn.'): 'Ambr.'}
+                 ('augustinus', 'Ambr. hymn.'): 'Ambr.',
+                 ('patricius-beda-anselmus', 'Patr. Conf.'): 'Patr.', ('patricius-beda-anselmus', 'Anselm. Prosl.'): 'Anselm.',
+                 ('patricius-beda-anselmus', 'Anselm. Ep.'): 'Anselm.', ('patricius-beda-anselmus', 'Eadm. V. Ans.'): 'Eadm.',
+                 ('aquinas', 'Ps.-Thom.'): 'Ps.-Thom.'}
 # The authors who are no source of the practice cards, so that the builder's table does not know them.
 MORE_AUTHORS = {'schottennius': re.compile(r'Schott'), 'jerome': re.compile(r'Hier\.|Jerome'), 'benedict': re.compile(r'Bened\.'),
                 'ausonius': re.compile(r'Aus\.|Ausonius'), 'macrobius': re.compile(r'Macr\.|Macrobius'), 'apuleius': re.compile(r'Apul\.|Apuleius'),
+                'minucius felix': re.compile(r'Min\. Fel\.'), 'bede': re.compile(r'Beda'), 'patrick': re.compile(r'Patr\.'), 'anselm': re.compile(r'Anselm\.'),
+                'eadmer': re.compile(r'Eadm\.'), 'aquinas': re.compile(r'Aquin\.|Aquinas'), 'kempis': re.compile(r'Kemp\.|Kempis'),
                 'ambrose': re.compile(r'Ambr\.|Ambrose'), 'augustine': re.compile(r'Aug\.|Augustine'), 'sulpicius severus': re.compile(r'Sulp\. Sev\.|Sulpic'),
                 'fronto': re.compile(r'Front\.|Fronto'), 'hermeneumata': re.compile(r'Herm\.|Hermeneumata'), 'disticha catonis': re.compile(r'Dist\. Cat\.')}
 

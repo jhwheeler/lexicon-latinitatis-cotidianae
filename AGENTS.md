@@ -287,6 +287,10 @@ Jack's requirement (15 November 2026): every record is a draft until he has read
 - **A test must not assume that no entry is reviewed**, or that a given entry is still a draft: Jack's verdicts change the data every day. Count from the data, or set the reviewed records back to draft in the test's own copy (as `tests/editor.browser.test.mjs` and the review test in `tests/test_build.py` do). Run the whole unit suite after applying a report (Claude's rule, 16 November 2026, after the first report broke three tests).
 - The Latin of the flag and of the review page is Claude's wording, marked so in `src/review.js`, for Jack's review. It follows the practice page's language switch.
 
+## Notes inform; they do not admire
+
+Jack, 27 December 2026, on "the four verbs in one breath" under a line of Varro: "this is so cringe". A note, a gloss, or a comment never admires a line, counts its words, or says that it holds everything ("in one line", "the whole book", "the shortest X there is", "the famous X"). The test, which is Claude's, for him to correct: take the remark away, and if the reader loses no fact, no sense, and no occasion for using the line, it goes. An occasion, even a light one, stays, and so does a plain fact ("Hybla was famous for honey"). The quotations' notes are corrected in the editor's files, never here.
+
 ## No history of the lexicon in an entry
 
 Jack's ruling (13 December 2026, on the note under yogurt: "The formerly printed initial ō was not supported by the checked source and is no longer asserted"): "This sort of meta-narrative about the history of the lexicon's creation is completely out of place." A comment, a gloss, or a note says what is true of the word, as a dictionary does. It never says what the entry used to print, what was removed, corrected, or withdrawn, what an audit or a review found, or who made a choice.

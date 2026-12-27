@@ -762,7 +762,7 @@
       // it is English, so none of it gives the answer away. Once the card is turned the example
       // stands on the back with its Latin, and is not said twice.
       // The other names are English, so their label is English whatever the interface's language,
-      // and is written as an entry's own page writes it: "also take turns, in turns, alternately",
+      // and is written as the search cards write it: "also take turns, in turns, alternately",
       // lower case, no colon (Jack, 16 November 2026: in the Latin interface the line began
       // "Item:", and "it looks like the english word 'item', which is confusing since the rest of
       // the ux here is in english"). The back's line of other Latin words keeps the interface's

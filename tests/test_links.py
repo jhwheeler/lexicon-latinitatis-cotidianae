@@ -295,6 +295,14 @@ class FamilyTests(unittest.TestCase):
         related = next(record for record in self.site['records'].values() if record.get('related'))
         self.assertIn('<p class="see">See also ', builder.render_concept_page(related, self.site, self.site['categories']))
 
+    def test_the_other_english_names_stand_at_the_foot(self):
+        # Jack, 27 December 2026: under the headword they pushed the Latin off a phone's screen.
+        page = builder.render_concept_page(self.site['records']['pretend'], self.site, self.site['categories'])
+        self.assertEqual(page.count('<p class="also">'), 1)
+        self.assertIn('Also found under</span>pretend play, ', page)
+        places = [page.index(mark) for mark in ('class="term ', '<p class="see">See also ', '<p class="also">', 'class="c-sources"')]
+        self.assertEqual(places, sorted(places))
+
     def test_look_alikes_are_not_joined(self):
         for one, other in (('malus', 'mālum'), ('malus', 'mālus'), ('os', 'ōs'), ('liber', 'līber'), ('populus', 'pōpulus'),
                            ('canis', 'canō'), ('canis', 'cānus'), ('canō', 'cānus'), ('aurum', 'auris'), ('aurum', 'aura'),

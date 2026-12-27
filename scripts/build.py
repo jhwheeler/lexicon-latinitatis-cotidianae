@@ -2709,8 +2709,6 @@ def render_concept(record, site):
              f'<h1 class="hw">{escape(record["english"])}' + (f' <span class="pos">{escape(pos)}</span>' if pos else '') + '</h1>']
     if 'sense' in record:
         parts.append(f'<p class="sense">{escape(record["sense"])}</p>')
-    if record.get('also'):
-        parts.append(f'<p class="also">also {escape(", ".join(record["also"]))}</p>')
     senses = other_senses(site).get(record['id'])
     if senses:
         def sense(other, label):
@@ -2779,6 +2777,10 @@ def render_concept(record, site):
     if record.get('related'):
         parts.append('<p class="see">See also ' + ', '.join(
             f'<a href="{links.related(r)}">{links.label(r)}</a>' for r in record['related']) + '.</p>')
+    # The entry's other English names stand at the foot, not under the headword (Jack, 27 December
+    # 2026: under "pretend" they filled most of a phone's screen before the Latin).
+    if record.get('also'):
+        parts.append(f'<p class="also"><span class="sc">Also found under</span>{escape(", ".join(record["also"]))}</p>')
     sources = shown_sources(record)
     # What is true of every entry's sources (what "Lewis & Short" after a quotation means, which
     # editions the authors are quoted from) is said once, on the policy page; an entry that has

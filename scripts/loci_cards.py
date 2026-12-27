@@ -26,7 +26,9 @@ SHORT = 10
 COVERS = 0.9
 # The authors of rows that stand in another author's collection (loci.OTHER_AUTHORS), as a card names them.
 OTHERS = {('cato', 'Col.'): 'Columella', ('cato', 'Varr.'): 'Varro', ('varro', 'Gell.'): 'Gellius', ('varro', 'Non.'): 'Nonius',
-          ('augustinus', 'Ambr.'): 'Ambrose'}
+          ('augustinus', 'Ambr.'): 'Ambrose',
+          ('patricius-beda-anselmus', 'Patr.'): 'Patrick', ('patricius-beda-anselmus', 'Anselm.'): 'Anselm',
+          ('patricius-beda-anselmus', 'Eadm.'): 'Eadmer', ('aquinas', 'Ps.-Thom.'): 'a letter once thought to be by Aquinas'}
 # Words that are spelt alike in English and in Latin but are not the same word: they give nothing away.
 ALIKE = {'a', 'ad', 'an', 'at', 'die', 'dies', 'do', 'es', 'fare', 'has', 'hic', 'his', 'i', 'in', 'is', 'it', 'late', 'male',
          'me', 'more', 'no', 'o', 'one', 'per', 'quit', 're', 'si', 'sit', 'sum', 'sole', 'tot', 'use', 'us', 'vice'}

@@ -25,7 +25,8 @@ SHORT = 10
 # needs more words than Latin; with fewer, the note mostly gives only a part of the line.
 COVERS = 0.9
 # The authors of rows that stand in another author's collection (loci.OTHER_AUTHORS), as a card names them.
-OTHERS = {('cato', 'Col.'): 'Columella', ('cato', 'Varr.'): 'Varro', ('varro', 'Gell.'): 'Gellius', ('varro', 'Non.'): 'Nonius'}
+OTHERS = {('cato', 'Col.'): 'Columella', ('cato', 'Varr.'): 'Varro', ('varro', 'Gell.'): 'Gellius', ('varro', 'Non.'): 'Nonius',
+          ('augustinus', 'Ambr.'): 'Ambrose'}
 # Words that are spelt alike in English and in Latin but are not the same word: they give nothing away.
 ALIKE = {'a', 'ad', 'an', 'at', 'die', 'dies', 'do', 'es', 'fare', 'has', 'hic', 'his', 'i', 'in', 'is', 'it', 'late', 'male',
          'me', 'more', 'no', 'o', 'one', 'per', 'quit', 're', 'si', 'sit', 'sum', 'sole', 'tot', 'use', 'us', 'vice'}

@@ -54,8 +54,11 @@ COLLECTIONS = {
     'fronto': ('Fronto and Marcus Aurelius, Letters', 'Front.'),
     'apuleius': ('Apuleius', 'Apul.'),
     'vulgata': ('The Vulgate', 'Vulg.'),
+    'ambrosius': ('Ambrose, Hexameron', 'Ambr.'),
     'prudentius': ('Prudentius', 'Prud.'),
     'hieronymus': ('Jerome, Letters', 'Hier.'),
+    'augustinus': ('Augustine', 'Aug.'),
+    'sulpicius': ('Sulpicius Severus, on St Martin and the hermits', 'Sulp. Sev.'),
     'benedictus': ('Benedict, Rule', 'Bened.'),       # Lewis & Short has "Reg. Bened. 35" (s.v. septimanus)
     'hermeneumata': ('Hermeneumata, Ancient schoolbook dialogues', 'Herm.'),
     'disticha-catonis': ('Distichs of Cato', 'Dist. Cat.'),
@@ -67,11 +70,13 @@ COLLECTIONS = {
     'comenius': ('Comenius', 'Comen.'),
 }
 # The rows of a collection that are another author's: the Columella and the Varro under Cato, the
-# Gellius and the Nonius under Varro.
-OTHER_AUTHORS = {('cato', 'Col.'): 'Col.', ('cato', 'RR'): 'Varr.', ('varro', 'Gell.'): 'Gell.', ('varro', 'Nōn.'): 'Non.'}
+# Gellius and the Nonius under Varro, the hymns of Ambrose under Augustine.
+OTHER_AUTHORS = {('cato', 'Col.'): 'Col.', ('cato', 'RR'): 'Varr.', ('varro', 'Gell.'): 'Gell.', ('varro', 'Nōn.'): 'Non.',
+                 ('augustinus', 'Ambr. hymn.'): 'Ambr.'}
 # The authors who are no source of the practice cards, so that the builder's table does not know them.
 MORE_AUTHORS = {'schottennius': re.compile(r'Schott'), 'jerome': re.compile(r'Hier\.|Jerome'), 'benedict': re.compile(r'Bened\.'),
                 'ausonius': re.compile(r'Aus\.|Ausonius'), 'macrobius': re.compile(r'Macr\.|Macrobius'), 'apuleius': re.compile(r'Apul\.|Apuleius'),
+                'ambrose': re.compile(r'Ambr\.|Ambrose'), 'augustine': re.compile(r'Aug\.|Augustine'), 'sulpicius severus': re.compile(r'Sulp\. Sev\.|Sulpic'),
                 'fronto': re.compile(r'Front\.|Fronto'), 'hermeneumata': re.compile(r'Herm\.|Hermeneumata'), 'disticha catonis': re.compile(r'Dist\. Cat\.')}
 
 SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')

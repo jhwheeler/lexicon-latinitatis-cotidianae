@@ -5,21 +5,39 @@
   "pos": "noun",
   "also": [
     "love of God",
-    "love of one’s neighbour"
+    "love of one’s neighbour",
+    "love of God and neighbour"
   ],
   "domain": "ecclesia",
   "terms": [
     {
-      "latin": "dīlēctiō, dīlēctiōnis f.",
+      "latin": "cāritās, cāritātis f.",
       "status": "recommended",
+      "period": "classical",
+      "gloss": "affection, esteem; in Christian Latin, the love of God and neighbour",
+      "evidence": [
+        "Cic. Off. 1.57",
+        "Vulg. 1 Cor. 13.13"
+      ],
+      "comment": "Cicero has it of love for parents, children, and country; as the greatest of the virtues it is Christian."
+    },
+    {
+      "latin": "dīlēctiō, dīlēctiōnis f.",
+      "status": "alternative",
       "period": "late",
       "gloss": "love, charity",
       "evidence": [
         "Tert. adv. Marc. 4.27 (Lewis &amp; Short)"
-      ]
+      ],
+      "comment": "A Christian word, made from <span lang=\"la\">dīligō</span>; classical <span lang=\"la\">amor, cāritās</span>."
     }
   ],
   "phrases": [
+    {
+      "latin": "Nunc autem manent fidēs, spēs, cāritās, tria haec: major autem hōrum est cāritās.",
+      "english": "And now there remain faith, hope, and love, these three; but the greatest of these is love.",
+      "source": "Vulg. 1 Cor. 13.13"
+    },
     {
       "latin": "dīlēctiō pretium nōn habet",
       "english": "love has no price",
@@ -28,14 +46,18 @@
   ],
   "related": [
     "love",
-    "compassion"
+    "compassion",
+    "faith",
+    "hope",
+    "neighbour"
   ],
   "sources": [
+    "<a href=\"https://logeion.uchicago.edu/caritas\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: caritas</a>",
     "<a href=\"https://logeion.uchicago.edu/dilectio\" rel=\"noopener noreferrer\" target=\"_blank\">Lewis &amp; Short: dilectio</a>"
   ],
   "review": {
     "status": "draft",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "by": "Claude"
   }
 }

@@ -50,6 +50,7 @@ COLLECTIONS = {
     'juvenalis': ('Juvenal', 'Juv.'),
     'suetonius': ('Suetonius', 'Suet.'),
     'gellius': ('Gellius', 'Gell.'),
+    'apuleius': ('Apuleius', 'Apul.'),
     'vulgata': ('The Vulgate', 'Vulg.'),
     'prudentius': ('Prudentius', 'Prud.'),
     'hieronymus': ('Jerome, Letters', 'Hier.'),
@@ -66,7 +67,7 @@ COLLECTIONS = {
 OTHER_AUTHORS = {('cato', 'Col.'): 'Col.', ('cato', 'RR'): 'Varr.', ('varro', 'Gell.'): 'Gell.', ('varro', 'Nōn.'): 'Non.'}
 # The authors who are no source of the practice cards, so that the builder's table does not know them.
 MORE_AUTHORS = {'schottennius': re.compile(r'Schott'), 'jerome': re.compile(r'Hier\.|Jerome'), 'benedict': re.compile(r'Bened\.'),
-                'ausonius': re.compile(r'Aus\.|Ausonius'), 'macrobius': re.compile(r'Macr\.|Macrobius')}
+                'ausonius': re.compile(r'Aus\.|Ausonius'), 'macrobius': re.compile(r'Macr\.|Macrobius'), 'apuleius': re.compile(r'Apul\.|Apuleius')}
 
 SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
 ROW_ID = re.compile(r'[a-z0-9][a-z0-9-]*')

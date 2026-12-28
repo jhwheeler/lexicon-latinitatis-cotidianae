@@ -31,6 +31,7 @@ class TextTests(unittest.TestCase):
             with self.subTest(text=text['slug']):
                 self.assertRegex(said, '[āēīōūĀĒĪŌŪ]')
                 self.assertNotRegex(said, r'[*`|]')
+                self.assertTrue(all(line.strip() for line in text.get('version', [])))
                 # A final o that the verse makes short has its breve.
                 self.assertLessEqual({w.lower() for w in re.findall(r'\b[^\W\d_]+o\b', said)},
                                      {'ego', 'modo', 'duo', 'cito', 'quōmodo', 'rhoso', 'o'})
@@ -40,9 +41,10 @@ class TextTests(unittest.TestCase):
             root = Path(folder)
             (root / 'data/texts').mkdir(parents=True)
             text = json.loads((ROOT / 'data/texts/pater-noster.json').read_text(encoding='utf-8'))
-            for change in ({'kind': 'song'}, {'slug': 'other'}, {'version': ['one']}, {'lines': []}, {'extra': 1}, {'occasions': ['nowhere']}):
+            for change in ({'kind': 'song'}, {'slug': 'other'}, {'version': ['one']}, {'translation': None}, {'lines': []}, {'extra': 1}, {'occasions': ['nowhere']}):
                 with self.subTest(change=change):
-                    (root / 'data/texts/pater-noster.json').write_text(json.dumps({**text, **change}), encoding='utf-8')
+                    changed = {key: value for key, value in {**text, **change}.items() if value is not None}
+                    (root / 'data/texts/pater-noster.json').write_text(json.dumps(changed), encoding='utf-8')
                     with self.assertRaises(ValueError):
                         texts.load(root, build.require, {'mensa': 1, 'mane': 1, 'vesper': 1})
             shutil.rmtree(root / 'data/texts')

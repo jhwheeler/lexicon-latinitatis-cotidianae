@@ -24,7 +24,7 @@ FOLDER = 'offline/'
 # to the site makes less to fetch again: a new entry (4 pages changed) cost 0.84 MB of 15.4 with 32
 # bundles of each kind, 0.43 of 15.6 with 64, and 0.24 of 16.0 with 128. The number is part of a bundle's
 # name, so it can be changed: the devices then fetch that kind again and drop the old bundles.
-SHARES = {'c': 128, 'l': 128, 'loci': 64}
+SHARES = {'c': 128, 'l': 128, 'loci': 64, 'texts': 8}
 
 
 def digest(content):

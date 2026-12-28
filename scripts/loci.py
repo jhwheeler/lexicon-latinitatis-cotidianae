@@ -657,6 +657,9 @@ def _draw_rows(quotations, site, b):
             heads = [records[key]['english'] for key in keys]
             named = lambda key: records[key]['english'] + (f' ({records[key]["sense"]})' if heads.count(records[key]['english']) > 1 and 'sense' in records[key] else '')
             lines.append('<p class="lq-in">In the lexicon: ' + ', '.join(f'<a href="../c/{key}.html">{escape(named(key))}</a>' for key in keys) + '</p>')
+        whole = site.get('text_links', {}).get(('row', row['order']))
+        if whole:
+            lines.append(f'<p class="lq-in">Whole text: <a href="../texts/{whole["slug"]}.html" lang="la">{escape(whole["title"].replace("[", "(").replace("]", ")"))}</a></p>')
         row['notes'] = ''.join(lines)
 
 
@@ -754,7 +757,7 @@ def _occasion_page(occasion, rows, quotations, b):
                         f'loci/occasion-{key}.html', '../', body, scripts=('loci',), current='quotations')
 
 
-def _index_page(quotations, occasions, b):
+def _index_page(quotations, occasions, whole, b):
     line = lambda href, english, latin, count: (
         f'<li><a href="{href}"><span class="toc-name">{escape(english)}</span><span class="toc-n">{count:,}<span class="vh"> quotations</span></span>'
         f'<span class="toc-la">{latin}</span></a></li>')
@@ -779,7 +782,7 @@ def _index_page(quotations, occasions, b):
     body = ('<div class="quotations-index"><h1 class="page-title">Quotations</h1><p class="lq-title"><span lang="la">Locī</span></p>'
             f'<p class="lead">{quotations["total"]:,} lines from Latin authors, from Plautus to Comenius, chosen because they can be said in everyday life. '
             'Each has its place and a note on its use; ✓ marks what is natural to say to or with a small child.</p>'
-            + tools + '<div id="lq-index">' + ('<p class="page-contents"><a href="#by-author">By author</a><a href="#by-occasion">By occasion</a></p>' if occasions else '')
+            + tools + '<div id="lq-index">' + ('<p class="page-contents"><a href="#by-author">By author</a><a href="#by-occasion">By occasion</a>' + ('<a href="texts.html">Whole texts</a>' if whole else '') + '</p>' if occasions else '')
             + f'<div class="rubric"><h2 id="by-author">By author</h2></div>{authors}{listed}</div></div>')
     return b.page_shell(f'Quotations for everyday life · {b.SITE_NAME}',
                         f'{quotations["total"]:,} lines from Latin authors, from Plautus to Comenius, to say in everyday life, by author and by occasion.',
@@ -795,7 +798,7 @@ def pages(quotations, site, b):
     """{path: page} for the whole section."""
     _draw_rows(quotations, site, b)
     occasions = by_occasion(quotations)
-    out = {'loci.html': _index_page(quotations, occasions, b)}
+    out = {'loci.html': _index_page(quotations, occasions, bool(site.get('texts')), b)}
     out.update({f'loci/{slug}.html': _collection_page(collection, b) for slug, collection in quotations['collections'].items()})
     out.update({f'loci/occasion-{key}.html': _occasion_page(quotations['occasions'][key], rows, quotations, b) for key, rows in occasions.items()})
     return out

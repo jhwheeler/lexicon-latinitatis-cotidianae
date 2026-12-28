@@ -194,6 +194,18 @@ Jack's wish (23 December 2026): the lines of Latin authors that he collects beca
 - The site never says "loci collection" and names no file of ours; `tests/test_private.py` reads these pages too, so no class or id may begin with `loci-` (they begin with `lq-`). If a note trips it, correct the note in the editor's files, not the test.
 - Tests: `tests/test_loci.py` (the checks cost no build), `tests/loci.browser.test.mjs`, and `tests/quotations.browser.test.mjs`. What is not built yet is in README, "To do".
 
+## Whole texts
+
+Jack, 28 December 2026: he had met a prayer in an entry, "sed nōn integrum", and thought of putting all the prayers and poems into the lexicon; he agreed (to Claude's proposal) that an entry keeps its one line and leads to the whole text on a page of its own. `texts.html` and `texts/` (`scripts/texts.py`, data in `data/texts/`, exported from the editor's files and never edited here; see "Whole texts" in `docs/data-format.md`). The pages, their English, the notes, and the versions of the prayers are Claude's, for Jack to correct.
+
+- They are reached from `loci.html`, the front page's rubric of the quotations, `topics.html`, and every line of theirs in an entry or a quotation. The bar has no button for them; "Quotations" is the current one there.
+- They are packed for offline use with the entries (`SHARES`, `IN_BUNDLE`), and `texts.html` is saved when the service worker installs.
+- The Latin follows the lexicon's spelling, but a poet's text keeps its edition's spellings, as the quotations do. `check_quantities.py` does not read them.
+
+## The forms of a word
+
+Jack, 28 December 2026 («Volō», to Claude's proposal, on the day he could not remember how *lexicon* is declined): each word's page has its declension or conjugation in full, folded, made by `scripts/paradigms.py`; see "The forms of a word" in `docs/records.md`. This replaces his ruling of 13 November that the lexicon print none.
+
 ## Practice
 
 Jack's requirements (13 November 2026): the lexicon has a place to practise, with vocabulary as the primary thing and phrases secondary. The details are under "Practice" in README.md.

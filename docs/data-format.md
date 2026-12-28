@@ -74,6 +74,19 @@ Category headings, filter labels, per-category counts, and the hero entry total 
   - `loci`: `columns`, `roles` (the index of the column of the `work`, the `locus`, the `latin`, the `use`, and the `child` mark; the last two may be null), and `rows`, each with an `id` unique in its collection, `cite` (the citation as it is printed), `cells`, and optionally `occ` (ids of occasions) and `rate` (1 to 3, how commonly the line can be used). A column that no role names is shown under the quotation with its name;
   - `table`: `columns` and `rows`, any other small table.
 
+## Whole texts
+
+`data/texts/<slug>.json` is a prayer, a psalm, a hymn, a poem, or a passage, entire (Jack, 28 December 2026, asking that «omnēs precēs et carmina» be in the lexicon, and agreeing that they stand apart and not in the entries). The files are exported from the editor's own (`tools/export_texts.py` in the latinitas repository) and are never edited here: a correction goes there, and a new export is put in whole. `scripts/texts.py` checks them, and draws `texts.html` and `texts/<slug>.html`.
+
+- `slug`, the name of the file; `kind`: `prayer`, `psalm`, `hymn`, `poem`, or `passage`; `order`, its place; `title` in Latin; `author`; `citation`, in the form the entries use, since the author is known by it; `metre`; `english`, a title; `about`, a line or two for a reader; `glosses`, words explained in Latin.
+- `lines`: `n` (its number as the editions count, or a psalm's verse), `text`, and where they hold `indent`, `stanza` (a gap before it), and `speaker`.
+- `version` (prayers and psalms): the English, a line to each line, and `translation`, which says whose it is; the page prints it. Jack's choice (28 December 2026): the King James Version for Scripture, the Book of Common Prayer (1662) where it has the prayer, and for the rest our own in the manner of the King James Version. The psalms have the King James Version too, divided by the Vulgate's verses.
+- `beside`: `{line: text}`, where the English and the Latin say different things (Jack, 28 December 2026: the King James Version is the default, and where the Latin needs an English of its own, both are shown and the difference is marked). It is an English made from the Latin, printed beneath and marked Latin: the Douay–Rheims in a psalm, our own in a prayer. Which verses differ enough is Claude's choice, for Jack to correct.
+- `occasions`: ids of the occasions of `data/loci/index.json`. `concepts`: the entries that name it; their pages list it under "Whole texts".
+- A short final *o* in verse is printed *ŏ*, as in the riddles. Other vowels that the verse makes long or short are printed as the verse has them, and the page says so.
+- A quotation, or an example in an entry, that shares four consecutive words with a text of its author leads to it ("The whole text: …"), found by the builder. Nothing is linked by hand.
+- The psalms are the Clementine Vulgate's. Jerome's version from the Hebrew is not here: its text is a modern edition's.
+
 ## The words after Try
 
 `data/try.json` has the words offered under the front page's search. `src/mine.js` takes three English ones and a Latin one from it at each opening; what kind of word belongs in it is said in AGENTS.md, "The front page".

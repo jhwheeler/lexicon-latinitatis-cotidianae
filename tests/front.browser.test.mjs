@@ -198,7 +198,7 @@ test('the quotations are found from a phone: a button of the bar on every page, 
     const order = await page.evaluate(() => ['#contents-title', '#quotations-title', '.home-lead'].map(part => document.querySelector(part).getBoundingClientRect().top));
     assert.ok(order[0] < order[1] && order[1] < order[2], `the topics, the quotations, then the lead: ${order}`);
     const ways = page.locator('[aria-labelledby="quotations-title"] a');
-    assert.deepEqual(await ways.allTextContents(), ['By author', 'By occasion']);
+    assert.deepEqual(await ways.allTextContents(), ['By author', 'By occasion', 'Whole prayers, hymns, and poems']);
     assert.ok((await ways.evaluateAll(nodes => nodes.map(n => n.getBoundingClientRect().height))).every(tall => tall >= 44));
     for (const [name, anchor] of [['By author', 'by-author'], ['By occasion', 'by-occasion']]) {
       await page.goto(base + 'index.html');

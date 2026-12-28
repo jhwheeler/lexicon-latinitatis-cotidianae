@@ -1047,3 +1047,15 @@ a.p-button { display:inline-flex; align-items:center; }
 .rd-tail { padding-top:6px; border-top:1px solid var(--hair); color:var(--soft); }
 @media (max-width:699.98px) { .rd-card { bottom:calc(59px + env(safe-area-inset-bottom, 0px)); } }
 html.typing .rd-card { display:none; }
+
+/* Through the day (28 December 2026). */
+.dy { margin:0; padding:0; list-style:none; }
+.dy p { margin:0; }
+.dy li { padding:9px 0 8px; border-bottom:1px solid var(--hair); overflow-wrap:break-word; }
+.dy-la { font-size:1.28rem; line-height:1.35; }
+.dy-en a, .dy-w a { display:inline-flex; align-items:center; min-height:32px; color:var(--soft); text-decoration-color:var(--hair); text-underline-offset:.25em; }
+.dy-w a { color:var(--ink); }
+.dy-w span[lang="la"] { margin-left:.3em; font-size:1.12rem; font-weight:700; }
+.dy-ex { color:var(--soft); }
+.dy-ex .tap { color:var(--ink); font-style:italic; }
+.dy-kind { margin:12px 0 0 !important; color:var(--muted); font:400 1rem var(--sans); }

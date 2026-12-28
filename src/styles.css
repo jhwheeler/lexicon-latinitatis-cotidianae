@@ -1021,3 +1021,29 @@ a.p-button { display:inline-flex; align-items:center; }
 .tx-named li { padding:6px 0; }
 .tx-en { color:var(--soft); }
 @media (max-width:700px) { .tx-lines { padding-left:2rem; font-size:1.12rem; } .tx-lines .tx-n { left:-2.1rem; width:1.6rem; } .tx-prayer { padding-left:0; font-size:1.18rem; } }
+
+/* Read a Latin text (28 December 2026): the reader's own text, and the card of the word he taps. */
+.rd textarea { display:block; width:100%; box-sizing:border-box; min-height:9.5rem; padding:10px 12px; border:1px solid var(--rule); border-radius:0; background:var(--paper); color:var(--ink); font:400 1.15rem/1.5 var(--serif); resize:vertical; }
+.rd textarea:focus { outline:2px solid var(--accent); outline-offset:-1px; }
+.rd-row { display:flex; flex-wrap:wrap; align-items:center; gap:4px 20px; margin:10px 0 0; font:400 1rem var(--sans); }
+.rd-row button, .rd-close { min-height:44px; padding:0; border:0; background:none; color:var(--ink); font:400 1rem var(--sans); text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.3em; cursor:pointer; }
+.rd-row .rd-go { font-weight:500; font-size:1.1rem; text-decoration-thickness:2px; }
+#rd-status { color:var(--soft); }
+.rd-text { margin-top:14px; font-size:1.3rem; line-height:1.75; }
+.rd-text p { margin:0 0 .9em; white-space:pre-line; overflow-wrap:break-word; }
+.rd-text a { color:inherit; text-decoration:none; }
+.rd-text a:hover { text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.25em; }
+.rd-text a[aria-current] { color:var(--accent); text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.25em; }
+.rd-keep { margin:14px 0 0; color:var(--muted); font-size:.98rem; }
+.rd-card { position:fixed; inset:auto 0 0; z-index:20; max-height:46vh; overflow-y:auto; box-sizing:border-box; padding:4px max(16px, calc((100vw - 42rem) / 2)) 12px; border-top:1.5px solid var(--accent); background:var(--paper); }
+.rd-card ul { margin:0; padding:0; list-style:none; }
+.rd-card li { padding:6px 0 8px; border-top:1px solid var(--hair); }
+.rd-card p { margin:0; }
+.rd-top { display:flex; align-items:center; justify-content:space-between; font-size:1.25rem; }
+.rd-head a { display:inline-flex; align-items:center; min-height:36px; color:var(--ink); font-size:1.12rem; text-decoration-color:var(--accent); text-underline-offset:.25em; }
+.rd-form { color:var(--soft); font-size:1rem; }
+.rd-form span { color:var(--ink); font-style:italic; }
+.rd-less { opacity:.75; }
+.rd-tail { padding-top:6px; border-top:1px solid var(--hair); color:var(--soft); }
+@media (max-width:699.98px) { .rd-card { bottom:calc(59px + env(safe-area-inset-bottom, 0px)); } }
+html.typing .rd-card { display:none; }

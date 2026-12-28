@@ -50,6 +50,7 @@ if str(ROOT / 'scripts') not in sys.path:      # the tests load this file by its
 import loci  # noqa: E402  (the quotations: scripts/loci.py)
 import offline  # noqa: E402  (the whole lexicon packed for a device: scripts/offline.py)
 import paradigms  # noqa: E402  (the tables of a word's forms: scripts/paradigms.py)
+import reader  # noqa: E402  (a Latin text of one's own, read word by word: scripts/reader.py)
 import texts  # noqa: E402  (the whole prayers, hymns, and poems: scripts/texts.py)
 import loci_cards  # noqa: E402  (the flash cards of the quotations: scripts/loci_cards.py)
 import sharing  # noqa: E402  (what a shared link shows: scripts/sharing.py)
@@ -539,7 +540,7 @@ def service_worker(root, outputs):
     # page of the site, which was half of the time a build took (12 December 2026).
     games = {game['file'] for game in gap_games(root)} | {game['id'] + '.html' for game in PAGE_GAMES}
     files = sorted(path for path in outputs
-                   if path in ('index.html', 'topics.html', 'games.html', 'mine.html', 'loci.html', 'texts.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest')
+                   if path in ('index.html', 'topics.html', 'games.html', 'mine.html', 'loci.html', 'texts.html', 'reader.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest')
                    or path in games
                    or path.startswith('k/') or (path.startswith('assets/') and not path.endswith(('.txt', 'legacy.js'))))
     digest = hashlib.sha256()
@@ -2673,7 +2674,7 @@ def footer_links(up, about, search=True):
     the project. The grouping and the three names are Claude's."""
     row = lambda name, links: f'<p><span class="foot-h">{name}</span> <span class="foot-l">' + ' · '.join(f'<a href="{href}">{label}</a>' for href, label in links) + '</span></p>'
     return (row('Use', ([(f'{up}index.html', 'Search the lexicon')] if search else [])
-                + [(f'{up}topics.html', 'Topics'), (f'{up}loci.html', 'Quotations'), (f'{up}games.html', 'All games'), (f'{up}practice.html', 'Flash cards'),
+                + [(f'{up}topics.html', 'Topics'), (f'{up}loci.html', 'Quotations'), (f'{up}reader.html', 'Read a text'), (f'{up}games.html', 'All games'), (f'{up}practice.html', 'Flash cards'),
                    (f'{up}mine.html', 'Favourites and recents')])
             + row('How it is made', [(about, 'About'), (f'{up}how-we-decide.html', 'How we decide'), (f'{up}rulings.html', 'Rulings'),
                                      (f'{up}how-practice-works.html', 'How the practice works'), (f'{up}review.html', 'Review')])
@@ -3510,7 +3511,8 @@ def render_topics_page(site):
                       'topics.html', '', '<h1 class="page-title">Topics</h1>'
                       '<p class="az">From A to Z: <a href="words.html">the English words</a> · <a href="latin.html">the Latin words</a></p>'
                       f'<p class="az">{quotations_line(site)}</p>'
-                      + ('<p class="az"><a href="texts.html">Whole texts</a>: prayers, psalms, hymns, and poems, entire.</p>' if site.get('texts') else '') +
+                      + ('<p class="az"><a href="texts.html">Whole texts</a>: prayers, psalms, hymns, and poems, entire.</p>' if site.get('texts') else '')
+                      + '<p class="az"><a href="reader.html">Read a Latin text</a> of your own: tap a word for its meaning and its form.</p>' +
                       f'<ol class="toc">{items}</ol>', current='topics')
 
 
@@ -4778,7 +4780,7 @@ def fill(path, replacements):
 
 def render_sitemap(site, root=ROOT):
     pages = (['', 'topics.html', 'games.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'words.html', 'latin.html', 'practice.html', 'hora.html', 'chartae.html']
-             + [game['file'] for game in gap_games(root)] + [game['id'] + '.html' for game in PAGE_GAMES] + ['review.html'] + loci.paths(site['quotations']) + texts.paths(site.get('texts', []))
+             + [game['file'] for game in gap_games(root)] + [game['id'] + '.html' for game in PAGE_GAMES] + ['review.html'] + ['reader.html'] + loci.paths(site['quotations']) + texts.paths(site.get('texts', []))
              + [f'k/{key}.html' for key in site['categories']] + [f'c/{key}.html' for key in sorted(site['records'])]
              + [f'l/{slug}.html' for slug in sorted(w['slug'] for w in site['words'].values())])
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -5044,6 +5046,9 @@ def build_site(root=ROOT):
     for icon in sorted((root / 'src/icons').glob('*.png')) if (root / 'src/icons').exists() else []:
         outputs[f'assets/icons/{icon.name}'] = icon.read_bytes()
     outputs['mine.html'] = render_mine_page()
+    outputs['reader.html'] = reader.page(builder)
+    outputs['assets/reader.js'] = (root / 'src/reader.js').read_text(encoding='utf-8')
+    outputs['assets/reader-data.js'] = reader.script(site, builder)      # after the word pages, which say what each word means
     outputs['assets/mine.js'] = (root / 'src/mine.js').read_text(encoding='utf-8')
     outputs[sharing.IMAGE] = (root / 'src' / sharing.IMAGE).read_bytes()
     sharing.tag(outputs, site, all_games(root), builder)

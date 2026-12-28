@@ -16,7 +16,7 @@ const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript', css: 't
 const site = { other: new Map(), fail: new Set(), hold: new Map(), asked: [], slow: 0 };
 let browser, server, base, full;
 
-const SHARES = { c: 128, l: 128, loci: 64 };
+const SHARES = { c: 128, l: 128, loci: 64, texts: 8 };
 const bundleOf = path => {
   const kind = path.split('/')[0], count = SHARES[kind];
   return `${kind}-${count}-${String(createHash('sha256').update(path).digest().readUInt32BE(0) % count).padStart(3, '0')}`;

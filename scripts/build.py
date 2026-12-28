@@ -1027,12 +1027,12 @@ def paradigm_html(term, anchor):
     def table(t):
         columns = max(len(row) for row in t['rows']) - 1
         title = f'<caption>{escape(t["title"])}</caption>' if t['title'] else ''
-        top = ('<tr><td>' + ''.join(f'<th scope="col">{escape(h)}' for h in t['heads']) if t['heads'] and not t.get('group') else '')
+        top = ('<tr><td></td>' + ''.join(f'<th scope="col">{escape(h)}</th>' for h in t['heads']) + '</tr>' if t['heads'] and not t.get('group') else '')
         rows = []
         for label, *cells in t['rows']:
             same = columns > 2 and len(set(cells)) == 1
-            rows.append(f'<tr><th scope="row">{escape(label)}'
-                        + (f'<td lang="la" colspan="{columns}">{escape(cells[0])}' if same else ''.join(f'<td lang="la">{escape(c)}' for c in cells)))
+            rows.append(f'<tr><th scope="row">{escape(label)}</th>'
+                        + (f'<td lang="la" colspan="{columns}">{escape(cells[0])}</td>' if same else ''.join(f'<td lang="la">{escape(c)}</td>' for c in cells)) + '</tr>')
         kind = ' class="pl"' if t.get('group') and not t['heads'] else ''
         return f'<table{kind}>{title}{top}{"".join(rows)}</table>'
 

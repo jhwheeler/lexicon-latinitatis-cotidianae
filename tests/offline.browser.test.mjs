@@ -264,7 +264,8 @@ test('a bundle that is broken never gives a broken page, and is fetched again', 
   await page.goto(base + 'topics.html');
   await settings(page);
   await page.waitForFunction(() => JSON.parse(localStorage.getItem('lexicon-whole')).at > 0, null, { timeout: 20000 });
-  assert.deepEqual(bundlesAsked(), [`offline/${soap}.json.gz`]);
+  // The page that was open may have begun to fetch it when the connection came back, before it was left.
+  assert.deepEqual([...new Set(bundlesAsked())], [`offline/${soap}.json.gz`]);
   assert.equal(await there(), true);
   await context.close();
 });

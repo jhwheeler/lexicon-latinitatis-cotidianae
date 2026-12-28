@@ -87,6 +87,10 @@ Category headings, filter labels, per-category counts, and the hero entry total 
 - A quotation, or an example in an entry, that shares four consecutive words with a text of its author leads to it ("The whole text: …"), found by the builder. Nothing is linked by hand.
 - The psalms are the Clementine Vulgate's. Jerome's version from the Hebrew is not here: its text is a modern edition's.
 
+## Read a text
+
+`reader.html` (`scripts/reader.py`, `src/reader.js`) reads a Latin text of the reader's own on his device: at a tap a word shows the words it may be of, the likeliest first, what each means, and the form it stands in. `assets/reader-data.js` (1.1 MB, 0.4 MB gzipped; saved when the service worker installs) is generated and has no source file: the heads, their stems and endings (the linker's), and their glosses. The form is read from the table on the word's own page. A form without macrons is offered with them, and one typed with macrons is held to them. The text is kept under `lexicon-reader` on the device and is never sent.
+
 ## The words after Try
 
 `data/try.json` has the words offered under the front page's search. `src/mine.js` takes three English ones and a Latin one from it at each opening; what kind of word belongs in it is said in AGENTS.md, "The front page".

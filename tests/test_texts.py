@@ -11,6 +11,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import build  # noqa: E402
+import day  # noqa: E402
 import texts  # noqa: E402
 
 
@@ -48,6 +49,28 @@ class TextTests(unittest.TestCase):
                         texts.load(root, build.require, {'mensa': 1, 'mane': 1, 'vesper': 1})
             shutil.rmtree(root / 'data/texts')
             self.assertEqual(texts.load(root, build.require), [])
+
+
+class DayTests(unittest.TestCase):
+    RECORDS = {'soap': {}, 'good-night': {}}
+    QUOTATIONS = {'occasions': {'vesper': {}}}
+    GOOD = {'id': 'night', 'latin': 'Nox', 'english': 'Night', 'occasions': ['vesper'], 'say': ['good-night'], 'words': ['soap']}
+
+    def read(self, *moments):
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / 'data').mkdir()
+            (Path(folder) / 'data/day.json').write_text(json.dumps({'moments': moments}), encoding='utf-8')
+            return day.load(Path(folder), self.RECORDS, self.QUOTATIONS, build.require)
+
+    def test_a_moment_names_entries_and_occasions_that_are_there(self):
+        self.assertEqual(self.read(self.GOOD)[0]['id'], 'night')
+        for change in ({'say': ['gone']}, {'words': ['soap', 'soap']}, {'occasions': ['gone']}, {'extra': 1}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                self.read({**self.GOOD, **change})
+        with self.assertRaises(ValueError):
+            self.read(self.GOOD, self.GOOD)
+        with tempfile.TemporaryDirectory() as folder:
+            self.assertEqual(day.load(Path(folder), self.RECORDS, self.QUOTATIONS, build.require), [])
 
 
 if __name__ == '__main__':

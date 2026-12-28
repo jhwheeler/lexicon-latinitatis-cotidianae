@@ -1,0 +1,29 @@
+{
+  "note": "The pages of the day (day.html, day/<id>.html; scripts/day.py). Each moment names entries (say: sentences and commands; words) and the occasions of data/loci/index.json whose quotations and whole texts belong to it. The choice is Claude's, for the editor to correct.",
+  "moments": [
+    {"id": "waking", "latin": "Māne", "english": "Waking and getting up", "occasions": ["mane"],
+     "say": ["good-morning", "open-your-eyes", "did-you-sleep-well", "its-getting-light", "its-too-early", "what-time-is-it", "how-are-you", "im-fine", "its-sunny", "let-there-be-light"],
+     "words": ["wake-up", "wake-someone-up", "get-up", "sit-up", "dream", "nightmare", "yawn", "stretch-oneself", "sleepyhead", "early", "morning", "sunrise", "alarm-clock", "curtain", "window", "make-the-bed"]},
+    {"id": "washing-and-dressing", "latin": "Cultus corporis", "english": "Washing and getting dressed", "occasions": ["corpus"],
+     "say": ["may-i-go-to-the-toilet", "sit-still", "hold-my-hand", "stop-it", "let-me-try", "well-done-praise"],
+     "words": ["be-dirty", "wash", "turn-on-tap", "turn-off-tap", "soap", "face", "dry-yourself", "bath-towel", "hand-towel", "brush-teeth", "toothbrush", "toothpaste", "rinse-mouth", "spit-out", "comb", "hair", "toilet", "potty", "bathtub", "take-a-shower", "splash", "get-dressed", "put-on", "take-off", "naked", "underpants", "socks", "trousers", "shirt", "jacket", "button-up", "zip", "put-shoes-on", "shoelace", "inside-out", "back-to-front"]},
+    {"id": "table", "latin": "Mēnsa", "english": "At the table", "occasions": ["mensa"],
+     "say": ["come-and-eat", "dinner-is-ready", "whats-for-dinner", "enjoy-your-meal", "help-yourself", "please", "thank-you", "youre-welcome", "dont-talk-with-your-mouth-full", "its-burnt", "may-i-leave-the-table"],
+     "words": ["be-hungry", "be-thirsty", "breakfast", "lunch", "dinner", "set-the-table", "plate", "cup", "spoon", "fork", "knife", "napkin", "bread", "water", "milk", "juice", "pour", "cut", "taste", "tasty", "eat-up", "full", "spill", "leftovers", "clear-the-table"]},
+    {"id": "kitchen-and-house", "latin": "Culīna et domus", "english": "Kitchen and housework", "occasions": ["culina", "domus"],
+     "say": ["dont-touch", "be-right-back", "come-here", "wait-a-moment", "its-not-my-fault"],
+     "words": ["cook", "recipe", "apron", "chop", "stir", "boil", "frying-pan", "cooking-pot", "stove", "oven", "salt", "wash-up", "dishwasher", "tidy-up", "put-away", "sweep", "broom", "dustpan", "vacuum", "mop", "dust", "laundry", "washing-machine", "hang-out-the-washing", "fold", "iron", "rubbish-bin"]},
+    {"id": "going-out", "latin": "Iter", "english": "Going out and travelling", "occasions": ["iter", "salutatio"],
+     "say": ["lets-go", "where-are-we-going", "hurry-up", "theres-no-hurry", "wait-for-me", "hold-my-hand", "look-both-ways", "look-where-youre-going", "dont-go-far", "here-we-are", "goodbye", "see-you-soon", "see-you-tomorrow"],
+     "words": ["door", "key", "lock-verb", "hat", "coat", "umbrella", "backpack", "get-in", "car-seat", "seatbelt", "drive", "road", "traffic-light", "gate", "turn-left", "turn-right", "straight-on", "how-far", "near", "far", "walk", "bus", "train", "ticket", "arrive", "get-out", "come-home"]},
+    {"id": "play", "latin": "Lūdus", "english": "Playing", "occasions": ["ludus", "animalia"],
+     "say": ["my-turn", "your-turn", "let-me-try", "try-again", "careful-dont-fall", "ready-steady-go", "bravo", "well-done-praise", "give-me-five", "dont-cheat", "im-gonna-get-you", "im-sorry", "jump-down"],
+     "words": ["play", "toy", "doll", "ball", "throw", "catch-ball", "kick", "take-turns", "share", "swing-apparatus", "slide", "seesaw", "climbing-frame", "climb", "run", "jump", "hide-and-seek", "count", "win", "lose", "sandpit", "bucket", "spade", "building-blocks", "jigsaw-puzzle", "draw-picture", "crayon", "play-nicely"]},
+    {"id": "work-and-study", "latin": "Negōtium et studium", "english": "Work and study", "occasions": ["negotium", "schola"],
+     "say": ["dont-interrupt-me", "ive-finished", "listen-carefully", "do-you-get-it", "repetition-is-the-mother-of-learning", "what-now", "dont-give-up"],
+     "words": ["work", "study", "read", "read-aloud", "write", "learn-by-heart", "book", "page", "pen", "pencil", "paper", "desk", "computer", "laptop", "email", "send", "list", "deadline", "meeting", "focus", "be-distracted", "break", "coffee", "tired", "finishing-touches", "homework", "lesson", "ask", "answer"]},
+    {"id": "bedtime", "latin": "Vesper et somnus", "english": "Evening and bedtime", "occasions": ["vesper"],
+     "say": ["good-evening", "its-getting-dark", "its-time-to-sleep", "im-sleepy", "what-did-you-do-today", "what-did-you-like-best", "tell-me-a-story", "once-upon-a-time", "quiet", "close-your-eyes", "i-cant-sleep", "dont-be-afraid", "i-love-you", "sweet-dreams", "good-night", "sleep-well"],
+     "words": ["evening", "bedtime", "pyjamas", "slippers", "bed", "cot", "pillow", "blanket", "tuck-in", "teddy-bear", "story", "tell-a-story", "lullaby", "sing-a-lullaby", "pray", "bless", "kiss", "hug", "lamp", "night-light", "switch-off", "moon", "star", "afraid-of-the-dark", "go-to-bed", "drift-off-to-sleep", "sleep-through", "snore"]}
+  ]
+}

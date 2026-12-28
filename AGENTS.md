@@ -202,6 +202,10 @@ Jack, 28 December 2026: he had met a prayer in an entry, "sed nōn integrum", an
 - They are packed for offline use with the entries (`SHARES`, `IN_BUNDLE`), and `texts.html` is saved when the service worker installs.
 - The Latin follows the lexicon's spelling, but a poet's text keeps its edition's spellings, as the quotations do. `check_quantities.py` does not read them.
 
+## Through the day
+
+`day.html` and `day/` (Jack, 28 December 2026): what to say from waking to bedtime, on one page for each moment; see "Through the day" in `docs/data-format.md`. The moments, the choice of entries, and the English are Claude's, for Jack to correct. The pages have no data of their own but the lists of ids: a sentence or a word is corrected in its entry. They are reached from the front page's topics and `topics.html`, and saved when the service worker installs.
+
 ## Read a text
 
 Jack, 28 December 2026 («ita!», to Claude's proposal): `reader.html`, where a Latin text of one's own is pasted and its words open at a tap; see "Read a text" in `docs/data-format.md`. The page, its place (the footer of every page, and `topics.html`), and every string are Claude's, for Jack to judge. **What a reader pastes never leaves his device**: no request but for the lexicon's own pages, and never the text or its words to the Worker. The page offers several words where a form may be of several; unlike a link in the lexicon's own texts it need not choose, but the likeliest must come first.

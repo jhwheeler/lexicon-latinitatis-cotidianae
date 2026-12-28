@@ -163,7 +163,7 @@ test('a line leads to its whole text, from an entry and from the quotations, and
   assert.equal(await page.locator('h1').textContent(), 'Pater noster');
   assert.equal(await page.locator('.tx-lines li').count(), await page.locator('.tx-v').count());
   await page.setViewportSize({ width: 320, height: 568 });
-  for (const path of ['texts.html', 'texts/pater-noster.html', 'texts/tityre-tu-patulae.html', 'texts/psalmus-103.html']) {
+  for (const path of ['texts.html', 'texts/pater-noster.html', 'texts/tityre-tu-patulae.html', 'texts/psalmus-103.html', 'day.html', 'day/bedtime.html', 'day/washing-and-dressing.html']) {
     await page.goto(base + path);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, path);
   }

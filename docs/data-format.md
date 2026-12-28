@@ -91,6 +91,10 @@ Category headings, filter labels, per-category counts, and the hero entry total 
 
 `reader.html` (`scripts/reader.py`, `src/reader.js`) reads a Latin text of the reader's own on his device: at a tap a word shows the words it may be of, the likeliest first, what each means, and the form it stands in. `assets/reader-data.js` (1.1 MB, 0.4 MB gzipped; saved when the service worker installs) is generated and has no source file: the heads, their stems and endings (the linker's), and their glosses. The form is read from the table on the word's own page. A form without macrons is offered with them, and one typed with macrons is held to them. The text is kept under `lexicon-reader` on the device and is never sent.
 
+## Through the day
+
+`data/day.json` has the moments of a day, from waking to bedtime (Jack, 28 December 2026: «optimē», to Claude's proposal). Each names the entries whose sentences are said then (`say`), its words (`words`), and the occasions of `data/loci/index.json` (`occasions`) whose quotations and whole texts belong to it. `scripts/day.py` draws `day.html` and `day/<id>.html`: under a word it puts the shortest example of the entry that has the word in it and can be said in a breath; of the quotations the eight most usable, no more than two of one author, those for small children first. The builder refuses an entry or an occasion that is not there, so an entry renamed or merged must be renamed here too. Look at the first term of an entry before naming it: *well-done* is the meat, and *well-done-praise* the praise.
+
 ## The words after Try
 
 `data/try.json` has the words offered under the front page's search. `src/mine.js` takes three English ones and a Latin one from it at each opening; what kind of word belongs in it is said in AGENTS.md, "The front page".

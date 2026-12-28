@@ -50,6 +50,7 @@ if str(ROOT / 'scripts') not in sys.path:      # the tests load this file by its
 import loci  # noqa: E402  (the quotations: scripts/loci.py)
 import offline  # noqa: E402  (the whole lexicon packed for a device: scripts/offline.py)
 import paradigms  # noqa: E402  (the tables of a word's forms: scripts/paradigms.py)
+import day  # noqa: E402  (what to say from waking to bedtime: scripts/day.py)
 import reader  # noqa: E402  (a Latin text of one's own, read word by word: scripts/reader.py)
 import texts  # noqa: E402  (the whole prayers, hymns, and poems: scripts/texts.py)
 import loci_cards  # noqa: E402  (the flash cards of the quotations: scripts/loci_cards.py)
@@ -540,9 +541,9 @@ def service_worker(root, outputs):
     # page of the site, which was half of the time a build took (12 December 2026).
     games = {game['file'] for game in gap_games(root)} | {game['id'] + '.html' for game in PAGE_GAMES}
     files = sorted(path for path in outputs
-                   if path in ('index.html', 'topics.html', 'games.html', 'mine.html', 'loci.html', 'texts.html', 'reader.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest')
+                   if path in ('index.html', 'topics.html', 'games.html', 'mine.html', 'loci.html', 'texts.html', 'reader.html', 'day.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest')
                    or path in games
-                   or path.startswith('k/') or (path.startswith('assets/') and not path.endswith(('.txt', 'legacy.js'))))
+                   or path.startswith(('k/', 'day/')) or (path.startswith('assets/') and not path.endswith(('.txt', 'legacy.js'))))
     digest = hashlib.sha256()
     for path in files:
         content = outputs[path]
@@ -3510,6 +3511,7 @@ def render_topics_page(site):
     return page_shell(f'Topics · {SITE_NAME}', f'The {len(keys)} topics of an English–Latin dictionary of everyday life, from conversation and the body to the town and the church.',
                       'topics.html', '', '<h1 class="page-title">Topics</h1>'
                       '<p class="az">From A to Z: <a href="words.html">the English words</a> · <a href="latin.html">the Latin words</a></p>'
+                      + ('<p class="az"><a href="day.html">Through the day</a>: what to say from waking to bedtime.</p>' if site.get('day') else '') +
                       f'<p class="az">{quotations_line(site)}</p>'
                       + ('<p class="az"><a href="texts.html">Whole texts</a>: prayers, psalms, hymns, and poems, entire.</p>' if site.get('texts') else '')
                       + '<p class="az"><a href="reader.html">Read a Latin text</a> of your own: tap a word for its meaning and its form.</p>' +
@@ -4361,7 +4363,8 @@ def render_index(root, site):
     total = len(site['records']) + len(site['legacy'])
     replacements = {'theme': THEME_INIT, 'app': app_head(''), 'legacy': redirect, 'settings': SETTINGS, 'footer_links': footer_links('', '#about', False),
                     'nav': site_nav('', 'search'), 'try': try_line(root, site), 'tiles': game_tiles(root),
-                    'games_count': str(len(games)), 'quotations': quotations_shelf(site), 'topics': topics, 'topics_count': str(len(keys)),
+                    'games_count': str(len(games)), 'quotations': quotations_shelf(site), 'topics': topics,
+                    'day': '<p class="az"><a href="day.html">Through the day</a>: what to say from waking to bedtime, on a page for each moment.</p>' if site.get('day') else '', 'topics_count': str(len(keys)),
                     'search': search_block('', None, total), 'total': f'{total:,}', 'flag_it': FLAG_KEPT,
                     'record_count': f'{len(site["records"]):,}', 'about_count': about_count(len(site['records'])),
                     'updated': f'<time datetime="{(day := updated(root))}">{human_date(day)}</time>',
@@ -4780,7 +4783,7 @@ def fill(path, replacements):
 
 def render_sitemap(site, root=ROOT):
     pages = (['', 'topics.html', 'games.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'words.html', 'latin.html', 'practice.html', 'hora.html', 'chartae.html']
-             + [game['file'] for game in gap_games(root)] + [game['id'] + '.html' for game in PAGE_GAMES] + ['review.html'] + ['reader.html'] + loci.paths(site['quotations']) + texts.paths(site.get('texts', []))
+             + [game['file'] for game in gap_games(root)] + [game['id'] + '.html' for game in PAGE_GAMES] + ['review.html'] + ['reader.html'] + day.paths(site.get('day', [])) + loci.paths(site['quotations']) + texts.paths(site.get('texts', []))
              + [f'k/{key}.html' for key in site['categories']] + [f'c/{key}.html' for key in sorted(site['records'])]
              + [f'l/{slug}.html' for slug in sorted(w['slug'] for w in site['words'].values())])
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -4975,6 +4978,7 @@ def build_site(root=ROOT):
     loci.connect(quotations, site['records'], builder)
     loci.occurrences(quotations, site, builder)      # the words of the quotations: the word pages below read them too
     site['texts'] = whole
+    site['day'] = day.load(root, site['records'], quotations, require)
     site['text_links'], site['texts_named'] = texts.connect(whole, quotations, site['records'], builder)
     LINK_TOTALS.update(link_totals(site))
     outputs = {'index.html': render_index(root, site)}
@@ -5011,6 +5015,7 @@ def build_site(root=ROOT):
         outputs[f'l/{info["slug"]}.html'] = render_word_page(head, info, site)
     outputs.update(loci.pages(quotations, site, builder))
     outputs.update(texts.pages(whole, site, builder))
+    outputs.update(day.pages(site['day'], quotations, whole, site, builder))
     outputs['practice.html'] = fill(root / 'src/practice.html', {
         'theme': THEME_INIT, 'app': app_head(''), 'header': site_header('', current='play'), 'footer': site_footer(''), 'intro': game_intro(PRACTICE, bilingual=True),
         'gap_games': gap_game_links(games, ' · '), 'page_games': page_game_links(' · ')})

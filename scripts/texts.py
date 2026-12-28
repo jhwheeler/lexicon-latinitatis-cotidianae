@@ -29,7 +29,7 @@ SOURCES = {
     'poem': '', 'passage': '',
 }
 _FIELDS = {'slug', 'kind', 'title', 'author', 'citation', 'metre', 'lines', 'glosses', 'order', 'english', 'about'}
-_OPTIONAL = {'version', 'translation', 'occasions', 'concepts'}
+_OPTIONAL = {'version', 'translation', 'beside', 'occasions', 'concepts'}
 
 
 def load(root, require, occasions=()):
@@ -43,6 +43,8 @@ def load(root, require, occasions=()):
         require(text['kind'] in KINDS, f'{where}: no such kind as {text["kind"]}')
         require(text['lines'] and all({'n', 'text'} <= set(line) and line['text'].strip() for line in text['lines']), f'{where}: a line without text or number')
         require('version' not in text or len(text['version']) == len(text['lines']), f'{where}: the version has not a line to each line')
+        require('version' in text or 'beside' not in text, f'{where}: something beside a version that is not there')
+        require(set(text.get('beside', ())) <= {str(line['n']) for line in text['lines']}, f'{where}: something beside a line that is not there')
         require(('version' in text) == ('translation' in text), f'{where}: a version needs its translation named, and a translation its version')
         require(set(text.get('occasions', ())) <= set(occasions) or not occasions, f'{where}: an occasion that data/loci/index.json does not have')
         out.append(text)
@@ -129,6 +131,9 @@ def _lines(text, links):
         classes = ' '.join(name for name, on in (('in', line.get('indent')), ('st', line.get('stanza'))) if on)
         speaker = f'<b class="tx-who" lang="la">{escape(line["speaker"])}</b>' if line.get('speaker') else ''
         version = f'<span class="tx-v">{escape(text["version"][n])}</span>' if 'version' in text else ''
+        if number in text.get('beside', ()):       # the KJV where it says something else; or the sense of the Latin, where the English does
+            mark = '<abbr title="King James Version">KJV</abbr>' if text['kind'] == 'psalm' else 'Latin'
+            version += f'<span class="tx-b"><span class="tx-m">{mark}</span> {escape(text["beside"][number])}</span>'
         out.append(f'<li id="v{number}"{f" class={chr(34)}{classes}{chr(34)}" if classes else ""}>{speaker}'
                    + (f'<span class="tx-n">{number}</span>' if shown else '')
                    + f'<span class="tap" lang="la">{links.text(line["text"])}</span>{version}</li>')
@@ -142,9 +147,8 @@ def _page(text, before, after, site, b):
     place = ' · '.join(x for x in (escape(text['citation']), f'<span lang="la">{escape(text["metre"])}</span>' if text['metre'] else '') if x)
     body = [f'<article class="text"><p class="kind"><a href="../texts.html">Whole texts</a> · <a href="../texts.html#{text["kind"]}">{heading}</a></p>'
             f'<h1 class="hw" lang="la">{escape(_name(text))}</h1><p class="tx-title">{escape(text["english"])}</p>'
-            f'<p class="tx-place">{escape(author) + " · " if author and text["citation"][:3] != author[:3] else ""}{place}</p><p class="tx-about">{escape(text["about"])}</p>', _lines(text, links)]
-    if 'translation' in text:
-        body.append(f'<p class="tx-note">The English: {escape(text["translation"])}</p>')
+            f'<p class="tx-place">{escape(author) + " · " if author and text["citation"][:3] != author[:3] else ""}{place}</p><p class="tx-about">{escape(text["about"])}</p>'
+            + (f'<p class="tx-whose">The English: {escape(text["translation"])}</p>' if 'translation' in text else ''), _lines(text, links)]
     if text['glosses']:
         body.append('<section class="sec" aria-labelledby="gl-h"><div class="sec-head"><h2 id="gl-h">Words explained in Latin</h2></div><ul class="tx-gl" lang="la">'
                     + ''.join(f'<li>{escape(gloss)}</li>' for gloss in text['glosses']) + '</ul></section>')

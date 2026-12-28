@@ -1583,6 +1583,27 @@ test('the words of one root lead to one another: the acrobat to the trampoline, 
                    ['Same family as volō, volāre, volāvī, volātum:', 'Same family as volō, velle, voluī:']);
 });
 
+test('the forms of a word: the entry leads to the table, which opens, and a phone does not scroll sideways', async () => {
+  await page.goto(pageUrl('c/dictionary.html'));
+  const link = page.locator('.term .gram a.wikt').first();
+  assert.equal(await link.getAttribute('href'), '../l/lexicon.html#forms');
+  await link.click();
+  await page.waitForURL(/l\/lexicon\.html#forms$/);
+  const table = page.locator('#forms');
+  assert.equal(await table.evaluate(node => node.open), true);
+  assert.deepEqual(await table.locator('tr').nth(3).locator('td').allTextContents(), ['lexicō', 'lexicīs']);
+  // Opened without the anchor, the table is folded, and the word "declension" opens it
+  await page.goto(pageUrl('l/lexicon.html'));
+  assert.equal(await table.evaluate(node => node.open), false);
+  await page.locator('.gram a.wikt').click();
+  await page.waitForFunction(() => document.getElementById('forms').open);
+  // The labels are English: the display options do not rewrite them, and the forms they do
+  await page.goto(pageUrl('l/moneo.html#forms'));
+  assert.equal(await page.locator('#forms td').first().getAttribute('lang'), 'la');
+  assert.equal(await page.locator('#forms details').count() > 3, true);
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+});
+
 test('a long family: every link reaches a page, the entry shows the nearest and sends on, and a phone does not scroll sideways', async () => {
   await page.goto(pageUrl('c/send.html'));
   const line = page.locator('.term .family');

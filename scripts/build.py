@@ -49,6 +49,7 @@ if str(ROOT / 'scripts') not in sys.path:      # the tests load this file by its
     sys.path.insert(0, str(ROOT / 'scripts'))
 import loci  # noqa: E402  (the quotations: scripts/loci.py)
 import offline  # noqa: E402  (the whole lexicon packed for a device: scripts/offline.py)
+import paradigms  # noqa: E402  (the tables of a word's forms: scripts/paradigms.py)
 import loci_cards  # noqa: E402  (the flash cards of the quotations: scripts/loci_cards.py)
 import sharing  # noqa: E402  (what a shared link shows: scripts/sharing.py)
 SITE_URL = 'https://latinedicitur.com/'
@@ -991,10 +992,67 @@ def inflection(term):
     return ''
 
 
-def grammar_html(term):
-    """The term's grammar, with the words that name its declension or conjugation linked to the word
-    on Wiktionary (Jack, 13 November 2026): the lexicon prints no paradigms, and the link belongs on
-    the word it explains, not in a label of its own. Where the grammar does not name the declension
+@functools.lru_cache(maxsize=None)
+def word_paradigm(latin, gram):
+    """The tables of a term's forms, or nothing (scripts/paradigms.py)."""
+    return paradigms.paradigm(re.sub(r' \(\+[^)]*\)$', '', latin), gram)
+
+
+def form_anchors(info):
+    """The words of a page that have a table of forms, each as its number on the page and the id of
+    its table: {0: 'forms'}, or {0: 'forms', 1: 'forms-2'} for two words spelt alike."""
+    if 'form_anchors' not in info:
+        info['form_anchors'] = {n: 'forms' + (f'-{n + 1}' if n else '') for n, (shown, _) in enumerate(word_groups(info['uses']))
+                                if inflection(shown) and word_paradigm(shown['latin'], grammar(shown))}
+    return info['form_anchors']
+
+
+def forms_link(term, site, up):
+    """The address of the table of a term's forms on its word's page, or nothing."""
+    head = term_head(term['latin'])
+    info = site['words'].get(head) if inflection(term) else None
+    if not info:
+        return ''
+    anchors = form_anchors(info)
+    found = [n for n, (shown, _) in enumerate(word_groups(info['uses'])) if n in anchors
+             and dictionary_key(shown['latin']) == dictionary_key(term['latin'])]
+    return f'{up}l/{info["slug"]}.html#{anchors[found[0]]}' if found else ''
+
+
+def paradigm_html(term, anchor):
+    """The table of a word's forms, folded (Jack, 28 December 2026). A verb's tables are in groups,
+    each a fold of its own, the first of them open. Cells that are alike in every gender are one."""
+    found = word_paradigm(term['latin'], grammar(term))
+
+    def table(t):
+        columns = max(len(row) for row in t['rows']) - 1
+        title = f'<caption>{escape(t["title"])}</caption>' if t['title'] else ''
+        top = ('<tr><td></td>' + ''.join(f'<th scope="col">{escape(h)}</th>' for h in t['heads']) + '</tr>' if t['heads'] and not t.get('group') else '')
+        rows = []
+        for label, *cells in t['rows']:
+            same = columns > 2 and len(set(cells)) == 1
+            rows.append(f'<tr><th scope="row">{escape(label)}</th>'
+                        + (f'<td lang="la" colspan="{columns}">{escape(cells[0])}</td>' if same else ''.join(f'<td lang="la">{escape(c)}</td>' for c in cells)) + '</tr>')
+        kind = ' class="pl"' if t.get('group') and not t['heads'] else ''
+        return f'<table{kind}>{title}{top}{"".join(rows)}</table>'
+
+    groups = {}
+    for t in found['tables']:
+        groups.setdefault(t.get('group', ''), []).append(t)
+    if len(groups) == 1:
+        body = '<div class="pt">' + ''.join(table(t) for t in found['tables']) + '</div>'
+    else:
+        body = ''.join(f'<details class="pg"{" open" if n == 0 else ""}><summary>{escape(name)}</summary><div class="pt">'
+                       + ''.join(table(t) for t in tables) + '</div></details>' for n, (name, tables) in enumerate(groups.items()))
+    note = f'<p class="pn">{escape(found["note"])}</p>' if found['note'] else ''
+    return f'<details class="paradigm" id="{anchor}"><summary>{inflection(term)}</summary>{note}{body}</details>'
+
+
+def grammar_html(term, forms=''):
+    """The term's grammar, with the words that name its declension or conjugation linked to the table
+    of the word's forms (forms, its address; Jack, 28 December 2026), or, for a word that has no
+    table, to the word on Wiktionary (Jack, 13 November 2026). The link belongs on the word it
+    explains, not in a label of its own. Where the grammar does not name the declension
     or conjugation ("verb", or none given), the bare word is added and linked. A term of several
     words, an adverb, a particle or a form of another word has no such link; its word page lists
     Wiktionary among the dictionaries."""
@@ -1005,6 +1063,8 @@ def grammar_html(term):
     match = re.search(rf'(?:{ordinal}(?: and {ordinal})? )?{label}', text)
     link = (f'<a class="wikt" href="{wiktionary_url(head)}" title="{label.capitalize()} of {escape(head, quote=True)} on Wiktionary" '
             'rel="noopener noreferrer" target="_blank">')
+    if forms:
+        link = f'<a class="wikt" href="{forms}" title="The forms of {escape(head, quote=True)}">'
     if match:
         return text[:match.start()] + link + match[0] + '</a>' + text[match.end():]
     return text + (', ' if text else '') + link + label + '</a>'
@@ -2582,12 +2642,12 @@ def ours_mark(term):
     return OURS_MARK if term.get('period') == 'ours' else ''
 
 
-def term_meta(term, linked=False, after=lambda evidence: ''):
-    """The line under a term: its grammar (on a page, with its link to Wiktionary), its status unless
+def term_meta(term, linked=False, forms='', after=lambda evidence: ''):
+    """The line under a term: its grammar (on a page, with its link to the word's forms), its status unless
     recommended, its period and evidence, each piece of evidence with what `after` puts behind it."""
     status = (f'<span class="lab status-{term["status"]}">{STATUS_LABELS[term["status"]]}</span>'
               if term['status'] != 'recommended' else '')
-    return ' · '.join(x for x in (grammar_html(term) if linked else escape(grammar(term)), status, f'<span class="lab">{PERIODS[term["period"]]}</span>',
+    return ' · '.join(x for x in (grammar_html(term, forms) if linked else escape(grammar(term)), status, f'<span class="lab">{PERIODS[term["period"]]}</span>',
                                   '; '.join(evidence + after(evidence) for evidence in term.get('evidence', []))) if x)
 
 
@@ -2724,7 +2784,7 @@ def render_concept(record, site):
     block = [f'<aside class="side"><p>{labels(main)}</p>{evidence}</aside>', notes(main),
              f'<p class="lemma" lang="la">{ours_mark(main)}<b>{head}</b>{refs(main)}{rest}</p>']
     if grammar_html(main):
-        block.append(f'<p class="gram">{grammar_html(main)}</p>')
+        block.append(f'<p class="gram">{grammar_html(main, forms_link(main, site, "../"))}</p>')
     if gloss and gloss.strip().lower() != record['english'].strip().lower():
         block.append(f'<p class="def">{escape(gloss)}</p>')
     if 'register' in main:
@@ -2741,7 +2801,7 @@ def render_concept(record, site):
         for term in others:
             head, rest = links.latin(term['latin'])
             side = notes(term)
-            meta = term_meta(term, linked=True, after=in_quotations(term))
+            meta = term_meta(term, linked=True, forms=forms_link(term, site, '../'), after=in_quotations(term))
             gloss = f'<span class="gloss" lang="en"> — {escape(term["gloss"])}</span>' if term.get('gloss') else ''
             item = [side, f'<p class="lemma" lang="la">{ours_mark(term)}<b>{head}</b>{refs(term)}{rest}{gloss}</p>',
                     f'<p class="meta-line">{meta}</p>']
@@ -3006,17 +3066,19 @@ def render_word_page(head, info, site):
     for n, (shown, mine) in enumerate(word_groups(uses)):
         if shown['latin'] != head:
             parts.append(f'<p class="forms" lang="la">{escape(shown["latin"])}</p>')
-        gram = grammar_html(shown) or next((grammar_html(t) for _, t in mine if grammar_html(t)), '')
+        anchor = form_anchors(info).get(n, '')
+        gram = grammar_html(shown, anchor and '#' + anchor) or next((grammar_html(t) for _, t in mine if grammar_html(t)), '')
         if gram:
             parts.append(f'<p class="gram">{gram}</p>')
+        table = paradigm_html(shown, anchor) if anchor else ''
         if n in tables:
             # A table of senses stands where the line of glosses stood, and its first three senses
             # are what the page's description says the word means.
             found = [plain(sense['gloss']) for sense in tables[n]['senses'][:3]]
-            parts.append(sense_table_html(tables[n], n, head, links))
+            parts += [table, sense_table_html(tables[n], n, head, links)]
         else:
             found = distinct_glosses(t.get('gloss', r['english']) for r, t in mine)
-            parts.append(f'<p class="def">{escape("; ".join(found))}</p>')
+            parts += [f'<p class="def">{escape("; ".join(found))}</p>', table]
         meanings = found if n == 0 else meanings + [m for m in found if m not in meanings]
 
     items = []

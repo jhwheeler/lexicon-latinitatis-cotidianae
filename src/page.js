@@ -291,6 +291,16 @@
     if (kept !== 'all') apply(kept);
   });
 
+  // The table of a word's forms is folded. A link that leads to it (the word "declension" or
+  // "conjugation", here or in an entry) opens it; without scripts the reader opens it himself.
+  const openForms = () => {
+    const table = /^#forms(-\d+)?$/.test(location.hash) && document.getElementById(location.hash.slice(1));
+    if (table) { table.open = true; table.scrollIntoView({ block: 'start' }); }
+  };
+  addEventListener('hashchange', openForms);
+  document.querySelectorAll('a.wikt[href^="#forms"]').forEach(link => link.addEventListener('click', () => setTimeout(openForms)));
+  openForms();
+
   // Other senses (Jack, 1 December 2026): on a Latin word's page the senses its table leaves out
   // are folded to a few lines, fading into the page, with "Show more" under them. Without scripts
   // they are all there; a list no taller than the fold is left as it is.

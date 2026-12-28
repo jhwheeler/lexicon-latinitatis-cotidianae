@@ -508,6 +508,8 @@ class BuildTests(unittest.TestCase):
         self.assertTrue(link.startswith('noun, <a class="wikt"'))
         self.assertTrue(link.endswith('>third declension</a>'))
         self.assertNotIn('on Wiktionary</a>', link)
+        # A word with a table of its forms leads there, and not away from the lexicon.
+        self.assertIn('href="../l/jus.html#forms"', builder.grammar_html({'latin': 'jūs, jūris n.'}, '../l/jus.html#forms'))
         both = builder.grammar_html({'latin': 'bonus', 'grammar': 'adjective, first and second declension; comparative melior'})
         self.assertIn('>first and second declension</a>; comparative melior', both)
         # A verb whose grammar names no conjugation gets the bare word, linked.

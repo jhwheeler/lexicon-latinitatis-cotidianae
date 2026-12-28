@@ -482,6 +482,23 @@ p.kind.has-share { display:flex; align-items:center; justify-content:space-betwe
 .forms { margin:6px 0 0; font-size:1.2rem; }
 .gram { margin:2px 0 0; color:var(--muted); font-style:italic; }
 .wikt { white-space:nowrap; }
+/* The table of a word's forms (28 December 2026): folded under the word; a verb's groups are folds of their own. */
+.paradigm { margin:10px 0 4px; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); scroll-margin-top:16px; }
+.paradigm summary { display:flex; align-items:center; justify-content:space-between; min-height:44px; cursor:pointer; list-style:none; color:var(--ink); font:500 1.02rem var(--sans); }
+.paradigm summary::-webkit-details-marker { display:none; }
+.paradigm summary::after { content:"+"; color:var(--accent); font:400 1.35rem/1 var(--sans); }
+.paradigm details[open] > summary::after, .paradigm[open] > summary::after { content:"−"; }
+.paradigm .pg { border-top:1px solid var(--hair); }
+.paradigm .pg > summary { color:var(--soft); font-weight:400; }
+.paradigm .pn { margin:0 0 8px; color:var(--soft); font-style:italic; }
+.pt { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap:14px 28px; padding:2px 0 14px; overflow-x:auto; }
+.pt table { width:100%; table-layout:fixed; align-self:start; border-collapse:collapse; font-size:1.02rem; line-height:1.4; }
+.pt caption { padding:0 0 2px; color:var(--rubric); font-variant-caps:small-caps; letter-spacing:.04em; text-align:left; }
+.pt th { width:2.9rem; padding:3px 8px 3px 0; color:var(--muted); font:400 .92rem/1.4 var(--sans); text-align:left; vertical-align:baseline; }
+.pt th[scope="col"] { width:auto; }
+.pt .pl th { width:8.6rem; }
+.pt td { padding:3px 8px 3px 0; vertical-align:baseline; overflow-wrap:break-word; }
+.pt tr + tr > * { border-top:1px solid var(--hair); }
 .def { margin:6px 0 0; font-size:1.25rem; }
 .def + .forms { margin-top:18px; }   /* a second word under the same head: volō, velle after volō, volāre */
 .comment { margin:8px 0 0; }

@@ -40,7 +40,7 @@ class TextTests(unittest.TestCase):
             root = Path(folder)
             (root / 'data/texts').mkdir(parents=True)
             text = json.loads((ROOT / 'data/texts/pater-noster.json').read_text(encoding='utf-8'))
-            for change in ({'kind': 'song'}, {'slug': 'other'}, {'version': ['one']}, {'translation': None}, {'lines': []}, {'extra': 1}, {'occasions': ['nowhere']}):
+            for change in ({'kind': 'song'}, {'slug': 'other'}, {'version': ['one']}, {'translation': None}, {'beside': {'99': 'x'}}, {'lines': []}, {'extra': 1}, {'occasions': ['nowhere']}):
                 with self.subTest(change=change):
                     changed = {key: value for key, value in {**text, **change}.items() if value is not None}
                     (root / 'data/texts/pater-noster.json').write_text(json.dumps(changed), encoding='utf-8')

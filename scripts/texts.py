@@ -14,7 +14,7 @@ import loci
 
 KINDS = {   # in the order of texts.html: the singular over a page, the heading, and the line under it
     'prayer': ('Prayer', 'Prayers', 'Prayers for the times of the day, for meals, for work, for a journey, and for feasts, with the English under each line.'),
-    'psalm': ('Psalm', 'Psalms', 'From the Latin Bible (the Clementine Vulgate), by its own numbers, with the Hebrew number in brackets.'),
+    'psalm': ('Psalm', 'Psalms', 'From the Latin Bible (the Clementine Vulgate), by its own numbers, with the Hebrew number in brackets, and the English of the Douay–Rheims Bible under each verse.'),
     'hymn': ('Hymn', 'Hymns', 'Hymns of Ambrose and Prudentius, entire.'),
     'poem': ('Poem', 'Poems', 'Poems of Catullus, Vergil, Horace, Ovid, Martial, and Hadrian, entire.'),
     'passage': ('From a longer poem', 'Passages', 'Well-known passages from longer poems.'),
@@ -29,7 +29,7 @@ SOURCES = {
     'poem': '', 'passage': '',
 }
 _FIELDS = {'slug', 'kind', 'title', 'author', 'citation', 'metre', 'lines', 'glosses', 'order', 'english', 'about'}
-_OPTIONAL = {'version', 'occasions', 'concepts'}
+_OPTIONAL = {'version', 'translation', 'occasions', 'concepts'}
 
 
 def load(root, require, occasions=()):
@@ -43,6 +43,7 @@ def load(root, require, occasions=()):
         require(text['kind'] in KINDS, f'{where}: no such kind as {text["kind"]}')
         require(text['lines'] and all({'n', 'text'} <= set(line) and line['text'].strip() for line in text['lines']), f'{where}: a line without text or number')
         require('version' not in text or len(text['version']) == len(text['lines']), f'{where}: the version has not a line to each line')
+        require(('version' in text) == ('translation' in text), f'{where}: a version needs its translation named, and a translation its version')
         require(set(text.get('occasions', ())) <= set(occasions) or not occasions, f'{where}: an occasion that data/loci/index.json does not have')
         out.append(text)
     return sorted(out, key=lambda text: text['order'])
@@ -142,6 +143,8 @@ def _page(text, before, after, site, b):
     body = [f'<article class="text"><p class="kind"><a href="../texts.html">Whole texts</a> · <a href="../texts.html#{text["kind"]}">{heading}</a></p>'
             f'<h1 class="hw" lang="la">{escape(_name(text))}</h1><p class="tx-title">{escape(text["english"])}</p>'
             f'<p class="tx-place">{escape(author) + " · " if author and text["citation"][:3] != author[:3] else ""}{place}</p><p class="tx-about">{escape(text["about"])}</p>', _lines(text, links)]
+    if 'translation' in text:
+        body.append(f'<p class="tx-note">The English: {escape(text["translation"])}</p>')
     if text['glosses']:
         body.append('<section class="sec" aria-labelledby="gl-h"><div class="sec-head"><h2 id="gl-h">Words explained in Latin</h2></div><ul class="tx-gl" lang="la">'
                     + ''.join(f'<li>{escape(gloss)}</li>' for gloss in text['glosses']) + '</ul></section>')

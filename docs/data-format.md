@@ -80,7 +80,7 @@ Category headings, filter labels, per-category counts, and the hero entry total 
 
 - `slug`, the name of the file; `kind`: `prayer`, `psalm`, `hymn`, `poem`, or `passage`; `order`, its place; `title` in Latin; `author`; `citation`, in the form the entries use, since the author is known by it; `metre`; `english`, a title; `about`, a line or two for a reader; `glosses`, words explained in Latin.
 - `lines`: `n` (its number as the editions count, or a psalm's verse), `text`, and where they hold `indent`, `stanza` (a gap before it), and `speaker`.
-- `version` (prayers): the English, a line to each line. It is written for the site, by Claude, for Jack to correct, and is copied from no translation.
+- `version` (prayers and psalms): the English, a line to each line, and `translation`, which says whose it is; the page prints it. Jack's choice (28 December 2026): the King James Version for Scripture, the Book of Common Prayer (1662) where it has the prayer, and for the rest our own in the manner of the King James Version. The psalms have the Douay–Rheims (Claude's proposal, which he accepted), because it is made from the Vulgate and has its numbers.
 - `occasions`: ids of the occasions of `data/loci/index.json`. `concepts`: the entries that name it; their pages list it under "Whole texts".
 - A short final *o* in verse is printed *ŏ*, as in the riddles. Other vowels that the verse makes long or short are printed as the verse has them, and the page says so.
 - A quotation, or an example in an entry, that shares four consecutive words with a text of its author leads to it ("The whole text: …"), found by the builder. Nothing is linked by hand.

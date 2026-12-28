@@ -310,6 +310,11 @@ def _adjective(parts):
             return _a3('', '', '', head[:-2], only='pl')
         if other.endswith('is') and head[:2].lower() == other[:2].lower() and head.endswith(('x', 'ns', 'r', 's', 'l')):
             stem = other[:-2]
+            if head in ('jūnior', 'senior'):            # said of people only: no neuter
+                tables = _a3(head, head, NONE, stem, 'e', 'um')
+                for case in (0, 3):
+                    tables[1]['rows'][case][3] = NONE
+                return tables
             if head in _E_UM or head.endswith('pēs'):
                 return _a3(head, head, head, stem, 'e', 'um')
             if head in _I_UM or head.endswith('color'):

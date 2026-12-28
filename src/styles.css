@@ -990,3 +990,34 @@ a.p-button { display:inline-flex; align-items:center; }
 
 /* A form of our own making carries the asterisk of an unattested form. */
 .ours { color:var(--accent); font-weight:700; margin-right:.12em; cursor:help; }
+
+/* The whole texts (28 December 2026): a poem, a hymn, a psalm, or a prayer on a page of its own. */
+.text .hw { font-size:2.1rem; line-height:1.2; }
+.tx-title { margin:4px 0 0; font-size:1.25rem; }
+.tx-place { margin:4px 0 0; color:var(--muted); }
+.tx-place span[lang="la"] { font-style:italic; }
+.tx-about { margin:10px 0 0; color:var(--soft); }
+.tx-lines { margin:22px 0 0; padding:0 0 0 2.6rem; list-style:none; font-size:1.22rem; line-height:1.55; }
+.tx-lines li { position:relative; scroll-margin-top:24px; overflow-wrap:break-word; }
+.tx-lines .tap { display:block; padding-left:1.4em; text-indent:-1.4em; }
+.tx-lines li.in .tap { padding-left:2.9em; }
+.tx-lines li.st { margin-top:1em; }
+.tx-lines li:target { box-shadow:-3rem 0 0 var(--paper), calc(-3rem - 3px) 0 0 var(--accent); }
+.tx-n { position:absolute; left:-2.6rem; width:2rem; color:var(--muted); font:400 .85rem/2.1 var(--sans); text-align:right; }
+.tx-who { display:block; margin:.7em 0 .1em; color:var(--rubric); font-weight:400; font-variant-caps:small-caps; letter-spacing:.04em; }
+.tx-psalm .tap, .tx-prayer .tap { padding-left:0; text-indent:0; }
+.tx-psalm li + li { margin-top:.45em; }
+.tx-prayer { padding-left:0; }
+.tx-prayer li + li { margin-top:.6em; }
+.tx-v { display:block; color:var(--soft); font-size:1rem; line-height:1.4; }
+.tx-gl { margin:0; padding:0; list-style:none; }
+.tx-gl li { padding:5px 0; }
+.tx-in { margin:4px 0 0; }
+.tx-note { margin:26px 0 0; color:var(--muted); font-size:.98rem; }
+.tx-near { display:flex; flex-wrap:wrap; justify-content:space-between; gap:0 24px; margin-top:22px; border-top:1px solid var(--hair); font:400 1rem var(--sans); }
+.tx-near a { display:inline-flex; align-items:center; min-height:44px; color:var(--ink); text-decoration-color:var(--hair); text-underline-offset:.25em; }
+.tx-near a[rel="next"] { margin-left:auto; }
+.tx-named ul { margin:0; padding:0; list-style:none; }
+.tx-named li { padding:6px 0; }
+.tx-en { color:var(--soft); }
+@media (max-width:700px) { .tx-lines { padding-left:2rem; font-size:1.12rem; } .tx-lines .tx-n { left:-2.1rem; width:1.6rem; } .tx-prayer { padding-left:0; font-size:1.18rem; } }

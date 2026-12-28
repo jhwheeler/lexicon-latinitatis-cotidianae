@@ -152,3 +152,20 @@ test('a page once read is there offline', async () => {
   assert.equal(await page.locator('h1.page-title').textContent(), 'Quotations');
   await context.close();
 });
+
+test('a line leads to its whole text, from an entry and from the quotations, and the page fits a phone', async () => {
+  const { context, page } = await device();
+  await page.goto(base + 'c/heaven.html');
+  const link = page.locator('a.lq-from', { hasText: 'Pater noster' });
+  assert.equal(await link.getAttribute('href'), '../texts/pater-noster.html');
+  await link.click();
+  await page.waitForURL(/texts\/pater-noster\.html$/);
+  assert.equal(await page.locator('h1').textContent(), 'Pater noster');
+  assert.equal(await page.locator('.tx-lines li').count(), await page.locator('.tx-v').count());
+  await page.setViewportSize({ width: 320, height: 568 });
+  for (const path of ['texts.html', 'texts/pater-noster.html', 'texts/tityre-tu-patulae.html', 'texts/psalmus-103.html']) {
+    await page.goto(base + path);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, path);
+  }
+  await context.close();
+});

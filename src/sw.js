@@ -29,7 +29,7 @@ self.addEventListener('activate', event => {
 // The pages of the quotations (loci/) are kept too, once read: they are few, some fifty, and long, and
 // a reader who has opened one means to use it (Claude's choice).
 const PICTURE = /\/chartae\/[^/]+$/;
-const KEPT = /\/(?:chartae|loci)\/[^/]+$/;
+const KEPT = /\/(?:chartae|loci|texts)\/[^/]+$/;
 async function trim(cache) {
   const keys = (await cache.keys()).filter(key => !KEPT.test(new URL(key.url).pathname));
   await Promise.all(keys.slice(0, Math.max(0, keys.length - PAGES_MAX)).map(key => cache.delete(key)));
@@ -59,7 +59,7 @@ async function picture(request, url) {
 // two stay unpacked in memory, for the links from one page to its neighbours; a worker started again
 // unpacks again.
 const HOME = new URL(self.registration.scope).pathname;
-const IN_BUNDLE = /^(c|l|loci)\/[^/]+\.html$/;
+const IN_BUNDLE = /^(c|l|loci|texts)\/[^/]+\.html$/;
 const unpacked = new Map();
 const kept = file => caches.match(HOME + 'offline/' + file, { cacheName: WHOLE });     // makes no cache where there is none
 const unpack = async body => JSON.parse(await new Response(body.pipeThrough(new DecompressionStream('gzip'))).text());

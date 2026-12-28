@@ -50,6 +50,7 @@ if str(ROOT / 'scripts') not in sys.path:      # the tests load this file by its
 import loci  # noqa: E402  (the quotations: scripts/loci.py)
 import offline  # noqa: E402  (the whole lexicon packed for a device: scripts/offline.py)
 import paradigms  # noqa: E402  (the tables of a word's forms: scripts/paradigms.py)
+import texts  # noqa: E402  (the whole prayers, hymns, and poems: scripts/texts.py)
 import loci_cards  # noqa: E402  (the flash cards of the quotations: scripts/loci_cards.py)
 import sharing  # noqa: E402  (what a shared link shows: scripts/sharing.py)
 SITE_URL = 'https://latinedicitur.com/'
@@ -538,7 +539,7 @@ def service_worker(root, outputs):
     # page of the site, which was half of the time a build took (12 December 2026).
     games = {game['file'] for game in gap_games(root)} | {game['id'] + '.html' for game in PAGE_GAMES}
     files = sorted(path for path in outputs
-                   if path in ('index.html', 'topics.html', 'games.html', 'mine.html', 'loci.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest')
+                   if path in ('index.html', 'topics.html', 'games.html', 'mine.html', 'loci.html', 'texts.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'practice.html', 'hora.html', 'chartae.html', 'review.html', 'manifest.webmanifest')
                    or path in games
                    or path.startswith('k/') or (path.startswith('assets/') and not path.endswith(('.txt', 'legacy.js'))))
     digest = hashlib.sha256()
@@ -2733,7 +2734,8 @@ def render_concept(record, site):
     notes beside the lines they explain."""
     key, links = record['id'], Links(site, 'concept')
     numbers, placed = note_numbers(record), set()
-    in_quotations = lambda term: lambda evidence: loci.record_link(site, record, 'evidence', evidence, term['latin'])
+    in_quotations = lambda term: lambda evidence: (loci.record_link(site, record, 'evidence', evidence, term['latin'])
+                                                      + texts.record_link(site, record, 'evidence', evidence, term['latin']))
 
     def refs(item):
         return ''.join(f'<sup class="fn"><a href="#fn-{key}-{numbers[n]}" aria-label="Note {numbers[n]}">{numbers[n]}</a></sup>'
@@ -2814,6 +2816,7 @@ def render_concept(record, site):
                      '<ul class="words">' + ''.join(items) + '</ul></section>')
 
     phrases = record.get('phrases', [])
+    parts.append(texts.record_section(site, record))
     if phrases:
         kinds = {'composed' if composed(p) else 'author' for p in phrases}
         control = ''
@@ -2826,7 +2829,8 @@ def render_concept(record, site):
         for phrase in phrases:
             kind = 'composed' if composed(phrase) else 'author'
             source = ('<span class="src composed">composed</span>' if kind == 'composed'
-                      else f'<span class="src">{phrase["source"]}</span>' + loci.record_link(site, record, 'example', phrase['latin'], phrase['source']))
+                      else f'<span class="src">{phrase["source"]}</span>' + loci.record_link(site, record, 'example', phrase['latin'], phrase['source'])
+                      + texts.record_link(site, record, 'example', phrase['latin'], phrase['source']))
             side = notes(phrase)
             items.append(f'<li data-source="{kind}"' + (' class="has-side"' if side else '') + f'>{side}'
                          f'<p class="la tap" lang="la">{links.text(phrase["latin"])}{refs(phrase)}</p>'
@@ -3491,7 +3495,8 @@ def quotations_shelf(site):
             f'<a href="loci.html">All {site["quotations"]["total"]:,} ›</a></div>'
             '<p class="shelf-line">Lines from Latin authors, from Plautus to Comenius, to say in everyday life.</p>'
             '<ul class="ways" aria-labelledby="quotations-title"><li><a href="loci.html#by-author">By author</a></li>'
-            '<li><a href="loci.html#by-occasion">By occasion</a></li></ul>')
+            '<li><a href="loci.html#by-occasion">By occasion</a></li>'
+            + ('<li><a href="texts.html">Whole prayers, hymns, and poems</a></li>' if site.get('texts') else '') + '</ul>')
 
 
 def render_topics_page(site):
@@ -3505,6 +3510,7 @@ def render_topics_page(site):
                       'topics.html', '', '<h1 class="page-title">Topics</h1>'
                       '<p class="az">From A to Z: <a href="words.html">the English words</a> · <a href="latin.html">the Latin words</a></p>'
                       f'<p class="az">{quotations_line(site)}</p>'
+                      + ('<p class="az"><a href="texts.html">Whole texts</a>: prayers, psalms, hymns, and poems, entire.</p>' if site.get('texts') else '') +
                       f'<ol class="toc">{items}</ol>', current='topics')
 
 
@@ -4772,7 +4778,7 @@ def fill(path, replacements):
 
 def render_sitemap(site, root=ROOT):
     pages = (['', 'topics.html', 'games.html', 'how-we-decide.html', 'how-practice-works.html', 'rulings.html', 'words.html', 'latin.html', 'practice.html', 'hora.html', 'chartae.html']
-             + [game['file'] for game in gap_games(root)] + [game['id'] + '.html' for game in PAGE_GAMES] + ['review.html'] + loci.paths(site['quotations'])
+             + [game['file'] for game in gap_games(root)] + [game['id'] + '.html' for game in PAGE_GAMES] + ['review.html'] + loci.paths(site['quotations']) + texts.paths(site.get('texts', []))
              + [f'k/{key}.html' for key in site['categories']] + [f'c/{key}.html' for key in sorted(site['records'])]
              + [f'l/{slug}.html' for slug in sorted(w['slug'] for w in site['words'].values())])
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -4960,11 +4966,14 @@ def praelectio_data(root, site):
 def build_site(root=ROOT):
     """Return every generated file as {path relative to the repository root: text}."""
     quotations = loci.load(root)      # read and checked before anything else: it takes a tenth of a second
+    whole = texts.load(root, require, quotations['occasions'])
     site = load_site(root)
     builder = SimpleNamespace(**globals())
     site['quotations'] = quotations
     loci.connect(quotations, site['records'], builder)
     loci.occurrences(quotations, site, builder)      # the words of the quotations: the word pages below read them too
+    site['texts'] = whole
+    site['text_links'], site['texts_named'] = texts.connect(whole, quotations, site['records'], builder)
     LINK_TOTALS.update(link_totals(site))
     outputs = {'index.html': render_index(root, site)}
     # What is quick to check is checked next, so that a slip in a small file (a gap game, a picture
@@ -4999,6 +5008,7 @@ def build_site(root=ROOT):
     for head, info in sorted(site['words'].items(), key=lambda item: item[1]['slug']):
         outputs[f'l/{info["slug"]}.html'] = render_word_page(head, info, site)
     outputs.update(loci.pages(quotations, site, builder))
+    outputs.update(texts.pages(whole, site, builder))
     outputs['practice.html'] = fill(root / 'src/practice.html', {
         'theme': THEME_INIT, 'app': app_head(''), 'header': site_header('', current='play'), 'footer': site_footer(''), 'intro': game_intro(PRACTICE, bilingual=True),
         'gap_games': gap_game_links(games, ' · '), 'page_games': page_game_links(' · ')})

@@ -1011,10 +1011,9 @@ a.p-button { display:inline-flex; align-items:center; }
 .tx-prayer li + li { margin-top:.6em; }
 .tx-v { display:block; color:var(--soft); font-size:1rem; line-height:1.4; }
 .tx-whose { margin:8px 0 0; color:var(--muted); font-size:.98rem; }
-/* Beside a verse, where the King James Version and the Latin say different things. */
+/* The sense of the Latin, where the English above it says something else. */
 .tx-b { display:block; margin-top:3px; padding-left:10px; border-left:2px solid var(--hair); color:var(--soft); font-size:1rem; line-height:1.4; }
 .tx-m { margin-right:.25em; color:var(--rubric); font:500 .82rem var(--sans); }
-.tx-m abbr { text-decoration:none; }
 .tx-gl { margin:0; padding:0; list-style:none; }
 .tx-gl li { padding:5px 0; }
 .tx-in { margin:4px 0 0; }

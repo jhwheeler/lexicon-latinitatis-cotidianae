@@ -14,7 +14,7 @@ import loci
 
 KINDS = {   # in the order of texts.html: the singular over a page, the heading, and the line under it
     'prayer': ('Prayer', 'Prayers', 'Prayers for the times of the day, for meals, for work, for a journey, and for feasts, with the English under each line.'),
-    'psalm': ('Psalm', 'Psalms', 'From the Latin Bible (the Clementine Vulgate), by its own numbers, with the Hebrew number in brackets, and the English of the Douay–Rheims Bible under each verse.'),
+    'psalm': ('Psalm', 'Psalms', 'From the Latin Bible (the Clementine Vulgate), by its own numbers, with the Hebrew number in brackets, and the English of the King James Version under each verse. Where the Latin says something else, an English made from the Latin stands there too.'),
     'hymn': ('Hymn', 'Hymns', 'Hymns of Ambrose and Prudentius, entire.'),
     'poem': ('Poem', 'Poems', 'Poems of Catullus, Vergil, Horace, Ovid, Martial, and Hadrian, entire.'),
     'passage': ('From a longer poem', 'Passages', 'Well-known passages from longer poems.'),
@@ -131,9 +131,8 @@ def _lines(text, links):
         classes = ' '.join(name for name, on in (('in', line.get('indent')), ('st', line.get('stanza'))) if on)
         speaker = f'<b class="tx-who" lang="la">{escape(line["speaker"])}</b>' if line.get('speaker') else ''
         version = f'<span class="tx-v">{escape(text["version"][n])}</span>' if 'version' in text else ''
-        if number in text.get('beside', ()):       # the KJV where it says something else; or the sense of the Latin, where the English does
-            mark = '<abbr title="King James Version">KJV</abbr>' if text['kind'] == 'psalm' else 'Latin'
-            version += f'<span class="tx-b"><span class="tx-m">{mark}</span> {escape(text["beside"][number])}</span>'
+        if number in text.get('beside', ()):       # where the English says something else than the Latin
+            version += f'<span class="tx-b"><span class="tx-m">Latin</span> {escape(text["beside"][number])}</span>'
         out.append(f'<li id="v{number}"{f" class={chr(34)}{classes}{chr(34)}" if classes else ""}>{speaker}'
                    + (f'<span class="tx-n">{number}</span>' if shown else '')
                    + f'<span class="tap" lang="la">{links.text(line["text"])}</span>{version}</li>')

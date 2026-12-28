@@ -20,7 +20,7 @@ class Bundles(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.site = build_site()
-        cls.pages = {path: text for path, text in cls.site.items() if path.startswith(('c/', 'l/', 'loci/'))}
+        cls.pages = {path: text for path, text in cls.site.items() if path.startswith(('c/', 'l/', 'loci/', 'texts/'))}
         cls.manifest = json.loads(cls.site['offline/manifest.json'])
 
     def test_every_page_is_in_one_bundle_as_it_was_written(self):

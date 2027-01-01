@@ -13,13 +13,15 @@
   "domain": "culina",
   "terms": [
     {
-      "latin": "Quid cēnae est?",
+      "latin": "Quid in cēnā est?",
       "status": "recommended",
-      "period": "ours",
+      "period": "classical",
       "gloss": "what is there for dinner?",
-      "grammar": "quid with the partitive genitive; for the other meals jentāculī, prandiī",
-      "evidence": [],
-      "comment": "A question of ours made of classical words: <span lang=\"la\">quid</span> with the genitive asks what there is of a thing, as <span lang=\"la\">quid novī?</span> asks for news. We have found no ancient <span lang=\"la\">quid cēnae</span>; Terence says <span lang=\"la\">quid in cēnā siet</span> (Heaut. 212; see the next term). The same question serves the other meals: <span lang=\"la\">Quid jentāculī est?</span>, <span lang=\"la\">Quid prandiī est?</span>."
+      "grammar": "in with the ablative: literally, what is in the dinner?",
+      "evidence": [
+        "Ter. Heaut. 211: <span lang=\"la\">ut videam nōbīs quid in cēnā siet</span>"
+      ],
+      "comment": "Terence’s old man goes indoors to see what there is for dinner; his indirect question, asked directly, is <span lang=\"la\">Quid in cēnā est?</span> (<span lang=\"la\">siet</span> is the old form of <span lang=\"la\">sit</span>). Older editions print <span lang=\"la\">quid cēnae siet</span> there, with the partitive genitive, as in <span lang=\"la\">quid novī?</span> The same question serves the other meals: <span lang=\"la\">Quid in jentāculō est?</span>, <span lang=\"la\">Quid in prandiō est?</span>"
     },
     {
       "latin": "Quid in cēnā habēbimus?",
@@ -27,11 +29,10 @@
       "period": "classical",
       "gloss": "what are we having for dinner?",
       "evidence": [
-        "Ter. Heaut. 211–212: <span lang=\"la\">ut videam nōbīs quid in cēnā siet</span>",
         "Petr. 66.1: <span lang=\"la\">quid habuistis in cēnā?</span>",
         "Traupman 304: <span lang=\"la\">Quid in cēnā habēbis?</span>"
       ],
-      "comment": "Trimalchio asks a guest what they had at a dinner: <span lang=\"la\">habēre in cēnā</span> is Petronius’s own idiom, not an English calque, and Terence’s old man goes indoors “to see what we have for dinner”, <span lang=\"la\">quid in cēnā siet</span>."
+      "comment": "<span lang=\"la\">habēre in cēnā</span> is Trimalchio’s own idiom, not an English calque: he asks a guest what they had at a dinner. In the present or the past it takes the tense you need: <span lang=\"la\">quid in cēnā habēmus?</span>, <span lang=\"la\">quid in cēnā habuistis?</span>"
     }
   ],
   "phrases": [
@@ -51,12 +52,12 @@
       "source": "Petr. 76.1"
     },
     {
-      "latin": "Quid cēnae est, tata? — Pullus et pīsa.",
+      "latin": "Quid in cēnā est, tata? — Pullus et pīsa.",
       "english": "What’s for dinner, Dad? — Chicken and peas.",
       "source": "composed"
     },
     {
-      "latin": "Quid jentāculī est? — Puls cum melle.",
+      "latin": "Quid in jentāculō est? — Puls cum melle.",
       "english": "What’s for breakfast? — Porridge with honey.",
       "source": "composed"
     }
@@ -76,7 +77,7 @@
   ],
   "review": {
     "status": "draft",
-    "date": "2026-11-22",
+    "date": "2027-01-01",
     "by": "Claude"
   }
 }

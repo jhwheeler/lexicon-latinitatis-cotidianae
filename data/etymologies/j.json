@@ -2,14 +2,137 @@
   "version": 1,
   "words": [
     {
+      "word": "jam",
+      "type": "inherited",
+      "origin": "Probably an old case form of the pronoun *is*: “as far as this goes”, and from that “now”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*h₁i-h₂-m",
+          "gloss": "this (accusative)"
+        }
+      ],
+      "discussion": [
+        "The ending would be that of *quam* and *tam*.",
+        "De Vaan also allows that an older _*īm_ was remade on the pattern of such words. Wiktionary derives *jam* from a different pronoun, _*Hyós_, “who, which”."
+      ],
+      "kin": [
+        "is"
+      ],
+      "sources": [
+        "de Vaan 293",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "jubeō",
+      "type": "inherited",
+      "origin": "Inherited: once “set in motion”, and from that “order”. Sanskrit _yúdh-_, “fight”, is from the same root.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*Hyowdʰ-eye/o-",
+          "gloss": "cause to move"
+        },
+        {
+          "lang": "PIt",
+          "form": "*jouþ-eje/o-"
+        }
+      ],
+      "root": {
+        "form": "*Hyewdʰ-",
+        "gloss": "move"
+      },
+      "cognates": [
+        {
+          "lang": "Sanskrit",
+          "form": "yúdh-",
+          "gloss": "fight"
+        },
+        {
+          "lang": "Greek",
+          "form": "ὑσμίνη",
+          "gloss": "battle"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "judė́ti",
+          "gloss": "move"
+        }
+      ],
+      "discussion": [
+        "The senate’s decree on the Bacchanals still has *joub-*; the short *u* was taken over from forms like *jussum*.",
+        "*Juba*, “mane”, is perhaps from the same root, as the part that waves.",
+        "Lewis & Short explained it as “hold to be right”, from *jūs*, and Wiktionary suggests a distant link between the two roots. De Vaan mentions none."
+      ],
+      "kin": [
+        "juba"
+      ],
+      "disputed": [
+        "jūs"
+      ],
+      "sources": [
+        "de Vaan 312",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "jūdex",
+      "type": "compound",
+      "origin": "From *jūs*, “law, right”, and the root of *dīcō*, “say”: the one who declares the law.",
+      "discussion": [
+        "The older shape was probably _*jowes-dik-_. De Vaan explains the ending _-dex_, where _-dix_ would be expected, by the model of words in *-spex* and *-fex*.",
+        "The title of the Oscan magistrate, _meddiss_, is built in the same way with another word for law. De Vaan thinks that the two either go back to one original or influenced each other."
+      ],
+      "from": [
+        "jūs",
+        "dīcō"
+      ],
+      "sources": [
+        "de Vaan 169–170 (<span lang=\"la\">dīcō</span>)",
+        "de Vaan 316–317 (<span lang=\"la\">jūs</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "jūdicium",
+      "type": "derived",
+      "origin": "From *jūdex*, “judge”, with the ending *-ium*: what a judge does, a trial or a judgement.",
+      "discussion": [
+        "*Jūdex* is *jūs*, “law”, with the root of *dīcō*, “say”.",
+        "Wiktionary starts from the verb *jūdicō*, “judge”, which is made from *jūdex* too."
+      ],
+      "from": [
+        "jūdex"
+      ],
+      "kin": [
+        "jūs",
+        "dīcō"
+      ],
+      "sources": [
+        "Lewis &amp; Short",
+        "de Vaan 316–317 (<span lang=\"la\">jūs</span>)",
+        "de Vaan 169 (<span lang=\"la\">dīcō</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "jūglāns",
-      "origin": "“Jupiter’s acorn”: from *Juppiter*, *Jovis*, and *glāns*, probably on the model of Greek Διὸς βάλανος.",
+      "type": "compound",
+      "origin": "“Jupiter’s acorn”: from *Juppiter*, *Jovis*, and *glāns*, “acorn”.",
+      "discussion": [
+        "De Vaan takes it as probably a translation of Greek Διὸς βάλανος, “Zeus’s acorn”, a name for the chestnut. Wiktionary thinks the compound much older, because Armenian has one like it."
+      ],
       "from": [
         "Juppiter",
         "glāns"
       ],
       "sources": [
-        "de Vaan 263 (<span lang=\"la\">glāns</span>)"
+        "de Vaan 263–264 (<span lang=\"la\">glāns</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -20,6 +143,103 @@
           ],
           "claim": "*Jūglāns*, the walnut, is from *Juppiter* and *glāns*, “acorn”."
         }
+      ]
+    },
+    {
+      "word": "jūs",
+      "form": "jūs, jūris n. (broth, sauce)",
+      "type": "inherited",
+      "origin": "Inherited: an old word for broth, like Russian _uxá_, “fish soup”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*y(e/o)wH-s-",
+          "gloss": "broth, soup"
+        },
+        {
+          "lang": "PIt",
+          "form": "*jowas- or *jūs-"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Sanskrit",
+          "form": "yū́ṣ-",
+          "gloss": "soup, broth"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "jū́šė",
+          "gloss": "broth, soup"
+        },
+        {
+          "lang": "Russian",
+          "form": "uxá",
+          "gloss": "fish soup"
+        }
+      ],
+      "discussion": [
+        "Greek ζύμη, “leaven”, may belong here too, but its meaning is further off.",
+        "It is often traced to a root “hold tight”; de Vaan objects that neither the sense nor the form fits well."
+      ],
+      "sources": [
+        "de Vaan 316",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "jūs",
+      "form": "jūs, jūris n. (law, right)",
+      "type": "inherited",
+      "origin": "Inherited, probably from an old word for “life force”. *Aevum*, “age”, and *juvenis*, “young man”, belong to the same family.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*h₂yew-os"
+        },
+        {
+          "lang": "PIt",
+          "form": "*jowos",
+          "gloss": "oath, law"
+        }
+      ],
+      "root": {
+        "form": "*h₂oy-u-",
+        "gloss": "life force"
+      },
+      "cognates": [
+        {
+          "lang": "Old Irish",
+          "form": "uisse",
+          "gloss": "just, right"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "ā́yuṣ-",
+          "gloss": "life"
+        },
+        {
+          "lang": "Avestan",
+          "form": "yaož-dā-",
+          "gloss": "having the power of life"
+        }
+      ],
+      "discussion": [
+        "The oldest inscriptions write *jous*. *Jūrō*, “swear”, is made from *jūs*.",
+        "Lewis & Short connected it with *jungō*, “join”, as “what binds”; de Vaan and Wiktionary derive it otherwise."
+      ],
+      "kin": [
+        "aevum",
+        "juvenis"
+      ],
+      "not": [
+        "jungō"
+      ],
+      "sources": [
+        "de Vaan 316–317",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ]
     }
   ]

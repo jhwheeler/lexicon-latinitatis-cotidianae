@@ -2,14 +2,138 @@
   "version": 1,
   "words": [
     {
+      "word": "vel",
+      "type": "derived",
+      "origin": "An old form of *volō*, “you want”: “or, if you like”.",
+      "discussion": [
+        "It goes back to _*welsi_, later _*well_. The “you want” of classical Latin, *vīs*, is probably from another verb.",
+        "Lewis & Short take it as an old imperative, “choose!”. Wiktionary agrees with de Vaan, and adds that the likeness to *-ve*, “or”, may have helped the change of meaning."
+      ],
+      "from": [
+        "volō"
+      ],
+      "sources": [
+        "de Vaan 687 (<span lang=\"la\">volō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "veniō",
+      "type": "inherited",
+      "origin": "Inherited: the same old verb as English _come_ and Greek βαίνω, “go”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*gʷm-ye/o-",
+          "gloss": "come"
+        },
+        {
+          "lang": "PIt",
+          "form": "*gʷn-je/o-",
+          "gloss": "come"
+        }
+      ],
+      "root": {
+        "form": "*gʷem-",
+        "gloss": "come"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "come",
+          "gloss": "come"
+        },
+        {
+          "lang": "German",
+          "form": "kommen",
+          "gloss": "come"
+        },
+        {
+          "lang": "Greek",
+          "form": "βαίνω",
+          "gloss": "go"
+        },
+        {
+          "lang": "Gothic",
+          "form": "qiman",
+          "gloss": "come"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "gácchati",
+          "gloss": "goes, comes"
+        },
+        {
+          "lang": "Oscan",
+          "form": "kúmbened",
+          "gloss": "came together"
+        }
+      ],
+      "discussion": [
+        "The root ended in _m_, as in English. In Italic it became _n_ before the following consonant in some forms, and the _n_ then spread to the whole verb."
+      ],
+      "sources": [
+        "de Vaan 661",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "vēr",
+      "type": "inherited",
       "origin": "Inherited: the old word for the spring, like Greek ἔαρ.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*wes-r̥",
+          "gloss": "spring"
+        },
+        {
+          "lang": "PIt",
+          "form": "*wes-or",
+          "gloss": "spring"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "ἔαρ",
+          "gloss": "spring"
+        },
+        {
+          "lang": "Old Norse",
+          "form": "vár",
+          "gloss": "spring"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "vesna",
+          "gloss": "spring"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "vãsara",
+          "gloss": "summer"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "vasantá-",
+          "gloss": "spring"
+        }
+      ],
+      "discussion": [
+        "The long *ē* arose in the other cases, where an *s* was lost before *n*, and spread from there to the nominative. Schrijver instead takes it to be old.",
+        "Wiktionary also compares Sanskrit words for the morning. De Vaan keeps the spring apart from the root “dawn”, which began with another consonant, but allows that some of those Sanskrit words may belong here."
+      ],
       "not": [
         "vireō",
         "vertō"
       ],
       "sources": [
-        "de Vaan 663"
+        "de Vaan 663–664",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -23,13 +147,164 @@
       ]
     },
     {
+      "word": "verbum",
+      "type": "inherited",
+      "origin": "Inherited: the same word as English _word_ and German _Wort_, from a root “say”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*werh₁-dʰh₁-o-",
+          "gloss": "making a statement"
+        },
+        {
+          "lang": "PIt",
+          "form": "*werþo-",
+          "gloss": "word"
+        }
+      ],
+      "root": {
+        "form": "*werh₁-",
+        "gloss": "say"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "word",
+          "gloss": "word"
+        },
+        {
+          "lang": "German",
+          "form": "Wort",
+          "gloss": "word"
+        },
+        {
+          "lang": "Gothic",
+          "form": "waurd",
+          "gloss": "word"
+        },
+        {
+          "lang": "Old Prussian",
+          "form": "wirds",
+          "gloss": "word"
+        },
+        {
+          "lang": "Greek",
+          "form": "ἐρέω",
+          "gloss": "I will say"
+        }
+      ],
+      "discussion": [
+        "The Latin, Germanic, and Baltic words do not have the same vowel in the root, which is hard to explain. De Vaan asks whether Latin *ver-* stands here for an older _vor-_.",
+        "As a term of grammar, “verb”, it translates Greek ῥῆμα.",
+        "Wiktionary adds Umbrian _uerfale_, which de Vaan places with *urbs*."
+      ],
+      "sources": [
+        "de Vaan 664–665",
+        "de Vaan 643 (<span lang=\"la\">urbs</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "vērō",
+      "type": "derived",
+      "origin": "From *vērus*, “true”: “in truth”.",
+      "discussion": [
+        "*vērus* is inherited: German _wahr_ has the same source, and Old Church Slavonic _věra_, “faith”, is related."
+      ],
+      "from": [
+        "vērus"
+      ],
+      "sources": [
+        "de Vaan 668 (<span lang=\"la\">vērus</span>)",
+        "Wiktionary",
+        "Lewis &amp; Short"
+      ]
+    },
+    {
+      "word": "vester",
+      "type": "inherited",
+      "origin": "The adjective of *vōs*, “you”, with the same ending as *noster* beside *nōs*.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*westero-",
+          "gloss": "your"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Umbrian",
+          "form": "uestra",
+          "gloss": "your"
+        }
+      ],
+      "discussion": [
+        "Until about 150 BC it was *voster*. De Vaan thinks that the *o* came from *noster*, and that Umbrian keeps the older vowel."
+      ],
+      "kin": [
+        "vōs"
+      ],
+      "sources": [
+        "de Vaan 691 (<span lang=\"la\">vōs</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "via",
+      "type": "inherited",
       "origin": "Uncertain: perhaps from a root “pursue, go after”, as de Vaan argues, or from that of *vehō*, “carry”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*wih₁-eh₂-",
+          "gloss": "pursuit (?)"
+        },
+        {
+          "lang": "PIt",
+          "form": "*wijā-",
+          "gloss": "road"
+        }
+      ],
+      "root": {
+        "form": "*weyh₁-",
+        "gloss": "pursue, strive after"
+      },
+      "cognates": [
+        {
+          "lang": "Oscan",
+          "form": "víú",
+          "gloss": "road"
+        },
+        {
+          "lang": "Umbrian",
+          "form": "via",
+          "gloss": "road"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "výti",
+          "gloss": "pursue"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "viyánti",
+          "gloss": "they pursue"
+        }
+      ],
+      "discussion": [
+        "The view that it is from *vehō*, and so related to English _way_, leans on an old word *veia*, “wagon”. De Vaan agrees with Nieto that *veia* is a later, popular form of *via* itself, and drops the connection.",
+        "If he is right, *invītus*, “unwilling”, has the same root."
+      ],
+      "kin": [
+        "invītus"
+      ],
       "disputed": [
         "vehō"
       ],
       "sources": [
-        "de Vaan 673",
+        "de Vaan 673–674",
+        "Lewis &amp; Short",
         "Wiktionary"
       ],
       "ancient": [
@@ -44,7 +319,54 @@
     },
     {
       "word": "vīcus",
-      "origin": "Inherited: an old word for a settlement, like Greek οἶκος, “house”; *vīcīnus*, “neighbour”, and *vīlla* belong to it.",
+      "type": "inherited",
+      "origin": "Inherited: an old word for a settlement, like Greek οἶκος, “house”. *vīcīnus*, “neighbour”, and *vīlla* belong to it.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*weyḱ-",
+          "gloss": "settlement"
+        },
+        {
+          "lang": "PIt",
+          "form": "*weik-o-",
+          "gloss": "settlement"
+        },
+        {
+          "lang": "Old Latin",
+          "form": "veicus"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "οἶκος",
+          "gloss": "house"
+        },
+        {
+          "lang": "Gothic",
+          "form": "weihs",
+          "gloss": "village"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "víś-",
+          "gloss": "settlement, people"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "vьsь",
+          "gloss": "village"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "viẽšpats",
+          "gloss": "lord"
+        }
+      ],
+      "discussion": [
+        "Many start from _*woyḱ-_, the form behind the Greek word. De Vaan doubts this: the old spelling *veicus* may equally stand for a form with _ey_, which Gothic has too, and no other Latin word shows _woi-_ turning into *vī-*."
+      ],
       "kin": [
         "vīcīnus",
         "vīlla"
@@ -53,7 +375,8 @@
         "via"
       ],
       "sources": [
-        "de Vaan 675"
+        "de Vaan 675",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -66,14 +389,146 @@
       ]
     },
     {
+      "word": "videō",
+      "type": "inherited",
+      "origin": "Inherited, from a root “see, know”: what one has seen, one knows. English _wit_ and German _wissen_, “know”, are related.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*wid-eh₁-",
+          "gloss": "see"
+        },
+        {
+          "lang": "PIt",
+          "form": "*wid-ē-",
+          "gloss": "see"
+        }
+      ],
+      "root": {
+        "form": "*weyd-",
+        "gloss": "see, know"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "wit",
+          "gloss": "know; understanding"
+        },
+        {
+          "lang": "German",
+          "form": "wissen",
+          "gloss": "know"
+        },
+        {
+          "lang": "Greek",
+          "form": "ἰδεῖν",
+          "gloss": "see"
+        },
+        {
+          "lang": "Greek",
+          "form": "οἶδα",
+          "gloss": "I know"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "véda",
+          "gloss": "knows"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "viděti",
+          "gloss": "see"
+        }
+      ],
+      "discussion": [
+        "Umbrian and South Picene have the same formation in *-ē-*. The similar verbs in Gothic and Lithuanian may have arisen on their own, and Wiktionary notes that the dictionary of Indo-European verbs (LIV) takes the formation as a later one.",
+        "The perfect *vīdī* may be an old simple past or the old perfect, which means “I know” in Greek. LIV decides for the first, because the Latin form means “I saw”."
+      ],
+      "sources": [
+        "de Vaan 676",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "vincō",
+      "type": "inherited",
+      "origin": "Inherited. Probably from the same root as *vinciō*, “bind”: to overcome someone is to bend him.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*wi-n-k-",
+          "gloss": "bend, tie"
+        },
+        {
+          "lang": "PIt",
+          "form": "*wink-(e/o-)",
+          "gloss": "tie; overcome"
+        }
+      ],
+      "root": {
+        "form": "*weyk-",
+        "gloss": "bend"
+      },
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "εἴκω",
+          "gloss": "give way, yield"
+        },
+        {
+          "lang": "Gothic",
+          "form": "weihan",
+          "gloss": "fight"
+        },
+        {
+          "lang": "Old Norse",
+          "form": "vega",
+          "gloss": "fight, kill"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "fichid",
+          "gloss": "fights"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "veĩkti",
+          "gloss": "work; overcome"
+        }
+      ],
+      "discussion": [
+        "Greek εἴκω would show the same idea from the side of the one who is bent.",
+        "The link with *vinciō* is de Vaan’s view. Others, among them the dictionary of Indo-European verbs (LIV), set up a separate root, “overcome”, as Wiktionary does too.",
+        "The *n* belongs only to the present tense; *vīcī* and *victum* show the root without it."
+      ],
+      "disputed": [
+        "vinciō"
+      ],
+      "sources": [
+        "de Vaan 679–680",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "vindēmia",
+      "type": "compound",
       "origin": "From *vīnum*, “wine, grapes”, and *dēmō*, “take off”.",
+      "discussion": [
+        "*dēmō* is *dē*, “off”, with *emō*, “buy”, in its old sense “take”. *praemium*, “prize”, is made from the same verb."
+      ],
       "from": [
         "vīnum",
         "dēmō"
       ],
+      "kin": [
+        "emō",
+        "praemium"
+      ],
       "sources": [
-        "de Vaan 188 (<span lang=\"la\">emō</span>)"
+        "de Vaan 188–189 (<span lang=\"la\">emō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -87,16 +542,218 @@
       ]
     },
     {
+      "word": "vir",
+      "type": "inherited",
+      "origin": "Inherited: the old word for a man. It is the _were-_ of English _werewolf_, “man-wolf”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*wiH-ró-",
+          "gloss": "man, warrior"
+        },
+        {
+          "lang": "PIt",
+          "form": "*wiro-",
+          "gloss": "man"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "were-",
+          "gloss": "man (in werewolf)"
+        },
+        {
+          "lang": "Gothic",
+          "form": "wair",
+          "gloss": "man"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "fer",
+          "gloss": "man"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "vīrá-",
+          "gloss": "man, hero"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "výras",
+          "gloss": "man, husband"
+        }
+      ],
+      "discussion": [
+        "Sanskrit and Lithuanian have a long vowel. The short one of Latin is explained by the accent, which once stood on the syllable after it (Dybo’s law).",
+        "The root may be the one in *vīs*, “strength”."
+      ],
+      "kin": [
+        "vīs"
+      ],
+      "sources": [
+        "de Vaan 681",
+        "de Vaan 683 (<span lang=\"la\">vīs</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "virtūs",
+      "type": "derived",
+      "origin": "From *vir*, “man”: first “manliness”, hence “courage”, and then any good quality.",
+      "from": [
+        "vir"
+      ],
+      "sources": [
+        "de Vaan 681 (<span lang=\"la\">vir</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "vīs",
+      "type": "inherited",
+      "origin": "Inherited: “strength”, the same word as Greek ἴς. *Vir*, “man”, may have the same root.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*wiH-s",
+          "gloss": "strength"
+        },
+        {
+          "lang": "PIt",
+          "form": "*wīs",
+          "gloss": "strength"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "ἴς",
+          "gloss": "strength"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "váyas-",
+          "gloss": "vigour; food"
+        }
+      ],
+      "discussion": [
+        "The singular lacks the *r* of *vīrēs*. De Vaan prefers to start from the short form, as in Greek, and then the plural is a later remodelling.",
+        "Some connect it further with a root “pursue”; de Vaan thinks this uncertain."
+      ],
+      "kin": [
+        "vir"
+      ],
+      "sources": [
+        "de Vaan 683",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "vīta",
+      "type": "inherited",
+      "origin": "From the root of *vīvō*, “live”. It is older than Latin, for Oscan has the word too.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*gʷītā-",
+          "gloss": "life"
+        }
+      ],
+      "root": {
+        "form": "*gʷih₃-",
+        "gloss": "live"
+      },
+      "cognates": [
+        {
+          "lang": "Oscan",
+          "form": "biítam",
+          "gloss": "life"
+        },
+        {
+          "lang": "Greek",
+          "form": "βίοτος",
+          "gloss": "life"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "gyvatà",
+          "gloss": "life"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "životъ",
+          "gloss": "life"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "jīvitá-",
+          "gloss": "life"
+        }
+      ],
+      "discussion": [
+        "It may be shortened from a longer form with the _w_ of *vīvō*, as in the Lithuanian word (so Meiser), or made from the bare root (so Leumann). The second fits the Oscan form better."
+      ],
+      "kin": [
+        "vīvō"
+      ],
+      "sources": [
+        "de Vaan 685–686 (<span lang=\"la\">vīvō</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "vītis",
-      "origin": "“The twiner”: from the root of *vieō*, “twist, plait”, to which *vīnum*, “wine”, probably belongs too.",
+      "type": "inherited",
+      "origin": "“The twiner”: from the root of *vieō*, “twist, plait”, to which *vīnum*, “wine”, belongs too.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*wh₁i-ti-",
+          "gloss": "twining"
+        },
+        {
+          "lang": "PIt",
+          "form": "*wīti-",
+          "gloss": "vine"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "withe"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "vytìs",
+          "gloss": "twig"
+        },
+        {
+          "lang": "Serbo-Croatian",
+          "form": "pȁvit",
+          "gloss": "vine"
+        },
+        {
+          "lang": "Greek",
+          "form": "ἴτυς",
+          "gloss": "rim of a wheel or shield"
+        }
+      ],
+      "discussion": [
+        "*vīnum* goes back to an old word for the vine from this root. Beekes, whom de Vaan follows, explains that one too as the plant that winds itself round things."
+      ],
       "kin": [
         "vieō",
         "vīnum"
       ],
       "sources": [
-        "de Vaan 683",
+        "de Vaan 683–684",
         "de Vaan 677 (<span lang=\"la\">vieō</span>)",
-        "de Vaan 680 (<span lang=\"la\">vīnum</span>)"
+        "de Vaan 680 (<span lang=\"la\">vīnum</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -109,13 +766,226 @@
       ]
     },
     {
+      "word": "vīvō",
+      "type": "inherited",
+      "origin": "Inherited: the old verb “live”. Related are Greek βίος, “life”, and English _quick_, which once meant “alive”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*gʷíh₃-we/o-",
+          "gloss": "live"
+        },
+        {
+          "lang": "PIt",
+          "form": "*gʷīwe/o-",
+          "gloss": "live"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "quick",
+          "gloss": "once “alive”"
+        },
+        {
+          "lang": "Greek",
+          "form": "βίος",
+          "gloss": "life"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "jī́vati",
+          "gloss": "lives"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "gývas",
+          "gloss": "alive"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "žiti",
+          "gloss": "live"
+        },
+        {
+          "lang": "Oscan",
+          "form": "bivus",
+          "gloss": "alive (plural)"
+        }
+      ],
+      "discussion": [
+        "The *c* in *vīctum* and in *vīxī* is not original. It was copied from verbs such as *fluō*, *flūxī*, where such a sound had been lost in the present.",
+        "The adjective *vīvus*, “alive”, is inherited as well, and not made from the verb. *Vīta*, “life”, has the same root."
+      ],
+      "kin": [
+        "vīvus",
+        "vīta"
+      ],
+      "sources": [
+        "de Vaan 685–686",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "vocō",
+      "type": "derived",
+      "origin": "From *vōx*, “voice”, in an old form of its stem with a short vowel.",
+      "discussion": [
+        "There may have been a step between the two, a noun _*wokʷ-ā-_, “call”. Umbrian has a matching verb, _subocau_, “I invoke”.",
+        "Lewis & Short derive *vōx* from *vocō*, the other way round."
+      ],
+      "from": [
+        "vōx"
+      ],
+      "sources": [
+        "de Vaan 691–692 (<span lang=\"la\">vōx</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "volō",
+      "form": "volō, velle, voluī",
+      "type": "inherited",
+      "origin": "Inherited: the same old verb as English _will_, “want, choose”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*welh₁-",
+          "gloss": "choose, want"
+        },
+        {
+          "lang": "PIt",
+          "form": "*wel-mi",
+          "gloss": "I want"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "will",
+          "gloss": "want"
+        },
+        {
+          "lang": "Gothic",
+          "form": "wiljan",
+          "gloss": "want"
+        },
+        {
+          "lang": "German",
+          "form": "Wahl",
+          "gloss": "choice"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "vr̥ṇīté",
+          "gloss": "chooses"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "voliti",
+          "gloss": "want"
+        }
+      ],
+      "discussion": [
+        "The stem was *vel-*, as in *velle* and *velim*; in most of the other forms it became *vol-*.",
+        "The form *vīs*, “you want”, is probably from another verb, “pursue”. The old “you want” of this one survives in *vel*, “or”."
+      ],
+      "kin": [
+        "vel"
+      ],
+      "sources": [
+        "de Vaan 687",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "volō",
+      "form": "volō, volāre, volāvī, volātum",
+      "type": "inherited",
+      "origin": "Uncertain. Perhaps “raise the arm, throw” at first, and then said of birds: the root would be that of Greek βάλλω, “throw”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*gʷelh₁-ye/o-",
+          "gloss": "raise the arm, throw"
+        },
+        {
+          "lang": "PIt",
+          "form": "*gʷela-je/o-"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "βάλλω",
+          "gloss": "throw"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "ud-gurámāṇa-",
+          "gloss": "raising the arm"
+        }
+      ],
+      "discussion": [
+        "The idea is Muller’s (1926), and de Vaan thinks it possible; Walde and Hofmann reject it.",
+        "It has no connection with *volō, velle*, “want”, which has another root."
+      ],
+      "sources": [
+        "de Vaan 687–688",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "vōmer",
+      "type": "inherited",
       "origin": "Inherited: an old word for the ploughshare, with relatives in Greek and Germanic.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*wogʷʰ-ni-",
+          "gloss": "ploughshare (?)"
+        },
+        {
+          "lang": "PIt",
+          "form": "*woɣʷsmi-",
+          "gloss": "ploughshare (?)"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "ὀφνίς",
+          "gloss": "ploughshare"
+        },
+        {
+          "lang": "Old High German",
+          "form": "waganso",
+          "gloss": "ploughshare"
+        },
+        {
+          "lang": "Old Norse",
+          "form": "vangsni",
+          "gloss": "ploughshare"
+        },
+        {
+          "lang": "Old Prussian",
+          "form": "wagnis",
+          "gloss": "coulter"
+        }
+      ],
+      "discussion": [
+        "The Greek and Prussian words have an ending with _n_; Latin must have had one with _m_, perhaps _-smi-_. De Vaan marks both reconstructions as doubtful.",
+        "Wiktionary suggests a root _*weǵʰ-_, “move”. De Vaan’s has a different consonant at its end.",
+        "*vōmis*, which Vergil uses, seems to be the older nominative."
+      ],
       "not": [
         "vomō"
       ],
       "sources": [
-        "de Vaan 690"
+        "de Vaan 690",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -128,14 +998,152 @@
       ]
     },
     {
+      "word": "vōs",
+      "type": "inherited",
+      "origin": "Inherited: the old word for “you” as an object, which in Italic came to serve as the subject too.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*wōs",
+          "gloss": "you (object)"
+        },
+        {
+          "lang": "PIt",
+          "form": "*wōs",
+          "gloss": "you"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Sanskrit",
+          "form": "vas",
+          "gloss": "you (object)"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "vy",
+          "gloss": "you"
+        },
+        {
+          "lang": "Paelignian",
+          "form": "uus",
+          "gloss": "you"
+        }
+      ],
+      "discussion": [
+        "The old subject form, _*yuH(s)_, is lost in Latin.",
+        "The genitives *vestrum* and *vestrī* are forms of *vester*, “your”."
+      ],
+      "kin": [
+        "vester"
+      ],
+      "sources": [
+        "de Vaan 691",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "vōx",
+      "type": "inherited",
+      "origin": "Inherited: the old noun “voice”, from a root “speak”; *vocō*, “call”, was made from it.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*wōkʷ-s",
+          "gloss": "voice"
+        },
+        {
+          "lang": "PIt",
+          "form": "*wōkʷs",
+          "gloss": "voice"
+        }
+      ],
+      "root": {
+        "form": "*wekʷ-",
+        "gloss": "speak"
+      },
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "ὄψ",
+          "gloss": "voice"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "vā́k",
+          "gloss": "voice, speech"
+        },
+        {
+          "lang": "Tocharian B",
+          "form": "wek",
+          "gloss": "voice"
+        }
+      ],
+      "discussion": [
+        "One would expect _qu_ in the other cases. The *c* of *vōcis* was taken over from the nominative, where the sound stood before *s*."
+      ],
+      "kin": [
+        "vocō"
+      ],
+      "sources": [
+        "de Vaan 691–692",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "vulpēs",
-      "origin": "Inherited: an old name for a small beast of prey. Lithuanian _vilpišys_ is a wildcat.",
+      "type": "inherited",
+      "origin": "Inherited: an old name for a small beast of prey. The older spelling is *volpēs*.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*(H)wl̥p-i-",
+          "gloss": "marten, cat"
+        },
+        {
+          "lang": "PIt",
+          "form": "*wolp-i-",
+          "gloss": "fox"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Lithuanian",
+          "form": "vilpišỹs",
+          "gloss": "wildcat"
+        },
+        {
+          "lang": "Avestan",
+          "form": "raopi-",
+          "gloss": "fox"
+        },
+        {
+          "lang": "Avestan",
+          "form": "urupi-",
+          "gloss": "marten"
+        },
+        {
+          "lang": "Persian",
+          "form": "gurba",
+          "gloss": "cat"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "lopāśá-",
+          "gloss": "jackal"
+        }
+      ],
+      "discussion": [
+        "Lewis & Short and Wiktionary compare Greek ἀλώπηξ, “fox”. De Vaan thinks that it is probably not related, nor are Lithuanian _lãpė_ and Breton _louarn_, which also mean “fox”."
+      ],
       "not": [
         "volāre",
         "pēs"
       ],
       "sources": [
-        "de Vaan 688 (<span lang=\"la\">volpēs</span>)"
+        "de Vaan 688 (<span lang=\"la\">volpēs</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {

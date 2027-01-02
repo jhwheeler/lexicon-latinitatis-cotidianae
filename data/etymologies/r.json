@@ -2,13 +2,65 @@
   "version": 1,
   "words": [
     {
+      "word": "ratiō",
+      "type": "derived",
+      "origin": "From *ratus*, the participle of *reor*: first “a reckoning, an account”, then “reason, method”.",
+      "root": {
+        "form": "*Hreh₁-",
+        "gloss": "count, think"
+      },
+      "cognates": [
+        {
+          "lang": "Gothic",
+          "form": "raþjo",
+          "gloss": "number, account"
+        },
+        {
+          "lang": "Old High German",
+          "form": "radja",
+          "gloss": "accountability"
+        },
+        {
+          "lang": "Old Saxon",
+          "form": "rethia",
+          "gloss": "accountability"
+        }
+      ],
+      "discussion": [
+        "*Reor* means “think”, but its participle *ratus* keeps an older sense, “counted”, as in *prō ratā parte*, “in proportion”.",
+        "It may have been made through a lost noun _*ratis_, “reckoning”.",
+        "The root behind *reor* is uncertain: Schrijver takes it to be “fix”, and de Vaan names “ask, investigate” as another candidate."
+      ],
+      "from": [
+        "reor"
+      ],
+      "sources": [
+        "de Vaan 519–520 (<span lang=\"la\">reor</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "recordor",
-      "origin": "From *re-*, “back”, and *cor*, “heart, mind”.",
+      "type": "derived",
+      "origin": "From *re-*, “back, again”, and *cor*, “heart, mind”: to call back to mind.",
+      "root": {
+        "form": "*ḱerd-",
+        "gloss": "heart"
+      },
+      "discussion": [
+        "The *cor* of the word is the heart as the seat of thought, as in *concors*, “of one mind”."
+      ],
       "from": [
         "cor"
       ],
+      "kin": [
+        "concors"
+      ],
       "sources": [
-        "de Vaan 135 (<span lang=\"la\">cor</span>)"
+        "de Vaan 134–135 (<span lang=\"la\">cor</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -18,6 +70,154 @@
           ],
           "claim": "*Recordor*, remember, is to call something back into the heart (*cor*)."
         }
+      ]
+    },
+    {
+      "word": "reddō",
+      "type": "compound",
+      "origin": "From *re-*, “back”, and *dō*, “give”.",
+      "discussion": [
+        "The double _d_ is a trace of an older present with a doubled first syllable, _*re-di-dō_, like Greek δίδωμι, “give”.",
+        "According to de Vaan, verbs like this one helped to spread the form *red-* before vowels."
+      ],
+      "from": [
+        "re-",
+        "dō"
+      ],
+      "sources": [
+        "de Vaan 516 (<span lang=\"la\">re-</span>)",
+        "de Vaan 174 (<span lang=\"la\">dō</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "referō",
+      "type": "derived",
+      "origin": "From *re-*, “back”, and *ferō*, “carry”: “bring back”, and so “report” and “enter in the records”.",
+      "discussion": [
+        "*Rēfert*, “it matters”, is another word: its first part is a form of *rēs*."
+      ],
+      "from": [
+        "ferō"
+      ],
+      "sources": [
+        "de Vaan 213–214 (<span lang=\"la\">ferō</span>)",
+        "de Vaan 516 (<span lang=\"la\">re-</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "relinquō",
+      "type": "derived",
+      "origin": "From *re-*, “back, behind”, and *linquō*, “leave”.",
+      "discussion": [
+        "*Linquō* is inherited: it is the same verb as Greek λείπω, “leave”, and Gothic _leiƕan_, “lend”."
+      ],
+      "from": [
+        "linquō"
+      ],
+      "sources": [
+        "de Vaan 344 (<span lang=\"la\">linquō</span>)",
+        "de Vaan 516 (<span lang=\"la\">re-</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "rēs",
+      "type": "inherited",
+      "origin": "Inherited: an old word for “wealth, goods”, like Sanskrit _rayí-_. From “property” it came to mean any thing or affair.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*Hreh₁-i-",
+          "gloss": "wealth, goods"
+        },
+        {
+          "lang": "PIt",
+          "form": "*rē-"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Sanskrit",
+          "form": "rayí-",
+          "gloss": "property, goods"
+        },
+        {
+          "lang": "Avestan",
+          "form": "rāy-",
+          "gloss": "wealth"
+        },
+        {
+          "lang": "Umbrian",
+          "form": "ri",
+          "gloss": "thing, interest"
+        }
+      ],
+      "discussion": [
+        "The regular nominative would have been _*rīs_; *rēs* was made afresh from the other cases.",
+        "*reus*, “party in a lawsuit”, probably belongs here as well.",
+        "Lewis & Short thought of *reor*, “think”; de Vaan gives that verb a separate article and does not connect them."
+      ],
+      "kin": [
+        "reus"
+      ],
+      "sources": [
+        "de Vaan 520–521",
+        "Wiktionary",
+        "Lewis &amp; Short"
+      ]
+    },
+    {
+      "word": "rēx",
+      "type": "inherited",
+      "origin": "Inherited: the old word for a king, also found in Irish and Sanskrit, from the root of *regō*, “direct”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*h₃rēǵ-s",
+          "gloss": "ruler, king"
+        },
+        {
+          "lang": "PIt",
+          "form": "*rēg-",
+          "gloss": "king"
+        },
+        {
+          "lang": "Old Latin",
+          "form": "recei",
+          "gloss": "to the king"
+        }
+      ],
+      "root": {
+        "form": "*h₃reǵ-",
+        "gloss": "stretch, direct"
+      },
+      "cognates": [
+        {
+          "lang": "Old Irish",
+          "form": "rí",
+          "gloss": "king"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "rā́j-",
+          "gloss": "king"
+        }
+      ],
+      "discussion": [
+        "Lewis & Short derive it from *regō*. But the noun is as old as the verb, since Irish and Sanskrit have it too."
+      ],
+      "kin": [
+        "regō"
+      ],
+      "sources": [
+        "de Vaan 522",
+        "de Vaan 517 (<span lang=\"la\">regō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ]
     }
   ]

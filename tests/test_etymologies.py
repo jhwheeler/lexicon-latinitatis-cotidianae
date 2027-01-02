@@ -20,7 +20,7 @@ def require(condition, message):
 
 
 def entry(**changes):
-    base = {'word': 'terra', 'origin': '“Dry land”: from the root of *torreō*.', 'kin': ['torreō'], 'not': ['terō'], 'sources': ['de Vaan 616'],
+    base = {'word': 'terra', 'type': 'inherited', 'origin': '“Dry land”: from the root of *torreō*.', 'kin': ['torreō'], 'not': ['terō'], 'sources': ['de Vaan 616'],
             'ancient': [{'quotation': 'varro/a', 'from': ['terō'], 'claim': '*Terra* is from *terō*.'}]}
     return {key: value for key, value in {**base, **changes}.items() if value is not None}
 
@@ -55,19 +55,37 @@ class Etymologies(unittest.TestCase):
         question = etymologies.questions(site)[0][0]
         self.assertEqual(question['latin'], 'terra quod teritur')
         self.assertIn('“Dry land”: from the root of <a href="l/torreo.html?ex=vere-an-falso&amp;ad=terra-varro"><i lang="la">torreō</i></a>.', question['origin'])
-        self.assertIn('“Dry land”: from the root of <a href="torreo.html"><i lang="la">torreō</i></a>.', etymologies.line('terra', site))
-        self.assertEqual(etymologies.line('lac', site), '')
+        self.assertIn('“Dry land”: from the root of <a href="torreo.html"><i lang="la">torreō</i></a>.', etymologies.section('terra', site))
+        self.assertEqual(etymologies.line('lac', site) + etymologies.section('lac', site), '')
+
+    def test_the_line_gives_the_earlier_forms_and_the_section_everything(self):
+        full = dict(stages=[{'lang': 'PIE', 'form': '*ters-h₂-', 'gloss': 'dry land'}, {'lang': 'PIt', 'form': '*tersā-'}],
+                    root={'form': '*ters-', 'gloss': 'dry out'}, cognates=[{'lang': 'English', 'form': 'thirst'}, {'lang': 'Greek', 'form': 'τέρσομαι', 'gloss': 'become dry'}],
+                    discussion=['De Vaan doubts it.'])
+        site = load(entry(**full))
+        line, section = etymologies.line('terra', site), etymologies.section('terra', site)
+        self.assertRegex(line, r'PIE</span> <i>\*ters-h₂-</i> “dry land” .*Proto-Italic</span> <i>\*tersā-</i> .*<i lang="la">terra</i>')
+        for part in ('Proto-Indo-European', '<i>*ters-</i> “dry out”', 'English <i>thirst</i>, Greek τέρσομαι “become dry”', 'De Vaan doubts it.', 'de Vaan 616'):
+            self.assertIn(part, section)
+        self.assertIn('perhaps', etymologies.line('terra', load(entry(**{**full, 'origin': 'Uncertain: perhaps of the root of *torreō*.'}))))
+
+    def test_two_words_under_one_head_have_an_entry_each(self):
+        site = load(entry(form='terra, terrae f.'), entry(form='terra, other', ancient=None))
+        self.assertEqual(etymologies.section('terra', site).count('ety-form'), 2)
 
     def test_malformed_entries_are_refused(self):
         bad = {
             'not a word of the lexicon': entry(word='humus'),
             'no sources': entry(sources=[]),
             'in two of the lists': entry(**{'not': ['terō', 'torreō']}),
-            'not in the origin line': entry(origin='Unknown.'),
+            'not in the text': entry(origin='Unknown.'),
             'say in one of': entry(**{'not': None}),
             'no quotation': entry(ancient=[{'quotation': 'varro/z', 'from': ['terō'], 'claim': 'from *terō*'}]),
             'not in the explanation': entry(ancient=[{'quotation': 'varro/a', 'from': ['terō'], 'claim': 'It is trodden.'}]),
             'an unknown field': entry(verdict='wrong'),
+            'type must be': entry(type='old'),
+            'needs its asterisk': entry(stages=[{'lang': 'PIE', 'form': 'ters-'}]),
+            'cognates need lang and form': entry(cognates=[{'form': 'thirst'}]),
         }
         for message, item in bad.items():
             with self.subTest(message=message), self.assertRaisesRegex(ValueError, message):

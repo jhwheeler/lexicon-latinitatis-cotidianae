@@ -184,15 +184,20 @@ PR #5 and the rebased PR #1 (`fabulae-vocab-rebased`) were later ported this way
 
 ## Etymologies: `data/etymologies/<letter>.json`
 
-Where a word comes from, written once (Jack, 2 January 2027). `scripts/etymologies.py` reads it for the line "Origin" on the word's page and for the questions of *Vērē an falsō?*. Each file is `{"version": 1, "words": […]}`, the words in alphabetical order under their first letter without its macron. A word:
+Where a word comes from, written once (Jack, 2 January 2027). `scripts/etymologies.py` reads it for the section "Etymology" on the word's page and for the questions of *Vērē an falsō?*. Each file is `{"version": 1, "words": […]}`, the words in alphabetical order under their first letter without its macron. A word:
 
-- `word`: its head, as the lexicon writes it.
-- `origin`: one to three short sentences in our own words, never the wording of de Vaan or Wiktionary. Latin in `*asterisks*` (a link where the lexicon has the word), another Roman-letter language or a reconstruction in `_underscores_`, Greek as it is.
-- `from`: what the word is made from or comes from. `kin`: words of the same root that it does not come from. `not`: what it does not come from, though someone has said so. `disputed`: what scholars are divided about. A word stands in one list only, and those of `from`, `kin`, and `disputed` must be named in `origin`, so that the lists and the line cannot drift apart.
+- `word`: its head, as the lexicon writes it. Where a head is two words (*volō, velle* and *volō, volāre*), one entry for each, with `form`, which heads its part of the section.
+- `type`: `inherited`, `borrowed`, `derived`, `compound`, `imitative`, `name`, `form` (only a form of another word), or `unknown`.
+- `origin`: one or two short sentences for a reader without linguistics, in our own words. Latin in `*asterisks*` (a link where the lexicon has the word), another language in Roman letters or a reconstruction in `_underscores_`, Greek as it is.
+- `stages`: the earlier forms of the word itself, oldest first, each with `lang` (`PIE`, `PIt`, or a language's name), `form`, and perhaps `gloss`. `root`: the Indo-European root, `form` and `gloss`. `cognates`: three to six, `lang`, `form`, and `gloss`, English first.
+- `discussion`: up to three short sentences on what is difficult or disputed, and who holds what.
+- `from`: what the word is made from or comes from. `kin`: words of the same root that it does not come from (a shared ending is not kinship). `not`: what it does not come from, though someone has said so. `disputed`: what scholars are divided about. A name stands in one list only, and those of `from`, `kin`, and `disputed` must be named in `origin` or `discussion`, so that the lists and the text cannot drift apart.
 - `probable`: `true` where the sources give `from` as likely and no more.
 - `sources`: citations: `de Vaan 616` is the printed page (twelve less than the page of the PDF), with the article in brackets if it is another word's.
 - `ancient`: explanations by ancient authors: `quotation` (`varro/ll-v-21`, a row of `data/loci/`), `from` (the words he names, each of which must be in one of the lists), and `claim` (what he says, in English).
 
+Notation: PIE with h₁ h₂ h₃, ḱ ǵ, kʷ gʷ, ʰ, r̥ l̥ m̥ n̥, and y and w for de Vaan's i̯ and u̯; Proto-Italic as de Vaan prints it.
+
 **The verdict on an ancient explanation is never written.** It is right if everything he names is in `from`, wrong if everything is in `not`, partly right otherwise, and not asked if anything is `disputed`. Change the lists and the game follows. After an export of `data/loci/`, a row whose id has shifted is refused only if it is gone: read the questions of that place again.
 
-De Vaan takes precedence over Lewis & Short. Where Wiktionary and de Vaan differ, `origin` gives both, and the word goes under `disputed`.
+De Vaan takes precedence over Lewis & Short. Where Wiktionary differs from him, `origin` gives his view and `discussion` the difference; where the question is open, the word goes under `disputed`.

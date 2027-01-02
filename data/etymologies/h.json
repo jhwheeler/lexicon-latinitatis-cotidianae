@@ -2,13 +2,200 @@
   "version": 1,
   "words": [
     {
+      "word": "habeō",
+      "type": "inherited",
+      "origin": "Probably from an old verb for “take, seize”, which Latin shares with Celtic. It is not related to English _have_.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*gʰh₁b⁽ʰ⁾-eh₁-",
+          "gloss": "take"
+        },
+        {
+          "lang": "PIt",
+          "form": "*χab/f-ē-",
+          "gloss": "have taken, hold"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Old Irish",
+          "form": "gaibid",
+          "gloss": "takes"
+        },
+        {
+          "lang": "Umbrian",
+          "form": "habetu",
+          "gloss": "let him have"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "gebė́ti",
+          "gloss": "be able"
+        },
+        {
+          "lang": "Czech",
+          "form": "habati",
+          "gloss": "seize"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "gábhasti-",
+          "gloss": "hand (perhaps related)"
+        }
+      ],
+      "discussion": [
+        "Oscan has _f_ in this verb where Umbrian and Latin have _b_, and the last consonant of the root is therefore uncertain. De Vaan also allows that the word was borrowed from a language outside the family.",
+        "English _give_ was long compared with it. Kortlandt rejects this, and Wiktionary too calls it doubtful.",
+        "Lewis & Short compared English _have_ and *capiō*, “take”. Those two belong together, but *habeō* is not related to them."
+      ],
+      "not": [
+        "capiō"
+      ],
+      "sources": [
+        "de Vaan 277–278",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "hic",
+      "type": "inherited",
+      "origin": "From an old pointing word, “this”, with *-ce*, “here”, added to it. The _c_ is what is left of *-ce*.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*gʰe/o-",
+          "gloss": "this"
+        },
+        {
+          "lang": "PIt",
+          "form": "*χo",
+          "gloss": "this"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Faliscan",
+          "form": "hac",
+          "gloss": "this (feminine)"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "gha",
+          "gloss": "certainly, at least"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "že",
+          "gloss": "now, and, even"
+        }
+      ],
+      "discussion": [
+        "Inscriptions and old authors often keep the _e_ of *-ce*. It is also in *nunc* and *sīc*, and is related to English _he_ and _here_.",
+        "De Vaan leaves it open whether the Indo-European word began with _*gʰ-_ or _*ǵʰ-_.",
+        "*hodiē*, “today”, is made from *hic* and *diēs*."
+      ],
+      "kin": [
+        "hodiē",
+        "nunc",
+        "sīc"
+      ],
+      "sources": [
+        "de Vaan 284",
+        "de Vaan 102 (<span lang=\"la\">-ce</span>)",
+        "de Vaan 287 (<span lang=\"la\">hodiē</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "hīc",
+      "type": "derived",
+      "origin": "An old locative of *hic*, “this”: “in this place”.",
+      "stages": [
+        {
+          "lang": "Old Latin",
+          "form": "heic",
+          "gloss": "here"
+        }
+      ],
+      "discussion": [
+        "De Vaan gives the old case as _*hoi_, with *-ce*, “here”, added. An inscription from Tibur has _hoi_ alone, in the sense “here”. Faliscan _hec_, “here”, points to a form with _e_.",
+        "*illīc* and *istīc*, “there”, are made in the same way."
+      ],
+      "from": [
+        "hic"
+      ],
+      "kin": [
+        "illīc",
+        "istīc"
+      ],
+      "sources": [
+        "de Vaan 284 (<span lang=\"la\">hic</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "hiems",
+      "type": "inherited",
       "origin": "Inherited: the old word for the winter, like Greek χειμών.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*ǵʰéyōm",
+          "gloss": "winter"
+        },
+        {
+          "lang": "PIt",
+          "form": "*χiem-",
+          "gloss": "winter"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "χειμών",
+          "gloss": "winter, storm"
+        },
+        {
+          "lang": "Greek",
+          "form": "χιών",
+          "gloss": "snow"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "zima",
+          "gloss": "winter"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "himá-",
+          "gloss": "cold, frost"
+        },
+        {
+          "lang": "Welsh",
+          "form": "gaeaf",
+          "gloss": "winter"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "žiemà",
+          "gloss": "winter"
+        }
+      ],
+      "discussion": [
+        "*hībernus*, “of winter”, has another form of the same stem. So has *bīmus*, “two years old”, which is literally “of two winters”."
+      ],
+      "kin": [
+        "hībernus",
+        "bīmus"
+      ],
       "not": [
         "imber"
       ],
       "sources": [
-        "de Vaan 284"
+        "de Vaan 284–285",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -21,13 +208,129 @@
       ]
     },
     {
+      "word": "homō",
+      "type": "inherited",
+      "origin": "Inherited: “earthling”, from the old word for the earth that is also in *humus*.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*dʰǵʰ(e)m-ōn",
+          "gloss": "earthling"
+        },
+        {
+          "lang": "PIt",
+          "form": "*χem-ō",
+          "gloss": "human being"
+        }
+      ],
+      "root": {
+        "form": "*dʰeǵʰ-m-",
+        "gloss": "earth"
+      },
+      "cognates": [
+        {
+          "lang": "Old English",
+          "form": "guma",
+          "gloss": "man, as in bridegroom"
+        },
+        {
+          "lang": "Gothic",
+          "form": "guma",
+          "gloss": "man"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "žmogùs",
+          "gloss": "man"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "duine",
+          "gloss": "man"
+        },
+        {
+          "lang": "Oscan",
+          "form": "humuns",
+          "gloss": "people"
+        }
+      ],
+      "discussion": [
+        "The older form probably had an _e_, as in the old accusative *hemōnem* and perhaps in *nēmō*, “nobody”. De Vaan also allows that *hemōnem* was only made up from *nēmō*.",
+        "The Romans had seen the link with *humus*. Quintilian (I 6, 34) made fun of it, wrongly."
+      ],
+      "kin": [
+        "humus",
+        "nēmō"
+      ],
+      "sources": [
+        "de Vaan 287–288",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "honor",
+      "type": "unknown",
+      "origin": "Unknown. The older form is *honōs*, which Cicero still uses.",
+      "discussion": [
+        "The sounds allow only a root such as _*gʰon-_ or _*ǵʰon-_, and no related word is known in any other language.",
+        "The old _s_ is kept in *honestus*."
+      ],
+      "kin": [
+        "honestus"
+      ],
+      "sources": [
+        "de Vaan 288 (<span lang=\"la\">honōs</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "hordeum",
-      "origin": "Related to German _Gerste_. Perhaps from the root of *horreō*, “bristle”, for its bristly ears, or an old loanword, as de Vaan thinks.",
+      "type": "unknown",
+      "origin": "Uncertain: related to German _Gerste_, “barley”. Perhaps from the root of *horreō*, “bristle”, for its bristly ears, or an old loanword.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*χor(s)d-ejo-",
+          "gloss": "barley"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "gorse"
+        },
+        {
+          "lang": "German",
+          "form": "Gerste",
+          "gloss": "barley"
+        },
+        {
+          "lang": "Greek",
+          "form": "κριθή",
+          "gloss": "barley"
+        },
+        {
+          "lang": "Albanian",
+          "form": "drithë",
+          "gloss": "grain"
+        },
+        {
+          "lang": "Hittite",
+          "form": "karaš-",
+          "gloss": "wheat, emmer (perhaps related)"
+        }
+      ],
+      "discussion": [
+        "Wiktionary gives the meaning “bristly” and connects *horreō*. De Vaan does not mention that verb.",
+        "He finds no single form behind all the words for barley. In his view they may be separate loans, taken over by each people in the land where it settled."
+      ],
       "disputed": [
         "horreō"
       ],
       "sources": [
-        "de Vaan 288",
+        "de Vaan 288–289",
         "Wiktionary"
       ],
       "ancient": [
@@ -38,6 +341,51 @@
           ],
           "claim": "*Hordeum*, barley, is from the bristling look (*horreō*) of its ears."
         }
+      ]
+    },
+    {
+      "word": "hostis",
+      "type": "inherited",
+      "origin": "Inherited: first “stranger, foreigner”, then “enemy”. English _guest_ and Russian _gost'_, “guest”, are the same word.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*gʰosti-",
+          "gloss": "stranger, guest"
+        },
+        {
+          "lang": "PIt",
+          "form": "*χosti-"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "guest"
+        },
+        {
+          "lang": "German",
+          "form": "Gast",
+          "gloss": "guest"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "gostь",
+          "gloss": "guest"
+        }
+      ],
+      "discussion": [
+        "Cicero still knew that his ancestors had said *hostis* for a foreigner, and *perduellis* for an enemy at war.",
+        "*Hospes*, “host, guest”, is a compound of *hostis*.",
+        "The root is not settled. Vine starts from “give in exchange”; the older comparison with Sanskrit _ghas-_, “eat”, leaves the formation of the noun unexplained, as de Vaan points out."
+      ],
+      "kin": [
+        "hospes"
+      ],
+      "sources": [
+        "de Vaan 291",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ]
     }
   ]

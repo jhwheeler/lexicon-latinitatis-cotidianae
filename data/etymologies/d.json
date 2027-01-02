@@ -2,13 +2,457 @@
   "version": 1,
   "words": [
     {
-      "word": "domus",
-      "origin": "Inherited: the old word for the house, like Greek δόμος.",
+      "word": "dē",
+      "type": "inherited",
+      "origin": "Inherited: an old case form of a little word “here, this”, so “from here”. English _to_ is related, and so is *dum*.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*deh₁",
+          "gloss": "with this"
+        },
+        {
+          "lang": "PIt",
+          "form": "*dē",
+          "gloss": "with this"
+        }
+      ],
+      "root": {
+        "form": "*de, *do",
+        "gloss": "here, there"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "to",
+          "gloss": "to"
+        },
+        {
+          "lang": "German",
+          "form": "zu",
+          "gloss": "to"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "dí",
+          "gloss": "from"
+        },
+        {
+          "lang": "Greek",
+          "form": "δή",
+          "gloss": "indeed"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "do",
+          "gloss": "to"
+        }
+      ],
+      "discussion": [
+        "Wiktionary gives the little word the meaning “to, towards”. De Vaan starts from “here”: seen from this point, and so “from”."
+      ],
       "kin": [
+        "dum"
+      ],
+      "sources": [
+        "de Vaan 160–161",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "dēbeō",
+      "type": "compound",
+      "origin": "From *dē*, “away from”, and *habeō*, “have, hold”: to keep back what belongs to someone else, and so to owe it.",
+      "discussion": [
+        "Plautus still has the longer form *dēhibuistī* once."
+      ],
+      "from": [
+        "dē",
+        "habeō"
+      ],
+      "sources": [
+        "de Vaan 162",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "deinde",
+      "type": "compound",
+      "origin": "From *dē*, “from”, and *inde*, “from there”: “from that point on”.",
+      "discussion": [
+        "*inde* is an old form of *is*, “that”, with a particle *-de*, “there”."
+      ],
+      "from": [
+        "dē",
+        "inde"
+      ],
+      "kin": [
+        "is"
+      ],
+      "sources": [
+        "de Vaan 160 (<span lang=\"la\">-dam, dē</span>)",
+        "de Vaan 162 (<span lang=\"la\">-de</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "Deus",
+      "type": "inherited",
+      "origin": "Inherited: the old word for a god, from the word for the bright sky.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*dey-w-o-",
+          "gloss": "god, one of the sky"
+        },
+        {
+          "lang": "PIt",
+          "form": "*deiwo-",
+          "gloss": "god"
+        },
+        {
+          "lang": "Old Latin",
+          "form": "deivos",
+          "gloss": "god"
+        }
+      ],
+      "root": {
+        "form": "*dyew-",
+        "gloss": "sky, sky god"
+      },
+      "cognates": [
+        {
+          "lang": "Old English",
+          "form": "Tīw",
+          "gloss": "the war god, as in Tuesday"
+        },
+        {
+          "lang": "Old Norse",
+          "form": "Týr",
+          "gloss": "the war god"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "devá-",
+          "gloss": "god"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "dievas",
+          "gloss": "god"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "día",
+          "gloss": "god"
+        }
+      ],
+      "discussion": [
+        "*deus* and *dīvus* were once a single word. The _w_ fell out before _o_ and _u_ but stayed before _ī_, and each form was then given a declension of its own.",
+        "*diēs* and *Juppiter* belong to the same family.",
+        "Greek θεός, “god”, is not related: it goes with *fēriae* and *fānum*."
+      ],
+      "kin": [
+        "dīvus",
+        "diēs",
+        "Juppiter"
+      ],
+      "not": [
+        "θεός"
+      ],
+      "sources": [
+        "de Vaan 167–168",
+        "de Vaan 212 (<span lang=\"la\">fēriae</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "dicō",
+      "type": "derived",
+      "origin": "From the root of *dīcō*, “say”: to declare that something belongs to a god.",
+      "root": {
+        "form": "*deyḱ-",
+        "gloss": "show"
+      },
+      "discussion": [
+        "De Vaan thinks it likely that the verb was drawn out of compounds such as *dēdicō*, which perhaps rest in turn on the noun element _-dic-_, as in *jūdex*.",
+        "Wiktionary cites Umbrian _tikamne_ as a sign that the verb is older than Latin; de Vaan calls that explanation of the word very uncertain."
+      ],
+      "from": [
+        "dīcō"
+      ],
+      "kin": [
+        "dēdicō",
+        "jūdex"
+      ],
+      "sources": [
+        "de Vaan 169–170 (<span lang=\"la\">dīcō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "dīcō",
+      "type": "inherited",
+      "origin": "Inherited: an old verb that meant “show, point out”, like Greek δείκνυμι. In Italy it came to mean “say”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*deyḱ-e/o-",
+          "gloss": "show"
+        },
+        {
+          "lang": "PIt",
+          "form": "*deik-e/o-",
+          "gloss": "say"
+        },
+        {
+          "lang": "Old Latin",
+          "form": "deicō",
+          "gloss": "say"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "teach"
+        },
+        {
+          "lang": "Greek",
+          "form": "δείκνυμι",
+          "gloss": "show"
+        },
+        {
+          "lang": "Gothic",
+          "form": "gateihan",
+          "gloss": "announce, proclaim"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "diś-",
+          "gloss": "show"
+        },
+        {
+          "lang": "Oscan",
+          "form": "deíkum",
+          "gloss": "say"
+        }
+      ],
+      "discussion": [
+        "The form of the root with a short vowel is in *dictus*, in *dicō*, “dedicate”, and in the second part of *jūdex* and *index*."
+      ],
+      "kin": [
+        "dicō",
+        "jūdex",
+        "index"
+      ],
+      "sources": [
+        "de Vaan 169–170",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "diēs",
+      "type": "inherited",
+      "origin": "Inherited: the old word for the bright sky and its god, the same as Greek Ζεύς. The time when the sky is bright is the day.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*dyew-",
+          "gloss": "clear sky, sky god"
+        },
+        {
+          "lang": "PIt",
+          "form": "*dijēm",
+          "gloss": "sky, day (accusative)"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "Ζεύς",
+          "gloss": "Zeus"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "dyáv-",
+          "gloss": "sky, sky god, day"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "día",
+          "gloss": "day"
+        },
+        {
+          "lang": "Welsh",
+          "form": "dydd",
+          "gloss": "day"
+        },
+        {
+          "lang": "Armenian",
+          "form": "tiw",
+          "gloss": "daytime"
+        }
+      ],
+      "discussion": [
+        "Latin made the nominative *diēs* from the accusative. Another form of the same old word gave *Juppiter*, *Jovis*; *deus* is a derivative of it.",
+        "English _day_ is not related, close as it looks."
+      ],
+      "kin": [
+        "Juppiter",
+        "deus"
+      ],
+      "sources": [
+        "de Vaan 170",
+        "de Vaan 315–316 (<span lang=\"la\">Jūpiter</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "dō",
+      "type": "inherited",
+      "origin": "Inherited: the old verb for “give”, like Greek δίδωμι.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*dh₃-",
+          "gloss": "give"
+        },
+        {
+          "lang": "PIt",
+          "form": "*da-",
+          "gloss": "give"
+        }
+      ],
+      "root": {
+        "form": "*deh₃-",
+        "gloss": "give"
+      },
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "δίδωμι",
+          "gloss": "give"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "dádāti",
+          "gloss": "gives"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "dati",
+          "gloss": "give"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "dúoti",
+          "gloss": "give"
+        },
+        {
+          "lang": "Hittite",
+          "form": "dā-",
+          "gloss": "take"
+        }
+      ],
+      "discussion": [
+        "Greek, Sanskrit, and the other languages of Italy double the first consonant in the present. Latin does so only in the perfect, *dedī*; de Vaan thinks its present was made anew from an old past tense.",
+        "Compounds such as *addō* and *condō* probably contain another verb, “put”, from _*dʰeh₁-_, which had come to sound the same.",
+        "*dōnum*, “gift”, and *dōs*, “dowry”, are from the same root."
+      ],
+      "kin": [
+        "dōnum",
+        "dōs"
+      ],
+      "sources": [
+        "de Vaan 174–175",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "dolor",
+      "type": "derived",
+      "origin": "From *doleō*, “be in pain”, with the ending of nouns such as *timor* and *calor*.",
+      "root": {
+        "form": "*delh₁-",
+        "gloss": "chop, split"
+      },
+      "discussion": [
+        "De Vaan takes *doleō* from a root meaning “chop, split”, which is also in *dolō*, “hew”: what hurts would at first have been said to split a person. Wiktionary compares Russian _lomóta_, “ache”, from _lomítʹ_, “break”."
+      ],
+      "from": [
+        "doleō"
+      ],
+      "kin": [
+        "dolō"
+      ],
+      "sources": [
+        "de Vaan 176 (<span lang=\"la\">doleō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "domus",
+      "type": "inherited",
+      "origin": "Inherited: the old word for the house, like Greek δόμος and Russian _dom_.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*dōm",
+          "gloss": "house"
+        },
+        {
+          "lang": "PIt",
+          "form": "*domo-",
+          "gloss": "house"
+        }
+      ],
+      "root": {
+        "form": "*dem-",
+        "gloss": "build"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "timber"
+        },
+        {
+          "lang": "Greek",
+          "form": "δόμος",
+          "gloss": "house"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "dáma-",
+          "gloss": "house"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "domъ",
+          "gloss": "house"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "nãmas",
+          "gloss": "house"
+        }
+      ],
+      "discussion": [
+        "Old Latin declines it mostly like *dominus*. Its feminine gender, rare among such nouns, may be why it took on endings of the type of *manus*.",
+        "*dominus*, “master”, is most simply explained as “the one of the house”."
+      ],
+      "kin": [
+        "dominus",
         "δόμος"
       ],
       "sources": [
-        "de Vaan 178"
+        "de Vaan 178",
+        "de Vaan 177 (<span lang=\"la\">dominus</span>)",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -18,6 +462,163 @@
           ],
           "claim": "*Domus*, the house, is a Greek word, δόμος."
         }
+      ]
+    },
+    {
+      "word": "dūcō",
+      "type": "inherited",
+      "origin": "Inherited: an old verb for “draw, pull”, related to English _tow_ and German _ziehen_.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*dewk-e/o-",
+          "gloss": "draw"
+        },
+        {
+          "lang": "PIt",
+          "form": "*douk-e-",
+          "gloss": "lead"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "tow"
+        },
+        {
+          "lang": "German",
+          "form": "ziehen",
+          "gloss": "draw, pull"
+        },
+        {
+          "lang": "German",
+          "form": "Herzog",
+          "gloss": "duke, once “army leader”"
+        },
+        {
+          "lang": "Gothic",
+          "form": "tiuhan",
+          "gloss": "draw"
+        },
+        {
+          "lang": "Middle Welsh",
+          "form": "dygaf",
+          "gloss": "I lead, bring"
+        }
+      ],
+      "discussion": [
+        "De Vaan takes the noun *dux*, “leader”, from compounds, because of its short vowel. German _Herzog_ is such a compound."
+      ],
+      "kin": [
+        "dux"
+      ],
+      "sources": [
+        "de Vaan 181",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "dum",
+      "type": "inherited",
+      "origin": "Probably an old case form of a little word “this, here”: “as far as this”, so “as long as”. *Dē* is from the same word.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*dom",
+          "gloss": "as far as this"
+        }
+      ],
+      "root": {
+        "form": "*de, *do",
+        "gloss": "here, there"
+      },
+      "discussion": [
+        "De Vaan thinks that *tum* and *cum* may have helped to make it a word of time.",
+        "Wiktionary derives it instead from a root “long”, and compares *dūdum*. De Vaan finds that root only in the first part of *dūdum*, whose second part is *dum* itself."
+      ],
+      "kin": [
+        "dē"
+      ],
+      "sources": [
+        "de Vaan 160–161",
+        "de Vaan 181 (<span lang=\"la\">dūdum</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "duo",
+      "type": "inherited",
+      "origin": "Inherited: the old numeral, the same word as English _two_ and Greek δύο.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*dwo-h₁",
+          "gloss": "two"
+        },
+        {
+          "lang": "PIt",
+          "form": "*duō",
+          "gloss": "two"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "two"
+        },
+        {
+          "lang": "Greek",
+          "form": "δύο",
+          "gloss": "two"
+        },
+        {
+          "lang": "Gothic",
+          "form": "twai",
+          "gloss": "two"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "dvā́",
+          "gloss": "two"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "dъva",
+          "gloss": "two"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "dáu",
+          "gloss": "two"
+        }
+      ],
+      "discussion": [
+        "The ending is that of the dual, the old number for pairs. Its _ō_ was shortened in Latin after the short first syllable.",
+        "*bis*, “twice”, comes from a form of the same numeral."
+      ],
+      "kin": [
+        "bis"
+      ],
+      "sources": [
+        "de Vaan 183",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "dux",
+      "type": "derived",
+      "origin": "From the root of *dūcō*, “lead”: “the one who leads”.",
+      "discussion": [
+        "The short *u* suggests that it was first the second part of compounds, as in *redux*, “leading home”. German _Herzog_, “duke”, once “army leader”, is such a compound from the same root."
+      ],
+      "from": [
+        "dūcō"
+      ],
+      "sources": [
+        "de Vaan 181 (<span lang=\"la\">dūcō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ]
     }
   ]

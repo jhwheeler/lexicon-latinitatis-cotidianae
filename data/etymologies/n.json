@@ -2,13 +2,320 @@
   "version": 1,
   "words": [
     {
-      "word": "noctua",
-      "origin": "From *nox*, “night”.",
-      "from": [
-        "nox"
+      "word": "nam",
+      "type": "inherited",
+      "origin": "Perhaps an old feminine accusative of a pronoun meaning “that”, a stem that may also be in *nempe*.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*nām",
+          "gloss": "that (feminine accusative)"
+        }
+      ],
+      "discussion": [
+        "De Vaan leaves the source of the pronoun open. It may be a particle _*ne_, “like”, or the pronoun _*h₂en-_, “that”, of Lithuanian _anas_ and Old Church Slavonic _onъ_.",
+        "De Vaan says here that *num* might have the same stem, but in his article on *num* he derives it from _*nu_, “now”.",
+        "Wiktionary compares *enim* as well. De Vaan starts that word from a different pronoun, though he allows that the “that” of _onъ_ may lie behind it."
+      ],
+      "kin": [
+        "nempe"
+      ],
+      "disputed": [
+        "enim",
+        "num"
       ],
       "sources": [
-        "de Vaan 416 (<span lang=\"la\">nox</span>)"
+        "de Vaan 399",
+        "de Vaan 405 (<span lang=\"la\">nem-</span>)",
+        "de Vaan 418 (<span lang=\"la\">num</span>)",
+        "de Vaan 190 (<span lang=\"la\">enim</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "nātūra",
+      "type": "derived",
+      "origin": "From *nāscor*, “be born”: first “birth”, then the character that a person or thing is born with. *Nātiō* is from the same verb.",
+      "root": {
+        "form": "*ǵenh₁-",
+        "gloss": "beget; be born"
+      },
+      "cognates": [
+        {
+          "lang": "Sanskrit",
+          "form": "jātá-",
+          "gloss": "born"
+        },
+        {
+          "lang": "Gothic",
+          "form": "-kunds",
+          "gloss": "originating from"
+        },
+        {
+          "lang": "Greek",
+          "form": "κασίγνητος",
+          "gloss": "brother"
+        }
+      ],
+      "discussion": [
+        "The same root gave *gignō*, “beget”."
+      ],
+      "from": [
+        "nāscor"
+      ],
+      "kin": [
+        "nātiō",
+        "gignō"
+      ],
+      "sources": [
+        "de Vaan 400–401 (<span lang=\"la\">nāscor</span>)",
+        "de Vaan 260 (<span lang=\"la\">gignō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "nē",
+      "form": "nē",
+      "type": "inherited",
+      "origin": "Inherited: the long form of the old word for “not”, whose short form _*ne_ is in *neque* and *nōn*.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*nē",
+          "gloss": "not"
+        },
+        {
+          "lang": "PIt",
+          "form": "*nē",
+          "gloss": "not"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "no",
+          "gloss": "not"
+        },
+        {
+          "lang": "Gothic",
+          "form": "ni",
+          "gloss": "not"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "ná",
+          "gloss": "not"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "ne",
+          "gloss": "not"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "ne",
+          "gloss": "not"
+        },
+        {
+          "lang": "Oscan",
+          "form": "ni",
+          "gloss": "not"
+        }
+      ],
+      "discussion": [
+        "The cognates outside Italy have the short vowel. De Vaan explains the long one by stress; the other view is that _*meh₁_, a separate word for “not”, took over the _n-_.",
+        "Wiktionary counts Old Latin _nei_ as the early form of *nē*, where de Vaan assigns it to *nī*."
+      ],
+      "kin": [
+        "neque",
+        "nōn",
+        "nī"
+      ],
+      "sources": [
+        "de Vaan 403–404",
+        "de Vaan 408 (<span lang=\"la\">nī</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "nē",
+      "form": "nē (nae)",
+      "type": "inherited",
+      "origin": "Probably the same word as Greek νή, “yes, indeed”, from an old pronoun “that”. It is not the *nē* that means “not”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*né-h₁",
+          "gloss": "that way, so"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "νή",
+          "gloss": "yes, indeed"
+        },
+        {
+          "lang": "Icelandic",
+          "form": "svona",
+          "gloss": "so"
+        }
+      ],
+      "discussion": [
+        "Wiktionary finds the same pronoun in *nam* and *nempe*. De Vaan has no article on this *nē*.",
+        "Lewis & Short call the spelling _nae_ incorrect."
+      ],
+      "kin": [
+        "nam",
+        "nempe"
+      ],
+      "sources": [
+        "Wiktionary",
+        "Lewis &amp; Short"
+      ]
+    },
+    {
+      "word": "nēmō",
+      "type": "compound",
+      "origin": "From *ne-*, “not”, and *homō*, “human being”, perhaps in its older form _*hemō_: “no man”.",
+      "discussion": [
+        "The _h_ was lost between the vowels, and the two ran together into *ē*. De Vaan leaves it open whether the second part was _*hemō_ or _*homō_; Wiktionary gives _*hemō_."
+      ],
+      "from": [
+        "ne-",
+        "homō"
+      ],
+      "sources": [
+        "de Vaan 287–288 (<span lang=\"la\">homō</span>)",
+        "de Vaan 403 (<span lang=\"la\">ne-</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "neque",
+      "type": "inherited",
+      "origin": "An inherited pair: *ne-*, “not”, and *-que*, “and”. *Nec* is the same word with its last vowel lost.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*ne-kʷe",
+          "gloss": "and not"
+        },
+        {
+          "lang": "PIt",
+          "form": "*ne-kʷe",
+          "gloss": "and not"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Gothic",
+          "form": "nih",
+          "gloss": "not (emphatic)"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "nach",
+          "gloss": "not"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "naca",
+          "gloss": "and not"
+        }
+      ],
+      "discussion": [
+        "Where *nec* means simply “not”, as in very old Latin, de Vaan allows a different second part, the _*-ḱe_ of *hic*.",
+        "That form would also explain *negō*, “deny”."
+      ],
+      "from": [
+        "ne-",
+        "-que"
+      ],
+      "kin": [
+        "negō"
+      ],
+      "sources": [
+        "de Vaan 403 (<span lang=\"la\">ne-</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "nihil",
+      "type": "compound",
+      "origin": "From *ne-*, “not”, and *hīlum*, “a tiny bit”: “not a bit”.",
+      "discussion": [
+        "The full form is *nihilum*; *nihil* is a shortening of it, and *nīl* a contraction.",
+        "The origin of *hīlum* itself is unknown."
+      ],
+      "from": [
+        "ne-",
+        "hīlum"
+      ],
+      "sources": [
+        "de Vaan 285 (<span lang=\"la\">hīlum</span>)",
+        "de Vaan 403 (<span lang=\"la\">ne-</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "nisi",
+      "type": "compound",
+      "origin": "From *nī*, “not”, and *sī*, “if”: “if not”. The old spelling was _nisei_.",
+      "from": [
+        "nī",
+        "sī"
+      ],
+      "sources": [
+        "de Vaan 408 (<span lang=\"la\">nī</span>)",
+        "de Vaan 561 (<span lang=\"la\">sī</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "noctua",
+      "type": "derived",
+      "origin": "From *nox*, “night”, or its adverb *noctū*, “by night”: the night bird.",
+      "root": {
+        "form": "*negʷʰ-",
+        "gloss": "become night"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "night"
+        },
+        {
+          "lang": "Greek",
+          "form": "νύξ",
+          "gloss": "night"
+        },
+        {
+          "lang": "German",
+          "form": "Nacht",
+          "gloss": "night"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "naktìs",
+          "gloss": "night"
+        }
+      ],
+      "discussion": [
+        "Wiktionary supposes a lost adjective _*noctuus_, “of the night”, made from *noctū*. De Vaan accepts either word as the base."
+      ],
+      "from": [
+        "nox",
+        "noctū"
+      ],
+      "sources": [
+        "de Vaan 416–417 (<span lang=\"la\">nox</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -22,12 +329,47 @@
     },
     {
       "word": "nōlō",
-      "origin": "From the old negative *ne* and *volō*, “want”.",
+      "type": "compound",
+      "origin": "From the old negative *ne-*, “not”, and *volō*, “want”.",
+      "root": {
+        "form": "*welh₁-",
+        "gloss": "want, choose"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "will"
+        },
+        {
+          "lang": "Gothic",
+          "form": "wiljan",
+          "gloss": "want"
+        },
+        {
+          "lang": "German",
+          "form": "Wahl",
+          "gloss": "choice"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "voliti",
+          "gloss": "want, wish"
+        }
+      ],
+      "discussion": [
+        "Plautus still has the open forms *nevīs* and *nevolt*. *mālō*, “prefer”, is made in the same way, with *magis*, “more”."
+      ],
       "from": [
+        "ne-",
         "volō"
       ],
+      "kin": [
+        "mālō"
+      ],
       "sources": [
-        "de Vaan 687 (<span lang=\"la\">volō</span>)"
+        "de Vaan 687 (<span lang=\"la\">volō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -40,13 +382,283 @@
       ]
     },
     {
+      "word": "nōmen",
+      "type": "inherited",
+      "origin": "Inherited: the same word as English _name_ and Greek ὄνομα.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*h₃neh₃-mn̥",
+          "gloss": "name"
+        },
+        {
+          "lang": "PIt",
+          "form": "*nōm-n-",
+          "gloss": "name"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "name"
+        },
+        {
+          "lang": "Greek",
+          "form": "ὄνομα",
+          "gloss": "name"
+        },
+        {
+          "lang": "Gothic",
+          "form": "namo",
+          "gloss": "name"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "nā́man-",
+          "gloss": "name"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "imę",
+          "gloss": "name"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "ainm",
+          "gloss": "name"
+        }
+      ],
+      "discussion": [
+        "Lewis & Short derived it from *nōscō*, “get to know”, which is now given up. The _g_ of *cognōmen* is not old: it was copied from *cognōscō*.",
+        "De Vaan takes the long _ō_ as inherited. Wiktionary reconstructs _*h₁nómn̥_, and explains the long vowel too by the influence of *nōscō*.",
+        "The grammatical sense, “noun”, is taken over from the Greek word."
+      ],
+      "not": [
+        "nōscō"
+      ],
+      "sources": [
+        "de Vaan 412",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "nōn",
+      "type": "compound",
+      "origin": "Probably from *ne-*, “not”, and *ūnus*, “one”: “not one thing”, and so “not”. English _none_ is made in the same way.",
+      "discussion": [
+        "Older Latin still has the longer forms _noenum_ and _noenu_.",
+        "The loss of the ending is irregular; de Vaan suggests that the word was often unstressed.",
+        "Wiktionary also gives a rival origin, _*nó-h₁ ne_, “not at all”, with Gaulish _nane_."
+      ],
+      "from": [
+        "ne-",
+        "ūnus"
+      ],
+      "probable": true,
+      "sources": [
+        "de Vaan 403 (<span lang=\"la\">ne-</span>)",
+        "Wiktionary",
+        "Lewis &amp; Short"
+      ]
+    },
+    {
+      "word": "nōs",
+      "type": "inherited",
+      "origin": "Inherited: the old word for “us”, like English _us_, which in Latin also came to serve for “we”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*nōs",
+          "gloss": "us"
+        },
+        {
+          "lang": "PIt",
+          "form": "*nōs",
+          "gloss": "we, us"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "us"
+        },
+        {
+          "lang": "Gothic",
+          "form": "uns",
+          "gloss": "us"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "nas",
+          "gloss": "us"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "nasъ",
+          "gloss": "of us"
+        },
+        {
+          "lang": "Hittite",
+          "form": "anz-",
+          "gloss": "us"
+        }
+      ],
+      "discussion": [
+        "The Indo-European language had another word for the subject “we”, _*wei(s)_. The object form had probably replaced it before Latin.",
+        "Wiktionary starts from _*n̥smé_, which de Vaan uses for Greek ἡμεῖς and not for the Latin word."
+      ],
+      "sources": [
+        "de Vaan 413",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "noster",
+      "type": "inherited",
+      "origin": "From the stem of *nōs*, “we, us”, with an old adjective ending. *Vester*, “your”, is made in the same way from *vōs*.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*ns-tero-",
+          "gloss": "our (uncertain)"
+        },
+        {
+          "lang": "PIt",
+          "form": "*nos-tero-",
+          "gloss": "our"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Old Irish",
+          "form": "náthar",
+          "gloss": "ours"
+        }
+      ],
+      "kin": [
+        "nōs"
+      ],
+      "sources": [
+        "de Vaan 413 (<span lang=\"la\">nōs</span>)",
+        "de Vaan 691 (<span lang=\"la\">vōs</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "novus",
+      "type": "inherited",
+      "origin": "Inherited: the old word for “new”, like English _new_ and Greek νέος.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*newo-",
+          "gloss": "new, young"
+        },
+        {
+          "lang": "PIt",
+          "form": "*nowo-"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "new"
+        },
+        {
+          "lang": "Greek",
+          "form": "νέος",
+          "gloss": "new, young"
+        },
+        {
+          "lang": "Gothic",
+          "form": "niujis",
+          "gloss": "new"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "náva-",
+          "gloss": "new"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "novъ",
+          "gloss": "new"
+        },
+        {
+          "lang": "Welsh",
+          "form": "newydd",
+          "gloss": "new"
+        }
+      ],
+      "discussion": [
+        "The adjective may itself come from _*nu_, “now”, the word in *nunc*.",
+        "The Germanic and Celtic words have a slightly longer form, _*newyo-_."
+      ],
+      "kin": [
+        "nunc"
+      ],
+      "sources": [
+        "de Vaan 416",
+        "de Vaan 418 (<span lang=\"la\">num</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "nox",
-      "origin": "Inherited: the old word for the night, like Greek νύξ and English _night_.",
+      "type": "inherited",
+      "origin": "Inherited: the old word for “night”, like English _night_ and Greek νύξ.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*nógʷʰ-t-s",
+          "gloss": "night"
+        },
+        {
+          "lang": "PIt",
+          "form": "*nok⁽ʷ⁾-t-"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "night"
+        },
+        {
+          "lang": "Gothic",
+          "form": "nahts",
+          "gloss": "night"
+        },
+        {
+          "lang": "Greek",
+          "form": "νύξ",
+          "gloss": "night"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "nákt-",
+          "gloss": "night"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "naktis",
+          "gloss": "night"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "noštь",
+          "gloss": "night"
+        }
+      ],
+      "discussion": [
+        "Wiktionary reconstructs _*nókʷts_. De Vaan accepts _gʷʰ_ from Kloekhorst, because of Hittite _neku-_, “become night”, and the χ of Greek νύχιος, “nightly”."
+      ],
       "not": [
         "noceō"
       ],
       "sources": [
-        "de Vaan 416"
+        "de Vaan 416–417",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -59,13 +671,141 @@
       ]
     },
     {
+      "word": "nūllus",
+      "type": "compound",
+      "origin": "From *ne-*, “not”, and *ūllus*, “any”, which is a diminutive of *ūnus*: “not even a little one”.",
+      "discussion": [
+        "English _none_ is made in the same way, from “not” and “one”."
+      ],
+      "from": [
+        "ne-",
+        "ūllus"
+      ],
+      "kin": [
+        "ūnus"
+      ],
+      "sources": [
+        "de Vaan 642 (<span lang=\"la\">ūnus</span>)",
+        "Wiktionary",
+        "Lewis &amp; Short"
+      ]
+    },
+    {
+      "word": "numquam",
+      "type": "derived",
+      "origin": "From the old negative _ne_ and *umquam*, “ever”: “not ever”.",
+      "discussion": [
+        "*Umquam* probably contains an old form of *cum*, “when”, and the *-quam* of *quisquam*."
+      ],
+      "from": [
+        "umquam"
+      ],
+      "kin": [
+        "cum"
+      ],
+      "sources": [
+        "de Vaan 640 (<span lang=\"la\">umquam</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "nunc",
+      "type": "compound",
+      "origin": "From *num*, which once meant “now”, and *-ce*, the pointing particle also found in *hic* and *tunc*.",
+      "root": {
+        "form": "*nu",
+        "gloss": "now"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "now"
+        },
+        {
+          "lang": "Gothic",
+          "form": "nu",
+          "gloss": "now"
+        },
+        {
+          "lang": "Greek",
+          "form": "νῦν",
+          "gloss": "now"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "nūnám",
+          "gloss": "now, indeed"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "nyně",
+          "gloss": "now"
+        }
+      ],
+      "discussion": [
+        "The first part of *nūper*, “recently”, is probably the same word.",
+        "De Vaan is unsure whether the _-m_ of *num* is an old _-n_ or copies words such as *nam*."
+      ],
+      "from": [
+        "num",
+        "-ce"
+      ],
+      "kin": [
+        "nūper"
+      ],
+      "sources": [
+        "de Vaan 418 (<span lang=\"la\">num</span>)",
+        "de Vaan 102 (<span lang=\"la\">-ce</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "nux",
+      "type": "borrowed",
       "origin": "Related to English _nut_: probably a word of an older language of Europe.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*knuk-",
+          "gloss": "nut"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "nut"
+        },
+        {
+          "lang": "German",
+          "form": "Nuss",
+          "gloss": "nut"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "cnú",
+          "gloss": "nut"
+        },
+        {
+          "lang": "Middle Welsh",
+          "form": "cneu",
+          "gloss": "nuts"
+        }
+      ],
+      "discussion": [
+        "Only Latin, Celtic, and Germanic have the word, each with its own ending. From this, and from the opening sounds _knu-_, de Vaan concludes that it is not Indo-European.",
+        "He thinks a link with *nūgae*, “trifles”, likely, since a nut can stand for a thing of no value. But the *ū* and the *g* do not match *nux* exactly, and *nūgae* may have come in as a foreign word."
+      ],
+      "kin": [
+        "nūgae"
+      ],
       "not": [
         "nox"
       ],
       "sources": [
-        "de Vaan 420"
+        "de Vaan 420–421",
+        "de Vaan 418 (<span lang=\"la\">nūgae</span>)",
+        "Wiktionary"
       ],
       "ancient": [
         {

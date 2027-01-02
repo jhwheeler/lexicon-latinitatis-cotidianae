@@ -4,9 +4,11 @@ Jack's request: go through every word, check every source (Wiktionary, de Vaan, 
 
 ## Done
 
-63 words, those that Varro explains in the quotations and that the sources decide. Each was read in de Vaan (OCR text; the page numbers counted from the PDF, page 80 compared with the printed page) and on Wiktionary, and the loanword and compound that de Vaan lacks in Lewis & Short. They are drafts: Jack has not read them. 60 make questions in *Vērē an falsō?*; *via* and *hordeum* are left out as disputed.
+295 words (301 entries): the 240 commonest of `refs/latin-frequency.tsv` and the words Varro explains in the quotations. Each was drafted by one agent from the printed pages of de Vaan, Lewis & Short, and Wiktionary (`docs/etymologies-brief.md`), then compared with the same sources by another, whose corrections were applied: 26 errors and 111 lesser changes. They are drafts: Jack has not read them. 59 make questions in *Vērē an falsō?*; *via*, *hordeum*, and *prātum* are left out as disputed.
 
-Varro's *arātrum* (from *arruere*) and *pānis* (from *pānus*) were left for later: the first needs his text read again, and on the second de Vaan and Wiktionary leave the question open.
+Varro's *arātrum* (from *arruere*) and *pānis* (from *pānus*) were left for later: the first needs his text read again, and on the second de Vaan and Wiktionary leave the question open. His quotation LL V 134 has *sariendō* in the editor's file, where the house writes *sāriendō*.
+
+The commonest mistake was `kin` for words that share an ending and not a root. A batch of 40 took about 250,000 tokens to draft and half as many again and more to check.
 
 ## What each source has
 

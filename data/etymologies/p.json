@@ -2,13 +2,155 @@
   "version": 1,
   "words": [
     {
+      "word": "pars",
+      "type": "inherited",
+      "origin": "Probably from the stem of *pariō*, “bring forth”: first a person’s “lot” or “portion”, then any “part”.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*parti-",
+          "gloss": "part"
+        }
+      ],
+      "discussion": [
+        "This is Schrijver’s explanation, which de Vaan reports without objection.",
+        "Wiktionary prefers a link with *pār*, “equal”, and *portiō*, perhaps from a root “sell, exchange”.",
+        "De Vaan thinks *portiō* a later word, most likely from *prō ratiōne*."
+      ],
+      "from": [
+        "pariō"
+      ],
+      "disputed": [
+        "pār",
+        "portiō"
+      ],
+      "probable": true,
+      "sources": [
+        "de Vaan 448",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "parum",
+      "type": "derived",
+      "origin": "The old neuter of *parvus*, “small”, used as an adverb: “too little”.",
+      "discussion": [
+        "The *v* was lost by regular sound change before the ending _-om_. In *parvus* it was put back."
+      ],
+      "from": [
+        "parvus"
+      ],
+      "sources": [
+        "de Vaan 448 (<span lang=\"la\">parvus</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "parvus",
+      "type": "inherited",
+      "origin": "Inherited: an old word for “little, few”, like English _few_ and Greek παῦρος. *Paucus* and *pauper* have the same stem.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*peh₂u-ro-"
+        },
+        {
+          "lang": "PIt",
+          "form": "*pauro-"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "few"
+        },
+        {
+          "lang": "Greek",
+          "form": "παῦρος",
+          "gloss": "little"
+        },
+        {
+          "lang": "Gothic",
+          "form": "fawai",
+          "gloss": "few"
+        },
+        {
+          "lang": "Old Norse",
+          "form": "fár",
+          "gloss": "little"
+        }
+      ],
+      "discussion": [
+        "The sounds _wr_ changed places and became *rv*, as they did in *nervus*."
+      ],
+      "kin": [
+        "paucus",
+        "pauper"
+      ],
+      "sources": [
+        "de Vaan 448",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "pater",
-      "origin": "Inherited: the old word for the father, like Greek πατήρ and English _father_.",
+      "type": "inherited",
+      "origin": "Inherited: the old word for “father”, like English _father_ and Greek πατήρ. It is also the second part of *Juppiter*.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*ph₂tḗr",
+          "gloss": "father"
+        },
+        {
+          "lang": "PIt",
+          "form": "*pater-",
+          "gloss": "father"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "father"
+        },
+        {
+          "lang": "Greek",
+          "form": "πατήρ",
+          "gloss": "father"
+        },
+        {
+          "lang": "German",
+          "form": "Vater",
+          "gloss": "father"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "pitár-",
+          "gloss": "father"
+        },
+        {
+          "lang": "Armenian",
+          "form": "hayr",
+          "gloss": "father"
+        },
+        {
+          "lang": "Oscan",
+          "form": "patir",
+          "gloss": "father"
+        }
+      ],
+      "discussion": [
+        "What the word is made from is disputed: it may be “the protector”, from _*ph₂-_, “protect”, or a child’s _pa_ with the ending _*-ter-_."
+      ],
+      "kin": [
+        "Juppiter"
+      ],
       "not": [
         "patefaciō"
       ],
       "sources": [
-        "de Vaan 449"
+        "de Vaan 449–450",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -21,16 +163,76 @@
       ]
     },
     {
+      "word": "patior",
+      "type": "unknown",
+      "origin": "Uncertain. Perhaps related to Greek πῆμα, “suffering”, or else to *petō*, if “it befalls me” became “I undergo”.",
+      "discussion": [
+        "The first explanation has a difficulty of form, which de Vaan and Wiktionary both point out: no known pattern leads from a participle _*ph₁-to-_ to this verb.",
+        "The second starts from _*pet-_, “fly, fall”.",
+        "Lewis & Short compare Greek πένθος and πέπονθα, which de Vaan does not mention."
+      ],
+      "disputed": [
+        "petō"
+      ],
+      "sources": [
+        "de Vaan 450",
+        "Wiktionary",
+        "Lewis &amp; Short"
+      ]
+    },
+    {
       "word": "pecūnia",
-      "origin": "From *pecū*, “livestock”, the oldest wealth; *pecus* is of the same root.",
+      "type": "derived",
+      "origin": "From *pecū*, “cattle”, probably by way of a lost adjective meaning “having cattle”. Wealth was once counted in herds.",
+      "root": {
+        "form": "*peḱ-u-",
+        "gloss": "cattle"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "fee"
+        },
+        {
+          "lang": "German",
+          "form": "Vieh",
+          "gloss": "cattle"
+        },
+        {
+          "lang": "Gothic",
+          "form": "faihu",
+          "gloss": "property, money"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "paśú-",
+          "gloss": "cattle"
+        },
+        {
+          "lang": "Umbrian",
+          "form": "pequo",
+          "gloss": "cattle"
+        },
+        {
+          "lang": "Greek",
+          "form": "πέκος",
+          "gloss": "fleece"
+        }
+      ],
+      "discussion": [
+        "*pecūlium*, “property of one’s own”, was made from the same noun. *pecus*, *pecoris*, “livestock”, is from the same root."
+      ],
       "from": [
         "pecū"
       ],
       "kin": [
+        "pecūlium",
         "pecus"
       ],
       "sources": [
-        "de Vaan 454 (<span lang=\"la\">pecū</span>)"
+        "de Vaan 454 (<span lang=\"la\">pecū</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -43,13 +245,300 @@
       ]
     },
     {
-      "word": "prātum",
-      "origin": "Uncertain: perhaps “what has been allotted”.",
-      "not": [
-        "parō"
+      "word": "per",
+      "type": "inherited",
+      "origin": "Inherited: an old word for “across, through”, like Greek περί. *Prō*, “in front of”, belongs to the same family.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*péri",
+          "gloss": "across"
+        },
+        {
+          "lang": "PIt",
+          "form": "*peri",
+          "gloss": "through, across"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "far"
+        },
+        {
+          "lang": "Greek",
+          "form": "περί",
+          "gloss": "around, about"
+        },
+        {
+          "lang": "Gothic",
+          "form": "fairra",
+          "gloss": "far"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "pári",
+          "gloss": "around, about"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "per̃",
+          "gloss": "over, through"
+        },
+        {
+          "lang": "Russian",
+          "form": "pere-",
+          "gloss": "over, through"
+        }
+      ],
+      "discussion": [
+        "The ending of *semper* and *nūper* is the same word, in de Vaan’s view. Dunkel separates it and compares Greek περ."
+      ],
+      "kin": [
+        "prō"
       ],
       "sources": [
-        "de Vaan 487"
+        "de Vaan 459–460",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "perīculum",
+      "type": "inherited",
+      "origin": "First “a trial, a test”: from the same verb stem as *experior*, “try”, and *perītus*, “experienced”.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*per-ei-tlo-",
+          "gloss": "experience"
+        }
+      ],
+      "root": {
+        "form": "*perh₃-",
+        "gloss": "provide"
+      },
+      "discussion": [
+        "De Vaan takes these words and *pariō*, “bring forth”, as one family. Schrijver’s explanation is that to find a thing out is to bring it about for oneself.",
+        "Lewis & Short give a root “guide, pass through” instead, and compare Greek πόρος, *porta*, and German _Gefahr_, “danger”.",
+        "Weiss, whom Wiktionary cites, derives the noun from a lost verb _*perī-rī_, which may also be behind *experior* and *perītus*."
+      ],
+      "kin": [
+        "experior",
+        "perītus",
+        "pariō"
+      ],
+      "disputed": [
+        "porta"
+      ],
+      "sources": [
+        "de Vaan 445–446 (<span lang=\"la\">pariō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "petō",
+      "type": "inherited",
+      "origin": "Probably from an old verb “fly”, like Greek πέτομαι: “fly towards”, then “make for, seek”. *Penna*, “feather”, has the same root.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*pet-e/o-"
+        }
+      ],
+      "root": {
+        "form": "*pet-",
+        "gloss": "fly"
+      },
+      "cognates": [
+        {
+          "lang": "German",
+          "form": "Feder",
+          "gloss": "feather"
+        },
+        {
+          "lang": "Greek",
+          "form": "πέτομαι",
+          "gloss": "to fly"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "pátati",
+          "gloss": "to fly, fall"
+        },
+        {
+          "lang": "Hittite",
+          "form": "pattai-",
+          "gloss": "to run, fly, flee"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "én",
+          "gloss": "bird"
+        }
+      ],
+      "discussion": [
+        "De Vaan admits that the step from “fly” to “seek” needs explaining, but accepts it.",
+        "Wiktionary gives the root a final _h₂_, as most scholars do. De Vaan notes that the Latin present does not need it."
+      ],
+      "kin": [
+        "penna"
+      ],
+      "sources": [
+        "de Vaan 463–464",
+        "de Vaan 458 (<span lang=\"la\">penna</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "pōnō",
+      "type": "compound",
+      "origin": "From *po-*, “off, away”, and *sinō*, which first meant “put in place” and only later “let”.",
+      "root": {
+        "form": "*tḱey-",
+        "gloss": "build, dwell"
+      },
+      "discussion": [
+        "_*po-sinō_ became _*posnō_ and then *pōnō*; the old perfect was *posīvī*, and *posuī* was made later from *positus*.",
+        "The root is disputed: de Vaan prefers “build, dwell”, with Greek κτίζω, “found”, while the standard dictionary of Indo-European verbs also considers a root “let go”."
+      ],
+      "from": [
+        "po-",
+        "sinō"
+      ],
+      "sources": [
+        "de Vaan 479",
+        "de Vaan 566–567 (<span lang=\"la\">sinō</span>)",
+        "Wiktionary",
+        "Lewis &amp; Short"
+      ]
+    },
+    {
+      "word": "populus",
+      "type": "inherited",
+      "origin": "From an Italic word _*poplo-_, which probably meant “army”. Its origin beyond Italy is unknown.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*poplo-",
+          "gloss": "army"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Umbrian",
+          "form": "poplo",
+          "gloss": "the able-bodied citizens"
+        }
+      ],
+      "discussion": [
+        "The military sense would explain *populor*, “lay waste”, as what an army does to the land it crosses.",
+        "A link with *pleō*, “fill”, has been suggested, but de Vaan finds the form strange and the sense unclear.",
+        "An Etruscan source has also been proposed, on weak evidence."
+      ],
+      "kin": [
+        "populor"
+      ],
+      "disputed": [
+        "pleō"
+      ],
+      "sources": [
+        "de Vaan 480",
+        "de Vaan 495 (<span lang=\"la\">pūbēs</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "pōpulus",
+      "type": "unknown",
+      "origin": "Unknown.",
+      "discussion": [
+        "Greek πτελέα, “elm”, looks similar, but de Vaan knows no sound rule that would join the two words.",
+        "Wiktionary adds Slavic _*topolь_, “poplar”, and suggests that some of these names were borrowed from a lost language."
+      ],
+      "sources": [
+        "de Vaan 480–481",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "possum",
+      "type": "compound",
+      "origin": "From *potis*, “able”, and *sum*, “I am”. *Potis* was once a noun, “master”, like Greek πόσις, “husband”.",
+      "root": {
+        "form": "*pot-i-",
+        "gloss": "master, lord"
+      },
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "πόσις",
+          "gloss": "husband"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "páti-",
+          "gloss": "lord, master"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "pàts",
+          "gloss": "husband"
+        },
+        {
+          "lang": "Gothic",
+          "form": "bruþfaþs",
+          "gloss": "bridegroom"
+        },
+        {
+          "lang": "Oscan",
+          "form": "pútíad",
+          "gloss": "to be able"
+        }
+      ],
+      "discussion": [
+        "*Potuī* probably belonged at first to a separate verb, “be master”, whose participle is *potēns*.",
+        "Whether *potis sum* became *possum* by sound change or on the model of *potest* is disputed."
+      ],
+      "from": [
+        "potis",
+        "sum"
+      ],
+      "kin": [
+        "potēns"
+      ],
+      "sources": [
+        "de Vaan 484–485 (<span lang=\"la\">potis</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "prātum",
+      "type": "unknown",
+      "origin": "Uncertain: perhaps “what has been allotted”.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*prāto-",
+          "gloss": "meadow"
+        }
+      ],
+      "discussion": [
+        "The idea is Steinbauer’s, and de Vaan prefers it for its meaning. The starting point would be _*pr̥h₃-to-_, from the root of *pariō*, “bring forth”, and *parō*, “provide”.",
+        "Older dictionaries compare Old Irish _ráith_, “earthen wall”; de Vaan is not convinced by the meaning.",
+        "Wiktionary starts from a root “bend”, and joins the word to *prāvus*, “crooked”. De Vaan gives *prāvus* no etymology."
+      ],
+      "disputed": [
+        "pariō",
+        "parō",
+        "prāvus"
+      ],
+      "sources": [
+        "de Vaan 487",
+        "de Vaan 445–446 (<span lang=\"la\">pariō</span>)",
+        "de Vaan 446–447 (<span lang=\"la\">parō</span>)",
+        "de Vaan 487 (<span lang=\"la\">prāvus</span>)",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -59,6 +548,225 @@
           ],
           "claim": "*Prātum*, a meadow, is from *parō*, “make ready”, because it is ready without any work."
         }
+      ]
+    },
+    {
+      "word": "prīmum",
+      "type": "form",
+      "origin": "The neuter of *prīmus*, “first”, used as an adverb.",
+      "from": [
+        "prīmus"
+      ],
+      "sources": [
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "prīmus",
+      "type": "inherited",
+      "origin": "“Most in front”: the superlative of an old word _*pri_, “before”, whose comparative is *prior*.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*prī̆-isamo-",
+          "gloss": "first"
+        }
+      ],
+      "root": {
+        "form": "*pr(e)i",
+        "gloss": "before"
+      },
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "πρίν",
+          "gloss": "before"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "pri",
+          "gloss": "at, with"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "priẽ",
+          "gloss": "at, with"
+        },
+        {
+          "lang": "Paelignian",
+          "form": "prismu",
+          "gloss": "a woman’s first name"
+        }
+      ],
+      "discussion": [
+        "How _*pri_ goes back to Indo-European is uncertain: de Vaan finds that it can hardly be a form of the word behind *prae*.",
+        "Wiktionary compares Umbrian _promom_, “first”. De Vaan puts that word with *prō*."
+      ],
+      "kin": [
+        "prior"
+      ],
+      "sources": [
+        "de Vaan 488–489 (<span lang=\"la\">prior</span>)",
+        "de Vaan 489–490 (<span lang=\"la\">prō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "prīnceps",
+      "type": "compound",
+      "origin": "From *prīmus*, “first”, and the root of *capiō*, “take”: the one who takes the first place.",
+      "discussion": [
+        "The older form was _*prīmo-kap-_. De Vaan thinks that it may be the oldest word in *-ceps* and a model for others, such as *deinceps*.",
+        "The *-ceps* of *anceps* and *praeceps* is another word: it comes from *caput*, “head”."
+      ],
+      "from": [
+        "prīmus",
+        "capiō"
+      ],
+      "sources": [
+        "de Vaan 108 (<span lang=\"la\">-ceps</span>)",
+        "de Vaan 489 (<span lang=\"la\">prior</span>)",
+        "de Vaan 91 (<span lang=\"la\">caput</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "prō",
+      "type": "inherited",
+      "origin": "Inherited: an old word for “in front, forward”, like Greek πρό. *Per* is from the same family.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*pro",
+          "gloss": "in front of, before"
+        },
+        {
+          "lang": "PIt",
+          "form": "*prō",
+          "gloss": "before"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "πρό",
+          "gloss": "before, forth"
+        },
+        {
+          "lang": "German",
+          "form": "früh",
+          "gloss": "early"
+        },
+        {
+          "lang": "Gothic",
+          "form": "fra-"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "prá",
+          "gloss": "before, forward"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "pro-",
+          "gloss": "through"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "ro-"
+        }
+      ],
+      "discussion": [
+        "The long vowel is debated. Leumann thinks it original; Schrijver and Beekes, and Wiktionary with them, see an old instrumental case, _*pro-h₁_."
+      ],
+      "kin": [
+        "per"
+      ],
+      "sources": [
+        "de Vaan 489–490",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "Prōvincia",
+      "type": "name",
+      "origin": "The common noun *prōvincia*, “province”, used as a name.",
+      "discussion": [
+        "For the origin of the noun, which is not certain, see *prōvincia*."
+      ],
+      "from": [
+        "prōvincia"
+      ],
+      "sources": [
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "prōvincia",
+      "type": "derived",
+      "origin": "Probably from *prō* and *vinciō*, “bind”: a charge laid on a magistrate, and then the district that he governed.",
+      "discussion": [
+        "De Vaan follows Hamp in assuming a lost adjective, _*prō-wink-io-_, from which the noun was made; Wiktionary gives the same account with a “perhaps”.",
+        "Lewis & Short call the origin doubtful and think of a contraction of _prō-noventia_, related to *nūntius*."
+      ],
+      "from": [
+        "prō",
+        "vinciō"
+      ],
+      "probable": true,
+      "sources": [
+        "de Vaan 679 (<span lang=\"la\">vinciō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "pūblicus",
+      "type": "derived",
+      "origin": "From *populus*, “the people”. Old inscriptions still have _poplic-_.",
+      "discussion": [
+        "The *ū* comes from *pūbēs*, “the adult population”, with which the word was associated.",
+        "Wiktionary also mentions the view that _-opl-_ became *-ūbl-* by regular sound change."
+      ],
+      "from": [
+        "populus"
+      ],
+      "sources": [
+        "de Vaan 495 (<span lang=\"la\">pūbēs</span>)",
+        "de Vaan 480 (<span lang=\"la\">populus</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "putō",
+      "type": "derived",
+      "origin": "From *putus*, “clean, pure”: first “prune, clean”, then “make up accounts”, and so “reckon, think”.",
+      "root": {
+        "form": "*pHu-",
+        "gloss": "strike, cut"
+      },
+      "discussion": [
+        "De Vaan takes “cut off” as the first sense of *putus*, and joins it to *paviō*, “strike”.",
+        "Lewis & Short begin instead from a root “cleanse”, and add *pūrus* and *puteus*. De Vaan thinks that *puteus*, “well”, may be a loanword."
+      ],
+      "from": [
+        "putus"
+      ],
+      "kin": [
+        "paviō"
+      ],
+      "disputed": [
+        "pūrus",
+        "puteus"
+      ],
+      "sources": [
+        "de Vaan 502",
+        "de Vaan 452 (<span lang=\"la\">paviō</span>)",
+        "Wiktionary",
+        "Lewis &amp; Short"
       ]
     }
   ]

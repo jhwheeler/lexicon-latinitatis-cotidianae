@@ -3094,9 +3094,10 @@ def render_word_page(head, info, site):
             parts += [etymologies.line(head, site) if n == 0 else '', table, sense_table_html(tables[n], n, head, links)]
         else:
             found = distinct_glosses(t.get('gloss', r['english']) for r, t in mine)
-            parts += [f'<p class="def">{escape("; ".join(found))}</p>', etymologies.line(head, site) if n == 0 else '', table]
+            parts += [f'<p class="def">{escape("; ".join(found))}</p>', table]
         meanings = found if n == 0 else meanings + [m for m in found if m not in meanings]
 
+    parts.append(etymologies.section(head, site))
     items = []
     for record, term in uses:
         status = 'the recommended word' if term['status'] == 'recommended' else STATUS_LABELS[term['status']]

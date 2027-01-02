@@ -63,14 +63,14 @@ test('a wrong answer shows the right one, and the question comes back when the o
   assert.equal(await page.locator('#word').textContent(), QUESTIONS[0].word);
 });
 
-test('the word page it opens has the same origin and a way back', async () => {
+test('the word page it opens has the same etymology and a way back', async () => {
   const q = QUESTIONS[0];
   await page.goto(pageUrl('vere-an-falso.html#' + q.id));
   await page.locator(`[data-answer="${q.answer}"]`).click();
   const shown = await page.locator('#origin').textContent();
   await page.locator('#entry').click();
   await page.waitForURL(url => url.pathname.endsWith(`/l/${q.slug}.html`));
-  assert.ok((await page.locator('.origin').textContent()).includes(shown));
+  assert.ok((await page.locator('.ety-origin').first().textContent()).includes(shown));
   assert.equal(await page.locator('.round-back a').getAttribute('href'), '../vere-an-falso.html#' + q.id);
 });
 

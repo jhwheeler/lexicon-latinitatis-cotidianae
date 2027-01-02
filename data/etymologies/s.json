@@ -2,36 +2,503 @@
   "version": 1,
   "words": [
     {
+      "word": "saepe",
+      "type": "derived",
+      "origin": "The neuter of a rare old adjective, *saepis*: from “close together” to “often”. Its family is that of *saepēs*, “hedge”.",
+      "discussion": [
+        "Italian _spesso_, “often”, comes in the same way from *spissus*, “thick”.",
+        "De Vaan is tempted by a root “tie, bind” for the family, but cannot explain the _p_."
+      ],
+      "kin": [
+        "saepēs"
+      ],
+      "sources": [
+        "de Vaan 533 (<span lang=\"la\">saepēs</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "sarculum",
-      "origin": "From *sariō*, “hoe, weed”.",
+      "type": "derived",
+      "origin": "From *sāriō*, “hoe, weed”, with the ending *-culum*, which makes names of tools.",
+      "root": {
+        "form": "*ser-",
+        "gloss": "cut off"
+      },
+      "cognates": [
+        {
+          "lang": "Sanskrit",
+          "form": "sr̥ṇī́-",
+          "gloss": "sickle"
+        }
+      ],
+      "discussion": [
+        "The verb is also written *sarriō*. Schrijver holds the form with double *r* to be the older; de Vaan thinks *sāriō* more likely to be old, but does not call it certain. Lewis & Short and Wiktionary do not mark the first vowel as long.",
+        "The root is uncertain. *serra*, “saw”, may belong to it."
+      ],
       "from": [
-        "sariō"
+        "sāriō"
+      ],
+      "kin": [
+        "serra"
       ],
       "not": [
         "serō"
       ],
       "sources": [
-        "de Vaan 539 (<span lang=\"la\">sariō</span>)"
+        "de Vaan 539 (<span lang=\"la\">sāriō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
           "quotation": "varro/ll-v-134",
           "from": [
             "serō",
-            "sariō"
+            "sāriō"
           ],
-          "claim": "*Sarculum*, a hoe, is from *serō*, “sow”, and *sariō*, “hoe”."
+          "claim": "*Sarculum*, a hoe, is from *serō*, “sow”, and *sāriō*, “hoe”."
         }
       ]
     },
     {
+      "word": "scelus",
+      "type": "inherited",
+      "origin": "Probably “crookedness” at first: from a root “bend”, like Greek σκολιός, “crooked, unjust”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*skel-os",
+          "gloss": "curve, bending"
+        },
+        {
+          "lang": "PIt",
+          "form": "*skelos"
+        }
+      ],
+      "root": {
+        "form": "*skel-",
+        "gloss": "bend"
+      },
+      "cognates": [
+        {
+          "lang": "German",
+          "form": "scheel",
+          "gloss": "squinting"
+        },
+        {
+          "lang": "Old English",
+          "form": "sceolh",
+          "gloss": "oblique, squinting"
+        },
+        {
+          "lang": "Greek",
+          "form": "σκολιός",
+          "gloss": "crooked, unjust"
+        },
+        {
+          "lang": "Greek",
+          "form": "σκέλος",
+          "gloss": "leg"
+        }
+      ],
+      "discussion": [
+        "Schrijver compared instead Sanskrit _skhalate_, “stumble”; de Vaan puts that word with Greek σφάλλομαι, from another root."
+      ],
+      "sources": [
+        "de Vaan 544",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "sciō",
+      "type": "inherited",
+      "origin": "Probably from a root “cut”: “tell apart, decide”, and so “know”. *sciō* was probably made from *nesciō*, “not know”, not the other way round.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*skh₁-i-",
+          "gloss": "incise"
+        },
+        {
+          "lang": "PIt",
+          "form": "*skije/o-",
+          "gloss": "know"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "σχάω",
+          "gloss": "make an incision"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "chyáti",
+          "gloss": "cut open"
+        }
+      ],
+      "discussion": [
+        "De Vaan thinks the root may be the one in *secō*, “cut”.",
+        "Wiktionary gives a slightly different root, _*skey-_, and so adds Greek σχίζω, “split”."
+      ],
+      "kin": [
+        "nesciō",
+        "secō"
+      ],
+      "sources": [
+        "de Vaan 545",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "sed",
+      "type": "inherited",
+      "origin": "An old ablative of *suī, sē*, “oneself”: “by itself”, then “however, but”.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*sēd",
+          "gloss": "by itself"
+        }
+      ],
+      "discussion": [
+        "The same word, with its vowel kept long and its *d* lost, is the old preposition *sē*, “without”, and the *sē-* of *sēcūrus*."
+      ],
+      "kin": [
+        "suī"
+      ],
+      "sources": [
+        "de Vaan 549–550 (<span lang=\"la\">sē-</span>)",
+        "de Vaan 156 (<span lang=\"la\">cūra</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "semper",
+      "type": "compound",
+      "origin": "“Once for all”: from *sem-*, “one, once”, as in *semel*, and *per*, “through”.",
+      "root": {
+        "form": "*sem-",
+        "gloss": "one"
+      },
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "ἅπαξ",
+          "gloss": "once"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "sakṛ́t",
+          "gloss": "once"
+        }
+      ],
+      "discussion": [
+        "Dunkel thinks the second part is not the preposition *per* but a particle, the περ of Greek. De Vaan objects that this leaves its meaning unexplained."
+      ],
+      "from": [
+        "sem-",
+        "per"
+      ],
+      "kin": [
+        "semel"
+      ],
+      "sources": [
+        "de Vaan 553 (<span lang=\"la\">sem-</span>)",
+        "de Vaan 459 (<span lang=\"la\">per</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "senātus",
+      "type": "derived",
+      "origin": "From *senex*, “old man”: “the council of elders”.",
+      "discussion": [
+        "The ending is the *-ātus* of offices and their holders.",
+        "Oscan borrowed the word from Latin."
+      ],
+      "from": [
+        "senex"
+      ],
+      "sources": [
+        "de Vaan 553 (<span lang=\"la\">senex</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "sequor",
+      "type": "inherited",
+      "origin": "Inherited: the old verb for “follow”, like Greek ἕπομαι.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*sekʷ-e/o-",
+          "gloss": "follow, accompany"
+        },
+        {
+          "lang": "PIt",
+          "form": "*sekʷ-e/o-",
+          "gloss": "follow"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "see"
+        },
+        {
+          "lang": "Greek",
+          "form": "ἕπομαι",
+          "gloss": "follow"
+        },
+        {
+          "lang": "Gothic",
+          "form": "saiƕan",
+          "gloss": "see"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "sácate",
+          "gloss": "follow"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "sèkti",
+          "gloss": "follow"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "seichidir",
+          "gloss": "follow"
+        }
+      ],
+      "discussion": [
+        "*socius*, “companion”, is from the same root.",
+        "*secūtus* is a later form: the older participle, _*sektos_, survives in *sectārī*, “pursue”."
+      ],
+      "kin": [
+        "socius"
+      ],
+      "sources": [
+        "de Vaan 555–556",
+        "Wiktionary",
+        "Lewis &amp; Short"
+      ]
+    },
+    {
+      "word": "sī",
+      "type": "inherited",
+      "origin": "At first “so, thus”, the sense that *sīc* still has; from there it became the word for a condition, “if”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*so-",
+          "gloss": "this"
+        },
+        {
+          "lang": "PIt",
+          "form": "*sei",
+          "gloss": "in this, thus"
+        },
+        {
+          "lang": "Old Latin",
+          "form": "sei",
+          "gloss": "if"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Volscian",
+          "form": "sepis",
+          "gloss": "if anyone"
+        },
+        {
+          "lang": "Oscan",
+          "form": "svaí",
+          "gloss": "if"
+        }
+      ],
+      "discussion": [
+        "The old sense survives in *sī dīs placet*, which de Vaan compares with English _so help me God_.",
+        "_*sei_ was probably a case form of the pronoun “this”, meaning “in this”.",
+        "Oscan and Umbrian use a slightly different form, with _sw-_."
+      ],
+      "kin": [
+        "sīc"
+      ],
+      "sources": [
+        "de Vaan 561",
+        "de Vaan 568 (<span lang=\"la\">so-</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "sīc",
+      "type": "derived",
+      "origin": "From *sī* in its old meaning, “so”, with the pointing *-ce* that is also in *nunc* and *tunc*. An older form is *sīce*.",
+      "discussion": [
+        "*Sī*, now “if”, was first “in this way”, from a stem “this”. The old meaning survives in *sī dīs placet*, which de Vaan compares with English “so help me God”."
+      ],
+      "from": [
+        "sī"
+      ],
+      "sources": [
+        "de Vaan 561 (<span lang=\"la\">sī</span>)",
+        "de Vaan 102 (<span lang=\"la\">-ce</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "simul",
+      "type": "derived",
+      "origin": "The old neuter of *similis*, “like”, used as an adverb. The older form was _semul_, and the root meant “one”, as in *semel*.",
+      "root": {
+        "form": "*sem-",
+        "gloss": "one"
+      },
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "ὁμαλός",
+          "gloss": "equal, level"
+        },
+        {
+          "lang": "Gothic",
+          "form": "simle",
+          "gloss": "once"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "samail",
+          "gloss": "similar, like"
+        }
+      ],
+      "discussion": [
+        "Both forms go back to _*semali_. The *i* of *simul* was probably taken over from *similis*."
+      ],
+      "from": [
+        "similis"
+      ],
+      "kin": [
+        "semel"
+      ],
+      "sources": [
+        "de Vaan 564–565 (<span lang=\"la\">similis</span>)",
+        "de Vaan 553 (<span lang=\"la\">sem-</span>)",
+        "Wiktionary",
+        "Lewis &amp; Short"
+      ]
+    },
+    {
+      "word": "sine",
+      "type": "inherited",
+      "origin": "Inherited: an old word for “apart”, like English _sunder_ and Greek ἄνευ, “without”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*sn̥h₁-i"
+        },
+        {
+          "lang": "PIt",
+          "form": "*sn(H)i"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "sunder"
+        },
+        {
+          "lang": "German",
+          "form": "sonder-",
+          "gloss": "special"
+        },
+        {
+          "lang": "Greek",
+          "form": "ἄνευ",
+          "gloss": "without"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "sanutár",
+          "gloss": "away, aside"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "sain",
+          "gloss": "different"
+        },
+        {
+          "lang": "Tocharian B",
+          "form": "snai",
+          "gloss": "without"
+        }
+      ],
+      "discussion": [
+        "Lewis & Short explained it as *sī* with the negative *ne*; de Vaan does not mention this, and Wiktionary lists it among the older views."
+      ],
+      "sources": [
+        "de Vaan 565",
+        "Wiktionary",
+        "Lewis &amp; Short"
+      ]
+    },
+    {
       "word": "sōl",
+      "type": "inherited",
       "origin": "Inherited: the old Indo-European word for the sun, like Greek ἥλιος and English _sun_.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*séh₂u-l",
+          "gloss": "sun"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "sun"
+        },
+        {
+          "lang": "Greek",
+          "form": "ἠέλιος",
+          "gloss": "sun (in Homer)"
+        },
+        {
+          "lang": "Gothic",
+          "form": "sauil",
+          "gloss": "sun"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "svàr",
+          "gloss": "sun"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "slъnьce",
+          "gloss": "sun"
+        },
+        {
+          "lang": "Welsh",
+          "form": "haul",
+          "gloss": "sun"
+        }
+      ],
+      "discussion": [
+        "The *ō* is hard to explain: the oldest form should have given _*saul_. Kortlandt supposes an irregular change caused by the final *l*.",
+        "Wiktionary adds Oscan _suleis_, “of the sun”, found since de Vaan wrote, which may point to an Italic _*swōl_; Sihler starts from a form that became _*suwol_."
+      ],
       "not": [
         "sōlus"
       ],
       "sources": [
-        "de Vaan 570"
+        "de Vaan 570",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -44,13 +511,105 @@
       ]
     },
     {
+      "word": "soleō",
+      "type": "inherited",
+      "origin": "Uncertain. Perhaps “live in a place” at first, then “do habitually”, from the root of *solum*, “ground”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*sol-eh₁-",
+          "gloss": "occupy, inhabit"
+        },
+        {
+          "lang": "PIt",
+          "form": "*sol-ē-",
+          "gloss": "occupy"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Old High German",
+          "form": "sal",
+          "gloss": "room, home"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "selo",
+          "gloss": "field, village"
+        }
+      ],
+      "discussion": [
+        "The older view put it with *suēscō*, “grow used to”, whose meaning is closer; de Vaan rejects that, because the sounds would have developed differently.",
+        "De Vaan leaves open whether the verb is inherited or was made in Latin from *solum*."
+      ],
+      "disputed": [
+        "solum",
+        "suēscō"
+      ],
+      "sources": [
+        "de Vaan 570–571",
+        "de Vaan 572 (<span lang=\"la\">solum</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "sōlus",
+      "type": "unknown",
+      "origin": "Uncertain. Perhaps “the whole, the one”, from the root of *salvus*, “safe”, and *sollus*, “whole”.",
+      "discussion": [
+        "It was long explained from *sē*, “oneself”, as “by oneself”. De Vaan calls this hardly possible: the long _ō_ would need a form of the pronoun that is nowhere found."
+      ],
+      "not": [
+        "sē"
+      ],
+      "disputed": [
+        "salvus",
+        "sollus"
+      ],
+      "sources": [
+        "de Vaan 573",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "speculum",
-      "origin": "From *speciō*, “look at”.",
+      "type": "derived",
+      "origin": "From *speciō*, “look at”, with an ending for tools: a thing for looking.",
+      "root": {
+        "form": "*speḱ-",
+        "gloss": "look at"
+      },
+      "cognates": [
+        {
+          "lang": "German",
+          "form": "spähen",
+          "gloss": "spy"
+        },
+        {
+          "lang": "Greek",
+          "form": "σκέπτομαι",
+          "gloss": "look around, look at"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "páśyati",
+          "gloss": "sees"
+        }
+      ],
+      "discussion": [
+        "The older form was probably _*spek-tlo-_. In Greek the consonants _p_ and _k_ changed places.",
+        "*speciēs*, “appearance”, is from the same verb."
+      ],
       "from": [
         "speciō"
       ],
+      "kin": [
+        "speciēs"
+      ],
       "sources": [
-        "de Vaan 578 (<span lang=\"la\">speciō</span>)"
+        "de Vaan 578–579 (<span lang=\"la\">speciō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -63,13 +622,352 @@
       ]
     },
     {
+      "word": "spēs",
+      "type": "inherited",
+      "origin": "Inherited: an old noun for “prosperity, success”, from the root of English _speed_, which once meant “success”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*spéh₁-s",
+          "gloss": "prosperity"
+        },
+        {
+          "lang": "PIt",
+          "form": "*spēs"
+        }
+      ],
+      "root": {
+        "form": "*speh₁-",
+        "gloss": "succeed, prosper"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "speed"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "spěti",
+          "gloss": "succeed"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "spė́ti",
+          "gloss": "be in time, be capable"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "sphirá-",
+          "gloss": "fat"
+        },
+        {
+          "lang": "Hittite",
+          "form": "išpai-",
+          "gloss": "eat one’s fill"
+        }
+      ],
+      "discussion": [
+        "*prosperus*, “successful”, is from the same root.",
+        "Ennius has a longer plural, *spērēs*, with the _r_ of *spērō*; de Vaan takes such forms to be later."
+      ],
+      "kin": [
+        "prosperus"
+      ],
+      "sources": [
+        "de Vaan 580",
+        "de Vaan 493 (<span lang=\"la\">prosperus</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "sub",
+      "type": "inherited",
+      "origin": "Inherited: “up from below”, like Greek ὑπό, “under”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*(h₁)upo",
+          "gloss": "up, from below"
+        },
+        {
+          "lang": "PIt",
+          "form": "*supo",
+          "gloss": "below; upwards"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "ὑπό",
+          "gloss": "under"
+        },
+        {
+          "lang": "German",
+          "form": "auf",
+          "gloss": "on"
+        },
+        {
+          "lang": "Gothic",
+          "form": "uf",
+          "gloss": "on, under"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "úpa",
+          "gloss": "towards, under"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "fo",
+          "gloss": "under"
+        }
+      ],
+      "discussion": [
+        "The old sense “upwards” is still there in compounds such as *surgō*, “rise”.",
+        "The _s-_ is found only in Italic and has not been explained; *super* has it too."
+      ],
+      "kin": [
+        "super"
+      ],
+      "sources": [
+        "de Vaan 594–595",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "suī",
+      "type": "inherited",
+      "origin": "Inherited: the old word for “oneself”, like German _sich_. The genitive *suī* is a form of *suus*, “one’s own”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*se",
+          "gloss": "oneself (object)"
+        },
+        {
+          "lang": "PIt",
+          "form": "*s(w)ē",
+          "gloss": "oneself (object)"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "German",
+          "form": "sich",
+          "gloss": "oneself"
+        },
+        {
+          "lang": "Greek",
+          "form": "ἕ",
+          "gloss": "oneself"
+        },
+        {
+          "lang": "Gothic",
+          "form": "sik",
+          "gloss": "oneself"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "féin",
+          "gloss": "self"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "sę",
+          "gloss": "oneself"
+        }
+      ],
+      "discussion": [
+        "*Suī, suōrum*, “one’s family”, is the plural of *suus*: “one’s own people”.",
+        "De Vaan thinks that the object form first had no _w_, and took it from the possessive; Wiktionary starts from _*swé_."
+      ],
+      "kin": [
+        "suus"
+      ],
+      "sources": [
+        "de Vaan 549 (<span lang=\"la\">sē</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "sum",
+      "type": "inherited",
+      "origin": "Inherited: the old verb “be”, the same as English _am_ and _is_. *fuī* and *futūrus* come from another verb, “become”, the source of English _be_.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*h₁es-",
+          "gloss": "be"
+        },
+        {
+          "lang": "PIt",
+          "form": "*esom",
+          "gloss": "I am"
+        },
+        {
+          "lang": "Old Latin",
+          "form": "esom",
+          "gloss": "I am"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "is"
+        },
+        {
+          "lang": "German",
+          "form": "ist",
+          "gloss": "is"
+        },
+        {
+          "lang": "Greek",
+          "form": "ἐστί",
+          "gloss": "is"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "ásti",
+          "gloss": "is"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "jestъ",
+          "gloss": "is"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "is",
+          "gloss": "is"
+        }
+      ],
+      "discussion": [
+        "The root of *fuī* is _*bʰeh₂u-_, “become”, as in Greek ἔφῡν, “grew”, and in *fīō*.",
+        "How _*esom_ arose is disputed: some take it from _*esmi_, “I am”, in unstressed use, while Dunkel and Schrijver see an old subjunctive in it.",
+        "*sōns*, “guilty”, was at first a participle of *sum*, “being, real”."
+      ],
+      "kin": [
+        "sōns"
+      ],
+      "sources": [
+        "de Vaan 599",
+        "de Vaan 246 (<span lang=\"la\">fuī</span>)",
+        "de Vaan 222–223 (<span lang=\"la\">fīō</span>)",
+        "de Vaan 574 (<span lang=\"la\">sōns</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "superus",
+      "type": "inherited",
+      "origin": "Inherited: the adjective that goes with *super*, “above”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*uper-o-",
+          "gloss": "above"
+        },
+        {
+          "lang": "PIt",
+          "form": "*supero-",
+          "gloss": "upper"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "over"
+        },
+        {
+          "lang": "German",
+          "form": "über",
+          "gloss": "over"
+        },
+        {
+          "lang": "Greek",
+          "form": "ὑπέρ",
+          "gloss": "over, above"
+        },
+        {
+          "lang": "Avestan",
+          "form": "upara-",
+          "gloss": "upper"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "upári",
+          "gloss": "above"
+        },
+        {
+          "lang": "Oscan",
+          "form": "supruis",
+          "gloss": "upper (dative plural)"
+        }
+      ],
+      "discussion": [
+        "The _s-_ was added in Italic, as in *sub*, for a reason that is not known."
+      ],
+      "kin": [
+        "super",
+        "sub"
+      ],
+      "sources": [
+        "de Vaan 600–601 (<span lang=\"la\">super</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "sūs",
-      "origin": "Inherited: the old word for the pig, like Greek ὗς and English _sow_.",
+      "type": "inherited",
+      "origin": "Inherited: the old word for the pig, like Greek ὗς and English _sow_ and _swine_.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*suH-s",
+          "gloss": "pig, sow"
+        },
+        {
+          "lang": "PIt",
+          "form": "*sūs",
+          "gloss": "pig"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "sow, swine"
+        },
+        {
+          "lang": "Greek",
+          "form": "ὗς",
+          "gloss": "pig"
+        },
+        {
+          "lang": "German",
+          "form": "Sau",
+          "gloss": "sow"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "sūkará-",
+          "gloss": "wild boar"
+        },
+        {
+          "lang": "Umbrian",
+          "form": "sim",
+          "gloss": "pig (accusative)"
+        }
+      ],
+      "discussion": [
+        "It probably meant the sow first. De Vaan connects it with a root “give birth”, known from Sanskrit _sū́te_, “gives birth”."
+      ],
       "kin": [
         "ὗς"
       ],
       "sources": [
-        "de Vaan 603"
+        "de Vaan 603",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -79,6 +977,64 @@
           ],
           "claim": "*Sūs*, the pig, is from Greek ὗς."
         }
+      ]
+    },
+    {
+      "word": "suus",
+      "type": "inherited",
+      "origin": "Inherited: “one’s own”, from the same stem as *sē*, “oneself”, and like Greek ἑός.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*swó-",
+          "gloss": "own"
+        },
+        {
+          "lang": "PIt",
+          "form": "*sowo-"
+        },
+        {
+          "lang": "Old Latin",
+          "form": "soueis",
+          "gloss": "the form suīs"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "ἑός",
+          "gloss": "his, her own"
+        },
+        {
+          "lang": "Gothic",
+          "form": "swēs",
+          "gloss": "one’s own"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "svá-",
+          "gloss": "one’s own"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "svojь",
+          "gloss": "one’s own"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "sãvas",
+          "gloss": "one’s own"
+        }
+      ],
+      "discussion": [
+        "The oldest form had no vowel between _s_ and _w_; de Vaan thinks the vowel was brought in from the genitive of the pronoun, _*sewe_."
+      ],
+      "kin": [
+        "sē"
+      ],
+      "sources": [
+        "de Vaan 549 (<span lang=\"la\">sē</span>)",
+        "Wiktionary"
       ]
     }
   ]

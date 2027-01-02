@@ -2,13 +2,171 @@
   "version": 1,
   "words": [
     {
+      "word": "magis",
+      "type": "inherited",
+      "origin": "Inherited: an old comparative, “greater, more”, from the root of *magnus*. *Major* is the same comparative with a fuller ending.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*m̥ǵ-is-",
+          "gloss": "greater"
+        },
+        {
+          "lang": "PIt",
+          "form": "*magis",
+          "gloss": "greater"
+        }
+      ],
+      "root": {
+        "form": "*meǵh₂-",
+        "gloss": "great"
+      },
+      "cognates": [
+        {
+          "lang": "Oscan",
+          "form": "mais",
+          "gloss": "more"
+        },
+        {
+          "lang": "Avestan",
+          "form": "maziiah-",
+          "gloss": "bigger, more"
+        }
+      ],
+      "discussion": [
+        "Meiser derives it from a longer _*magjes_. De Vaan rejects this: the short ending *-is* is itself very old."
+      ],
+      "kin": [
+        "magnus",
+        "major"
+      ],
+      "sources": [
+        "de Vaan 358–359 (<span lang=\"la\">magnus</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "magnus",
+      "type": "inherited",
+      "origin": "Inherited: from the root of Greek μέγας, “big”, and English _much_.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*m̥ǵ-no-",
+          "gloss": "great"
+        },
+        {
+          "lang": "PIt",
+          "form": "*magno-",
+          "gloss": "great"
+        }
+      ],
+      "root": {
+        "form": "*meǵh₂-",
+        "gloss": "great"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "much"
+        },
+        {
+          "lang": "Greek",
+          "form": "μέγας",
+          "gloss": "big, great"
+        },
+        {
+          "lang": "Gothic",
+          "form": "mikils",
+          "gloss": "great"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "máhi-",
+          "gloss": "large"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "maige",
+          "gloss": "large"
+        },
+        {
+          "lang": "Armenian",
+          "form": "mec",
+          "gloss": "large"
+        }
+      ],
+      "discussion": [
+        "*Magis*, “more”, *major*, “greater”, and *magister*, “master”, come from the same root."
+      ],
+      "kin": [
+        "magis",
+        "major",
+        "magister"
+      ],
+      "sources": [
+        "de Vaan 358–359",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "malum",
+      "type": "derived",
+      "origin": "The neuter of *malus*, “bad”: “a bad thing”.",
+      "discussion": [
+        "The origin of *malus* is uncertain. Ernout and Meillet compare Greek μέλεος, “unhappy”, and a few scattered words in other languages; de Vaan finds the sense suitable, but the evidence thin."
+      ],
+      "from": [
+        "malus"
+      ],
+      "sources": [
+        "de Vaan 360 (<span lang=\"la\">malus</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "mālum",
+      "type": "borrowed",
+      "origin": "Probably from Greek μᾶλον, the Doric form of μῆλον, “apple”.",
+      "stages": [
+        {
+          "lang": "Greek",
+          "form": "μᾶλον",
+          "gloss": "apple"
+        }
+      ],
+      "discussion": [
+        "The Greek word is itself probably from a language older than Greek. Wiktionary thinks a common Indo-European origin of the two less likely.",
+        "With its long *ā* it is a different word from *malum*, “evil”; Plautus puns on the two."
+      ],
+      "from": [
+        "μᾶλον"
+      ],
+      "probable": true,
+      "sources": [
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "manūbrium",
-      "origin": "From *manus*, “hand”.",
+      "type": "derived",
+      "origin": "From *manus*, “hand”: the part that the hand holds.",
+      "discussion": [
+        "The second part is less clear. De Vaan thinks that it may be “held by the hand”, with the root of *habeō*, “have, hold”, though he calls this uncertain. Wiktionary sees in it a form of the ending *-brum*, which makes names of tools."
+      ],
       "from": [
         "manus"
       ],
+      "disputed": [
+        "habeō"
+      ],
       "sources": [
-        "de Vaan 363 (<span lang=\"la\">manus</span>)"
+        "de Vaan 277–278 (<span lang=\"la\">habeō</span>)",
+        "de Vaan 363 (<span lang=\"la\">manus</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -21,13 +179,304 @@
       ]
     },
     {
+      "word": "manus",
+      "type": "inherited",
+      "origin": "An old Italic word, probably related to Old English _mund_, “hand”. How it looked in Indo-European is disputed.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*mon-u-",
+          "gloss": "hand"
+        },
+        {
+          "lang": "PIt",
+          "form": "*man-u-",
+          "gloss": "hand"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Old English",
+          "form": "mund",
+          "gloss": "hand"
+        },
+        {
+          "lang": "Old Norse",
+          "form": "mund",
+          "gloss": "hand"
+        },
+        {
+          "lang": "Oscan",
+          "form": "manim",
+          "gloss": "hand (accusative)"
+        },
+        {
+          "lang": "Hittite",
+          "form": "maniyaḫḫ-",
+          "gloss": "hand out, entrust"
+        }
+      ],
+      "discussion": [
+        "Schrijver starts from _*mon-_, with *o* changed to *a* after *m*, and adds Old Irish _muin_, “protection”. De Vaan finds this possible, though the Irish meaning is some way off.",
+        "According to Wiktionary, Mallory and Adams prefer a root “beckon, give a sign”."
+      ],
+      "sources": [
+        "de Vaan 363–364",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "mare",
+      "type": "inherited",
+      "origin": "Inherited: an old word for a large water, sea or lake. English _mere_, “lake”, and German _Meer_, “sea”, are the same word.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*mor-i-",
+          "gloss": "sea, lake"
+        },
+        {
+          "lang": "PIt",
+          "form": "*mari-",
+          "gloss": "sea, lake"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "mere",
+          "gloss": "lake"
+        },
+        {
+          "lang": "German",
+          "form": "Meer",
+          "gloss": "sea"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "morje",
+          "gloss": "sea"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "muir",
+          "gloss": "sea"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "mãrės",
+          "gloss": "sea"
+        }
+      ],
+      "discussion": [
+        "The *a* comes from *o* after *m*, a change seen in other Latin words.",
+        "The word is almost confined to Europe. The one relative further east, Ossetic _mal_, “standing water”, may have been borrowed from Gothic."
+      ],
+      "sources": [
+        "de Vaan 365",
+        "Lewis &amp; Short"
+      ]
+    },
+    {
+      "word": "māter",
+      "type": "inherited",
+      "origin": "Inherited: the same word as English _mother_ and Greek μήτηρ.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*méh₂-tr-",
+          "gloss": "mother"
+        },
+        {
+          "lang": "PIt",
+          "form": "*mātēr",
+          "gloss": "mother"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "mother"
+        },
+        {
+          "lang": "German",
+          "form": "Mutter",
+          "gloss": "mother"
+        },
+        {
+          "lang": "Greek",
+          "form": "μήτηρ",
+          "gloss": "mother"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "mātár-",
+          "gloss": "mother"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "mati",
+          "gloss": "mother"
+        }
+      ],
+      "discussion": [
+        "It may have been made from the nursery word _ma_, with the ending of other words for relatives, but this is not certain.",
+        "*Māteria*, “timber, material”, is counted among its derivatives."
+      ],
+      "kin": [
+        "māteria"
+      ],
+      "sources": [
+        "de Vaan 367",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "medius",
+      "type": "inherited",
+      "origin": "Inherited: the same word as English _mid_ and Greek μέσος.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*medʰy-o-",
+          "gloss": "middle"
+        },
+        {
+          "lang": "PIt",
+          "form": "*meþio-",
+          "gloss": "middle"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "mid"
+        },
+        {
+          "lang": "Greek",
+          "form": "μέσος",
+          "gloss": "middle"
+        },
+        {
+          "lang": "Gothic",
+          "form": "midjis",
+          "gloss": "middle"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "mádhya-",
+          "gloss": "middle"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "mid-",
+          "gloss": "mid-"
+        }
+      ],
+      "discussion": [
+        "*Dīmidius*, “half”, and *merīdiēs*, “midday”, are made with it.",
+        "De Vaan considers whether it is itself an old compound: “middle” with an ending used in words for places."
+      ],
+      "kin": [
+        "dīmidius",
+        "merīdiēs"
+      ],
+      "sources": [
+        "de Vaan 369",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "mēns",
+      "type": "inherited",
+      "origin": "Inherited: “thought”, from a root meaning “think”. English _mind_ is related.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*mn̥-ti-",
+          "gloss": "thought, mind"
+        },
+        {
+          "lang": "PIt",
+          "form": "*mn̥ti-"
+        }
+      ],
+      "root": {
+        "form": "*men-",
+        "gloss": "think"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "mind"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "matí-",
+          "gloss": "thought, mind"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "mintìs",
+          "gloss": "thought, idea"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "pamętь",
+          "gloss": "memory"
+        },
+        {
+          "lang": "Gothic",
+          "form": "gaminþi",
+          "gloss": "memory"
+        }
+      ],
+      "discussion": [
+        "*Meminī*, “remember”, and *moneō*, “remind, warn”, are from the same root.",
+        "*Mentior*, “lie”, is made from *mēns*: at first probably “think up”."
+      ],
+      "kin": [
+        "meminī",
+        "moneō",
+        "mentior"
+      ],
+      "sources": [
+        "de Vaan 372",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "mergus",
-      "origin": "From *mergō*, “dive, plunge”.",
+      "type": "derived",
+      "origin": "From *mergō*, “plunge, dive”: the bird that dives.",
+      "root": {
+        "form": "*mesg-",
+        "gloss": "sink, wash"
+      },
+      "cognates": [
+        {
+          "lang": "Sanskrit",
+          "form": "májjanti",
+          "gloss": "they sink, dive"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "mazgóti",
+          "gloss": "wash"
+        }
+      ],
+      "discussion": [
+        "The *r* of both words was once an *s*. De Vaan calls the derivation from the verb probable; Lewis & Short and Wiktionary give it without doubt."
+      ],
       "from": [
         "mergō"
       ],
       "sources": [
-        "de Vaan 375 (<span lang=\"la\">mergō</span>)"
+        "de Vaan 375 (<span lang=\"la\">mergō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -41,13 +490,35 @@
     },
     {
       "word": "merīdiēs",
-      "origin": "From *medius*, “middle”, and *diēs*, “day”: older *medīdiēs*.",
+      "type": "compound",
+      "origin": "From *medius*, “middle”, and *diēs*, “day”. The older form was *medīdiēs*.",
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "mid"
+        },
+        {
+          "lang": "Greek",
+          "form": "μέσος",
+          "gloss": "middle"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "mádhya-",
+          "gloss": "middle"
+        }
+      ],
+      "discussion": [
+        "The first *d* became *r* because another *d* followed. Cicero asks why people do not say *medīdiēs*, and supposes that it sounded less pleasant."
+      ],
       "from": [
         "medius",
         "diēs"
       ],
       "sources": [
-        "de Vaan 369 (<span lang=\"la\">medius</span>)"
+        "de Vaan 369 (<span lang=\"la\">medius</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -62,12 +533,46 @@
     },
     {
       "word": "merula",
+      "type": "borrowed",
       "origin": "Related to German _Amsel_ and Welsh _mwyalch_: probably a word of an older language of Europe.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*mesVlā-",
+          "gloss": "blackbird"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "ouzel"
+        },
+        {
+          "lang": "German",
+          "form": "Amsel",
+          "gloss": "blackbird"
+        },
+        {
+          "lang": "Welsh",
+          "form": "mwyalch",
+          "gloss": "blackbird"
+        },
+        {
+          "lang": "Breton",
+          "form": "moualc’h",
+          "gloss": "blackbird"
+        }
+      ],
+      "discussion": [
+        "Latin and Welsh begin with _mes-_, the Germanic words with _ams-_. Schrijver sees in this difference the mark of a borrowed word. In the Italic form _V_ stands for a vowel that is not known.",
+        "Wiktionary gives a root _*h₂ems-_, “black”, but also calls it a borrowing."
+      ],
       "not": [
         "merus"
       ],
       "sources": [
-        "de Vaan 375"
+        "de Vaan 375–376",
+        "Wiktionary"
       ],
       "ancient": [
         {
@@ -77,6 +582,470 @@
           ],
           "claim": "*Merula*, the blackbird, is from *merus*, “unmixed”, that is, alone, because it flies alone."
         }
+      ]
+    },
+    {
+      "word": "metus",
+      "type": "unknown",
+      "origin": "Unknown.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*met-u-"
+        }
+      ],
+      "discussion": [
+        "Klingenschmitt compares Old Irish _moth_, “astonishment”. De Vaan finds the sense attractive, but the difference in sound has not been explained."
+      ],
+      "sources": [
+        "de Vaan 378",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "meus",
+      "type": "inherited",
+      "origin": "Made in early Italic from the old “of me”, and so from the same stem as *mē* and English _me_.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*h₁moi",
+          "gloss": "of me"
+        },
+        {
+          "lang": "PIt",
+          "form": "*mejo-",
+          "gloss": "my"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "me"
+        },
+        {
+          "lang": "German",
+          "form": "mich",
+          "gloss": "me"
+        },
+        {
+          "lang": "Greek",
+          "form": "ἐμέ",
+          "gloss": "me"
+        },
+        {
+          "lang": "Gothic",
+          "form": "meina",
+          "gloss": "of me"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "máma",
+          "gloss": "of me"
+        }
+      ],
+      "discussion": [
+        "De Vaan supposes a form _*mei_, “of me”, perhaps a remodelling of the Indo-European one, which was then declined as an adjective."
+      ],
+      "kin": [
+        "mē"
+      ],
+      "sources": [
+        "de Vaan 367–368 (<span lang=\"la\">mē</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "mīles",
+      "type": "unknown",
+      "origin": "Uncertain. The ending looks like that of *eques*, “rider”, and *pedes*, “man on foot”; the first part is unexplained.",
+      "discussion": [
+        "Varro already connected *mīlle*: each of the three tribes sent a thousand soldiers to the first legion. De Vaan is inclined to agree, and suggests “one who goes with the thousand”; Wiktionary finds the sense hard to justify.",
+        "Wiktionary also mentions that the word may be Etruscan."
+      ],
+      "disputed": [
+        "mīlle"
+      ],
+      "sources": [
+        "de Vaan 379",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "mīlle",
+      "type": "inherited",
+      "origin": "Inherited: an old compound, “one thousand”. Its second part is also in Greek χίλιοι and Sanskrit _sahásra-_, “thousand”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*sm-ih₂-ǵʰes-l-ih₂",
+          "gloss": "one thousand"
+        },
+        {
+          "lang": "PIt",
+          "form": "*smīχeslī"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "χίλιοι",
+          "gloss": "thousand"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "sahásra-",
+          "gloss": "thousand"
+        },
+        {
+          "lang": "Avestan",
+          "form": "hazaŋra-",
+          "gloss": "thousand"
+        }
+      ],
+      "discussion": [
+        "The first part is the old word for “one” that is also in *semel*, “once”; the second may have meant “heap”.",
+        "This is the explanation most scholars accept, but the last steps to the Latin form, with its final *-e*, are described in different ways."
+      ],
+      "kin": [
+        "semel"
+      ],
+      "sources": [
+        "de Vaan 379–380",
+        "de Vaan 553 (<span lang=\"la\">sem-</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "miser",
+      "type": "unknown",
+      "origin": "Uncertain. Probably related to *maereō*, “mourn”; beyond Latin nothing is sure.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*misro-"
+        }
+      ],
+      "discussion": [
+        "A form _*mh₂isro-_ would join the two words, but only if a doubtful sound rule holds, and no suitable root is known.",
+        "Tocharian _msär_, “difficult”, has been compared. Wiktionary adds Greek μῖσος, “hatred”, which de Vaan does not mention."
+      ],
+      "kin": [
+        "maereō"
+      ],
+      "sources": [
+        "de Vaan 383",
+        "de Vaan 358 (<span lang=\"la\">maereō</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "mittō",
+      "type": "inherited",
+      "origin": "Inherited: at first “exchange”, then “give”, and so “let go, send”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*m(e)yth₂-",
+          "gloss": "exchange, remove"
+        },
+        {
+          "lang": "PIt",
+          "form": "*meit-e/o-"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Gothic",
+          "form": "inmaidjan",
+          "gloss": "change"
+        },
+        {
+          "lang": "Avestan",
+          "form": "paiti-miθnāiti",
+          "gloss": "sends away"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "méthati",
+          "gloss": "becomes hostile, quarrels"
+        }
+      ],
+      "discussion": [
+        "The double *t* is unexpected. It may have replaced a long vowel, as in *littera* beside *lītera*, but there is no trace of an older _*mītō_.",
+        "An isolated old spelling *cosmittō*, for *committō*, has led some to a root with _sm-_ and to English _smite_; de Vaan does not trust it."
+      ],
+      "sources": [
+        "de Vaan 383–384",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "modo",
+      "type": "derived",
+      "origin": "From *modō*, the ablative of *modus*, “measure, limit”: “within a limit”, and so “only”; of time, “just now”.",
+      "discussion": [
+        "The final *o* was long, and a few early verses still have it so. It was shortened after the short first syllable, as in *ego*."
+      ],
+      "from": [
+        "modus"
+      ],
+      "sources": [
+        "de Vaan 384 (<span lang=\"la\">modus</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "modus",
+      "type": "inherited",
+      "origin": "Inherited: “measure”. German _messen_, “measure”, and Greek μήδεα, “plans”, are from the same root.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*med-o-",
+          "gloss": "measure"
+        },
+        {
+          "lang": "PIt",
+          "form": "*medo-",
+          "gloss": "measure, judgement"
+        }
+      ],
+      "root": {
+        "form": "*med-",
+        "gloss": "measure"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "mete",
+          "gloss": "measure out"
+        },
+        {
+          "lang": "German",
+          "form": "messen",
+          "gloss": "measure"
+        },
+        {
+          "lang": "Greek",
+          "form": "μήδεα",
+          "gloss": "counsels, plans"
+        },
+        {
+          "lang": "Armenian",
+          "form": "mit",
+          "gloss": "thought"
+        },
+        {
+          "lang": "Umbrian",
+          "form": "meřs",
+          "gloss": "law"
+        }
+      ],
+      "discussion": [
+        "*Medeor*, “heal”, and *modestus*, “restrained”, belong to the same family.",
+        "De Vaan, with Schrijver, derives the *o* from an older *e* after *m*, as the Umbrian word suggests. Wiktionary starts from a form that had *o* from the beginning."
+      ],
+      "kin": [
+        "medeor",
+        "modestus"
+      ],
+      "sources": [
+        "de Vaan 384–385",
+        "de Vaan 368 (<span lang=\"la\">medeor</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "mors",
+      "type": "inherited",
+      "origin": "Inherited: from an old root “die”, like *morior*.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*mr̥-ti-",
+          "gloss": "death"
+        },
+        {
+          "lang": "PIt",
+          "form": "*morti-",
+          "gloss": "death"
+        }
+      ],
+      "root": {
+        "form": "*mer-",
+        "gloss": "die"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "murder"
+        },
+        {
+          "lang": "Gothic",
+          "form": "maurþr",
+          "gloss": "murder"
+        },
+        {
+          "lang": "Greek",
+          "form": "ἄμβροτος",
+          "gloss": "immortal"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "mr̥tá-",
+          "gloss": "dead"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "mir̃ti",
+          "gloss": "die"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "mьrtvъ",
+          "gloss": "dead"
+        }
+      ],
+      "discussion": [
+        "Wiktionary gives the Indo-European noun as _*mértis_, with a full vowel; de Vaan has none there."
+      ],
+      "kin": [
+        "morior"
+      ],
+      "sources": [
+        "de Vaan 389–390 (<span lang=\"la\">morior</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "mōs",
+      "type": "inherited",
+      "origin": "Probably from the root “measure”, like *mētior*, “measure”: a custom as the measure of how things are done.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*m(e)h₁-ōs",
+          "gloss": "manner"
+        },
+        {
+          "lang": "PIt",
+          "form": "*mōs-"
+        }
+      ],
+      "root": {
+        "form": "*meh₁-",
+        "gloss": "measure"
+      },
+      "discussion": [
+        "De Vaan finds “custom” close enough in sense to “measure” to accept that root, but allows other reconstructions.",
+        "Wiktionary calls the origin uncertain and puts first a root “be intent on, have a strong will”, the root of English _mood_."
+      ],
+      "disputed": [
+        "mētior"
+      ],
+      "sources": [
+        "de Vaan 390",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "moveō",
+      "type": "inherited",
+      "origin": "Inherited: from a root “move, push”, found also in Sanskrit, Hittite, and Tocharian.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*m(y)ewh₁-",
+          "gloss": "move"
+        },
+        {
+          "lang": "PIt",
+          "form": "*mow(a)-"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Sanskrit",
+          "form": "kā́ma-mūta-",
+          "gloss": "impelled by love"
+        },
+        {
+          "lang": "Hittite",
+          "form": "mau-",
+          "gloss": "fall"
+        },
+        {
+          "lang": "Tocharian B",
+          "form": "miw-",
+          "gloss": "shake"
+        },
+        {
+          "lang": "Lithuanian",
+          "form": "máudyti",
+          "gloss": "bathe"
+        },
+        {
+          "lang": "Old Church Slavonic",
+          "form": "myti",
+          "gloss": "wash"
+        }
+      ],
+      "discussion": [
+        "*Mōmentum*, “movement, moment”, is made from *moveō*.",
+        "Wiktionary takes the verb for an old causative with *o* in the root. De Vaan objects that such an *o* would have become *a*, so he starts from a form with *e*."
+      ],
+      "kin": [
+        "mōmentum"
+      ],
+      "sources": [
+        "de Vaan 390–391",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "multus",
+      "type": "inherited",
+      "origin": "Uncertain. Perhaps from a root “good, big”, with *melior*, “better”, and Greek μάλα, “very”.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*m(o)l-to-",
+          "gloss": "good, big (uncertain)"
+        },
+        {
+          "lang": "PIt",
+          "form": "*molto-"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Greek",
+          "form": "μάλα",
+          "gloss": "very, quite"
+        },
+        {
+          "lang": "Latvian",
+          "form": "milns",
+          "gloss": "very many"
+        }
+      ],
+      "discussion": [
+        "De Vaan thinks the root poorly supported, and cannot say what the ending _*-to-_ added to it.",
+        "He also places *multa*, “a fine”, here with some hesitation: a fine is a quantity that has to be paid.",
+        "Wiktionary reports a rival proposal by Prósper, who starts from the root of Greek βλώσκω."
+      ],
+      "disputed": [
+        "melior",
+        "multa"
+      ],
+      "sources": [
+        "de Vaan 394",
+        "de Vaan 370 (<span lang=\"la\">melior</span>)",
+        "Wiktionary"
       ]
     }
   ]

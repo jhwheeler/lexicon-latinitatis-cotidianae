@@ -2,13 +2,154 @@
   "version": 1,
   "words": [
     {
+      "word": "bellum",
+      "type": "derived",
+      "origin": "Older *duellum*. Perhaps from *bonus* in its old form *duenos*: “a brave deed”, as a gentler word for war.",
+      "discussion": [
+        "This is Pinault’s explanation, which de Vaan calls the best so far. *bellus*, “pretty”, comes from a diminutive of *bonus* of the same shape.",
+        "The ancients, and Lewis & Short, derived it from *duo*, “two”, as a fight between two sides; de Vaan mentions *duo* only as a word that may have influenced how *duellum* was pronounced."
+      ],
+      "from": [
+        "bonus"
+      ],
+      "kin": [
+        "bellus"
+      ],
+      "not": [
+        "duo"
+      ],
+      "probable": true,
+      "sources": [
+        "de Vaan 70",
+        "de Vaan 73 (<span lang=\"la\">bonus</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "bene",
+      "type": "derived",
+      "origin": "The adverb of *bonus*, “good”, from its old form *duenos*.",
+      "discussion": [
+        "It goes back to _*duenēd_. Before the _e_ of the ending the first vowel stayed _e_, while in *duenos* it turned to _o_, and so Latin has *bene* beside *bonus*.",
+        "Lewis & Short explained it the other way round, as an _o_ that had become _e_."
+      ],
+      "from": [
+        "bonus"
+      ],
+      "sources": [
+        "de Vaan 73 (<span lang=\"la\">bonus</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "beneficium",
+      "type": "derived",
+      "origin": "From *beneficus*, “doing good”, which is made of *bene*, “well”, and *faciō*, “do”.",
+      "from": [
+        "beneficus",
+        "bene",
+        "faciō"
+      ],
+      "sources": [
+        "de Vaan 198 (<span lang=\"la\">faciō</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
+      ]
+    },
+    {
+      "word": "bonus",
+      "type": "inherited",
+      "origin": "From Old Latin *duenos*, later *duonus*. Faliscan had the same word, but what lies behind it is not known.",
+      "stages": [
+        {
+          "lang": "PIt",
+          "form": "*dweno-",
+          "gloss": "good"
+        },
+        {
+          "lang": "Old Latin",
+          "form": "duenos, duonus",
+          "gloss": "good"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "Faliscan",
+          "form": "duenom",
+          "gloss": "good"
+        }
+      ],
+      "discussion": [
+        "Two roots are usually considered, “fit together”, as in Greek δύναμαι, “be able”, and “give”. De Vaan finds difficulties of sound and of formation in both, and calls the question unsolved.",
+        "*beō*, “make happy”, would suit the meaning, but its form is hard to explain from the same source."
+      ],
+      "disputed": [
+        "beō"
+      ],
+      "sources": [
+        "de Vaan 73–74",
+        "de Vaan 70 (<span lang=\"la\">beō</span>)",
+        "Wiktionary"
+      ]
+    },
+    {
       "word": "bōs",
-      "origin": "Inherited: the old word for cattle, like Greek βοῦς and English _cow_; its *b* shows that it came by way of a neighbouring language of Italy.",
+      "type": "inherited",
+      "origin": "Inherited: the old word for cattle, like Greek βοῦς and English _cow_. Its *b* came from a neighbouring language of Italy.",
+      "stages": [
+        {
+          "lang": "PIE",
+          "form": "*gʷeh₃-u-s",
+          "gloss": "cow"
+        },
+        {
+          "lang": "PIt",
+          "form": "*gʷous / *gʷōs",
+          "gloss": "cow"
+        }
+      ],
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "cow"
+        },
+        {
+          "lang": "Greek",
+          "form": "βοῦς",
+          "gloss": "ox, cow"
+        },
+        {
+          "lang": "German",
+          "form": "Kuh",
+          "gloss": "cow"
+        },
+        {
+          "lang": "Sanskrit",
+          "form": "gaúḥ",
+          "gloss": "bull, cow"
+        },
+        {
+          "lang": "Old Irish",
+          "form": "bó",
+          "gloss": "cow"
+        },
+        {
+          "lang": "Umbrian",
+          "form": "bum",
+          "gloss": "cow (accusative)"
+        }
+      ],
+      "discussion": [
+        "In Latin itself the old _gʷ_ should have become *v*. De Vaan leaves open whether only the *b* was borrowed or all the forms of the word.",
+        "A reason may have been that _*vōs_ would have sounded the same as *vōs*, “you”."
+      ],
       "kin": [
         "βοῦς"
       ],
       "sources": [
-        "de Vaan 74",
+        "de Vaan 74–75",
         "Wiktionary"
       ],
       "ancient": [
@@ -23,12 +164,49 @@
     },
     {
       "word": "brūma",
+      "type": "derived",
       "origin": "“The shortest day”: an old superlative of *brevis*, “short”.",
+      "root": {
+        "form": "*mreǵʰ-",
+        "gloss": "short"
+      },
+      "cognates": [
+        {
+          "lang": "English",
+          "form": "merry"
+        },
+        {
+          "lang": "Greek",
+          "form": "βραχύς",
+          "gloss": "short"
+        },
+        {
+          "lang": "Gothic",
+          "form": "ga-maurgjan",
+          "gloss": "shorten"
+        },
+        {
+          "lang": "Old High German",
+          "form": "murg(i)",
+          "gloss": "short"
+        },
+        {
+          "lang": "Avestan",
+          "form": "mərəzu-",
+          "gloss": "short"
+        }
+      ],
+      "discussion": [
+        "The word passed through a form _*brousma_. The usual superlative, *brevissimus*, has the later ending *-issimus*.",
+        "English _merry_ is the Old English _myrge_, which de Vaan gives with the meaning “briefly”."
+      ],
       "from": [
         "brevis"
       ],
       "sources": [
-        "de Vaan 75 (<span lang=\"la\">brevis</span>)"
+        "de Vaan 75 (<span lang=\"la\">brevis</span>)",
+        "Lewis &amp; Short",
+        "Wiktionary"
       ],
       "ancient": [
         {

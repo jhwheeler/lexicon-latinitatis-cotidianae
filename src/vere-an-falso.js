@@ -10,11 +10,11 @@ const BY_ID = new Map(QUESTIONS.map(q => [q.id, q]));
 
 const T = {
   la: { eyebrow: 'Unde dictum?', task: 'Rēctēne dīcit?', right: 'Vērē', partly: 'Ex parte', wrong: 'Falsō',
-    partlyNote: 'Ex parte: verba cognāta sunt, sed aliter ac dīcit.', origin: 'Orīgō', entry: 'In lexicō aperī', next: 'Perge',
+    partlyNote: 'Ex parte: verba cognāta sunt, sed aliter ac dīcit.', origin: 'Etymologia', entry: 'In lexicō aperī', next: 'Perge',
     yes: 'Rēctē jūdicāvistī.', no: 'Nōn ita est.', restart: 'Dēnuō incipe', restartSure: 'Iterum preme ut omnia dēleās', langH: 'Lingua',
     back: 'Omnēs lūdī', links: 'Ad lexicon', practice: 'Vocābulōrum exercitātiō', tally: (n, m) => `Rēctē: ${n} ex ${m}` },
   en: { eyebrow: 'Where does it come from?', task: 'Is he right?', right: 'True', partly: 'Partly', wrong: 'False',
-    partlyNote: 'Partly: the words are related, but not as he says.', origin: 'Origin', entry: 'Open in the lexicon', next: 'Next',
+    partlyNote: 'Partly: the words are related, but not as he says.', origin: 'Etymology', entry: 'Open in the lexicon', next: 'Next',
     yes: 'You judged rightly.', no: 'Not so.', restart: 'Start over', restartSure: 'Press again to clear all your progress', langH: 'Language',
     back: 'All games', links: 'To the lexicon', practice: 'Flash cards', tally: (n, m) => `Right: ${n} of ${m}` }
 };

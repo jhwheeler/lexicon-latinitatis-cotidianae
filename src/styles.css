@@ -559,6 +559,10 @@ p.kind.has-share { display:flex; align-items:center; justify-content:space-betwe
 /* The words of the same root (the builder's word families): a line like "See also", told from it by
    its label. The label is italic as "See also" is; the Latin stands upright, as headwords do. Under
    an answer it comes after the margin's notes on a phone. */
+/* Where a word comes from (data/etymologies/): one quiet line under what it means, never folded. */
+.origin { margin:8px 0 12px; color:var(--soft); }
+.origin .fam-label { font-style:italic; }
+.origin .src { margin-left:0; }
 .family { margin-top:14px; font-style:normal; }
 .family .fam-label { font-style:italic; }
 .has-side > .family { order:3; }

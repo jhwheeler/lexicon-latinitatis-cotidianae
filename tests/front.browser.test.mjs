@@ -32,7 +32,7 @@ const sideways = page => page.evaluate(() => document.documentElement.scrollWidt
 const bar = page => page.locator('.site-nav');
 const GAP = 'theodorus.html';
 const PAGES = ['index.html', 'topics.html', 'games.html', 'words.html', 'latin.html', 'k/culina.html', 'c/soap.html', 'l/caccabus.html', 'rulings.html', 'review.html', 'loci.html', 'loci/plautus.html',
-  'practice.html', 'chartae.html', 'hora.html', GAP, 'verbum-deest.html', 'aenigmata.html', 'praelectio.html'];
+  'practice.html', 'chartae.html', 'hora.html', GAP, 'verbum-deest.html', 'aenigmata.html', 'praelectio.html', 'vere-an-falso.html'];
 
 test('the first screen of a phone: what it is, the search, four games, the topics, and the bar', async () => {
   for (const [width, height] of PHONES) {
@@ -299,7 +299,7 @@ test('the front page, the topics, and the games open without a connection', asyn
 });
 
 test('a first visit is in English; Latin, once chosen, stays; a device that has played before without choosing keeps its Latin', async () => {
-  const GAMES = ['practice.html', 'chartae.html', 'hora.html', GAP, 'verbum-deest.html', 'aenigmata.html', 'praelectio.html', 'review.html'];
+  const GAMES = ['practice.html', 'chartae.html', 'hora.html', GAP, 'verbum-deest.html', 'aenigmata.html', 'praelectio.html', 'vere-an-falso.html', 'review.html'];
   const languages = async page => {
     const found = [];
     for (const path of GAMES) { await page.goto(base + path); found.push(await page.locator('html').getAttribute('lang')); }

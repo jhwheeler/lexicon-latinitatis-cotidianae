@@ -81,7 +81,7 @@
   // changes nothing else; each game keeps its own place and takes it up again. The link, and its
   // wording ("Redī ad lūdum", after "Redī ad cursum"), are the coordinating session's, for Jack
   // to judge; an independent checker raised the missing way back the day the games were built.
-  const GAMES = ['verbum-deest', 'aenigmata', 'praelectio'];
+  const GAMES = ['verbum-deest', 'aenigmata', 'praelectio', 'vere-an-falso'];
   const opened = document.querySelector('article.concept, article.word');
   if (opened && !document.querySelector('.round-back')) {
     try {

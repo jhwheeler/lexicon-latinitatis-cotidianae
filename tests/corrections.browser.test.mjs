@@ -285,7 +285,7 @@ test('the form fits a phone in both languages, and says what is stored', async (
 });
 
 test('no page asks another site for anything; only Send asks the lexicon’s own Worker', async () => {
-  for (const path of ['index.html', 'review.html', 'practice.html', 'chartae.html', 'hora.html', 'theodorus.html', 'verbum-deest.html', 'aenigmata.html', 'praelectio.html', 'c/soap.html']) {
+  for (const path of ['index.html', 'review.html', 'practice.html', 'chartae.html', 'hora.html', 'theodorus.html', 'verbum-deest.html', 'aenigmata.html', 'praelectio.html', 'vere-an-falso.html', 'c/soap.html']) {
     await page.goto(base + path);
     await page.waitForLoadState('networkidle');
   }
@@ -295,7 +295,7 @@ test('no page asks another site for anything; only Send asks the lexicon’s own
   await page.locator('.flagbox-cancel').click();
   assert.deepEqual([elsewhere, asked], [[], []]);
   // The games that stand by themselves have no form at all.
-  for (const path of ['hora.html', 'theodorus.html', 'verbum-deest.html', 'aenigmata.html', 'praelectio.html'])
+  for (const path of ['hora.html', 'theodorus.html', 'verbum-deest.html', 'aenigmata.html', 'praelectio.html', 'vere-an-falso.html'])
     assert.doesNotMatch(readFileSync(ROOT + path, 'utf-8'), /review\.js|api\.latinedicitur/, path);
 });
 

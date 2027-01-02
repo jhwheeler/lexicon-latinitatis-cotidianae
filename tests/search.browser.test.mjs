@@ -2937,7 +2937,7 @@ test('the practice lobby links to How the practice works, in Latin and in Englis
 
 // The three games of 29 November 2026 (PAGE_GAMES in scripts/build.py), each a tile on the page
 // of all games and a link in the practice page's line of other games.
-const PAGE_GAMES = ['verbum-deest.html', 'aenigmata.html', 'praelectio.html'];
+const PAGE_GAMES = ['verbum-deest.html', 'aenigmata.html', 'praelectio.html', 'vere-an-falso.html'];
 test('the games: four tiles on the front page, all of them on games.html, and every game leads back there', async () => {
   const all = ['practice.html', 'chartae.html', ...GAP_GAMES.map(game => game.file), ...PAGE_GAMES, 'hora.html'];
   const hrefs = locator => locator.evaluateAll(nodes => nodes.map(n => n.getAttribute('href')));

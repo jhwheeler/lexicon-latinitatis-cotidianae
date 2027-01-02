@@ -1507,7 +1507,7 @@ class BuildTests(unittest.TestCase):
         # The games with a page, a script, and a data script of their own (29 November 2026): each is a
         # tile of the page of all games and a link of the practice page, and is held to the standalone rules.
         page_games = [game['id'] + '.html' for game in builder.PAGE_GAMES]
-        self.assertEqual(page_games, ['verbum-deest.html', 'aenigmata.html', 'praelectio.html'])
+        self.assertEqual(page_games, ['verbum-deest.html', 'aenigmata.html', 'praelectio.html', 'vere-an-falso.html'])
         for game in builder.PAGE_GAMES:
             self.assertIn(f'<a href="{game["id"]}.html" lang="la">{game["name"]}</a>', outputs['practice.html'])
         for path in ('practice.html', 'hora.html', 'chartae.html', *gap_games, *page_games):

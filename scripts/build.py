@@ -51,6 +51,7 @@ import loci  # noqa: E402  (the quotations: scripts/loci.py)
 import offline  # noqa: E402  (the whole lexicon packed for a device: scripts/offline.py)
 import paradigms  # noqa: E402  (the tables of a word's forms: scripts/paradigms.py)
 import day  # noqa: E402  (what to say from waking to bedtime: scripts/day.py)
+import etymologies  # noqa: E402  (where the words come from, and the game made from it: scripts/etymologies.py)
 import reader  # noqa: E402  (a Latin text of one's own, read word by word: scripts/reader.py)
 import texts  # noqa: E402  (the whole prayers, hymns, and poems: scripts/texts.py)
 import loci_cards  # noqa: E402  (the flash cards of the quotations: scripts/loci_cards.py)
@@ -433,7 +434,15 @@ PAGE_GAMES = (
      'line': 'Guess the everyday thing that three lines of ancient verse describe.'},
     {'id': 'praelectio', 'name': 'Praelēctiō', 'data': 'praelectio_data', 'group': 'reading', 'english': 'Read a passage',
      'line': 'Learn the words of a short classical passage, then read it.'},
+    # Jack, 2 January 2027, of Claude's proposal ("I love your game for Varro"); its questions are made
+    # from data/etymologies/, so that a corrected etymology corrects the game (his wish too).
+    {'id': 'vere-an-falso', 'name': 'Vērē an falsō?', 'data': 'vere_an_falso_data', 'group': 'reading', 'english': 'Was Varro right?',
+     'line': 'An ancient scholar says where a Latin word comes from. Is he right?'},
 )
+
+
+def vere_an_falso_data(root, site):
+    return etymologies.game_data(site)
 
 
 def page_game_links(sep=''):
@@ -483,6 +492,7 @@ GAME_ART = {
     'quis-pulsat.html': _words_art(f'<span lang="la">Quis?</span><br>{_GAP}'), 'hic-an-ille.html': _words_art(f'<span lang="la">hic</span> {_GAP}<br><span lang="la">ille</span> {_GAP}'),
     'bis-bina.html': _words_art(f'II + II<br>= {_GAP}'), 'heri-hodie-cras.html': _words_art(f'<span lang="la">heri</span> {_GAP}<br><span lang="la">crās</span> {_GAP}'),
     'verbum-deest.html': _words_art(f'«… {_GAP} …»'), 'aenigmata.html': '<span class="gtile-mark" aria-hidden="true">?</span>',
+    'vere-an-falso.html': _words_art('<span lang="la">terra</span><br>‹ <span lang="la">terō</span>?'),
     'praelectio.html': ('<svg aria-hidden="true" width="66" height="44" viewBox="0 0 66 44" fill="none" stroke="var(--ink)"><path d="M33 8 C27 3 14 3 5 6 V38 C14 35 27 35 33 40 '
                         'C39 35 52 35 61 38 V6 C52 3 39 3 33 8 Z" fill="var(--card)"/><path d="M33 8 V40"/><path d="M11 14 H27 M11 21 H27 M39 14 H55 M39 21 H55 M39 28 H50" stroke="var(--muted)"/>'
                         '<path d="M11 28 H24" stroke="var(--accent)" stroke-width="2"/></svg>'),
@@ -3081,12 +3091,13 @@ def render_word_page(head, info, site):
             # A table of senses stands where the line of glosses stood, and its first three senses
             # are what the page's description says the word means.
             found = [plain(sense['gloss']) for sense in tables[n]['senses'][:3]]
-            parts += [table, sense_table_html(tables[n], n, head, links)]
+            parts += [etymologies.line(head, site) if n == 0 else '', table, sense_table_html(tables[n], n, head, links)]
         else:
             found = distinct_glosses(t.get('gloss', r['english']) for r, t in mine)
             parts += [f'<p class="def">{escape("; ".join(found))}</p>', table]
         meanings = found if n == 0 else meanings + [m for m in found if m not in meanings]
 
+    parts.append(etymologies.section(head, site))
     items = []
     for record, term in uses:
         status = 'the recommended word' if term['status'] == 'recommended' else STATUS_LABELS[term['status']]
@@ -4980,6 +4991,7 @@ def build_site(root=ROOT):
     site['texts'] = whole
     site['day'] = day.load(root, site['records'], quotations, require)
     site['text_links'], site['texts_named'] = texts.connect(whole, quotations, site['records'], builder)
+    site['etymologies'] = etymologies.load(root, site['words'], quotations, require)
     LINK_TOTALS.update(link_totals(site))
     outputs = {'index.html': render_index(root, site)}
     # What is quick to check is checked next, so that a slip in a small file (a gap game, a picture

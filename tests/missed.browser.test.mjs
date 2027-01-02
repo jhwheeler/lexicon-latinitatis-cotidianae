@@ -351,7 +351,7 @@ test('no other page and no game loads it, and no page sends anything by being op
   assert.ok(pages.includes('hora.html') && pages.includes('games.html'));
   for (const name of [...pages, 'k/corpus.html', 'c/soap.html'])
     assert.equal((made[name] || readFileSync(ROOT + name, 'utf-8')).includes('missed.js'), ['index.html', 'review.html'].includes(name), name);
-  for (const name of ['index.html', 'review.html', 'hora.html', 'theodorus.html', 'verbum-deest.html', 'aenigmata.html', 'praelectio.html', 'practice.html', 'chartae.html']) {
+  for (const name of ['index.html', 'review.html', 'hora.html', 'theodorus.html', 'verbum-deest.html', 'aenigmata.html', 'praelectio.html', 'vere-an-falso.html', 'practice.html', 'chartae.html']) {
     await page.goto(base + name);
     await page.waitForLoadState('networkidle');
   }

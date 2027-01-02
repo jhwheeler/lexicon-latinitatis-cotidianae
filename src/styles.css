@@ -559,6 +559,21 @@ p.kind.has-share { display:flex; align-items:center; justify-content:space-betwe
 /* The words of the same root (the builder's word families): a line like "See also", told from it by
    its label. The label is italic as "See also" is; the Latin stands upright, as headwords do. Under
    an answer it comes after the margin's notes on a phone. */
+/* Where a word comes from (data/etymologies/): a section of its own, never folded, after what the word
+   means; and where the senses are long, one line above them with the earlier forms and the way down. */
+.ety-line { margin:8px 0 12px; color:var(--soft); }
+.ety-line .fam-label { font-style:italic; }
+.ety-line .ety-to { color:var(--accent); }
+.ety-line a[href="#etymology"] { font:400 1rem var(--sans); white-space:nowrap; }
+.ety-lang { color:var(--muted); font:400 1rem var(--sans); }
+.ety { scroll-margin-top:16px; }
+.ety p { margin:10px 0 0; }
+.ety .ety-origin { margin-top:4px; }
+.ety .ety-form { margin:18px 0 0; font-size:1.15rem; font-weight:400; }
+.ety-stages { margin:10px 0 0; padding:0; list-style:none; }
+.ety-stages li { display:grid; grid-template-columns:10.2em minmax(0,1fr); gap:10px; align-items:baseline; margin:0 0 5px; overflow-wrap:anywhere; }
+.ety-label { margin-right:.2em; color:var(--rubric); font-variant-caps:all-small-caps; letter-spacing:.06em; }
+.ety .ety-sources { margin-top:8px; color:var(--muted); font-size:.95rem; }
 .family { margin-top:14px; font-style:normal; }
 .family .fam-label { font-style:italic; }
 .has-side > .family { order:3; }

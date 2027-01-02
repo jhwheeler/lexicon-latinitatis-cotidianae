@@ -82,7 +82,7 @@ def html(text, words, prefix, query='', current=None):
 
 def line(head, site):
     """The line "Origin" of a word's page, or nothing."""
-    entry = site['etymologies']['words'].get(head)
+    entry = site.get('etymologies', {'words': {}})['words'].get(head)      # a test may draw one page alone
     if not entry:
         return ''
     return (f'<p class="origin"><span class="fam-label">Origin:</span> {html(entry["origin"], site["words"], "", current=head)} '
